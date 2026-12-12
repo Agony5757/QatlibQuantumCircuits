@@ -15,6 +15,54 @@
     "statement": "theorem exists_nonincreasing_choice : ∀ {State : Type u_1} {Cost : Type u_2} [inst : DecidableEq State] [inst_1 : LinearOrder Cost] (trials : Finset State)\n  (incumbent : State) (objective : State → Cost),\n  ∃ selected ∈ insert incumbent trials,\n    objective selected ≤ objective incumbent ∧ ∀ trial ∈ trials, objective selected ≤ objective trial",
     "statement_sha256": "e2d04a7b77187f2158485b5e9fd1bf5fd564a0206610feb0aa1acf87cf27ea4b"
   },
+  "QatlibQuantumCircuits.AcceleratedRb14.failure_marginal": {
+    "file": "QatlibQuantumCircuits/Papers/AcceleratedRb14/SingleShotMixture.lean",
+    "module": "QatlibQuantumCircuits.Papers.AcceleratedRb14.SingleShotMixture",
+    "note": "Mixing sequence-conditioned Bernoulli trials yields a Bernoulli law\nwhose parameter is the mean of the individual probabilities.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AcceleratedRb14"
+      }
+    ],
+    "statement": "theorem failure_marginal : ∀ {I : Type u_1} [inst : Fintype I] (weight probability : I → ℝ),\n  ∑ i, weight i = 1 → ∑ i, weight i * (1 - probability i) = 1 - ∑ i, weight i * probability i",
+    "statement_sha256": "9f12b624fd17e7ec10d872b06a93cd2c3e30d39555ba3695e4cd493b39a53afc"
+  },
+  "QatlibQuantumCircuits.AcceleratedRb14.single_shot_total_variance": {
+    "file": "QatlibQuantumCircuits/Papers/AcceleratedRb14/SingleShotMixture.lean",
+    "module": "QatlibQuantumCircuits.Papers.AcceleratedRb14.SingleShotMixture",
+    "note": "The marginal Bernoulli variance is the sum of the between-sequence\nvariance and the averaged within-sequence variances.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AcceleratedRb14"
+      }
+    ],
+    "statement": "theorem single_shot_total_variance : ∀ {I : Type u_1} [inst : Fintype I] (weight probability : I → ℝ),\n  ∑ i, weight i = 1 →\n    (∑ i, weight i * probability i) * (1 - ∑ i, weight i * probability i) =\n      ∑ i, weight i * (probability i - ∑ j, weight j * probability j) ^ 2 +\n        ∑ i, weight i * probability i * (1 - probability i)",
+    "statement_sha256": "281d0079617b4d69396d64c4d2cb4cd501e47aa7fd23f404a13a666451026775"
+  },
+  "QatlibQuantumCircuits.AcceleratedRb14.two_observations_posterior": {
+    "file": "QatlibQuantumCircuits/Papers/AcceleratedRb14/SingleShotMixture.lean",
+    "module": "QatlibQuantumCircuits.Papers.AcceleratedRb14.SingleShotMixture",
+    "note": "Conditioning on a second finite observation cancels the normalization\nconstant of the first update in the two-step posterior.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AcceleratedRb14"
+      }
+    ],
+    "statement": "theorem two_observations_posterior : ∀ (prior first second z₁ z₂ : ℝ),\n  z₁ ≠ 0 → z₂ ≠ 0 → prior * first / z₁ * second / (z₂ / z₁) = prior * first * second / z₂",
+    "statement_sha256": "91b9e2ce3aa6546b8f5ce696660b777805afd483abadda72328375fe4a91891d"
+  },
   "QatlibQuantumCircuits.AdaptiveComp22.fidelity_gap": {
     "file": "QatlibQuantumCircuits/Papers/AdaptiveComp22/FidelityGap.lean",
     "module": "QatlibQuantumCircuits.Papers.AdaptiveComp22.FidelityGap",
@@ -255,6 +303,38 @@
     "statement": "theorem two_prefixes_variation : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G] (p q : G → ℝ) (uniformMass : ℝ),\n  ∑ word, |p word.1 * q word.2 - uniformMass| = ∑ path, |p path.1 * q (path.2 * path.1⁻¹) - uniformMass|",
     "statement_sha256": "40a25c196cd0a468f34cee507fd5531a4f1dee1e9b38e0bae3fec3f68314cfec"
   },
+  "QatlibQuantumCircuits.AtomArrayRb23.conditional_bright": {
+    "file": "QatlibQuantumCircuits/Papers/AtomArrayRb23/SurvivalReadout.lean",
+    "module": "QatlibQuantumCircuits.Papers.AtomArrayRb23.SurvivalReadout",
+    "note": "Dividing the retained bright mass by the nonzero survival mass recovers\nthe binary readout conditioned on survival.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AtomArrayRb23"
+      }
+    ],
+    "statement": "theorem conditional_bright : ∀ (survival bright : ℝ), survival ≠ 0 → survival * bright / survival = bright",
+    "statement_sha256": "6dd0682b41a1c4946394ce4ebcb6036784a0aa0e4e9eafb02836e8bcaa7ae579"
+  },
+  "QatlibQuantumCircuits.AtomArrayRb23.correct_conditional_binary": {
+    "file": "QatlibQuantumCircuits/Papers/AtomArrayRb23/SurvivalReadout.lean",
+    "module": "QatlibQuantumCircuits.Papers.AtomArrayRb23.SurvivalReadout",
+    "note": "In the binary conditional readout model, accounting for both classification\nerrors gives the inferred bright-state population.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AtomArrayRb23"
+      }
+    ],
+    "statement": "theorem correct_conditional_binary : ∀ (population falsePositive falseNegative : ℝ),\n  1 - falsePositive - falseNegative ≠ 0 →\n    ((1 - falseNegative) * population + falsePositive * (1 - population) - falsePositive) /\n        (1 - falsePositive - falseNegative) =\n      population",
+    "statement_sha256": "7ff4ee68b52c737a21aae3df067fe3c920527d65b0e242dedd5da050daaab0a4"
+  },
   "QatlibQuantumCircuits.AutoCorrect12.reduced_residual": {
     "file": "QatlibQuantumCircuits/Papers/AutoCorrect12/BathProjection.lean",
     "module": "QatlibQuantumCircuits.Papers.AutoCorrect12.BathProjection",
@@ -452,6 +532,38 @@
     ],
     "statement": "theorem occupancy_le_depth : ∀ {Row : Type u_1} {Col : Type u_2} [inst : Fintype Row] [inst_1 : Fintype Col] {matrix : Matrix Row Col (ZMod 2)}\n  {depth : ℕ} (slot : QatlibQuantumCircuits.BinaryDepth14.Edge matrix → Fin depth),\n  QatlibQuantumCircuits.BinaryDepth14.DisjointSlots slot →\n    (∀ (row : Row), Fintype.card { col // matrix row col = 1 } ≤ depth) ∧\n      ∀ (col : Col), Fintype.card { row // matrix row col = 1 } ≤ depth",
     "statement_sha256": "d6a3fadbe6f48c559c26e211773317ada387f4c4421c9aec85d61a704eced62e"
+  },
+  "QatlibQuantumCircuits.BlindRb25.equal_rate_kernel_independence": {
+    "file": "QatlibQuantumCircuits/Papers/BlindRb25/EqualRateMemory.lean",
+    "module": "QatlibQuantumCircuits.Papers.BlindRb25.EqualRateMemory",
+    "note": "Different normalized kernels with equal initial mass and common decay\ntherefore produce exactly the same scalar sequence signal.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BlindRb25"
+      }
+    ],
+    "statement": "theorem equal_rate_kernel_independence : ∀ {S : Type u_1} [inst : Fintype S] (rate : ℝ) (kernel₁ kernel₂ : ℕ → S → S → ℝ) (initial₁ initial₂ : S → ℝ),\n  (∀ (t : ℕ) (i : S), ∑ j, kernel₁ t i j = 1) →\n    (∀ (t : ℕ) (i : S), ∑ j, kernel₂ t i j = 1) →\n      ∑ i, initial₁ i = ∑ i, initial₂ i →\n        ∀ (depth : ℕ),\n          ∑ j, QatlibQuantumCircuits.BlindRb25.memory rate kernel₁ initial₁ depth j =\n            ∑ j, QatlibQuantumCircuits.BlindRb25.memory rate kernel₂ initial₂ depth j",
+    "statement_sha256": "460a4db88d3078cd52075c3135b965ec443add1e8f5a02a53ee3c44b21c2cadb"
+  },
+  "QatlibQuantumCircuits.BlindRb25.equal_rate_memory_sum": {
+    "file": "QatlibQuantumCircuits/Papers/BlindRb25/EqualRateMemory.lean",
+    "module": "QatlibQuantumCircuits.Papers.BlindRb25.EqualRateMemory",
+    "note": "If every conditional transition row sums to one and branch decays coincide,\nthe total survival factor is geometric irrespective of the changing kernels.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BlindRb25"
+      }
+    ],
+    "statement": "theorem equal_rate_memory_sum : ∀ {S : Type u_1} [inst : Fintype S] (rate : ℝ) (kernel : ℕ → S → S → ℝ) (initial : S → ℝ),\n  (∀ (t : ℕ) (i : S), ∑ j, kernel t i j = 1) →\n    ∀ (depth : ℕ),\n      ∑ j, QatlibQuantumCircuits.BlindRb25.memory rate kernel initial depth j = rate ^ depth * ∑ j, initial j",
+    "statement_sha256": "d2dfbe224025f8fb91add8949627963dfbe58e63f220f2177132da71daf60005"
   },
   "QatlibQuantumCircuits.BlockZxz15.blockX_mul": {
     "file": "QatlibQuantumCircuits/Papers/BlockZxz15/XGroup.lean",
@@ -1230,6 +1342,38 @@
     "statement": "theorem joint_weight_from_rates : ∀ (w : Fin 2 → Fin 2 → ℝ),\n  w 1 1 =\n    9 / 16 *\n      (QatlibQuantumCircuits.CorrelatedRb20.rate w 1 1 - QatlibQuantumCircuits.CorrelatedRb20.rate w 1 0 -\n          QatlibQuantumCircuits.CorrelatedRb20.rate w 0 1 +\n        QatlibQuantumCircuits.CorrelatedRb20.rate w 0 0)",
     "statement_sha256": "3b4808bd74aa93af6c3e9fcbd1c5f9adc2040a05deb093c1fbc7e044254071e9"
   },
+  "QatlibQuantumCircuits.CrossEcho20.commuting_error_pair": {
+    "file": "QatlibQuantumCircuits/Papers/CrossEcho20/CommutingEcho.lean",
+    "module": "QatlibQuantumCircuits.Papers.CrossEcho20.CommutingEcho",
+    "note": "When the selected error commutes with the ideal term, its linear\ncontribution cancels from the product of the two opposite-sign factors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CrossEcho20"
+      }
+    ],
+    "statement": "theorem commuting_error_pair : ∀ {A : Type u_1} [inst : Ring A] (ideal err : A),\n  ideal * err = err * ideal → (ideal + err) * (ideal - err) = ideal * ideal - err * err",
+    "statement_sha256": "c19db48247807c7ab4ce0cc6a5876f94033b68f709b93d7ccf5022ac23d3bc1e"
+  },
+  "QatlibQuantumCircuits.CrossEcho20.echo_flips_error": {
+    "file": "QatlibQuantumCircuits/Papers/CrossEcho20/CommutingEcho.lean",
+    "module": "QatlibQuantumCircuits.Papers.CrossEcho20.CommutingEcho",
+    "note": "The involutory echo preserves the selected ideal action and reverses\nthe error component that anticommutes with the echo.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CrossEcho20"
+      }
+    ],
+    "statement": "theorem echo_flips_error : ∀ {A : Type u_1} [inst : Ring A] (echo ideal err : A),\n  echo * echo = 1 → echo * ideal = ideal * echo → echo * err = -(err * echo) → echo * (ideal + err) * echo = ideal - err",
+    "statement_sha256": "07d37cdc880d8bf9bc990e392ac4f1bdb1d6434b4886545b77e4cf72fb6ce835"
+  },
   "QatlibQuantumCircuits.CubicSk23.higherCommutatorWord_length": {
     "file": "QatlibQuantumCircuits/Papers/CubicSk23/ShortCommutator.lean",
     "module": "QatlibQuantumCircuits.Papers.CubicSk23.ShortCommutator",
@@ -1709,6 +1853,38 @@
     ],
     "statement": "theorem probability_rank_le_of_schmidt_bound : ∀ {X : Type u_1} {Y : Type u_2} {K : Type u_3} [Fintype X] [inst : Fintype Y] [inst_1 : Fintype K] (left : Matrix X K ℂ)\n  (right : Matrix K Y ℂ) (exchanged : ℕ),\n  Fintype.card K ≤ 2 ^ exchanged →\n    (QatlibQuantumCircuits.DistribSynth25.probabilities left right).rank ≤ 2 ^ (2 * exchanged)",
     "statement_sha256": "f7e54394b52b9027f7a3f3f5f2e39d43aa182e6a71cb57bd3ca79f39437d190b"
+  },
+  "QatlibQuantumCircuits.DriftRb15.mixture_exceeds_single_rate": {
+    "file": "QatlibQuantumCircuits/Papers/DriftRb15/MixedDecay.lean",
+    "module": "QatlibQuantumCircuits.Papers.DriftRb15.MixedDecay",
+    "note": "A positively weighted factor differing from the effective one-step rate\nprevents that rate from reproducing the depth-two ensemble.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DriftRb15"
+      }
+    ],
+    "statement": "theorem mixture_exceeds_single_rate : ∀ {I : Type u_1} [inst : Fintype I] (weight rate : I → ℝ),\n  ∑ i, weight i = 1 →\n    (∀ (i : I), 0 ≤ weight i) →\n      ∀ (sample : I),\n        0 < weight sample →\n          rate sample ≠ ∑ i, weight i * rate i → (∑ i, weight i * rate i) ^ 2 < ∑ i, weight i * rate i ^ 2",
+    "statement_sha256": "af2e47fe53bdbbdd09a3979a425109408802e041d279d0034e86d76977b76459"
+  },
+  "QatlibQuantumCircuits.DriftRb15.mixture_quadratic_gap": {
+    "file": "QatlibQuantumCircuits/Papers/DriftRb15/MixedDecay.lean",
+    "module": "QatlibQuantumCircuits.Papers.DriftRb15.MixedDecay",
+    "note": "The difference from a single factor at depth two is precisely the\nvariance of the factor under the detuning ensemble.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DriftRb15"
+      }
+    ],
+    "statement": "theorem mixture_quadratic_gap : ∀ {I : Type u_1} [inst : Fintype I] (weight rate : I → ℝ),\n  ∑ i, weight i = 1 →\n    ∑ i, weight i * rate i ^ 2 - (∑ i, weight i * rate i) ^ 2 = ∑ i, weight i * (rate i - ∑ j, weight j * rate j) ^ 2",
+    "statement_sha256": "54f51be30b7fd7899a3623689fb91619811e3e0af368fc251d7c9ade8f02af3c"
   },
   "QatlibQuantumCircuits.DynamicAz25.after_branch": {
     "file": "QatlibQuantumCircuits/Papers/DynamicAz25/BranchCorrection.lean",
@@ -6030,6 +6206,38 @@
     "statement": "theorem reward_order_iff : ∀ {first second : ℕ → ℕ} {m n : ℕ},\n  first 0 = second 0 →\n    (∑ i ∈ Finset.range m, (↑(first i) - ↑(first (i + 1))) ≤ ∑ i ∈ Finset.range n, (↑(second i) - ↑(second (i + 1))) ↔\n      second n ≤ first m)",
     "statement_sha256": "ad347bb64942cb7a433206eab0137f3c97ca4de425de643c4a57d0a661bb1fd9"
   },
+  "QatlibQuantumCircuits.RobustTomog15.overlap_from_decay": {
+    "file": "QatlibQuantumCircuits/Papers/RobustTomog15/CliffordOverlaps.lean",
+    "module": "QatlibQuantumCircuits.Papers.RobustTomog15.CliffordOverlaps",
+    "note": "Inverting the decay-rate relation recovers each Clifford overlap.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RobustTomog15"
+      }
+    ],
+    "statement": "theorem overlap_from_decay : ∀ (d overlap : ℝ), d ^ 2 - 1 ≠ 0 → 1 + (d ^ 2 - 1) * ((overlap - 1) / (d ^ 2 - 1)) = overlap",
+    "statement_sha256": "ead0be3f6ac46732dad7ab608671355105320eaba894539fd8a4db322b171479"
+  },
+  "QatlibQuantumCircuits.RobustTomog15.target_overlap": {
+    "file": "QatlibQuantumCircuits/Papers/RobustTomog15/CliffordOverlaps.lean",
+    "module": "QatlibQuantumCircuits.Papers.RobustTomog15.CliffordOverlaps",
+    "note": "The source's three coefficients for the target rotation combine the three\nindividual Clifford overlaps with exactly the same weights.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RobustTomog15"
+      }
+    ],
+    "statement": "theorem target_overlap : ∀ {V : Type u_1} [inst : Fintype V] (E C₁ C₅ C₆ : Matrix V V ℝ),\n  ((((1 + √3) / 3) • C₁ + (1 / 3) • C₅ + ((1 - √3) / 3) • C₆).transpose * E).trace =\n    (1 + √3) / 3 * (C₁.transpose * E).trace + 1 / 3 * (C₅.transpose * E).trace + (1 - √3) / 3 * (C₆.transpose * E).trace",
+    "statement_sha256": "545aab6a4f21033ee0dbb1263c1da9032cc72d4fcdd3e866376b214102b32000"
+  },
   "QatlibQuantumCircuits.RoutedPhase20.commute_gadget": {
     "file": "QatlibQuantumCircuits/Papers/RoutedPhase20/GadgetConjugation.lean",
     "module": "QatlibQuantumCircuits.Papers.RoutedPhase20.GadgetConjugation",
@@ -6093,6 +6301,38 @@
     ],
     "statement": "theorem query_clean : ∀ {n : ℕ} (flags : Fin n → Bool) (target : Bool),\n  QatlibQuantumCircuits.SatOracle21.query flags (fun x => false) target =\n    (fun x => false, target ^^ decide (∀ (i : Fin n), flags i = true))",
     "statement_sha256": "ca8446c8554b9297b48714244427a03fef3439a9ba0728a9e8712c5d8890305d"
+  },
+  "QatlibQuantumCircuits.ScaleMirror22.binomial_hamming_moment": {
+    "file": "QatlibQuantumCircuits/Papers/ScaleMirror22/HammingWeights.lean",
+    "module": "QatlibQuantumCircuits.Papers.ScaleMirror22.HammingWeights",
+    "note": "The mirror weighted Hamming moment for independent identically distributed\nbinary errors is the depth power of the one-bit moment.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ScaleMirror22"
+      }
+    ],
+    "statement": "theorem binomial_hamming_moment : ∀ (n : ℕ) (error weight : ℝ),\n  ∑ k ∈ Finset.range (n + 1), weight ^ k * ↑(n.choose k) * error ^ k * (1 - error) ^ (n - k) =\n    (weight * error + (1 - error)) ^ n",
+    "statement_sha256": "9a4aa84c66a10e8166bf67630ef1b8d3c9c710293ab979191a8628266f99c9d6"
+  },
+  "QatlibQuantumCircuits.ScaleMirror22.uniform_hamming_polarization": {
+    "file": "QatlibQuantumCircuits/Papers/ScaleMirror22/HammingWeights.lean",
+    "module": "QatlibQuantumCircuits.Papers.ScaleMirror22.HammingWeights",
+    "note": "The effective polarization is zero for uniform independent output bits\non any nonempty register.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ScaleMirror22"
+      }
+    ],
+    "statement": "theorem uniform_hamming_polarization : ∀ (n : ℕ),\n  (4 ^ n * ∑ k ∈ Finset.range (n + 1), (-1 / 2) ^ k * ↑(n.choose k) * (1 / 2) ^ k * (1 - 1 / 2) ^ (n - k) - 1) /\n      (4 ^ n - 1) =\n    0",
+    "statement_sha256": "4d2bd32878303aaf5d606e8149db72a07006958c3dab12f566dcb6335b717fcd"
   },
   "QatlibQuantumCircuits.ScaleOracle21.arrow_fiber_gram": {
     "file": "QatlibQuantumCircuits/Papers/ScaleOracle21/FunctionArrow.lean",
@@ -7421,6 +7661,38 @@
     ],
     "statement": "theorem lambda_one : QatlibQuantumCircuits.UniversalZx17.lambdaBox 1 = 1",
     "statement_sha256": "3de695226f7d3caed8c5a921735c2d5f6ba79484e0e9f29c1ba588d68d78787d"
+  },
+  "QatlibQuantumCircuits.VariantsUrb24.centered_purity": {
+    "file": "QatlibQuantumCircuits/Papers/VariantsUrb24/CenteredPurity.lean",
+    "module": "QatlibQuantumCircuits.Papers.VariantsUrb24.CenteredPurity",
+    "note": "For a trace-one state, removing the uniform component subtracts precisely\nthe reciprocal dimension from the squared trace overlap.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "VariantsUrb24"
+      }
+    ],
+    "statement": "theorem centered_purity : ∀ {V : Type u_1} [inst : Fintype V] [Nonempty V] [inst_2 : DecidableEq V] (ρ : Matrix V V ℂ),\n  ρ.trace = 1 →\n    ((ρ - (↑(Fintype.card V))⁻¹ • 1) * (ρ - (↑(Fintype.card V))⁻¹ • 1)).trace = (ρ * ρ).trace - (↑(Fintype.card V))⁻¹",
+    "statement_sha256": "bb3af3a726a247407c859c693bf9fcfac4b02c0305ff25dd0c4c5bc2793632d6"
+  },
+  "QatlibQuantumCircuits.VariantsUrb24.centered_trace_zero": {
+    "file": "QatlibQuantumCircuits/Papers/VariantsUrb24/CenteredPurity.lean",
+    "module": "QatlibQuantumCircuits.Papers.VariantsUrb24.CenteredPurity",
+    "note": "Subtracting the normalized identity makes any trace-one matrix traceless.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "VariantsUrb24"
+      }
+    ],
+    "statement": "theorem centered_trace_zero : ∀ {V : Type u_1} [inst : Fintype V] [Nonempty V] [inst_2 : DecidableEq V] (ρ : Matrix V V ℂ),\n  ρ.trace = 1 → (ρ - (↑(Fintype.card V))⁻¹ • 1).trace = 0",
+    "statement_sha256": "0718c2598a9a0e4105f8a3894ce161724b92064b8cc668ec5dc97b70a4f68ee3"
   },
   "QatlibQuantumCircuits.VqeZne23.affine_intercept": {
     "file": "QatlibQuantumCircuits/Papers/VqeZne23/TwoNoiseLevels.lean",

@@ -1,0 +1,128 @@
+{
+  "id": "AcceleratedRb14",
+  "cite_key": "AcceleratedRb14",
+  "title": "Accelerated Randomized Benchmarking",
+  "authors": [
+    "Christopher Granade",
+    "Christopher Ferrie",
+    "D. G. Cory"
+  ],
+  "year": "2014",
+  "arxiv_id": "1404.5275",
+  "doi": "10.1088/1367-2630/17/1/013042",
+  "summary": "Accelerates randomized benchmarking using likelihoods and Bayesian data analysis.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1404.5275v2",
+    "version": "v2",
+    "sha256": "0a3a15290a35ab6a4822e06e6f64da07f8a3ab735aeba62f218ae7ffec50f703"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§I and Appendix A, Eqs. (A3)–(A7), single-shot likelihood",
+      "statement": "The marginal single-shot probability averages the conditional probabilities, and the resulting variance splits into two contributions.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sequential Monte Carlo, design and confidence costs",
+      "statement": "The source implements posterior estimation for randomized experiments and analyzes acquisition time, uncertainty and sample requirements.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.AcceleratedRb14.failure_marginal",
+      "claims": [
+        "c001"
+      ],
+      "note": "With normalized finite weights the failure probability is the complement of the mean success probability."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.AcceleratedRb14.single_shot_total_variance",
+      "claims": [
+        "c001"
+      ],
+      "note": "The finite Bernoulli mixture gives the exact between-sequence and averaged within-sequence decomposition."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.AcceleratedRb14.two_observations_posterior",
+      "claims": [
+        "c001"
+      ],
+      "note": "Sequential normalization after two likelihood updates cancels the first evidence denominator whenever both evidence denominators are nonzero."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The marginal single-shot probability averages the conditional probabilities, and the resulting variance splits into two contributions. The source implements posterior estimation for randomized experiments and analyzes acquisition time, uncertainty and sample requirements.",
+      "boundary": "§I and Appendix A, Eqs. (A3)–(A7), single-shot likelihood. With normalized finite weights the failure probability is the complement of the mean success probability. The finite Bernoulli mixture gives the exact between-sequence and averaged within-sequence decomposition. Sequential normalization after two likelihood updates cancels the first evidence denominator whenever both evidence denominators are nonzero. Sequential Monte Carlo, design and confidence costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AcceleratedRb14.failure_marginal",
+          "coverage": "restricted",
+          "note": "With normalized finite weights the failure probability is the complement of the mean success probability."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AcceleratedRb14.single_shot_total_variance",
+          "coverage": "restricted",
+          "note": "The finite Bernoulli mixture gives the exact between-sequence and averaged within-sequence decomposition."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AcceleratedRb14.two_observations_posterior",
+          "coverage": "restricted",
+          "note": "Sequential normalization after two likelihood updates cancels the first evidence denominator whenever both evidence denominators are nonzero."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source implements posterior estimation for randomized experiments and analyzes acquisition time, uncertainty and sample requirements.",
+      "boundary": "Sequential Monte Carlo, design and confidence costs. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The marginal single-shot probability averages the conditional probabilities, and the resulting variance splits into two contributions. The source implements posterior estimation for randomized experiments and analyzes acquisition time, uncertainty and sample requirements.",
+      "boundary": "§I and Appendix A, Eqs. (A3)–(A7), single-shot likelihood. With normalized finite weights the failure probability is the complement of the mean success probability. The finite Bernoulli mixture gives the exact between-sequence and averaged within-sequence decomposition. Sequential normalization after two likelihood updates cancels the first evidence denominator whenever both evidence denominators are nonzero. Sequential Monte Carlo, design and confidence costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AcceleratedRb14.failure_marginal",
+          "coverage": "restricted",
+          "note": "With normalized finite weights the failure probability is the complement of the mean success probability."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AcceleratedRb14.single_shot_total_variance",
+          "coverage": "restricted",
+          "note": "The finite Bernoulli mixture gives the exact between-sequence and averaged within-sequence decomposition."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AcceleratedRb14.two_observations_posterior",
+          "coverage": "restricted",
+          "note": "Sequential normalization after two likelihood updates cancels the first evidence denominator whenever both evidence denominators are nonzero."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source implements posterior estimation for randomized experiments and analyzes acquisition time, uncertainty and sample requirements.",
+      "boundary": "Sequential Monte Carlo, design and confidence costs. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "150c7a78d7415a74bfe5c9e7c2c16583e93666ef"
+  }
+}

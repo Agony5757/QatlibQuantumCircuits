@@ -1,0 +1,81 @@
+{
+  "paper_id": "RobustTomog15",
+  "source_sha256": "e6cf5d2ef5b14fc6d479b15a8a4027372a54c4feabb44d3c2ec6fd4cc8124404",
+  "library_commit": "150c7a78d7415a74bfe5c9e7c2c16583e93666ef",
+  "consumer": "verification/Batch33Consumer.lean",
+  "source_version": "1505.06686v1",
+  "dimensions": {
+    "math": {
+      "target": "Decay rates determine Clifford overlaps, and the overlap of a target decomposed into Clifford operations is the corresponding weighted sum. The paper studies full unital estimates, least-squares or constrained process reconstruction and comparison to other benchmarking methods.",
+      "boundary": "Eqs. (4) and (8), reconstructing target overlaps. The exact coefficients for the three-term decomposition yield the weighted trace identity for arbitrary compatible real matrices. If the dimension denominator is nonzero, the affine inverse of the observed decay gives the original overlap. Deriving the concrete rotation decomposition and experimental tomography remains open. §§II–V and Appendix A, reconstructed processes and device results. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RobustTomog15.target_overlap": {
+              "coverage": "restricted",
+              "note": "The exact coefficients for the three-term decomposition yield the weighted trace identity for arbitrary compatible real matrices."
+            },
+            "QatlibQuantumCircuits.RobustTomog15.overlap_from_decay": {
+              "coverage": "restricted",
+              "note": "If the dimension denominator is nonzero, the affine inverse of the observed decay gives the original overlap. Deriving the concrete rotation decomposition and experimental tomography remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper studies full unital estimates, least-squares or constrained process reconstruction and comparison to other benchmarking methods.",
+      "boundary": "§§II–V and Appendix A, reconstructed processes and device results. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Decay rates determine Clifford overlaps, and the overlap of a target decomposed into Clifford operations is the corresponding weighted sum. The paper studies full unital estimates, least-squares or constrained process reconstruction and comparison to other benchmarking methods.",
+      "boundary": "Eqs. (4) and (8), reconstructing target overlaps. The exact coefficients for the three-term decomposition yield the weighted trace identity for arbitrary compatible real matrices. If the dimension denominator is nonzero, the affine inverse of the observed decay gives the original overlap. Deriving the concrete rotation decomposition and experimental tomography remains open. §§II–V and Appendix A, reconstructed processes and device results. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RobustTomog15.target_overlap": {
+              "coverage": "restricted",
+              "note": "The exact coefficients for the three-term decomposition yield the weighted trace identity for arbitrary compatible real matrices."
+            },
+            "QatlibQuantumCircuits.RobustTomog15.overlap_from_decay": {
+              "coverage": "restricted",
+              "note": "If the dimension denominator is nonzero, the affine inverse of the observed decay gives the original overlap. Deriving the concrete rotation decomposition and experimental tomography remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper studies full unital estimates, least-squares or constrained process reconstruction and comparison to other benchmarking methods.",
+      "boundary": "§§II–V and Appendix A, reconstructed processes and device results. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

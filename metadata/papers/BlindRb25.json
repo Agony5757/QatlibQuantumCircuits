@@ -1,0 +1,125 @@
+{
+  "id": "BlindRb25",
+  "cite_key": "BlindRb25",
+  "title": "Blind-spots of Randomized Benchmarking Under Temporal Correlations",
+  "authors": [
+    "Varun Srivastava",
+    "Abhinash Kumar Roy",
+    "Soumik Mahanti",
+    "Jasleen Kaur",
+    "Salini Karuvade",
+    "Alexei Gilchrist"
+  ],
+  "year": "2025",
+  "arxiv_id": "2510.13051",
+  "doi": "10.1103/r1z5-ycqc",
+  "summary": "Studies when average sequence fidelity hides temporal correlations in classical-memory noise models.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2510.13051v2",
+    "version": "v2",
+    "sha256": "15af0f0f4879617a3eed9e9f5fab1630a6fa07a510c083fd659dd1f9f7e83fa2"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Corollary 3 and Eq. (33), equal branch factors",
+      "statement": "Equal conditional decay factors make the average signal geometric and hide normalized classical memory transitions.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§IV–VI, witness criteria and correlated error performance",
+      "statement": "The paper characterizes classical and quantum memory, analyzes process matrices and compares averaged and worst-case errors.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.BlindRb25.equal_rate_memory_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "The total of a finite memory table with arbitrary time-dependent row-normalized kernels is multiplied by the common factor at each depth."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.BlindRb25.equal_rate_kernel_independence",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two such kernels with equal initial total produce identical scalar observations. Constructing the physical reduced kernel and system-environment dynamics remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Equal conditional decay factors make the average signal geometric and hide normalized classical memory transitions. The paper characterizes classical and quantum memory, analyzes process matrices and compares averaged and worst-case errors.",
+      "boundary": "Corollary 3 and Eq. (33), equal branch factors. The total of a finite memory table with arbitrary time-dependent row-normalized kernels is multiplied by the common factor at each depth. Two such kernels with equal initial total produce identical scalar observations. Constructing the physical reduced kernel and system-environment dynamics remains open. §§IV–VI, witness criteria and correlated error performance. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BlindRb25.equal_rate_kernel_independence",
+          "coverage": "restricted",
+          "note": "Two such kernels with equal initial total produce identical scalar observations. Constructing the physical reduced kernel and system-environment dynamics remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.BlindRb25.equal_rate_memory_sum",
+          "coverage": "restricted",
+          "note": "The total of a finite memory table with arbitrary time-dependent row-normalized kernels is multiplied by the common factor at each depth."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Equal conditional decay factors make the average signal geometric and hide normalized classical memory transitions. The paper characterizes classical and quantum memory, analyzes process matrices and compares averaged and worst-case errors.",
+      "boundary": "Corollary 3 and Eq. (33), equal branch factors. The total of a finite memory table with arbitrary time-dependent row-normalized kernels is multiplied by the common factor at each depth. Two such kernels with equal initial total produce identical scalar observations. Constructing the physical reduced kernel and system-environment dynamics remains open. §§IV–VI, witness criteria and correlated error performance. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BlindRb25.equal_rate_kernel_independence",
+          "coverage": "restricted",
+          "note": "Two such kernels with equal initial total produce identical scalar observations. Constructing the physical reduced kernel and system-environment dynamics remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.BlindRb25.equal_rate_memory_sum",
+          "coverage": "restricted",
+          "note": "The total of a finite memory table with arbitrary time-dependent row-normalized kernels is multiplied by the common factor at each depth."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Equal conditional decay factors make the average signal geometric and hide normalized classical memory transitions. The paper characterizes classical and quantum memory, analyzes process matrices and compares averaged and worst-case errors.",
+      "boundary": "Corollary 3 and Eq. (33), equal branch factors. The total of a finite memory table with arbitrary time-dependent row-normalized kernels is multiplied by the common factor at each depth. Two such kernels with equal initial total produce identical scalar observations. Constructing the physical reduced kernel and system-environment dynamics remains open. §§IV–VI, witness criteria and correlated error performance. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BlindRb25.equal_rate_kernel_independence",
+          "coverage": "restricted",
+          "note": "Two such kernels with equal initial total produce identical scalar observations. Constructing the physical reduced kernel and system-environment dynamics remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.BlindRb25.equal_rate_memory_sum",
+          "coverage": "restricted",
+          "note": "The total of a finite memory table with arbitrary time-dependent row-normalized kernels is multiplied by the common factor at each depth."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The work studies sequence signals and correlations with a fixed benchmarking protocol. It has no resource-bound objective."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "150c7a78d7415a74bfe5c9e7c2c16583e93666ef"
+  }
+}

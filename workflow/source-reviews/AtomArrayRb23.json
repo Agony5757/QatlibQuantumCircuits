@@ -1,0 +1,74 @@
+{
+  "paper_id": "AtomArrayRb23",
+  "source_sha256": "cec02421babde27390e308fc633fa3e26ad6f00f200e10c69a39398ecfdb6be8",
+  "library_commit": "150c7a78d7415a74bfe5c9e7c2c16583e93666ef",
+  "consumer": "verification/Batch33Consumer.lean",
+  "source_version": "2301.10510v3",
+  "dimensions": {
+    "math": {
+      "target": "The loss-corrected bright-state detection is conditioned on survival and is affected by different false-positive and false-negative rates. The paper measures array-wide readout, atom survival and gate fidelity and discusses detector timing and array size.",
+      "boundary": "Figure 3 and the conditional readout discussion. Dividing the retained bright mass by a nonzero survival mass recovers the stated conditional fraction. The binary readout confusion model with nonzero effective contrast can be inverted exactly. Fitting of thresholds and physical finite-array leakage remains open. Figures 3–5 and supplemental optical readout experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AtomArrayRb23.conditional_bright": {
+              "coverage": "restricted",
+              "note": "Dividing the retained bright mass by a nonzero survival mass recovers the stated conditional fraction."
+            },
+            "QatlibQuantumCircuits.AtomArrayRb23.correct_conditional_binary": {
+              "coverage": "restricted",
+              "note": "The binary readout confusion model with nonzero effective contrast can be inverted exactly. Fitting of thresholds and physical finite-array leakage remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The work studies finite hardware instances and measured trends. It does not assert an asymptotic error or time bound.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The loss-corrected bright-state detection is conditioned on survival and is affected by different false-positive and false-negative rates. The paper measures array-wide readout, atom survival and gate fidelity and discusses detector timing and array size.",
+      "boundary": "Figure 3 and the conditional readout discussion. Dividing the retained bright mass by a nonzero survival mass recovers the stated conditional fraction. The binary readout confusion model with nonzero effective contrast can be inverted exactly. Fitting of thresholds and physical finite-array leakage remains open. Figures 3–5 and supplemental optical readout experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AtomArrayRb23.conditional_bright": {
+              "coverage": "restricted",
+              "note": "Dividing the retained bright mass by a nonzero survival mass recovers the stated conditional fraction."
+            },
+            "QatlibQuantumCircuits.AtomArrayRb23.correct_conditional_binary": {
+              "coverage": "restricted",
+              "note": "The binary readout confusion model with nonzero effective contrast can be inverted exactly. Fitting of thresholds and physical finite-array leakage remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper measures array-wide readout, atom survival and gate fidelity and discusses detector timing and array size.",
+      "boundary": "Figures 3–5 and supplemental optical readout experiments. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

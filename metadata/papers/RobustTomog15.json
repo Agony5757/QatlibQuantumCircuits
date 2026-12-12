@@ -1,0 +1,114 @@
+{
+  "id": "RobustTomog15",
+  "cite_key": "RobustTomog15",
+  "title": "Demonstration of Robust Quantum Gate Tomography via Randomized Benchmarking",
+  "authors": [
+    "Blake R. Johnson",
+    "Marcus P. da Silva",
+    "Colm A. Ryan",
+    "Shelby Kimmel",
+    "Jerry M. Chow",
+    "Thomas A. Ohki"
+  ],
+  "year": "2015",
+  "arxiv_id": "1505.06686",
+  "doi": "10.1088/1367-2630/17/11/113019",
+  "summary": "Demonstrates quantum gate tomography derived from randomized benchmarking overlaps.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1505.06686v1",
+    "version": "v1",
+    "sha256": "e6cf5d2ef5b14fc6d479b15a8a4027372a54c4feabb44d3c2ec6fd4cc8124404"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (4) and (8), reconstructing target overlaps",
+      "statement": "Decay rates determine Clifford overlaps, and the overlap of a target decomposed into Clifford operations is the corresponding weighted sum.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II–V and Appendix A, reconstructed processes and device results",
+      "statement": "The paper studies full unital estimates, least-squares or constrained process reconstruction and comparison to other benchmarking methods.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RobustTomog15.target_overlap",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact coefficients for the three-term decomposition yield the weighted trace identity for arbitrary compatible real matrices."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RobustTomog15.overlap_from_decay",
+      "claims": [
+        "c001"
+      ],
+      "note": "If the dimension denominator is nonzero, the affine inverse of the observed decay gives the original overlap. Deriving the concrete rotation decomposition and experimental tomography remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Decay rates determine Clifford overlaps, and the overlap of a target decomposed into Clifford operations is the corresponding weighted sum. The paper studies full unital estimates, least-squares or constrained process reconstruction and comparison to other benchmarking methods.",
+      "boundary": "Eqs. (4) and (8), reconstructing target overlaps. The exact coefficients for the three-term decomposition yield the weighted trace identity for arbitrary compatible real matrices. If the dimension denominator is nonzero, the affine inverse of the observed decay gives the original overlap. Deriving the concrete rotation decomposition and experimental tomography remains open. §§II–V and Appendix A, reconstructed processes and device results. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RobustTomog15.overlap_from_decay",
+          "coverage": "restricted",
+          "note": "If the dimension denominator is nonzero, the affine inverse of the observed decay gives the original overlap. Deriving the concrete rotation decomposition and experimental tomography remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RobustTomog15.target_overlap",
+          "coverage": "restricted",
+          "note": "The exact coefficients for the three-term decomposition yield the weighted trace identity for arbitrary compatible real matrices."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper studies full unital estimates, least-squares or constrained process reconstruction and comparison to other benchmarking methods.",
+      "boundary": "§§II–V and Appendix A, reconstructed processes and device results. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Decay rates determine Clifford overlaps, and the overlap of a target decomposed into Clifford operations is the corresponding weighted sum. The paper studies full unital estimates, least-squares or constrained process reconstruction and comparison to other benchmarking methods.",
+      "boundary": "Eqs. (4) and (8), reconstructing target overlaps. The exact coefficients for the three-term decomposition yield the weighted trace identity for arbitrary compatible real matrices. If the dimension denominator is nonzero, the affine inverse of the observed decay gives the original overlap. Deriving the concrete rotation decomposition and experimental tomography remains open. §§II–V and Appendix A, reconstructed processes and device results. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RobustTomog15.overlap_from_decay",
+          "coverage": "restricted",
+          "note": "If the dimension denominator is nonzero, the affine inverse of the observed decay gives the original overlap. Deriving the concrete rotation decomposition and experimental tomography remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RobustTomog15.target_overlap",
+          "coverage": "restricted",
+          "note": "The exact coefficients for the three-term decomposition yield the weighted trace identity for arbitrary compatible real matrices."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper studies full unital estimates, least-squares or constrained process reconstruction and comparison to other benchmarking methods.",
+      "boundary": "§§II–V and Appendix A, reconstructed processes and device results. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "150c7a78d7415a74bfe5c9e7c2c16583e93666ef"
+  }
+}

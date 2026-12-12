@@ -1,0 +1,81 @@
+{
+  "paper_id": "VariantsUrb24",
+  "source_sha256": "d63b1e2063b4af5aa3ab7dafaff7a26e52792f045c857b4c37f96673f7303d08",
+  "library_commit": "150c7a78d7415a74bfe5c9e7c2c16583e93666ef",
+  "consumer": "verification/Batch33Consumer.lean",
+  "source_version": "2410.20528v2",
+  "dimensions": {
+    "math": {
+      "target": "Removing the uniform identity component of a normalized state yields its traceless centered component and subtracts the purity of the mixed reference. The paper relates several experimental unitarity procedures and discusses finite circuit and sampling budgets and noise characterization.",
+      "boundary": "§II A, Eqs. (1)–(2), centered purity. A finite trace-one matrix becomes traceless after subtraction of identity divided by basis dimension. For any finite nonempty basis the trace of the squared centered matrix equals the original squared trace overlap minus reciprocal dimension. Channel and Haar equivalence and benchmarking estimators remain open. Protocol variants and numerical experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.VariantsUrb24.centered_trace_zero": {
+              "coverage": "restricted",
+              "note": "A finite trace-one matrix becomes traceless after subtraction of identity divided by basis dimension."
+            },
+            "QatlibQuantumCircuits.VariantsUrb24.centered_purity": {
+              "coverage": "restricted",
+              "note": "For any finite nonempty basis the trace of the squared centered matrix equals the original squared trace overlap minus reciprocal dimension. Channel and Haar equivalence and benchmarking estimators remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper relates several experimental unitarity procedures and discusses finite circuit and sampling budgets and noise characterization.",
+      "boundary": "Protocol variants and numerical experiments. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Removing the uniform identity component of a normalized state yields its traceless centered component and subtracts the purity of the mixed reference. The paper relates several experimental unitarity procedures and discusses finite circuit and sampling budgets and noise characterization.",
+      "boundary": "§II A, Eqs. (1)–(2), centered purity. A finite trace-one matrix becomes traceless after subtraction of identity divided by basis dimension. For any finite nonempty basis the trace of the squared centered matrix equals the original squared trace overlap minus reciprocal dimension. Channel and Haar equivalence and benchmarking estimators remain open. Protocol variants and numerical experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.VariantsUrb24.centered_trace_zero": {
+              "coverage": "restricted",
+              "note": "A finite trace-one matrix becomes traceless after subtraction of identity divided by basis dimension."
+            },
+            "QatlibQuantumCircuits.VariantsUrb24.centered_purity": {
+              "coverage": "restricted",
+              "note": "For any finite nonempty basis the trace of the squared centered matrix equals the original squared trace overlap minus reciprocal dimension. Channel and Haar equivalence and benchmarking estimators remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper relates several experimental unitarity procedures and discusses finite circuit and sampling budgets and noise characterization.",
+      "boundary": "Protocol variants and numerical experiments. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

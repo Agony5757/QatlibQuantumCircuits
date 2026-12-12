@@ -1,0 +1,114 @@
+{
+  "id": "ScaleMirror22",
+  "cite_key": "ScaleMirror22",
+  "title": "Scalable randomized benchmarking of quantum computers using mirror circuits",
+  "authors": [
+    "Timothy Proctor",
+    "Stefan Seritan",
+    "Kenneth Rudinger",
+    "Erik Nielsen",
+    "Robin Blume-Kohout",
+    "Kevin Young"
+  ],
+  "year": "2022",
+  "arxiv_id": "2112.09853",
+  "doi": "10.1103/physrevlett.129.150502",
+  "summary": "Introduces scalable benchmarking with randomized mirror circuits and Hamming-weighted effective polarization.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2112.09853v2",
+    "version": "v2",
+    "sha256": "b20c421ab8f365fb4bbc9a234eb8033281febade84b887eaedec70432ad4b4e0"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (1), effective polarization for independent bits",
+      "statement": "The mirror readout weights Hamming distance by powers of minus one half and rescales the result to vanish for uniform output.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Protocol derivation and performance evaluation on many qubits",
+      "statement": "The paper analyzes experimentally scalable mirror circuits, randomized twirling, correlations and sampling costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ScaleMirror22.binomial_hamming_moment",
+      "claims": [
+        "c001"
+      ],
+      "note": "Any binomial Hamming distribution of individually independent identically distributed binary errors gives an exact power of its one-bit weighted moment."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ScaleMirror22.uniform_hamming_polarization",
+      "claims": [
+        "c001"
+      ],
+      "note": "At the uniform independent bit probability, the normalized expression in Eq. (1) is zero. The circuit-layer noise model remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The mirror readout weights Hamming distance by powers of minus one half and rescales the result to vanish for uniform output. The paper analyzes experimentally scalable mirror circuits, randomized twirling, correlations and sampling costs.",
+      "boundary": "Eq. (1), effective polarization for independent bits. Any binomial Hamming distribution of individually independent identically distributed binary errors gives an exact power of its one-bit weighted moment. At the uniform independent bit probability, the normalized expression in Eq. (1) is zero. The circuit-layer noise model remains open. Protocol derivation and performance evaluation on many qubits. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ScaleMirror22.binomial_hamming_moment",
+          "coverage": "restricted",
+          "note": "Any binomial Hamming distribution of individually independent identically distributed binary errors gives an exact power of its one-bit weighted moment."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ScaleMirror22.uniform_hamming_polarization",
+          "coverage": "restricted",
+          "note": "At the uniform independent bit probability, the normalized expression in Eq. (1) is zero. The circuit-layer noise model remains open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper analyzes experimentally scalable mirror circuits, randomized twirling, correlations and sampling costs.",
+      "boundary": "Protocol derivation and performance evaluation on many qubits. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The mirror readout weights Hamming distance by powers of minus one half and rescales the result to vanish for uniform output. The paper analyzes experimentally scalable mirror circuits, randomized twirling, correlations and sampling costs.",
+      "boundary": "Eq. (1), effective polarization for independent bits. Any binomial Hamming distribution of individually independent identically distributed binary errors gives an exact power of its one-bit weighted moment. At the uniform independent bit probability, the normalized expression in Eq. (1) is zero. The circuit-layer noise model remains open. Protocol derivation and performance evaluation on many qubits. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ScaleMirror22.binomial_hamming_moment",
+          "coverage": "restricted",
+          "note": "Any binomial Hamming distribution of individually independent identically distributed binary errors gives an exact power of its one-bit weighted moment."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ScaleMirror22.uniform_hamming_polarization",
+          "coverage": "restricted",
+          "note": "At the uniform independent bit probability, the normalized expression in Eq. (1) is zero. The circuit-layer noise model remains open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper analyzes experimentally scalable mirror circuits, randomized twirling, correlations and sampling costs.",
+      "boundary": "Protocol derivation and performance evaluation on many qubits. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "150c7a78d7415a74bfe5c9e7c2c16583e93666ef"
+  }
+}
