@@ -1,0 +1,74 @@
+{
+  "paper_id": "NeuralPhase25",
+  "source_sha256": "10f7e57a6981de323805d868c3687569b08bfb6bd405cdf58669dcf9a8cede64",
+  "library_commit": "e86d994d3d858ffe526f414d1389051e569ab428",
+  "consumer": "verification/Batch05Consumer.lean",
+  "source_version": "2504.15990v1",
+  "dimensions": {
+    "math": {
+      "target": "The squared-entry mean acquires twice the global phase; a phase correction followed by a sign convention is used to build an invariant representation. Unitary augmentation and the numerical encoding modify approximate synthesis performance in the tested neural search settings.",
+      "boundary": "§III.B, Definition III.2 and Figure 2. Scaling a matrix by any complex scalar multiplies its squared-entry mean by that scalar squared. The squared entry divided by the squared mean is invariant under a nonzero scalar. At a nonzero squared mean this verifies phase cancellation before root selection and sign correction. §III.C–D and §IV, training and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NeuralPhase25.squaredMean_smul": {
+              "coverage": "restricted",
+              "note": "Scaling a matrix by any complex scalar multiplies its squared-entry mean by that scalar squared."
+            },
+            "QatlibQuantumCircuits.NeuralPhase25.normalized_square": {
+              "coverage": "restricted",
+              "note": "The squared entry divided by the squared mean is invariant under a nonzero scalar. At a nonzero squared mean this verifies phase cancellation before root selection and sign correction."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The paper presents an architecture and finite synthesis experiments without an asymptotic synthesis bound.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The squared-entry mean acquires twice the global phase; a phase correction followed by a sign convention is used to build an invariant representation. Unitary augmentation and the numerical encoding modify approximate synthesis performance in the tested neural search settings.",
+      "boundary": "§III.B, Definition III.2 and Figure 2. Scaling a matrix by any complex scalar multiplies its squared-entry mean by that scalar squared. The squared entry divided by the squared mean is invariant under a nonzero scalar. At a nonzero squared mean this verifies phase cancellation before root selection and sign correction. §III.C–D and §IV, training and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NeuralPhase25.squaredMean_smul": {
+              "coverage": "restricted",
+              "note": "Scaling a matrix by any complex scalar multiplies its squared-entry mean by that scalar squared."
+            },
+            "QatlibQuantumCircuits.NeuralPhase25.normalized_square": {
+              "coverage": "restricted",
+              "note": "The squared entry divided by the squared mean is invariant under a nonzero scalar. At a nonzero squared mean this verifies phase cancellation before root selection and sign correction."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Unitary augmentation and the numerical encoding modify approximate synthesis performance in the tested neural search settings.",
+      "boundary": "§III.C–D and §IV, training and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

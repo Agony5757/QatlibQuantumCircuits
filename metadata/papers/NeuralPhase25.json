@@ -1,0 +1,109 @@
+{
+  "id": "NeuralPhase25",
+  "cite_key": "NeuralPhase25",
+  "title": "Making Neural Networks More Suitable for Approximate Clifford+T Circuit Synthesis",
+  "authors": [
+    "Mathias Weiden",
+    "Justin Kalloor",
+    "John Kubiatowicz",
+    "Costin Iancu"
+  ],
+  "year": "2025",
+  "arxiv_id": "2504.15990",
+  "summary": "Develops a neural architecture for approximate synthesis with global-phase handling and unitary data augmentation.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2504.15990v1",
+    "version": "v1",
+    "sha256": "10f7e57a6981de323805d868c3687569b08bfb6bd405cdf58669dcf9a8cede64"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III.B, Definition III.2 and Figure 2",
+      "statement": "The squared-entry mean acquires twice the global phase; a phase correction followed by a sign convention is used to build an invariant representation.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III.C–D and §IV, training and experiments",
+      "statement": "Unitary augmentation and the numerical encoding modify approximate synthesis performance in the tested neural search settings.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.NeuralPhase25.squaredMean_smul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Scaling a matrix by any complex scalar multiplies its squared-entry mean by that scalar squared."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.NeuralPhase25.normalized_square",
+      "claims": [
+        "c001"
+      ],
+      "note": "The squared entry divided by the squared mean is invariant under a nonzero scalar. At a nonzero squared mean this verifies phase cancellation before root selection and sign correction."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The squared-entry mean acquires twice the global phase; a phase correction followed by a sign convention is used to build an invariant representation. Unitary augmentation and the numerical encoding modify approximate synthesis performance in the tested neural search settings.",
+      "boundary": "§III.B, Definition III.2 and Figure 2. Scaling a matrix by any complex scalar multiplies its squared-entry mean by that scalar squared. The squared entry divided by the squared mean is invariant under a nonzero scalar. At a nonzero squared mean this verifies phase cancellation before root selection and sign correction. §III.C–D and §IV, training and experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NeuralPhase25.normalized_square",
+          "coverage": "restricted",
+          "note": "The squared entry divided by the squared mean is invariant under a nonzero scalar. At a nonzero squared mean this verifies phase cancellation before root selection and sign correction."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NeuralPhase25.squaredMean_smul",
+          "coverage": "restricted",
+          "note": "Scaling a matrix by any complex scalar multiplies its squared-entry mean by that scalar squared."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper presents an architecture and finite synthesis experiments without an asymptotic synthesis bound."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The squared-entry mean acquires twice the global phase; a phase correction followed by a sign convention is used to build an invariant representation. Unitary augmentation and the numerical encoding modify approximate synthesis performance in the tested neural search settings.",
+      "boundary": "§III.B, Definition III.2 and Figure 2. Scaling a matrix by any complex scalar multiplies its squared-entry mean by that scalar squared. The squared entry divided by the squared mean is invariant under a nonzero scalar. At a nonzero squared mean this verifies phase cancellation before root selection and sign correction. §III.C–D and §IV, training and experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NeuralPhase25.normalized_square",
+          "coverage": "restricted",
+          "note": "The squared entry divided by the squared mean is invariant under a nonzero scalar. At a nonzero squared mean this verifies phase cancellation before root selection and sign correction."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NeuralPhase25.squaredMean_smul",
+          "coverage": "restricted",
+          "note": "Scaling a matrix by any complex scalar multiplies its squared-entry mean by that scalar squared."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Unitary augmentation and the numerical encoding modify approximate synthesis performance in the tested neural search settings.",
+      "boundary": "§III.C–D and §IV, training and experiments. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e86d994d3d858ffe526f414d1389051e569ab428"
+  }
+}

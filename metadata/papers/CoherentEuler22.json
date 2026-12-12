@@ -1,0 +1,108 @@
+{
+  "id": "CoherentEuler22",
+  "cite_key": "CoherentEuler22",
+  "title": "Universality of universal single-qubit-gate decomposition with coherent errors",
+  "authors": [
+    "Ruixia Wang",
+    "Peng Zhao",
+    "Haifeng Yu"
+  ],
+  "year": "2022",
+  "arxiv_id": "2211.00365",
+  "summary": "Characterizes when coherent errors preserve single-qubit universality in a five-gate virtual-Z decomposition.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2211.00365v2",
+    "version": "v2",
+    "sha256": "62c53f0c99141aa2a4cbd0c187b36daf19cbf6c0a8290621327e7202fc0206fd"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (2) and universality Case 2",
+      "statement": "When faulty X pulses differ from ideal X only by end Z phases, the three programmed Z angles absorb those phases and recover the ideal word.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (3)–(11), universality Cases 1 and 3; fidelities section",
+      "statement": "Angle errors reduce the reachable parameter volume and the paper computes original, best and average fidelity under its error model.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CoherentEuler22.merge_phase_offsets",
+      "claims": [
+        "c001"
+      ],
+      "note": "Under the additive Z rotation law, both endpoint offsets of each of the two pulses merge into the three adjustable phases."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CoherentEuler22.correct_phase_offsets",
+      "claims": [
+        "c001"
+      ],
+      "note": "Subtracting the merged offsets from the programmed parameters gives every original five-factor word."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "When faulty X pulses differ from ideal X only by end Z phases, the three programmed Z angles absorb those phases and recover the ideal word. Angle errors reduce the reachable parameter volume and the paper computes original, best and average fidelity under its error model.",
+      "boundary": "Eq. (2) and universality Case 2. Under the additive Z rotation law, both endpoint offsets of each of the two pulses merge into the three adjustable phases. Subtracting the merged offsets from the programmed parameters gives every original five-factor word. Eqs. (3)–(11), universality Cases 1 and 3; fidelities section. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CoherentEuler22.correct_phase_offsets",
+          "coverage": "full",
+          "note": "Subtracting the merged offsets from the programmed parameters gives every original five-factor word."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CoherentEuler22.merge_phase_offsets",
+          "coverage": "full",
+          "note": "Under the additive Z rotation law, both endpoint offsets of each of the two pulses merge into the three adjustable phases."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The claims concern fixed five-slot single-qubit words and coherent-error-dependent coverage and fidelity."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "When faulty X pulses differ from ideal X only by end Z phases, the three programmed Z angles absorb those phases and recover the ideal word. Angle errors reduce the reachable parameter volume and the paper computes original, best and average fidelity under its error model.",
+      "boundary": "Eq. (2) and universality Case 2. Under the additive Z rotation law, both endpoint offsets of each of the two pulses merge into the three adjustable phases. Subtracting the merged offsets from the programmed parameters gives every original five-factor word. Eqs. (3)–(11), universality Cases 1 and 3; fidelities section. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CoherentEuler22.correct_phase_offsets",
+          "coverage": "full",
+          "note": "Subtracting the merged offsets from the programmed parameters gives every original five-factor word."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CoherentEuler22.merge_phase_offsets",
+          "coverage": "full",
+          "note": "Under the additive Z rotation law, both endpoint offsets of each of the two pulses merge into the three adjustable phases."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Angle errors reduce the reachable parameter volume and the paper computes original, best and average fidelity under its error model.",
+      "boundary": "Eqs. (3)–(11), universality Cases 1 and 3; fidelities section. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e86d994d3d858ffe526f414d1389051e569ab428"
+  }
+}

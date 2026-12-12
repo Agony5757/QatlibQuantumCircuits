@@ -1,0 +1,81 @@
+{
+  "paper_id": "CliffReflect13",
+  "source_sha256": "8bbbbd4eec6ca07f645814922075b2d9103f9d87f05bc6d3f00753228473e8d8",
+  "library_commit": "e86d994d3d858ffe526f414d1389051e569ab428",
+  "consumer": "verification/Batch05Consumer.lean",
+  "source_version": "1306.3200v1",
+  "dimensions": {
+    "math": {
+      "target": "The off-diagonal auxiliary-qubit dilation of a unitary is a self-adjoint involution used to obtain a reflection decomposition. The dilation decomposes into a family of orthogonal reflections, and each reflection is synthesized exactly or approximated under the stated arithmetic constraints.",
+      "boundary": "Lemma 1, first numbered display and the subsequent calculation. The two-by-two block matrix with the gate and adjoint in opposite off-diagonal blocks is self-adjoint for any complex matrix. When both adjoint products of the gate are identities, a multiplication of the two blocks proves that the dilation squares to identity. Lemma 1, spectral factorization; Lemmas 2–3 and Proposition 1. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CliffReflect13.dilation_adjoint": {
+              "coverage": "full",
+              "note": "The two-by-two block matrix with the gate and adjoint in opposite off-diagonal blocks is self-adjoint for any complex matrix."
+            },
+            "QatlibQuantumCircuits.CliffReflect13.dilation_sq": {
+              "coverage": "full",
+              "note": "When both adjoint products of the gate are identities, a multiplication of the two blocks proves that the dilation squares to identity."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The method gives finite ancillary-qubit guarantees and an error-dependent bound on Clifford+T circuit length.",
+      "boundary": "Theorems 1–2. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The off-diagonal auxiliary-qubit dilation of a unitary is a self-adjoint involution used to obtain a reflection decomposition. The dilation decomposes into a family of orthogonal reflections, and each reflection is synthesized exactly or approximated under the stated arithmetic constraints.",
+      "boundary": "Lemma 1, first numbered display and the subsequent calculation. The two-by-two block matrix with the gate and adjoint in opposite off-diagonal blocks is self-adjoint for any complex matrix. When both adjoint products of the gate are identities, a multiplication of the two blocks proves that the dilation squares to identity. Lemma 1, spectral factorization; Lemmas 2–3 and Proposition 1. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CliffReflect13.dilation_adjoint": {
+              "coverage": "full",
+              "note": "The two-by-two block matrix with the gate and adjoint in opposite off-diagonal blocks is self-adjoint for any complex matrix."
+            },
+            "QatlibQuantumCircuits.CliffReflect13.dilation_sq": {
+              "coverage": "full",
+              "note": "When both adjoint products of the gate are identities, a multiplication of the two blocks proves that the dilation squares to identity."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The method gives finite ancillary-qubit guarantees and an error-dependent bound on Clifford+T circuit length.",
+      "boundary": "Theorems 1–2. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "paper_id": "ControlledU03",
+  "source_sha256": "9f62f87e4366fccb73918ca244c55c14aec46f3864bdd3bbc35fdba9246ccca1",
+  "library_commit": "e86d994d3d858ffe526f414d1389051e569ab428",
+  "consumer": "verification/Batch05Consumer.lean",
+  "source_version": "quant-ph/0308167v1",
+  "dimensions": {
+    "math": {
+      "target": "Either chamber inequality for the SWAP vertex forces a number of controlled-U applications at least the ceiling of three pi divided by twice the interaction angle. The chamber characterization and constructions establish reachability and upper bounds with the allowed local gates.",
+      "boundary": "Theorems 1–2 and Figure 1, SWAP vertex. For a positive angle, either of the two stated inequalities at the SWAP coordinates gives the corresponding natural ceiling lower bound. The reachable-chamber inequalities themselves are the source of the hypothesis. The ceiling test is exactly equivalent to the real resource inequality for a positive interaction angle. Theorems 1 and 3; CNOT, DCNOT and SWAP examples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ControlledU03.swap_budget": {
+              "coverage": "restricted",
+              "note": "For a positive angle, either of the two stated inequalities at the SWAP coordinates gives the corresponding natural ceiling lower bound. The reachable-chamber inequalities themselves are the source of the hypothesis."
+            },
+            "QatlibQuantumCircuits.ControlledU03.threshold_iff": {
+              "coverage": "restricted",
+              "note": "The ceiling test is exactly equivalent to the real resource inequality for a positive interaction angle."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The paper gives an exact two-qubit application count at a chosen interaction angle and no separate asymptotic target.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Either chamber inequality for the SWAP vertex forces a number of controlled-U applications at least the ceiling of three pi divided by twice the interaction angle. The chamber characterization and constructions establish reachability and upper bounds with the allowed local gates.",
+      "boundary": "Theorems 1–2 and Figure 1, SWAP vertex. For a positive angle, either of the two stated inequalities at the SWAP coordinates gives the corresponding natural ceiling lower bound. The reachable-chamber inequalities themselves are the source of the hypothesis. The ceiling test is exactly equivalent to the real resource inequality for a positive interaction angle. Theorems 1 and 3; CNOT, DCNOT and SWAP examples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ControlledU03.swap_budget": {
+              "coverage": "restricted",
+              "note": "For a positive angle, either of the two stated inequalities at the SWAP coordinates gives the corresponding natural ceiling lower bound. The reachable-chamber inequalities themselves are the source of the hypothesis."
+            },
+            "QatlibQuantumCircuits.ControlledU03.threshold_iff": {
+              "coverage": "restricted",
+              "note": "The ceiling test is exactly equivalent to the real resource inequality for a positive interaction angle."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Either chamber inequality for the SWAP vertex forces a number of controlled-U applications at least the ceiling of three pi divided by twice the interaction angle. The chamber characterization and constructions establish reachability and upper bounds with the allowed local gates.",
+      "boundary": "Theorems 1–2 and Figure 1, SWAP vertex. For a positive angle, either of the two stated inequalities at the SWAP coordinates gives the corresponding natural ceiling lower bound. The reachable-chamber inequalities themselves are the source of the hypothesis. The ceiling test is exactly equivalent to the real resource inequality for a positive interaction angle. Theorems 1 and 3; CNOT, DCNOT and SWAP examples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ControlledU03.swap_budget": {
+              "coverage": "restricted",
+              "note": "For a positive angle, either of the two stated inequalities at the SWAP coordinates gives the corresponding natural ceiling lower bound. The reachable-chamber inequalities themselves are the source of the hypothesis."
+            },
+            "QatlibQuantumCircuits.ControlledU03.threshold_iff": {
+              "coverage": "restricted",
+              "note": "The ceiling test is exactly equivalent to the real resource inequality for a positive interaction angle."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

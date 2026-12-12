@@ -1,0 +1,118 @@
+{
+  "id": "AutoCorrect12",
+  "cite_key": "AutoCorrect12",
+  "title": "Automated Synthesis of Dynamically Corrected Quantum Gates",
+  "authors": [
+    "Kaveh Khodjasteh",
+    "Hendrik Bluhm",
+    "Lorenza Viola"
+  ],
+  "year": "2012",
+  "arxiv_id": "1205.0217",
+  "doi": "10.1103/physreva.86.042329",
+  "summary": "Synthesizes dynamically corrected gates in the presence of non-Markovian system–bath and control noise.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1205.0217v3",
+    "version": "v3",
+    "sha256": "fd3b85172ab575e1f05f404c08267140668df4cfc1048a4f0f71cb4deeb9f3dc"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eq. (4) and the subsequent bath quotient",
+      "statement": "Subtracting the normalized pure-bath part of the error action acts as a projection onto errors with vanishing reduced bath component.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III, existential and constructive schemes; §IV",
+      "statement": "Appropriately parameterized primitive controls and projection blocks realize first-order compensated target gates.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§II–IV, error-per-gate and numerical application",
+      "statement": "The first-order construction has a quadratic residual-error objective and is assessed with pulse-duration and fidelity measures.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.AutoCorrect12.reduced_residual",
+      "claims": [
+        "c001"
+      ],
+      "note": "For additive reduction and embedding with the normalized left-inverse law, the residual always has zero reduction."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.AutoCorrect12.removeBath_idempotent",
+      "claims": [
+        "c001"
+      ],
+      "note": "Once the pure-bath component is subtracted, another subtraction has no effect under the same normalization."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Subtracting the normalized pure-bath part of the error action acts as a projection onto errors with vanishing reduced bath component. Appropriately parameterized primitive controls and projection blocks realize first-order compensated target gates.",
+      "boundary": "§II, Eq. (4) and the subsequent bath quotient. For additive reduction and embedding with the normalized left-inverse law, the residual always has zero reduction. Once the pure-bath component is subtracted, another subtraction has no effect under the same normalization. §III, existential and constructive schemes; §IV. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AutoCorrect12.reduced_residual",
+          "coverage": "full",
+          "note": "For additive reduction and embedding with the normalized left-inverse law, the residual always has zero reduction."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AutoCorrect12.removeBath_idempotent",
+          "coverage": "full",
+          "note": "Once the pure-bath component is subtracted, another subtraction has no effect under the same normalization."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The first-order construction has a quadratic residual-error objective and is assessed with pulse-duration and fidelity measures.",
+      "boundary": "§§II–IV, error-per-gate and numerical application. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Subtracting the normalized pure-bath part of the error action acts as a projection onto errors with vanishing reduced bath component. Appropriately parameterized primitive controls and projection blocks realize first-order compensated target gates.",
+      "boundary": "§II, Eq. (4) and the subsequent bath quotient. For additive reduction and embedding with the normalized left-inverse law, the residual always has zero reduction. Once the pure-bath component is subtracted, another subtraction has no effect under the same normalization. §III, existential and constructive schemes; §IV. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AutoCorrect12.reduced_residual",
+          "coverage": "full",
+          "note": "For additive reduction and embedding with the normalized left-inverse law, the residual always has zero reduction."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AutoCorrect12.removeBath_idempotent",
+          "coverage": "full",
+          "note": "Once the pure-bath component is subtracted, another subtraction has no effect under the same normalization."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The first-order construction has a quadratic residual-error objective and is assessed with pulse-duration and fidelity measures.",
+      "boundary": "§§II–IV, error-per-gate and numerical application. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e86d994d3d858ffe526f414d1389051e569ab428"
+  }
+}

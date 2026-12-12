@@ -1,0 +1,98 @@
+{
+  "id": "SkImplement06",
+  "cite_key": "SkImplement06",
+  "title": "On an implementation of the Solovay-Kitaev algorithm",
+  "authors": [
+    "Attila B. Nagy"
+  ],
+  "year": "2006",
+  "arxiv_id": "quant-ph/0606077",
+  "summary": "Develops a preparatory covering and recursive procedure for implementing Solovay–Kitaev synthesis.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/0606077v1",
+    "version": "v1",
+    "sha256": "df2ea7f3b10a7c644101ba5a961e31626a483b41f134d60f56954c9c54e693a1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Lemma 2.4(1)",
+      "statement": "A product of two local nets approximates the original radius at the second tolerance when the first tolerance fits in the second radius.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§2, Lemmas 2.2 and 2.4(2); §§3–4",
+      "statement": "A chain of sparse nets and near-identity commutators implements recursive unitary approximation under the stated starting conditions.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§1 and 3–4, preparatory stage and resource discussion",
+      "statement": "The implementation bounds and compares the gate word length, runtime and memory in the precision and system dimension.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SkImplement06.telescope",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any group with a left-invariant metric, the two-factor witness is obtained by approximating the residual of the first approximation. The theorem includes the source's SU(d) operator metric as a case."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A product of two local nets approximates the original radius at the second tolerance when the first tolerance fits in the second radius. A chain of sparse nets and near-identity commutators implements recursive unitary approximation under the stated starting conditions.",
+      "boundary": "§2, Lemma 2.4(1). For any group with a left-invariant metric, the two-factor witness is obtained by approximating the residual of the first approximation. The theorem includes the source's SU(d) operator metric as a case. §2, Lemmas 2.2 and 2.4(2); §§3–4. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SkImplement06.telescope",
+          "coverage": "full",
+          "note": "For any group with a left-invariant metric, the two-factor witness is obtained by approximating the residual of the first approximation. The theorem includes the source's SU(d) operator metric as a case."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The implementation bounds and compares the gate word length, runtime and memory in the precision and system dimension.",
+      "boundary": "§§1 and 3–4, preparatory stage and resource discussion. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A product of two local nets approximates the original radius at the second tolerance when the first tolerance fits in the second radius. A chain of sparse nets and near-identity commutators implements recursive unitary approximation under the stated starting conditions.",
+      "boundary": "§2, Lemma 2.4(1). For any group with a left-invariant metric, the two-factor witness is obtained by approximating the residual of the first approximation. The theorem includes the source's SU(d) operator metric as a case. §2, Lemmas 2.2 and 2.4(2); §§3–4. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SkImplement06.telescope",
+          "coverage": "full",
+          "note": "For any group with a left-invariant metric, the two-factor witness is obtained by approximating the residual of the first approximation. The theorem includes the source's SU(d) operator metric as a case."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The implementation bounds and compares the gate word length, runtime and memory in the precision and system dimension.",
+      "boundary": "§§1 and 3–4, preparatory stage and resource discussion. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e86d994d3d858ffe526f414d1389051e569ab428"
+  }
+}

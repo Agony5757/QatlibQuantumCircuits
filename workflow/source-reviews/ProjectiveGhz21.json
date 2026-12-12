@@ -1,0 +1,69 @@
+{
+  "paper_id": "ProjectiveGhz21",
+  "source_sha256": "ab94b4cf75a6d84e6471f5b008314360f71219cbeb39f4777102fc82480d86cb",
+  "library_commit": "e86d994d3d858ffe526f414d1389051e569ab428",
+  "consumer": "verification/Batch05Consumer.lean",
+  "source_version": "2104.13297v1",
+  "dimensions": {
+    "math": {
+      "target": "A Hadamard on the seed and CNOTs onto initially zero targets give the two uniform computational-basis branches of the Bell and GHZ states.",
+      "boundary": "§3, Figure 4 and the associated circuit. The fixed-control CNOT word sets every clean target to the seed basis label for any number of targets. The resulting basis branches are the all-zero and all-one target strings. The two branch amplitudes and the reinforcement-learning procedure are separate obligations.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ProjectiveGhz21.fanout_clean": {
+              "coverage": "restricted",
+              "note": "The fixed-control CNOT word sets every clean target to the seed basis label for any number of targets."
+            },
+            "QatlibQuantumCircuits.ProjectiveGhz21.ghz_branches": {
+              "coverage": "restricted",
+              "note": "The resulting basis branches are the all-zero and all-one target strings. The two branch amplitudes and the reinforcement-learning procedure are separate obligations."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The reported learning and hardware behavior is based on finite experiments, with no asymptotic complexity result for the learner.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "A Hadamard on the seed and CNOTs onto initially zero targets give the two uniform computational-basis branches of the Bell and GHZ states. The agent produces preparation circuits and compares success, episodes and noise behavior in the specified simulations.",
+      "boundary": "§3, Figure 4 and the associated circuit. The fixed-control CNOT word sets every clean target to the seed basis label for any number of targets. The resulting basis branches are the all-zero and all-one target strings. The two branch amplitudes and the reinforcement-learning procedure are separate obligations. §§3–4, projective simulation and Tables 1–2. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ProjectiveGhz21.fanout_clean": {
+              "coverage": "restricted",
+              "note": "The fixed-control CNOT word sets every clean target to the seed basis label for any number of targets."
+            },
+            "QatlibQuantumCircuits.ProjectiveGhz21.ghz_branches": {
+              "coverage": "restricted",
+              "note": "The resulting basis branches are the all-zero and all-one target strings. The two branch amplitudes and the reinforcement-learning procedure are separate obligations."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The agent produces preparation circuits and compares success, episodes and noise behavior in the specified simulations.",
+      "boundary": "§§3–4, projective simulation and Tables 1–2. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

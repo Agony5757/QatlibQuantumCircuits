@@ -1,0 +1,124 @@
+{
+  "id": "GeneticMut25",
+  "cite_key": "GeneticMut25",
+  "title": "Evaluating Mutation Techniques in Genetic Algorithm-Based Quantum Circuit Synthesis",
+  "authors": [
+    "Michael Kölle",
+    "Tom Bintener",
+    "Maximilian Zorn",
+    "Gerhard Stenzel",
+    "Leo Sünkel",
+    "Thomas Gabor",
+    "Claudia Linnhoff-Popien"
+  ],
+  "year": "2025",
+  "arxiv_id": "2504.06413",
+  "summary": "Studies add, delete, change and swap mutations for genetic quantum circuit synthesis.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2504.06413v1",
+    "version": "v1",
+    "sha256": "d3e8ee39ee01c44f859bfb53bb95a7e65e178a2a93bf71e514bcba478f55a02e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.7, Figures 4–7; §3.9",
+      "statement": "Local gate edits change the serial word size by exact amounts, and some local reordering can preserve the circuit product.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§4–5, evaluation metrics, ablation and benchmark",
+      "statement": "Mutation combinations are compared in the stated simulator and optimization settings for depth, length, fidelity and T-count.",
+      "aspects": [
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.GeneticMut25.edit_lengths",
+      "claims": [
+        "c001"
+      ],
+      "note": "The gate-count effect of a single replacement, insertion, and deletion is proved for a finite serial circuit word."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.GeneticMut25.swap_commuting",
+      "claims": [
+        "c001"
+      ],
+      "note": "Swapping two adjacent gates leaves the word product unchanged if their semantic actions commute. This applies to that special case of the source's swap operator."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Local gate edits change the serial word size by exact amounts, and some local reordering can preserve the circuit product.",
+      "boundary": "§3.7, Figures 4–7; §3.9. The gate-count effect of a single replacement, insertion, and deletion is proved for a finite serial circuit word. Swapping two adjacent gates leaves the word product unchanged if their semantic actions commute. This applies to that special case of the source's swap operator.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GeneticMut25.edit_lengths",
+          "coverage": "restricted",
+          "note": "The gate-count effect of a single replacement, insertion, and deletion is proved for a finite serial circuit word."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GeneticMut25.swap_commuting",
+          "coverage": "restricted",
+          "note": "Swapping two adjacent gates leaves the word product unchanged if their semantic actions commute. This applies to that special case of the source's swap operator."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The mutation comparison is empirical over fixed datasets and evaluation budgets."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Local gate edits change the serial word size by exact amounts, and some local reordering can preserve the circuit product. Mutation combinations are compared in the stated simulator and optimization settings for depth, length, fidelity and T-count.",
+      "boundary": "§3.7, Figures 4–7; §3.9. The gate-count effect of a single replacement, insertion, and deletion is proved for a finite serial circuit word. Swapping two adjacent gates leaves the word product unchanged if their semantic actions commute. This applies to that special case of the source's swap operator. §§4–5, evaluation metrics, ablation and benchmark. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GeneticMut25.edit_lengths",
+          "coverage": "restricted",
+          "note": "The gate-count effect of a single replacement, insertion, and deletion is proved for a finite serial circuit word."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GeneticMut25.swap_commuting",
+          "coverage": "restricted",
+          "note": "Swapping two adjacent gates leaves the word product unchanged if their semantic actions commute. This applies to that special case of the source's swap operator."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Local gate edits change the serial word size by exact amounts, and some local reordering can preserve the circuit product. Mutation combinations are compared in the stated simulator and optimization settings for depth, length, fidelity and T-count.",
+      "boundary": "§3.7, Figures 4–7; §3.9. The gate-count effect of a single replacement, insertion, and deletion is proved for a finite serial circuit word. Swapping two adjacent gates leaves the word product unchanged if their semantic actions commute. This applies to that special case of the source's swap operator. §§4–5, evaluation metrics, ablation and benchmark. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GeneticMut25.edit_lengths",
+          "coverage": "restricted",
+          "note": "The gate-count effect of a single replacement, insertion, and deletion is proved for a finite serial circuit word."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GeneticMut25.swap_commuting",
+          "coverage": "restricted",
+          "note": "Swapping two adjacent gates leaves the word product unchanged if their semantic actions commute. This applies to that special case of the source's swap operator."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e86d994d3d858ffe526f414d1389051e569ab428"
+  }
+}
