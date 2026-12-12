@@ -1,0 +1,94 @@
+{
+  "id": "DynamicEquiv21",
+  "cite_key": "DynamicEquiv21",
+  "title": "Equivalence Checking of Dynamic Quantum Circuits",
+  "authors": [
+    "Xin Hong",
+    "Yuan Feng",
+    "Sanjiang Li",
+    "Mingsheng Ying"
+  ],
+  "year": "2021",
+  "arxiv_id": "2106.01658",
+  "summary": "Defines functionality and equivalence for dynamic quantum circuits and checks them using tensor networks.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2106.01658v1",
+    "version": "v1",
+    "sha256": "18f4c572884b32d345e6cef3e6a562feb1aaff9a093b1020be98c30ca4325c6f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definition 2, item 3, operator ensemble for sequential circuits",
+      "statement": "The operators of the sequential ensemble are all ordered products of one operator from each component.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Equivalence and tensor checking in §§III–IV",
+      "statement": "The source handles classical control, subsystem interfaces, equivalence checking and computational performance.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DynamicEquiv21.ensembleMap_comp",
+      "claims": [
+        "c001"
+      ],
+      "note": "A finite sum of conjugations for the sequential pair of maps equals the ensemble map indexed by those ordered products, allowing compatible rectangular matrices."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The operators of the sequential ensemble are all ordered products of one operator from each component. The source handles classical control, subsystem interfaces, equivalence checking and computational performance.",
+      "boundary": "Definition 2, item 3, operator ensemble for sequential circuits. A finite sum of conjugations for the sequential pair of maps equals the ensemble map indexed by those ordered products, allowing compatible rectangular matrices. Equivalence and tensor checking in §§III–IV. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DynamicEquiv21.ensembleMap_comp",
+          "coverage": "full",
+          "note": "A finite sum of conjugations for the sequential pair of maps equals the ensemble map indexed by those ordered products, allowing compatible rectangular matrices."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source handles classical control, subsystem interfaces, equivalence checking and computational performance.",
+      "boundary": "Equivalence and tensor checking in §§III–IV. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The operators of the sequential ensemble are all ordered products of one operator from each component. The source handles classical control, subsystem interfaces, equivalence checking and computational performance.",
+      "boundary": "Definition 2, item 3, operator ensemble for sequential circuits. A finite sum of conjugations for the sequential pair of maps equals the ensemble map indexed by those ordered products, allowing compatible rectangular matrices. Equivalence and tensor checking in §§III–IV. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DynamicEquiv21.ensembleMap_comp",
+          "coverage": "full",
+          "note": "A finite sum of conjugations for the sequential pair of maps equals the ensemble map indexed by those ordered products, allowing compatible rectangular matrices."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source handles classical control, subsystem interfaces, equivalence checking and computational performance.",
+      "boundary": "Equivalence and tensor checking in §§III–IV. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fe493e338739baebf494dfc50b14049c4f6d7ec2"
+  }
+}

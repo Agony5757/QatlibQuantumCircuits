@@ -1,0 +1,111 @@
+{
+  "id": "ParityPhase20",
+  "cite_key": "ParityPhase20",
+  "title": "Techniques to Reduce $π/4$-Parity-Phase Circuits, Motivated by the ZX Calculus",
+  "authors": [
+    "Niel de Beaudrap",
+    "Xiaoning Bian",
+    "Quanlong Wang"
+  ],
+  "year": "2020",
+  "arxiv_id": "1911.09039",
+  "doi": "10.4204/eptcs.318.9",
+  "summary": "Simplifies CNOT and parity-phase circuits using identities motivated by ZX.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1911.09039v2",
+    "version": "v2",
+    "sha256": "cfe62e43a4e93a8ca88650455acdcaee1320fe621e4326543329a09781fadf42"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Eq. (4b), CNOT conjugation of parity support",
+      "statement": "Conjugating by CNOT transports the parity support of a parity-phase operation.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–5, parity-phase identities and optimization",
+      "statement": "The source gives identities for optimization and investigates T-count reductions and computational methods.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ParityPhase20.cnot_pullback_parity",
+      "claims": [
+        "c001"
+      ],
+      "note": "The parity on any computational label after a CNOT is the original label parity with the transposed CNOT support."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ParityPhase20.cnot_pullback_phase",
+      "claims": [
+        "c001"
+      ],
+      "note": "The support relation transports any coefficient determined by a binary parity. Full circuit simplification remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Conjugating by CNOT transports the parity support of a parity-phase operation. The source gives identities for optimization and investigates T-count reductions and computational methods.",
+      "boundary": "§2, Eq. (4b), CNOT conjugation of parity support. The parity on any computational label after a CNOT is the original label parity with the transposed CNOT support. The support relation transports any coefficient determined by a binary parity. Full circuit simplification remains open. §§3–5, parity-phase identities and optimization. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParityPhase20.cnot_pullback_parity",
+          "coverage": "restricted",
+          "note": "The parity on any computational label after a CNOT is the original label parity with the transposed CNOT support."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParityPhase20.cnot_pullback_phase",
+          "coverage": "restricted",
+          "note": "The support relation transports any coefficient determined by a binary parity. Full circuit simplification remains open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source gives identities for optimization and investigates T-count reductions and computational methods.",
+      "boundary": "§§3–5, parity-phase identities and optimization. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Conjugating by CNOT transports the parity support of a parity-phase operation. The source gives identities for optimization and investigates T-count reductions and computational methods.",
+      "boundary": "§2, Eq. (4b), CNOT conjugation of parity support. The parity on any computational label after a CNOT is the original label parity with the transposed CNOT support. The support relation transports any coefficient determined by a binary parity. Full circuit simplification remains open. §§3–5, parity-phase identities and optimization. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParityPhase20.cnot_pullback_parity",
+          "coverage": "restricted",
+          "note": "The parity on any computational label after a CNOT is the original label parity with the transposed CNOT support."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParityPhase20.cnot_pullback_phase",
+          "coverage": "restricted",
+          "note": "The support relation transports any coefficient determined by a binary parity. Full circuit simplification remains open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source gives identities for optimization and investigates T-count reductions and computational methods.",
+      "boundary": "§§3–5, parity-phase identities and optimization. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fe493e338739baebf494dfc50b14049c4f6d7ec2"
+  }
+}

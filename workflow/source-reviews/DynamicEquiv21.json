@@ -1,0 +1,73 @@
+{
+  "paper_id": "DynamicEquiv21",
+  "source_sha256": "18f4c572884b32d345e6cef3e6a562feb1aaff9a093b1020be98c30ca4325c6f",
+  "library_commit": "fe493e338739baebf494dfc50b14049c4f6d7ec2",
+  "consumer": "verification/Batch20Consumer.lean",
+  "source_version": "2106.01658v1",
+  "dimensions": {
+    "math": {
+      "target": "The operators of the sequential ensemble are all ordered products of one operator from each component. The source handles classical control, subsystem interfaces, equivalence checking and computational performance.",
+      "boundary": "Definition 2, item 3, operator ensemble for sequential circuits. A finite sum of conjugations for the sequential pair of maps equals the ensemble map indexed by those ordered products, allowing compatible rectangular matrices. Equivalence and tensor checking in §§III–IV. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DynamicEquiv21.ensembleMap_comp": {
+              "coverage": "full",
+              "note": "A finite sum of conjugations for the sequential pair of maps equals the ensemble map indexed by those ordered products, allowing compatible rectangular matrices."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source handles classical control, subsystem interfaces, equivalence checking and computational performance.",
+      "boundary": "Equivalence and tensor checking in §§III–IV. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The operators of the sequential ensemble are all ordered products of one operator from each component. The source handles classical control, subsystem interfaces, equivalence checking and computational performance.",
+      "boundary": "Definition 2, item 3, operator ensemble for sequential circuits. A finite sum of conjugations for the sequential pair of maps equals the ensemble map indexed by those ordered products, allowing compatible rectangular matrices. Equivalence and tensor checking in §§III–IV. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DynamicEquiv21.ensembleMap_comp": {
+              "coverage": "full",
+              "note": "A finite sum of conjugations for the sequential pair of maps equals the ensemble map indexed by those ordered products, allowing compatible rectangular matrices."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source handles classical control, subsystem interfaces, equivalence checking and computational performance.",
+      "boundary": "Equivalence and tensor checking in §§III–IV. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "paper_id": "HeisenbergZx23",
+  "source_sha256": "c965b9b4288c167129599a98f44b3cf32340ed52f580d92b14558ea5704330c2",
+  "library_commit": "fe493e338739baebf494dfc50b14049c4f6d7ec2",
+  "consumer": "verification/Batch20Consumer.lean",
+  "source_version": "2301.05717v1",
+  "dimensions": {
+    "math": {
+      "target": "A weakly terminating confluent rewrite system admits a unique terminal descendant. The paper proves the relevant rewrite conditions and efficient terminal reduction for its concrete class of Heisenberg stabilizer diagrams.",
+      "boundary": "Definitions 6, 8 and 9, weak termination and confluence. Any two terminal descendants of one term are equal by joining their reduction paths. The weak termination witness and confluence give existence and uniqueness for each initial term. Definition 7 and the Heisenberg stabilizer reduction system. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.HeisenbergZx23.terminal_descendants_eq": {
+              "coverage": "full",
+              "note": "Any two terminal descendants of one term are equal by joining their reduction paths."
+            },
+            "QatlibQuantumCircuits.HeisenbergZx23.existsUnique_terminal_descendant": {
+              "coverage": "full",
+              "note": "The weak termination witness and confluence give existence and uniqueness for each initial term."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper proves the relevant rewrite conditions and efficient terminal reduction for its concrete class of Heisenberg stabilizer diagrams.",
+      "boundary": "Definition 7 and the Heisenberg stabilizer reduction system. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A weakly terminating confluent rewrite system admits a unique terminal descendant. The paper proves the relevant rewrite conditions and efficient terminal reduction for its concrete class of Heisenberg stabilizer diagrams.",
+      "boundary": "Definitions 6, 8 and 9, weak termination and confluence. Any two terminal descendants of one term are equal by joining their reduction paths. The weak termination witness and confluence give existence and uniqueness for each initial term. Definition 7 and the Heisenberg stabilizer reduction system. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.HeisenbergZx23.terminal_descendants_eq": {
+              "coverage": "full",
+              "note": "Any two terminal descendants of one term are equal by joining their reduction paths."
+            },
+            "QatlibQuantumCircuits.HeisenbergZx23.existsUnique_terminal_descendant": {
+              "coverage": "full",
+              "note": "The weak termination witness and confluence give existence and uniqueness for each initial term."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The stated efficiency target counts rewrite steps, without a separate circuit gate or experimental resource target.",
+      "claims": {}
+    }
+  }
+}

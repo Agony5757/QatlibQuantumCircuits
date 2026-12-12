@@ -1246,6 +1246,22 @@
     "statement": "theorem branch_factorization : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (U V : Matrix I I ℂ),\n  U * U.conjTranspose = 1 → U * (U.conjTranspose * V) = V",
     "statement_sha256": "0fb570ad2d207d4d8e24af3997959bc8e3f85cd960bebf1ffc910fd9fa7a8327"
   },
+  "QatlibQuantumCircuits.DynamicEquiv21.ensembleMap_comp": {
+    "file": "QatlibQuantumCircuits/Papers/DynamicEquiv21/EnsembleComposition.lean",
+    "module": "QatlibQuantumCircuits.Papers.DynamicEquiv21.EnsembleComposition",
+    "note": "Sequencing two ensemble maps uses the products of all pairs of operators.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DynamicEquiv21"
+      }
+    ],
+    "statement": "theorem ensembleMap_comp : ∀ {I : Type u_1} {J : Type u_2} {X : Type u_3} {Y : Type u_4} {Z : Type u_5} [inst : Fintype I] [inst_1 : Fintype J]\n  [inst_2 : Fintype X] [inst_3 : Fintype Y] [inst_4 : Fintype Z] (A : I → Matrix Y X ℂ) (B : J → Matrix Z Y ℂ)\n  (ρ : Matrix X X ℂ),\n  QatlibQuantumCircuits.DynamicEquiv21.ensembleMap B (QatlibQuantumCircuits.DynamicEquiv21.ensembleMap A ρ) =\n    QatlibQuantumCircuits.DynamicEquiv21.ensembleMap (fun ji => B ji.1 * A ji.2) ρ",
+    "statement_sha256": "9391ac4e11e72de39f1ae1efd618af365171526cbae77d36c97af23afe2d0b46"
+  },
   "QatlibQuantumCircuits.EigenLogic17.basis_projector": {
     "file": "QatlibQuantumCircuits/Papers/EigenLogic17/SpectralInterpolation.lean",
     "module": "QatlibQuantumCircuits.Papers.EigenLogic17.SpectralInterpolation",
@@ -1597,6 +1613,38 @@
     ],
     "statement": "theorem parity_step : ∀ (occupation : ℕ → ZMod 2) (index : ℕ),\n  QatlibQuantumCircuits.FermionZx25.prefixParity occupation (index + 1) =\n    QatlibQuantumCircuits.FermionZx25.prefixParity occupation index + occupation index",
     "statement_sha256": "61ca0f0c10baba2623fdc43714dc113099a82040766ed7df4f02659c3849273e"
+  },
+  "QatlibQuantumCircuits.FewBasis17.norm_uniform_path_average_le": {
+    "file": "QatlibQuantumCircuits/Papers/FewBasis17/FinitePathAmplitude.lean",
+    "module": "QatlibQuantumCircuits.Papers.FewBasis17.FinitePathAmplitude",
+    "note": "An average of bounded complex path contributions preserves their uniform norm bound.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FewBasis17"
+      }
+    ],
+    "statement": "theorem norm_uniform_path_average_le : ∀ {P : Type u_1} [inst : Fintype P] [Nonempty P] {B : ℝ} (path : P → ℂ),\n  (∀ (j : P), ‖path j‖ ≤ B) → ‖(∑ j, path j) / ↑(Fintype.card P)‖ ≤ B",
+    "statement_sha256": "7e0b495b3faa68b20a8e590dfc97ceb79f41f6ad6f654398399342b77fe0298c"
+  },
+  "QatlibQuantumCircuits.FewBasis17.permuted_path_expansion": {
+    "file": "QatlibQuantumCircuits/Papers/FewBasis17/FinitePathAmplitude.lean",
+    "module": "QatlibQuantumCircuits.Papers.FewBasis17.FinitePathAmplitude",
+    "note": "Summing over intermediate labels after a classical permutation gives the composed entry.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FewBasis17"
+      }
+    ],
+    "statement": "theorem permuted_path_expansion : ∀ {X : Type u_1} {P : Type u_2} {Y : Type u_3} [inst : Fintype P] (first : Matrix P X ℂ) (second : Matrix Y P ℂ)\n  (perm : Equiv.Perm P) (x : X) (y : Y), (second.submatrix id ⇑perm * first) y x = ∑ j, second y (perm j) * first j x",
+    "statement_sha256": "5abc276e463e5a80f833e95f5901f8119f8dd2c2a858b16dc6b01595d278fcde"
   },
   "QatlibQuantumCircuits.FewerT25.nonlinear_monomial_count": {
     "file": "QatlibQuantumCircuits/Papers/FewerT25/MonomialCount.lean",
@@ -2029,6 +2077,38 @@
     ],
     "statement": "theorem rank_certificate : ∀ (rank charge : ℕ → ℕ) (steps : ℕ),\n  (∀ i < steps, rank i = charge i + rank (i + 1)) → ∑ i ∈ Finset.range steps, charge i + rank steps = rank 0",
     "statement_sha256": "36b902630834e7e4e2c387accd4cc0a3e7949aee1a5d89b325b8069c24d8f4aa"
+  },
+  "QatlibQuantumCircuits.HeisenbergZx23.existsUnique_terminal_descendant": {
+    "file": "QatlibQuantumCircuits/Papers/HeisenbergZx23/TerminalRewrite.lean",
+    "module": "QatlibQuantumCircuits.Papers.HeisenbergZx23.TerminalRewrite",
+    "note": "When all terms admit a terminal descendant, confluence identifies a unique one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HeisenbergZx23"
+      }
+    ],
+    "statement": "theorem existsUnique_terminal_descendant : ∀ {Term : Type u_1} {step : Term → Term → Prop},\n  (∀ (a : Term), ∃ b, Relation.ReflTransGen step a b ∧ QatlibQuantumCircuits.HeisenbergZx23.Terminal step b) →\n    (∀ (a b c : Term),\n        Relation.ReflTransGen step a b →\n          Relation.ReflTransGen step a c → Relation.Join (Relation.ReflTransGen step) b c) →\n      ∀ (a : Term), ∃! b, Relation.ReflTransGen step a b ∧ QatlibQuantumCircuits.HeisenbergZx23.Terminal step b",
+    "statement_sha256": "9139c8c04174663602e91640349843ac810f4e08a2996840be144ff6e9378c4a"
+  },
+  "QatlibQuantumCircuits.HeisenbergZx23.terminal_descendants_eq": {
+    "file": "QatlibQuantumCircuits/Papers/HeisenbergZx23/TerminalRewrite.lean",
+    "module": "QatlibQuantumCircuits.Papers.HeisenbergZx23.TerminalRewrite",
+    "note": "Terminal forms reachable from a common term coincide under confluence.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HeisenbergZx23"
+      }
+    ],
+    "statement": "theorem terminal_descendants_eq : ∀ {Term : Type u_1} {step : Term → Term → Prop},\n  (∀ (a b c : Term),\n      Relation.ReflTransGen step a b →\n        Relation.ReflTransGen step a c → Relation.Join (Relation.ReflTransGen step) b c) →\n    ∀ {a b c : Term},\n      Relation.ReflTransGen step a b →\n        Relation.ReflTransGen step a c →\n          QatlibQuantumCircuits.HeisenbergZx23.Terminal step b →\n            QatlibQuantumCircuits.HeisenbergZx23.Terminal step c → b = c",
+    "statement_sha256": "64a32633d756b4afc03ebe823a506142b8da607c83148cbbd97eef2fa3158589"
   },
   "QatlibQuantumCircuits.HoloZx26.compress_stabilizer": {
     "file": "QatlibQuantumCircuits/Papers/HoloZx26/OperatorPushing.lean",
@@ -2958,6 +3038,38 @@
     "statement": "theorem split_claw : ∀ {G : Type u_1} [inst : Group G] (word : List G) (split : ℕ),\n  QatlibQuantumCircuits.ParallelSynth16.run (List.take split word) =\n    (QatlibQuantumCircuits.ParallelSynth16.run (List.drop split word))⁻¹ *\n      QatlibQuantumCircuits.ParallelSynth16.run word",
     "statement_sha256": "0778f749ccd0e58130d61528d1592d746b93d9704f4b11673244f29bb914bf7f"
   },
+  "QatlibQuantumCircuits.ParamEquiv24.reduce_sine_product": {
+    "file": "QatlibQuantumCircuits/Papers/ParamEquiv24/TrigReduction.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParamEquiv24.TrigReduction",
+    "note": "Multiplying expressions linear in sine reduces to another sine-linear expression with\ncoefficients formed using cosine.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParamEquiv24"
+      }
+    ],
+    "statement": "theorem reduce_sine_product : ∀ (θ a b c d : ℝ),\n  (a + b * Real.sin θ) * (c + d * Real.sin θ) = a * c + b * d * (1 - Real.cos θ ^ 2) + (a * d + b * c) * Real.sin θ",
+    "statement_sha256": "1db319c1111c5e5e5a6f2e6869d5b80139a3d805d02698fca42b826500fdedfe"
+  },
+  "QatlibQuantumCircuits.ParamEquiv24.reflection_determines_coefficients": {
+    "file": "QatlibQuantumCircuits/Papers/ParamEquiv24/TrigReduction.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParamEquiv24.TrigReduction",
+    "note": "Values at opposite angles determine the evaluated sine-linear coefficients if sine is\nnonzero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParamEquiv24"
+      }
+    ],
+    "statement": "theorem reflection_determines_coefficients : ∀ {θ a b c d : ℝ},\n  Real.sin θ ≠ 0 →\n    a + b * Real.sin θ = c + d * Real.sin θ → a + b * Real.sin (-θ) = c + d * Real.sin (-θ) → a = c ∧ b = d",
+    "statement_sha256": "a24a6a36880b0bc22ed50456c105187ff2e975cbf3546e560ded3185704dcafb"
+  },
   "QatlibQuantumCircuits.ParityComplex17.parity_dyadic": {
     "file": "QatlibQuantumCircuits/Papers/ParityComplex17/DyadicCoefficients.lean",
     "module": "QatlibQuantumCircuits.Papers.ParityComplex17.DyadicCoefficients",
@@ -3005,6 +3117,38 @@
     ],
     "statement": "theorem weight_delta : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {J : Type u_2} (weight : (J → ZMod 2) → ℤ)\n  (A : Matrix V J (ZMod 2)) (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  ∑ i, weight ((g.parity * A) i) = ∑ i, weight (A i) + (weight (A g.target + A g.control) - weight (A g.target))",
     "statement_sha256": "fab65d9db310274c73b8ac61114267d12e0e02315b20291a87fc2563b9fa3eff"
+  },
+  "QatlibQuantumCircuits.ParityPhase20.cnot_pullback_parity": {
+    "file": "QatlibQuantumCircuits/Papers/ParityPhase20/PullbackSupport.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParityPhase20.PullbackSupport",
+    "note": "Pulling a parity back through a CNOT multiplies its support mask by the transposed parity\nmatrix. The CNOT is involutive, so the same substitution applies to conjugation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParityPhase20"
+      }
+    ],
+    "statement": "theorem cnot_pullback_parity : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gate : QatlibQuantumCircuits.BinaryCircuit.Cnot V)\n  (mask x : V → ZMod 2), gate.parity.transpose.mulVec mask ⬝ᵥ x = mask ⬝ᵥ gate.parity.mulVec x",
+    "statement_sha256": "2d66af8a52bb0ccb8ace70b7aa9eab1941dee7301f7f9792a41ea4a51cd1223d"
+  },
+  "QatlibQuantumCircuits.ParityPhase20.cnot_pullback_phase": {
+    "file": "QatlibQuantumCircuits/Papers/ParityPhase20/PullbackSupport.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParityPhase20.PullbackSupport",
+    "note": "The same pullback law holds for any coefficient chosen as a function of the parity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParityPhase20"
+      }
+    ],
+    "statement": "theorem cnot_pullback_phase : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {R : Type u_2}\n  (gate : QatlibQuantumCircuits.BinaryCircuit.Cnot V) (phase : ZMod 2 → R) (mask x : V → ZMod 2),\n  phase (mask ⬝ᵥ gate.parity.mulVec x) = phase (gate.parity.transpose.mulVec mask ⬝ᵥ x)",
+    "statement_sha256": "d6e623f8b82bb6c8e3336d44759937184acf0c7a85ee65fc8e90b2cdb2917c6a"
   },
   "QatlibQuantumCircuits.PartialEquiv22.equal_grams_equal_probability": {
     "file": "QatlibQuantumCircuits/Papers/PartialEquiv22/PartialGram.lean",
@@ -3069,6 +3213,86 @@
     ],
     "statement": "theorem oracle_clean : ∀ {R : Type u_1} [inst : Ring R] [inst_1 : LE R] [inst_2 : DecidableLE R] (i : Fin 4 → R) (w : Fin 6 → R)\n  (threshold : R) (phase : ZMod 2),\n  QatlibQuantumCircuits.Perceptron22.thresholdOracle i w threshold (0, phase) =\n    (0, phase + if threshold ≤ QatlibQuantumCircuits.Perceptron22.output i w then 1 else 0)",
     "statement_sha256": "d52b80411506389d415e6e07fe1cbf5304f5d53005f54b6b8273e8576fa7d1b0"
+  },
+  "QatlibQuantumCircuits.PivotReal14.pivot_first_endpoint": {
+    "file": "QatlibQuantumCircuits/Papers/PivotReal14/PivotNeighborhood.lean",
+    "module": "QatlibQuantumCircuits.Papers.PivotReal14.PivotNeighborhood",
+    "note": "After pivoting an edge, the first endpoint is adjacent to each original neighbor of the\nsecond endpoint outside that edge, and only to those vertices.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PivotReal14"
+      }
+    ],
+    "statement": "theorem pivot_first_endpoint : ∀ {V : Type u_1} (graph : SimpleGraph V) {u v w : V},\n  graph.Adj u v → w ≠ u → ((QatlibQuantumCircuits.GraphZx20.pivot graph u v).Adj u w ↔ w = v ∨ graph.Adj v w)",
+    "statement_sha256": "f831a84592ec4fe15e416d5973315a4ad43ca770af7cca9ae2cc6e819d6e49fe"
+  },
+  "QatlibQuantumCircuits.PivotReal14.pivot_second_endpoint": {
+    "file": "QatlibQuantumCircuits/Papers/PivotReal14/PivotNeighborhood.lean",
+    "module": "QatlibQuantumCircuits.Papers.PivotReal14.PivotNeighborhood",
+    "note": "The second endpoint inherits the first endpoint's adjacencies away from the pivot edge.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PivotReal14"
+      }
+    ],
+    "statement": "theorem pivot_second_endpoint : ∀ {V : Type u_1} (graph : SimpleGraph V) {u v w : V},\n  graph.Adj u v → w ≠ v → ((QatlibQuantumCircuits.GraphZx20.pivot graph u v).Adj v w ↔ w = u ∨ graph.Adj u w)",
+    "statement_sha256": "59a06bd82a3aa11c21bac614092a8c9a3fc0a9ce01838323d61b0b9151d9b595"
+  },
+  "QatlibQuantumCircuits.PlateauZx22.negative_phase_integral": {
+    "file": "QatlibQuantumCircuits/Papers/PlateauZx22/PhaseMoments.lean",
+    "module": "QatlibQuantumCircuits.Papers.PlateauZx22.PhaseMoments",
+    "note": "The negative first Fourier mode vanishes over the same interval.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PlateauZx22"
+      }
+    ],
+    "statement": "theorem negative_phase_integral : ∫ (angle : ℝ) in -Real.pi..Real.pi, Complex.exp (-(↑angle * Complex.I)) = 0",
+    "statement_sha256": "17d15bb69fe196623c88eeb3668c8f77d1aef35e75b5fe673273ccd5b37d4cd5"
+  },
+  "QatlibQuantumCircuits.PlateauZx22.phase_average": {
+    "file": "QatlibQuantumCircuits/Papers/PlateauZx22/PhaseMoments.lean",
+    "module": "QatlibQuantumCircuits.Papers.PlateauZx22.PhaseMoments",
+    "note": "Uniform integration of the paired coefficients removes each off-diagonal entry and\nretains each diagonal entry after division by the interval length.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PlateauZx22"
+      }
+    ],
+    "statement": "theorem phase_average : ∀ (row col : Bool),\n  (∫ (angle : ℝ) in -Real.pi..Real.pi, QatlibQuantumCircuits.PlateauZx22.phaseCoefficient row col angle) /\n      ↑(2 * Real.pi) =\n    if row = col then 1 else 0",
+    "statement_sha256": "0af77292889edd79713007216f5b46809b58a98ec62d9040e5ef27e8247a222b"
+  },
+  "QatlibQuantumCircuits.PlateauZx22.positive_phase_integral": {
+    "file": "QatlibQuantumCircuits/Papers/PlateauZx22/PhaseMoments.lean",
+    "module": "QatlibQuantumCircuits.Papers.PlateauZx22.PhaseMoments",
+    "note": "The positive first Fourier mode vanishes over the full symmetric phase interval.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PlateauZx22"
+      }
+    ],
+    "statement": "theorem positive_phase_integral : ∫ (angle : ℝ) in -Real.pi..Real.pi, Complex.exp (↑angle * Complex.I) = 0",
+    "statement_sha256": "d74b212a42c18c73663fb6c792cbab47a31d778c3987fe768c9160519d197060"
   },
   "QatlibQuantumCircuits.PracticalRL24.bounded_reduction": {
     "file": "QatlibQuantumCircuits/Papers/PracticalRL24/CurriculumWitness.lean",
@@ -3421,6 +3645,22 @@
     ],
     "statement": "theorem clock_shift : ∀ {R : Type u_1} [inst : CommSemiring R] (ω : R),\n  ω ^ 3 = 1 →\n    QatlibQuantumCircuits.QutritNormal18.clock ω * QatlibQuantumCircuits.QutritNormal18.shift =\n      ω • (QatlibQuantumCircuits.QutritNormal18.shift * QatlibQuantumCircuits.QutritNormal18.clock ω)",
     "statement_sha256": "f1c34a2cde3289126966cd74488b333a3955c0d67f00190a2ff1b943029f9428"
+  },
+  "QatlibQuantumCircuits.QutritStab18.hadamard_gram": {
+    "file": "QatlibQuantumCircuits/Papers/QutritStab18/FourierColumns.lean",
+    "module": "QatlibQuantumCircuits.Papers.QutritStab18.FourierColumns",
+    "note": "Its columns are orthogonal with squared norm three.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QutritStab18"
+      }
+    ],
+    "statement": "theorem hadamard_gram : QatlibQuantumCircuits.QutritStab18.hadamard.conjTranspose * QatlibQuantumCircuits.QutritStab18.hadamard = 3 • 1",
+    "statement_sha256": "6419da2d0c3a7dd3196611981633a0d4359566ae008fcc4e460abdd9a2c642fe"
   },
   "QatlibQuantumCircuits.RandomSk25.convex_average_error": {
     "file": "QatlibQuantumCircuits/Papers/RandomSk25/EnsembleDistance.lean",

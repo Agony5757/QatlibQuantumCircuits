@@ -1,0 +1,125 @@
+{
+  "id": "PlateauZx22",
+  "cite_key": "PlateauZx22",
+  "title": "Analyzing the barren plateau phenomenon in training quantum neural networks with the ZX-calculus",
+  "authors": [
+    "Chen Zhao",
+    "Xiao-Shan Gao"
+  ],
+  "year": "2021",
+  "arxiv_id": "2102.01828",
+  "doi": "10.22331/q-2021-06-04-466",
+  "summary": "Uses ZX integration to analyze gradient variance in parametrized quantum neural networks.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2102.01828v2",
+    "version": "v2",
+    "sha256": "ca568b14218ebbe9afefb34e09aaccb042bd9a830b267ee9ef4278a1c5feef57"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Lemma 1 and Appendix C, normalized paired phase",
+      "statement": "Averaging the paired phase terms over the full interval cancels the two first Fourier modes and retains the matching-phase branches.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Gradient variance and barren plateau theorems in §§3–4",
+      "statement": "The source derives diagrammatic gradient variance expressions and establishes bounds for selected circuit architectures.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.PlateauZx22.positive_phase_integral",
+      "claims": [
+        "c001"
+      ],
+      "note": "The positive first Fourier mode integrates to zero over the full symmetric interval."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.PlateauZx22.negative_phase_integral",
+      "claims": [
+        "c001"
+      ],
+      "note": "The negative first Fourier mode vanishes by reflection of the same interval."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.PlateauZx22.phase_average",
+      "claims": [
+        "c001"
+      ],
+      "note": "The four paired-phase branch coefficients average to the Boolean diagonal. The graphical lift and network estimates remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Averaging the paired phase terms over the full interval cancels the two first Fourier modes and retains the matching-phase branches. The source derives diagrammatic gradient variance expressions and establishes bounds for selected circuit architectures.",
+      "boundary": "Lemma 1 and Appendix C, normalized paired phase. The positive first Fourier mode integrates to zero over the full symmetric interval. The negative first Fourier mode vanishes by reflection of the same interval. The four paired-phase branch coefficients average to the Boolean diagonal. The graphical lift and network estimates remain open. Gradient variance and barren plateau theorems in §§3–4. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PlateauZx22.negative_phase_integral",
+          "coverage": "restricted",
+          "note": "The negative first Fourier mode vanishes by reflection of the same interval."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PlateauZx22.phase_average",
+          "coverage": "restricted",
+          "note": "The four paired-phase branch coefficients average to the Boolean diagonal. The graphical lift and network estimates remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PlateauZx22.positive_phase_integral",
+          "coverage": "restricted",
+          "note": "The positive first Fourier mode integrates to zero over the full symmetric interval."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source derives diagrammatic gradient variance expressions and establishes bounds for selected circuit architectures.",
+      "boundary": "Gradient variance and barren plateau theorems in §§3–4. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Averaging the paired phase terms over the full interval cancels the two first Fourier modes and retains the matching-phase branches. The source derives diagrammatic gradient variance expressions and establishes bounds for selected circuit architectures.",
+      "boundary": "Lemma 1 and Appendix C, normalized paired phase. The positive first Fourier mode integrates to zero over the full symmetric interval. The negative first Fourier mode vanishes by reflection of the same interval. The four paired-phase branch coefficients average to the Boolean diagonal. The graphical lift and network estimates remain open. Gradient variance and barren plateau theorems in §§3–4. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PlateauZx22.negative_phase_integral",
+          "coverage": "restricted",
+          "note": "The negative first Fourier mode vanishes by reflection of the same interval."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PlateauZx22.phase_average",
+          "coverage": "restricted",
+          "note": "The four paired-phase branch coefficients average to the Boolean diagonal. The graphical lift and network estimates remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PlateauZx22.positive_phase_integral",
+          "coverage": "restricted",
+          "note": "The positive first Fourier mode integrates to zero over the full symmetric interval."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The stated circuit objectives concern gradient statistics and their scaling, without a circuit resource bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fe493e338739baebf494dfc50b14049c4f6d7ec2"
+  }
+}

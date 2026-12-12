@@ -1,0 +1,114 @@
+{
+  "id": "ParamEquiv24",
+  "cite_key": "ParamEquiv24",
+  "title": "Equivalence Checking of Parameterised Quantum Circuits",
+  "authors": [
+    "Xin Hong",
+    "Wei-Jia Huang",
+    "Wei-Chen Chien",
+    "Yuan Feng",
+    "Min-Hsiu Hsieh",
+    "Sanjiang Li",
+    "Mingsheng Ying"
+  ],
+  "year": "2024",
+  "arxiv_id": "2404.18456",
+  "summary": "Develops trigonometric decision diagrams for checking equivalence of parameterized quantum circuits.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2404.18456v1",
+    "version": "v1",
+    "sha256": "fdce9dbd0fc59d841e9e2dcface0cfde72a6bc6461697f42c5978349f941bdd2"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III and Theorem 2, sine exponent reduction",
+      "statement": "The matrix-entry representation reduces each sine exponent to at most one by replacing squared sine with one minus squared cosine.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 2 and equivalence checking and evaluation",
+      "statement": "The source develops multivariate normalization and checks circuit matrix equality with canonical decision diagrams and performance measurements.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ParamEquiv24.reduce_sine_product",
+      "claims": [
+        "c001"
+      ],
+      "note": "The product of two real sine-linear terms has the claimed reduced real coefficients for every angle."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ParamEquiv24.reflection_determines_coefficients",
+      "claims": [
+        "c001"
+      ],
+      "note": "The opposite-angle pair recovers the two evaluated real coefficients when sine is nonzero. Multivariate complex normalization and decision diagram canonicity remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The matrix-entry representation reduces each sine exponent to at most one by replacing squared sine with one minus squared cosine. The source develops multivariate normalization and checks circuit matrix equality with canonical decision diagrams and performance measurements.",
+      "boundary": "§III and Theorem 2, sine exponent reduction. The product of two real sine-linear terms has the claimed reduced real coefficients for every angle. The opposite-angle pair recovers the two evaluated real coefficients when sine is nonzero. Multivariate complex normalization and decision diagram canonicity remain open. Theorem 2 and equivalence checking and evaluation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParamEquiv24.reduce_sine_product",
+          "coverage": "restricted",
+          "note": "The product of two real sine-linear terms has the claimed reduced real coefficients for every angle."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParamEquiv24.reflection_determines_coefficients",
+          "coverage": "restricted",
+          "note": "The opposite-angle pair recovers the two evaluated real coefficients when sine is nonzero. Multivariate complex normalization and decision diagram canonicity remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source develops multivariate normalization and checks circuit matrix equality with canonical decision diagrams and performance measurements.",
+      "boundary": "Theorem 2 and equivalence checking and evaluation. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The matrix-entry representation reduces each sine exponent to at most one by replacing squared sine with one minus squared cosine. The source develops multivariate normalization and checks circuit matrix equality with canonical decision diagrams and performance measurements.",
+      "boundary": "§III and Theorem 2, sine exponent reduction. The product of two real sine-linear terms has the claimed reduced real coefficients for every angle. The opposite-angle pair recovers the two evaluated real coefficients when sine is nonzero. Multivariate complex normalization and decision diagram canonicity remain open. Theorem 2 and equivalence checking and evaluation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParamEquiv24.reduce_sine_product",
+          "coverage": "restricted",
+          "note": "The product of two real sine-linear terms has the claimed reduced real coefficients for every angle."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParamEquiv24.reflection_determines_coefficients",
+          "coverage": "restricted",
+          "note": "The opposite-angle pair recovers the two evaluated real coefficients when sine is nonzero. Multivariate complex normalization and decision diagram canonicity remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source develops multivariate normalization and checks circuit matrix equality with canonical decision diagrams and performance measurements.",
+      "boundary": "Theorem 2 and equivalence checking and evaluation. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fe493e338739baebf494dfc50b14049c4f6d7ec2"
+  }
+}

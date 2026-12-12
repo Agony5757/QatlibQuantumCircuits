@@ -1,0 +1,59 @@
+{
+  "paper_id": "QutritStab18",
+  "source_sha256": "471bf37955e97e327df23eeab6b067c0aa9f6d316b7820a9653123df5703170f",
+  "library_commit": "fe493e338739baebf494dfc50b14049c4f6d7ec2",
+  "consumer": "verification/Batch20Consumer.lean",
+  "source_version": "1803.00696v1",
+  "dimensions": {
+    "math": {
+      "target": "The qutrit Hadamard has columns formed from the three cube-root phases and serves as a basis change up to nonzero scalar. The paper proves normal forms and completeness of the qutrit stabilizer diagram language.",
+      "boundary": "§3.1, Eq. (4), qutrit Fourier columns. The exact unnormalized matrix of Eq. (4) has Gram matrix three times the identity. Its nonzero scale is explicit. §§3.2–3.3, diagram rules and completeness. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.QutritStab18.hadamard_gram": {
+              "coverage": "full",
+              "note": "The exact unnormalized matrix of Eq. (4) has Gram matrix three times the identity. Its nonzero scale is explicit."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source proves expressiveness and completeness without bounding algorithmic growth.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The qutrit Hadamard has columns formed from the three cube-root phases and serves as a basis change up to nonzero scalar. The paper proves normal forms and completeness of the qutrit stabilizer diagram language.",
+      "boundary": "§3.1, Eq. (4), qutrit Fourier columns. The exact unnormalized matrix of Eq. (4) has Gram matrix three times the identity. Its nonzero scale is explicit. §§3.2–3.3, diagram rules and completeness. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.QutritStab18.hadamard_gram": {
+              "coverage": "full",
+              "note": "The exact unnormalized matrix of Eq. (4) has Gram matrix three times the identity. Its nonzero scale is explicit."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The qutrit diagram completeness results specify no gate-cost or hardware bound.",
+      "claims": {}
+    }
+  }
+}
