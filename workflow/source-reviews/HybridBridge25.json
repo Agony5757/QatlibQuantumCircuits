@@ -1,0 +1,73 @@
+{
+  "paper_id": "HybridBridge25",
+  "source_sha256": "c59353fcef36f2f301239c33795108d7fd79c56fc78315956d88c22a6066f304",
+  "library_commit": "d381dbd8eb0a966d12089fd0f839f5367cf49d75",
+  "consumer": "verification/Batch25Consumer.lean",
+  "source_version": "2511.22523v1",
+  "dimensions": {
+    "math": {
+      "target": "The measurement can be moved after conditional evolution by using the control coherently. The source develops the full hybrid language and analyzes simplification rules and scalable equivalence checking.",
+      "boundary": "Definition 2 and Theorem 1, operation conditioned on a measured control. A block-diagonal controlled map commutes exactly with dephasing the control, retaining all outcome labels. The circuit transformation across other instructions and path-sum algorithm remain open. Hybrid transformation, symbolic equivalence and tractability. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HybridBridge25.controlled_dephase": {
+              "coverage": "restricted",
+              "note": "A block-diagonal controlled map commutes exactly with dephasing the control, retaining all outcome labels. The circuit transformation across other instructions and path-sum algorithm remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source develops the full hybrid language and analyzes simplification rules and scalable equivalence checking.",
+      "boundary": "Hybrid transformation, symbolic equivalence and tractability. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The measurement can be moved after conditional evolution by using the control coherently. The source develops the full hybrid language and analyzes simplification rules and scalable equivalence checking.",
+      "boundary": "Definition 2 and Theorem 1, operation conditioned on a measured control. A block-diagonal controlled map commutes exactly with dephasing the control, retaining all outcome labels. The circuit transformation across other instructions and path-sum algorithm remain open. Hybrid transformation, symbolic equivalence and tractability. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HybridBridge25.controlled_dephase": {
+              "coverage": "restricted",
+              "note": "A block-diagonal controlled map commutes exactly with dephasing the control, retaining all outcome labels. The circuit transformation across other instructions and path-sum algorithm remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source develops the full hybrid language and analyzes simplification rules and scalable equivalence checking.",
+      "boundary": "Hybrid transformation, symbolic equivalence and tractability. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

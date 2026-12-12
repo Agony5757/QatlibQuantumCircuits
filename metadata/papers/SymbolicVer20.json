@@ -1,0 +1,109 @@
+{
+  "id": "SymbolicVer20",
+  "cite_key": "SymbolicVer20",
+  "title": "Symbolic Verification of Quantum Circuits",
+  "authors": [
+    "Mingsheng Ying",
+    "Zhengfeng Ji"
+  ],
+  "year": "2020",
+  "arxiv_id": "2010.03032",
+  "summary": "Represents circuit semantics with matrix-valued Boolean expressions for symbolic verification.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2010.03032v1",
+    "version": "v1",
+    "sha256": "046b565bfa9104fea1b19669148058a5ff1c2e5090abe2fe99e549e9ebaa3f54"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 3.1 and Definition 4.2, guarded matrix expressions",
+      "statement": "Boole-Shannon reconstruction applies to matrix values, and multiplying two expressions multiplies their coefficient matrices and conjoins their guards.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "The symbolic verification method and equivalence reduction",
+      "statement": "The source reduces circuit equivalence to checking Boolean expressions and describes applications and verification costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SymbolicVer20.shannon_matrix",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two matrix cofactors reconstruct the original function at each value of the selected Boolean input."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SymbolicVer20.multiply_expressions",
+      "claims": [
+        "c001"
+      ],
+      "note": "Finite matrix expression products distribute over all coefficient pairs with the indicated conjunction."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Boole-Shannon reconstruction applies to matrix values, and multiplying two expressions multiplies their coefficient matrices and conjoins their guards. The source reduces circuit equivalence to checking Boolean expressions and describes applications and verification costs.",
+      "boundary": "Theorem 3.1 and Definition 4.2, guarded matrix expressions. The two matrix cofactors reconstruct the original function at each value of the selected Boolean input. Finite matrix expression products distribute over all coefficient pairs with the indicated conjunction. The symbolic verification method and equivalence reduction. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SymbolicVer20.multiply_expressions",
+          "coverage": "full",
+          "note": "Finite matrix expression products distribute over all coefficient pairs with the indicated conjunction."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SymbolicVer20.shannon_matrix",
+          "coverage": "full",
+          "note": "The two matrix cofactors reconstruct the original function at each value of the selected Boolean input."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source reduces circuit equivalence to checking Boolean expressions and describes applications and verification costs.",
+      "boundary": "The symbolic verification method and equivalence reduction. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Boole-Shannon reconstruction applies to matrix values, and multiplying two expressions multiplies their coefficient matrices and conjoins their guards. The source reduces circuit equivalence to checking Boolean expressions and describes applications and verification costs.",
+      "boundary": "Theorem 3.1 and Definition 4.2, guarded matrix expressions. The two matrix cofactors reconstruct the original function at each value of the selected Boolean input. Finite matrix expression products distribute over all coefficient pairs with the indicated conjunction. The symbolic verification method and equivalence reduction. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SymbolicVer20.multiply_expressions",
+          "coverage": "full",
+          "note": "Finite matrix expression products distribute over all coefficient pairs with the indicated conjunction."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SymbolicVer20.shannon_matrix",
+          "coverage": "full",
+          "note": "The two matrix cofactors reconstruct the original function at each value of the selected Boolean input."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source reduces circuit equivalence to checking Boolean expressions and describes applications and verification costs.",
+      "boundary": "The symbolic verification method and equivalence reduction. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d381dbd8eb0a966d12089fd0f839f5367cf49d75"
+  }
+}

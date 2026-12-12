@@ -1,0 +1,81 @@
+{
+  "paper_id": "TriangleSpeed23",
+  "source_sha256": "d16ab1fc876f27c15c0fe452936dd0a4577ccec3637399f82190e321fe96c074",
+  "library_commit": "d381dbd8eb0a966d12089fd0f839f5367cf49d75",
+  "consumer": "verification/Batch25Consumer.lean",
+  "source_version": "2307.01803v1",
+  "dimensions": {
+    "math": {
+      "target": "The star edge is a symmetric matrix obtained from the triangle and admits a sum of two simpler matrix contributions. The source develops multi-term stabilizer expansions and compares the cost of different simulations.",
+      "boundary": "§3.1, rule (S), and §3.2, single star edge. The standard triangle matrix composed with a bit flip realizes the star literally. Its matrix is the unnormalized Hadamard plus the one-label projector. The graphical decomposition proof and stabilizer classification remain open. Larger star-edge decompositions and simulating circuits. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TriangleSpeed23.star_from_triangle": {
+              "coverage": "restricted",
+              "note": "The standard triangle matrix composed with a bit flip realizes the star literally."
+            },
+            "QatlibQuantumCircuits.TriangleSpeed23.star_two_terms": {
+              "coverage": "restricted",
+              "note": "Its matrix is the unnormalized Hadamard plus the one-label projector. The graphical decomposition proof and stabilizer classification remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source develops multi-term stabilizer expansions and compares the cost of different simulations.",
+      "boundary": "Larger star-edge decompositions and simulating circuits. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The star edge is a symmetric matrix obtained from the triangle and admits a sum of two simpler matrix contributions. The source develops multi-term stabilizer expansions and compares the cost of different simulations.",
+      "boundary": "§3.1, rule (S), and §3.2, single star edge. The standard triangle matrix composed with a bit flip realizes the star literally. Its matrix is the unnormalized Hadamard plus the one-label projector. The graphical decomposition proof and stabilizer classification remain open. Larger star-edge decompositions and simulating circuits. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TriangleSpeed23.star_from_triangle": {
+              "coverage": "restricted",
+              "note": "The standard triangle matrix composed with a bit flip realizes the star literally."
+            },
+            "QatlibQuantumCircuits.TriangleSpeed23.star_two_terms": {
+              "coverage": "restricted",
+              "note": "Its matrix is the unnormalized Hadamard plus the one-label projector. The graphical decomposition proof and stabilizer classification remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source develops multi-term stabilizer expansions and compares the cost of different simulations.",
+      "boundary": "Larger star-edge decompositions and simulating circuits. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

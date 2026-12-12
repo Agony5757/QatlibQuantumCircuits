@@ -1,0 +1,94 @@
+{
+  "id": "HybridBridge25",
+  "cite_key": "HybridBridge25",
+  "title": "Quantum Circuit Equivalence Checking: A Tractable Bridge From Unitary to Hybrid Circuits",
+  "authors": [
+    "Jérome Ricciardi",
+    "Sébastien Bardin",
+    "Christophe Chareton",
+    "Benoît Valiron"
+  ],
+  "year": "2025",
+  "arxiv_id": "2511.22523",
+  "summary": "Connects unitary and hybrid circuit equivalence via symbolic path-sums and deferred measurement.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2511.22523v1",
+    "version": "v1",
+    "sha256": "c59353fcef36f2f301239c33795108d7fd79c56fc78315956d88c22a6066f304"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definition 2 and Theorem 1, operation conditioned on a measured control",
+      "statement": "The measurement can be moved after conditional evolution by using the control coherently.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Hybrid transformation, symbolic equivalence and tractability",
+      "statement": "The source develops the full hybrid language and analyzes simplification rules and scalable equivalence checking.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.HybridBridge25.controlled_dephase",
+      "claims": [
+        "c001"
+      ],
+      "note": "A block-diagonal controlled map commutes exactly with dephasing the control, retaining all outcome labels. The circuit transformation across other instructions and path-sum algorithm remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The measurement can be moved after conditional evolution by using the control coherently. The source develops the full hybrid language and analyzes simplification rules and scalable equivalence checking.",
+      "boundary": "Definition 2 and Theorem 1, operation conditioned on a measured control. A block-diagonal controlled map commutes exactly with dephasing the control, retaining all outcome labels. The circuit transformation across other instructions and path-sum algorithm remain open. Hybrid transformation, symbolic equivalence and tractability. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.HybridBridge25.controlled_dephase",
+          "coverage": "restricted",
+          "note": "A block-diagonal controlled map commutes exactly with dephasing the control, retaining all outcome labels. The circuit transformation across other instructions and path-sum algorithm remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source develops the full hybrid language and analyzes simplification rules and scalable equivalence checking.",
+      "boundary": "Hybrid transformation, symbolic equivalence and tractability. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The measurement can be moved after conditional evolution by using the control coherently. The source develops the full hybrid language and analyzes simplification rules and scalable equivalence checking.",
+      "boundary": "Definition 2 and Theorem 1, operation conditioned on a measured control. A block-diagonal controlled map commutes exactly with dephasing the control, retaining all outcome labels. The circuit transformation across other instructions and path-sum algorithm remain open. Hybrid transformation, symbolic equivalence and tractability. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.HybridBridge25.controlled_dephase",
+          "coverage": "restricted",
+          "note": "A block-diagonal controlled map commutes exactly with dephasing the control, retaining all outcome labels. The circuit transformation across other instructions and path-sum algorithm remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source develops the full hybrid language and analyzes simplification rules and scalable equivalence checking.",
+      "boundary": "Hybrid transformation, symbolic equivalence and tractability. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d381dbd8eb0a966d12089fd0f839f5367cf49d75"
+  }
+}

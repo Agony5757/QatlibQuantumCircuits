@@ -79,6 +79,38 @@
     "statement": "theorem algebraic_fusion : ∀ {R : Type u_1} [inst : CommSemiring R] (n m : ℕ) (a b : R),\n  QatlibQuantumCircuits.Zx.fromWire m b * QatlibQuantumCircuits.Zx.toWire n a =\n    QatlibQuantumCircuits.Zx.green n m (a * b)",
     "statement_sha256": "a887aeaa1700ca4f96c84f07e3d8f6bf8737d4ffaf329cd3aff057782dcdbe74"
   },
+  "QatlibQuantumCircuits.AlgebraicZx23.switch_rows_mul": {
+    "file": "QatlibQuantumCircuits/Papers/AlgebraicZx23/RowSwitch.lean",
+    "module": "QatlibQuantumCircuits.Papers.AlgebraicZx23.RowSwitch",
+    "note": "Switching output rows commutes with right multiplication.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AlgebraicZx23"
+      }
+    ],
+    "statement": "theorem switch_rows_mul : ∀ {R : Type u_1} {X : Type u_2} {Y : Type u_3} {Z : Type u_4} [inst : Semiring R] [inst_1 : DecidableEq X]\n  [inst_2 : Fintype Y] (a b : X) (A : Matrix X Y R) (B : Matrix Y Z R),\n  QatlibQuantumCircuits.AlgebraicZx23.switchRows a b (A * B) = QatlibQuantumCircuits.AlgebraicZx23.switchRows a b A * B",
+    "statement_sha256": "91371e1b6e75b63a7a8578086094ce1d752c74a8f4e21f299c3f814b1deb1ef2"
+  },
+  "QatlibQuantumCircuits.AlgebraicZx23.switch_rows_twice": {
+    "file": "QatlibQuantumCircuits/Papers/AlgebraicZx23/RowSwitch.lean",
+    "module": "QatlibQuantumCircuits.Papers.AlgebraicZx23.RowSwitch",
+    "note": "Repeating the same row switch restores any rectangular matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AlgebraicZx23"
+      }
+    ],
+    "statement": "theorem switch_rows_twice : ∀ {R : Type u_1} {X : Type u_2} {Y : Type u_3} [inst : DecidableEq X] (a b : X) (A : Matrix X Y R),\n  QatlibQuantumCircuits.AlgebraicZx23.switchRows a b (QatlibQuantumCircuits.AlgebraicZx23.switchRows a b A) = A",
+    "statement_sha256": "d0431bd511ab42e9ff5545f106078abd42f6556a68ddb38123444d5bf8fd9554"
+  },
   "QatlibQuantumCircuits.AnalyticZx24.green_spider_entry_hasDerivAt": {
     "file": "QatlibQuantumCircuits/Papers/AnalyticZx24/SpiderDerivative.lean",
     "module": "QatlibQuantumCircuits.Papers.AnalyticZx24.SpiderDerivative",
@@ -484,6 +516,38 @@
     ],
     "statement": "theorem cartan_square : ∀ {G : Type u_1} [inst : Group G] (theta : G ≃* G) (left middle right : G),\n  theta left = left →\n    theta middle = middle⁻¹ →\n      theta right = right → left * middle * right * theta (left * middle * right)⁻¹ = left * middle ^ 2 * left⁻¹",
     "statement_sha256": "71f6d1f9cb3cb76e524f6d73cf148e9ef6555554febeb76a09ccafcab6420428"
+  },
+  "QatlibQuantumCircuits.CausalOpt24.induced_causal_conditions": {
+    "file": "QatlibQuantumCircuits/Papers/CausalOpt24/InducedCausalFlow.lean",
+    "module": "QatlibQuantumCircuits.Papers.CausalOpt24.InducedCausalFlow",
+    "note": "The original order and successor continue to satisfy the causal conditions on\nvertices whose successors stay inside the induced subgraph.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CausalOpt24"
+      }
+    ],
+    "statement": "theorem induced_causal_conditions : ∀ {V : Type u_1} [inst : PartialOrder V] {G : SimpleGraph V} {active : Set V} {successor : V → V},\n  QatlibQuantumCircuits.CausalOpt24.CausalConditions G active successor →\n    ∀ (subset : Set V),\n      QatlibQuantumCircuits.CausalOpt24.CausalConditions (SimpleGraph.induce subset G)\n        {u | ↑u ∈ active ∧ successor ↑u ∈ subset} (QatlibQuantumCircuits.CausalOpt24.restrictSuccessor subset successor)",
+    "statement_sha256": "92f19c548c7be6b7049791fe4286b202d84d9cc62610c2c30ae37838e35bb4a5"
+  },
+  "QatlibQuantumCircuits.CausalOpt24.successor_injective": {
+    "file": "QatlibQuantumCircuits/Papers/CausalOpt24/InducedCausalFlow.lean",
+    "module": "QatlibQuantumCircuits.Papers.CausalOpt24.InducedCausalFlow",
+    "note": "A successor satisfying the causal conditions is injective on the active vertices.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CausalOpt24"
+      }
+    ],
+    "statement": "theorem successor_injective : ∀ {V : Type u_1} [inst : PartialOrder V] {G : SimpleGraph V} {active : Set V} {successor : V → V},\n  QatlibQuantumCircuits.CausalOpt24.CausalConditions G active successor → Set.InjOn successor active",
+    "statement_sha256": "b7bfa7cc7b49dc80d9312f2eb60eed5d972fc1b442d57ba264fd7f0069822151"
   },
   "QatlibQuantumCircuits.ChannelSk13.conjugation_error_le": {
     "file": "QatlibQuantumCircuits/Papers/ChannelSk13/DilationError.lean",
@@ -1181,6 +1245,38 @@
     ],
     "statement": "theorem split_iff : ∀ {G : Type u_1} [inst : Group G] (layers : Set G) (d e : ℕ) (U : G),\n  U ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers (d + e) ↔\n    ∃ V ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers d,\n      ∃ W ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers e, V⁻¹ * U = W",
     "statement_sha256": "87b668aff35edec97e3fd03d3619621654136e4ef11acd404efa4dc4d78b21c8"
+  },
+  "QatlibQuantumCircuits.DesignTools23.bell_path_values": {
+    "file": "QatlibQuantumCircuits/Papers/DesignTools23/WeightedPaths.lean",
+    "module": "QatlibQuantumCircuits.Papers.DesignTools23.WeightedPaths",
+    "note": "The Bell diagram in Figure 1 yields exactly the two nonzero array entries.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DesignTools23"
+      }
+    ],
+    "statement": "theorem bell_path_values : ∀ (root : ℂ) (a b : Bool),\n  QatlibQuantumCircuits.DesignTools23.pathValue root (fun x => 1) (fun x y => if x = y then 1 else 0) a b =\n    if a = b then root else 0",
+    "statement_sha256": "95708649022eec379ff11163d1fab067ff1cfb11496829e794a4a92d30157f63"
+  },
+  "QatlibQuantumCircuits.DesignTools23.root_weight_scales": {
+    "file": "QatlibQuantumCircuits/Papers/DesignTools23/WeightedPaths.lean",
+    "module": "QatlibQuantumCircuits.Papers.DesignTools23.WeightedPaths",
+    "note": "A common scalar can be kept on the root edge without changing the componentwise\namplitude formula.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DesignTools23"
+      }
+    ],
+    "statement": "theorem root_weight_scales : ∀ (root common : ℂ) (first : Bool → ℂ) (second : Bool → Bool → ℂ) (a b : Bool),\n  QatlibQuantumCircuits.DesignTools23.pathValue (common * root) first second a b =\n    common * QatlibQuantumCircuits.DesignTools23.pathValue root first second a b",
+    "statement_sha256": "005082a54bdf348835dd4e4800511f5b8eae796588dc5b54f4f66698733c986e"
   },
   "QatlibQuantumCircuits.DiagDepth22.cnot_stages": {
     "file": "QatlibQuantumCircuits/Papers/DiagDepth22/StageCounts.lean",
@@ -2445,6 +2541,22 @@
     ],
     "statement": "theorem extract_correct : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.Hopps25.Gate V))\n  (A : Matrix V V (ZMod 2)) (x : V → ZMod 2) (a : ℝ),\n  QatlibQuantumCircuits.Hopps25.run gs (A.mulVec x, a) =\n    ((QatlibQuantumCircuits.Hopps25.extract gs A).1.mulVec x,\n      a + QatlibQuantumCircuits.Hopps25.evalTerms (QatlibQuantumCircuits.Hopps25.extract gs A).2 x)",
     "statement_sha256": "ef86ea295d7adbb70af2fa72f78c93604181196ef0827eacf17a2f39aa759d5a"
+  },
+  "QatlibQuantumCircuits.HybridBridge25.controlled_dephase": {
+    "file": "QatlibQuantumCircuits/Papers/HybridBridge25/CoherentBranchRetention.lean",
+    "module": "QatlibQuantumCircuits.Papers.HybridBridge25.CoherentBranchRetention",
+    "note": "Coherent controlled evolution can precede dephasing of the measured control without\nchanging the joint outcome-labelled blocks.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HybridBridge25"
+      }
+    ],
+    "statement": "theorem controlled_dephase : ∀ {C : Type u_1} {X : Type u_2} [inst : Fintype C] [inst_1 : DecidableEq C] [inst_2 : Fintype X] (U : C → Matrix X X ℂ)\n  (ρ : Matrix (C × X) (C × X) ℂ),\n  QatlibQuantumCircuits.HybridBridge25.dephase\n      (QatlibQuantumCircuits.NonUnitary21.controlled U * ρ *\n        (QatlibQuantumCircuits.NonUnitary21.controlled U).conjTranspose) =\n    QatlibQuantumCircuits.NonUnitary21.controlled U * QatlibQuantumCircuits.HybridBridge25.dephase ρ *\n      (QatlibQuantumCircuits.NonUnitary21.controlled U).conjTranspose",
+    "statement_sha256": "bbe424f7f5ffa3ee30d564fac311d848bb97f7c29836eb27cf369e1cad121da2"
   },
   "QatlibQuantumCircuits.HybridReward25.futureReward_lt_one_iff": {
     "file": "QatlibQuantumCircuits/Papers/HybridReward25/RewardDecay.lean",
@@ -3774,6 +3886,54 @@
     "statement": "theorem shift_fixes_state_iff : ∀ {V : Type u_1} (S : Submodule (ZMod 2) (V → ZMod 2)) (a : V → ZMod 2),\n  QatlibQuantumCircuits.GraphicalCss23.xAction a (QatlibQuantumCircuits.PhaseFreeCss22.subspaceState S) =\n      QatlibQuantumCircuits.PhaseFreeCss22.subspaceState S ↔\n    a ∈ S",
     "statement_sha256": "f38b2717fc2b9338f242a8b227eb942958322717e8cd4fac84fe012b6c283784"
   },
+  "QatlibQuantumCircuits.PhaseGrid26.fuse_exact_turns": {
+    "file": "QatlibQuantumCircuits/Papers/PhaseGrid26/ExactGridFusion.lean",
+    "module": "QatlibQuantumCircuits.Papers.PhaseGrid26.ExactGridFusion",
+    "note": "A finite collection of phases can be fused by adding lifted indices in any common\ngrid whose order is divisible by every original order.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PhaseGrid26"
+      }
+    ],
+    "statement": "theorem fuse_exact_turns : ∀ {I : Type u_1} (labels : Finset I) (orders : I → ℕ) (indices : I → ℤ) (common : ℕ),\n  common ≠ 0 →\n    (∀ i ∈ labels, orders i ≠ 0) →\n      (∀ i ∈ labels, orders i ∣ common) →\n        QatlibQuantumCircuits.PhaseGrid26.turn common\n            (∑ i ∈ labels, QatlibQuantumCircuits.PhaseGrid26.liftIndex (orders i) common (indices i)) =\n          ∑ i ∈ labels, QatlibQuantumCircuits.PhaseGrid26.turn (orders i) (indices i)",
+    "statement_sha256": "3b21be0895fac7bd27d2055c5b82fa8e54251b6f99e114f34381c758903e188c"
+  },
+  "QatlibQuantumCircuits.PhaseGrid26.target_grid_exact_iff": {
+    "file": "QatlibQuantumCircuits/Papers/PhaseGrid26/ExactGridFusion.lean",
+    "module": "QatlibQuantumCircuits.Papers.PhaseGrid26.ExactGridFusion",
+    "note": "Exact emission on a positive target grid is possible precisely when the source order\ndivides the product of the target order and the unreduced index.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PhaseGrid26"
+      }
+    ],
+    "statement": "theorem target_grid_exact_iff : ∀ {source target : ℕ},\n  source ≠ 0 →\n    target ≠ 0 →\n      ∀ (index : ℤ),\n        (∃ m, QatlibQuantumCircuits.PhaseGrid26.turn source index = QatlibQuantumCircuits.PhaseGrid26.turn target m) ↔\n          ↑source ∣ ↑target * index",
+    "statement_sha256": "df8686a4e26309b4cb61204fcae6addacb31f34eb46aced560867a80d0cce7cd"
+  },
+  "QatlibQuantumCircuits.PhaseGrid26.turn_lift_index": {
+    "file": "QatlibQuantumCircuits/Papers/PhaseGrid26/ExactGridFusion.lean",
+    "module": "QatlibQuantumCircuits.Papers.PhaseGrid26.ExactGridFusion",
+    "note": "Transporting the index to a divisible positive grid preserves the rational turn\nbefore taking a quotient by full turns.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PhaseGrid26"
+      }
+    ],
+    "statement": "theorem turn_lift_index : ∀ {order common : ℕ},\n  order ≠ 0 →\n    common ≠ 0 →\n      order ∣ common →\n        ∀ (index : ℤ),\n          QatlibQuantumCircuits.PhaseGrid26.turn common\n              (QatlibQuantumCircuits.PhaseGrid26.liftIndex order common index) =\n            QatlibQuantumCircuits.PhaseGrid26.turn order index",
+    "statement_sha256": "65b8a7755a01a68efdec895aa4ee80e990ca02c8c5cfb6a0cbad52fc8bca8108"
+  },
   "QatlibQuantumCircuits.PivotReal14.pivot_first_endpoint": {
     "file": "QatlibQuantumCircuits/Papers/PivotReal14/PivotNeighborhood.lean",
     "module": "QatlibQuantumCircuits.Papers.PivotReal14.PivotNeighborhood",
@@ -4541,6 +4701,38 @@
     ],
     "statement": "theorem commute_bracket : ∀ {A : Type u_1} [inst : Ring A] (constraints : Set A) (x y : A),\n  (∀ z ∈ constraints, Commute x z) → (∀ z ∈ constraints, Commute y z) → ∀ z ∈ constraints, Commute (x * y - y * x) z",
     "statement_sha256": "6a83589f5d8cb659a4d7c330a55ff667fa4ff2f4a52ef87f51791bf7cd952895"
+  },
+  "QatlibQuantumCircuits.RlGates25.incumbent_le_seen": {
+    "file": "QatlibQuantumCircuits/Papers/RlGates25/RewardSelection.lean",
+    "module": "QatlibQuantumCircuits.Papers.RlGates25.RewardSelection",
+    "note": "Retaining the best circuit throughout an episode gives a count no larger than its\ninitial or any visited circuit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RlGates25"
+      }
+    ],
+    "statement": "theorem incumbent_le_seen : ∀ (initial : ℕ) (visited : List ℕ),\n  ∀ cost ∈ initial :: visited, QatlibQuantumCircuits.RlGates25.incumbent initial visited ≤ cost",
+    "statement_sha256": "04013cdb18f60fe38704cf600eab68db415be3d3caebcce4dd04e161cadd2224"
+  },
+  "QatlibQuantumCircuits.RlGates25.normalized_reward_order": {
+    "file": "QatlibQuantumCircuits/Papers/RlGates25/RewardSelection.lean",
+    "module": "QatlibQuantumCircuits.Papers.RlGates25.RewardSelection",
+    "note": "At a fixed source circuit, positive reward normalization favors exactly the lower\ncandidate gate count.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RlGates25"
+      }
+    ],
+    "statement": "theorem normalized_reward_order : ∀ (before after₁ after₂ factor : ℝ),\n  0 < factor → ((before - after₂) / factor ≤ (before - after₁) / factor ↔ after₁ ≤ after₂)",
+    "statement_sha256": "acac6223294a101a60ddc94844a6c297b05676f0fa1509cba2f25dcda997ff22"
   },
   "QatlibQuantumCircuits.RlZx24.discounted_reward_eq": {
     "file": "QatlibQuantumCircuits/Papers/RlZx24/NodeReward.lean",
@@ -5326,6 +5518,38 @@
     "statement": "theorem normalize_scale_of_support : ∀ {K : Type u_1} [inst : Field K] [inst_1 : DecidableEq K] (scale low high : K),\n  (scale = 0 → low = 0 ∧ high = 0) →\n    match QatlibQuantumCircuits.SymTdd23.normalize low high with\n    | (factor, left, right) =>\n      QatlibQuantumCircuits.SymTdd23.normalize (scale * low) (scale * high) = (scale * factor, left, right)",
     "statement_sha256": "c259cf9f2692a79bd6d5dd97dc67375b1a78747a316eadb9a2d9156a660b5338"
   },
+  "QatlibQuantumCircuits.SymbolicVer20.multiply_expressions": {
+    "file": "QatlibQuantumCircuits/Papers/SymbolicVer20/BooleanMatrixExpressions.lean",
+    "module": "QatlibQuantumCircuits.Papers.SymbolicVer20.BooleanMatrixExpressions",
+    "note": "Products of two finite matrix-valued Boolean expressions combine their guards by\nconjunction and their coefficients by matrix multiplication.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SymbolicVer20"
+      }
+    ],
+    "statement": "theorem multiply_expressions : ∀ {I : Type u_1} {J : Type u_2} {X : Type u_3} {Y : Type u_4} {Z : Type u_5} [inst : Fintype I] [inst_1 : Fintype J]\n  [inst_2 : Fintype Y] (A : I → Matrix X Y ℂ) (B : J → Matrix Y Z ℂ) (f : I → Bool) (g : J → Bool),\n  (∑ i, QatlibQuantumCircuits.SymbolicVer20.select (f i) (A i)) *\n      ∑ j, QatlibQuantumCircuits.SymbolicVer20.select (g j) (B j) =\n    ∑ ij, QatlibQuantumCircuits.SymbolicVer20.select (f ij.1 && g ij.2) (A ij.1 * B ij.2)",
+    "statement_sha256": "7e34668f38cd24aa40db7820f8743ccf4c6bf6ead28e7eeb1c83621ce43ff0fe"
+  },
+  "QatlibQuantumCircuits.SymbolicVer20.shannon_matrix": {
+    "file": "QatlibQuantumCircuits/Papers/SymbolicVer20/BooleanMatrixExpressions.lean",
+    "module": "QatlibQuantumCircuits.Papers.SymbolicVer20.BooleanMatrixExpressions",
+    "note": "The two Boolean matrix cofactors reconstruct the function for every value of the\nselected input variable, with all other variables held fixed.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SymbolicVer20"
+      }
+    ],
+    "statement": "theorem shannon_matrix : ∀ {X : Type u_1} {Y : Type u_2} (F : Bool → Matrix X Y ℂ) (b : Bool),\n  F b =\n    QatlibQuantumCircuits.SymbolicVer20.select (!b) (F false) + QatlibQuantumCircuits.SymbolicVer20.select b (F true)",
+    "statement_sha256": "c788a70dac791d832b34e96b01d93ce7fde874227b8f61905c16e9333965484e"
+  },
   "QatlibQuantumCircuits.SynthSurvey24.architecture_card": {
     "file": "QatlibQuantumCircuits/Papers/SynthSurvey24/ArchitectureCount.lean",
     "module": "QatlibQuantumCircuits.Papers.SynthSurvey24.ArchitectureCount",
@@ -5485,6 +5709,38 @@
     ],
     "statement": "theorem control_phase_commutes : ∀ {Wire : Type u_1} [inst : Fintype Wire] [inst_1 : DecidableEq Wire]\n  (gate : QatlibQuantumCircuits.BinaryCircuit.Cnot Wire) (labels : Wire → ZMod 2) (phase : ZMod 2 → ℂ) (amplitude : ℂ),\n  (gate.parity.mulVec labels, phase (gate.parity.mulVec labels gate.control) * amplitude) =\n    (gate.parity.mulVec labels, phase (labels gate.control) * amplitude)",
     "statement_sha256": "025f29bad1992bcaaaaf598622bd0a661c6637c2abfc3460053e318ac06f93e1"
+  },
+  "QatlibQuantumCircuits.TriangleSpeed23.star_from_triangle": {
+    "file": "QatlibQuantumCircuits/Papers/TriangleSpeed23/StarExpansion.lean",
+    "module": "QatlibQuantumCircuits.Papers.TriangleSpeed23.StarExpansion",
+    "note": "The star is the upper-triangular generator composed with the bit flip.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TriangleSpeed23"
+      }
+    ],
+    "statement": "theorem star_from_triangle : QatlibQuantumCircuits.TriangleSpeed23.starEdge = QatlibQuantumCircuits.TriangleZx19.triangle 1 * !![0, 1; 1, 0]",
+    "statement_sha256": "bcd20ad0925970e8ad8a2ec7a064365c32f86561106bcca2ce67516429608ca9"
+  },
+  "QatlibQuantumCircuits.TriangleSpeed23.star_two_terms": {
+    "file": "QatlibQuantumCircuits/Papers/TriangleSpeed23/StarExpansion.lean",
+    "module": "QatlibQuantumCircuits.Papers.TriangleSpeed23.StarExpansion",
+    "note": "The star admits a two-term expansion into the unnormalized Hadamard and the\nprojector onto the one label.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TriangleSpeed23"
+      }
+    ],
+    "statement": "theorem star_two_terms : QatlibQuantumCircuits.TriangleSpeed23.starEdge = QatlibQuantumCircuits.NearOptimal18.walsh + !![0, 0; 0, 1]",
+    "statement_sha256": "b42874ddfd99d06d76fca6e2b689505241f6377ad25051990b90d87997649629"
   },
   "QatlibQuantumCircuits.TriangleZx19.triangle_inverse": {
     "file": "QatlibQuantumCircuits/Papers/TriangleZx19/TriangleComposition.lean",

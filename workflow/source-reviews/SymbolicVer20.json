@@ -1,0 +1,81 @@
+{
+  "paper_id": "SymbolicVer20",
+  "source_sha256": "046b565bfa9104fea1b19669148058a5ff1c2e5090abe2fe99e549e9ebaa3f54",
+  "library_commit": "d381dbd8eb0a966d12089fd0f839f5367cf49d75",
+  "consumer": "verification/Batch25Consumer.lean",
+  "source_version": "2010.03032v1",
+  "dimensions": {
+    "math": {
+      "target": "Boole-Shannon reconstruction applies to matrix values, and multiplying two expressions multiplies their coefficient matrices and conjoins their guards. The source reduces circuit equivalence to checking Boolean expressions and describes applications and verification costs.",
+      "boundary": "Theorem 3.1 and Definition 4.2, guarded matrix expressions. The two matrix cofactors reconstruct the original function at each value of the selected Boolean input. Finite matrix expression products distribute over all coefficient pairs with the indicated conjunction. The symbolic verification method and equivalence reduction. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.SymbolicVer20.shannon_matrix": {
+              "coverage": "full",
+              "note": "The two matrix cofactors reconstruct the original function at each value of the selected Boolean input."
+            },
+            "QatlibQuantumCircuits.SymbolicVer20.multiply_expressions": {
+              "coverage": "full",
+              "note": "Finite matrix expression products distribute over all coefficient pairs with the indicated conjunction."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source reduces circuit equivalence to checking Boolean expressions and describes applications and verification costs.",
+      "boundary": "The symbolic verification method and equivalence reduction. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Boole-Shannon reconstruction applies to matrix values, and multiplying two expressions multiplies their coefficient matrices and conjoins their guards. The source reduces circuit equivalence to checking Boolean expressions and describes applications and verification costs.",
+      "boundary": "Theorem 3.1 and Definition 4.2, guarded matrix expressions. The two matrix cofactors reconstruct the original function at each value of the selected Boolean input. Finite matrix expression products distribute over all coefficient pairs with the indicated conjunction. The symbolic verification method and equivalence reduction. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.SymbolicVer20.shannon_matrix": {
+              "coverage": "full",
+              "note": "The two matrix cofactors reconstruct the original function at each value of the selected Boolean input."
+            },
+            "QatlibQuantumCircuits.SymbolicVer20.multiply_expressions": {
+              "coverage": "full",
+              "note": "Finite matrix expression products distribute over all coefficient pairs with the indicated conjunction."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source reduces circuit equivalence to checking Boolean expressions and describes applications and verification costs.",
+      "boundary": "The symbolic verification method and equivalence reduction. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

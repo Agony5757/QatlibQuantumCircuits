@@ -1,0 +1,74 @@
+{
+  "paper_id": "AlgebraicZx23",
+  "source_sha256": "c6e8e9dd8d650914fb6fac5c5e8bdc5b4d17464437a19c1612a98527bb7edfd8",
+  "library_commit": "d381dbd8eb0a966d12089fd0f839f5367cf49d75",
+  "consumer": "verification/Batch25Consumer.lean",
+  "source_version": "2110.06898v4",
+  "dimensions": {
+    "math": {
+      "target": "The source represents an operator that interchanges two computational-basis rows. The source gives elementary graphical constructors and analyzes their use for implementing matrix transformations.",
+      "boundary": "Theorem 3.7, row switching semantics. The row permutation is an exact involution on arbitrary rectangular matrices. Swapping output rows before right multiplication equals swapping those rows in the result. The gate-level implementation of the swap remains open. Other operations, representing arbitrary matrices and applications. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AlgebraicZx23.switch_rows_twice": {
+              "coverage": "restricted",
+              "note": "The row permutation is an exact involution on arbitrary rectangular matrices."
+            },
+            "QatlibQuantumCircuits.AlgebraicZx23.switch_rows_mul": {
+              "coverage": "restricted",
+              "note": "Swapping output rows before right multiplication equals swapping those rows in the result. The gate-level implementation of the swap remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The elementary transformation equations and representability claims give no asymptotic performance target.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The source represents an operator that interchanges two computational-basis rows. The source gives elementary graphical constructors and analyzes their use for implementing matrix transformations.",
+      "boundary": "Theorem 3.7, row switching semantics. The row permutation is an exact involution on arbitrary rectangular matrices. Swapping output rows before right multiplication equals swapping those rows in the result. The gate-level implementation of the swap remains open. Other operations, representing arbitrary matrices and applications. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AlgebraicZx23.switch_rows_twice": {
+              "coverage": "restricted",
+              "note": "The row permutation is an exact involution on arbitrary rectangular matrices."
+            },
+            "QatlibQuantumCircuits.AlgebraicZx23.switch_rows_mul": {
+              "coverage": "restricted",
+              "note": "Swapping output rows before right multiplication equals swapping those rows in the result. The gate-level implementation of the swap remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source gives elementary graphical constructors and analyzes their use for implementing matrix transformations.",
+      "boundary": "Other operations, representing arbitrary matrices and applications. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

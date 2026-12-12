@@ -1,0 +1,89 @@
+{
+  "paper_id": "PhaseGrid26",
+  "source_sha256": "350ad7328e4c51c666f98ec9b0a3b4c19e53a2ad1a1ca62b2183bbe87319a224",
+  "library_commit": "d381dbd8eb0a966d12089fd0f839f5367cf49d75",
+  "consumer": "verification/Batch25Consumer.lean",
+  "source_version": "2512.00682v2",
+  "dimensions": {
+    "math": {
+      "target": "Transport each signed index to a common divisible grid, add the indices exactly, and test membership in a target grid using divisibility. The revised source analyzes rounding and synthesis budgets, gate costs and architecture-independent benchmark data.",
+      "boundary": "Lemma 2, Theorem 4 and Proposition 9(1), exact grid arithmetic. Integer-index transport preserves the rational turn before reduction modulo a full turn. The lifted index sum on any common divisible positive grid equals the exact sum of the original angles. The resulting rational turn lies in the target grid exactly when the source order divides the target order times its signed index. The diagram rewriting and controlled carry remain open. Carry effects, quantization order and synthesis cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.PhaseGrid26.turn_lift_index": {
+              "coverage": "restricted",
+              "note": "Integer-index transport preserves the rational turn before reduction modulo a full turn."
+            },
+            "QatlibQuantumCircuits.PhaseGrid26.fuse_exact_turns": {
+              "coverage": "restricted",
+              "note": "The lifted index sum on any common divisible positive grid equals the exact sum of the original angles."
+            },
+            "QatlibQuantumCircuits.PhaseGrid26.target_grid_exact_iff": {
+              "coverage": "restricted",
+              "note": "The resulting rational turn lies in the target grid exactly when the source order divides the target order times its signed index. The diagram rewriting and controlled carry remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The revised source analyzes rounding and synthesis budgets, gate costs and architecture-independent benchmark data.",
+      "boundary": "Carry effects, quantization order and synthesis cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Transport each signed index to a common divisible grid, add the indices exactly, and test membership in a target grid using divisibility. The revised source analyzes rounding and synthesis budgets, gate costs and architecture-independent benchmark data.",
+      "boundary": "Lemma 2, Theorem 4 and Proposition 9(1), exact grid arithmetic. Integer-index transport preserves the rational turn before reduction modulo a full turn. The lifted index sum on any common divisible positive grid equals the exact sum of the original angles. The resulting rational turn lies in the target grid exactly when the source order divides the target order times its signed index. The diagram rewriting and controlled carry remain open. Carry effects, quantization order and synthesis cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.PhaseGrid26.turn_lift_index": {
+              "coverage": "restricted",
+              "note": "Integer-index transport preserves the rational turn before reduction modulo a full turn."
+            },
+            "QatlibQuantumCircuits.PhaseGrid26.fuse_exact_turns": {
+              "coverage": "restricted",
+              "note": "The lifted index sum on any common divisible positive grid equals the exact sum of the original angles."
+            },
+            "QatlibQuantumCircuits.PhaseGrid26.target_grid_exact_iff": {
+              "coverage": "restricted",
+              "note": "The resulting rational turn lies in the target grid exactly when the source order divides the target order times its signed index. The diagram rewriting and controlled carry remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The revised source analyzes rounding and synthesis budgets, gate costs and architecture-independent benchmark data.",
+      "boundary": "Carry effects, quantization order and synthesis cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

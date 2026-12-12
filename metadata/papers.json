@@ -70,6 +70,23 @@
     "title": "An Algebraic Axiomatisation of ZX-calculus",
     "year": "2021"
   },
+  "AlgebraicZx23": {
+    "arxiv_id": "2110.06898",
+    "authors": [
+      "Quanlong Wang",
+      "Richie Yeung"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/AlgebraicZx23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.AlgebraicZx23.RowSwitch"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Representing and Implementing Matrices Using Algebraic ZX-calculus",
+    "year": "2023"
+  },
   "AnalyticZx24": {
     "arxiv_id": "2201.13250",
     "authors": [
@@ -326,6 +343,22 @@
     "theorems": 1,
     "title": "Recursive Cartan decompositions for unitary synthesis",
     "year": "2025"
+  },
+  "CausalOpt24": {
+    "arxiv_id": "2312.02793",
+    "authors": [
+      "Calum Holker"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/CausalOpt24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CausalOpt24.InducedCausalFlow"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Causal flow preserving optimisation of quantum circuits in the ZX-calculus",
+    "year": "2024"
   },
   "ChannelSk13": {
     "arxiv_id": "1305.2783",
@@ -717,6 +750,28 @@
     "theorems": 3,
     "title": "A meet-in-the-middle algorithm for fast synthesis of depth-optimal quantum circuits",
     "year": "2013"
+  },
+  "DesignTools23": {
+    "arxiv_id": "2301.04147",
+    "authors": [
+      "Robert Wille",
+      "Lukas Burgholzer",
+      "Stefan Hillmich",
+      "Thomas Grurl",
+      "Alexander Ploier",
+      "Tom Peham"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1145/3489517.3530627",
+    "file": "metadata/papers/DesignTools23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.DesignTools23.WeightedPaths"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "The Basis of Design Tools for Quantum Computing: Arrays, Decision Diagrams, Tensor Networks, and ZX-Calculus",
+    "year": "2023"
   },
   "DiagDepth22": {
     "arxiv_id": "2212.01002",
@@ -1526,6 +1581,25 @@
     "title": "HOPPS: Hardware-Aware Optimal Phase Polynomial Synthesis with Blockwise Optimization for Quantum Circuits",
     "year": "2025"
   },
+  "HybridBridge25": {
+    "arxiv_id": "2511.22523",
+    "authors": [
+      "Jérome Ricciardi",
+      "Sébastien Bardin",
+      "Christophe Chareton",
+      "Benoît Valiron"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/HybridBridge25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.HybridBridge25.CoherentBranchRetention"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Quantum Circuit Equivalence Checking: A Tractable Bridge From Unitary to Hybrid Circuits",
+    "year": "2025"
+  },
   "HybridReward25": {
     "arxiv_id": "2507.16641",
     "authors": [
@@ -2269,6 +2343,24 @@
     "title": "Phase-free ZX diagrams are CSS codes (...or how to graphically grok the surface code)",
     "year": "2022"
   },
+  "PhaseGrid26": {
+    "arxiv_id": "2512.00682",
+    "authors": [
+      "Gunhee Cho",
+      "Jason Cheng",
+      "Evelyn Li"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/PhaseGrid26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.PhaseGrid26.ExactGridFusion"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Heterogeneous phase grids in the ZX-calculus: exact fusion, signed lifts, quantization order, and the cost of Clifford+T synthesis",
+    "year": "2026"
+  },
   "PivotReal14": {
     "arxiv_id": "1307.7048",
     "authors": [
@@ -2744,6 +2836,27 @@
     "title": "RedCarD: A Quantum Assisted Algorithm for Fixed-Depth Unitary Synthesis via Cartan Decomposition",
     "year": "2025"
   },
+  "RlGates25": {
+    "arxiv_id": "2312.11597",
+    "authors": [
+      "Jordi Riu",
+      "Jan Nogué",
+      "Gerard Vilaplana",
+      "Artur Garcia-Saez",
+      "Marta P. Estarellas"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.22331/q-2025-05-28-1758",
+    "file": "metadata/papers/RlGates25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RlGates25.RewardSelection"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Reinforcement Learning Based Quantum Circuit Optimization via ZX-Calculus",
+    "year": "2025"
+  },
   "RlZx24": {
     "arxiv_id": "2311.18588",
     "authors": [
@@ -3153,6 +3266,23 @@
     "title": "Decision Diagrams for Symbolic Verification of Quantum Circuits",
     "year": "2023"
   },
+  "SymbolicVer20": {
+    "arxiv_id": "2010.03032",
+    "authors": [
+      "Mingsheng Ying",
+      "Zhengfeng Ji"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/SymbolicVer20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SymbolicVer20.BooleanMatrixExpressions"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Symbolic Verification of Quantum Circuits",
+    "year": "2020"
+  },
   "SynthSurvey24": {
     "arxiv_id": "2407.00736",
     "authors": [
@@ -3286,6 +3416,25 @@
     "theorems": 1,
     "title": "Reducing T Gates with Unitary Synthesis",
     "year": "2026"
+  },
+  "TriangleSpeed23": {
+    "arxiv_id": "2307.01803",
+    "authors": [
+      "Mark Koch",
+      "Richie Yeung",
+      "Quanlong Wang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1088/1402-4896/ad6fd8",
+    "file": "metadata/papers/TriangleSpeed23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.TriangleSpeed23.StarExpansion"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Speedy Contraction of ZX Diagrams with Triangles via Stabiliser Decompositions",
+    "year": "2023"
   },
   "TriangleZx19": {
     "arxiv_id": "1804.03084",
