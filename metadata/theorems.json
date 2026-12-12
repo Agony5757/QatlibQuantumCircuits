@@ -1998,6 +1998,38 @@
     "statement": "theorem permuted_path_expansion : ∀ {X : Type u_1} {P : Type u_2} {Y : Type u_3} [inst : Fintype P] (first : Matrix P X ℂ) (second : Matrix Y P ℂ)\n  (perm : Equiv.Perm P) (x : X) (y : Y), (second.submatrix id ⇑perm * first) y x = ∑ j, second y (perm j) * first j x",
     "statement_sha256": "5abc276e463e5a80f833e95f5901f8119f8dd2c2a858b16dc6b01595d278fcde"
   },
+  "QatlibQuantumCircuits.FewSamples19.contrast_traceless": {
+    "file": "QatlibQuantumCircuits/Papers/FewSamples19/PairedContrast.lean",
+    "module": "QatlibQuantumCircuits.Papers.FewSamples19.PairedContrast",
+    "note": "Equal traces make the paired input contrast traceless.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FewSamples19"
+      }
+    ],
+    "statement": "theorem contrast_traceless : ∀ {V : Type u_1} [inst : Fintype V] (ρ σ : Matrix V V ℂ),\n  ρ.trace = σ.trace → (QatlibQuantumCircuits.FewSamples19.contrast ρ σ).trace = 0",
+    "statement_sha256": "3969f048de451b46c617eb4df02c0037bac0cca1e3aa48b80f39c5259eb1a810"
+  },
+  "QatlibQuantumCircuits.FewSamples19.paired_expectation_cancels_offset": {
+    "file": "QatlibQuantumCircuits/Papers/FewSamples19/PairedContrast.lean",
+    "module": "QatlibQuantumCircuits.Papers.FewSamples19.PairedContrast",
+    "note": "Differencing the two recorded expectations cancels their common offset.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FewSamples19"
+      }
+    ],
+    "statement": "theorem paired_expectation_cancels_offset : ∀ {V : Type u_1} (measure : Matrix V V ℂ →ₗ[ℂ] ℂ) (ρ σ : Matrix V V ℂ) (offset : ℂ),\n  (measure ρ + offset - (measure σ + offset)) / 2 = measure (QatlibQuantumCircuits.FewSamples19.contrast ρ σ)",
+    "statement_sha256": "5852abb090cacac6d0deaad47420cbe58bcefe267ea65d60ff974defab8258a8"
+  },
   "QatlibQuantumCircuits.FewerT25.nonlinear_monomial_count": {
     "file": "QatlibQuantumCircuits/Papers/FewerT25/MonomialCount.lean",
     "module": "QatlibQuantumCircuits.Papers.FewerT25.MonomialCount",
@@ -2157,6 +2189,38 @@
     ],
     "statement": "theorem ladder_commutator : ∀ (f : ℕ → ℝ) (n : ℕ),\n  QatlibQuantumCircuits.FockZx24.annihilate (QatlibQuantumCircuits.FockZx24.create f) n -\n      QatlibQuantumCircuits.FockZx24.create (QatlibQuantumCircuits.FockZx24.annihilate f) n =\n    f n",
     "statement_sha256": "2cfdbf3cf0f64f3a5093dc01d9fedd38edf3cbba373564e342a9252a1727c8b7"
+  },
+  "QatlibQuantumCircuits.FullRandom26.count_mass_nonnegative": {
+    "file": "QatlibQuantumCircuits/Papers/FullRandom26/BinomialRecord.lean",
+    "module": "QatlibQuantumCircuits.Papers.FullRandom26.BinomialRecord",
+    "note": "The count model assigns nonnegative masses when the success parameter is a probability.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullRandom26"
+      }
+    ],
+    "statement": "theorem count_mass_nonnegative : ∀ (trials count : ℕ) {success : ℝ},\n  0 ≤ success → success ≤ 1 → 0 ≤ QatlibQuantumCircuits.FullRandom26.countMass trials success count",
+    "statement_sha256": "e2cd67aac6295882173a93a68aeab699cc0c42b4c05a1b4af18fca178176bc07"
+  },
+  "QatlibQuantumCircuits.FullRandom26.count_mass_normalized": {
+    "file": "QatlibQuantumCircuits/Papers/FullRandom26/BinomialRecord.lean",
+    "module": "QatlibQuantumCircuits.Papers.FullRandom26.BinomialRecord",
+    "note": "The finite count model has unit mass.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FullRandom26"
+      }
+    ],
+    "statement": "theorem count_mass_normalized : ∀ (trials : ℕ) (success : ℝ),\n  ∑ count ∈ Finset.range (trials + 1), QatlibQuantumCircuits.FullRandom26.countMass trials success count = 1",
+    "statement_sha256": "0877772db16159638fa0feeb5035508ce21be3f29eb64d61762a4ce39c0adcc4"
   },
   "QatlibQuantumCircuits.GateLimit21.scalar_blocks_zero_defect": {
     "file": "QatlibQuantumCircuits/Papers/GateLimit21/BlockDefect.lean",
@@ -3373,6 +3437,54 @@
     ],
     "statement": "theorem squaredMean_smul : ∀ {I : Type u_1} [inst : Fintype I] (z : ℂ) (U : Matrix I I ℂ),\n  QatlibQuantumCircuits.NeuralPhase25.squaredMean (z • U) = z ^ 2 * QatlibQuantumCircuits.NeuralPhase25.squaredMean U",
     "statement_sha256": "b3ad4ecf34790c3cf7a80f5578c78ae84d889bcc9f536b94da5d2527c142db99"
+  },
+  "QatlibQuantumCircuits.NoiseSupp22.average_independent_cycles": {
+    "file": "QatlibQuantumCircuits/Papers/NoiseSupp22/IndependentAverage.lean",
+    "module": "QatlibQuantumCircuits.Papers.NoiseSupp22.IndependentAverage",
+    "note": "Averaging over two independent finite choices gives the product of the separate\naverages, allowing a shared finite intermediate basis.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NoiseSupp22"
+      }
+    ],
+    "statement": "theorem average_independent_cycles : ∀ {I : Type u_1} {J : Type u_2} {X : Type u_3} {Y : Type u_4} {Z : Type u_5} [inst : Fintype I] [inst_1 : Fintype J]\n  [inst_2 : Fintype Y] (A : I → Matrix Y X ℂ) (B : J → Matrix Z Y ℂ),\n  (QatlibQuantumCircuits.NoiseSupp22.average fun ij => B ij.2 * A ij.1) =\n    QatlibQuantumCircuits.NoiseSupp22.average B * QatlibQuantumCircuits.NoiseSupp22.average A",
+    "statement_sha256": "6c1dae83d24b2db10c4318bcf1af7b9f94d8747f06fbf60859fdea365ff9908f"
+  },
+  "QatlibQuantumCircuits.NoiseTailor16.dressed_run_preserves_ideal": {
+    "file": "QatlibQuantumCircuits/Papers/NoiseTailor16/DressedCycles.lean",
+    "module": "QatlibQuantumCircuits.Papers.NoiseTailor16.DressedCycles",
+    "note": "With identity boundary gauges, dressed and ideal gate words have equal denotations.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NoiseTailor16"
+      }
+    ],
+    "statement": "theorem dressed_run_preserves_ideal : ∀ {G : Type u_1} [inst : Group G] (cycles : List (G × G)),\n  QatlibQuantumCircuits.NoiseTailor16.finalTwirl 1 cycles = 1 →\n    QatlibQuantumCircuits.NoiseTailor16.dressedRun 1 cycles = (List.map Prod.fst cycles.reverse).prod",
+    "statement_sha256": "2f3dfef87482fcf2fa79f207159f91ee0f97061013a63d1d3db4b804035773c3"
+  },
+  "QatlibQuantumCircuits.NoiseTailor16.dressed_run_telescopes": {
+    "file": "QatlibQuantumCircuits/Papers/NoiseTailor16/DressedCycles.lean",
+    "module": "QatlibQuantumCircuits.Papers.NoiseTailor16.DressedCycles",
+    "note": "Internal corrections cancel exactly, leaving only the two boundary gauges.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NoiseTailor16"
+      }
+    ],
+    "statement": "theorem dressed_run_telescopes : ∀ {G : Type u_1} [inst : Group G] (cycles : List (G × G)) (incoming : G),\n  QatlibQuantumCircuits.NoiseTailor16.dressedRun incoming cycles =\n    QatlibQuantumCircuits.NoiseTailor16.finalTwirl incoming cycles * (List.map Prod.fst cycles.reverse).prod *\n      incoming⁻¹",
+    "statement_sha256": "2bd35a507837ab0539ed87e9280c36649a568804393a65cb5b44713d3584aa1c"
   },
   "QatlibQuantumCircuits.NoisyApprox25.realign_frobenius": {
     "file": "QatlibQuantumCircuits/Papers/NoisyApprox25/TensorRealignment.lean",
@@ -4846,6 +4958,38 @@
     "statement": "theorem commute_bracket : ∀ {A : Type u_1} [inst : Ring A] (constraints : Set A) (x y : A),\n  (∀ z ∈ constraints, Commute x z) → (∀ z ∈ constraints, Commute y z) → ∀ z ∈ constraints, Commute (x * y - y * x) z",
     "statement_sha256": "6a83589f5d8cb659a4d7c330a55ff667fa4ff2f4a52ef87f51791bf7cd952895"
   },
+  "QatlibQuantumCircuits.RestrictedRb18.iterate_eigenvector": {
+    "file": "QatlibQuantumCircuits/Papers/RestrictedRb18/OrbitDecay.lean",
+    "module": "QatlibQuantumCircuits.Papers.RestrictedRb18.OrbitDecay",
+    "note": "Repetition of a linear channel multiplies an eigenvector by consecutive powers\nof its one-cycle eigenvalue.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RestrictedRb18"
+      }
+    ],
+    "statement": "theorem iterate_eigenvector : ∀ {M : Type u_1} [inst : AddCommMonoid M] [inst_1 : Module ℝ M] (T : M →ₗ[ℝ] M) (x : M) (rate : ℝ),\n  T x = rate • x → ∀ (n : ℕ), (⇑T)^[n] x = rate ^ n • x",
+    "statement_sha256": "b4455da1c76506300da92e7b8e8644b9c1c9417cc25534ab13f6dc79e0e333d5"
+  },
+  "QatlibQuantumCircuits.RestrictedRb18.pauli_eigenvalue_from_anticommuting_weight": {
+    "file": "QatlibQuantumCircuits/Papers/RestrictedRb18/OrbitDecay.lean",
+    "module": "QatlibQuantumCircuits.Papers.RestrictedRb18.OrbitDecay",
+    "note": "The signed average of Pauli commutation signs is determined by the\ntotal weight of anticommuting terms.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RestrictedRb18"
+      }
+    ],
+    "statement": "theorem pauli_eigenvalue_from_anticommuting_weight : ∀ {I : Type u_1} [inst : Fintype I] (weight : I → ℝ) (flip : I → Bool),\n  ∑ j, weight j = 1 → (∑ j, if flip j = true then -weight j else weight j) = 1 - 2 * ∑ j with flip j = true, weight j",
+    "statement_sha256": "0ca3c8c9f755b1b60c250372ea4048f25c26c75349ae41d8fb48e8f7436331ae"
+  },
   "QatlibQuantumCircuits.RlGates25.incumbent_le_seen": {
     "file": "QatlibQuantumCircuits/Papers/RlGates25/RewardSelection.lean",
     "module": "QatlibQuantumCircuits.Papers.RlGates25.RewardSelection",
@@ -5470,6 +5614,38 @@
     "statement": "theorem bitFlip_trace : ∀ (probability : ℝ) (state : Matrix (Fin 2) (Fin 2) ℂ),\n  (QatlibQuantumCircuits.SpinOrbit20.bitFlip probability state).trace = state.trace",
     "statement_sha256": "f4920a458cd5e4992ebbd6dfcd32cb91c28dde7bbafa2e3db26f3b48e5114e4d"
   },
+  "QatlibQuantumCircuits.SpinSpectra19.log_spectrum": {
+    "file": "QatlibQuantumCircuits/Papers/SpinSpectra19/LogPowerSpectrum.lean",
+    "module": "QatlibQuantumCircuits.Papers.SpinSpectra19.LogPowerSpectrum",
+    "note": "On the log scale, the model has slope minus the exponent.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SpinSpectra19"
+      }
+    ],
+    "statement": "theorem log_spectrum : ∀ {amplitude frequency unit exponent : ℝ},\n  0 < amplitude →\n    0 < frequency →\n      0 < unit →\n        Real.log (QatlibQuantumCircuits.SpinSpectra19.spectrum amplitude frequency unit exponent) =\n          Real.log amplitude - exponent * (Real.log frequency + Real.log unit)",
+    "statement_sha256": "df822f3f4d0bb8ca1bd2df7f58dc56613ab6fcd8fe96b8fa4446dc7ba2d3acb2"
+  },
+  "QatlibQuantumCircuits.SpinSpectra19.log_spectrum_difference": {
+    "file": "QatlibQuantumCircuits/Papers/SpinSpectra19/LogPowerSpectrum.lean",
+    "module": "QatlibQuantumCircuits.Papers.SpinSpectra19.LogPowerSpectrum",
+    "note": "A two-frequency log difference eliminates the unknown amplitude and units.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SpinSpectra19"
+      }
+    ],
+    "statement": "theorem log_spectrum_difference : ∀ {amplitude first second unit exponent : ℝ},\n  0 < amplitude →\n    0 < first →\n      0 < second →\n        0 < unit →\n          Real.log (QatlibQuantumCircuits.SpinSpectra19.spectrum amplitude first unit exponent) -\n              Real.log (QatlibQuantumCircuits.SpinSpectra19.spectrum amplitude second unit exponent) =\n            exponent * (Real.log second - Real.log first)",
+    "statement_sha256": "21aeee9f99eef98a5d50a189a173d680ec0bdf1d3c11d16846b657c6ae982df8"
+  },
   "QatlibQuantumCircuits.SpinZx26.symmetrizer_fixes_iff": {
     "file": "QatlibQuantumCircuits/Papers/SpinZx26/Symmetrizer.lean",
     "module": "QatlibQuantumCircuits.Papers.SpinZx26.Symmetrizer",
@@ -5581,6 +5757,22 @@
     ],
     "statement": "theorem graph_actions_commute : ∀ {V : Type u_1} [inst : DecidableEq V] [inst_1 : Fintype V] (graph : SimpleGraph V) (u v : V) (state : (V → Bool) → ℂ),\n  QatlibQuantumCircuits.StabilizerZx14.graphAction graph u\n      (QatlibQuantumCircuits.StabilizerZx14.graphAction graph v state) =\n    QatlibQuantumCircuits.StabilizerZx14.graphAction graph v\n      (QatlibQuantumCircuits.StabilizerZx14.graphAction graph u state)",
     "statement_sha256": "4d712c0bfd73ab81eb29d3e98f379eeacffc3dbc1249a76659c9c7c2a2be2927"
+  },
+  "QatlibQuantumCircuits.Superconduct21.variation_mixture_le": {
+    "file": "QatlibQuantumCircuits/Papers/Superconduct21/VariationMixtures.lean",
+    "module": "QatlibQuantumCircuits.Papers.Superconduct21.VariationMixtures",
+    "note": "Mixing the observed distributions cannot give greater variation from the target\nthan the same mixture of their individual variations.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Superconduct21"
+      }
+    ],
+    "statement": "theorem variation_mixture_le : ∀ {I : Type u_1} {X : Type u_2} [inst : Fintype I] [inst_1 : Fintype X] (weight : I → ℝ) (observed : I → X → ℝ)\n  (target : X → ℝ),\n  (∀ (i : I), 0 ≤ weight i) →\n    ∑ i, weight i = 1 →\n      QatlibQuantumCircuits.Superconduct21.variation (fun x => ∑ i, weight i * observed i x) target ≤\n        ∑ i, weight i * QatlibQuantumCircuits.Superconduct21.variation (observed i) target",
+    "statement_sha256": "9d7af3c351cd2a14445564fb784548508addb5d614856b5b5f505315d864837b"
   },
   "QatlibQuantumCircuits.SurgeryZx20.merge_after_split": {
     "file": "QatlibQuantumCircuits/Papers/SurgeryZx20/SmoothSurgery.lean",
@@ -5917,6 +6109,38 @@
     ],
     "statement": "theorem triangle_mul : ∀ {R : Type u_1} [inst : Semiring R] (a b : R),\n  QatlibQuantumCircuits.TriangleZx19.triangle a * QatlibQuantumCircuits.TriangleZx19.triangle b =\n    QatlibQuantumCircuits.TriangleZx19.triangle (a + b)",
     "statement_sha256": "33f72a5f09bf00ab403dddb5230c42345670fdee7819be3292247c3d28de9a0b"
+  },
+  "QatlibQuantumCircuits.TwirlMemory26.inferred_y_rate_formula": {
+    "file": "QatlibQuantumCircuits/Papers/TwirlMemory26/HadamardRate.lean",
+    "module": "QatlibQuantumCircuits.Papers.TwirlMemory26.HadamardRate",
+    "note": "The eigenvalue expression gives the logarithmic Y rate written in Eq. (15).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwirlMemory26"
+      }
+    ],
+    "statement": "theorem inferred_y_rate_formula : ∀ (a : ℝ), QatlibQuantumCircuits.TwirlMemory26.inferredYRate a = -Real.log (Real.cosh a) / 2",
+    "statement_sha256": "3eca99da55d267be35f56de09990ce90c74fdca37377cf0becc227f1eed2bf56"
+  },
+  "QatlibQuantumCircuits.TwirlMemory26.inferred_y_rate_negative": {
+    "file": "QatlibQuantumCircuits/Papers/TwirlMemory26/HadamardRate.lean",
+    "module": "QatlibQuantumCircuits.Papers.TwirlMemory26.HadamardRate",
+    "note": "At nonzero integrated dephasing, this rate is negative.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwirlMemory26"
+      }
+    ],
+    "statement": "theorem inferred_y_rate_negative : ∀ {a : ℝ}, a ≠ 0 → QatlibQuantumCircuits.TwirlMemory26.inferredYRate a < 0",
+    "statement_sha256": "75231e261cf9636d7b28b45dcbb3a42961d67e358c142e354c5bc232c7d0ce05"
   },
   "QatlibQuantumCircuits.TwoQExact26.collision_parity": {
     "file": "QatlibQuantumCircuits/Papers/TwoQExact26/CountParity.lean",

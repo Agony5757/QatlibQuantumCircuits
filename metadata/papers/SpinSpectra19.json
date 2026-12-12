@@ -1,0 +1,110 @@
+{
+  "id": "SpinSpectra19",
+  "cite_key": "SpinSpectra19",
+  "title": "Spin-qubit noise spectroscopy from randomized benchmarking by supervised learning",
+  "authors": [
+    "Chengxian Zhang",
+    "Xin Wang"
+  ],
+  "year": "2019",
+  "arxiv_id": "1810.07914",
+  "doi": "10.1103/physreva.99.042316",
+  "summary": "Infers spin-qubit noise spectra from randomized benchmarking with supervised learning.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1810.07914v2",
+    "version": "v2",
+    "sha256": "73f67635d8d7e64d40257e7d218aefcaf6fb18bde9841371414b02d48d3268a1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Figure 1 and Eq. (1), the positive-frequency spectrum",
+      "statement": "The power-law spectrum gives a line of slope minus the noise exponent on logarithmic axes.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Spectral reconstruction from randomized benchmarking data",
+      "statement": "The source studies different pulse sequences, trained inference and quantitative error and simulation costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SpinSpectra19.log_spectrum",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact log expression has the specified slope with positive amplitude, frequency and time unit."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SpinSpectra19.log_spectrum_difference",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two-frequency difference cancels amplitude and units and isolates the exponent factor."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The power-law spectrum gives a line of slope minus the noise exponent on logarithmic axes. The source studies different pulse sequences, trained inference and quantitative error and simulation costs.",
+      "boundary": "Figure 1 and Eq. (1), the positive-frequency spectrum. The exact log expression has the specified slope with positive amplitude, frequency and time unit. The two-frequency difference cancels amplitude and units and isolates the exponent factor. Spectral reconstruction from randomized benchmarking data. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SpinSpectra19.log_spectrum",
+          "coverage": "full",
+          "note": "The exact log expression has the specified slope with positive amplitude, frequency and time unit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SpinSpectra19.log_spectrum_difference",
+          "coverage": "full",
+          "note": "The two-frequency difference cancels amplitude and units and isolates the exponent factor."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source studies different pulse sequences, trained inference and quantitative error and simulation costs.",
+      "boundary": "Spectral reconstruction from randomized benchmarking data. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The power-law spectrum gives a line of slope minus the noise exponent on logarithmic axes. The source studies different pulse sequences, trained inference and quantitative error and simulation costs.",
+      "boundary": "Figure 1 and Eq. (1), the positive-frequency spectrum. The exact log expression has the specified slope with positive amplitude, frequency and time unit. The two-frequency difference cancels amplitude and units and isolates the exponent factor. Spectral reconstruction from randomized benchmarking data. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SpinSpectra19.log_spectrum",
+          "coverage": "full",
+          "note": "The exact log expression has the specified slope with positive amplitude, frequency and time unit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SpinSpectra19.log_spectrum_difference",
+          "coverage": "full",
+          "note": "The two-frequency difference cancels amplitude and units and isolates the exponent factor."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source studies different pulse sequences, trained inference and quantitative error and simulation costs.",
+      "boundary": "Spectral reconstruction from randomized benchmarking data. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c4779171d31e0162ab7983197b99f98a126f5761"
+  }
+}

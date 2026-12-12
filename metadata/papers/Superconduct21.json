@@ -1,0 +1,105 @@
+{
+  "id": "Superconduct21",
+  "cite_key": "Superconduct21",
+  "title": "Randomized compiling for scalable quantum computing on a noisy superconducting quantum processor",
+  "authors": [
+    "Akel Hashim",
+    "Ravi K. Naik",
+    "Alexis Morvan",
+    "Jean-Loup Ville",
+    "Bradley Mitchell",
+    "John Mark Kreikebaum",
+    "Marc Davis",
+    "Ethan Smith",
+    "Costin Iancu",
+    "Kevin P. O'Brien",
+    "Ian Hincks",
+    "Joel J. Wallman",
+    "Joseph Emerson",
+    "Irfan Siddiqi"
+  ],
+  "year": "2021",
+  "arxiv_id": "2010.00215",
+  "doi": "10.1103/physrevx.11.041039",
+  "summary": "Evaluates randomized compiling on a superconducting processor.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2010.00215v2",
+    "version": "v2",
+    "sha256": "e36429604a50559ec55c9b16a6ad703b570d2c81a7b92968a6f5027117e35a48"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (1), total variation of averaged outputs",
+      "statement": "Output error is measured by one half the sum of absolute probability differences.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Resource scaling, experimental benchmarks and hardware results",
+      "statement": "The paper investigates errors, performance over random circuits and their device dependence.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.Superconduct21.variation_mixture_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "The variation from a fixed target is convex under any finite normalized nonnegative mixture of output distributions. The experimental performance claims remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Output error is measured by one half the sum of absolute probability differences. The paper investigates errors, performance over random circuits and their device dependence.",
+      "boundary": "Eq. (1), total variation of averaged outputs. The variation from a fixed target is convex under any finite normalized nonnegative mixture of output distributions. The experimental performance claims remain open. Resource scaling, experimental benchmarks and hardware results. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Superconduct21.variation_mixture_le",
+          "coverage": "restricted",
+          "note": "The variation from a fixed target is convex under any finite normalized nonnegative mixture of output distributions. The experimental performance claims remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper investigates errors, performance over random circuits and their device dependence.",
+      "boundary": "Resource scaling, experimental benchmarks and hardware results. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Output error is measured by one half the sum of absolute probability differences. The paper investigates errors, performance over random circuits and their device dependence.",
+      "boundary": "Eq. (1), total variation of averaged outputs. The variation from a fixed target is convex under any finite normalized nonnegative mixture of output distributions. The experimental performance claims remain open. Resource scaling, experimental benchmarks and hardware results. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Superconduct21.variation_mixture_le",
+          "coverage": "restricted",
+          "note": "The variation from a fixed target is convex under any finite normalized nonnegative mixture of output distributions. The experimental performance claims remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper investigates errors, performance over random circuits and their device dependence.",
+      "boundary": "Resource scaling, experimental benchmarks and hardware results. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c4779171d31e0162ab7983197b99f98a126f5761"
+  }
+}

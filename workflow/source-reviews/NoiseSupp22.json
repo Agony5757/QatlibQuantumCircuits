@@ -1,0 +1,73 @@
+{
+  "paper_id": "NoiseSupp22",
+  "source_sha256": "5302ca85b447911832a4b187a23847d8d940a7ce3b1b36a698944f6b001b6536",
+  "library_commit": "c4779171d31e0162ab7983197b99f98a126f5761",
+  "consumer": "verification/Batch27Consumer.lean",
+  "source_version": "2212.07500v1",
+  "dimensions": {
+    "math": {
+      "target": "Independently sampled dressing choices permit factorizing the joint average of ordered compositions. The source establishes noise tailoring for environments and studies limits, numerical behavior and experiments.",
+      "boundary": "Theorem 1, independent finite choices in dressed cycles. For arbitrary complex matrices on compatible finite bases, the uniform average of the two-cycle product is exactly the product of the separate averages. The channel tailoring and environment hypotheses are outside the result. Theorems 2–3 and applications. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NoiseSupp22.average_independent_cycles": {
+              "coverage": "restricted",
+              "note": "For arbitrary complex matrices on compatible finite bases, the uniform average of the two-cycle product is exactly the product of the separate averages. The channel tailoring and environment hypotheses are outside the result."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source establishes noise tailoring for environments and studies limits, numerical behavior and experiments.",
+      "boundary": "Theorems 2–3 and applications. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Independently sampled dressing choices permit factorizing the joint average of ordered compositions. The source establishes noise tailoring for environments and studies limits, numerical behavior and experiments.",
+      "boundary": "Theorem 1, independent finite choices in dressed cycles. For arbitrary complex matrices on compatible finite bases, the uniform average of the two-cycle product is exactly the product of the separate averages. The channel tailoring and environment hypotheses are outside the result. Theorems 2–3 and applications. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NoiseSupp22.average_independent_cycles": {
+              "coverage": "restricted",
+              "note": "For arbitrary complex matrices on compatible finite bases, the uniform average of the two-cycle product is exactly the product of the separate averages. The channel tailoring and environment hypotheses are outside the result."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source establishes noise tailoring for environments and studies limits, numerical behavior and experiments.",
+      "boundary": "Theorems 2–3 and applications. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

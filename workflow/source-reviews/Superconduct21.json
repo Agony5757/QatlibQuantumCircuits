@@ -1,0 +1,73 @@
+{
+  "paper_id": "Superconduct21",
+  "source_sha256": "e36429604a50559ec55c9b16a6ad703b570d2c81a7b92968a6f5027117e35a48",
+  "library_commit": "c4779171d31e0162ab7983197b99f98a126f5761",
+  "consumer": "verification/Batch27Consumer.lean",
+  "source_version": "2010.00215v2",
+  "dimensions": {
+    "math": {
+      "target": "Output error is measured by one half the sum of absolute probability differences. The paper investigates errors, performance over random circuits and their device dependence.",
+      "boundary": "Eq. (1), total variation of averaged outputs. The variation from a fixed target is convex under any finite normalized nonnegative mixture of output distributions. The experimental performance claims remain open. Resource scaling, experimental benchmarks and hardware results. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.Superconduct21.variation_mixture_le": {
+              "coverage": "restricted",
+              "note": "The variation from a fixed target is convex under any finite normalized nonnegative mixture of output distributions. The experimental performance claims remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper investigates errors, performance over random circuits and their device dependence.",
+      "boundary": "Resource scaling, experimental benchmarks and hardware results. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Output error is measured by one half the sum of absolute probability differences. The paper investigates errors, performance over random circuits and their device dependence.",
+      "boundary": "Eq. (1), total variation of averaged outputs. The variation from a fixed target is convex under any finite normalized nonnegative mixture of output distributions. The experimental performance claims remain open. Resource scaling, experimental benchmarks and hardware results. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.Superconduct21.variation_mixture_le": {
+              "coverage": "restricted",
+              "note": "The variation from a fixed target is convex under any finite normalized nonnegative mixture of output distributions. The experimental performance claims remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper investigates errors, performance over random circuits and their device dependence.",
+      "boundary": "Resource scaling, experimental benchmarks and hardware results. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
