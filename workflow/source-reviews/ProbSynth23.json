@@ -1,0 +1,81 @@
+{
+  "paper_id": "ProbSynth23",
+  "source_sha256": "72ebbe0c66f63e44254f0150f8c31c4986a1e4a7a053f1bb878f475ff0d612c6",
+  "library_commit": "426a3a799db2c06553be3c9b7fbc30a528fd8d10",
+  "consumer": "verification/Batch12Consumer.lean",
+  "source_version": "2301.06307v2",
+  "dimensions": {
+    "math": {
+      "target": "The source studies how cancellation between small unitary errors can improve the order of synthesis accuracy. The source provides the worst-case approximation bounds and an algorithm for computing and sampling mixtures.",
+      "boundary": "§4, quadratic accuracy and Theorem 4.3. For a symmetric scalar phase pair, the averaged factor is its cosine. In that scalar model the averaged error is exactly half the squared coherent single-shift error. The worst-case diamond-norm guarantee and optimality remain open. Theorem 4.3 and §5, approximation and semidefinite programming. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ProbSynth23.meanPhase_eq_cos": {
+              "coverage": "restricted",
+              "note": "For a symmetric scalar phase pair, the averaged factor is its cosine."
+            },
+            "QatlibQuantumCircuits.ProbSynth23.mixed_phase_quadratic": {
+              "coverage": "restricted",
+              "note": "In that scalar model the averaged error is exactly half the squared coherent single-shift error. The worst-case diamond-norm guarantee and optimality remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source provides the worst-case approximation bounds and an algorithm for computing and sampling mixtures.",
+      "boundary": "Theorem 4.3 and §5, approximation and semidefinite programming. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source studies how cancellation between small unitary errors can improve the order of synthesis accuracy. The source provides the worst-case approximation bounds and an algorithm for computing and sampling mixtures.",
+      "boundary": "§4, quadratic accuracy and Theorem 4.3. For a symmetric scalar phase pair, the averaged factor is its cosine. In that scalar model the averaged error is exactly half the squared coherent single-shift error. The worst-case diamond-norm guarantee and optimality remain open. Theorem 4.3 and §5, approximation and semidefinite programming. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ProbSynth23.meanPhase_eq_cos": {
+              "coverage": "restricted",
+              "note": "For a symmetric scalar phase pair, the averaged factor is its cosine."
+            },
+            "QatlibQuantumCircuits.ProbSynth23.mixed_phase_quadratic": {
+              "coverage": "restricted",
+              "note": "In that scalar model the averaged error is exactly half the squared coherent single-shift error. The worst-case diamond-norm guarantee and optimality remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source provides the worst-case approximation bounds and an algorithm for computing and sampling mixtures.",
+      "boundary": "Theorem 4.3 and §5, approximation and semidefinite programming. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

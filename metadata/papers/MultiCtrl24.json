@@ -1,0 +1,123 @@
+{
+  "id": "MultiCtrl24",
+  "cite_key": "MultiCtrl24",
+  "title": "Low-depth Quantum Circuit Decomposition of Multi-controlled Gates",
+  "authors": [
+    "Thiago Melo D. Azevedo",
+    "Jefferson D. S. Silva",
+    "Adenilton J. da Silva"
+  ],
+  "year": "2024",
+  "arxiv_id": "2407.05162",
+  "summary": "Optimizes recursive decompositions of multi-controlled gates and their circuit depth.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2407.05162v1",
+    "version": "v1",
+    "sha256": "b42bd6231ce6f525ad3bcf8be175d363e42b70bf159df9716d5e22bd16f4727f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eqs. (2)–(3)",
+      "statement": "The original and improved depth recurrences yield geometric growth in dyadic levels, with a smaller characteristic base in the optimized model.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–3 and circuit construction",
+      "statement": "The paper constructs exact and approximate multi-controlled circuits, uses cancellations in the recursion and derives complexity and resource bounds.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.MultiCtrl24.dyadic_depth_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "The original recurrence has an exact finite shifted bound with base eight."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.MultiCtrl24.optimized_dyadic_depth_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "A uniform bound on the constant overhead yields the exact dyadic bound with positive characteristic base 2 plus square root 26. The derivation of the circuit recurrences is outside these theorems."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The original and improved depth recurrences yield geometric growth in dyadic levels, with a smaller characteristic base in the optimized model. The paper constructs exact and approximate multi-controlled circuits, uses cancellations in the recursion and derives complexity and resource bounds.",
+      "boundary": "§II, Eqs. (2)–(3). The original recurrence has an exact finite shifted bound with base eight. A uniform bound on the constant overhead yields the exact dyadic bound with positive characteristic base 2 plus square root 26. The derivation of the circuit recurrences is outside these theorems. Theorems 1–3 and circuit construction. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MultiCtrl24.dyadic_depth_bound",
+          "coverage": "restricted",
+          "note": "The original recurrence has an exact finite shifted bound with base eight."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MultiCtrl24.optimized_dyadic_depth_bound",
+          "coverage": "restricted",
+          "note": "A uniform bound on the constant overhead yields the exact dyadic bound with positive characteristic base 2 plus square root 26. The derivation of the circuit recurrences is outside these theorems."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "The original and improved depth recurrences yield geometric growth in dyadic levels, with a smaller characteristic base in the optimized model. The paper constructs exact and approximate multi-controlled circuits, uses cancellations in the recursion and derives complexity and resource bounds.",
+      "boundary": "§II, Eqs. (2)–(3). The original recurrence has an exact finite shifted bound with base eight. A uniform bound on the constant overhead yields the exact dyadic bound with positive characteristic base 2 plus square root 26. The derivation of the circuit recurrences is outside these theorems. Theorems 1–3 and circuit construction. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MultiCtrl24.dyadic_depth_bound",
+          "coverage": "restricted",
+          "note": "The original recurrence has an exact finite shifted bound with base eight."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MultiCtrl24.optimized_dyadic_depth_bound",
+          "coverage": "restricted",
+          "note": "A uniform bound on the constant overhead yields the exact dyadic bound with positive characteristic base 2 plus square root 26. The derivation of the circuit recurrences is outside these theorems."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The paper constructs exact and approximate multi-controlled circuits, uses cancellations in the recursion and derives complexity and resource bounds.",
+      "boundary": "Theorems 1–3 and circuit construction. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The original and improved depth recurrences yield geometric growth in dyadic levels, with a smaller characteristic base in the optimized model. The paper constructs exact and approximate multi-controlled circuits, uses cancellations in the recursion and derives complexity and resource bounds.",
+      "boundary": "§II, Eqs. (2)–(3). The original recurrence has an exact finite shifted bound with base eight. A uniform bound on the constant overhead yields the exact dyadic bound with positive characteristic base 2 plus square root 26. The derivation of the circuit recurrences is outside these theorems. Theorems 1–3 and circuit construction. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MultiCtrl24.dyadic_depth_bound",
+          "coverage": "restricted",
+          "note": "The original recurrence has an exact finite shifted bound with base eight."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MultiCtrl24.optimized_dyadic_depth_bound",
+          "coverage": "restricted",
+          "note": "A uniform bound on the constant overhead yields the exact dyadic bound with positive characteristic base 2 plus square root 26. The derivation of the circuit recurrences is outside these theorems."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "426a3a799db2c06553be3c9b7fbc30a528fd8d10"
+  }
+}

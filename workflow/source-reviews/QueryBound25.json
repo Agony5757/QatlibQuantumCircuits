@@ -1,0 +1,74 @@
+{
+  "paper_id": "QueryBound25",
+  "source_sha256": "3868ffe8f6a7a8fc470b86a690bbc2a3e2baf23b893b364ba6f82ef4fb64cf2e",
+  "library_commit": "426a3a799db2c06553be3c9b7fbc30a528fd8d10",
+  "consumer": "verification/Batch12Consumer.lean",
+  "source_version": "2508.13215v2",
+  "dimensions": {
+    "math": {
+      "target": "The signed sample sum is a sum of blocks over the chosen subset, bounded by the sum of norms of all blocks. The source applies probabilistic operator estimates and additional structure to bound the deviation and derive query consequences.",
+      "boundary": "§5.2, linearization over subsets. For any real module, reordering the finite sums yields the displayed decomposition. In a normed additive group the triangle bound holds uniformly over every finite subset. §§5.3–6, probability and query bounds. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.QueryBound25.signed_block_sum": {
+              "coverage": "full",
+              "note": "For any real module, reordering the finite sums yields the displayed decomposition."
+            },
+            "QatlibQuantumCircuits.QueryBound25.subset_norm_le": {
+              "coverage": "full",
+              "note": "In a normed additive group the triangle bound holds uniformly over every finite subset."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source applies probabilistic operator estimates and additional structure to bound the deviation and derive query consequences.",
+      "boundary": "§§5.3–6, probability and query bounds. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The source analyzes deviations and query lower bounds, without proposing a circuit-level synthesis or decomposition objective.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "The signed sample sum is a sum of blocks over the chosen subset, bounded by the sum of norms of all blocks. The source applies probabilistic operator estimates and additional structure to bound the deviation and derive query consequences.",
+      "boundary": "§5.2, linearization over subsets. For any real module, reordering the finite sums yields the displayed decomposition. In a normed additive group the triangle bound holds uniformly over every finite subset. §§5.3–6, probability and query bounds. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.QueryBound25.signed_block_sum": {
+              "coverage": "full",
+              "note": "For any real module, reordering the finite sums yields the displayed decomposition."
+            },
+            "QatlibQuantumCircuits.QueryBound25.subset_norm_le": {
+              "coverage": "full",
+              "note": "In a normed additive group the triangle bound holds uniformly over every finite subset."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

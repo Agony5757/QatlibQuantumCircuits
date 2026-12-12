@@ -1,0 +1,92 @@
+{
+  "id": "DickeSplit25",
+  "cite_key": "DickeSplit25",
+  "title": "Depth-Efficient Quantum Circuit Synthesis for Deterministic Dicke State Preparation",
+  "authors": [
+    "Pei Yuan",
+    "Shengyu Zhang"
+  ],
+  "year": "2025",
+  "arxiv_id": "2505.15413",
+  "summary": "Provides deterministic Dicke-state preparation circuits and parallel implementations.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2505.15413v1",
+    "version": "v1",
+    "sha256": "508795a8722b43cfc45816ea22f20b038bb10d53d7067748bcfff340e5b0fcd5"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, divide-unitary amplitude formula and Lemma 8",
+      "statement": "The excitation split has amplitudes given by square roots of normalized binomial products.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, Theorems 13–14 and supporting lemmas",
+      "statement": "The source implements the split and state preparation with stated ancilla, depth and locality constraints.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DickeSplit25.divide_weights_normalized",
+      "claims": [
+        "c001"
+      ],
+      "note": "Vandermonde's identity proves that the squared divide amplitudes sum to one for every feasible total excitation count. The preparation circuit and layout remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The excitation split has amplitudes given by square roots of normalized binomial products. The source implements the split and state preparation with stated ancilla, depth and locality constraints.",
+      "boundary": "§II, divide-unitary amplitude formula and Lemma 8. Vandermonde's identity proves that the squared divide amplitudes sum to one for every feasible total excitation count. The preparation circuit and layout remain open. §§III–IV, Theorems 13–14 and supporting lemmas. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DickeSplit25.divide_weights_normalized",
+          "coverage": "restricted",
+          "note": "Vandermonde's identity proves that the squared divide amplitudes sum to one for every feasible total excitation count. The preparation circuit and layout remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source implements the split and state preparation with stated ancilla, depth and locality constraints.",
+      "boundary": "§§III–IV, Theorems 13–14 and supporting lemmas. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The excitation split has amplitudes given by square roots of normalized binomial products. The source implements the split and state preparation with stated ancilla, depth and locality constraints.",
+      "boundary": "§II, divide-unitary amplitude formula and Lemma 8. Vandermonde's identity proves that the squared divide amplitudes sum to one for every feasible total excitation count. The preparation circuit and layout remain open. §§III–IV, Theorems 13–14 and supporting lemmas. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DickeSplit25.divide_weights_normalized",
+          "coverage": "restricted",
+          "note": "Vandermonde's identity proves that the squared divide amplitudes sum to one for every feasible total excitation count. The preparation circuit and layout remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source implements the split and state preparation with stated ancilla, depth and locality constraints.",
+      "boundary": "§§III–IV, Theorems 13–14 and supporting lemmas. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "426a3a799db2c06553be3c9b7fbc30a528fd8d10"
+  }
+}
