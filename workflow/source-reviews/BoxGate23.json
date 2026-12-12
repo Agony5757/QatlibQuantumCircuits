@@ -1,0 +1,74 @@
+{
+  "paper_id": "BoxGate23",
+  "source_sha256": "1b99364b30de7c773096a0a375a55a41de64abb742107dc83005b3e4dca49c92",
+  "library_commit": "426a3a799db2c06553be3c9b7fbc30a528fd8d10",
+  "consumer": "verification/Batch12Consumer.lean",
+  "source_version": "2304.03967v3",
+  "dimensions": {
+    "math": {
+      "target": "The first-order matrix coefficients are assembled from the exact overlap integral of three box eigenfunctions. The source derives evolution approximations, designs potentials and evaluates functional costs and numerical gate agreement.",
+      "boundary": "Eq. (13) and the displayed triple-sine overlap. If the sum of frequency indices is even, reflection in the midpoint negates the integrand. The exact integral in that case vanishes by symmetry. The time-dependent perturbation and numerical optimization are separate. §§2–4, perturbative evolution and gate design. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.BoxGate23.overlap_reflect": {
+              "coverage": "restricted",
+              "note": "If the sum of frequency indices is even, reflection in the midpoint negates the integrand."
+            },
+            "QatlibQuantumCircuits.BoxGate23.even_triple_coefficient_zero": {
+              "coverage": "restricted",
+              "note": "The exact integral in that case vanishes by symmetry. The time-dependent perturbation and numerical optimization are separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The work derives a perturbative expansion and numerical fit without a gate-synthesis complexity law.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The first-order matrix coefficients are assembled from the exact overlap integral of three box eigenfunctions. The source derives evolution approximations, designs potentials and evaluates functional costs and numerical gate agreement.",
+      "boundary": "Eq. (13) and the displayed triple-sine overlap. If the sum of frequency indices is even, reflection in the midpoint negates the integrand. The exact integral in that case vanishes by symmetry. The time-dependent perturbation and numerical optimization are separate. §§2–4, perturbative evolution and gate design. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.BoxGate23.overlap_reflect": {
+              "coverage": "restricted",
+              "note": "If the sum of frequency indices is even, reflection in the midpoint negates the integrand."
+            },
+            "QatlibQuantumCircuits.BoxGate23.even_triple_coefficient_zero": {
+              "coverage": "restricted",
+              "note": "The exact integral in that case vanishes by symmetry. The time-dependent perturbation and numerical optimization are separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source derives evolution approximations, designs potentials and evaluates functional costs and numerical gate agreement.",
+      "boundary": "§§2–4, perturbative evolution and gate design. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

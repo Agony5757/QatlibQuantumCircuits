@@ -1,4 +1,20 @@
 {
+  "QatlibQuantumCircuits.AbInitio22.exists_nonincreasing_choice": {
+    "file": "QatlibQuantumCircuits/Papers/AbInitio22/HillClimb.lean",
+    "module": "QatlibQuantumCircuits.Papers.AbInitio22.HillClimb",
+    "note": "Among finitely many trials and the incumbent, there is an objective\nminimizer whose value is no larger than that of the incumbent.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AbInitio22"
+      }
+    ],
+    "statement": "theorem exists_nonincreasing_choice : ∀ {State : Type u_1} {Cost : Type u_2} [inst : DecidableEq State] [inst_1 : LinearOrder Cost] (trials : Finset State)\n  (incumbent : State) (objective : State → Cost),\n  ∃ selected ∈ insert incumbent trials,\n    objective selected ≤ objective incumbent ∧ ∀ trial ∈ trials, objective selected ≤ objective trial",
+    "statement_sha256": "e2d04a7b77187f2158485b5e9fd1bf5fd564a0206610feb0aa1acf87cf27ea4b"
+  },
   "QatlibQuantumCircuits.AdaptiveComp22.fidelity_gap": {
     "file": "QatlibQuantumCircuits/Papers/AdaptiveComp22/FidelityGap.lean",
     "module": "QatlibQuantumCircuits.Papers.AdaptiveComp22.FidelityGap",
@@ -229,6 +245,38 @@
     "statement": "theorem blockX_mul : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (A B : Matrix I I ℂ),\n  QatlibQuantumCircuits.BlockZxz15.blockX A * QatlibQuantumCircuits.BlockZxz15.blockX B =\n    QatlibQuantumCircuits.BlockZxz15.blockX (A * B)",
     "statement_sha256": "1f23703bb4d26df1b41e8e04e23b312c6b41c8baa5184d0dab3faf1ccd342799"
   },
+  "QatlibQuantumCircuits.BoxGate23.even_triple_coefficient_zero": {
+    "file": "QatlibQuantumCircuits/Papers/BoxGate23/SineReflection.lean",
+    "module": "QatlibQuantumCircuits.Papers.BoxGate23.SineReflection",
+    "note": "The exact coupling coefficient vanishes in the even-sum case.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BoxGate23"
+      }
+    ],
+    "statement": "theorem even_triple_coefficient_zero : ∀ (n m p : ℕ), Even (n + m + p) → 2 * ∫ (x : ℝ) in 0..1, QatlibQuantumCircuits.BoxGate23.overlap n m p x = 0",
+    "statement_sha256": "3b512db4f2111d4185bbae5a21826aa30ad138308eb654be55771672c02924b0"
+  },
+  "QatlibQuantumCircuits.BoxGate23.overlap_reflect": {
+    "file": "QatlibQuantumCircuits/Papers/BoxGate23/SineReflection.lean",
+    "module": "QatlibQuantumCircuits.Papers.BoxGate23.SineReflection",
+    "note": "At even sum of indices, reflection in the midpoint negates the integrand.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BoxGate23"
+      }
+    ],
+    "statement": "theorem overlap_reflect : ∀ (n m p : ℕ),\n  Even (n + m + p) →\n    ∀ (x : ℝ), QatlibQuantumCircuits.BoxGate23.overlap n m p (1 - x) = -QatlibQuantumCircuits.BoxGate23.overlap n m p x",
+    "statement_sha256": "477c723c93ed253dae431a191b9f06d5336f1012c5367356518b089dd5ddaf33"
+  },
   "QatlibQuantumCircuits.CartanQsd08.factor_square": {
     "file": "QatlibQuantumCircuits/Papers/CartanQsd08/SquareFactor.lean",
     "module": "QatlibQuantumCircuits.Papers.CartanQsd08.SquareFactor",
@@ -260,6 +308,22 @@
     ],
     "statement": "theorem squares_agree : ∀ {G : Type u_1} [inst : Group G] (θ : G →* G) {K L M N : G},\n  θ K = K → θ L = L → θ M = M⁻¹ → θ N = N⁻¹ → K * M = L * N → M ^ 2 = N ^ 2",
     "statement_sha256": "29cbe44088c63289a7cd3db21ba1b816cc685559a18b604fd39c33ea80cdf1b4"
+  },
+  "QatlibQuantumCircuits.CartanRec25.cartan_square": {
+    "file": "QatlibQuantumCircuits/Papers/CartanRec25/CartanSquare.lean",
+    "module": "QatlibQuantumCircuits.Papers.CartanRec25.CartanSquare",
+    "note": "Applying the involution to the inverse cancels the right fixed factor\nand reveals the square of the abelian factor up to conjugation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CartanRec25"
+      }
+    ],
+    "statement": "theorem cartan_square : ∀ {G : Type u_1} [inst : Group G] (theta : G ≃* G) (left middle right : G),\n  theta left = left →\n    theta middle = middle⁻¹ →\n      theta right = right → left * middle * right * theta (left * middle * right)⁻¹ = left * middle ^ 2 * left⁻¹",
+    "statement_sha256": "71f6d1f9cb3cb76e524f6d73cf148e9ef6555554febeb76a09ccafcab6420428"
   },
   "QatlibQuantumCircuits.ChannelSk13.conjugation_error_le": {
     "file": "QatlibQuantumCircuits/Papers/ChannelSk13/DilationError.lean",
@@ -797,6 +861,22 @@
     ],
     "statement": "theorem diagonal_mass : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (U : Matrix I I ℂ),\n  U * U.conjTranspose = 1 → ∀ (i : I), Complex.normSq (U i i) = 1 - ∑ j ∈ Finset.univ.erase i, Complex.normSq (U i j)",
     "statement_sha256": "75ace6b866c84edfed8fbd58cb628920d4161f90193cc0e369f8fca24d96472d"
+  },
+  "QatlibQuantumCircuits.DickeSplit25.divide_weights_normalized": {
+    "file": "QatlibQuantumCircuits/Papers/DickeSplit25/DivideWeights.lean",
+    "module": "QatlibQuantumCircuits.Papers.DickeSplit25.DivideWeights",
+    "note": "The squared amplitudes of the divide step sum to one whenever the\ntotal excitation count is within the two block sizes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DickeSplit25"
+      }
+    ],
+    "statement": "theorem divide_weights_normalized : ∀ (m n excitations : ℕ),\n  excitations ≤ m + n →\n    ∑ i ∈ Finset.antidiagonal excitations, √(↑(m.choose i.1) * ↑(n.choose i.2) / ↑((m + n).choose excitations)) ^ 2 = 1",
+    "statement_sha256": "f1190f88fe293c9c199bc932cff7313b713ac859bcbf0db649d1ba3cbdf33a9d"
   },
   "QatlibQuantumCircuits.DiffuseSynth25.infidelity_one": {
     "file": "QatlibQuantumCircuits/Papers/DiffuseSynth25/Infidelity.lean",
@@ -1598,6 +1678,38 @@
     "statement": "theorem identity_closure : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (A : Matrix ι ι ℂ),\n  QatlibQuantumCircuits.ModelCount25.closedWeight A 1 = A.trace",
     "statement_sha256": "4af0f9084ac2a6f8bee7bbc2f688944f2abec431b7a74d9a15c020a521c26105"
   },
+  "QatlibQuantumCircuits.MultiCtrl24.dyadic_depth_bound": {
+    "file": "QatlibQuantumCircuits/Papers/MultiCtrl24/DyadicDepth.lean",
+    "module": "QatlibQuantumCircuits.Papers.MultiCtrl24.DyadicDepth",
+    "note": "The original recurrence gives a shifted geometric bound at every\ndyadic level.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiCtrl24"
+      }
+    ],
+    "statement": "theorem dyadic_depth_bound : ∀ (depth : ℕ → ℕ), (∀ (k : ℕ), depth (k + 1) ≤ 8 * depth k + 4) → ∀ (k : ℕ), 7 * depth k + 4 ≤ 8 ^ k * (7 * depth 0 + 4)",
+    "statement_sha256": "3778fa8566328c18ace95756d2562d02fbef80684f73ce2c7795803a19395763"
+  },
+  "QatlibQuantumCircuits.MultiCtrl24.optimized_dyadic_depth_bound": {
+    "file": "QatlibQuantumCircuits/Papers/MultiCtrl24/DyadicDepth.lean",
+    "module": "QatlibQuantumCircuits.Papers.MultiCtrl24.DyadicDepth",
+    "note": "With constant overhead bounded by `overhead`, the optimized recurrence\nhas an exponential bound in its dyadic level with base `optimizedGrowth`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiCtrl24"
+      }
+    ],
+    "statement": "theorem optimized_dyadic_depth_bound : ∀ (depth : ℕ → ℝ) (budget overhead : ℝ),\n  (∀ (k : ℕ), depth (k + 2) ≤ 4 * depth (k + 1) + 22 * depth k + overhead) →\n    depth 0 + overhead / 25 ≤ budget →\n      depth 1 + overhead / 25 ≤ budget * QatlibQuantumCircuits.MultiCtrl24.optimizedGrowth →\n        ∀ (k : ℕ), depth k + overhead / 25 ≤ budget * QatlibQuantumCircuits.MultiCtrl24.optimizedGrowth ^ k",
+    "statement_sha256": "2ce1ca0aa948100a920a5c3d07897724b1ddd3793692521f1a3cb2a56abfc08d"
+  },
   "QatlibQuantumCircuits.MultiMode25.canonical_split": {
     "file": "QatlibQuantumCircuits/Papers/MultiMode25/SignedColumns.lean",
     "module": "QatlibQuantumCircuits.Papers.MultiMode25.SignedColumns",
@@ -1982,6 +2094,38 @@
     "statement": "theorem eval_injective : ∀ {R : Type u_1} {V : Type u_2} [inst : Ring R] [inst_1 : Fintype V] [DecidableEq V] {A B : Matrix V V R} {a b : V → R},\n  (∀ (x : V → R), QatlibQuantumCircuits.PrimeAffine26.eval A a x = QatlibQuantumCircuits.PrimeAffine26.eval B b x) →\n    A = B ∧ a = b",
     "statement_sha256": "6a8dd213c3a01e375770f912f165398cf0ecacab7b452b4c5db253ce376f5293"
   },
+  "QatlibQuantumCircuits.ProbSynth23.meanPhase_eq_cos": {
+    "file": "QatlibQuantumCircuits/Papers/ProbSynth23/PhaseMixture.lean",
+    "module": "QatlibQuantumCircuits.Papers.ProbSynth23.PhaseMixture",
+    "note": "The imaginary terms cancel for equal positive and negative phase shifts.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ProbSynth23"
+      }
+    ],
+    "statement": "theorem meanPhase_eq_cos : ∀ (angle : ℝ), QatlibQuantumCircuits.ProbSynth23.meanPhase angle = ↑(Real.cos angle)",
+    "statement_sha256": "c420e67f4eec5aeaf47cab1295ae13fb2f4a6e8292a08ca2c0b8aedd69709a2f"
+  },
+  "QatlibQuantumCircuits.ProbSynth23.mixed_phase_quadratic": {
+    "file": "QatlibQuantumCircuits/Papers/ProbSynth23/PhaseMixture.lean",
+    "module": "QatlibQuantumCircuits.Papers.ProbSynth23.PhaseMixture",
+    "note": "The symmetric mixture's scalar error is half the squared magnitude of\nthe coherent single-shift error.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ProbSynth23"
+      }
+    ],
+    "statement": "theorem mixed_phase_quadratic : ∀ (angle : ℝ), ‖1 - QatlibQuantumCircuits.ProbSynth23.meanPhase angle‖ = ‖1 - Complex.exp (↑angle * Complex.I)‖ ^ 2 / 2",
+    "statement_sha256": "35cfc9eae5f92a6c3fe0b2c13dee1a71de2ba62d0c23d9016f3beb7bd6127c96"
+  },
   "QatlibQuantumCircuits.ProjectiveGhz21.fanout_clean": {
     "file": "QatlibQuantumCircuits/Papers/ProjectiveGhz21/StarFanout.lean",
     "module": "QatlibQuantumCircuits.Papers.ProjectiveGhz21.StarFanout",
@@ -2125,6 +2269,38 @@
     ],
     "statement": "theorem sum_transport : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] {d : ℕ} (control target : I) (k : ZMod d)\n  (r x : I → ZMod d),\n  r ⬝ᵥ (Matrix.transvection target control k).mulVec x = Function.update r control (r control + k * r target) ⬝ᵥ x",
     "statement_sha256": "5e7138136fd2af9df5719dca2bfd25eeebf0e033d8481b5629cffc34d02d5c73"
+  },
+  "QatlibQuantumCircuits.QueryBound25.signed_block_sum": {
+    "file": "QatlibQuantumCircuits/Papers/QueryBound25/SubsetDeviation.lean",
+    "module": "QatlibQuantumCircuits.Papers.QueryBound25.SubsetDeviation",
+    "note": "Reordering the sums puts the subset selection outside the signed sample sum.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QueryBound25"
+      }
+    ],
+    "statement": "theorem signed_block_sum : ∀ {ι : Type u_1} {κ : Type u_2} {V : Type u_3} [inst : Fintype κ] [inst_1 : AddCommGroup V] [inst_2 : Module ℝ V]\n  (entries : κ → ι → V) (sign : κ → ℝ) (indices : Finset ι),\n  ∑ k, sign k • ∑ i ∈ indices, entries k i = ∑ i ∈ indices, ∑ k, sign k • entries k i",
+    "statement_sha256": "fab3959238a532e2052972c3ccb53b834f77384de2f977e19d63a38ce097ad2b"
+  },
+  "QatlibQuantumCircuits.QueryBound25.subset_norm_le": {
+    "file": "QatlibQuantumCircuits/Papers/QueryBound25/SubsetDeviation.lean",
+    "module": "QatlibQuantumCircuits.Papers.QueryBound25.SubsetDeviation",
+    "note": "The triangle bound is uniform over every subset of the available blocks.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QueryBound25"
+      }
+    ],
+    "statement": "theorem subset_norm_le : ∀ {ι : Type u_1} {V : Type u_2} [inst : Fintype ι] [inst_1 : NormedAddCommGroup V] (blocks : ι → V)\n  (indices : Finset ι), ‖∑ i ∈ indices, blocks i‖ ≤ ∑ i, ‖blocks i‖",
+    "statement_sha256": "2404197bcaf4ca660a6f0aab64949db75db2846cf938e2b1b4e88055de7a2c19"
   },
   "QatlibQuantumCircuits.QutritNormal18.clock_shift": {
     "file": "QatlibQuantumCircuits/Papers/QutritNormal18/WeylPair.lean",
@@ -2381,6 +2557,22 @@
     ],
     "statement": "theorem trace_conjugateSum : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G] {ι : Type u_2} [inst_2 : Fintype ι] [inst_3 : DecidableEq ι]\n  (representation : G →* (Matrix ι ι ℂ)ˣ) (x : Matrix ι ι ℂ),\n  (QatlibQuantumCircuits.SkIrrep17.conjugateSum representation x).trace = ↑(Fintype.card G) * x.trace",
     "statement_sha256": "bc667b9b7660ddbd07e18b3848f90e6977bb38da409634e157d0f4b207a5cea3"
+  },
+  "QatlibQuantumCircuits.SparseMixed24.component_flip_not_global": {
+    "file": "QatlibQuantumCircuits/Papers/SparseMixed24/GlobalPhaseObstruction.lean",
+    "module": "QatlibQuantumCircuits.Papers.SparseMixed24.GlobalPhaseObstruction",
+    "note": "Flipping the phase of just one of two nonzero components gives a vector\nthat cannot be recovered by a single common scalar.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SparseMixed24"
+      }
+    ],
+    "statement": "theorem component_flip_not_global : ∀ (a b : ℂ), a ≠ 0 → b ≠ 0 → ¬∃ phase, a = phase * -a ∧ b = phase * b",
+    "statement_sha256": "e977b421893be4913f5e30009803f3ac4bc2d0a4803706c7a4ad263bf5cb4cb9"
   },
   "QatlibQuantumCircuits.SpinCoupling13.pulseTime_neg": {
     "file": "QatlibQuantumCircuits/Papers/SpinCoupling13/PulseDuration.lean",

@@ -1,0 +1,73 @@
+{
+  "paper_id": "SparseMixed24",
+  "source_sha256": "cac9f8205eb1e9126b559f463e0316f919dff01c6f2007c635379bbbfe5a1bb6",
+  "library_commit": "426a3a799db2c06553be3c9b7fbc30a528fd8d10",
+  "consumer": "verification/Batch12Consumer.lean",
+  "source_version": "2403.19172v2",
+  "dimensions": {
+    "math": {
+      "target": "A relative phase between two nonzero coherent components cannot in general be removed by a common global scalar. The source constructs mixed-state preparation methods and analyzes resource benefits with sparsity and accuracy.",
+      "boundary": "Theorem 1, relative phase in the no-superposition argument. For two nonzero coordinates over the complex numbers, flipping only one component cannot be repaired by multiplying both by any common scalar. The operational no-superposition theorem is separate. §§III–V, mixture construction and sparse synthesis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SparseMixed24.component_flip_not_global": {
+              "coverage": "restricted",
+              "note": "For two nonzero coordinates over the complex numbers, flipping only one component cannot be repaired by multiplying both by any common scalar. The operational no-superposition theorem is separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source constructs mixed-state preparation methods and analyzes resource benefits with sparsity and accuracy.",
+      "boundary": "§§III–V, mixture construction and sparse synthesis. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A relative phase between two nonzero coherent components cannot in general be removed by a common global scalar. The source constructs mixed-state preparation methods and analyzes resource benefits with sparsity and accuracy.",
+      "boundary": "Theorem 1, relative phase in the no-superposition argument. For two nonzero coordinates over the complex numbers, flipping only one component cannot be repaired by multiplying both by any common scalar. The operational no-superposition theorem is separate. §§III–V, mixture construction and sparse synthesis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SparseMixed24.component_flip_not_global": {
+              "coverage": "restricted",
+              "note": "For two nonzero coordinates over the complex numbers, flipping only one component cannot be repaired by multiplying both by any common scalar. The operational no-superposition theorem is separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source constructs mixed-state preparation methods and analyzes resource benefits with sparsity and accuracy.",
+      "boundary": "§§III–V, mixture construction and sparse synthesis. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

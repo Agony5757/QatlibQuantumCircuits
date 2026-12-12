@@ -1,4 +1,23 @@
 {
+  "AbInitio22": {
+    "arxiv_id": "2206.11245",
+    "authors": [
+      "Richard Meister",
+      "Cica Gustiani",
+      "Simon C. Benjamin"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1088/1367-2630/ace077",
+    "file": "metadata/papers/AbInitio22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.AbInitio22.HillClimb"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Exploring ab initio machine synthesis of quantum circuits",
+    "year": "2022"
+  },
   "AdaptiveComp22": {
     "arxiv_id": "2203.04426",
     "authors": [
@@ -144,6 +163,22 @@
     "title": "The block-ZXZ synthesis of an arbitrary quantum circuit",
     "year": "2016"
   },
+  "BoxGate23": {
+    "arxiv_id": "2304.03967",
+    "authors": [
+      "Kumar Gautam"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/BoxGate23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.BoxGate23.SineReflection"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Quantum gate synthesis by small perturbation of a free particle in a box with electric field",
+    "year": "2023"
+  },
   "CartanQsd08": {
     "arxiv_id": "0806.4015",
     "authors": [
@@ -161,6 +196,26 @@
     "theorems": 2,
     "title": "Constructive Quantum Shannon Decomposition from Cartan Involutions",
     "year": "2008"
+  },
+  "CartanRec25": {
+    "arxiv_id": "2503.19014",
+    "authors": [
+      "David Wierichs",
+      "Maxwell West",
+      "Roy T. Forestano",
+      "M. Cerezo",
+      "Nathan Killoran"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/CartanRec25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CartanRec25.CartanSquare"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Recursive Cartan decompositions for unitary synthesis",
+    "year": "2025"
   },
   "ChannelSk13": {
     "arxiv_id": "1305.2783",
@@ -445,6 +500,23 @@
     "supplemental_results": 0,
     "theorems": 2,
     "title": "High-Precision Multi-Qubit Clifford+T Synthesis by Unitary Diagonalization",
+    "year": "2025"
+  },
+  "DickeSplit25": {
+    "arxiv_id": "2505.15413",
+    "authors": [
+      "Pei Yuan",
+      "Shengyu Zhang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/DickeSplit25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.DickeSplit25.DivideWeights"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Depth-Efficient Quantum Circuit Synthesis for Deterministic Dicke State Preparation",
     "year": "2025"
   },
   "DiffuseSynth25": {
@@ -975,6 +1047,24 @@
     "title": "Reducing Quantum Circuit Synthesis to #SAT",
     "year": "2025"
   },
+  "MultiCtrl24": {
+    "arxiv_id": "2407.05162",
+    "authors": [
+      "Thiago Melo D. Azevedo",
+      "Jefferson D. S. Silva",
+      "Adenilton J. da Silva"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/MultiCtrl24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.MultiCtrl24.DyadicDepth"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Low-depth Quantum Circuit Decomposition of Multi-controlled Gates",
+    "year": "2024"
+  },
   "MultiMode25": {
     "arxiv_id": "2502.13302",
     "authors": [
@@ -1194,6 +1284,25 @@
     "title": "Completeness for Prime-Dimensional Phase-Affine Circuits",
     "year": "2026"
   },
+  "ProbSynth23": {
+    "arxiv_id": "2301.06307",
+    "authors": [
+      "Seiseki Akibue",
+      "Go Kato",
+      "Seiichiro Tani"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1145/3663576",
+    "file": "metadata/papers/ProbSynth23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ProbSynth23.PhaseMixture"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Probabilistic unitary synthesis with optimal accuracy",
+    "year": "2024"
+  },
   "ProjectiveGhz21": {
     "arxiv_id": "2104.13297",
     "authors": [
@@ -1299,6 +1408,22 @@
     "supplemental_results": 0,
     "theorems": 1,
     "title": "Quantum circuit synthesis with qudit phase gadget method",
+    "year": "2025"
+  },
+  "QueryBound25": {
+    "arxiv_id": "2508.13215",
+    "authors": [
+      "Eric Huang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/QueryBound25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QueryBound25.SubsetDeviation"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A 1.5-Query Lower Bound for the Unitary Synthesis Problem",
     "year": "2025"
   },
   "QutritNormal18": {
@@ -1478,6 +1603,24 @@
     "theorems": 4,
     "title": "Trading inverses for an irrep in the Solovay-Kitaev theorem",
     "year": "2018"
+  },
+  "SparseMixed24": {
+    "arxiv_id": "2403.19172",
+    "authors": [
+      "Bo-Hung Chen",
+      "Dah-Wei Chiou",
+      "Jie-Hong Roland Jiang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/SparseMixed24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SparseMixed24.GlobalPhaseObstruction"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Quantum circuit synthesis for the preparation of arbitrary and highly sparse mixed quantum states",
+    "year": "2026"
   },
   "SpinCoupling13": {
     "arxiv_id": "1309.3837",

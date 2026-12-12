@@ -1,0 +1,95 @@
+{
+  "id": "CartanRec25",
+  "cite_key": "CartanRec25",
+  "title": "Recursive Cartan decompositions for unitary synthesis",
+  "authors": [
+    "David Wierichs",
+    "Maxwell West",
+    "Roy T. Forestano",
+    "M. Cerezo",
+    "Nathan Killoran"
+  ],
+  "year": "2025",
+  "arxiv_id": "2503.19014",
+  "summary": "Uses repeated Cartan decompositions to organize unitary synthesis.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2503.19014v2",
+    "version": "v2",
+    "sha256": "f3e03579d72fd8995ff8c24d06da67c120d6735de5b505cb933a12efd910c300"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II.B and §III.B, fixed and inverted factors of a Cartan involution",
+      "statement": "The two subgroup factors are fixed by the involution and the abelian factor is sent to its inverse.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II–IV, recursive decomposition and resources",
+      "statement": "The source classifies choices of recursive decompositions and compares the resulting unitary-synthesis resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CartanRec25.cartan_square",
+      "claims": [
+        "c001"
+      ],
+      "note": "In any group, the fixed and inverted hypotheses give the product identity isolating the squared abelian factor. Existence of the factorization and its circuit realization remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The two subgroup factors are fixed by the involution and the abelian factor is sent to its inverse. The source classifies choices of recursive decompositions and compares the resulting unitary-synthesis resources.",
+      "boundary": "§II.B and §III.B, fixed and inverted factors of a Cartan involution. In any group, the fixed and inverted hypotheses give the product identity isolating the squared abelian factor. Existence of the factorization and its circuit realization remain open. §§II–IV, recursive decomposition and resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CartanRec25.cartan_square",
+          "coverage": "restricted",
+          "note": "In any group, the fixed and inverted hypotheses give the product identity isolating the squared abelian factor. Existence of the factorization and its circuit realization remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source classifies choices of recursive decompositions and compares the resulting unitary-synthesis resources.",
+      "boundary": "§§II–IV, recursive decomposition and resources. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The two subgroup factors are fixed by the involution and the abelian factor is sent to its inverse. The source classifies choices of recursive decompositions and compares the resulting unitary-synthesis resources.",
+      "boundary": "§II.B and §III.B, fixed and inverted factors of a Cartan involution. In any group, the fixed and inverted hypotheses give the product identity isolating the squared abelian factor. Existence of the factorization and its circuit realization remain open. §§II–IV, recursive decomposition and resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CartanRec25.cartan_square",
+          "coverage": "restricted",
+          "note": "In any group, the fixed and inverted hypotheses give the product identity isolating the squared abelian factor. Existence of the factorization and its circuit realization remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source classifies choices of recursive decompositions and compares the resulting unitary-synthesis resources.",
+      "boundary": "§§II–IV, recursive decomposition and resources. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "426a3a799db2c06553be3c9b7fbc30a528fd8d10"
+  }
+}

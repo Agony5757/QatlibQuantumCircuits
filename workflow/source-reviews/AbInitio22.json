@@ -1,0 +1,66 @@
+{
+  "paper_id": "AbInitio22",
+  "source_sha256": "2630c0273222e39fd6d710279d9bc872541d8d27d4c4a1abfb240feb2424fdc2",
+  "library_commit": "426a3a799db2c06553be3c9b7fbc30a528fd8d10",
+  "consumer": "verification/Batch12Consumer.lean",
+  "source_version": "2206.11245v1",
+  "dimensions": {
+    "math": {
+      "target": "The hill-climbing scheme compares objective values in a finite local neighborhood and retains a better circuit when available. The source constructs circuit search methods and compares their convergence, energy and circuit resources on finite examples.",
+      "boundary": "§III.F.1, hill climbing and Algorithm 3. For any finite candidate set and ordered score, including the incumbent ensures a minimum no worse than the incumbent and no worse than every sampled candidate. §§III–IV, gate removal, searches and circuit benchmarks. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AbInitio22.exists_nonincreasing_choice": {
+              "coverage": "restricted",
+              "note": "For any finite candidate set and ordered score, including the incumbent ensures a minimum no worse than the incumbent and no worse than every sampled candidate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The proposed techniques are compared in finite circuit experiments without an asymptotic synthesis guarantee.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The hill-climbing scheme compares objective values in a finite local neighborhood and retains a better circuit when available. The source constructs circuit search methods and compares their convergence, energy and circuit resources on finite examples.",
+      "boundary": "§III.F.1, hill climbing and Algorithm 3. For any finite candidate set and ordered score, including the incumbent ensures a minimum no worse than the incumbent and no worse than every sampled candidate. §§III–IV, gate removal, searches and circuit benchmarks. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AbInitio22.exists_nonincreasing_choice": {
+              "coverage": "restricted",
+              "note": "For any finite candidate set and ordered score, including the incumbent ensures a minimum no worse than the incumbent and no worse than every sampled candidate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source constructs circuit search methods and compares their convergence, energy and circuit resources on finite examples.",
+      "boundary": "§§III–IV, gate removal, searches and circuit benchmarks. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

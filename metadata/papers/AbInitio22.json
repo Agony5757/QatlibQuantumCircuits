@@ -1,0 +1,92 @@
+{
+  "id": "AbInitio22",
+  "cite_key": "AbInitio22",
+  "title": "Exploring ab initio machine synthesis of quantum circuits",
+  "authors": [
+    "Richard Meister",
+    "Cica Gustiani",
+    "Simon C. Benjamin"
+  ],
+  "year": "2022",
+  "arxiv_id": "2206.11245",
+  "doi": "10.1088/1367-2630/ace077",
+  "summary": "Explores machine discovery of quantum circuits through finite neighborhoods and numerical optimization.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2206.11245v1",
+    "version": "v1",
+    "sha256": "2630c0273222e39fd6d710279d9bc872541d8d27d4c4a1abfb240feb2424fdc2"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III.F.1, hill climbing and Algorithm 3",
+      "statement": "The hill-climbing scheme compares objective values in a finite local neighborhood and retains a better circuit when available.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, gate removal, searches and circuit benchmarks",
+      "statement": "The source constructs circuit search methods and compares their convergence, energy and circuit resources on finite examples.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.AbInitio22.exists_nonincreasing_choice",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any finite candidate set and ordered score, including the incumbent ensures a minimum no worse than the incumbent and no worse than every sampled candidate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The hill-climbing scheme compares objective values in a finite local neighborhood and retains a better circuit when available. The source constructs circuit search methods and compares their convergence, energy and circuit resources on finite examples.",
+      "boundary": "§III.F.1, hill climbing and Algorithm 3. For any finite candidate set and ordered score, including the incumbent ensures a minimum no worse than the incumbent and no worse than every sampled candidate. §§III–IV, gate removal, searches and circuit benchmarks. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AbInitio22.exists_nonincreasing_choice",
+          "coverage": "restricted",
+          "note": "For any finite candidate set and ordered score, including the incumbent ensures a minimum no worse than the incumbent and no worse than every sampled candidate."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The proposed techniques are compared in finite circuit experiments without an asymptotic synthesis guarantee."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The hill-climbing scheme compares objective values in a finite local neighborhood and retains a better circuit when available. The source constructs circuit search methods and compares their convergence, energy and circuit resources on finite examples.",
+      "boundary": "§III.F.1, hill climbing and Algorithm 3. For any finite candidate set and ordered score, including the incumbent ensures a minimum no worse than the incumbent and no worse than every sampled candidate. §§III–IV, gate removal, searches and circuit benchmarks. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AbInitio22.exists_nonincreasing_choice",
+          "coverage": "restricted",
+          "note": "For any finite candidate set and ordered score, including the incumbent ensures a minimum no worse than the incumbent and no worse than every sampled candidate."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source constructs circuit search methods and compares their convergence, energy and circuit resources on finite examples.",
+      "boundary": "§§III–IV, gate removal, searches and circuit benchmarks. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "426a3a799db2c06553be3c9b7fbc30a528fd8d10"
+  }
+}

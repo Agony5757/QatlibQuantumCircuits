@@ -1,0 +1,111 @@
+{
+  "id": "ProbSynth23",
+  "cite_key": "ProbSynth23",
+  "title": "Probabilistic unitary synthesis with optimal accuracy",
+  "authors": [
+    "Seiseki Akibue",
+    "Go Kato",
+    "Seiichiro Tani"
+  ],
+  "year": "2024",
+  "arxiv_id": "2301.06307",
+  "doi": "10.1145/3663576",
+  "summary": "Bounds the accuracy of probabilistic unitary synthesis and computes suitable mixtures.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2301.06307v2",
+    "version": "v2",
+    "sha256": "72ebbe0c66f63e44254f0150f8c31c4986a1e4a7a053f1bb878f475ff0d612c6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4, quadratic accuracy and Theorem 4.3",
+      "statement": "The source studies how cancellation between small unitary errors can improve the order of synthesis accuracy.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 4.3 and §5, approximation and semidefinite programming",
+      "statement": "The source provides the worst-case approximation bounds and an algorithm for computing and sampling mixtures.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ProbSynth23.meanPhase_eq_cos",
+      "claims": [
+        "c001"
+      ],
+      "note": "For a symmetric scalar phase pair, the averaged factor is its cosine."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ProbSynth23.mixed_phase_quadratic",
+      "claims": [
+        "c001"
+      ],
+      "note": "In that scalar model the averaged error is exactly half the squared coherent single-shift error. The worst-case diamond-norm guarantee and optimality remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The source studies how cancellation between small unitary errors can improve the order of synthesis accuracy. The source provides the worst-case approximation bounds and an algorithm for computing and sampling mixtures.",
+      "boundary": "§4, quadratic accuracy and Theorem 4.3. For a symmetric scalar phase pair, the averaged factor is its cosine. In that scalar model the averaged error is exactly half the squared coherent single-shift error. The worst-case diamond-norm guarantee and optimality remain open. Theorem 4.3 and §5, approximation and semidefinite programming. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ProbSynth23.meanPhase_eq_cos",
+          "coverage": "restricted",
+          "note": "For a symmetric scalar phase pair, the averaged factor is its cosine."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ProbSynth23.mixed_phase_quadratic",
+          "coverage": "restricted",
+          "note": "In that scalar model the averaged error is exactly half the squared coherent single-shift error. The worst-case diamond-norm guarantee and optimality remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source provides the worst-case approximation bounds and an algorithm for computing and sampling mixtures.",
+      "boundary": "Theorem 4.3 and §5, approximation and semidefinite programming. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The source studies how cancellation between small unitary errors can improve the order of synthesis accuracy. The source provides the worst-case approximation bounds and an algorithm for computing and sampling mixtures.",
+      "boundary": "§4, quadratic accuracy and Theorem 4.3. For a symmetric scalar phase pair, the averaged factor is its cosine. In that scalar model the averaged error is exactly half the squared coherent single-shift error. The worst-case diamond-norm guarantee and optimality remain open. Theorem 4.3 and §5, approximation and semidefinite programming. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ProbSynth23.meanPhase_eq_cos",
+          "coverage": "restricted",
+          "note": "For a symmetric scalar phase pair, the averaged factor is its cosine."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ProbSynth23.mixed_phase_quadratic",
+          "coverage": "restricted",
+          "note": "In that scalar model the averaged error is exactly half the squared coherent single-shift error. The worst-case diamond-norm guarantee and optimality remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source provides the worst-case approximation bounds and an algorithm for computing and sampling mixtures.",
+      "boundary": "Theorem 4.3 and §5, approximation and semidefinite programming. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "426a3a799db2c06553be3c9b7fbc30a528fd8d10"
+  }
+}
