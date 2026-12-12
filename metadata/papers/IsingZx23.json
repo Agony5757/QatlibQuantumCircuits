@@ -1,0 +1,106 @@
+{
+  "id": "IsingZx23",
+  "cite_key": "IsingZx23",
+  "title": "The ZX-calculus as a Language for Topological Quantum Computation",
+  "authors": [
+    "Fatimah Rita Ahmadi",
+    "Aleks Kissinger"
+  ],
+  "year": "2023",
+  "arxiv_id": "2211.03855",
+  "doi": "10.1088/1751-8121/acef7e",
+  "summary": "Represents topological quantum gates using ZX and relates braid identities to Euler rewrites.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2211.03855v3",
+    "version": "v3",
+    "sha256": "6cce2037f13baa7a8ec0af42c6ce17b58a344c0bbd02ec7d35505e0803051948"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§VI.B, Eqs. (48) and (49), single-qubit Yang–Baxter relation",
+      "statement": "The logical Ising braid has equal matrices for the two negative quarter-turn chains.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Fibonacci, two-qubit braids and categorical encodings",
+      "statement": "The paper constructs topological circuit representations and analyzes the other braiding cases.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.IsingZx23.positive_quarter_turn_braid",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact positive quarter-turn matrices obey the three-factor interchange identity."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.IsingZx23.ising_yang_baxter",
+      "claims": [
+        "c001"
+      ],
+      "note": "Taking the adjoint proves the negative quarter-turn matrix equality used for the single-qubit Ising relation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The logical Ising braid has equal matrices for the two negative quarter-turn chains. The paper constructs topological circuit representations and analyzes the other braiding cases.",
+      "boundary": "§VI.B, Eqs. (48) and (49), single-qubit Yang–Baxter relation. The exact positive quarter-turn matrices obey the three-factor interchange identity. Taking the adjoint proves the negative quarter-turn matrix equality used for the single-qubit Ising relation. Fibonacci, two-qubit braids and categorical encodings. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.IsingZx23.ising_yang_baxter",
+          "coverage": "full",
+          "note": "Taking the adjoint proves the negative quarter-turn matrix equality used for the single-qubit Ising relation."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.IsingZx23.positive_quarter_turn_braid",
+          "coverage": "full",
+          "note": "The exact positive quarter-turn matrices obey the three-factor interchange identity."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The braid identities and encodings in the source give no asymptotic performance law."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The logical Ising braid has equal matrices for the two negative quarter-turn chains. The paper constructs topological circuit representations and analyzes the other braiding cases.",
+      "boundary": "§VI.B, Eqs. (48) and (49), single-qubit Yang–Baxter relation. The exact positive quarter-turn matrices obey the three-factor interchange identity. Taking the adjoint proves the negative quarter-turn matrix equality used for the single-qubit Ising relation. Fibonacci, two-qubit braids and categorical encodings. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.IsingZx23.ising_yang_baxter",
+          "coverage": "full",
+          "note": "Taking the adjoint proves the negative quarter-turn matrix equality used for the single-qubit Ising relation."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.IsingZx23.positive_quarter_turn_braid",
+          "coverage": "full",
+          "note": "The exact positive quarter-turn matrices obey the three-factor interchange identity."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The braid equivalences do not bound an implementation resource."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6a3d7805de0cf43ea3d1022e5f93635eaef85909"
+  }
+}

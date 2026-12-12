@@ -341,6 +341,38 @@
     "statement": "theorem overlap_reflect : ∀ (n m p : ℕ),\n  Even (n + m + p) →\n    ∀ (x : ℝ), QatlibQuantumCircuits.BoxGate23.overlap n m p (1 - x) = -QatlibQuantumCircuits.BoxGate23.overlap n m p x",
     "statement_sha256": "477c723c93ed253dae431a191b9f06d5336f1012c5367356518b089dd5ddaf33"
   },
+  "QatlibQuantumCircuits.BraidedComp20.two_target_action": {
+    "file": "QatlibQuantumCircuits/Papers/BraidedComp20/TwoTargetCnot.lean",
+    "module": "QatlibQuantumCircuits.Papers.BraidedComp20.TwoTargetCnot",
+    "note": "Executing the two ordinary CNOTs toggles each target by the original control label.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BraidedComp20"
+      }
+    ],
+    "statement": "theorem two_target_action : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (g h : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  g.control = h.control →\n    g.target ≠ h.target →\n      ∀ (x : V → ZMod 2),\n        (h.parity * g.parity).mulVec x = QatlibQuantumCircuits.BraidedComp20.twoTarget g.control g.target h.target x",
+    "statement_sha256": "07111cc03bcec06f7257cee8df42a86b425315834b417bc5cf9b6309395d7cff"
+  },
+  "QatlibQuantumCircuits.BraidedComp20.two_target_commute": {
+    "file": "QatlibQuantumCircuits/Papers/BraidedComp20/TwoTargetCnot.lean",
+    "module": "QatlibQuantumCircuits.Papers.BraidedComp20.TwoTargetCnot",
+    "note": "The order of the two target gates does not change the two-target action.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BraidedComp20"
+      }
+    ],
+    "statement": "theorem two_target_commute : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (g h : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  g.control = h.control → g.target ≠ h.target → h.parity * g.parity = g.parity * h.parity",
+    "statement_sha256": "337d0e42935f343b33ff9cffa46297332906534ee38e6fe5d832c97cd082f917"
+  },
   "QatlibQuantumCircuits.CartanQsd08.factor_square": {
     "file": "QatlibQuantumCircuits/Papers/CartanQsd08/SquareFactor.lean",
     "module": "QatlibQuantumCircuits.Papers.CartanQsd08.SquareFactor",
@@ -2366,6 +2398,38 @@
     "statement": "theorem unitarityDefect_nonneg : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (block : Matrix ι ι ℂ),\n  0 ≤ (QatlibQuantumCircuits.IsingBraid25.unitarityDefect block).re",
     "statement_sha256": "04106a82a6b2e7b2a7088233a1852b592ea1c459dec7b88911bdd1a0474e1977"
   },
+  "QatlibQuantumCircuits.IsingZx23.ising_yang_baxter": {
+    "file": "QatlibQuantumCircuits/Papers/IsingZx23/SingleQubitBraid.lean",
+    "module": "QatlibQuantumCircuits.Papers.IsingZx23.SingleQubitBraid",
+    "note": "Taking adjoints gives the negative quarter-turn chain used for the logical Ising braid.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IsingZx23"
+      }
+    ],
+    "statement": "theorem ising_yang_baxter : QatlibQuantumCircuits.NearOptimal18.phaseZ.conjTranspose * QatlibQuantumCircuits.NearOptimal18.phaseX.conjTranspose *\n    QatlibQuantumCircuits.NearOptimal18.phaseZ.conjTranspose =\n  QatlibQuantumCircuits.NearOptimal18.phaseX.conjTranspose * QatlibQuantumCircuits.NearOptimal18.phaseZ.conjTranspose *\n    QatlibQuantumCircuits.NearOptimal18.phaseX.conjTranspose",
+    "statement_sha256": "eebcb94393c7c7f598ae60846a90766d57c7ec7f0340384d9fc8ee3ad8243426"
+  },
+  "QatlibQuantumCircuits.IsingZx23.positive_quarter_turn_braid": {
+    "file": "QatlibQuantumCircuits/Papers/IsingZx23/SingleQubitBraid.lean",
+    "module": "QatlibQuantumCircuits.Papers.IsingZx23.SingleQubitBraid",
+    "note": "The two positive quarter-turn chains have exactly equal matrices.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IsingZx23"
+      }
+    ],
+    "statement": "theorem positive_quarter_turn_braid : QatlibQuantumCircuits.NearOptimal18.phaseZ * QatlibQuantumCircuits.NearOptimal18.phaseX *\n    QatlibQuantumCircuits.NearOptimal18.phaseZ =\n  QatlibQuantumCircuits.NearOptimal18.phaseX * QatlibQuantumCircuits.NearOptimal18.phaseZ *\n    QatlibQuantumCircuits.NearOptimal18.phaseX",
+    "statement_sha256": "214d9a02b157fe3a982ff4847e7d5e97d45bc75686970f5f028065a8f82f2a94"
+  },
   "QatlibQuantumCircuits.IslandGa21.preferred_tie_iff": {
     "file": "QatlibQuantumCircuits/Papers/IslandGa21/TraceObjective.lean",
     "module": "QatlibQuantumCircuits.Papers.IslandGa21.TraceObjective",
@@ -3166,6 +3230,38 @@
     "statement": "theorem forced_diagonal : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (a : I → ℂ) (i : I) {c : ℂ},\n  c ≠ 0 → ((Matrix.diagonal a).mulVec fun x => c) = Pi.single i 1 → a i = c⁻¹",
     "statement_sha256": "3ea63d31d87807e981e26216a203d964b07ceb40a1b5f64d89e37e03c568123d"
   },
+  "QatlibQuantumCircuits.OptCut24.contract_spider_cut": {
+    "file": "QatlibQuantumCircuits/Papers/OptCut24/SpiderExpansion.lean",
+    "module": "QatlibQuantumCircuits.Papers.OptCut24.SpiderExpansion",
+    "note": "Contracting against a linear environment preserves the exact two-branch expansion.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OptCut24"
+      }
+    ],
+    "statement": "theorem contract_spider_cut : ∀ (n m : ℕ) (phase : ℂ) (contract : Matrix (Fin m → Bool) (Fin n → Bool) ℂ →ₗ[ℂ] ℂ),\n  contract (QatlibQuantumCircuits.Zx.green n m phase) =\n    contract (QatlibQuantumCircuits.OptCut24.branch n m phase false) +\n      contract (QatlibQuantumCircuits.OptCut24.branch n m phase true)",
+    "statement_sha256": "9e7e40571b69b09688173150cceace6687b94c50bf56a9610bf67f5984c330ad"
+  },
+  "QatlibQuantumCircuits.OptCut24.spider_cut": {
+    "file": "QatlibQuantumCircuits/Papers/OptCut24/SpiderExpansion.lean",
+    "module": "QatlibQuantumCircuits.Papers.OptCut24.SpiderExpansion",
+    "note": "Every spider, including the case of no legs, is the sum of the two exact cut branches.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OptCut24"
+      }
+    ],
+    "statement": "theorem spider_cut : ∀ (n m : ℕ) (phase : ℂ),\n  QatlibQuantumCircuits.Zx.green n m phase =\n    QatlibQuantumCircuits.OptCut24.branch n m phase false + QatlibQuantumCircuits.OptCut24.branch n m phase true",
+    "statement_sha256": "307eaa6ccdbe6e9878e067c813feca7e41acd9c6b9b9f040b998fd1394b781bb"
+  },
   "QatlibQuantumCircuits.OptimalDepth21.lightCone_card": {
     "file": "QatlibQuantumCircuits/Papers/OptimalDepth21/LightConeCount.lean",
     "module": "QatlibQuantumCircuits.Papers.OptimalDepth21.LightConeCount",
@@ -3277,6 +3373,38 @@
     ],
     "statement": "theorem reflection_determines_coefficients : ∀ {θ a b c d : ℝ},\n  Real.sin θ ≠ 0 →\n    a + b * Real.sin θ = c + d * Real.sin θ → a + b * Real.sin (-θ) = c + d * Real.sin (-θ) → a = c ∧ b = d",
     "statement_sha256": "a24a6a36880b0bc22ed50456c105187ff2e975cbf3546e560ded3185704dcafb"
+  },
+  "QatlibQuantumCircuits.ParamRewrite25.transformed_difference_not_pi": {
+    "file": "QatlibQuantumCircuits/Papers/ParamRewrite25/PolarObstruction.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParamRewrite25.PolarObstruction",
+    "note": "Even allowing full turns, the angle difference is never congruent to pi.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParamRewrite25"
+      }
+    ],
+    "statement": "theorem transformed_difference_not_pi : ∀ (turn : ℤ),\n  QatlibQuantumCircuits.ParamRewrite25.transformedPhase false -\n      QatlibQuantumCircuits.ParamRewrite25.transformedPhase true ≠\n    Real.pi + ↑turn * (2 * Real.pi)",
+    "statement_sha256": "96155440959ffac076ac454cb0ee37d2b41a758e988fca5eff23d468e920c382"
+  },
+  "QatlibQuantumCircuits.ParamRewrite25.transformed_not_polar": {
+    "file": "QatlibQuantumCircuits/Papers/ParamRewrite25/PolarObstruction.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParamRewrite25.PolarObstruction",
+    "note": "No phase shift makes the two real angles into a polar pair.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParamRewrite25"
+      }
+    ],
+    "statement": "theorem transformed_not_polar : ∀ (a : ℝ), Set.range QatlibQuantumCircuits.ParamRewrite25.transformedPhase ≠ {a, a + Real.pi}",
+    "statement_sha256": "d8a1092dfb2b2ee2bde2ed2f0f2b2ea3d122a53d021f941d7bdeda788c08fa84"
   },
   "QatlibQuantumCircuits.ParityComplex17.parity_dyadic": {
     "file": "QatlibQuantumCircuits/Papers/ParityComplex17/DyadicCoefficients.lean",
@@ -3421,6 +3549,38 @@
     ],
     "statement": "theorem oracle_clean : ∀ {R : Type u_1} [inst : Ring R] [inst_1 : LE R] [inst_2 : DecidableLE R] (i : Fin 4 → R) (w : Fin 6 → R)\n  (threshold : R) (phase : ZMod 2),\n  QatlibQuantumCircuits.Perceptron22.thresholdOracle i w threshold (0, phase) =\n    (0, phase + if threshold ≤ QatlibQuantumCircuits.Perceptron22.output i w then 1 else 0)",
     "statement_sha256": "d52b80411506389d415e6e07fe1cbf5304f5d53005f54b6b8273e8576fa7d1b0"
+  },
+  "QatlibQuantumCircuits.PhaseFreeCss22.phase_fixes_state_iff": {
+    "file": "QatlibQuantumCircuits/Papers/PhaseFreeCss22/SubspaceState.lean",
+    "module": "QatlibQuantumCircuits.Papers.PhaseFreeCss22.SubspaceState",
+    "note": "A phase parity fixes the state exactly when its support is orthogonal to the whole\nsubspace over the binary field.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PhaseFreeCss22"
+      }
+    ],
+    "statement": "theorem phase_fixes_state_iff : ∀ {V : Type u_1} [inst : Fintype V] (S : Submodule (ZMod 2) (V → ZMod 2)) (b : V → ZMod 2),\n  QatlibQuantumCircuits.GraphicalCss23.zAction b (QatlibQuantumCircuits.PhaseFreeCss22.subspaceState S) =\n      QatlibQuantumCircuits.PhaseFreeCss22.subspaceState S ↔\n    ∀ a ∈ S, b ⬝ᵥ a = 0",
+    "statement_sha256": "775dc0ca1da36e799742596dc47a5dd871f168d9a17c9fbb37586bb81a769458"
+  },
+  "QatlibQuantumCircuits.PhaseFreeCss22.shift_fixes_state_iff": {
+    "file": "QatlibQuantumCircuits/Papers/PhaseFreeCss22/SubspaceState.lean",
+    "module": "QatlibQuantumCircuits.Papers.PhaseFreeCss22.SubspaceState",
+    "note": "A shift fixes the subspace state exactly when the shift lies in that subspace.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PhaseFreeCss22"
+      }
+    ],
+    "statement": "theorem shift_fixes_state_iff : ∀ {V : Type u_1} (S : Submodule (ZMod 2) (V → ZMod 2)) (a : V → ZMod 2),\n  QatlibQuantumCircuits.GraphicalCss23.xAction a (QatlibQuantumCircuits.PhaseFreeCss22.subspaceState S) =\n      QatlibQuantumCircuits.PhaseFreeCss22.subspaceState S ↔\n    a ∈ S",
+    "statement_sha256": "f38b2717fc2b9338f242a8b227eb942958322717e8cd4fac84fe012b6c283784"
   },
   "QatlibQuantumCircuits.PivotReal14.pivot_first_endpoint": {
     "file": "QatlibQuantumCircuits/Papers/PivotReal14/PivotNeighborhood.lean",
@@ -4142,6 +4302,38 @@
     "statement": "theorem trivalent_bound : ∀ {a b c R : ℕ}, a ≤ R → b ≤ R → min (a + b) (min (a + c) (b + c)) ≤ 2 * R",
     "statement_sha256": "f4f1d69cece23e2f1e16df6546ae668f69fe1942fecd06e415ef77add0463216"
   },
+  "QatlibQuantumCircuits.RationalZx18.even_cyclotomic_phase_product": {
+    "file": "QatlibQuantumCircuits/Papers/RationalZx18/CyclotomicProduct.lean",
+    "module": "QatlibQuantumCircuits.Papers.RationalZx18.CyclotomicProduct",
+    "note": "For an even order the same exact product acquires the opposite sign.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RationalZx18"
+      }
+    ],
+    "statement": "theorem even_cyclotomic_phase_product : ∀ (n : ℕ), 0 < n → Even n → ∀ (phase : ℂ), ∏ w ∈ Polynomial.nthRootsFinset n 1, (1 + w * phase) = 1 - phase ^ n",
+    "statement_sha256": "7e059a6f7bf600c6c64fd38a753b5e4925ada379a46419cbc84ae176798479ab"
+  },
+  "QatlibQuantumCircuits.RationalZx18.odd_cyclotomic_phase_product": {
+    "file": "QatlibQuantumCircuits/Papers/RationalZx18/CyclotomicProduct.lean",
+    "module": "QatlibQuantumCircuits.Papers.RationalZx18.CyclotomicProduct",
+    "note": "The phase factors of the odd-order supplementarity rule multiply to the collapsed\nfactor with the corresponding powered phase.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RationalZx18"
+      }
+    ],
+    "statement": "theorem odd_cyclotomic_phase_product : ∀ (n : ℕ), Odd n → ∀ (phase : ℂ), ∏ w ∈ Polynomial.nthRootsFinset n 1, (1 + w * phase) = 1 + phase ^ n",
+    "statement_sha256": "84b8f8cd92d0cc977a705a38a1311de823cad1c76216cc9346d5f02dc791eada"
+  },
   "QatlibQuantumCircuits.RedCard25.commute_bracket": {
     "file": "QatlibQuantumCircuits/Papers/RedCard25/BracketCentralizer.lean",
     "module": "QatlibQuantumCircuits.Papers.RedCard25.BracketCentralizer",
@@ -4621,6 +4813,38 @@
     ],
     "statement": "theorem component_flip_not_global : ∀ (a b : ℂ), a ≠ 0 → b ≠ 0 → ¬∃ phase, a = phase * -a ∧ b = phase * b",
     "statement_sha256": "e977b421893be4913f5e30009803f3ac4bc2d0a4803706c7a4ad263bf5cb4cb9"
+  },
+  "QatlibQuantumCircuits.SpiderNest21.parity_sign_product": {
+    "file": "QatlibQuantumCircuits/Papers/SpiderNest21/ParityExpansion.lean",
+    "module": "QatlibQuantumCircuits.Papers.SpiderNest21.ParityExpansion",
+    "note": "The product of the local parity signs is minus one to the number of active inputs.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SpiderNest21"
+      }
+    ],
+    "statement": "theorem parity_sign_product : ∀ {V : Type u_1} (labels : Finset V) (bits : V → Bool),\n  ∏ i ∈ labels, (1 + -2 * QatlibQuantumCircuits.SpiderNest21.bitValue (bits i)) =\n    (-1) ^ {i ∈ labels | bits i = true}.card",
+    "statement_sha256": "8ce388c8d20df5366cc0add4fc6cef1e0bf55a2de529245c9dbb30e90f149042"
+  },
+  "QatlibQuantumCircuits.SpiderNest21.parity_subset_expansion": {
+    "file": "QatlibQuantumCircuits/Papers/SpiderNest21/ParityExpansion.lean",
+    "module": "QatlibQuantumCircuits.Papers.SpiderNest21.ParityExpansion",
+    "note": "The total parity sign expands into an exact sum of products of the Boolean subsets.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SpiderNest21"
+      }
+    ],
+    "statement": "theorem parity_subset_expansion : ∀ {V : Type u_1} (labels : Finset V) (bits : V → Bool),\n  (-1) ^ {i ∈ labels | bits i = true}.card =\n    ∑ s ∈ labels.powerset, ∏ i ∈ s, -2 * QatlibQuantumCircuits.SpiderNest21.bitValue (bits i)",
+    "statement_sha256": "41530b4ee3968b9fadfcfe8c8cc8f37e9539258014aec2e8634288eb426f31bb"
   },
   "QatlibQuantumCircuits.SpinCoupling13.pulseTime_neg": {
     "file": "QatlibQuantumCircuits/Papers/SpinCoupling13/PulseDuration.lean",
@@ -5517,6 +5741,22 @@
     ],
     "statement": "theorem transpose_y_sign : QatlibQuantumCircuits.ZxFlow26.pauliY.transpose = -QatlibQuantumCircuits.ZxFlow26.pauliY",
     "statement_sha256": "8cb77c109930e33c32ce98f1fe04bbe4d103aaddf0aeb21fc84928b4d8708d25"
+  },
+  "QatlibQuantumCircuits.ZxPrecontract23.absorb_two_leaves": {
+    "file": "QatlibQuantumCircuits/Papers/ZxPrecontract23/LeafAbsorption.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxPrecontract23.LeafAbsorption",
+    "note": "The two possible absorption orders for two leaves meeting a common tensor agree on\neach remaining free label.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxPrecontract23"
+      }
+    ],
+    "statement": "theorem absorb_two_leaves : ∀ {R : Type u_1} {A : Type u_2} {B : Type u_3} {W : Type u_4} [inst : CommSemiring R] [inst_1 : Fintype A]\n  [inst_2 : Fintype B] (core : A → B → W → R) (left : A → R) (right : B → R) (w : W),\n  ∑ a, (∑ b, core a b w * right b) * left a = ∑ b, (∑ a, core a b w * left a) * right b",
+    "statement_sha256": "cff65fef1d3deba9663ca5402094fe5098017706909c5261ad0072b7d0714726"
   },
   "QatlibQuantumCircuits.ZxScalars15.cancel_scalar_powers": {
     "file": "QatlibQuantumCircuits/Papers/ZxScalars15/StarScalar.lean",
