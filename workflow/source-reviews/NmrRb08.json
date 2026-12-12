@@ -1,0 +1,81 @@
+{
+  "paper_id": "NmrRb08",
+  "source_sha256": "883bf578f8baa4d62a32615c89d6d67d8d3941ef1fae95fee376448d36cdc505",
+  "library_commit": "5ef2d760ef77ececb475e136c6d1c46bc921a6a1",
+  "consumer": "verification/Batch30Consumer.lean",
+  "source_version": "0808.3973v1",
+  "dimensions": {
+    "math": {
+      "target": "Single-qubit computational quarter turns and Pauli pulses can be tracked as rotations and frame updates on the Bloch coordinates. The source analyzes circuits, pulse choices and computational and empirical resources for single- and multi-qubit control.",
+      "boundary": "Eq. (8) and Figure 1, positive quarter turns. For each of the three Cartesian axes, two exact positive quarter turns give the displayed Pauli coordinate sign change. Four such turns restore any real Bloch column. Negative pulses and the multi-qubit benchmark protocol remain open. §§III–IV, approximate designs and experimental runs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NmrRb08.quarter_twice": {
+              "coverage": "restricted",
+              "note": "For each of the three Cartesian axes, two exact positive quarter turns give the displayed Pauli coordinate sign change."
+            },
+            "QatlibQuantumCircuits.NmrRb08.quarter_four_times": {
+              "coverage": "restricted",
+              "note": "Four such turns restore any real Bloch column. Negative pulses and the multi-qubit benchmark protocol remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source analyzes circuits, pulse choices and computational and empirical resources for single- and multi-qubit control.",
+      "boundary": "§§III–IV, approximate designs and experimental runs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Single-qubit computational quarter turns and Pauli pulses can be tracked as rotations and frame updates on the Bloch coordinates. The source analyzes circuits, pulse choices and computational and empirical resources for single- and multi-qubit control.",
+      "boundary": "Eq. (8) and Figure 1, positive quarter turns. For each of the three Cartesian axes, two exact positive quarter turns give the displayed Pauli coordinate sign change. Four such turns restore any real Bloch column. Negative pulses and the multi-qubit benchmark protocol remain open. §§III–IV, approximate designs and experimental runs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NmrRb08.quarter_twice": {
+              "coverage": "restricted",
+              "note": "For each of the three Cartesian axes, two exact positive quarter turns give the displayed Pauli coordinate sign change."
+            },
+            "QatlibQuantumCircuits.NmrRb08.quarter_four_times": {
+              "coverage": "restricted",
+              "note": "Four such turns restore any real Bloch column. Negative pulses and the multi-qubit benchmark protocol remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source analyzes circuits, pulse choices and computational and empirical resources for single- and multi-qubit control.",
+      "boundary": "§§III–IV, approximate designs and experimental runs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

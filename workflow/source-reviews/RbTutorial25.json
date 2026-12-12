@@ -1,0 +1,73 @@
+{
+  "paper_id": "RbTutorial25",
+  "source_sha256": "b120921a8c2467a164a1711a648050bc8a5db69b4d989de7f63b746aa8dc3615",
+  "library_commit": "5ef2d760ef77ececb475e136c6d1c46bc921a6a1",
+  "consumer": "verification/Batch30Consumer.lean",
+  "source_version": "2410.08683v2",
+  "dimensions": {
+    "math": {
+      "target": "The ideal gate fidelity of the depolarizing channel is independent of the input pure state and equals the depth factor plus the normalized uniform term. The tutorial derives benchmarking decay and statistical estimates and analyzes gate-set implementations, shot requirements and protocol variants.",
+      "boundary": "§1.2, Eq. (13), depolarizing pure-state overlap. For every finite basis and every trace-one idempotent, the exact trace overlap is p plus (1 minus p) divided by the basis dimension. §§1.2–4 and appendices, twirls, protocol analysis and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.RbTutorial25.depolarizing_projector_overlap": {
+              "coverage": "full",
+              "note": "For every finite basis and every trace-one idempotent, the exact trace overlap is p plus (1 minus p) divided by the basis dimension."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The tutorial derives benchmarking decay and statistical estimates and analyzes gate-set implementations, shot requirements and protocol variants.",
+      "boundary": "§§1.2–4 and appendices, twirls, protocol analysis and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The ideal gate fidelity of the depolarizing channel is independent of the input pure state and equals the depth factor plus the normalized uniform term. The tutorial derives benchmarking decay and statistical estimates and analyzes gate-set implementations, shot requirements and protocol variants.",
+      "boundary": "§1.2, Eq. (13), depolarizing pure-state overlap. For every finite basis and every trace-one idempotent, the exact trace overlap is p plus (1 minus p) divided by the basis dimension. §§1.2–4 and appendices, twirls, protocol analysis and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.RbTutorial25.depolarizing_projector_overlap": {
+              "coverage": "full",
+              "note": "For every finite basis and every trace-one idempotent, the exact trace overlap is p plus (1 minus p) divided by the basis dimension."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The tutorial derives benchmarking decay and statistical estimates and analyzes gate-set implementations, shot requirements and protocol variants.",
+      "boundary": "§§1.2–4 and appendices, twirls, protocol analysis and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

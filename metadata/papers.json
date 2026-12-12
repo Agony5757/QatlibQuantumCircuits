@@ -416,6 +416,45 @@
     "title": "Solovay-Kitaev Decomposition Strategy for Single-Qubit Channels",
     "year": "2013"
   },
+  "CharacterRb21": {
+    "arxiv_id": "2011.00007",
+    "authors": [
+      "Jahan Claes",
+      "Eleanor Rieffel",
+      "Zhihui Wang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/prxquantum.2.010351",
+    "file": "metadata/papers/CharacterRb21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CharacterRb21.OrderTwoProjectors"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Character randomized benchmarking for non-multiplicity-free groups with applications to subspace, leakage, and matchgate randomized benchmarking",
+    "year": "2021"
+  },
+  "CircuitRb18": {
+    "arxiv_id": "1804.01122",
+    "authors": [
+      "Arnaud Carignan-Dugas",
+      "Kristine Boone",
+      "Joel J. Wallman",
+      "Joseph Emerson"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1088/1367-2630/aadcc7",
+    "file": "metadata/papers/CircuitRb18.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CircuitRb18.CenteredFidelity"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "From randomized benchmarking experiments to gateset circuit fidelity: how to interpret randomized benchmarking decay parameters",
+    "year": "2018"
+  },
   "CliffAgent24": {
     "arxiv_id": "2404.14865",
     "authors": [
@@ -656,6 +695,24 @@
     "theorems": 2,
     "title": "Optimal quantum circuit synthesis from Controlled-U gates",
     "year": "2004"
+  },
+  "CorrDephase20": {
+    "arxiv_id": "2010.11498",
+    "authors": [
+      "Jiaan Qi",
+      "Hui Khoon Ng"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.103.022607",
+    "file": "metadata/papers/CorrDephase20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CorrDephase20.TwoStepSigns"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized benchmarking in the presence of time-correlated dephasing noise",
+    "year": "2020"
   },
   "CubicSk23": {
     "arxiv_id": "2306.13158",
@@ -1903,6 +1960,32 @@
     "title": "Kindergarden quantum mechanics graduates (...or how I learned to stop gluing LEGO together and love the ZX-calculus)",
     "year": "2021"
   },
+  "KnillRb07": {
+    "arxiv_id": "0707.0963",
+    "authors": [
+      "E. Knill",
+      "D. Leibfried",
+      "R. Reichle",
+      "J. Britton",
+      "R. B. Blakestad",
+      "J. D. Jost",
+      "C. Langer",
+      "R. Ozeri",
+      "S. Seidelin",
+      "D. J. Wineland"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.77.012307",
+    "file": "metadata/papers/KnillRb07.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.KnillRb07.RandomPauliReadout"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized Benchmarking of Quantum Gates",
+    "year": "2007"
+  },
   "LeakageRb15": {
     "arxiv_id": "1505.00580",
     "authors": [
@@ -2236,6 +2319,25 @@
     "theorems": 2,
     "title": "Making Neural Networks More Suitable for Approximate Clifford+T Circuit Synthesis",
     "year": "2025"
+  },
+  "NmrRb08": {
+    "arxiv_id": "0808.3973",
+    "authors": [
+      "C. A. Ryan",
+      "M. Laforest",
+      "R. Laflamme"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1088/1367-2630/11/1/013034",
+    "file": "metadata/papers/NmrRb08.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.NmrRb08.QuarterTurns"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized benchmarking of single and multi-qubit control in liquid-state NMR quantum information processing",
+    "year": "2008"
   },
   "NoiseSupp22": {
     "arxiv_id": "2212.07500",
@@ -3191,6 +3293,42 @@
     "title": "The rational fragment of the ZX-calculus",
     "year": "2018"
   },
+  "RbConfidence15": {
+    "arxiv_id": "1404.6025",
+    "authors": [
+      "Joel J. Wallman",
+      "Steven T. Flammia"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1088/1367-2630/16/10/103032",
+    "file": "metadata/papers/RbConfidence15.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RbConfidence15.LogBudget"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Randomized Benchmarking with Confidence",
+    "year": "2015"
+  },
+  "RbTutorial25": {
+    "arxiv_id": "2410.08683",
+    "authors": [
+      "Ana Silva",
+      "Eliska Greplova"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.21468/scipostphyslectnotes.97",
+    "file": "metadata/papers/RbTutorial25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RbTutorial25.PureDepolarizing"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Hands-on Introduction to Randomized Benchmarking",
+    "year": "2025"
+  },
   "ReadoutRc23": {
     "arxiv_id": "2304.06599",
     "authors": [
@@ -3225,6 +3363,32 @@
     "supplemental_results": 0,
     "theorems": 1,
     "title": "RedCarD: A Quantum Assisted Algorithm for Fixed-Depth Unitary Synthesis via Cartan Decomposition",
+    "year": "2025"
+  },
+  "RemoteCnot25": {
+    "arxiv_id": "2502.15034",
+    "authors": [
+      "Kentaro Heya",
+      "Timothy Phung",
+      "Moein Malekakhlagh",
+      "Rachel Steiner",
+      "Marco Turchetti",
+      "William Shanks",
+      "John Mamin",
+      "Wen-Sen Lu",
+      "Yadav Prasad Kandel",
+      "Neereja Sundaresan",
+      "Jason Orcutt"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/RemoteCnot25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RemoteCnot25.DarkState"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized benchmarking of a remote CNOT gate via a meter-scale microwave link",
     "year": "2025"
   },
   "RestrictedRb18": {

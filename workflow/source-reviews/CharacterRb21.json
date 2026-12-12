@@ -1,0 +1,81 @@
+{
+  "paper_id": "CharacterRb21",
+  "source_sha256": "c157b732ebd1e55e99d88bbe5b29180cf62e91e9ea0d99f323dd87cbe76e8aba",
+  "library_commit": "5ef2d760ef77ececb475e136c6d1c46bc921a6a1",
+  "consumer": "verification/Batch30Consumer.lean",
+  "source_version": "2011.00007v2",
+  "dimensions": {
+    "math": {
+      "target": "Character-weighted averages project the representation onto its corresponding isotypic components. The paper proves the group twirl decomposition, builds estimators for nontrivial multiplicities and analyzes matched circuits, subspaces and leakage.",
+      "boundary": "Fact 2, Eq. (7), character projection. For any involution in a complex algebra, the two order-two character averages sum to identity and have zero cross product. The trivial and sign character averages are each idempotent, allowing any multiplicities in the two components. Theorems 1–3 and benchmarking applications. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CharacterRb21.order_two_complement": {
+              "coverage": "restricted",
+              "note": "For any involution in a complex algebra, the two order-two character averages sum to identity and have zero cross product."
+            },
+            "QatlibQuantumCircuits.CharacterRb21.order_two_idempotent": {
+              "coverage": "restricted",
+              "note": "The trivial and sign character averages are each idempotent, allowing any multiplicities in the two components."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper proves the group twirl decomposition, builds estimators for nontrivial multiplicities and analyzes matched circuits, subspaces and leakage.",
+      "boundary": "Theorems 1–3 and benchmarking applications. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Character-weighted averages project the representation onto its corresponding isotypic components. The paper proves the group twirl decomposition, builds estimators for nontrivial multiplicities and analyzes matched circuits, subspaces and leakage.",
+      "boundary": "Fact 2, Eq. (7), character projection. For any involution in a complex algebra, the two order-two character averages sum to identity and have zero cross product. The trivial and sign character averages are each idempotent, allowing any multiplicities in the two components. Theorems 1–3 and benchmarking applications. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CharacterRb21.order_two_complement": {
+              "coverage": "restricted",
+              "note": "For any involution in a complex algebra, the two order-two character averages sum to identity and have zero cross product."
+            },
+            "QatlibQuantumCircuits.CharacterRb21.order_two_idempotent": {
+              "coverage": "restricted",
+              "note": "The trivial and sign character averages are each idempotent, allowing any multiplicities in the two components."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper proves the group twirl decomposition, builds estimators for nontrivial multiplicities and analyzes matched circuits, subspaces and leakage.",
+      "boundary": "Theorems 1–3 and benchmarking applications. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
