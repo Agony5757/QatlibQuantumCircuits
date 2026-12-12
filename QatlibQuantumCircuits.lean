@@ -6,7 +6,15 @@ public import QatlibQuantumCircuits.Papers.AncillaCT12.ControlledError
 public import QatlibQuantumCircuits.Papers.ApproxDiag24.PhaseOmission
 public import QatlibQuantumCircuits.Papers.CnotHoles23.OrderedPlugging
 public import QatlibQuantumCircuits.Papers.DepthOpt12.MeetInMiddle
+public import QatlibQuantumCircuits.Papers.DiffuseSynth25.Infidelity
 public import QatlibQuantumCircuits.Papers.ExactCT14.HadamardReduction
 public import QatlibQuantumCircuits.Papers.GraphCnot23.KeyQubits
 public import QatlibQuantumCircuits.Papers.GreedyCnot22.RowElimination
 public import QatlibQuantumCircuits.Papers.Hopps25.PhaseExtraction
+public import QatlibQuantumCircuits.Papers.LinearCnot03.Counting
+public import QatlibQuantumCircuits.Papers.ModelCount25.CyclicTrace
+public import QatlibQuantumCircuits.Papers.ParityNet21.RowCost
+public import QatlibQuantumCircuits.Papers.RoutedPhase20.GadgetConjugation
+public import QatlibQuantumCircuits.Papers.TokenCnot20.OutputMapping
+public import QatlibQuantumCircuits.Papers.WelchDiag14.IntervalEntangler
+public import QatlibQuantumCircuits.Papers.XySynthesis23.EnergyBlocks
