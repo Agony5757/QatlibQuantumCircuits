@@ -1,0 +1,99 @@
+{
+  "paper_id": "DepthOpt12",
+  "source_sha256": "b9224111682cd16035c7658be05e1b47004bc1123ca74eca113f6016b6e2b3ea",
+  "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f",
+  "consumer": "verification/Batch01Consumer.lean",
+  "source_version": "1206.0758v3",
+  "dimensions": {
+    "math": {
+      "target": "Exact depth-split intersection and resource-dependent circuit normal forms.",
+      "boundary": "§3, Lemma 1: Proves the balanced intersection over any group, with allowed complete layers and exact depth. Proves factorization for any split d+e by a list split and inverse-prefix cancellation. Inverting and reversing the complete layers preserves membership in the depth set, under the source's closure hypothesis. §§6.3–6.4, Theorems 1–2 and Lemma 2: The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.balanced_iff": {
+              "coverage": "generalization",
+              "note": "Proves the balanced intersection over any group, with allowed complete layers and exact depth."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.split_iff": {
+              "coverage": "generalization",
+              "note": "Proves factorization for any split d+e by a list split and inverse-prefix cancellation."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.inv_mem_depthSet": {
+              "coverage": "generalization",
+              "note": "Inverting and reversing the complete layers preserves membership in the depth set, under the source's closure hypothesis."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Depth-optimal circuit synthesis, exact split correctness and ancillary circuit transformations.",
+      "boundary": "§3, Lemma 1: Proves the balanced intersection over any group, with allowed complete layers and exact depth. Proves factorization for any split d+e by a list split and inverse-prefix cancellation. Inverting and reversing the complete layers preserves membership in the depth set, under the source's closure hypothesis. §3 and §5, meet-in-the-middle enumeration and implementation: The stated source obligation remains open. §§6.3–6.4, Theorems 1–2 and Lemma 2: The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.balanced_iff": {
+              "coverage": "generalization",
+              "note": "Proves the balanced intersection over any group, with allowed complete layers and exact depth."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.split_iff": {
+              "coverage": "generalization",
+              "note": "Proves factorization for any split d+e by a list split and inverse-prefix cancellation."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.inv_mem_depthSet": {
+              "coverage": "generalization",
+              "note": "Inverting and reversing the complete layers preserves membership in the depth set, under the source's closure hypothesis."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Search complexity in the number of enumerated parallel layers.",
+      "boundary": "§3 and §5, meet-in-the-middle enumeration and implementation: The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Minimum depth, enumeration work, weighted gate costs, T-depth and ancilla budgets.",
+      "boundary": "§3 and §5, meet-in-the-middle enumeration and implementation: The stated source obligation remains open. §§6.3–6.4, Theorems 1–2 and Lemma 2: The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

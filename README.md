@@ -2,7 +2,9 @@
 
 An independent Lean 4 library for gate synthesis, wiring, and verified circuit transformations.
 
-The initial concept and ordinary consumer exercise the pinned Qatlib interfaces. Paper implementation records are added after formal verification.
+The wire-permutation concept exercises the pinned Qatlib interfaces. The
+[paper index](metadata/papers.json) links each formalized paper to its source
+claims, verified declarations, and remaining proof obligations.
 
 ## Paper intake
 

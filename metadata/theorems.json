@@ -1,4 +1,154 @@
 {
+  "QatlibQuantumCircuits.AncillaCT12.controlled_error": {
+    "file": "QatlibQuantumCircuits/Papers/AncillaCT12/ControlledError.lean",
+    "module": "QatlibQuantumCircuits.Papers.AncillaCT12.ControlledError",
+    "note": "The squared output error of the controlled preparation is bounded by\n`ε² + 2ε` when its zero-ancilla amplitude approximates the unit target phase\nwithin `ε`. The term `1 - ‖γ‖²` is the orthogonal leakage probability.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AncillaCT12"
+      }
+    ],
+    "statement": "theorem controlled_error : ∀ {z γ β : ℂ} {ε : ℝ},\n  ‖z‖ = 1 → ‖γ‖ ≤ 1 → ‖β‖ ≤ 1 → ‖z - γ‖ ≤ ε → ‖β * (z - γ)‖ ^ 2 + ‖β‖ ^ 2 * (1 - ‖γ‖ ^ 2) ≤ ε ^ 2 + 2 * ε",
+    "statement_sha256": "925025b21f6ed361520ae2424d0d7751473e666cb0f6d864ceaca22208c76d48"
+  },
+  "QatlibQuantumCircuits.ApproxDiag24.omit_one": {
+    "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/PhaseOmission.lean",
+    "module": "QatlibQuantumCircuits.Papers.ApproxDiag24.PhaseOmission",
+    "note": "Omitting a phase of value `z` supported on `active` incurs exactly one contribution\nof `(‖1-z‖/2)²` per affected basis label. The retained diagonal has unit-modulus entries.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ApproxDiag24"
+      }
+    ],
+    "statement": "theorem omit_one : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (active : Finset I) (base : I → ℂ),\n  (∀ (i : I), ‖base i‖ = 1) →\n    ∀ (z : ℂ),\n      (QatlibQuantumCircuits.ApproxDiag24.diagonalErrorSq base fun i => base i * if i ∈ active then z else 1) =\n        ↑active.card * (‖1 - z‖ / 2) ^ 2",
+    "statement_sha256": "1382d9f2f838151aff849235d90d59f00f2ebf11226ffed649db78f1f6f0b9c1"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.Cnot.distinct": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Cnot.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Cnot",
+    "note": "The control and target are separate wires.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem distinct : ∀ {V : Type u_1} (self : QatlibQuantumCircuits.BinaryCircuit.Cnot V), self.control ≠ self.target",
+    "statement_sha256": "500aacf89a697ffe07bd89018548c887226d047350320275b03f242026c4a69e"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.Cnot.parity_mul": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Cnot.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Cnot",
+    "note": "Applying a CNOT to the output of a parity matrix adds its control row to its target row.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem parity_mul : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V)\n  {J : Type u_2} (A : Matrix V J (ZMod 2)), g.parity * A = A.updateRow g.target (A g.target + A g.control)",
+    "statement_sha256": "736cf8541258b7a95b2f6cf753cb5714ae57aa0ad58e3ca9c82d9fa9b430e413"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.Cnot.parity_mulVec": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Cnot.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Cnot",
+    "note": "A CNOT adds the control bit to the target modulo two and fixes the other bits.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem parity_mulVec : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V)\n  (x : V → ZMod 2), g.parity.mulVec x = Function.update x g.target (x g.target + x g.control)",
+    "statement_sha256": "290a691893b1c300e7c02f6d991b7068fe1535455c75af4882cff8ac561a6a13"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.Cnot.parity_sq": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Cnot.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Cnot",
+    "note": "A CNOT is its own inverse as a binary parity matrix.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem parity_sq : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  g.parity * g.parity = 1",
+    "statement_sha256": "b3ad16a78d1cbeeb0cf3f61bd3bdae54e05253e2963564f01cbfb100dd959a2f"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.circuitParity_append": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Cnot.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Cnot",
+    "note": "Running the first list and then the second composes their parity matrices.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem circuitParity_append : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]\n  (gs hs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity (gs ++ hs) =\n    QatlibQuantumCircuits.BinaryCircuit.circuitParity hs * QatlibQuantumCircuits.BinaryCircuit.circuitParity gs",
+    "statement_sha256": "937cc3138dd972bfd8966ef62971051674d3a0c96c151e42a98e9895269f8eb7"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.circuitParity_rev_mul": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Cnot.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Cnot",
+    "note": "A word of CNOTs followed by its reversal acts as the identity.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem circuitParity_rev_mul : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse * QatlibQuantumCircuits.BinaryCircuit.circuitParity gs =\n    1",
+    "statement_sha256": "c27527809f60d27af6386e446d0aff7128e2e548acb68f94b664829decca4f23"
+  },
+  "QatlibQuantumCircuits.CnotHoles23.blockAction_eq": {
+    "file": "QatlibQuantumCircuits/Papers/CnotHoles23/OrderedPlugging.lean",
+    "module": "QatlibQuantumCircuits.Papers.CnotHoles23.OrderedPlugging",
+    "note": "A common parity matrix implies a common action on every complex amplitude vector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CnotHoles23"
+      }
+    ],
+    "statement": "theorem blockAction_eq : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]\n  {gs hs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)},\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs = QatlibQuantumCircuits.BinaryCircuit.circuitParity hs →\n    QatlibQuantumCircuits.CnotHoles23.blockAction gs = QatlibQuantumCircuits.CnotHoles23.blockAction hs",
+    "statement_sha256": "a7d45b909764b7adb95fa19159c9fb4813170046590d66d9bfba8bcee7bc6d93"
+  },
+  "QatlibQuantumCircuits.CnotHoles23.plug_eq": {
+    "file": "QatlibQuantumCircuits/Papers/CnotHoles23/OrderedPlugging.lean",
+    "module": "QatlibQuantumCircuits.Papers.CnotHoles23.OrderedPlugging",
+    "note": "Replacing any ordered comb blocks by equal-parity blocks preserves the complete plugged\naction, for every plugging map and every register amplitude vector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CnotHoles23"
+      }
+    ],
+    "statement": "theorem plug_eq : ∀ {V : Type u_1} {H : Type u_2} [inst : Fintype V] [inst_1 : DecidableEq V]\n  {xs ys : QatlibQuantumCircuits.CnotHoles23.OrderedComb V H},\n  List.Forall₂ QatlibQuantumCircuits.CnotHoles23.SameEntry xs ys →\n    ∀ (p : H → QatlibQuantumCircuits.CnotHoles23.Amplitudes V → QatlibQuantumCircuits.CnotHoles23.Amplitudes V),\n      QatlibQuantumCircuits.CnotHoles23.plug p xs = QatlibQuantumCircuits.CnotHoles23.plug p ys",
+    "statement_sha256": "095b76fdd56a20f290737842abaf6e8bd583d154a9ff9adcaa4c1254bbec297d"
+  },
+  "QatlibQuantumCircuits.CnotHoles23.plug_rename": {
+    "file": "QatlibQuantumCircuits/Papers/CnotHoles23/OrderedPlugging.lean",
+    "module": "QatlibQuantumCircuits.Papers.CnotHoles23.OrderedPlugging",
+    "note": "Renaming the holes along a bijection leaves the plugged action unchanged when their\noperations are transported along the same bijection.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CnotHoles23"
+      }
+    ],
+    "statement": "theorem plug_rename : ∀ {V : Type u_1} {H : Type u_2} [inst : Fintype V] [inst_1 : DecidableEq V] {K : Type u_3} (e : H ≃ K)\n  (xs : QatlibQuantumCircuits.CnotHoles23.OrderedComb V H)\n  (p : H → QatlibQuantumCircuits.CnotHoles23.Amplitudes V → QatlibQuantumCircuits.CnotHoles23.Amplitudes V),\n  QatlibQuantumCircuits.CnotHoles23.plug (fun k => p (e.symm k)) (List.map (Sum.map id ⇑e) xs) =\n    QatlibQuantumCircuits.CnotHoles23.plug p xs",
+    "statement_sha256": "be74aaf19783fa8b6aad6ae47f6b11f30859b2217f2ce28053f1f7bfc2f3459a"
+  },
+  "QatlibQuantumCircuits.CnotHoles23.reorder_cnot": {
+    "file": "QatlibQuantumCircuits/Papers/CnotHoles23/OrderedPlugging.lean",
+    "module": "QatlibQuantumCircuits.Papers.CnotHoles23.OrderedPlugging",
+    "note": "CNOTs that do not write to each other's controls can be reordered without changing their\ncombined parity, in particular when their wire supports are disjoint.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CnotHoles23"
+      }
+    ],
+    "statement": "theorem reorder_cnot : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (g h : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  g.control ≠ h.target → h.control ≠ g.target → g.parity * h.parity = h.parity * g.parity",
+    "statement_sha256": "2d5efb5f91968077d3b4a8eecf583851c774de43368b5fcd8d2eed1b350dfca9"
+  },
   "QatlibQuantumCircuits.Concepts.WirePermutation.wire_permutation_square_eq_one": {
     "file": "QatlibQuantumCircuits/Concepts/WirePermutation/Involutions.lean",
     "module": "QatlibQuantumCircuits.Concepts.WirePermutation.Involutions",
@@ -7,5 +157,181 @@
     "paper_links": [],
     "statement": "theorem wire_permutation_square_eq_one : ∀ {n : ℕ} (e : Qatlib.Concepts.CircuitLang.WireReg.Wire n ≃ Qatlib.Concepts.CircuitLang.WireReg.Wire n),\n  e.symm = e →\n    Qatlib.Concepts.CircuitLang.WirePerm.WirePermGate e * Qatlib.Concepts.CircuitLang.WirePerm.WirePermGate e = 1",
     "statement_sha256": "58f6d7c5c2d81398cdc9758c3adb821eab078a629000d8a023f81a9feb18d990"
+  },
+  "QatlibQuantumCircuits.DepthOpt12.balanced_iff": {
+    "file": "QatlibQuantumCircuits/Papers/DepthOpt12/MeetInMiddle.lean",
+    "module": "QatlibQuantumCircuits.Papers.DepthOpt12.MeetInMiddle",
+    "note": "For an inversion-closed layer set, the balanced depth test is the intersection of the\nright-translate of the smaller layer-product set and the larger layer-product set.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DepthOpt12"
+      }
+    ],
+    "statement": "theorem balanced_iff : ∀ {G : Type u_1} [inst : Group G] {layers : Set G},\n  (∀ g ∈ layers, g⁻¹ ∈ layers) →\n    ∀ (l : ℕ) (U : G),\n      U ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers l ↔\n        ((fun V => V * U) '' QatlibQuantumCircuits.DepthOpt12.depthSet layers (l / 2) ∩\n            QatlibQuantumCircuits.DepthOpt12.depthSet layers (l - l / 2)).Nonempty",
+    "statement_sha256": "dc9155436b204631ad9f526de9bd31ed6fa8ce22f7f336278760d947af9c3981"
+  },
+  "QatlibQuantumCircuits.DepthOpt12.inv_mem_depthSet": {
+    "file": "QatlibQuantumCircuits/Papers/DepthOpt12/MeetInMiddle.lean",
+    "module": "QatlibQuantumCircuits.Papers.DepthOpt12.MeetInMiddle",
+    "note": "Reversing a word and inverting each layer realizes the inverse at the same depth.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DepthOpt12"
+      }
+    ],
+    "statement": "theorem inv_mem_depthSet : ∀ {G : Type u_1} [inst : Group G] {layers : Set G},\n  (∀ g ∈ layers, g⁻¹ ∈ layers) →\n    ∀ {d : ℕ} {U : G},\n      U ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers d → U⁻¹ ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers d",
+    "statement_sha256": "55439254e8d80482aa083724903a41a3120159b24695822a2fc175a6cfcee43f"
+  },
+  "QatlibQuantumCircuits.DepthOpt12.split_iff": {
+    "file": "QatlibQuantumCircuits/Papers/DepthOpt12/MeetInMiddle.lean",
+    "module": "QatlibQuantumCircuits.Papers.DepthOpt12.MeetInMiddle",
+    "note": "A circuit of depth `d + e` exists exactly when an inverse-prefix translation of the target\nmeets the set of suffixes of depth `e`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DepthOpt12"
+      }
+    ],
+    "statement": "theorem split_iff : ∀ {G : Type u_1} [inst : Group G] (layers : Set G) (d e : ℕ) (U : G),\n  U ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers (d + e) ↔\n    ∃ V ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers d,\n      ∃ W ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers e, V⁻¹ * U = W",
+    "statement_sha256": "87b668aff35edec97e3fd03d3619621654136e4ef11acd404efa4dc4d78b21c8"
+  },
+  "QatlibQuantumCircuits.ExactCT14.hadamard_reduction": {
+    "file": "QatlibQuantumCircuits/Papers/ExactCT14/HadamardReduction.lean",
+    "module": "QatlibQuantumCircuits.Papers.ExactCT14.HadamardReduction",
+    "note": "If two ring entries are congruent modulo δ³, their Hadamard sum and difference have integral\nquotients by √2, both divisible by δ. The proof uses only the cyclotomic relation ω⁴ = -1.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ExactCT14"
+      }
+    ],
+    "statement": "theorem hadamard_reduction : ∀ {R : Type u_1} [inst : CommRing R] {w a b : R},\n  w ^ 4 = -1 → (1 + w) ^ 3 ∣ a - b → ∃ x y, 1 + w ∣ x ∧ 1 + w ∣ y ∧ (w - w ^ 3) * x = a + b ∧ (w - w ^ 3) * y = a - b",
+    "statement_sha256": "6d9ee2ce061b6bbc76427d73d57f5862d578f89db471a7ba5045358f7a8b0323"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.edge_cnot_elimination": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/KeyQubits.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.KeyQubits",
+    "note": "An allowed physical CNOT acts by the row and column XOR operations used in elimination.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem edge_cnot_elimination : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} {control target : V}\n  (edge : G.Adj control target) (A : Matrix V V (ZMod 2)),\n  have g := { control := control, target := target, distinct := ⋯ };\n  g.parity * A = A.updateRow target (A target + A control) ∧\n    A * g.parity = A.updateCol control fun i => A i control + A i target",
+    "statement_sha256": "3455aa3a368d8bc814b4ac61bc9127cc2e2237518b1065c8b79152b7ca87e2d2"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.two_key_qubits": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/KeyQubits.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.KeyQubits",
+    "note": "In a finite connected coupling graph with at least two wires, there are two distinct\nphysical qubits each of which can be removed while keeping the other wires connected.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem two_key_qubits : ∀ {V : Type u_1} [Finite V] [Nontrivial V] {G : SimpleGraph V},\n  G.Connected → ∃ u v, u ≠ v ∧ (SimpleGraph.induce {u}ᶜ G).Connected ∧ (SimpleGraph.induce {v}ᶜ G).Connected",
+    "statement_sha256": "9b062ced71e4d8aa54827108f6c6716f12a9cb55add7295307cb00085999d14f"
+  },
+  "QatlibQuantumCircuits.GreedyCnot22.distinct_prefix_bound": {
+    "file": "QatlibQuantumCircuits/Papers/GreedyCnot22/RowElimination.lean",
+    "module": "QatlibQuantumCircuits.Papers.GreedyCnot22.RowElimination",
+    "note": "The geometric row-operation budget for the distinct-prefix phase in §3.3.\nThe term indexed by `j` charges `j+2` operations to each of `2^(k-1-j)` rows.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "GreedyCnot22"
+      }
+    ],
+    "statement": "theorem distinct_prefix_bound : ∀ (k : ℕ), ∑ j ∈ Finset.range k, (j + 2) * 2 ^ (k - 1 - j) + (k + 3) = 3 * 2 ^ k",
+    "statement_sha256": "d4fe587310a0f2f15013c3aa047fc76dac584797b96a4853c83a61499b3d4c28"
+  },
+  "QatlibQuantumCircuits.GreedyCnot22.greedy_step": {
+    "file": "QatlibQuantumCircuits/Papers/GreedyCnot22/RowElimination.lean",
+    "module": "QatlibQuantumCircuits.Papers.GreedyCnot22.RowElimination",
+    "note": "A GreedyGE row addition from an earlier to a later row of a unit lower triangular matrix\nkeeps the matrix unit lower triangular, and clears every matching entry in the selected rows.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GreedyCnot22"
+      }
+    ],
+    "statement": "theorem greedy_step : ∀ {n : ℕ} (A : Matrix (Fin n) (Fin n) (ZMod 2)) {i j : Fin n} (hij : i < j),\n  (∀ (r c : Fin n), r < c → A r c = 0) →\n    (∀ (r : Fin n), A r r = 1) →\n      have B := { control := i, target := j, distinct := ⋯ }.parity * A;\n      (∀ (r c : Fin n), r < c → B r c = 0) ∧ (∀ (r : Fin n), B r r = 1) ∧ ∀ (c : Fin n), A i c = A j c → B j c = 0",
+    "statement_sha256": "5d5bda3896237e8fc7a34fabd6f1c9892832bdac286f040da9aceca1a08773db"
+  },
+  "QatlibQuantumCircuits.GreedyCnot22.reverse_synthesizes": {
+    "file": "QatlibQuantumCircuits/Papers/GreedyCnot22/RowElimination.lean",
+    "module": "QatlibQuantumCircuits.Papers.GreedyCnot22.RowElimination",
+    "note": "Whenever a GreedyGE elimination trace reduces its input to the identity, the returned reversed\ngate list synthesizes that input. This applies to any valid choices of rows during elimination.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GreedyCnot22"
+      }
+    ],
+    "statement": "theorem reverse_synthesizes : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V))\n  (A : Matrix V V (ZMod 2)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A = 1 →\n    QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse = A",
+    "statement_sha256": "9c6d0d901a2eb53810fa842c1608203de7b84e0a7224df0b3742ba1f61c5c395"
+  },
+  "QatlibQuantumCircuits.Hopps25.decode_serial_step": {
+    "file": "QatlibQuantumCircuits/Papers/Hopps25/PhaseExtraction.lean",
+    "module": "QatlibQuantumCircuits.Papers.Hopps25.PhaseExtraction",
+    "note": "A satisfying serial step decodes to a unique selected graph-edge CNOT whose parity action\non the input matrix is precisely the assigned output matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "Hopps25"
+      }
+    ],
+    "statement": "theorem decode_serial_step : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} {enabled : V × V → Bool}\n  {A B : Matrix V V (ZMod 2)},\n  QatlibQuantumCircuits.Hopps25.SerialStep G enabled A B →\n    ∃ g, G.Adj g.control g.target ∧ (∀ (f : V × V), enabled f = true ↔ f = (g.control, g.target)) ∧ B = g.parity * A",
+    "statement_sha256": "98790bb9602cc723deee30c69cc213e49c44f0480eb5fa7932f9544acc84eea9"
+  },
+  "QatlibQuantumCircuits.Hopps25.extract_correct": {
+    "file": "QatlibQuantumCircuits/Papers/Hopps25/PhaseExtraction.lean",
+    "module": "QatlibQuantumCircuits.Papers.Hopps25.PhaseExtraction",
+    "note": "The extracted final parity and phase polynomial give the exact basis-label and relative-phase\naction for every input and every initial parity matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Hopps25"
+      }
+    ],
+    "statement": "theorem extract_correct : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.Hopps25.Gate V))\n  (A : Matrix V V (ZMod 2)) (x : V → ZMod 2) (a : ℝ),\n  QatlibQuantumCircuits.Hopps25.run gs (A.mulVec x, a) =\n    ((QatlibQuantumCircuits.Hopps25.extract gs A).1.mulVec x,\n      a + QatlibQuantumCircuits.Hopps25.evalTerms (QatlibQuantumCircuits.Hopps25.extract gs A).2 x)",
+    "statement_sha256": "ef86ea295d7adbb70af2fa72f78c93604181196ef0827eacf17a2f39aa759d5a"
   }
 }

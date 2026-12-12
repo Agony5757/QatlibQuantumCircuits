@@ -1,0 +1,83 @@
+{
+  "paper_id": "ExactCT14",
+  "source_sha256": "53312525eaa384e9dcdae0efb1ebecfc33d696ea2b15f3189063019c60385958",
+  "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f",
+  "consumer": "verification/Batch01Consumer.lean",
+  "source_version": "1408.6202v1",
+  "dimensions": {
+    "math": {
+      "target": "Cyclotomic Hadamard denominator reduction and the full dimension-at-most-four decomposition.",
+      "boundary": "§3.3, Lemma 5 and Corollary 3: Proves both integral δ-divisible quotients for a pair from the cyclotomic relation. The least exponent of the whole matrix is outside the statement. §3.4, Lemmas 8–9; §3.8, Theorem 1: The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.hadamard_reduction": {
+              "coverage": "restricted",
+              "note": "Proves both integral δ-divisible quotients for a pair from the cyclotomic relation. The least exponent of the whole matrix is outside the statement."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Two-level Hadamard action and exact Clifford+T realization.",
+      "boundary": "§3.3, Lemma 5 and Corollary 3: Proves both integral δ-divisible quotients for a pair from the cyclotomic relation. The least exponent of the whole matrix is outside the statement. §3.4, Lemmas 8–9; §3.8, Theorem 1: The stated source obligation remains open. §4.1–4.2: The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.hadamard_reduction": {
+              "coverage": "restricted",
+              "note": "Proves both integral δ-divisible quotients for a pair from the cyclotomic relation. The least exponent of the whole matrix is outside the statement."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Linear gate scaling in the least δ-exponent.",
+      "boundary": "§4.3: The stated source obligation remains open.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Elementary-operator count, physical gates and clean ancilla budget.",
+      "boundary": "§4.1–4.2: The stated source obligation remains open. §4.3: The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

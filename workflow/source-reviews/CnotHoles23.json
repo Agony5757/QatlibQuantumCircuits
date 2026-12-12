@@ -1,0 +1,97 @@
+{
+  "paper_id": "CnotHoles23",
+  "source_sha256": "34a62206d179a49620191e1259eb394f733eeb8cb9d8f7534dddeda03b3b6c0c",
+  "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f",
+  "consumer": "verification/Batch01Consumer.lean",
+  "source_version": "2308.16496v1",
+  "dimensions": {
+    "math": {
+      "target": "Parity semantics, temporal-wire composition and equivalence under comb resynthesis.",
+      "boundary": "§2.1, Fig. 3; §2.3, Algorithm 2 and Definition 2.1: Proves equality of the full amplitude action for arbitrary hole operations in a fixed legal order with common logical wire labels. Equal parity matrices imply equal complex amplitude actions of ordered CNOT blocks. A bijection of hole names transports the plugging map. This treats the fixed legal order and common logical wire register. Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports. §3, Algorithms 3–4: The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.plug_eq": {
+              "coverage": "restricted",
+              "note": "Proves equality of the full amplitude action for arbitrary hole operations in a fixed legal order with common logical wire labels."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.blockAction_eq": {
+              "coverage": "restricted",
+              "note": "Equal parity matrices imply equal complex amplitude actions of ordered CNOT blocks."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.plug_rename": {
+              "coverage": "restricted",
+              "note": "A bijection of hole names transports the plugging map. This treats the fixed legal order and common logical wire register."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.reorder_cnot": {
+              "coverage": "restricted",
+              "note": "Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "General hole plugging and topology-constrained RowCol.",
+      "boundary": "§2.1, Fig. 3; §2.3, Algorithm 2 and Definition 2.1: Proves equality of the full amplitude action for arbitrary hole operations in a fixed legal order with common logical wire labels. Equal parity matrices imply equal complex amplitude actions of ordered CNOT blocks. A bijection of hole names transports the plugging map. This treats the fixed legal order and common logical wire register. Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports. §3, Algorithms 3–4: The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.plug_eq": {
+              "coverage": "restricted",
+              "note": "Proves equality of the full amplitude action for arbitrary hole operations in a fixed legal order with common logical wire labels."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.blockAction_eq": {
+              "coverage": "restricted",
+              "note": "Equal parity matrices imply equal complex amplitude actions of ordered CNOT blocks."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.plug_rename": {
+              "coverage": "restricted",
+              "note": "A bijection of hole names transports the plugging map. This treats the fixed legal order and common logical wire register."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.reorder_cnot": {
+              "coverage": "restricted",
+              "note": "Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Large-instance behavior of proportional CNOT overhead in the simulations.",
+      "boundary": "§§4–5, empirical comparison with slice-and-build and Fig. 9: The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "CNOT-count comparison with slice-and-build.",
+      "boundary": "§§4–5, empirical comparison with slice-and-build and Fig. 9: The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

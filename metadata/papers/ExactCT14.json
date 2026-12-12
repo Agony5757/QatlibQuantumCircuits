@@ -1,0 +1,107 @@
+{
+  "id": "ExactCT14",
+  "cite_key": "ExactCT14",
+  "title": "The exact synthesis of 1- and 2-qubit Clifford+T circuits",
+  "authors": [
+    "Travis Russell"
+  ],
+  "year": "2014",
+  "arxiv_id": "1408.6202",
+  "summary": "Derives exact one- and two-qubit Clifford+T synthesis from denominator reduction in the dyadic cyclotomic ring.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1408.6202v1",
+    "version": "v1",
+    "sha256": "53312525eaa384e9dcdae0efb1ebecfc33d696ea2b15f3189063019c60385958"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.3, Lemma 5 and Corollary 3",
+      "statement": "For cyclotomic integers a and b congruent modulo δ³, both (a+b)/√2 and (a−b)/√2 lie in Z[ω] and are divisible by δ. Two residue-matched rows therefore acquire a smaller denominator exponent under the elementary Hadamard.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§3.4, Lemmas 8–9; §3.8, Theorem 1",
+      "statement": "A unitary matrix of dimension at most four over D[ω] reduces at exponent zero and admits a bounded elementary reduction at positive least δ-exponent. The decomposition uses at most Nk + M elementary matrices.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§4.1–4.2",
+      "statement": "For n at most two, decompose a 2^n-dimensional D[ω] unitary into a Clifford+T circuit using at most one ancilla.",
+      "aspects": [
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§4.3",
+      "statement": "The synthesized circuit uses O(k) gates for fixed n at most two, with k the least δ-exponent of the input.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ExactCT14.hadamard_reduction",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves both integral δ-divisible quotients for a pair from the cyclotomic relation. The least exponent of the whole matrix is outside the statement."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Cyclotomic Hadamard denominator reduction and the full dimension-at-most-four decomposition.",
+      "boundary": "§3.3, Lemma 5 and Corollary 3: Proves both integral δ-divisible quotients for a pair from the cyclotomic relation. The least exponent of the whole matrix is outside the statement. §3.4, Lemmas 8–9; §3.8, Theorem 1: The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ExactCT14.hadamard_reduction",
+          "coverage": "restricted",
+          "note": "Proves both integral δ-divisible quotients for a pair from the cyclotomic relation. The least exponent of the whole matrix is outside the statement."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Linear gate scaling in the least δ-exponent.",
+      "boundary": "§4.3: The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Two-level Hadamard action and exact Clifford+T realization.",
+      "boundary": "§3.3, Lemma 5 and Corollary 3: Proves both integral δ-divisible quotients for a pair from the cyclotomic relation. The least exponent of the whole matrix is outside the statement. §3.4, Lemmas 8–9; §3.8, Theorem 1: The stated source obligation remains open. §4.1–4.2: The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ExactCT14.hadamard_reduction",
+          "coverage": "restricted",
+          "note": "Proves both integral δ-divisible quotients for a pair from the cyclotomic relation. The least exponent of the whole matrix is outside the statement."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Elementary-operator count, physical gates and clean ancilla budget.",
+      "boundary": "§4.1–4.2: The stated source obligation remains open. §4.3: The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f"
+  }
+}
