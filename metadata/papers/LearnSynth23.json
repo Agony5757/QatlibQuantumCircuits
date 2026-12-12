@@ -1,0 +1,111 @@
+{
+  "id": "LearnSynth23",
+  "cite_key": "LearnSynth23",
+  "title": "Improving Quantum Circuit Synthesis with Machine Learning",
+  "authors": [
+    "Mathias Weiden",
+    "Ed Younis",
+    "Justin Kalloor",
+    "John Kubiatowicz",
+    "Costin Iancu"
+  ],
+  "year": "2023",
+  "arxiv_id": "2306.05622",
+  "summary": "Uses learned seeds and canonical phase representatives to improve quantum circuit synthesis.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2306.05622v1",
+    "version": "v1",
+    "sha256": "1146c9fff88a63c81251eb1e1eae67ef214b5bb9cac2714547456f43d8093dce"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III.A, canonical representation, step 2",
+      "statement": "A common global phase does not change the support of a matrix and can be removed by rotating an agreed nonzero entry to the positive real direction.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II.C and §§IV–VI",
+      "statement": "The learned seed partitions and/or candidates reduce search and instantiation effort on the reported datasets; the source discusses their growth with depth and width.",
+      "aspects": [
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.LearnSynth23.same_support",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multiplication by any nonzero scalar preserves which entries are nonzero."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.LearnSynth23.anchor_invariant",
+      "claims": [
+        "c001"
+      ],
+      "note": "For two phase-related finite matrices with a common nonzero anchor, moving the anchor to its magnitude produces the same entire matrix. The determinant normalization and deterministic pivot choice remain separate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A common global phase does not change the support of a matrix and can be removed by rotating an agreed nonzero entry to the positive real direction.",
+      "boundary": "§III.A, canonical representation, step 2. Multiplication by any nonzero scalar preserves which entries are nonzero. For two phase-related finite matrices with a common nonzero anchor, moving the anchor to its magnitude produces the same entire matrix. The determinant normalization and deterministic pivot choice remain separate.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.LearnSynth23.anchor_invariant",
+          "coverage": "restricted",
+          "note": "For two phase-related finite matrices with a common nonzero anchor, moving the anchor to its magnitude produces the same entire matrix. The determinant normalization and deterministic pivot choice remain separate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.LearnSynth23.same_support",
+          "coverage": "restricted",
+          "note": "Multiplication by any nonzero scalar preserves which entries are nonzero."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The learned seed partitions and/or candidates reduce search and instantiation effort on the reported datasets; the source discusses their growth with depth and width.",
+      "boundary": "§II.C and §§IV–VI. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A common global phase does not change the support of a matrix and can be removed by rotating an agreed nonzero entry to the positive real direction. The learned seed partitions and/or candidates reduce search and instantiation effort on the reported datasets; the source discusses their growth with depth and width.",
+      "boundary": "§III.A, canonical representation, step 2. Multiplication by any nonzero scalar preserves which entries are nonzero. For two phase-related finite matrices with a common nonzero anchor, moving the anchor to its magnitude produces the same entire matrix. The determinant normalization and deterministic pivot choice remain separate. §II.C and §§IV–VI. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.LearnSynth23.anchor_invariant",
+          "coverage": "restricted",
+          "note": "For two phase-related finite matrices with a common nonzero anchor, moving the anchor to its magnitude produces the same entire matrix. The determinant normalization and deterministic pivot choice remain separate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.LearnSynth23.same_support",
+          "coverage": "restricted",
+          "note": "Multiplication by any nonzero scalar preserves which entries are nonzero."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The learned seed partitions and/or candidates reduce search and instantiation effort on the reported datasets; the source discusses their growth with depth and width.",
+      "boundary": "§II.C and §§IV–VI. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5e0802cb3656c557f0447e1e46d9eb2a09e249c2"
+  }
+}

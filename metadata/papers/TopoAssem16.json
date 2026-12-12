@@ -1,0 +1,99 @@
+{
+  "id": "TopoAssem16",
+  "cite_key": "TopoAssem16",
+  "title": "Synthesis of Arbitrary Quantum Circuits to Topological Assembly",
+  "authors": [
+    "Alexandru Paler",
+    "Simon J. Devitt",
+    "Austin G. Fowler"
+  ],
+  "year": "2016",
+  "arxiv_id": "1604.08621",
+  "doi": "10.1038/srep30600",
+  "summary": "Lowers quantum circuits to a topological assembly description and schedules distillation output connections.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1604.08621v1",
+    "version": "v1",
+    "sha256": "e3972cc6230aafb1a970954881ef38d17586c9e687213433dba76c147c2efe4c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Distillation Scheduler; Connecting Pins, associated with Fig. 12",
+      "statement": "A matching j coordinate allows a connection using one i-axis segment and one time-axis segment.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Methods, layout generation and geometry appendices; Algorithms 1–3",
+      "statement": "The compilation generates a geometric circuit, schedules distillation and connects appropriate live outputs to injection pins.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Examples and results, resource estimation",
+      "statement": "The schedules are evaluated through compiled geometric footprints and distillation capacity.",
+      "aspects": [
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.TopoAssem16.aligned_two_segments",
+      "claims": [
+        "c001"
+      ],
+      "note": "For all integer-coordinate pins sharing j, the intermediate pin takes the second i coordinate and the first time. The two stated axis-alignment equalities follow."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A matching j coordinate allows a connection using one i-axis segment and one time-axis segment. The compilation generates a geometric circuit, schedules distillation and connects appropriate live outputs to injection pins.",
+      "boundary": "Distillation Scheduler; Connecting Pins, associated with Fig. 12. For all integer-coordinate pins sharing j, the intermediate pin takes the second i coordinate and the first time. The two stated axis-alignment equalities follow. Methods, layout generation and geometry appendices; Algorithms 1–3. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TopoAssem16.aligned_two_segments",
+          "coverage": "full",
+          "note": "For all integer-coordinate pins sharing j, the intermediate pin takes the second i coordinate and the first time. The two stated axis-alignment equalities follow."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper describes a compilation algorithm and selected schedules without a general asymptotic scheduler or geometric bound."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A matching j coordinate allows a connection using one i-axis segment and one time-axis segment. The compilation generates a geometric circuit, schedules distillation and connects appropriate live outputs to injection pins.",
+      "boundary": "Distillation Scheduler; Connecting Pins, associated with Fig. 12. For all integer-coordinate pins sharing j, the intermediate pin takes the second i coordinate and the first time. The two stated axis-alignment equalities follow. Methods, layout generation and geometry appendices; Algorithms 1–3. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TopoAssem16.aligned_two_segments",
+          "coverage": "full",
+          "note": "For all integer-coordinate pins sharing j, the intermediate pin takes the second i coordinate and the first time. The two stated axis-alignment equalities follow."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The schedules are evaluated through compiled geometric footprints and distillation capacity.",
+      "boundary": "Examples and results, resource estimation. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5e0802cb3656c557f0447e1e46d9eb2a09e249c2"
+  }
+}

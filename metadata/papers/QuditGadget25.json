@@ -1,0 +1,101 @@
+{
+  "id": "QuditGadget25",
+  "cite_key": "QuditGadget25",
+  "title": "Quantum circuit synthesis with qudit phase gadget method",
+  "authors": [
+    "Shuai Yang",
+    "Lihao Xu",
+    "Guojing Tian",
+    "Xiaoming Sun"
+  ],
+  "year": "2025",
+  "arxiv_id": "2504.12710",
+  "summary": "Synthesizes qudit circuits by arranging diagonal phase gadgets and modular SUM gates.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2504.12710v1",
+    "version": "v1",
+    "sha256": "65bf3f0d3cb6d05e71fb5b4d8f5ae8f6d2f288374462b3c19dcd01073f328269"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.1, SUM gate; §§3.1–3.2, modular parity transformations",
+      "statement": "Precomposition of a phase parity by weighted modular SUM adds a multiple of its target coefficient into its control coefficient.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3.1–3.3, Lemmas 1–2 and Algorithms 1–2",
+      "statement": "The phase-gadget family realizes diagonal unitaries and can be ordered to simplify the intervening SUM circuits.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§3–5, constructive counts, depth and benchmarks",
+      "statement": "The source provides SUM and phase gate budgets, depth estimates and connectivity-aware comparisons.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.QuditGadget25.sum_transport",
+      "claims": [
+        "c001"
+      ],
+      "note": "For arbitrary finite label vectors over ZMod d, a weighted transvection on basis labels has the stated dual row action on parity coefficients."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Precomposition of a phase parity by weighted modular SUM adds a multiple of its target coefficient into its control coefficient. The phase-gadget family realizes diagonal unitaries and can be ordered to simplify the intervening SUM circuits.",
+      "boundary": "§2.1, SUM gate; §§3.1–3.2, modular parity transformations. For arbitrary finite label vectors over ZMod d, a weighted transvection on basis labels has the stated dual row action on parity coefficients. §§3.1–3.3, Lemmas 1–2 and Algorithms 1–2. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QuditGadget25.sum_transport",
+          "coverage": "full",
+          "note": "For arbitrary finite label vectors over ZMod d, a weighted transvection on basis labels has the stated dual row action on parity coefficients."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source provides SUM and phase gate budgets, depth estimates and connectivity-aware comparisons.",
+      "boundary": "§§3–5, constructive counts, depth and benchmarks. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Precomposition of a phase parity by weighted modular SUM adds a multiple of its target coefficient into its control coefficient. The phase-gadget family realizes diagonal unitaries and can be ordered to simplify the intervening SUM circuits.",
+      "boundary": "§2.1, SUM gate; §§3.1–3.2, modular parity transformations. For arbitrary finite label vectors over ZMod d, a weighted transvection on basis labels has the stated dual row action on parity coefficients. §§3.1–3.3, Lemmas 1–2 and Algorithms 1–2. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QuditGadget25.sum_transport",
+          "coverage": "full",
+          "note": "For arbitrary finite label vectors over ZMod d, a weighted transvection on basis labels has the stated dual row action on parity coefficients."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source provides SUM and phase gate budgets, depth estimates and connectivity-aware comparisons.",
+      "boundary": "§§3–5, constructive counts, depth and benchmarks. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5e0802cb3656c557f0447e1e46d9eb2a09e249c2"
+  }
+}

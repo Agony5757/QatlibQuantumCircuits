@@ -542,6 +542,22 @@
     "statement": "theorem word_entries : ∀ {R : Type u_1} [inst : Ring R] (S : Subring R) {a i : R},\n  a ∈ S →\n    i ∈ S →\n      ∀ (word : List QatlibQuantumCircuits.ExactSingle12.Gate) (r c : Fin 2),\n        (List.map (QatlibQuantumCircuits.ExactSingle12.gateMatrix a i) word).prod r c ∈ S",
     "statement_sha256": "e6d365af4a9790d6c09b2bee8a0121ed811041a2682737a1e33728b575405ed8"
   },
+  "QatlibQuantumCircuits.Fallback14.expectedCost_closed": {
+    "file": "QatlibQuantumCircuits/Papers/Fallback14/ExpectedCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.Fallback14.ExpectedCost",
+    "note": "The dependence on the last fallback is exactly a geometric correction\nto the repeated-trial expectation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Fallback14"
+      }
+    ],
+    "statement": "theorem expectedCost_closed : ∀ (q c f : ℝ),\n  q ≠ 1 → ∀ (n : ℕ), QatlibQuantumCircuits.Fallback14.expectedCost q c f n = c / (1 - q) + q ^ n * (f - c / (1 - q))",
+    "statement_sha256": "3df2b58db6521a4598ffd1a2af74ffc80891217cc6f0f74a08814717ada56c9b"
+  },
   "QatlibQuantumCircuits.GeneticMut25.edit_lengths": {
     "file": "QatlibQuantumCircuits/Papers/GeneticMut25/WordEdits.lean",
     "module": "QatlibQuantumCircuits.Papers.GeneticMut25.WordEdits",
@@ -685,6 +701,70 @@
     ],
     "statement": "theorem extract_correct : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.Hopps25.Gate V))\n  (A : Matrix V V (ZMod 2)) (x : V → ZMod 2) (a : ℝ),\n  QatlibQuantumCircuits.Hopps25.run gs (A.mulVec x, a) =\n    ((QatlibQuantumCircuits.Hopps25.extract gs A).1.mulVec x,\n      a + QatlibQuantumCircuits.Hopps25.evalTerms (QatlibQuantumCircuits.Hopps25.extract gs A).2 x)",
     "statement_sha256": "ef86ea295d7adbb70af2fa72f78c93604181196ef0827eacf17a2f39aa759d5a"
+  },
+  "QatlibQuantumCircuits.InvFreeSk21.pauli_twirl": {
+    "file": "QatlibQuantumCircuits/Papers/InvFreeSk21/PauliTwirl.lean",
+    "module": "QatlibQuantumCircuits.Papers.InvFreeSk21.PauliTwirl",
+    "note": "Summing conjugation by the four qubit Pauli representatives gives twice\nthe trace times the identity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "InvFreeSk21"
+      }
+    ],
+    "statement": "theorem pauli_twirl : ∀ (A : Matrix (Fin 2) (Fin 2) ℂ),\n  A + QatlibQuantumCircuits.InvFreeSk21.pauliX * A * QatlibQuantumCircuits.InvFreeSk21.pauliX +\n        QatlibQuantumCircuits.InvFreeSk21.pauliZ * A * QatlibQuantumCircuits.InvFreeSk21.pauliZ +\n      QatlibQuantumCircuits.InvFreeSk21.pauliX * QatlibQuantumCircuits.InvFreeSk21.pauliZ * A *\n          QatlibQuantumCircuits.InvFreeSk21.pauliZ *\n        QatlibQuantumCircuits.InvFreeSk21.pauliX =\n    (2 * A.trace) • 1",
+    "statement_sha256": "c245a25f6bda345a9fd82d24fe2e913221cd74ee19fa031431d42befaa1b6c25"
+  },
+  "QatlibQuantumCircuits.InvFreeSk21.twirl_traceless": {
+    "file": "QatlibQuantumCircuits/Papers/InvFreeSk21/PauliTwirl.lean",
+    "module": "QatlibQuantumCircuits.Papers.InvFreeSk21.PauliTwirl",
+    "note": "A traceless perturbation is annihilated by the exact Pauli twirl.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "InvFreeSk21"
+      }
+    ],
+    "statement": "theorem twirl_traceless : ∀ (A : Matrix (Fin 2) (Fin 2) ℂ),\n  A.trace = 0 →\n    A + QatlibQuantumCircuits.InvFreeSk21.pauliX * A * QatlibQuantumCircuits.InvFreeSk21.pauliX +\n          QatlibQuantumCircuits.InvFreeSk21.pauliZ * A * QatlibQuantumCircuits.InvFreeSk21.pauliZ +\n        QatlibQuantumCircuits.InvFreeSk21.pauliX * QatlibQuantumCircuits.InvFreeSk21.pauliZ * A *\n            QatlibQuantumCircuits.InvFreeSk21.pauliZ *\n          QatlibQuantumCircuits.InvFreeSk21.pauliX =\n      0",
+    "statement_sha256": "bd4e8e9a0af429658c4b32012fb5c032808086e799bb2965b2c948b1681b88fe"
+  },
+  "QatlibQuantumCircuits.LearnSynth23.anchor_invariant": {
+    "file": "QatlibQuantumCircuits/Papers/LearnSynth23/PhaseAnchor.lean",
+    "module": "QatlibQuantumCircuits.Papers.LearnSynth23.PhaseAnchor",
+    "note": "The phase-anchored representative is unchanged under a unit-modulus scalar\nwhen the chosen anchor is nonzero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LearnSynth23"
+      }
+    ],
+    "statement": "theorem anchor_invariant : ∀ {I : Type u_1} {J : Type u_2} (A : Matrix I J ℂ) {z : ℂ},\n  ‖z‖ = 1 →\n    ∀ (i : I) (j : J),\n      A i j ≠ 0 →\n        QatlibQuantumCircuits.LearnSynth23.anchor (z • A) i j = QatlibQuantumCircuits.LearnSynth23.anchor A i j",
+    "statement_sha256": "aff5ff83cc0cfad6383382e6032f12348d75d3c891072e9ade3d7e1a5043e7d6"
+  },
+  "QatlibQuantumCircuits.LearnSynth23.same_support": {
+    "file": "QatlibQuantumCircuits/Papers/LearnSynth23/PhaseAnchor.lean",
+    "module": "QatlibQuantumCircuits.Papers.LearnSynth23.PhaseAnchor",
+    "note": "Multiplying by a nonzero phase keeps the same set of nonzero matrix entries.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LearnSynth23"
+      }
+    ],
+    "statement": "theorem same_support : ∀ {I : Type u_1} {J : Type u_2} (A : Matrix I J ℂ) {z : ℂ}, z ≠ 0 → ∀ (i : I) (j : J), (z • A) i j ≠ 0 ↔ A i j ≠ 0",
+    "statement_sha256": "b10be0ed11205c0d983bf4087cf0d48f5f7a01f6309b33cbbe908ace597462f6"
   },
   "QatlibQuantumCircuits.LinearCnot03.padded_count": {
     "file": "QatlibQuantumCircuits/Papers/LinearCnot03/Counting.lean",
@@ -1070,6 +1150,86 @@
     "statement": "theorem ghz_branches : ∀ (targets : ℕ),\n  (QatlibQuantumCircuits.ProjectiveGhz21.fanout 0 (List.replicate targets 0),\n      QatlibQuantumCircuits.ProjectiveGhz21.fanout 1 (List.replicate targets 0)) =\n    (List.replicate targets 0, List.replicate targets 1)",
     "statement_sha256": "b97c1bcede2444bbf4d6242e77b836c7f7a299ac6c8602bf38db701d75b33aee"
   },
+  "QatlibQuantumCircuits.QFlowNet26.residual_one_iff": {
+    "file": "QatlibQuantumCircuits/Papers/QFlowNet26/Residual.lean",
+    "module": "QatlibQuantumCircuits.Papers.QFlowNet26.Residual",
+    "note": "The identity residual is equivalent to exact agreement of the current\ncircuit with its target.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QFlowNet26"
+      }
+    ],
+    "statement": "theorem residual_one_iff : ∀ {G : Type u_1} [inst : Group G] (target candidate : G),\n  QatlibQuantumCircuits.QFlowNet26.residual target candidate = 1 ↔ target = candidate",
+    "statement_sha256": "3da010733f2b7745ca9c93827c775823f0d6e841f0693cbcb8060f978a374612"
+  },
+  "QatlibQuantumCircuits.QFlowNet26.residual_step": {
+    "file": "QatlibQuantumCircuits/Papers/QFlowNet26/Residual.lean",
+    "module": "QatlibQuantumCircuits.Papers.QFlowNet26.Residual",
+    "note": "Appending a gate in execution order multiplies the residual on the right\nby the inverse gate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QFlowNet26"
+      }
+    ],
+    "statement": "theorem residual_step : ∀ {G : Type u_1} [inst : Group G] (target candidate gate : G),\n  QatlibQuantumCircuits.QFlowNet26.residual target (gate * candidate) =\n    QatlibQuantumCircuits.QFlowNet26.residual target candidate * gate⁻¹",
+    "statement_sha256": "d373e66f92db5c20a843ae1d779de73ce63b2f2b613bdec4322a18db332195f5"
+  },
+  "QatlibQuantumCircuits.Qsyn24.equivalence_iff": {
+    "file": "QatlibQuantumCircuits/Papers/Qsyn24/ComposeInverse.lean",
+    "module": "QatlibQuantumCircuits.Papers.Qsyn24.ComposeInverse",
+    "note": "Appending the inverse word of a candidate reduces to identity exactly when\nthe two original circuit words have the same semantic product.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Qsyn24"
+      }
+    ],
+    "statement": "theorem equivalence_iff : ∀ {G : Type u_1} [inst : Group G] (a b : List G),\n  (a ++ QatlibQuantumCircuits.Qsyn24.inverseWord b).prod = 1 ↔ a.prod = b.prod",
+    "statement_sha256": "d8f2fcddc11d840e9c4613aa6ee230aefa0e9c16e14eedcda044a4b94300f06a"
+  },
+  "QatlibQuantumCircuits.Qsyn24.inverseWord_prod": {
+    "file": "QatlibQuantumCircuits/Papers/Qsyn24/ComposeInverse.lean",
+    "module": "QatlibQuantumCircuits.Papers.Qsyn24.ComposeInverse",
+    "note": "The inverse gate word evaluates to the inverse of the original product.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Qsyn24"
+      }
+    ],
+    "statement": "theorem inverseWord_prod : ∀ {G : Type u_1} [inst : Group G] (word : List G), (QatlibQuantumCircuits.Qsyn24.inverseWord word).prod = word.prod⁻¹",
+    "statement_sha256": "02aed1ac5d2bdde9c0a20fc32a450010ce2f14f6483cbe742e9ebfe12da1ac16"
+  },
+  "QatlibQuantumCircuits.QuditGadget25.sum_transport": {
+    "file": "QatlibQuantumCircuits/Papers/QuditGadget25/ModularParity.lean",
+    "module": "QatlibQuantumCircuits.Papers.QuditGadget25.ModularParity",
+    "note": "A modular SUM gate updates the control coefficient of a phase parity when\nmoving the phase gadget to the other side of the gate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuditGadget25"
+      }
+    ],
+    "statement": "theorem sum_transport : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] {d : ℕ} (control target : I) (k : ZMod d)\n  (r x : I → ZMod d),\n  r ⬝ᵥ (Matrix.transvection target control k).mulVec x = Function.update r control (r control + k * r target) ⬝ᵥ x",
+    "statement_sha256": "5e7138136fd2af9df5719dca2bfd25eeebf0e033d8481b5629cffc34d02d5c73"
+  },
   "QatlibQuantumCircuits.QutritNormal18.clock_shift": {
     "file": "QatlibQuantumCircuits/Papers/QutritNormal18/WeylPair.lean",
     "module": "QatlibQuantumCircuits.Papers.QutritNormal18.WeylPair",
@@ -1197,6 +1357,38 @@
     ],
     "statement": "theorem transpose_reduction : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V))\n  (A P : Matrix V V (ZMod 2)),\n  P.transpose * P = 1 →\n    QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A.transpose = P.transpose →\n      (QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse).transpose = P.transpose * A",
     "statement_sha256": "c7442318506ddd112d2780823665909208b4bb09227c655da70180306c7a7f37"
+  },
+  "QatlibQuantumCircuits.TopoAssem16.aligned_two_segments": {
+    "file": "QatlibQuantumCircuits/Papers/TopoAssem16/AlignedPins.lean",
+    "module": "QatlibQuantumCircuits.Papers.TopoAssem16.AlignedPins",
+    "note": "Endpoints with a common j coordinate can be joined via a pin that matches\nthe first endpoint along j and t, and the second along i and j.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TopoAssem16"
+      }
+    ],
+    "statement": "theorem aligned_two_segments : ∀ (a b : QatlibQuantumCircuits.TopoAssem16.Pin),\n  a.j = b.j → ∃ corner, a.j = corner.j ∧ a.t = corner.t ∧ corner.i = b.i ∧ corner.j = b.j",
+    "statement_sha256": "995fbe8aaaf8492da227da541ff8db79d0f6a576a4481b7383d9bc83e3229242"
+  },
+  "QatlibQuantumCircuits.TopoJunction13.correct_junction": {
+    "file": "QatlibQuantumCircuits/Papers/TopoJunction13/PhaseCorrection.lean",
+    "module": "QatlibQuantumCircuits.Papers.TopoJunction13.PhaseCorrection",
+    "note": "Applying the conditional phase correction removes the measurement sign and\nleaves the logical CNOT amplitude action.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TopoJunction13"
+      }
+    ],
+    "statement": "theorem correct_junction : ∀ (outcome : Bool) (a : Bool → Bool → ℂ) (control target : Bool),\n  QatlibQuantumCircuits.TopoJunction13.outcomeSign outcome control *\n      QatlibQuantumCircuits.TopoJunction13.measured outcome a control target =\n    a control (control ^^ target)",
+    "statement_sha256": "ff0c8ae5b0feb07244c7d83fe1388a436c772750af61bcc7f02352d92d5f14bc"
   },
   "QatlibQuantumCircuits.TwoQExact26.collision_parity": {
     "file": "QatlibQuantumCircuits/Papers/TwoQExact26/CountParity.lean",

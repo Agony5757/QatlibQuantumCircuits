@@ -1,0 +1,118 @@
+{
+  "id": "QFlowNet26",
+  "cite_key": "QFlowNet26",
+  "title": "QFlowNet: Fast, Diverse, and Efficient Unitary Synthesis with Generative Flow Networks",
+  "authors": [
+    "Inhoe Koo",
+    "Hyunho Cha",
+    "Jungwoo Lee"
+  ],
+  "year": "2026",
+  "arxiv_id": "2603.03045",
+  "summary": "Learns a generative flow network for exact circuit search using residual unitaries.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2603.03045v2",
+    "version": "v2",
+    "sha256": "01fc83795ffe24867f751eab937d8adefa0e64a8e23d5f2f39588222187a99a6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III.A–C, Figures 1–2",
+      "statement": "The residual target times candidate adjoint equals identity precisely when the synthesized circuit matches the target and can be updated by each new gate.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III.B–D, Eq. (1), Algorithm 1; §IV",
+      "statement": "Trajectory-balance training generates candidate circuits and the experiments measure fidelity, runtime and diversity under the specified restrictions.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§IV–V, scalability discussion",
+      "statement": "The input contains the real and imaginary components of a full n-qubit matrix, which scales as O(4^n) scalar entries and limits the reported implementation.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.QFlowNet26.residual_one_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "For group semantics, the residual is identity exactly at equality of target and synthesized circuit."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.QFlowNet26.residual_step",
+      "claims": [
+        "c001"
+      ],
+      "note": "Appending a gate acting after the previous word multiplies the residual on the right by that gate's inverse."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The residual target times candidate adjoint equals identity precisely when the synthesized circuit matches the target and can be updated by each new gate. Trajectory-balance training generates candidate circuits and the experiments measure fidelity, runtime and diversity under the specified restrictions.",
+      "boundary": "§III.A–C, Figures 1–2. For group semantics, the residual is identity exactly at equality of target and synthesized circuit. Appending a gate acting after the previous word multiplies the residual on the right by that gate's inverse. §III.B–D, Eq. (1), Algorithm 1; §IV. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QFlowNet26.residual_one_iff",
+          "coverage": "full",
+          "note": "For group semantics, the residual is identity exactly at equality of target and synthesized circuit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QFlowNet26.residual_step",
+          "coverage": "full",
+          "note": "Appending a gate acting after the previous word multiplies the residual on the right by that gate's inverse."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The input contains the real and imaginary components of a full n-qubit matrix, which scales as O(4^n) scalar entries and limits the reported implementation.",
+      "boundary": "§§IV–V, scalability discussion. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The residual target times candidate adjoint equals identity precisely when the synthesized circuit matches the target and can be updated by each new gate. Trajectory-balance training generates candidate circuits and the experiments measure fidelity, runtime and diversity under the specified restrictions.",
+      "boundary": "§III.A–C, Figures 1–2. For group semantics, the residual is identity exactly at equality of target and synthesized circuit. Appending a gate acting after the previous word multiplies the residual on the right by that gate's inverse. §III.B–D, Eq. (1), Algorithm 1; §IV. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QFlowNet26.residual_one_iff",
+          "coverage": "full",
+          "note": "For group semantics, the residual is identity exactly at equality of target and synthesized circuit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QFlowNet26.residual_step",
+          "coverage": "full",
+          "note": "Appending a gate acting after the previous word multiplies the residual on the right by that gate's inverse."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Trajectory-balance training generates candidate circuits and the experiments measure fidelity, runtime and diversity under the specified restrictions. The input contains the real and imaginary components of a full n-qubit matrix, which scales as O(4^n) scalar entries and limits the reported implementation.",
+      "boundary": "§III.B–D, Eq. (1), Algorithm 1; §IV. The stated source obligation remains open. §§IV–V, scalability discussion. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5e0802cb3656c557f0447e1e46d9eb2a09e249c2"
+  }
+}

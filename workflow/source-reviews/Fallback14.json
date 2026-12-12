@@ -1,0 +1,83 @@
+{
+  "paper_id": "Fallback14",
+  "source_sha256": "812b26a318d15e3aa4fe9231da3c62d1783cb66e42a76589e871dff1c90737f6",
+  "library_commit": "5e0802cb3656c557f0447e1e46d9eb2a09e249c2",
+  "consumer": "verification/Batch06Consumer.lean",
+  "source_version": "1409.3552v2",
+  "dimensions": {
+    "math": {
+      "target": "Under the fixed-round primary cost and failure probability model, expected cost approaches the repeated-trial limit by a geometrically small fallback term. The protocol combines probabilistic rotation circuits and corrections into an approximate target with a deterministic fallback circuit.",
+      "boundary": "§III, Lemma 1(1) and Eq. (2). For any nonunit failure rate, the exact recurrence is c/(1-q) plus q raised to the number of primary trials times the difference between fallback cost and the limit. Physical p=1-q gives the claimed expectation and correction. §§II, IV–VIII. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Fallback14.expectedCost_closed": {
+              "coverage": "full",
+              "note": "For any nonunit failure rate, the exact recurrence is c/(1-q) plus q raised to the number of primary trials times the difference between fallback cost and the limit. Physical p=1-q gives the claimed expectation and correction."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Under the fixed-round primary cost and failure probability model, expected cost approaches the repeated-trial limit by a geometrically small fallback term. The source also bounds cost variance and estimates non-Clifford resources for the different gate families.",
+      "boundary": "§III, Lemma 1(1) and Eq. (2). For any nonunit failure rate, the exact recurrence is c/(1-q) plus q raised to the number of primary trials times the difference between fallback cost and the limit. Physical p=1-q gives the claimed expectation and correction. §III, Lemma 1(2) and later family estimates. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Fallback14.expectedCost_closed": {
+              "coverage": "full",
+              "note": "For any nonunit failure rate, the exact recurrence is c/(1-q) plus q raised to the number of primary trials times the difference between fallback cost and the limit. Physical p=1-q gives the claimed expectation and correction."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The protocol combines probabilistic rotation circuits and corrections into an approximate target with a deterministic fallback circuit.",
+      "boundary": "§§II, IV–VIII. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Under the fixed-round primary cost and failure probability model, expected cost approaches the repeated-trial limit by a geometrically small fallback term. The source also bounds cost variance and estimates non-Clifford resources for the different gate families.",
+      "boundary": "§III, Lemma 1(1) and Eq. (2). For any nonunit failure rate, the exact recurrence is c/(1-q) plus q raised to the number of primary trials times the difference between fallback cost and the limit. Physical p=1-q gives the claimed expectation and correction. §III, Lemma 1(2) and later family estimates. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Fallback14.expectedCost_closed": {
+              "coverage": "full",
+              "note": "For any nonunit failure rate, the exact recurrence is c/(1-q) plus q raised to the number of primary trials times the difference between fallback cost and the limit. Physical p=1-q gives the claimed expectation and correction."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
