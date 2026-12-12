@@ -1,0 +1,111 @@
+{
+  "id": "FewBasis17",
+  "cite_key": "FewBasis17",
+  "title": "Classical verification of quantum circuits containing few basis changes",
+  "authors": [
+    "Tommaso F. Demarie",
+    "Yingkai Ouyang",
+    "Joseph F. Fitzsimons"
+  ],
+  "year": "2018",
+  "arxiv_id": "1612.04914",
+  "doi": "10.1103/physreva.97.042319",
+  "summary": "Gives a classical verification procedure based on sampling computation paths through few basis changes.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1612.04914v1",
+    "version": "v1",
+    "sha256": "75818ad0472146b0332fd50de4dab6e17c6d08dad40583309ad0b03a116dc032"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III, path amplitude expansion before Eq. (4)",
+      "statement": "A two-transform amplitude can be expanded over intermediate computational paths and estimated from bounded uniform path contributions.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III, Eqs. (4)–(7) and classical verifier",
+      "statement": "The source derives a bounded-error certificate test with polynomial verification cost under the stated promises on amplitudes and circuit structure.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.FewBasis17.permuted_path_expansion",
+      "claims": [
+        "c001"
+      ],
+      "note": "An entry of the two-matrix composition with an intermediate basis permutation is its exact finite sum of path contributions."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.FewBasis17.norm_uniform_path_average_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "A uniform finite average retains a common path norm bound. Concentration and correctness of the verifier remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A two-transform amplitude can be expanded over intermediate computational paths and estimated from bounded uniform path contributions. The source derives a bounded-error certificate test with polynomial verification cost under the stated promises on amplitudes and circuit structure.",
+      "boundary": "§III, path amplitude expansion before Eq. (4). An entry of the two-matrix composition with an intermediate basis permutation is its exact finite sum of path contributions. A uniform finite average retains a common path norm bound. Concentration and correctness of the verifier remain open. §III, Eqs. (4)–(7) and classical verifier. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FewBasis17.norm_uniform_path_average_le",
+          "coverage": "restricted",
+          "note": "A uniform finite average retains a common path norm bound. Concentration and correctness of the verifier remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FewBasis17.permuted_path_expansion",
+          "coverage": "restricted",
+          "note": "An entry of the two-matrix composition with an intermediate basis permutation is its exact finite sum of path contributions."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source derives a bounded-error certificate test with polynomial verification cost under the stated promises on amplitudes and circuit structure.",
+      "boundary": "§III, Eqs. (4)–(7) and classical verifier. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A two-transform amplitude can be expanded over intermediate computational paths and estimated from bounded uniform path contributions. The source derives a bounded-error certificate test with polynomial verification cost under the stated promises on amplitudes and circuit structure.",
+      "boundary": "§III, path amplitude expansion before Eq. (4). An entry of the two-matrix composition with an intermediate basis permutation is its exact finite sum of path contributions. A uniform finite average retains a common path norm bound. Concentration and correctness of the verifier remain open. §III, Eqs. (4)–(7) and classical verifier. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FewBasis17.norm_uniform_path_average_le",
+          "coverage": "restricted",
+          "note": "A uniform finite average retains a common path norm bound. Concentration and correctness of the verifier remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FewBasis17.permuted_path_expansion",
+          "coverage": "restricted",
+          "note": "An entry of the two-matrix composition with an intermediate basis permutation is its exact finite sum of path contributions."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source derives a bounded-error certificate test with polynomial verification cost under the stated promises on amplitudes and circuit structure.",
+      "boundary": "§III, Eqs. (4)–(7) and classical verifier. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fe493e338739baebf494dfc50b14049c4f6d7ec2"
+  }
+}

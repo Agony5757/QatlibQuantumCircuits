@@ -778,6 +778,25 @@
     "title": "Unitary Synthesis with AlphaZero via Dynamic Circuits",
     "year": "2025"
   },
+  "DynamicEquiv21": {
+    "arxiv_id": "2106.01658",
+    "authors": [
+      "Xin Hong",
+      "Yuan Feng",
+      "Sanjiang Li",
+      "Mingsheng Ying"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/DynamicEquiv21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.DynamicEquiv21.EnsembleComposition"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Equivalence Checking of Dynamic Quantum Circuits",
+    "year": "2021"
+  },
   "EigenLogic17": {
     "arxiv_id": "1703.10788",
     "authors": [
@@ -1010,6 +1029,25 @@
     "theorems": 2,
     "title": "From Fermions to Qubits: A ZX-Calculus Perspective",
     "year": "2025"
+  },
+  "FewBasis17": {
+    "arxiv_id": "1612.04914",
+    "authors": [
+      "Tommaso F. Demarie",
+      "Yingkai Ouyang",
+      "Joseph F. Fitzsimons"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.97.042319",
+    "file": "metadata/papers/FewBasis17.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.FewBasis17.FinitePathAmplitude"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Classical verification of quantum circuits containing few basis changes",
+    "year": "2018"
   },
   "FewerT25": {
     "arxiv_id": "2509.25702",
@@ -1278,6 +1316,23 @@
     "theorems": 2,
     "title": "Optimal Hadamard gate count for Clifford$+T$ synthesis of Pauli rotations sequences",
     "year": "2024"
+  },
+  "HeisenbergZx23": {
+    "arxiv_id": "2301.05717",
+    "authors": [
+      "J Biamonte",
+      "A Nasrallah"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/HeisenbergZx23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.HeisenbergZx23.TerminalRewrite"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "The ZX-Calculus is Canonical in the Heisenberg Picture for Stabilizer Quantum Mechanics",
+    "year": "2023"
   },
   "HoloZx26": {
     "arxiv_id": "2601.04467",
@@ -1784,6 +1839,28 @@
     "title": "Parallelizing quantum circuit synthesis",
     "year": "2016"
   },
+  "ParamEquiv24": {
+    "arxiv_id": "2404.18456",
+    "authors": [
+      "Xin Hong",
+      "Wei-Jia Huang",
+      "Wei-Chen Chien",
+      "Yuan Feng",
+      "Min-Hsiu Hsieh",
+      "Sanjiang Li",
+      "Mingsheng Ying"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/ParamEquiv24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ParamEquiv24.TrigReduction"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Equivalence Checking of Parameterised Quantum Circuits",
+    "year": "2024"
+  },
   "ParityComplex17": {
     "arxiv_id": "1712.01859",
     "authors": [
@@ -1822,6 +1899,25 @@
     "title": "Phase polynomials synthesis algorithms for NISQ architectures and beyond",
     "year": "2021"
   },
+  "ParityPhase20": {
+    "arxiv_id": "1911.09039",
+    "authors": [
+      "Niel de Beaudrap",
+      "Xiaoning Bian",
+      "Quanlong Wang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.4204/eptcs.318.9",
+    "file": "metadata/papers/ParityPhase20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ParityPhase20.PullbackSupport"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Techniques to Reduce $π/4$-Parity-Phase Circuits, Motivated by the ZX Calculus",
+    "year": "2020"
+  },
   "PartialEquiv22": {
     "arxiv_id": "2208.07564",
     "authors": [
@@ -1857,6 +1953,42 @@
     "theorems": 1,
     "title": "Parametric Synthesis of Quantum Circuits for Training Perceptron Neural Networks",
     "year": "2022"
+  },
+  "PivotReal14": {
+    "arxiv_id": "1307.7048",
+    "authors": [
+      "Ross Duncan",
+      "Simon Perdrix"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.4204/eptcs.171.5",
+    "file": "metadata/papers/PivotReal14.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.PivotReal14.PivotNeighborhood"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Pivoting makes the ZX-calculus complete for real stabilizers",
+    "year": "2014"
+  },
+  "PlateauZx22": {
+    "arxiv_id": "2102.01828",
+    "authors": [
+      "Chen Zhao",
+      "Xiao-Shan Gao"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.22331/q-2021-06-04-466",
+    "file": "metadata/papers/PlateauZx22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.PlateauZx22.PhaseMoments"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Analyzing the barren plateau phenomenon in training quantum neural networks with the ZX-calculus",
+    "year": "2021"
   },
   "PracticalRL24": {
     "arxiv_id": "2405.13196",
@@ -2071,6 +2203,23 @@
     "supplemental_results": 0,
     "theorems": 1,
     "title": "Normal form for single-qutrit Clifford+T operators and synthesis of single-qutrit gates",
+    "year": "2018"
+  },
+  "QutritStab18": {
+    "arxiv_id": "1803.00696",
+    "authors": [
+      "Quanlong Wang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.4204/eptcs.266.3",
+    "file": "metadata/papers/QutritStab18.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QutritStab18.FourierColumns"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Qutrit ZX-calculus is Complete for Stabilizer Quantum Mechanics",
     "year": "2018"
   },
   "RandomSk25": {

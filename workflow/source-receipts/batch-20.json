@@ -1,0 +1,123 @@
+{
+  "source_tools": "qatlas-cli==0.34.0",
+  "metadata_ref": "0072e04454e57e14cbed7e3cdf62c8eeb9e83b5f",
+  "papers": [
+    {
+      "arxiv": "1307.7048",
+      "qatlas_id": "qa_01m0qv2pftfbgcmd8d926p664d",
+      "version": "1307.7048v2",
+      "sha256": "99d0c7911c1560bc68fca7bc8b9a9d9987224b2b09171ffa422af10cc06da874",
+      "bytes": 160019,
+      "pages": 13,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T19:23:30+00:00",
+      "read_scope": "§3 and Figure 2, graph pivot"
+    },
+    {
+      "arxiv": "1803.00696",
+      "qatlas_id": "qa_01m0qv6qaf46ga9543pdadrgax",
+      "version": "1803.00696v1",
+      "sha256": "471bf37955e97e327df23eeab6b067c0aa9f6d316b7820a9653123df5703170f",
+      "bytes": 183869,
+      "pages": 13,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T19:23:30+00:00",
+      "read_scope": "§3.1, Eq. (4), qutrit Hadamard"
+    },
+    {
+      "arxiv": "2301.05717",
+      "qatlas_id": "qa_01m0qvdskswgsz6t20t4zbhtd0",
+      "version": "2301.05717v1",
+      "sha256": "c965b9b4288c167129599a98f44b3cf32340ed52f580d92b14558ea5704330c2",
+      "bytes": 1367641,
+      "pages": 27,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T19:23:30+00:00",
+      "read_scope": "Definitions 6, 8 and 9"
+    },
+    {
+      "arxiv": "1911.09039",
+      "qatlas_id": "qa_01m0qv8r1srvahp5vhx9xfavah",
+      "version": "1911.09039v2",
+      "sha256": "cfe62e43a4e93a8ca88650455acdcaee1320fe621e4326543329a09781fadf42",
+      "bytes": 309965,
+      "pages": 19,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T19:23:30+00:00",
+      "read_scope": "§2, Eq. (4b), parity-phase CNOT conjugation"
+    },
+    {
+      "arxiv": "2102.01828",
+      "qatlas_id": "qa_01m0qvak24d9kvmfx78chd2366",
+      "version": "2102.01828v2",
+      "sha256": "ca568b14218ebbe9afefb34e09aaccb042bd9a830b267ee9ef4278a1c5feef57",
+      "bytes": 1603629,
+      "pages": 49,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T19:23:30+00:00",
+      "read_scope": "Lemma 1 and Appendix C, first phase moments"
+    },
+    {
+      "arxiv": "2106.01658",
+      "qatlas_id": "qa_01m0qvb3yeh5gygqnavkj47jv5",
+      "version": "2106.01658v1",
+      "sha256": "18f4c572884b32d345e6cef3e6a562feb1aaff9a093b1020be98c30ca4325c6f",
+      "bytes": 393398,
+      "pages": 8,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T19:23:30+00:00",
+      "read_scope": "Definition 2, item 3, sequential ensembles"
+    },
+    {
+      "arxiv": "2404.18456",
+      "qatlas_id": "qa_01m0qvg2qhth2cj94cka4mkg1a",
+      "version": "2404.18456v1",
+      "sha256": "fdce9dbd0fc59d841e9e2dcface0cfde72a6bc6461697f42c5978349f941bdd2",
+      "bytes": 384860,
+      "pages": 8,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T19:23:30+00:00",
+      "read_scope": "§III and Theorem 2, sine-degree normal representation"
+    },
+    {
+      "arxiv": "1612.04914",
+      "qatlas_id": "qa_01m0qv5hxv05hfpwtte82yhmvs",
+      "version": "1612.04914v1",
+      "sha256": "75818ad0472146b0332fd50de4dab6e17c6d08dad40583309ad0b03a116dc032",
+      "bytes": 118891,
+      "pages": 5,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T19:23:30+00:00",
+      "read_scope": "§III, amplitude expansion before Eq. (4)"
+    }
+  ],
+  "reproduction": {
+    "command": "python3 -B scripts/fetch_papers.py --download <empty-directory> --batch 20",
+    "verified": 8,
+    "method": "qatlas parser"
+  }
+}

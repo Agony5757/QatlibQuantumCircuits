@@ -1,0 +1,107 @@
+{
+  "id": "HeisenbergZx23",
+  "cite_key": "HeisenbergZx23",
+  "title": "The ZX-Calculus is Canonical in the Heisenberg Picture for Stabilizer Quantum Mechanics",
+  "authors": [
+    "J Biamonte",
+    "A Nasrallah"
+  ],
+  "year": "2023",
+  "arxiv_id": "2301.05717",
+  "summary": "Proves canonicity for a Heisenberg-picture system of stabilizer ZX rewrites.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2301.05717v1",
+    "version": "v1",
+    "sha256": "c965b9b4288c167129599a98f44b3cf32340ed52f580d92b14558ea5704330c2"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definitions 6, 8 and 9, weak termination and confluence",
+      "statement": "A weakly terminating confluent rewrite system admits a unique terminal descendant.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Definition 7 and the Heisenberg stabilizer reduction system",
+      "statement": "The paper proves the relevant rewrite conditions and efficient terminal reduction for its concrete class of Heisenberg stabilizer diagrams.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.HeisenbergZx23.terminal_descendants_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Any two terminal descendants of one term are equal by joining their reduction paths."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.HeisenbergZx23.existsUnique_terminal_descendant",
+      "claims": [
+        "c001"
+      ],
+      "note": "The weak termination witness and confluence give existence and uniqueness for each initial term."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A weakly terminating confluent rewrite system admits a unique terminal descendant. The paper proves the relevant rewrite conditions and efficient terminal reduction for its concrete class of Heisenberg stabilizer diagrams.",
+      "boundary": "Definitions 6, 8 and 9, weak termination and confluence. Any two terminal descendants of one term are equal by joining their reduction paths. The weak termination witness and confluence give existence and uniqueness for each initial term. Definition 7 and the Heisenberg stabilizer reduction system. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.HeisenbergZx23.existsUnique_terminal_descendant",
+          "coverage": "full",
+          "note": "The weak termination witness and confluence give existence and uniqueness for each initial term."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.HeisenbergZx23.terminal_descendants_eq",
+          "coverage": "full",
+          "note": "Any two terminal descendants of one term are equal by joining their reduction paths."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper proves the relevant rewrite conditions and efficient terminal reduction for its concrete class of Heisenberg stabilizer diagrams.",
+      "boundary": "Definition 7 and the Heisenberg stabilizer reduction system. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A weakly terminating confluent rewrite system admits a unique terminal descendant. The paper proves the relevant rewrite conditions and efficient terminal reduction for its concrete class of Heisenberg stabilizer diagrams.",
+      "boundary": "Definitions 6, 8 and 9, weak termination and confluence. Any two terminal descendants of one term are equal by joining their reduction paths. The weak termination witness and confluence give existence and uniqueness for each initial term. Definition 7 and the Heisenberg stabilizer reduction system. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.HeisenbergZx23.existsUnique_terminal_descendant",
+          "coverage": "full",
+          "note": "The weak termination witness and confluence give existence and uniqueness for each initial term."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.HeisenbergZx23.terminal_descendants_eq",
+          "coverage": "full",
+          "note": "Any two terminal descendants of one term are equal by joining their reduction paths."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The stated efficiency target counts rewrite steps, without a separate circuit gate or experimental resource target."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fe493e338739baebf494dfc50b14049c4f6d7ec2"
+  }
+}

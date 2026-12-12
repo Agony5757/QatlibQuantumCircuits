@@ -1,0 +1,67 @@
+{
+  "paper_id": "PivotReal14",
+  "source_sha256": "99d0c7911c1560bc68fca7bc8b9a9d9987224b2b09171ffa422af10cc06da874",
+  "library_commit": "fe493e338739baebf494dfc50b14049c4f6d7ec2",
+  "consumer": "verification/Batch20Consumer.lean",
+  "source_version": "1307.7048v2",
+  "dimensions": {
+    "math": {
+      "target": "On an existing pivot edge, the endpoint neighborhoods are exchanged by pivoting. Pivot also toggles specified adjacencies away from the endpoints and corresponds to a graph-state rewrite used in completeness.",
+      "boundary": "§3 and Figure 2, pivot endpoint neighborhoods. The first endpoint keeps the pivot edge and takes the second endpoint's original exterior adjacency. The second endpoint keeps the pivot edge and takes the first endpoint's original exterior adjacency. §3 edge toggles and §4 real stabilizer completeness. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.PivotReal14.pivot_first_endpoint": {
+              "coverage": "full",
+              "note": "The first endpoint keeps the pivot edge and takes the second endpoint's original exterior adjacency."
+            },
+            "QatlibQuantumCircuits.PivotReal14.pivot_second_endpoint": {
+              "coverage": "full",
+              "note": "The second endpoint keeps the pivot edge and takes the first endpoint's original exterior adjacency."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source gives expressiveness and separation results without an asymptotic performance bound.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "On an existing pivot edge, the endpoint neighborhoods are exchanged by pivoting. Pivot also toggles specified adjacencies away from the endpoints and corresponds to a graph-state rewrite used in completeness.",
+      "boundary": "§3 and Figure 2, pivot endpoint neighborhoods. The first endpoint keeps the pivot edge and takes the second endpoint's original exterior adjacency. The second endpoint keeps the pivot edge and takes the first endpoint's original exterior adjacency. §3 edge toggles and §4 real stabilizer completeness. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.PivotReal14.pivot_first_endpoint": {
+              "coverage": "full",
+              "note": "The first endpoint keeps the pivot edge and takes the second endpoint's original exterior adjacency."
+            },
+            "QatlibQuantumCircuits.PivotReal14.pivot_second_endpoint": {
+              "coverage": "full",
+              "note": "The second endpoint keeps the pivot edge and takes the first endpoint's original exterior adjacency."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The pivot and completeness claims specify no resource measure.",
+      "claims": {}
+    }
+  }
+}

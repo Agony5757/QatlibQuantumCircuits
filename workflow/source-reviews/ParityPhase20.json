@@ -1,0 +1,81 @@
+{
+  "paper_id": "ParityPhase20",
+  "source_sha256": "cfe62e43a4e93a8ca88650455acdcaee1320fe621e4326543329a09781fadf42",
+  "library_commit": "fe493e338739baebf494dfc50b14049c4f6d7ec2",
+  "consumer": "verification/Batch20Consumer.lean",
+  "source_version": "1911.09039v2",
+  "dimensions": {
+    "math": {
+      "target": "Conjugating by CNOT transports the parity support of a parity-phase operation. The source gives identities for optimization and investigates T-count reductions and computational methods.",
+      "boundary": "§2, Eq. (4b), CNOT conjugation of parity support. The parity on any computational label after a CNOT is the original label parity with the transposed CNOT support. The support relation transports any coefficient determined by a binary parity. Full circuit simplification remains open. §§3–5, parity-phase identities and optimization. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ParityPhase20.cnot_pullback_parity": {
+              "coverage": "restricted",
+              "note": "The parity on any computational label after a CNOT is the original label parity with the transposed CNOT support."
+            },
+            "QatlibQuantumCircuits.ParityPhase20.cnot_pullback_phase": {
+              "coverage": "restricted",
+              "note": "The support relation transports any coefficient determined by a binary parity. Full circuit simplification remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source gives identities for optimization and investigates T-count reductions and computational methods.",
+      "boundary": "§§3–5, parity-phase identities and optimization. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Conjugating by CNOT transports the parity support of a parity-phase operation. The source gives identities for optimization and investigates T-count reductions and computational methods.",
+      "boundary": "§2, Eq. (4b), CNOT conjugation of parity support. The parity on any computational label after a CNOT is the original label parity with the transposed CNOT support. The support relation transports any coefficient determined by a binary parity. Full circuit simplification remains open. §§3–5, parity-phase identities and optimization. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ParityPhase20.cnot_pullback_parity": {
+              "coverage": "restricted",
+              "note": "The parity on any computational label after a CNOT is the original label parity with the transposed CNOT support."
+            },
+            "QatlibQuantumCircuits.ParityPhase20.cnot_pullback_phase": {
+              "coverage": "restricted",
+              "note": "The support relation transports any coefficient determined by a binary parity. Full circuit simplification remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source gives identities for optimization and investigates T-count reductions and computational methods.",
+      "boundary": "§§3–5, parity-phase identities and optimization. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
