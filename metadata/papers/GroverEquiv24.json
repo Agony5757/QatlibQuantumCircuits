@@ -1,0 +1,113 @@
+{
+  "id": "GroverEquiv24",
+  "cite_key": "GroverEquiv24",
+  "title": "Towards Equivalence Checking of Classical Circuits Using Quantum Computing",
+  "authors": [
+    "Nils Quetschlich",
+    "Tobias V. Forster",
+    "Adrian Osterwind",
+    "Domenik Helms",
+    "Robert Wille"
+  ],
+  "year": "2024",
+  "arxiv_id": "2408.14539",
+  "doi": "10.1109/qce60285.2024.00040",
+  "summary": "Studies classical circuit equivalence by feeding a Boolean miter to quantum search.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2408.14539v1",
+    "version": "v1",
+    "sha256": "6b071f6fe6055f3a8208cac1f51581ba8b064e9e5b51e634417040269dc2426e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III.A and Fig. 3, classical miter",
+      "statement": "A classical miter reports a disagreement precisely if at least one pair of outputs differs on a shared input.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III.B–IV, quantum search and verification cost",
+      "statement": "The source maps equivalence testing to Grover search and discusses cost and success probability across different numbers of marked inputs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.GroverEquiv24.miter_true_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "OR-folding the bitwise XORs yields true exactly when a differing output coordinate exists, with the empty-output case included."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.GroverEquiv24.miter_false_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "The miter is false at every input exactly when the two Boolean circuit functions are equal."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A classical miter reports a disagreement precisely if at least one pair of outputs differs on a shared input. The source maps equivalence testing to Grover search and discusses cost and success probability across different numbers of marked inputs.",
+      "boundary": "§III.A and Fig. 3, classical miter. OR-folding the bitwise XORs yields true exactly when a differing output coordinate exists, with the empty-output case included. The miter is false at every input exactly when the two Boolean circuit functions are equal. §§III.B–IV, quantum search and verification cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GroverEquiv24.miter_false_iff",
+          "coverage": "full",
+          "note": "The miter is false at every input exactly when the two Boolean circuit functions are equal."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GroverEquiv24.miter_true_iff",
+          "coverage": "full",
+          "note": "OR-folding the bitwise XORs yields true exactly when a differing output coordinate exists, with the empty-output case included."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source maps equivalence testing to Grover search and discusses cost and success probability across different numbers of marked inputs.",
+      "boundary": "§§III.B–IV, quantum search and verification cost. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A classical miter reports a disagreement precisely if at least one pair of outputs differs on a shared input. The source maps equivalence testing to Grover search and discusses cost and success probability across different numbers of marked inputs.",
+      "boundary": "§III.A and Fig. 3, classical miter. OR-folding the bitwise XORs yields true exactly when a differing output coordinate exists, with the empty-output case included. The miter is false at every input exactly when the two Boolean circuit functions are equal. §§III.B–IV, quantum search and verification cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GroverEquiv24.miter_false_iff",
+          "coverage": "full",
+          "note": "The miter is false at every input exactly when the two Boolean circuit functions are equal."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GroverEquiv24.miter_true_iff",
+          "coverage": "full",
+          "note": "OR-folding the bitwise XORs yields true exactly when a differing output coordinate exists, with the empty-output case included."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source maps equivalence testing to Grover search and discusses cost and success probability across different numbers of marked inputs.",
+      "boundary": "§§III.B–IV, quantum search and verification cost. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f4aab9c23d197818fd58182098dc959af13fa2fe"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "FaultZx26",
+  "cite_key": "FaultZx26",
+  "title": "Completeness for Fault Equivalence of Clifford ZX Diagrams",
+  "authors": [
+    "Maximilian Rüsch",
+    "Aleks Kissinger",
+    "Benjamin Rodatz"
+  ],
+  "year": "2026",
+  "arxiv_id": "2510.08477",
+  "summary": "Defines weighted fault equivalence for Clifford ZX diagrams and proves soundness and completeness of a rewrite system.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2510.08477v4",
+    "version": "v4",
+    "sha256": "03eb8d54c4e82dd498a3363086dbeb336b2f737c62245c8d6738386ae9beb194"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§2.2–2.3, Definitions 2.6 and 2.10–2.11",
+      "statement": "Fault boundedness compares effects at weights below a cutoff and mutual boundedness defines equivalence at that cutoff.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–6, fault gadgets, normal form and completeness",
+      "statement": "The paper proves that weighted fault equivalence of Clifford diagrams is captured by a rewrite system and canonical normal form.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.FaultZx26.boundedBy_trans",
+      "claims": [
+        "c001"
+      ],
+      "note": "In an abstract weighted effect model with detection as the zero effect, matching effects through an intermediate model gives a direct match at no greater weight."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.FaultZx26.equivalent_at",
+      "claims": [
+        "c001"
+      ],
+      "note": "The mutual relation is reflexive, symmetric and transitive at every fixed cutoff. Clifford ZX syntax and membership in a physical fault model remain separate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Fault boundedness compares effects at weights below a cutoff and mutual boundedness defines equivalence at that cutoff. The paper proves that weighted fault equivalence of Clifford diagrams is captured by a rewrite system and canonical normal form.",
+      "boundary": "§§2.2–2.3, Definitions 2.6 and 2.10–2.11. In an abstract weighted effect model with detection as the zero effect, matching effects through an intermediate model gives a direct match at no greater weight. The mutual relation is reflexive, symmetric and transitive at every fixed cutoff. Clifford ZX syntax and membership in a physical fault model remain separate. §§3–6, fault gadgets, normal form and completeness. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FaultZx26.boundedBy_trans",
+          "coverage": "restricted",
+          "note": "In an abstract weighted effect model with detection as the zero effect, matching effects through an intermediate model gives a direct match at no greater weight."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FaultZx26.equivalent_at",
+          "coverage": "restricted",
+          "note": "The mutual relation is reflexive, symmetric and transitive at every fixed cutoff. Clifford ZX syntax and membership in a physical fault model remain separate."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source gives weighted equivalence and completeness without an asymptotic bound on the rewrite procedure or circuit resources."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Fault boundedness compares effects at weights below a cutoff and mutual boundedness defines equivalence at that cutoff. The paper proves that weighted fault equivalence of Clifford diagrams is captured by a rewrite system and canonical normal form.",
+      "boundary": "§§2.2–2.3, Definitions 2.6 and 2.10–2.11. In an abstract weighted effect model with detection as the zero effect, matching effects through an intermediate model gives a direct match at no greater weight. The mutual relation is reflexive, symmetric and transitive at every fixed cutoff. Clifford ZX syntax and membership in a physical fault model remain separate. §§3–6, fault gadgets, normal form and completeness. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FaultZx26.boundedBy_trans",
+          "coverage": "restricted",
+          "note": "In an abstract weighted effect model with detection as the zero effect, matching effects through an intermediate model gives a direct match at no greater weight."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FaultZx26.equivalent_at",
+          "coverage": "restricted",
+          "note": "The mutual relation is reflexive, symmetric and transitive at every fixed cutoff. Clifford ZX syntax and membership in a physical fault model remain separate."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper proves that weighted fault equivalence of Clifford diagrams is captured by a rewrite system and canonical normal form.",
+      "boundary": "§§3–6, fault gadgets, normal form and completeness. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f4aab9c23d197818fd58182098dc959af13fa2fe"
+  }
+}

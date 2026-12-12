@@ -1,0 +1,89 @@
+{
+  "paper_id": "Ddmf08",
+  "source_sha256": "c3e48b8bd24b606298c810ee8df8f2651e0c3c2394800dccd0f1f207e4b7831a",
+  "library_commit": "f4aab9c23d197818fd58182098dc959af13fa2fe",
+  "consumer": "verification/Batch14Consumer.lean",
+  "source_version": "0809.2336v1",
+  "dimensions": {
+    "math": {
+      "target": "Moving the zero-edge weight to the incoming edge is claimed to preserve the matrix function represented by the node. The paper applies canonical decision diagrams to circuit equivalence and compares diagram sizes and costs.",
+      "boundary": "§2.3 Definition 6; §2.4 Definitions 7–8 and Fig. 6. For arbitrary group-valued matrices in incoming-then-outgoing order, moving the zero-edge weight forward and multiplying the one-edge weight by its inverse on the left preserves both branches. Under the same order, the right-inverse update printed in the fixed source preserves the one branch exactly when the two branch weights commute. The two-by-two unitary phase gate S and bit flip X fail the printed one-branch update even if a global scalar is allowed. §§3–4, decision-diagram verification and comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.Ddmf08.normalize_node": {
+              "coverage": "restricted",
+              "note": "For arbitrary group-valued matrices in incoming-then-outgoing order, moving the zero-edge weight forward and multiplying the one-edge weight by its inverse on the left preserves both branches."
+            },
+            "QatlibQuantumCircuits.Ddmf08.right_inverse_update_iff": {
+              "coverage": "restricted",
+              "note": "Under the same order, the right-inverse update printed in the fixed source preserves the one branch exactly when the two branch weights commute."
+            },
+            "QatlibQuantumCircuits.Ddmf08.right_inverse_update_fails": {
+              "coverage": "restricted",
+              "note": "The two-by-two unitary phase gate S and bit flip X fail the printed one-branch update even if a global scalar is allowed."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper applies canonical decision diagrams to circuit equivalence and compares diagram sizes and costs.",
+      "boundary": "§§3–4, decision-diagram verification and comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Moving the zero-edge weight to the incoming edge is claimed to preserve the matrix function represented by the node. The paper applies canonical decision diagrams to circuit equivalence and compares diagram sizes and costs.",
+      "boundary": "§2.3 Definition 6; §2.4 Definitions 7–8 and Fig. 6. For arbitrary group-valued matrices in incoming-then-outgoing order, moving the zero-edge weight forward and multiplying the one-edge weight by its inverse on the left preserves both branches. Under the same order, the right-inverse update printed in the fixed source preserves the one branch exactly when the two branch weights commute. The two-by-two unitary phase gate S and bit flip X fail the printed one-branch update even if a global scalar is allowed. §§3–4, decision-diagram verification and comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.Ddmf08.normalize_node": {
+              "coverage": "restricted",
+              "note": "For arbitrary group-valued matrices in incoming-then-outgoing order, moving the zero-edge weight forward and multiplying the one-edge weight by its inverse on the left preserves both branches."
+            },
+            "QatlibQuantumCircuits.Ddmf08.right_inverse_update_iff": {
+              "coverage": "restricted",
+              "note": "Under the same order, the right-inverse update printed in the fixed source preserves the one branch exactly when the two branch weights commute."
+            },
+            "QatlibQuantumCircuits.Ddmf08.right_inverse_update_fails": {
+              "coverage": "restricted",
+              "note": "The two-by-two unitary phase gate S and bit flip X fail the printed one-branch update even if a global scalar is allowed."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper applies canonical decision diagrams to circuit equivalence and compares diagram sizes and costs.",
+      "boundary": "§§3–4, decision-diagram verification and comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
