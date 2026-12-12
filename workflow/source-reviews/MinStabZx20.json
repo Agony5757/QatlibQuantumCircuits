@@ -1,0 +1,59 @@
+{
+  "paper_id": "MinStabZx20",
+  "source_sha256": "9cdc24b0739536c4e156957dfdd303651a412a055df020cf8cb40e04c3599b7b",
+  "library_commit": "2b9f138b39c1c9cf73497c0b94355c7e413052c1",
+  "consumer": "verification/Batch15Consumer.lean",
+  "source_version": "1709.08903v6",
+  "dimensions": {
+    "math": {
+      "target": "The stabilizer ZX rules permit adding or removing a full rotation of a spider phase. The source gives diagrammatic derivations and constructs interpretations separating candidate rules.",
+      "boundary": "Theorem 2.8 and Corollary 2.9, phase periodicity. For every real angle and arbitrary finite boundary arities the green matrices are exactly equal across a full rotation. The proof here establishes the semantic side of the rule. Theorem 2.10 and §3, completeness and necessity. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.MinStabZx20.green_periodic": {
+              "coverage": "restricted",
+              "note": "For every real angle and arbitrary finite boundary arities the green matrices are exactly equal across a full rotation. The proof here establishes the semantic side of the rule."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The work addresses axiom independence and completeness without asymptotic computational bounds.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The stabilizer ZX rules permit adding or removing a full rotation of a spider phase. The source gives diagrammatic derivations and constructs interpretations separating candidate rules.",
+      "boundary": "Theorem 2.8 and Corollary 2.9, phase periodicity. For every real angle and arbitrary finite boundary arities the green matrices are exactly equal across a full rotation. The proof here establishes the semantic side of the rule. Theorem 2.10 and §3, completeness and necessity. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.MinStabZx20.green_periodic": {
+              "coverage": "restricted",
+              "note": "For every real angle and arbitrary finite boundary arities the green matrices are exactly equal across a full rotation. The proof here establishes the semantic side of the rule."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The source is about rule sufficiency and independence rather than quantitative device or computation resources.",
+      "claims": {}
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "AdvEquiv21",
+  "cite_key": "AdvEquiv21",
+  "title": "Advanced Equivalence Checking for Quantum Circuits",
+  "authors": [
+    "Lukas Burgholzer",
+    "Robert Wille"
+  ],
+  "year": "2021",
+  "arxiv_id": "2004.08420",
+  "doi": "10.1109/tcad.2020.3032630",
+  "summary": "Uses reversibility, cancellation and decision diagrams to improve quantum circuit equivalence checking.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2004.08420v2",
+    "version": "v2",
+    "sha256": "0c840c33a07a631be054254d03ccaf1b8120610811d9ab928c74518c732e0816"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV.A, reversible miter and Fig. 8",
+      "statement": "Composing a circuit with the inverse reference circuit gives an identity when their action agrees, with a scalar identity when equality is up to global phase.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§IV–V, decision diagrams and simulation strategy",
+      "statement": "The paper chooses cancellation-sensitive comparison orders, combines structural checks with simulations and compares runtime and decision diagram size.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.AdvEquiv21.adjoint_miter_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "For a unitary reference matrix and a fixed scalar, the relative adjoint product is the corresponding scalar identity exactly when the two matrices differ by that scalar."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Composing a circuit with the inverse reference circuit gives an identity when their action agrees, with a scalar identity when equality is up to global phase. The paper chooses cancellation-sensitive comparison orders, combines structural checks with simulations and compares runtime and decision diagram size.",
+      "boundary": "§IV.A, reversible miter and Fig. 8. For a unitary reference matrix and a fixed scalar, the relative adjoint product is the corresponding scalar identity exactly when the two matrices differ by that scalar. §§IV–V, decision diagrams and simulation strategy. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AdvEquiv21.adjoint_miter_iff",
+          "coverage": "full",
+          "note": "For a unitary reference matrix and a fixed scalar, the relative adjoint product is the corresponding scalar identity exactly when the two matrices differ by that scalar."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper chooses cancellation-sensitive comparison orders, combines structural checks with simulations and compares runtime and decision diagram size.",
+      "boundary": "§§IV–V, decision diagrams and simulation strategy. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Composing a circuit with the inverse reference circuit gives an identity when their action agrees, with a scalar identity when equality is up to global phase. The paper chooses cancellation-sensitive comparison orders, combines structural checks with simulations and compares runtime and decision diagram size.",
+      "boundary": "§IV.A, reversible miter and Fig. 8. For a unitary reference matrix and a fixed scalar, the relative adjoint product is the corresponding scalar identity exactly when the two matrices differ by that scalar. §§IV–V, decision diagrams and simulation strategy. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AdvEquiv21.adjoint_miter_iff",
+          "coverage": "full",
+          "note": "For a unitary reference matrix and a fixed scalar, the relative adjoint product is the corresponding scalar identity exactly when the two matrices differ by that scalar."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper chooses cancellation-sensitive comparison orders, combines structural checks with simulations and compares runtime and decision diagram size.",
+      "boundary": "§§IV–V, decision diagrams and simulation strategy. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "2b9f138b39c1c9cf73497c0b94355c7e413052c1"
+  }
+}

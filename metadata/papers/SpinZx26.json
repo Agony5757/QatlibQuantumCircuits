@@ -1,0 +1,111 @@
+{
+  "id": "SpinZx26",
+  "cite_key": "SpinZx26",
+  "title": "Beyond Penrose tensor diagrams with the ZX calculus: Applications to quantum computing, quantum machine learning, condensed matter physics, and quantum gravity",
+  "authors": [
+    "Quanlong Wang",
+    "Richard D. P. East",
+    "Razin A. Shaikh",
+    "Lia Yeh",
+    "Boldizsár Poór",
+    "Bob Coecke"
+  ],
+  "year": "2026",
+  "arxiv_id": "2511.06012",
+  "summary": "Introduces the Spin-ZX calculus and applies it to permutation-based spin systems and related computations.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2511.06012v2",
+    "version": "v2",
+    "sha256": "3075dd6bc34973630ddbad44c2de556ff44c06877a7a6b02784fc6de1f759d0c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Proposition 4, symmetrizer as a projector",
+      "statement": "A normalized average over wire permutations is an idempotent symmetrizer.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Spin-ZX semantics and applications sections",
+      "statement": "The paper develops spin-coupling tensor rules and computes examples in spin networks and permutation-based quantum computation.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SpinZx26.symmetrizer_idempotent",
+      "claims": [
+        "c001"
+      ],
+      "note": "The normalized finite-group average in any representation over a ring with invertible group cardinality is an idempotent linear operator."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SpinZx26.symmetrizer_fixes_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "It fixes precisely the group-invariant vectors. The Spin-ZX interpretation of the permutation action and spin-coupling constructions remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A normalized average over wire permutations is an idempotent symmetrizer. The paper develops spin-coupling tensor rules and computes examples in spin networks and permutation-based quantum computation.",
+      "boundary": "Proposition 4, symmetrizer as a projector. The normalized finite-group average in any representation over a ring with invertible group cardinality is an idempotent linear operator. It fixes precisely the group-invariant vectors. The Spin-ZX interpretation of the permutation action and spin-coupling constructions remain open. Spin-ZX semantics and applications sections. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SpinZx26.symmetrizer_fixes_iff",
+          "coverage": "restricted",
+          "note": "It fixes precisely the group-invariant vectors. The Spin-ZX interpretation of the permutation action and spin-coupling constructions remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SpinZx26.symmetrizer_idempotent",
+          "coverage": "restricted",
+          "note": "The normalized finite-group average in any representation over a ring with invertible group cardinality is an idempotent linear operator."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source develops and applies a graphical formalism, without an asymptotic complexity target in the stated symmetrizer and application results."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A normalized average over wire permutations is an idempotent symmetrizer. The paper develops spin-coupling tensor rules and computes examples in spin networks and permutation-based quantum computation.",
+      "boundary": "Proposition 4, symmetrizer as a projector. The normalized finite-group average in any representation over a ring with invertible group cardinality is an idempotent linear operator. It fixes precisely the group-invariant vectors. The Spin-ZX interpretation of the permutation action and spin-coupling constructions remain open. Spin-ZX semantics and applications sections. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SpinZx26.symmetrizer_fixes_iff",
+          "coverage": "restricted",
+          "note": "It fixes precisely the group-invariant vectors. The Spin-ZX interpretation of the permutation action and spin-coupling constructions remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SpinZx26.symmetrizer_idempotent",
+          "coverage": "restricted",
+          "note": "The normalized finite-group average in any representation over a ring with invertible group cardinality is an idempotent linear operator."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper develops spin-coupling tensor rules and computes examples in spin networks and permutation-based quantum computation.",
+      "boundary": "Spin-ZX semantics and applications sections. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "2b9f138b39c1c9cf73497c0b94355c7e413052c1"
+  }
+}

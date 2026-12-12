@@ -35,6 +35,24 @@
     "title": "Efficient quantum gate decomposition via adaptive circuit compression",
     "year": "2022"
   },
+  "AdvEquiv21": {
+    "arxiv_id": "2004.08420",
+    "authors": [
+      "Lukas Burgholzer",
+      "Robert Wille"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1109/tcad.2020.3032630",
+    "file": "metadata/papers/AdvEquiv21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.AdvEquiv21.UnitaryMiter"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Advanced Equivalence Checking for Quantum Circuits",
+    "year": "2021"
+  },
   "AlgZx21": {
     "arxiv_id": "1911.06752",
     "authors": [
@@ -329,6 +347,24 @@
     "theorems": 2,
     "title": "Synthesis of unitaries with Clifford+T circuits",
     "year": "2013"
+  },
+  "CliffordZx18": {
+    "arxiv_id": "1705.11151",
+    "authors": [
+      "Emmanuel Jeandel",
+      "Simon Perdrix",
+      "Renaud Vilmart"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/CliffordZx18.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CliffordZx18.EighthRootReduction"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A Complete Axiomatisation of the ZX-Calculus for Clifford+T Quantum Mechanics",
+    "year": "2018"
   },
   "CnotHoles23": {
     "arxiv_id": "2308.16496",
@@ -1023,6 +1059,26 @@
     "title": "Nearest neighbor synthesis of CNOT circuits on general quantum architectures",
     "year": "2025"
   },
+  "GraphZx20": {
+    "arxiv_id": "1902.03178",
+    "authors": [
+      "Ross Duncan",
+      "Aleks Kissinger",
+      "Simon Perdrix",
+      "John van de Wetering"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.22331/q-2020-06-04-279",
+    "file": "metadata/papers/GraphZx20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.GraphZx20.LocalComplement"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Graph-theoretic Simplification of Quantum Circuits with the ZX-calculus",
+    "year": "2020"
+  },
   "GreedyCnot22": {
     "arxiv_id": "2201.06508",
     "authors": [
@@ -1198,6 +1254,26 @@
     "title": "Improving Quantum Circuit Synthesis with Machine Learning",
     "year": "2023"
   },
+  "LevelCompact08": {
+    "arxiv_id": "quant-ph/0604001",
+    "authors": [
+      "Dmitri Maslov",
+      "Gerhard W. Dueck",
+      "D. Michael Miller",
+      "Camille Negrevergne"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1109/tcad.2007.911334",
+    "file": "metadata/papers/LevelCompact08.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.LevelCompact08.IdentityTemplate"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Quantum Circuit Simplification and Level Compaction",
+    "year": "2008"
+  },
   "LinearCnot03": {
     "arxiv_id": "quant-ph/0302002",
     "authors": [
@@ -1215,6 +1291,44 @@
     "theorems": 2,
     "title": "Efficient Synthesis of Linear Reversible Circuits",
     "year": "2003"
+  },
+  "MinStabZx20": {
+    "arxiv_id": "1709.08903",
+    "authors": [
+      "Miriam Backens",
+      "Simon Perdrix",
+      "Quanlong Wang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.23638/lmcs-16(4:19)2020",
+    "file": "metadata/papers/MinStabZx20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.MinStabZx20.PhasePeriodicity"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Towards a Minimal Stabilizer ZX-calculus",
+    "year": "2020"
+  },
+  "ModelCount24": {
+    "arxiv_id": "2403.18813",
+    "authors": [
+      "Jingyi Mei",
+      "Tim Coopmans",
+      "Marcello Bonsangue",
+      "Alfons Laarman"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/ModelCount24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ModelCount24.PauliCentralizer"
+    ],
+    "supplemental_results": 0,
+    "theorems": 4,
+    "title": "Equivalence Checking of Quantum Circuits by Model Counting",
+    "year": "2024"
   },
   "ModelCount25": {
     "arxiv_id": "2508.00416",
@@ -1325,6 +1439,26 @@
     "theorems": 2,
     "title": "Improving the Fidelity of CNOT Circuits on NISQ Hardware",
     "year": "2024"
+  },
+  "NoisyEquiv21": {
+    "arxiv_id": "2103.11595",
+    "authors": [
+      "Xin Hong",
+      "Mingsheng Ying",
+      "Yuan Feng",
+      "Xiangzhen Zhou",
+      "Sanjiang Li"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/NoisyEquiv21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.NoisyEquiv21.KrausTrace"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Approximate Equivalence Checking of Noisy Quantum Circuits",
+    "year": "2021"
   },
   "NonCliffRL25": {
     "arxiv_id": "2509.21709",
@@ -1909,6 +2043,27 @@
     "theorems": 3,
     "title": "Spin-orbit implementation of Solovay-Kitaev decomposition of single-qubit channels",
     "year": "2020"
+  },
+  "SpinZx26": {
+    "arxiv_id": "2511.06012",
+    "authors": [
+      "Quanlong Wang",
+      "Richard D. P. East",
+      "Razin A. Shaikh",
+      "Lia Yeh",
+      "Boldizsár Poór",
+      "Bob Coecke"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/SpinZx26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SpinZx26.Symmetrizer"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Beyond Penrose tensor diagrams with the ZX calculus: Applications to quantum computing, quantum machine learning, condensed matter physics, and quantum gravity",
+    "year": "2026"
   },
   "SymTdd23": {
     "arxiv_id": "2308.00440",

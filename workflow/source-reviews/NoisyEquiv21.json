@@ -1,0 +1,81 @@
+{
+  "paper_id": "NoisyEquiv21",
+  "source_sha256": "a28d745baeeca01e020759040c17b5f0f7f1d6dedc9bd98c66d8f9abc43df71e",
+  "library_commit": "2b9f138b39c1c9cf73497c0b94355c7e413052c1",
+  "consumer": "verification/Batch15Consumer.lean",
+  "source_version": "2103.11595v2",
+  "dimensions": {
+    "math": {
+      "target": "For a unitary reference, Jamiolkowski fidelity is a sum of squared normalized traces of relative Kraus operators. The paper analyzes contraction strategies over noisy circuits with different noise patterns, including their time and scaling.",
+      "boundary": "§III, ease of calculation, and §IV.A, trace reconstruction. The finite equal-index Bell contraction evaluates to the normalized trace for every square matrix. Squaring and summing these contractions gives the exact trace formula. The channel-to-Choi and measurement interpretation is separate. §§III–V, approximate checking and tensor algorithms. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NoisyEquiv21.bell_overlap_eq_trace": {
+              "coverage": "restricted",
+              "note": "The finite equal-index Bell contraction evaluates to the normalized trace for every square matrix."
+            },
+            "QatlibQuantumCircuits.NoisyEquiv21.fidelity_eq_trace_sum": {
+              "coverage": "restricted",
+              "note": "Squaring and summing these contractions gives the exact trace formula. The channel-to-Choi and measurement interpretation is separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper analyzes contraction strategies over noisy circuits with different noise patterns, including their time and scaling.",
+      "boundary": "§§III–V, approximate checking and tensor algorithms. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "For a unitary reference, Jamiolkowski fidelity is a sum of squared normalized traces of relative Kraus operators. The paper analyzes contraction strategies over noisy circuits with different noise patterns, including their time and scaling.",
+      "boundary": "§III, ease of calculation, and §IV.A, trace reconstruction. The finite equal-index Bell contraction evaluates to the normalized trace for every square matrix. Squaring and summing these contractions gives the exact trace formula. The channel-to-Choi and measurement interpretation is separate. §§III–V, approximate checking and tensor algorithms. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NoisyEquiv21.bell_overlap_eq_trace": {
+              "coverage": "restricted",
+              "note": "The finite equal-index Bell contraction evaluates to the normalized trace for every square matrix."
+            },
+            "QatlibQuantumCircuits.NoisyEquiv21.fidelity_eq_trace_sum": {
+              "coverage": "restricted",
+              "note": "Squaring and summing these contractions gives the exact trace formula. The channel-to-Choi and measurement interpretation is separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper analyzes contraction strategies over noisy circuits with different noise patterns, including their time and scaling.",
+      "boundary": "§§III–V, approximate checking and tensor algorithms. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

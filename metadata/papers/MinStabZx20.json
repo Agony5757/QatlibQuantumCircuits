@@ -1,0 +1,90 @@
+{
+  "id": "MinStabZx20",
+  "cite_key": "MinStabZx20",
+  "title": "Towards a Minimal Stabilizer ZX-calculus",
+  "authors": [
+    "Miriam Backens",
+    "Simon Perdrix",
+    "Quanlong Wang"
+  ],
+  "year": "2020",
+  "arxiv_id": "1709.08903",
+  "doi": "10.23638/lmcs-16(4:19)2020",
+  "summary": "Studies soundness, completeness and independence of a simplified stabilizer ZX rule set.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1709.08903v6",
+    "version": "v6",
+    "sha256": "9cdc24b0739536c4e156957dfdd303651a412a055df020cf8cb40e04c3599b7b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 2.8 and Corollary 2.9, phase periodicity",
+      "statement": "The stabilizer ZX rules permit adding or removing a full rotation of a spider phase.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 2.10 and §3, completeness and necessity",
+      "statement": "The source gives diagrammatic derivations and constructs interpretations separating candidate rules.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.MinStabZx20.green_periodic",
+      "claims": [
+        "c001"
+      ],
+      "note": "For every real angle and arbitrary finite boundary arities the green matrices are exactly equal across a full rotation. The proof here establishes the semantic side of the rule."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The stabilizer ZX rules permit adding or removing a full rotation of a spider phase. The source gives diagrammatic derivations and constructs interpretations separating candidate rules.",
+      "boundary": "Theorem 2.8 and Corollary 2.9, phase periodicity. For every real angle and arbitrary finite boundary arities the green matrices are exactly equal across a full rotation. The proof here establishes the semantic side of the rule. Theorem 2.10 and §3, completeness and necessity. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MinStabZx20.green_periodic",
+          "coverage": "restricted",
+          "note": "For every real angle and arbitrary finite boundary arities the green matrices are exactly equal across a full rotation. The proof here establishes the semantic side of the rule."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The work addresses axiom independence and completeness without asymptotic computational bounds."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The stabilizer ZX rules permit adding or removing a full rotation of a spider phase. The source gives diagrammatic derivations and constructs interpretations separating candidate rules.",
+      "boundary": "Theorem 2.8 and Corollary 2.9, phase periodicity. For every real angle and arbitrary finite boundary arities the green matrices are exactly equal across a full rotation. The proof here establishes the semantic side of the rule. Theorem 2.10 and §3, completeness and necessity. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MinStabZx20.green_periodic",
+          "coverage": "restricted",
+          "note": "For every real angle and arbitrary finite boundary arities the green matrices are exactly equal across a full rotation. The proof here establishes the semantic side of the rule."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source is about rule sufficiency and independence rather than quantitative device or computation resources."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "2b9f138b39c1c9cf73497c0b94355c7e413052c1"
+  }
+}

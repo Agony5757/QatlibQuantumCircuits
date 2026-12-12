@@ -47,6 +47,22 @@
     "statement": "theorem frobeniusFidelity_le : ∀ (dimension : ℝ) (overlap : ℂ),\n  0 < dimension →\n    QatlibQuantumCircuits.AdaptiveComp22.frobeniusFidelity dimension overlap ≤\n      QatlibQuantumCircuits.AdaptiveComp22.averageFidelity dimension overlap",
     "statement_sha256": "5851d9b3cb6402e3e1162632380f06c95b0731ba40c3c69132f74abb62657283"
   },
+  "QatlibQuantumCircuits.AdvEquiv21.adjoint_miter_iff": {
+    "file": "QatlibQuantumCircuits/Papers/AdvEquiv21/UnitaryMiter.lean",
+    "module": "QatlibQuantumCircuits.Papers.AdvEquiv21.UnitaryMiter",
+    "note": "Multiplication by the adjoint of the reference unitary takes\nequality up to a given scalar to the corresponding scalar identity,\nand gives the converse as well.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AdvEquiv21"
+      }
+    ],
+    "statement": "theorem adjoint_miter_iff : ∀ {Q : Type u_1} [inst : Fintype Q] [inst_1 : DecidableEq Q] (actual reference : Matrix Q Q ℂ),\n  reference * reference.conjTranspose = 1 →\n    reference.conjTranspose * reference = 1 →\n      ∀ (phase : ℂ), reference.conjTranspose * actual = phase • 1 ↔ actual = phase • reference",
+    "statement_sha256": "b8d80ad9ba11548ea9c0192242ee04042ae8dd998fa3d768a4cff0301ba7d4ad"
+  },
   "QatlibQuantumCircuits.AlgZx21.algebraic_fusion": {
     "file": "QatlibQuantumCircuits/Papers/AlgZx21/AlgebraicFusion.lean",
     "module": "QatlibQuantumCircuits.Papers.AlgZx21.AlgebraicFusion",
@@ -484,6 +500,38 @@
     ],
     "statement": "theorem dilation_sq : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (U : Matrix I I ℂ),\n  U * U.conjTranspose = 1 →\n    U.conjTranspose * U = 1 →\n      QatlibQuantumCircuits.CliffReflect13.dilation U * QatlibQuantumCircuits.CliffReflect13.dilation U = 1",
     "statement_sha256": "79ea8f188f9810ac98d6c71fd34b31b458df6ff2bff9c39111e534785256e068"
+  },
+  "QatlibQuantumCircuits.CliffordZx18.omega_pow_four": {
+    "file": "QatlibQuantumCircuits/Papers/CliffordZx18/EighthRootReduction.lean",
+    "module": "QatlibQuantumCircuits.Papers.CliffordZx18.EighthRootReduction",
+    "note": "The fourth power of the T phase is minus one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CliffordZx18"
+      }
+    ],
+    "statement": "theorem omega_pow_four : QatlibQuantumCircuits.CliffordZx18.omega ^ 4 = -1",
+    "statement_sha256": "66b2ed9ede5a549aae465e8b688f98986dc58d8c7d19ec60eecb3e4599301d0c"
+  },
+  "QatlibQuantumCircuits.CliffordZx18.omega_pow_reduce": {
+    "file": "QatlibQuantumCircuits/Papers/CliffordZx18/EighthRootReduction.lean",
+    "module": "QatlibQuantumCircuits.Papers.CliffordZx18.EighthRootReduction",
+    "note": "Any nonnegative power reduces to one of the four powers in the\ndyadic generating set, with a coefficient in {-1, 1}.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CliffordZx18"
+      }
+    ],
+    "statement": "theorem omega_pow_reduce : ∀ (n : ℕ),\n  QatlibQuantumCircuits.CliffordZx18.omega ^ n = (-1) ^ (n / 4) * QatlibQuantumCircuits.CliffordZx18.omega ^ (n % 4)",
+    "statement_sha256": "d5dfe25591320c5780fe715c95f15bb737aed32cfaaf83862a932dad5700e1dd"
   },
   "QatlibQuantumCircuits.CnotHoles23.blockAction_eq": {
     "file": "QatlibQuantumCircuits/Papers/CnotHoles23/OrderedPlugging.lean",
@@ -1566,6 +1614,54 @@
     "statement": "theorem two_key_qubits : ∀ {V : Type u_1} [Finite V] [Nontrivial V] {G : SimpleGraph V},\n  G.Connected → ∃ u v, u ≠ v ∧ (SimpleGraph.induce {u}ᶜ G).Connected ∧ (SimpleGraph.induce {v}ᶜ G).Connected",
     "statement_sha256": "9b062ced71e4d8aa54827108f6c6716f12a9cb55add7295307cb00085999d14f"
   },
+  "QatlibQuantumCircuits.GraphZx20.adj_center": {
+    "file": "QatlibQuantumCircuits/Papers/GraphZx20/LocalComplement.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphZx20.LocalComplement",
+    "note": "Local complementation preserves all adjacencies at its center.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GraphZx20"
+      }
+    ],
+    "statement": "theorem adj_center : ∀ {V : Type u_1} (graph : SimpleGraph V) (center v : V),\n  (QatlibQuantumCircuits.GraphZx20.localComplement graph center).Adj center v ↔ graph.Adj center v",
+    "statement_sha256": "b067d6b4e0f80abcdbd56a7de14c689773c8f077fcdedfb1f62baaeb89d5dc72"
+  },
+  "QatlibQuantumCircuits.GraphZx20.localComplement_involutive": {
+    "file": "QatlibQuantumCircuits/Papers/GraphZx20/LocalComplement.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphZx20.LocalComplement",
+    "note": "Complementing at the same center twice restores the original graph.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GraphZx20"
+      }
+    ],
+    "statement": "theorem localComplement_involutive : ∀ {V : Type u_1} (graph : SimpleGraph V) (center : V),\n  QatlibQuantumCircuits.GraphZx20.localComplement (QatlibQuantumCircuits.GraphZx20.localComplement graph center)\n      center =\n    graph",
+    "statement_sha256": "d8baeaedd8aaaec54308c54b9226ee631fe02db79f1918e4bfe710364a48f0ae"
+  },
+  "QatlibQuantumCircuits.GraphZx20.pivot_involutive": {
+    "file": "QatlibQuantumCircuits/Papers/GraphZx20/LocalComplement.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphZx20.LocalComplement",
+    "note": "Repeating the pivot at the same ordered pair restores the input graph.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GraphZx20"
+      }
+    ],
+    "statement": "theorem pivot_involutive : ∀ {V : Type u_1} (graph : SimpleGraph V) (u v : V),\n  QatlibQuantumCircuits.GraphZx20.pivot (QatlibQuantumCircuits.GraphZx20.pivot graph u v) u v = graph",
+    "statement_sha256": "b3a19c341eceb59c75b20a580558786e2ab0550d613e68a8e2779b8b3702ba8b"
+  },
   "QatlibQuantumCircuits.GreedyCnot22.distinct_prefix_bound": {
     "file": "QatlibQuantumCircuits/Papers/GreedyCnot22/RowElimination.lean",
     "module": "QatlibQuantumCircuits.Papers.GreedyCnot22.RowElimination",
@@ -1886,6 +1982,54 @@
     "statement": "theorem same_support : ∀ {I : Type u_1} {J : Type u_2} (A : Matrix I J ℂ) {z : ℂ}, z ≠ 0 → ∀ (i : I) (j : J), (z • A) i j ≠ 0 ↔ A i j ≠ 0",
     "statement_sha256": "b10be0ed11205c0d983bf4087cf0d48f5f7a01f6309b33cbbe908ace597462f6"
   },
+  "QatlibQuantumCircuits.LevelCompact08.reverse_inverse_prod": {
+    "file": "QatlibQuantumCircuits/Papers/LevelCompact08/IdentityTemplate.lean",
+    "module": "QatlibQuantumCircuits.Papers.LevelCompact08.IdentityTemplate",
+    "note": "Reversing the gates and inverting each one implements the inverse product.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LevelCompact08"
+      }
+    ],
+    "statement": "theorem reverse_inverse_prod : ∀ {G : Type u_1} [inst : Group G] (gates : List G), (List.map Inv.inv gates.reverse).prod = gates.prod⁻¹",
+    "statement_sha256": "8f9140a4ccb5afb9d853669233034beaf10404c78d1bfae205b642b8e8f46189"
+  },
+  "QatlibQuantumCircuits.LevelCompact08.rotate_identity_template": {
+    "file": "QatlibQuantumCircuits/Papers/LevelCompact08/IdentityTemplate.lean",
+    "module": "QatlibQuantumCircuits.Papers.LevelCompact08.IdentityTemplate",
+    "note": "Rotating a split identity word preserves its identity action.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LevelCompact08"
+      }
+    ],
+    "statement": "theorem rotate_identity_template : ∀ {G : Type u_1} [inst : Group G] (front back : List G), (front ++ back).prod = 1 → (back ++ front).prod = 1",
+    "statement_sha256": "1c6d1dd6a8afd2c459ade0502ef7cf56670916a33a6c243d7ce7f7505ca9b1aa"
+  },
+  "QatlibQuantumCircuits.LevelCompact08.substitute_identity_template": {
+    "file": "QatlibQuantumCircuits/Papers/LevelCompact08/IdentityTemplate.lean",
+    "module": "QatlibQuantumCircuits.Papers.LevelCompact08.IdentityTemplate",
+    "note": "An identity template permits replacing its prefix by the reversed,\ninverted suffix, in any surrounding product of gates.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LevelCompact08"
+      }
+    ],
+    "statement": "theorem substitute_identity_template : ∀ {G : Type u_1} [inst : Group G] (before front back after : List G),\n  (front ++ back).prod = 1 → (before ++ front ++ after).prod = (before ++ List.map Inv.inv back.reverse ++ after).prod",
+    "statement_sha256": "afd353e2819b13b3dd0685e5ddc801888adf743ea6ccde7d8b74b96f16d282ad"
+  },
   "QatlibQuantumCircuits.LinearCnot03.padded_count": {
     "file": "QatlibQuantumCircuits/Papers/LinearCnot03/Counting.lean",
     "module": "QatlibQuantumCircuits.Papers.LinearCnot03.Counting",
@@ -1917,6 +2061,86 @@
     ],
     "statement": "theorem synthesize_reverse : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V))\n  (A : Matrix V V (ZMod 2)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A = 1 →\n    QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse = A",
     "statement_sha256": "7345663b4ab944fd7bef1f3fd0ac27f7aebe5dff8aaa4f0510c506fb3dadf3c0"
+  },
+  "QatlibQuantumCircuits.MinStabZx20.green_periodic": {
+    "file": "QatlibQuantumCircuits/Papers/MinStabZx20/PhasePeriodicity.lean",
+    "module": "QatlibQuantumCircuits.Papers.MinStabZx20.PhasePeriodicity",
+    "note": "The green matrix at a given angle is unchanged by adding one full\nrotation to the angle.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MinStabZx20"
+      }
+    ],
+    "statement": "theorem green_periodic : ∀ (n m : ℕ) (angle : ℝ),\n  QatlibQuantumCircuits.Zx.green n m (Complex.exp (↑(angle + 2 * Real.pi) * Complex.I)) =\n    QatlibQuantumCircuits.Zx.green n m (Complex.exp (↑angle * Complex.I))",
+    "statement_sha256": "b439a4ff2100d85b14670ef69dadd7529988f496ca2409eed92cce7a6755925c"
+  },
+  "QatlibQuantumCircuits.ModelCount24.phase_equiv_iff_pauli_conjugates": {
+    "file": "QatlibQuantumCircuits/Papers/ModelCount24/PauliCentralizer.lean",
+    "module": "QatlibQuantumCircuits.Papers.ModelCount24.PauliCentralizer",
+    "note": "The single-wire X and Z conjugation tests characterize unitary\nequivalence up to global phase.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ModelCount24"
+      }
+    ],
+    "statement": "theorem phase_equiv_iff_pauli_conjugates : ∀ {Wire : Type u_1} [inst : DecidableEq Wire] [inst_1 : Fintype Wire]\n  (actual reference : Matrix (Wire → Bool) (Wire → Bool) ℂ),\n  actual.conjTranspose * actual = 1 →\n    reference.conjTranspose * reference = 1 →\n      reference * reference.conjTranspose = 1 →\n        ((∃ phase, Complex.normSq phase = 1 ∧ actual = phase • reference) ↔\n          (∀ (i : Wire),\n              actual * QatlibQuantumCircuits.ModelCount24.xGate i * actual.conjTranspose =\n                reference * QatlibQuantumCircuits.ModelCount24.xGate i * reference.conjTranspose) ∧\n            ∀ (i : Wire),\n              actual * QatlibQuantumCircuits.ModelCount24.zGate i * actual.conjTranspose =\n                reference * QatlibQuantumCircuits.ModelCount24.zGate i * reference.conjTranspose)",
+    "statement_sha256": "20aaa30e584958bc02ba2656cb9eea5cdda12ae26982c015cf30aef00843b6c2"
+  },
+  "QatlibQuantumCircuits.ModelCount24.phase_equiv_of_pauli_conjugates": {
+    "file": "QatlibQuantumCircuits/Papers/ModelCount24/PauliCentralizer.lean",
+    "module": "QatlibQuantumCircuits.Papers.ModelCount24.PauliCentralizer",
+    "note": "Equality of the conjugated X and Z generators forces equality\nof the two unitary matrices up to a single unit-modulus scalar.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ModelCount24"
+      }
+    ],
+    "statement": "theorem phase_equiv_of_pauli_conjugates : ∀ {Wire : Type u_1} [inst : DecidableEq Wire] [inst_1 : Fintype Wire]\n  (actual reference : Matrix (Wire → Bool) (Wire → Bool) ℂ),\n  actual.conjTranspose * actual = 1 →\n    reference.conjTranspose * reference = 1 →\n      reference * reference.conjTranspose = 1 →\n        (∀ (i : Wire),\n            actual * QatlibQuantumCircuits.ModelCount24.xGate i * actual.conjTranspose =\n              reference * QatlibQuantumCircuits.ModelCount24.xGate i * reference.conjTranspose) →\n          (∀ (i : Wire),\n              actual * QatlibQuantumCircuits.ModelCount24.zGate i * actual.conjTranspose =\n                reference * QatlibQuantumCircuits.ModelCount24.zGate i * reference.conjTranspose) →\n            ∃ phase, Complex.normSq phase = 1 ∧ actual = phase • reference",
+    "statement_sha256": "dd944396f1ef41e9fe7bbe4cd0d0f20815018fdc2e876ff46fc92ba4eff62d8b"
+  },
+  "QatlibQuantumCircuits.ModelCount24.scalar_of_pauli_actions": {
+    "file": "QatlibQuantumCircuits/Papers/ModelCount24/PauliCentralizer.lean",
+    "module": "QatlibQuantumCircuits.Papers.ModelCount24.PauliCentralizer",
+    "note": "If an operator commutes with each Z sign action and its entries are\nunchanged by simultaneous X flips of row and column, it is scalar.\nThe hypotheses are expressed entrywise on Boolean basis labels.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ModelCount24"
+      }
+    ],
+    "statement": "theorem scalar_of_pauli_actions : ∀ {Wire : Type u_1} [inst : DecidableEq Wire] [inst_1 : Fintype Wire] (operator : Matrix (Wire → Bool) (Wire → Bool) ℂ),\n  (∀ (wire : Wire) (a b : Wire → Bool),\n      QatlibQuantumCircuits.ModelCount24.sign (a wire) * operator a b =\n        operator a b * QatlibQuantumCircuits.ModelCount24.sign (b wire)) →\n    (∀ (wire : Wire) (a b : Wire → Bool),\n        operator (QatlibQuantumCircuits.ModelCount24.flip wire a) (QatlibQuantumCircuits.ModelCount24.flip wire b) =\n          operator a b) →\n      ∃ coefficient, operator = coefficient • 1",
+    "statement_sha256": "2eed5d20682cf9e94d505b513b17e6deed8367d3e25da3bb1f0e3564ea4d7b7e"
+  },
+  "QatlibQuantumCircuits.ModelCount24.scalar_of_pauli_commute": {
+    "file": "QatlibQuantumCircuits/Papers/ModelCount24/PauliCentralizer.lean",
+    "module": "QatlibQuantumCircuits.Papers.ModelCount24.PauliCentralizer",
+    "note": "An operator commuting with the X and Z matrices on each wire is a\nscalar matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ModelCount24"
+      }
+    ],
+    "statement": "theorem scalar_of_pauli_commute : ∀ {Wire : Type u_1} [inst : DecidableEq Wire] [inst_1 : Fintype Wire] (operator : Matrix (Wire → Bool) (Wire → Bool) ℂ),\n  (∀ (i : Wire),\n      QatlibQuantumCircuits.ModelCount24.xGate i * operator = operator * QatlibQuantumCircuits.ModelCount24.xGate i) →\n    (∀ (i : Wire),\n        QatlibQuantumCircuits.ModelCount24.zGate i * operator = operator * QatlibQuantumCircuits.ModelCount24.zGate i) →\n      ∃ coefficient, operator = coefficient • 1",
+    "statement_sha256": "6dd3b937f18f7ddda32b387839763778cc94387748a815193962e1546027324e"
   },
   "QatlibQuantumCircuits.ModelCount25.closedWeight_eq_trace": {
     "file": "QatlibQuantumCircuits/Papers/ModelCount25/CyclicTrace.lean",
@@ -2109,6 +2333,38 @@
     ],
     "statement": "theorem no_opposite_crossing : ∀ {α q : ℝ} {a b : List ℝ},\n  0 < (List.map (fun p => 1 - α * p) a).prod →\n    0 < (List.map (fun p => 1 - α * p) b).prod →\n      0 < α * q →\n        ¬(QatlibQuantumCircuits.NoisyCnot24.pathCost α (a ++ [q]) ≤ QatlibQuantumCircuits.NoisyCnot24.pathCost α b ∧\n            QatlibQuantumCircuits.NoisyCnot24.pathCost α (b ++ [q]) ≤ QatlibQuantumCircuits.NoisyCnot24.pathCost α a)",
     "statement_sha256": "08b064e60e60132e66e074a3bc74a243b4f648314ecca6557026bb91c327b5ca"
+  },
+  "QatlibQuantumCircuits.NoisyEquiv21.bell_overlap_eq_trace": {
+    "file": "QatlibQuantumCircuits/Papers/NoisyEquiv21/KrausTrace.lean",
+    "module": "QatlibQuantumCircuits.Papers.NoisyEquiv21.KrausTrace",
+    "note": "The equal-index contraction of the operator is its normalized trace.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NoisyEquiv21"
+      }
+    ],
+    "statement": "theorem bell_overlap_eq_trace : ∀ {Q : Type u_1} [inst : Fintype Q] [inst_1 : DecidableEq Q] (operator : Matrix Q Q ℂ),\n  QatlibQuantumCircuits.NoisyEquiv21.bellOverlap operator = operator.trace / ↑(Fintype.card Q)",
+    "statement_sha256": "374e8876ed8c4cc7f00d1158ce04416791b4157986952b6e033f8744447b4eed"
+  },
+  "QatlibQuantumCircuits.NoisyEquiv21.fidelity_eq_trace_sum": {
+    "file": "QatlibQuantumCircuits/Papers/NoisyEquiv21/KrausTrace.lean",
+    "module": "QatlibQuantumCircuits.Papers.NoisyEquiv21.KrausTrace",
+    "note": "The sum of squared Bell overlaps of relative Kraus operators equals\nthe sum of squared traces normalized by the square of the dimension.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NoisyEquiv21"
+      }
+    ],
+    "statement": "theorem fidelity_eq_trace_sum : ∀ {Q : Type u_1} {K : Type u_2} [inst : Fintype Q] [inst_1 : DecidableEq Q] [inst_2 : Fintype K]\n  (relative : K → Matrix Q Q ℂ),\n  ∑ k, Complex.normSq (QatlibQuantumCircuits.NoisyEquiv21.bellOverlap (relative k)) =\n    (∑ k, Complex.normSq (relative k).trace) / ↑(Fintype.card Q) ^ 2",
+    "statement_sha256": "b8232ea717418361318f42703970bdbb1a0e3ea744c5ed55f6f122d107420608"
   },
   "QatlibQuantumCircuits.NonCliffRL25.failure_bounds": {
     "file": "QatlibQuantumCircuits/Papers/NonCliffRL25/CurriculumReturn.lean",
@@ -3021,6 +3277,38 @@
     ],
     "statement": "theorem bitFlip_trace : ∀ (probability : ℝ) (state : Matrix (Fin 2) (Fin 2) ℂ),\n  (QatlibQuantumCircuits.SpinOrbit20.bitFlip probability state).trace = state.trace",
     "statement_sha256": "f4920a458cd5e4992ebbd6dfcd32cb91c28dde7bbafa2e3db26f3b48e5114e4d"
+  },
+  "QatlibQuantumCircuits.SpinZx26.symmetrizer_fixes_iff": {
+    "file": "QatlibQuantumCircuits/Papers/SpinZx26/Symmetrizer.lean",
+    "module": "QatlibQuantumCircuits.Papers.SpinZx26.Symmetrizer",
+    "note": "A vector is fixed by the symmetrizer exactly when it is invariant\nunder the underlying finite-group action.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SpinZx26"
+      }
+    ],
+    "statement": "theorem symmetrizer_fixes_iff : ∀ {R : Type u_1} {G : Type u_2} {V : Type u_3} [inst : CommRing R] [inst_1 : Group G] [inst_2 : Fintype G]\n  [inst_3 : AddCommGroup V] [inst_4 : Module R V] [inst_5 : Invertible ↑(Fintype.card G)]\n  (action : Representation R G V) (v : V), action.averageMap v = v ↔ v ∈ action.invariants",
+    "statement_sha256": "28f3e9284fd590abd8b13b5c5bd3ea7157338b22a92998cf992ff6144c41f210"
+  },
+  "QatlibQuantumCircuits.SpinZx26.symmetrizer_idempotent": {
+    "file": "QatlibQuantumCircuits/Papers/SpinZx26/Symmetrizer.lean",
+    "module": "QatlibQuantumCircuits.Papers.SpinZx26.Symmetrizer",
+    "note": "The finite-group average fixes its image and hence is an idempotent.\nFor tensor-factor permutations this is the symmetrizer projector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SpinZx26"
+      }
+    ],
+    "statement": "theorem symmetrizer_idempotent : ∀ {R : Type u_1} {G : Type u_2} {V : Type u_3} [inst : CommRing R] [inst_1 : Group G] [inst_2 : Fintype G]\n  [inst_3 : AddCommGroup V] [inst_4 : Module R V] [inst_5 : Invertible ↑(Fintype.card G)]\n  (action : Representation R G V), action.averageMap ∘ₗ action.averageMap = action.averageMap",
+    "statement_sha256": "1d22d24bb7ec02602a45f85cb82a83e866eb1f96f730ffd130656ff1573f9644"
   },
   "QatlibQuantumCircuits.SymTdd23.normalize_reconstruct": {
     "file": "QatlibQuantumCircuits/Papers/SymTdd23/LocalFactors.lean",

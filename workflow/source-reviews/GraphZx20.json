@@ -1,0 +1,89 @@
+{
+  "paper_id": "GraphZx20",
+  "source_sha256": "bff4a29bb5a06e1ce25701866a3aac6b763fdb2f839003222b7bdcff5e1beac9",
+  "library_commit": "2b9f138b39c1c9cf73497c0b94355c7e413052c1",
+  "consumer": "verification/Batch15Consumer.lean",
+  "source_version": "1902.03178v6",
+  "dimensions": {
+    "math": {
+      "target": "Local complementation toggles edges between distinct neighbors and is the elementary operation used for pivoting. The paper proves preservation and termination properties and extracts circuits with quantitative complexity and gate comparisons.",
+      "boundary": "§4 Definitions 4.1 and 4.3. Local complementation preserves every edge incident to the center. Performing it twice at the same center restores the original graph. The three successive local complementations in the pivot definition square to the identity. §§4–6, focused gFlow, simplification and extraction. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GraphZx20.adj_center": {
+              "coverage": "restricted",
+              "note": "Local complementation preserves every edge incident to the center."
+            },
+            "QatlibQuantumCircuits.GraphZx20.localComplement_involutive": {
+              "coverage": "restricted",
+              "note": "Performing it twice at the same center restores the original graph."
+            },
+            "QatlibQuantumCircuits.GraphZx20.pivot_involutive": {
+              "coverage": "restricted",
+              "note": "The three successive local complementations in the pivot definition square to the identity."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper proves preservation and termination properties and extracts circuits with quantitative complexity and gate comparisons.",
+      "boundary": "§§4–6, focused gFlow, simplification and extraction. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Local complementation toggles edges between distinct neighbors and is the elementary operation used for pivoting. The paper proves preservation and termination properties and extracts circuits with quantitative complexity and gate comparisons.",
+      "boundary": "§4 Definitions 4.1 and 4.3. Local complementation preserves every edge incident to the center. Performing it twice at the same center restores the original graph. The three successive local complementations in the pivot definition square to the identity. §§4–6, focused gFlow, simplification and extraction. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GraphZx20.adj_center": {
+              "coverage": "restricted",
+              "note": "Local complementation preserves every edge incident to the center."
+            },
+            "QatlibQuantumCircuits.GraphZx20.localComplement_involutive": {
+              "coverage": "restricted",
+              "note": "Performing it twice at the same center restores the original graph."
+            },
+            "QatlibQuantumCircuits.GraphZx20.pivot_involutive": {
+              "coverage": "restricted",
+              "note": "The three successive local complementations in the pivot definition square to the identity."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper proves preservation and termination properties and extracts circuits with quantitative complexity and gate comparisons.",
+      "boundary": "§§4–6, focused gFlow, simplification and extraction. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
