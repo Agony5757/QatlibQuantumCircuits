@@ -36,6 +36,42 @@
     "title": "Approximate Quantum Circuit Synthesis for Diagonal Unitary",
     "year": "2024"
   },
+  "BlockZxz15": {
+    "arxiv_id": "1512.07240",
+    "authors": [
+      "Alexis De Vos",
+      "Stijn De Baerdemacker"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1103/physreva.94.052317",
+    "file": "metadata/papers/BlockZxz15.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.BlockZxz15.XGroup"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "The block-ZXZ synthesis of an arbitrary quantum circuit",
+    "year": "2016"
+  },
+  "CartanQsd08": {
+    "arxiv_id": "0806.4015",
+    "authors": [
+      "Byron Drury",
+      "Peter J. Love"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1088/1751-8113/41/39/395305",
+    "file": "metadata/papers/CartanQsd08.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CartanQsd08.SquareFactor"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Constructive Quantum Shannon Decomposition from Cartan Involutions",
+    "year": "2008"
+  },
   "CnotHoles23": {
     "arxiv_id": "2308.16496",
     "authors": [
@@ -53,6 +89,24 @@
     "theorems": 4,
     "title": "Global Synthesis of CNOT Circuits with Holes",
     "year": "2023"
+  },
+  "DavioLayout25": {
+    "arxiv_id": "2506.20098",
+    "authors": [
+      "Sonia Yang",
+      "Ali Al-Bayaty",
+      "Marek Perkowski"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/DavioLayout25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.DavioLayout25.Expansion"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A Cost-Effective Layout-Aware Quantum Circuit Synthesis For Triangular, Square, and Heavy-Hex Layouts",
+    "year": "2026"
   },
   "DecodeCnot22": {
     "arxiv_id": "2201.06457",
@@ -93,6 +147,27 @@
     "theorems": 3,
     "title": "A meet-in-the-middle algorithm for fast synthesis of depth-optimal quantum circuits",
     "year": "2013"
+  },
+  "DiagPrecision24": {
+    "arxiv_id": "2409.00433",
+    "authors": [
+      "Mathias Weiden",
+      "Justin Kalloor",
+      "John Kubiatowicz",
+      "Ed Younis",
+      "Costin Iancu"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.4204/eptcs.426.8",
+    "file": "metadata/papers/DiagPrecision24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.DiagPrecision24.RowBound"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "High-Precision Multi-Qubit Clifford+T Synthesis by Unitary Diagonalization",
+    "year": "2025"
   },
   "DiffuseSynth25": {
     "arxiv_id": "2506.01666",
@@ -247,6 +322,24 @@
     "title": "Reducing Quantum Circuit Synthesis to #SAT",
     "year": "2025"
   },
+  "MultiQudit15": {
+    "arxiv_id": "1506.04394",
+    "authors": [
+      "Yao-Min Di",
+      "Hai-Rui Wei"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1103/physreva.92.062317",
+    "file": "metadata/papers/MultiQudit15.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.MultiQudit15.ControlledZ"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Optimal synthesis of multivalued quantum circuit",
+    "year": "2015"
+  },
   "NoisyCnot24": {
     "arxiv_id": "2405.19891",
     "authors": [
@@ -265,6 +358,24 @@
     "theorems": 2,
     "title": "Improving the Fidelity of CNOT Circuits on NISQ Hardware",
     "year": "2024"
+  },
+  "OneQuery23": {
+    "arxiv_id": "2310.08870",
+    "authors": [
+      "Alex Lombardi",
+      "Fermi Ma",
+      "John Wright"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/OneQuery23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.OneQuery23.DiagonalPhase"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A one-query lower bound for unitary synthesis and breaking quantum cryptography",
+    "year": "2023"
   },
   "ParallelSynth16": {
     "arxiv_id": "1606.07413",
@@ -355,6 +466,26 @@
     "title": "Completeness for Prime-Dimensional Phase-Affine Circuits",
     "year": "2026"
   },
+  "QutritNormal18": {
+    "arxiv_id": "1803.03228",
+    "authors": [
+      "Shiroman Prakash",
+      "Akalank Jain",
+      "Bhakti Kapur",
+      "Shubhangi Seth"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1103/physreva.98.032304",
+    "file": "metadata/papers/QutritNormal18.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QutritNormal18.WeylPair"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Normal form for single-qutrit Clifford+T operators and synthesis of single-qutrit gates",
+    "year": "2018"
+  },
   "RoutedPhase20": {
     "arxiv_id": "2004.06052",
     "authors": [
@@ -372,6 +503,24 @@
     "theorems": 2,
     "title": "Architecture-Aware Synthesis of Phase Polynomials for NISQ Devices",
     "year": "2023"
+  },
+  "TensorEncode20": {
+    "arxiv_id": "2007.01417",
+    "authors": [
+      "Daan Camps",
+      "Roel Van Beeumen"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1103/physreva.102.052411",
+    "file": "metadata/papers/TensorEncode20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.TensorEncode20.Compression"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Approximate Quantum Circuit Synthesis using Block-Encodings",
+    "year": "2020"
   },
   "TokenCnot20": {
     "arxiv_id": "2011.06760",

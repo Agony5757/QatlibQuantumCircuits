@@ -1,0 +1,73 @@
+{
+  "paper_id": "TensorEncode20",
+  "source_sha256": "074c8f7467bb9bde62540b52ea92e991b637aeb7c9953a948d4ffe49c7abb203",
+  "library_commit": "de046df23855720f238a874e6e947603b4aeadd4",
+  "consumer": "verification/Batch04Consumer.lean",
+  "source_version": "2007.01417v2",
+  "dimensions": {
+    "math": {
+      "target": "Tensoring block encodings gives the product of their exact compressions after arranging the workspace registers and controls the accumulated approximation error. A controlled selection operator and preparation encode a weighted sum, producing a circuit for the tensor decomposition.",
+      "boundary": "§II, Lemma 1 and Appendix A, Eq. (A1). The compression of a tensor product between rectangular product frames is precisely the tensor of the individual compressions using the pinned public Qatlib interface. The physical SWAP schedule and operator-norm error estimate remain open. §II, Lemma 2; §III, Theorem 1 and Appendix B. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TensorEncode20.compress_tensor": {
+              "coverage": "restricted",
+              "note": "The compression of a tensor product between rectangular product frames is precisely the tensor of the individual compressions using the pinned public Qatlib interface. The physical SWAP schedule and operator-norm error estimate remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source gives conditional polylogarithmic scaling for approximately canonical-polyadic inputs and bounds ancillas, circuit components and error.",
+      "boundary": "§§III–IV and examples. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Tensoring block encodings gives the product of their exact compressions after arranging the workspace registers and controls the accumulated approximation error. A controlled selection operator and preparation encode a weighted sum, producing a circuit for the tensor decomposition.",
+      "boundary": "§II, Lemma 1 and Appendix A, Eq. (A1). The compression of a tensor product between rectangular product frames is precisely the tensor of the individual compressions using the pinned public Qatlib interface. The physical SWAP schedule and operator-norm error estimate remain open. §II, Lemma 2; §III, Theorem 1 and Appendix B. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TensorEncode20.compress_tensor": {
+              "coverage": "restricted",
+              "note": "The compression of a tensor product between rectangular product frames is precisely the tensor of the individual compressions using the pinned public Qatlib interface. The physical SWAP schedule and operator-norm error estimate remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source gives conditional polylogarithmic scaling for approximately canonical-polyadic inputs and bounds ancillas, circuit components and error.",
+      "boundary": "§§III–IV and examples. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

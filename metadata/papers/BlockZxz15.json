@@ -1,0 +1,100 @@
+{
+  "id": "BlockZxz15",
+  "cite_key": "BlockZxz15",
+  "title": "The block-ZXZ synthesis of an arbitrary quantum circuit",
+  "authors": [
+    "Alexis De Vos",
+    "Stijn De Baerdemacker"
+  ],
+  "year": "2016",
+  "arxiv_id": "1512.07240",
+  "doi": "10.1103/physreva.94.052317",
+  "summary": "Decomposes arbitrary unitary quantum circuits into block-Z and block-X factors with constructive procedures.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1512.07240v3",
+    "version": "v3",
+    "sha256": "734064738d3bb2999695400f5dee62221b9073c42b11e9f7917adf39b6a691b9"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3, Eq. (3) and ensuing group multiplication identity",
+      "statement": "The symmetric block-X matrix preserves products of the constituent matrices, so the block-X family inherits multiplication.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§2, 4–5 and Appendix",
+      "statement": "The block-ZXZ and dual decompositions give factorizations for arbitrary unitaries and induce controlled gate circuits.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§2, recursive decomposition and gate-count formulas",
+      "statement": "The paper counts Hadamard and other single-qubit gates, most of them controlled, in the decomposition as the number of wires grows.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.BlockZxz15.blockX_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "For all finite complex square matrices of the same type, the balanced block-X construction preserves multiplication. This specializes to the paper's unitary subgroup."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The symmetric block-X matrix preserves products of the constituent matrices, so the block-X family inherits multiplication. The block-ZXZ and dual decompositions give factorizations for arbitrary unitaries and induce controlled gate circuits.",
+      "boundary": "§3, Eq. (3) and ensuing group multiplication identity. For all finite complex square matrices of the same type, the balanced block-X construction preserves multiplication. This specializes to the paper's unitary subgroup. §§2, 4–5 and Appendix. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BlockZxz15.blockX_mul",
+          "coverage": "full",
+          "note": "For all finite complex square matrices of the same type, the balanced block-X construction preserves multiplication. This specializes to the paper's unitary subgroup."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper counts Hadamard and other single-qubit gates, most of them controlled, in the decomposition as the number of wires grows.",
+      "boundary": "§2, recursive decomposition and gate-count formulas. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The symmetric block-X matrix preserves products of the constituent matrices, so the block-X family inherits multiplication. The block-ZXZ and dual decompositions give factorizations for arbitrary unitaries and induce controlled gate circuits.",
+      "boundary": "§3, Eq. (3) and ensuing group multiplication identity. For all finite complex square matrices of the same type, the balanced block-X construction preserves multiplication. This specializes to the paper's unitary subgroup. §§2, 4–5 and Appendix. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BlockZxz15.blockX_mul",
+          "coverage": "full",
+          "note": "For all finite complex square matrices of the same type, the balanced block-X construction preserves multiplication. This specializes to the paper's unitary subgroup."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper counts Hadamard and other single-qubit gates, most of them controlled, in the decomposition as the number of wires grows.",
+      "boundary": "§2, recursive decomposition and gate-count formulas. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "de046df23855720f238a874e6e947603b4aeadd4"
+  }
+}

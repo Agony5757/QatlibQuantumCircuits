@@ -85,6 +85,54 @@
     "statement": "theorem circuitParity_rev_mul : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse * QatlibQuantumCircuits.BinaryCircuit.circuitParity gs =\n    1",
     "statement_sha256": "c27527809f60d27af6386e446d0aff7128e2e548acb68f94b664829decca4f23"
   },
+  "QatlibQuantumCircuits.BlockZxz15.blockX_mul": {
+    "file": "QatlibQuantumCircuits/Papers/BlockZxz15/XGroup.lean",
+    "module": "QatlibQuantumCircuits.Papers.BlockZxz15.XGroup",
+    "note": "The block-X construction sends a product of constituent matrices to\nthe product of their block-X matrices.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BlockZxz15"
+      }
+    ],
+    "statement": "theorem blockX_mul : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (A B : Matrix I I ℂ),\n  QatlibQuantumCircuits.BlockZxz15.blockX A * QatlibQuantumCircuits.BlockZxz15.blockX B =\n    QatlibQuantumCircuits.BlockZxz15.blockX (A * B)",
+    "statement_sha256": "1f23703bb4d26df1b41e8e04e23b312c6b41c8baa5184d0dab3faf1ccd342799"
+  },
+  "QatlibQuantumCircuits.CartanQsd08.factor_square": {
+    "file": "QatlibQuantumCircuits/Papers/CartanQsd08/SquareFactor.lean",
+    "module": "QatlibQuantumCircuits.Papers.CartanQsd08.SquareFactor",
+    "note": "In a Cartan decomposition, the involution-fixed factor cancels and the\ninvolution-inverted factor is recovered up to its square.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CartanQsd08"
+      }
+    ],
+    "statement": "theorem factor_square : ∀ {G : Type u_1} [inst : Group G] (θ : G →* G) {K M : G}, θ K = K → θ M = M⁻¹ → θ (K * M)⁻¹ * (K * M) = M ^ 2",
+    "statement_sha256": "596ad8cf3be98194469ccbe419a8b584d5f84cb6385c90c3c8b17d041888429f"
+  },
+  "QatlibQuantumCircuits.CartanQsd08.squares_agree": {
+    "file": "QatlibQuantumCircuits/Papers/CartanQsd08/SquareFactor.lean",
+    "module": "QatlibQuantumCircuits.Papers.CartanQsd08.SquareFactor",
+    "note": "The squares from two Cartan factorizations agree when the factorizations\nrepresent the same group element.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CartanQsd08"
+      }
+    ],
+    "statement": "theorem squares_agree : ∀ {G : Type u_1} [inst : Group G] (θ : G →* G) {K L M N : G},\n  θ K = K → θ L = L → θ M = M⁻¹ → θ N = N⁻¹ → K * M = L * N → M ^ 2 = N ^ 2",
+    "statement_sha256": "29cbe44088c63289a7cd3db21ba1b816cc685559a18b604fd39c33ea80cdf1b4"
+  },
   "QatlibQuantumCircuits.CnotHoles23.blockAction_eq": {
     "file": "QatlibQuantumCircuits/Papers/CnotHoles23/OrderedPlugging.lean",
     "module": "QatlibQuantumCircuits.Papers.CnotHoles23.OrderedPlugging",
@@ -157,6 +205,38 @@
     "paper_links": [],
     "statement": "theorem wire_permutation_square_eq_one : ∀ {n : ℕ} (e : Qatlib.Concepts.CircuitLang.WireReg.Wire n ≃ Qatlib.Concepts.CircuitLang.WireReg.Wire n),\n  e.symm = e →\n    Qatlib.Concepts.CircuitLang.WirePerm.WirePermGate e * Qatlib.Concepts.CircuitLang.WirePerm.WirePermGate e = 1",
     "statement_sha256": "58f6d7c5c2d81398cdc9758c3adb821eab078a629000d8a023f81a9feb18d990"
+  },
+  "QatlibQuantumCircuits.DavioLayout25.davio_cofactor": {
+    "file": "QatlibQuantumCircuits/Papers/DavioLayout25/Expansion.lean",
+    "module": "QatlibQuantumCircuits.Papers.DavioLayout25.Expansion",
+    "note": "Using the XOR of cofactors as a control makes the target the selected\ncofactor, which is the single Toffoli realization of Positive Davio expansion.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DavioLayout25"
+      }
+    ],
+    "statement": "theorem davio_cofactor : ∀ (a f₀ f₁ : ZMod 2), QatlibQuantumCircuits.DavioLayout25.toggle a (f₀ + f₁) f₀ = if a = 0 then f₀ else f₁",
+    "statement_sha256": "2a87537f9f0f21fdde20ae80fa727eb41efdbad22bd5b5409ad8f748f7bda547"
+  },
+  "QatlibQuantumCircuits.DavioLayout25.toggle_twice": {
+    "file": "QatlibQuantumCircuits/Papers/DavioLayout25/Expansion.lean",
+    "module": "QatlibQuantumCircuits.Papers.DavioLayout25.Expansion",
+    "note": "Implementing the same Davio target computation twice restores the input target.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DavioLayout25"
+      }
+    ],
+    "statement": "theorem toggle_twice : ∀ (a b t : ZMod 2),\n  QatlibQuantumCircuits.DavioLayout25.toggle a b (QatlibQuantumCircuits.DavioLayout25.toggle a b t) = t",
+    "statement_sha256": "9ab3e89d28b92d123cc82033b8b3d26e629558503ab772a3ed975fab80b6b084"
   },
   "QatlibQuantumCircuits.DecodeCnot22.row_slack": {
     "file": "QatlibQuantumCircuits/Papers/DecodeCnot22/IntegerSyndrome.lean",
@@ -237,6 +317,38 @@
     ],
     "statement": "theorem split_iff : ∀ {G : Type u_1} [inst : Group G] (layers : Set G) (d e : ℕ) (U : G),\n  U ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers (d + e) ↔\n    ∃ V ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers d,\n      ∃ W ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers e, V⁻¹ * U = W",
     "statement_sha256": "87b668aff35edec97e3fd03d3619621654136e4ef11acd404efa4dc4d78b21c8"
+  },
+  "QatlibQuantumCircuits.DiagPrecision24.diag_ge": {
+    "file": "QatlibQuantumCircuits/Papers/DiagPrecision24/RowBound.lean",
+    "module": "QatlibQuantumCircuits.Papers.DiagPrecision24.RowBound",
+    "note": "When one row's off-diagonal mass is bounded by a squared tolerance, the\ndiagonal squared modulus is at least one minus the same tolerance squared.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DiagPrecision24"
+      }
+    ],
+    "statement": "theorem diag_ge : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (U : Matrix I I ℂ),\n  U * U.conjTranspose = 1 →\n    ∀ (i : I) {ε : ℝ}, ∑ j ∈ Finset.univ.erase i, Complex.normSq (U i j) ≤ ε ^ 2 → 1 - ε ^ 2 ≤ Complex.normSq (U i i)",
+    "statement_sha256": "1ba334fec06611f0f119574ed4ae4707161c1750eb179885e7963a5ddcb4b028"
+  },
+  "QatlibQuantumCircuits.DiagPrecision24.diagonal_mass": {
+    "file": "QatlibQuantumCircuits/Papers/DiagPrecision24/RowBound.lean",
+    "module": "QatlibQuantumCircuits.Papers.DiagPrecision24.RowBound",
+    "note": "A unitary row has diagonal squared modulus equal to one minus the off-diagonal\nsquared mass in that row.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DiagPrecision24"
+      }
+    ],
+    "statement": "theorem diagonal_mass : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (U : Matrix I I ℂ),\n  U * U.conjTranspose = 1 → ∀ (i : I), Complex.normSq (U i i) = 1 - ∑ j ∈ Finset.univ.erase i, Complex.normSq (U i j)",
+    "statement_sha256": "75ace6b866c84edfed8fbd58cb628920d4161f90193cc0e369f8fca24d96472d"
   },
   "QatlibQuantumCircuits.DiffuseSynth25.infidelity_one": {
     "file": "QatlibQuantumCircuits/Papers/DiffuseSynth25/Infidelity.lean",
@@ -478,6 +590,38 @@
     "statement": "theorem identity_closure : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (A : Matrix ι ι ℂ),\n  QatlibQuantumCircuits.ModelCount25.closedWeight A 1 = A.trace",
     "statement_sha256": "4af0f9084ac2a6f8bee7bbc2f688944f2abec431b7a74d9a15c020a521c26105"
   },
+  "QatlibQuantumCircuits.MultiQudit15.controlledZ_swap": {
+    "file": "QatlibQuantumCircuits/Papers/MultiQudit15/ControlledZ.lean",
+    "module": "QatlibQuantumCircuits.Papers.MultiQudit15.ControlledZ",
+    "note": "Exchanging the control and target registers exchanges the selected labels and preserves\nthe generalized controlled-Z matrix under the corresponding basis permutation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiQudit15"
+      }
+    ],
+    "statement": "theorem controlledZ_swap : ∀ {I : Type u_1} {J : Type u_2} [inst : DecidableEq I] [inst_1 : DecidableEq J] (i : I) (j : J),\n  (QatlibQuantumCircuits.MultiQudit15.controlledZ i j).submatrix ⇑(Equiv.prodComm J I) ⇑(Equiv.prodComm J I) =\n    QatlibQuantumCircuits.MultiQudit15.controlledZ j i",
+    "statement_sha256": "d3a9f88229249479b8664f2b4de7887769cb42a3e379d4e794a30a8c2022885c"
+  },
+  "QatlibQuantumCircuits.MultiQudit15.rotation_sign": {
+    "file": "QatlibQuantumCircuits/Papers/MultiQudit15/ControlledZ.lean",
+    "module": "QatlibQuantumCircuits.Papers.MultiQudit15.ControlledZ",
+    "note": "Conjugation by the sign in the selected two-dimensional target subspace reverses\nthe sine entries of a real rotation, the local identity used to optimize controlled rotations.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiQudit15"
+      }
+    ],
+    "statement": "theorem rotation_sign : ∀ (c s : ℂ), Matrix.diagonal ![1, -1] * !![c, -s; s, c] * Matrix.diagonal ![1, -1] = !![c, s; -s, c]",
+    "statement_sha256": "7dae5a61fdb8cab161cb2dd36f0fce598b8c8a9d4b404b23d83b1c137205f742"
+  },
   "QatlibQuantumCircuits.NoisyCnot24.extend_cost_le": {
     "file": "QatlibQuantumCircuits/Papers/NoisyCnot24/PathCost.lean",
     "module": "QatlibQuantumCircuits.Papers.NoisyCnot24.PathCost",
@@ -509,6 +653,38 @@
     ],
     "statement": "theorem no_opposite_crossing : ∀ {α q : ℝ} {a b : List ℝ},\n  0 < (List.map (fun p => 1 - α * p) a).prod →\n    0 < (List.map (fun p => 1 - α * p) b).prod →\n      0 < α * q →\n        ¬(QatlibQuantumCircuits.NoisyCnot24.pathCost α (a ++ [q]) ≤ QatlibQuantumCircuits.NoisyCnot24.pathCost α b ∧\n            QatlibQuantumCircuits.NoisyCnot24.pathCost α (b ++ [q]) ≤ QatlibQuantumCircuits.NoisyCnot24.pathCost α a)",
     "statement_sha256": "08b064e60e60132e66e074a3bc74a243b4f648314ecca6557026bb91c327b5ca"
+  },
+  "QatlibQuantumCircuits.OneQuery23.diagonal_commute": {
+    "file": "QatlibQuantumCircuits/Papers/OneQuery23/DiagonalPhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.OneQuery23.DiagonalPhase",
+    "note": "Two diagonal multipliers commute on every basis-indexed vector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OneQuery23"
+      }
+    ],
+    "statement": "theorem diagonal_commute : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (a b x : I → ℂ),\n  (Matrix.diagonal a).mulVec ((Matrix.diagonal b).mulVec x) = (Matrix.diagonal b).mulVec ((Matrix.diagonal a).mulVec x)",
+    "statement_sha256": "5828d44d20fe4a7d3ed0a50fd0177dcd4a05aeff0ece5fca1e791a765ddb2155"
+  },
+  "QatlibQuantumCircuits.OneQuery23.forced_diagonal": {
+    "file": "QatlibQuantumCircuits/Papers/OneQuery23/DiagonalPhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.OneQuery23.DiagonalPhase",
+    "note": "Mapping a nonzero uniform vector to a basis vector by a diagonal multiplier\nforces the selected diagonal entry to be the reciprocal of the uniform amplitude.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OneQuery23"
+      }
+    ],
+    "statement": "theorem forced_diagonal : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (a : I → ℂ) (i : I) {c : ℂ},\n  c ≠ 0 → ((Matrix.diagonal a).mulVec fun x => c) = Pi.single i 1 → a i = c⁻¹",
+    "statement_sha256": "3ea63d31d87807e981e26216a203d964b07ceb40a1b5f64d89e37e03c568123d"
   },
   "QatlibQuantumCircuits.ParallelSynth16.claw_iff": {
     "file": "QatlibQuantumCircuits/Papers/ParallelSynth16/ExactClaw.lean",
@@ -670,6 +846,22 @@
     "statement": "theorem eval_injective : ∀ {R : Type u_1} {V : Type u_2} [inst : Ring R] [inst_1 : Fintype V] [DecidableEq V] {A B : Matrix V V R} {a b : V → R},\n  (∀ (x : V → R), QatlibQuantumCircuits.PrimeAffine26.eval A a x = QatlibQuantumCircuits.PrimeAffine26.eval B b x) →\n    A = B ∧ a = b",
     "statement_sha256": "6a8dd213c3a01e375770f912f165398cf0ecacab7b452b4c5db253ce376f5293"
   },
+  "QatlibQuantumCircuits.QutritNormal18.clock_shift": {
+    "file": "QatlibQuantumCircuits/Papers/QutritNormal18/WeylPair.lean",
+    "module": "QatlibQuantumCircuits.Papers.QutritNormal18.WeylPair",
+    "note": "The clock and shift commute up to the specified cubic phase.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QutritNormal18"
+      }
+    ],
+    "statement": "theorem clock_shift : ∀ {R : Type u_1} [inst : CommSemiring R] (ω : R),\n  ω ^ 3 = 1 →\n    QatlibQuantumCircuits.QutritNormal18.clock ω * QatlibQuantumCircuits.QutritNormal18.shift =\n      ω • (QatlibQuantumCircuits.QutritNormal18.shift * QatlibQuantumCircuits.QutritNormal18.clock ω)",
+    "statement_sha256": "f1c34a2cde3289126966cd74488b333a3955c0d67f00190a2ff1b943029f9428"
+  },
   "QatlibQuantumCircuits.RoutedPhase20.commute_gadget": {
     "file": "QatlibQuantumCircuits/Papers/RoutedPhase20/GadgetConjugation.lean",
     "module": "QatlibQuantumCircuits.Papers.RoutedPhase20.GadgetConjugation",
@@ -701,6 +893,22 @@
     ],
     "statement": "theorem transpose_parity : ∀ {V : Type u_1} [inst : DecidableEq V] (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  g.parity.transpose = { control := g.target, target := g.control, distinct := ⋯ }.parity",
     "statement_sha256": "7c70364ec9d5249562606d6132dbedb0245d42e4bd8ea7cc1de04b6f0b396d7b"
+  },
+  "QatlibQuantumCircuits.TensorEncode20.compress_tensor": {
+    "file": "QatlibQuantumCircuits/Papers/TensorEncode20/Compression.lean",
+    "module": "QatlibQuantumCircuits.Papers.TensorEncode20.Compression",
+    "note": "Compressing a tensor product between product frames gives the tensor product of the\nindividual compressions, for rectangular frames and any two operators.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TensorEncode20"
+      }
+    ],
+    "statement": "theorem compress_tensor : ∀ {H : Type u_1} {K : Type u_2} {I : Type u_3} {J : Type u_4} {O : Type u_5} {P : Type u_6} [inst : Fintype H]\n  [inst_1 : Fintype K] (U : Matrix H H ℂ) (V : Matrix K K ℂ) (L : Matrix H O ℂ) (R : Matrix H I ℂ) (L' : Matrix K P ℂ)\n  (R' : Matrix K J ℂ),\n  Qatlib.Concepts.Execution.WorkspaceCP.compress (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) L L')\n      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) U V) (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) R R') =\n    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Qatlib.Concepts.Execution.WorkspaceCP.compress L U R)\n      (Qatlib.Concepts.Execution.WorkspaceCP.compress L' V R')",
+    "statement_sha256": "ee48bc7fb274a2b5458387ad72f49e1495f3e4ce437f45b7a1beba16690e3ae4"
   },
   "QatlibQuantumCircuits.TokenCnot20.reverse_routing": {
     "file": "QatlibQuantumCircuits/Papers/TokenCnot20/OutputMapping.lean",

@@ -1,0 +1,111 @@
+{
+  "id": "DiagPrecision24",
+  "cite_key": "DiagPrecision24",
+  "title": "High-Precision Multi-Qubit Clifford+T Synthesis by Unitary Diagonalization",
+  "authors": [
+    "Mathias Weiden",
+    "Justin Kalloor",
+    "John Kubiatowicz",
+    "Ed Younis",
+    "Costin Iancu"
+  ],
+  "year": "2025",
+  "arxiv_id": "2409.00433",
+  "doi": "10.4204/eptcs.426.8",
+  "summary": "Uses approximate diagonalization to pursue higher-precision multi-qubit Clifford+T synthesis.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2409.00433v6",
+    "version": "v6",
+    "sha256": "756c018545b3b9c7eac270c15efc15e4d2cb6e4e403f1444a9b7de8b6e2a2317"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4.1, Theorem 1 and proof",
+      "statement": "A unitary with sufficiently little off-diagonal row mass can be phase-aligned by a diagonal unitary to meet the normalized Hilbert–Schmidt distance tolerance.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§4.2–5",
+      "statement": "The search and approximate diagonal synthesis are used to construct an inverse circuit and evaluated at reported precision and resource budgets.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DiagPrecision24.diagonal_mass",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact squared-modulus identity follows from every unitary row having squared norm one."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.DiagPrecision24.diag_ge",
+      "claims": [
+        "c001"
+      ],
+      "note": "The paper's off-diagonal mass hypothesis forces the diagonal squared modulus in every row to be at least one minus the squared tolerance. Constructing the correcting diagonal and proving the final trace-distance claim remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A unitary with sufficiently little off-diagonal row mass can be phase-aligned by a diagonal unitary to meet the normalized Hilbert–Schmidt distance tolerance. The search and approximate diagonal synthesis are used to construct an inverse circuit and evaluated at reported precision and resource budgets.",
+      "boundary": "§4.1, Theorem 1 and proof. The exact squared-modulus identity follows from every unitary row having squared norm one. The paper's off-diagonal mass hypothesis forces the diagonal squared modulus in every row to be at least one minus the squared tolerance. Constructing the correcting diagonal and proving the final trace-distance claim remain open. §§4.2–5. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DiagPrecision24.diag_ge",
+          "coverage": "restricted",
+          "note": "The paper's off-diagonal mass hypothesis forces the diagonal squared modulus in every row to be at least one minus the squared tolerance. Constructing the correcting diagonal and proving the final trace-distance claim remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DiagPrecision24.diagonal_mass",
+          "coverage": "restricted",
+          "note": "The exact squared-modulus identity follows from every unitary row having squared norm one."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The resource and precision comparisons are empirical finite-size evaluations without an asymptotic bound for the proposed search."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A unitary with sufficiently little off-diagonal row mass can be phase-aligned by a diagonal unitary to meet the normalized Hilbert–Schmidt distance tolerance. The search and approximate diagonal synthesis are used to construct an inverse circuit and evaluated at reported precision and resource budgets.",
+      "boundary": "§4.1, Theorem 1 and proof. The exact squared-modulus identity follows from every unitary row having squared norm one. The paper's off-diagonal mass hypothesis forces the diagonal squared modulus in every row to be at least one minus the squared tolerance. Constructing the correcting diagonal and proving the final trace-distance claim remain open. §§4.2–5. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DiagPrecision24.diag_ge",
+          "coverage": "restricted",
+          "note": "The paper's off-diagonal mass hypothesis forces the diagonal squared modulus in every row to be at least one minus the squared tolerance. Constructing the correcting diagonal and proving the final trace-distance claim remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DiagPrecision24.diagonal_mass",
+          "coverage": "restricted",
+          "note": "The exact squared-modulus identity follows from every unitary row having squared norm one."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The search and approximate diagonal synthesis are used to construct an inverse circuit and evaluated at reported precision and resource budgets.",
+      "boundary": "§§4.2–5. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "de046df23855720f238a874e6e947603b4aeadd4"
+  }
+}

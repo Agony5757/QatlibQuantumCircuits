@@ -1,0 +1,102 @@
+{
+  "id": "QutritNormal18",
+  "cite_key": "QutritNormal18",
+  "title": "Normal form for single-qutrit Clifford+T operators and synthesis of single-qutrit gates",
+  "authors": [
+    "Shiroman Prakash",
+    "Akalank Jain",
+    "Bhakti Kapur",
+    "Shubhangi Seth"
+  ],
+  "year": "2018",
+  "arxiv_id": "1803.03228",
+  "doi": "10.1103/physreva.98.032304",
+  "summary": "Gives a single-qutrit Clifford+T normal form with T-count optimality and an exact-synthesis criterion.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1803.03228v2",
+    "version": "v2",
+    "sha256": "ffd300160ee75a63fa3a1f314e505c8c89e13f87bd2cb7a20631d7a42c383070"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III.A, Eqs. (1)–(3)",
+      "statement": "On the computational basis, the qutrit clock and shift have the displayed actions and satisfy the corresponding cube-root Weyl relation.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§IV–VI, Theorem 1 and Appendix A",
+      "statement": "Every represented single-qutrit Clifford+T operator has a unique typed normal form with a least-denominator exponent tied to the non-Clifford syllable structure.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§V–VII",
+      "statement": "The normalization algorithm runs in polynomial time in the input word length and its output minimizes T count in the stated library.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.QutritNormal18.clock_shift",
+      "claims": [
+        "c001"
+      ],
+      "note": "For the explicitly displayed three-dimensional shift and clock matrices and any cubic root over a commutative semiring, their two products differ by that root as a scalar."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "On the computational basis, the qutrit clock and shift have the displayed actions and satisfy the corresponding cube-root Weyl relation. Every represented single-qutrit Clifford+T operator has a unique typed normal form with a least-denominator exponent tied to the non-Clifford syllable structure.",
+      "boundary": "§III.A, Eqs. (1)–(3). For the explicitly displayed three-dimensional shift and clock matrices and any cubic root over a commutative semiring, their two products differ by that root as a scalar. §§IV–VI, Theorem 1 and Appendix A. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QutritNormal18.clock_shift",
+          "coverage": "full",
+          "note": "For the explicitly displayed three-dimensional shift and clock matrices and any cubic root over a commutative semiring, their two products differ by that root as a scalar."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The normalization algorithm runs in polynomial time in the input word length and its output minimizes T count in the stated library.",
+      "boundary": "§§V–VII. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "On the computational basis, the qutrit clock and shift have the displayed actions and satisfy the corresponding cube-root Weyl relation. Every represented single-qutrit Clifford+T operator has a unique typed normal form with a least-denominator exponent tied to the non-Clifford syllable structure.",
+      "boundary": "§III.A, Eqs. (1)–(3). For the explicitly displayed three-dimensional shift and clock matrices and any cubic root over a commutative semiring, their two products differ by that root as a scalar. §§IV–VI, Theorem 1 and Appendix A. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QutritNormal18.clock_shift",
+          "coverage": "full",
+          "note": "For the explicitly displayed three-dimensional shift and clock matrices and any cubic root over a commutative semiring, their two products differ by that root as a scalar."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The normalization algorithm runs in polynomial time in the input word length and its output minimizes T count in the stated library.",
+      "boundary": "§§V–VII. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "de046df23855720f238a874e6e947603b4aeadd4"
+  }
+}
