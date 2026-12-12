@@ -1,0 +1,75 @@
+{
+  "paper_id": "UniversalZx17",
+  "source_sha256": "d4a281b067f6fc39a08593b401a80dd1c4c322d7513a61471150c177c70acb7a",
+  "library_commit": "604a8d1aa52c992cc13aacf7b40a0564cfa01d1b",
+  "consumer": "verification/Batch22Consumer.lean",
+  "source_version": "1706.09877v1",
+  "dimensions": {
+    "math": {
+      "target": "The unit lambda box is neutral, sequential lambda boxes multiply, and a green phase commutes with the box. The source gives mutually sound translations and the deduction of all valid graphical equalities.",
+      "boundary": "§2, Figure 2, lambda box rules (L3)–(L5). The unit label gives identity in the finite computational basis. Composition is the box with the product label. The diagonal composition law extends to any complex phase label and shows commutation. Lemmas 4.1–4.3 and the universal completeness theorem. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.UniversalZx17.lambda_one": {
+              "coverage": "full",
+              "note": "The unit label gives identity in the finite computational basis."
+            },
+            "QatlibQuantumCircuits.UniversalZx17.lambda_mul": {
+              "coverage": "full",
+              "note": "Composition is the box with the product label."
+            },
+            "QatlibQuantumCircuits.UniversalZx17.lambda_commutes_with_phase": {
+              "coverage": "full",
+              "note": "The diagonal composition law extends to any complex phase label and shows commutation."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The selected source concerns completeness and rule derivation, without an asymptotic performance bound.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The unit lambda box is neutral, sequential lambda boxes multiply, and a green phase commutes with the box. The source gives mutually sound translations and the deduction of all valid graphical equalities.",
+      "boundary": "§2, Figure 2, lambda box rules (L3)–(L5). The unit label gives identity in the finite computational basis. Composition is the box with the product label. The diagonal composition law extends to any complex phase label and shows commutation. Lemmas 4.1–4.3 and the universal completeness theorem. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.UniversalZx17.lambda_one": {
+              "coverage": "full",
+              "note": "The unit label gives identity in the finite computational basis."
+            },
+            "QatlibQuantumCircuits.UniversalZx17.lambda_mul": {
+              "coverage": "full",
+              "note": "Composition is the box with the product label."
+            },
+            "QatlibQuantumCircuits.UniversalZx17.lambda_commutes_with_phase": {
+              "coverage": "full",
+              "note": "The diagonal composition law extends to any complex phase label and shows commutation."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The completeness result does not prescribe gate or hardware costs.",
+      "claims": {}
+    }
+  }
+}

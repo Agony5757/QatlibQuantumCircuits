@@ -1,0 +1,82 @@
+{
+  "paper_id": "GraphicalCss23",
+  "source_sha256": "59d2818abea98fa57608ed8b800296dc5adfbee6ee625e1545ceb2d753a72732",
+  "library_commit": "604a8d1aa52c992cc13aacf7b40a0564cfa01d1b",
+  "consumer": "verification/Batch22Consumer.lean",
+  "source_version": "2307.02437v2",
+  "dimensions": {
+    "math": {
+      "target": "The X-type and Z-type generators commute exactly when the cross-product of their binary row matrices is zero. The paper analyzes diagrammatic transformations and the code and fault-tolerant circuit resources of examples.",
+      "boundary": "Definition 2.2, orthogonal check matrices. Exchanging the two operators introduces the sign of the binary support overlap on every amplitude function. The two operators commute on every state exactly when their binary overlap vanishes. A zero product with the transpose captures this condition for every generator pair. CSS code transformations and examples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.GraphicalCss23.xz_commutation_phase": {
+              "coverage": "full",
+              "note": "Exchanging the two operators introduces the sign of the binary support overlap on every amplitude function."
+            },
+            "QatlibQuantumCircuits.GraphicalCss23.xz_commute_iff": {
+              "coverage": "full",
+              "note": "The two operators commute on every state exactly when their binary overlap vanishes."
+            },
+            "QatlibQuantumCircuits.GraphicalCss23.css_orthogonality_iff": {
+              "coverage": "full",
+              "note": "A zero product with the transpose captures this condition for every generator pair."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The CSS construction and example code transformations give no stated asymptotic runtime target.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The X-type and Z-type generators commute exactly when the cross-product of their binary row matrices is zero. The paper analyzes diagrammatic transformations and the code and fault-tolerant circuit resources of examples.",
+      "boundary": "Definition 2.2, orthogonal check matrices. Exchanging the two operators introduces the sign of the binary support overlap on every amplitude function. The two operators commute on every state exactly when their binary overlap vanishes. A zero product with the transpose captures this condition for every generator pair. CSS code transformations and examples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.GraphicalCss23.xz_commutation_phase": {
+              "coverage": "full",
+              "note": "Exchanging the two operators introduces the sign of the binary support overlap on every amplitude function."
+            },
+            "QatlibQuantumCircuits.GraphicalCss23.xz_commute_iff": {
+              "coverage": "full",
+              "note": "The two operators commute on every state exactly when their binary overlap vanishes."
+            },
+            "QatlibQuantumCircuits.GraphicalCss23.css_orthogonality_iff": {
+              "coverage": "full",
+              "note": "A zero product with the transpose captures this condition for every generator pair."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper analyzes diagrammatic transformations and the code and fault-tolerant circuit resources of examples.",
+      "boundary": "CSS code transformations and examples. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

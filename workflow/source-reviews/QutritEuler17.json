@@ -1,0 +1,75 @@
+{
+  "paper_id": "QutritEuler17",
+  "source_sha256": "2408dd5e0e06cd23da0e1c7bab02806ac90f48c5c2679951b2fb84d27b6f44d6",
+  "library_commit": "604a8d1aa52c992cc13aacf7b40a0564cfa01d1b",
+  "consumer": "verification/Batch22Consumer.lean",
+  "source_version": "1704.05955v1",
+  "dimensions": {
+    "math": {
+      "target": "The qutrit Hadamard can be expressed projectively by three alternating four-pi-over-three rotations. The source derives the graphical Euler equation from graph-state local complementation and derives local complementation from it.",
+      "boundary": "§2 and Theorem 4.3, Euler matrix identity. Fourier conjugation of the green phase yields the stated diagonal and off-diagonal coefficients in the source's projective convention. The green-red-green product is an explicit scalar times the qutrit Fourier matrix. The scalar is nonzero by the primitive-root relation, so the matrix equality is a projective equality. Theorems 4.2–4.3, equivalence with local complementation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.QutritEuler17.red_entries": {
+              "coverage": "full",
+              "note": "Fourier conjugation of the green phase yields the stated diagonal and off-diagonal coefficients in the source's projective convention."
+            },
+            "QatlibQuantumCircuits.QutritEuler17.euler_matrix": {
+              "coverage": "full",
+              "note": "The green-red-green product is an explicit scalar times the qutrit Fourier matrix."
+            },
+            "QatlibQuantumCircuits.QutritEuler17.euler_scalar_ne_zero": {
+              "coverage": "full",
+              "note": "The scalar is nonzero by the primitive-root relation, so the matrix equality is a projective equality."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The equivalence of the Euler and local complementation properties gives no time-complexity claim.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The qutrit Hadamard can be expressed projectively by three alternating four-pi-over-three rotations. The source derives the graphical Euler equation from graph-state local complementation and derives local complementation from it.",
+      "boundary": "§2 and Theorem 4.3, Euler matrix identity. Fourier conjugation of the green phase yields the stated diagonal and off-diagonal coefficients in the source's projective convention. The green-red-green product is an explicit scalar times the qutrit Fourier matrix. The scalar is nonzero by the primitive-root relation, so the matrix equality is a projective equality. Theorems 4.2–4.3, equivalence with local complementation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.QutritEuler17.red_entries": {
+              "coverage": "full",
+              "note": "Fourier conjugation of the green phase yields the stated diagonal and off-diagonal coefficients in the source's projective convention."
+            },
+            "QatlibQuantumCircuits.QutritEuler17.euler_matrix": {
+              "coverage": "full",
+              "note": "The green-red-green product is an explicit scalar times the qutrit Fourier matrix."
+            },
+            "QatlibQuantumCircuits.QutritEuler17.euler_scalar_ne_zero": {
+              "coverage": "full",
+              "note": "The scalar is nonzero by the primitive-root relation, so the matrix equality is a projective equality."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The stated identity is not a circuit resource optimization.",
+      "claims": {}
+    }
+  }
+}

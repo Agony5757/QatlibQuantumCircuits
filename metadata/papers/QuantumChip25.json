@@ -1,0 +1,111 @@
+{
+  "id": "QuantumChip25",
+  "cite_key": "QuantumChip25",
+  "title": "Quantum-Chiplet: A Novel Python-Based Efficient and Scalable Design Methodology for Quantum Circuit Verification and Implementation",
+  "authors": [
+    "Yu-Ting Kao",
+    "Hao-Yu Lu",
+    "Yeong-Jar Chang",
+    "Darsen Lu"
+  ],
+  "year": "2025",
+  "arxiv_id": "2503.10054",
+  "summary": "Uses a quantum polynomial representation and hierarchical chiplets to analyze and implement circuits.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2503.10054v1",
+    "version": "v1",
+    "sha256": "741b0bdb94979b36ae46f5e2d4903c471ec9e2dcea048cc78f45b372d95b10d2"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II.A and Figure 1, Hadamard substitutions",
+      "statement": "The computational-variable substitution for the Hadamard produces the unnormalized coefficient transform.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Hierarchical circuit modeling, implementation and complexity analysis",
+      "statement": "The paper describes validation workflows and studies their design and computational costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.QuantumChip25.hadamard_sub_qubit",
+      "claims": [
+        "c001"
+      ],
+      "note": "A genuine multivariate-polynomial homomorphism realizes the two formal basis substitutions and transforms the two amplitudes by their sum and difference."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.QuantumChip25.hadamard_sub_twice",
+      "claims": [
+        "c001"
+      ],
+      "note": "The same substitution twice gives both original amplitudes with factor two, the expected unnormalized scale."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The computational-variable substitution for the Hadamard produces the unnormalized coefficient transform. The paper describes validation workflows and studies their design and computational costs.",
+      "boundary": "§II.A and Figure 1, Hadamard substitutions. A genuine multivariate-polynomial homomorphism realizes the two formal basis substitutions and transforms the two amplitudes by their sum and difference. The same substitution twice gives both original amplitudes with factor two, the expected unnormalized scale. Hierarchical circuit modeling, implementation and complexity analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QuantumChip25.hadamard_sub_qubit",
+          "coverage": "full",
+          "note": "A genuine multivariate-polynomial homomorphism realizes the two formal basis substitutions and transforms the two amplitudes by their sum and difference."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QuantumChip25.hadamard_sub_twice",
+          "coverage": "full",
+          "note": "The same substitution twice gives both original amplitudes with factor two, the expected unnormalized scale."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper describes validation workflows and studies their design and computational costs.",
+      "boundary": "Hierarchical circuit modeling, implementation and complexity analysis. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The computational-variable substitution for the Hadamard produces the unnormalized coefficient transform. The paper describes validation workflows and studies their design and computational costs.",
+      "boundary": "§II.A and Figure 1, Hadamard substitutions. A genuine multivariate-polynomial homomorphism realizes the two formal basis substitutions and transforms the two amplitudes by their sum and difference. The same substitution twice gives both original amplitudes with factor two, the expected unnormalized scale. Hierarchical circuit modeling, implementation and complexity analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QuantumChip25.hadamard_sub_qubit",
+          "coverage": "full",
+          "note": "A genuine multivariate-polynomial homomorphism realizes the two formal basis substitutions and transforms the two amplitudes by their sum and difference."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QuantumChip25.hadamard_sub_twice",
+          "coverage": "full",
+          "note": "The same substitution twice gives both original amplitudes with factor two, the expected unnormalized scale."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper describes validation workflows and studies their design and computational costs.",
+      "boundary": "Hierarchical circuit modeling, implementation and complexity analysis. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "604a8d1aa52c992cc13aacf7b40a0564cfa01d1b"
+  }
+}

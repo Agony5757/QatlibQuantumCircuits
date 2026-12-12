@@ -1,0 +1,123 @@
+{
+  "id": "VyZx22",
+  "cite_key": "VyZx22",
+  "title": "VyZX : A Vision for Verifying the ZX Calculus",
+  "authors": [
+    "Adrian Lehmann",
+    "Ben Caldwell",
+    "Robert Rand"
+  ],
+  "year": "2022",
+  "arxiv_id": "2205.05781",
+  "summary": "Designs verified block and graph representations of ZX diagrams in a proof assistant.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2205.05781v2",
+    "version": "v2",
+    "sha256": "a83d8feb76dbf4eb5e85d4dff8a53e0c716a1fc3a5242243e9a1634177361ce1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§3.2–3.3, proportional block semantics",
+      "statement": "Equality up to a nonzero semantic scalar is an equivalence relation and is compatible with Compose and Stack.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§4–5, graph representations and verified optimizations",
+      "statement": "The source describes graph conversions, diagram rewriting and the agenda of verified optimization.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.VyZx22.proportional_equivalence",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact nonzero-complex-scalar relation on rectangular matrices is reflexive, symmetric and transitive."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.VyZx22.proportional_compose",
+      "claims": [
+        "c001"
+      ],
+      "note": "Matrix multiplication gives a congruence for vertical composition."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.VyZx22.proportional_stack",
+      "claims": [
+        "c001"
+      ],
+      "note": "Kronecker product gives a congruence for horizontal stacking."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Equality up to a nonzero semantic scalar is an equivalence relation and is compatible with Compose and Stack. The source describes graph conversions, diagram rewriting and the agenda of verified optimization.",
+      "boundary": "§§3.2–3.3, proportional block semantics. The exact nonzero-complex-scalar relation on rectangular matrices is reflexive, symmetric and transitive. Matrix multiplication gives a congruence for vertical composition. Kronecker product gives a congruence for horizontal stacking. §§4–5, graph representations and verified optimizations. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.VyZx22.proportional_compose",
+          "coverage": "full",
+          "note": "Matrix multiplication gives a congruence for vertical composition."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.VyZx22.proportional_equivalence",
+          "coverage": "full",
+          "note": "The exact nonzero-complex-scalar relation on rectangular matrices is reflexive, symmetric and transitive."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.VyZx22.proportional_stack",
+          "coverage": "full",
+          "note": "Kronecker product gives a congruence for horizontal stacking."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source describes verification and structural representations without a stated asymptotic bound."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Equality up to a nonzero semantic scalar is an equivalence relation and is compatible with Compose and Stack. The source describes graph conversions, diagram rewriting and the agenda of verified optimization.",
+      "boundary": "§§3.2–3.3, proportional block semantics. The exact nonzero-complex-scalar relation on rectangular matrices is reflexive, symmetric and transitive. Matrix multiplication gives a congruence for vertical composition. Kronecker product gives a congruence for horizontal stacking. §§4–5, graph representations and verified optimizations. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.VyZx22.proportional_compose",
+          "coverage": "full",
+          "note": "Matrix multiplication gives a congruence for vertical composition."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.VyZx22.proportional_equivalence",
+          "coverage": "full",
+          "note": "The exact nonzero-complex-scalar relation on rectangular matrices is reflexive, symmetric and transitive."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.VyZx22.proportional_stack",
+          "coverage": "full",
+          "note": "Kronecker product gives a congruence for horizontal stacking."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "Its proportional-semantics results and verification agenda give no quantitative gate or hardware target."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "604a8d1aa52c992cc13aacf7b40a0564cfa01d1b"
+  }
+}

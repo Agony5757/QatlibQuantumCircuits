@@ -1,0 +1,122 @@
+{
+  "id": "QutritEuler17",
+  "cite_key": "QutritEuler17",
+  "title": "Equivalence of Local Complementation and Euler Decomposition in the Qutrit ZX-calculus",
+  "authors": [
+    "Xiaoyan Gong",
+    "Quanlong Wang"
+  ],
+  "year": "2017",
+  "arxiv_id": "1704.05955",
+  "summary": "Relates qutrit graph local complementation to a qutrit Hadamard Euler decomposition.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1704.05955v1",
+    "version": "v1",
+    "sha256": "2408dd5e0e06cd23da0e1c7bab02806ac90f48c5c2679951b2fb84d27b6f44d6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2 and Theorem 4.3, Euler matrix identity",
+      "statement": "The qutrit Hadamard can be expressed projectively by three alternating four-pi-over-three rotations.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 4.2–4.3, equivalence with local complementation",
+      "statement": "The source derives the graphical Euler equation from graph-state local complementation and derives local complementation from it.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.QutritEuler17.red_entries",
+      "claims": [
+        "c001"
+      ],
+      "note": "Fourier conjugation of the green phase yields the stated diagonal and off-diagonal coefficients in the source's projective convention."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.QutritEuler17.euler_matrix",
+      "claims": [
+        "c001"
+      ],
+      "note": "The green-red-green product is an explicit scalar times the qutrit Fourier matrix."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.QutritEuler17.euler_scalar_ne_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "The scalar is nonzero by the primitive-root relation, so the matrix equality is a projective equality."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The qutrit Hadamard can be expressed projectively by three alternating four-pi-over-three rotations. The source derives the graphical Euler equation from graph-state local complementation and derives local complementation from it.",
+      "boundary": "§2 and Theorem 4.3, Euler matrix identity. Fourier conjugation of the green phase yields the stated diagonal and off-diagonal coefficients in the source's projective convention. The green-red-green product is an explicit scalar times the qutrit Fourier matrix. The scalar is nonzero by the primitive-root relation, so the matrix equality is a projective equality. Theorems 4.2–4.3, equivalence with local complementation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QutritEuler17.euler_matrix",
+          "coverage": "full",
+          "note": "The green-red-green product is an explicit scalar times the qutrit Fourier matrix."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QutritEuler17.euler_scalar_ne_zero",
+          "coverage": "full",
+          "note": "The scalar is nonzero by the primitive-root relation, so the matrix equality is a projective equality."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QutritEuler17.red_entries",
+          "coverage": "full",
+          "note": "Fourier conjugation of the green phase yields the stated diagonal and off-diagonal coefficients in the source's projective convention."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The equivalence of the Euler and local complementation properties gives no time-complexity claim."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The qutrit Hadamard can be expressed projectively by three alternating four-pi-over-three rotations. The source derives the graphical Euler equation from graph-state local complementation and derives local complementation from it.",
+      "boundary": "§2 and Theorem 4.3, Euler matrix identity. Fourier conjugation of the green phase yields the stated diagonal and off-diagonal coefficients in the source's projective convention. The green-red-green product is an explicit scalar times the qutrit Fourier matrix. The scalar is nonzero by the primitive-root relation, so the matrix equality is a projective equality. Theorems 4.2–4.3, equivalence with local complementation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QutritEuler17.euler_matrix",
+          "coverage": "full",
+          "note": "The green-red-green product is an explicit scalar times the qutrit Fourier matrix."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QutritEuler17.euler_scalar_ne_zero",
+          "coverage": "full",
+          "note": "The scalar is nonzero by the primitive-root relation, so the matrix equality is a projective equality."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QutritEuler17.red_entries",
+          "coverage": "full",
+          "note": "Fourier conjugation of the green phase yields the stated diagonal and off-diagonal coefficients in the source's projective convention."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The stated identity is not a circuit resource optimization."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "604a8d1aa52c992cc13aacf7b40a0564cfa01d1b"
+  }
+}

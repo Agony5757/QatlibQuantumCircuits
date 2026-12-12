@@ -1,0 +1,129 @@
+{
+  "id": "GraphicalCss23",
+  "cite_key": "GraphicalCss23",
+  "title": "Graphical CSS Code Transformation Using ZX Calculus",
+  "authors": [
+    "Jiaxin Huang",
+    "Sarah Meng Li",
+    "Lia Yeh",
+    "Aleks Kissinger",
+    "Michele Mosca",
+    "Michael Vasmer"
+  ],
+  "year": "2023",
+  "arxiv_id": "2307.02437",
+  "doi": "10.4204/eptcs.384.1",
+  "summary": "Studies CSS code transformations using diagrammatic stabilizer representations.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2307.02437v2",
+    "version": "v2",
+    "sha256": "59d2818abea98fa57608ed8b800296dc5adfbee6ee625e1545ceb2d753a72732"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definition 2.2, orthogonal check matrices",
+      "statement": "The X-type and Z-type generators commute exactly when the cross-product of their binary row matrices is zero.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "CSS code transformations and examples",
+      "statement": "The paper analyzes diagrammatic transformations and the code and fault-tolerant circuit resources of examples.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.GraphicalCss23.xz_commutation_phase",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exchanging the two operators introduces the sign of the binary support overlap on every amplitude function."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.GraphicalCss23.xz_commute_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two operators commute on every state exactly when their binary overlap vanishes."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.GraphicalCss23.css_orthogonality_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "A zero product with the transpose captures this condition for every generator pair."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The X-type and Z-type generators commute exactly when the cross-product of their binary row matrices is zero. The paper analyzes diagrammatic transformations and the code and fault-tolerant circuit resources of examples.",
+      "boundary": "Definition 2.2, orthogonal check matrices. Exchanging the two operators introduces the sign of the binary support overlap on every amplitude function. The two operators commute on every state exactly when their binary overlap vanishes. A zero product with the transpose captures this condition for every generator pair. CSS code transformations and examples. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GraphicalCss23.css_orthogonality_iff",
+          "coverage": "full",
+          "note": "A zero product with the transpose captures this condition for every generator pair."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GraphicalCss23.xz_commutation_phase",
+          "coverage": "full",
+          "note": "Exchanging the two operators introduces the sign of the binary support overlap on every amplitude function."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GraphicalCss23.xz_commute_iff",
+          "coverage": "full",
+          "note": "The two operators commute on every state exactly when their binary overlap vanishes."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The CSS construction and example code transformations give no stated asymptotic runtime target."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The X-type and Z-type generators commute exactly when the cross-product of their binary row matrices is zero. The paper analyzes diagrammatic transformations and the code and fault-tolerant circuit resources of examples.",
+      "boundary": "Definition 2.2, orthogonal check matrices. Exchanging the two operators introduces the sign of the binary support overlap on every amplitude function. The two operators commute on every state exactly when their binary overlap vanishes. A zero product with the transpose captures this condition for every generator pair. CSS code transformations and examples. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GraphicalCss23.css_orthogonality_iff",
+          "coverage": "full",
+          "note": "A zero product with the transpose captures this condition for every generator pair."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GraphicalCss23.xz_commutation_phase",
+          "coverage": "full",
+          "note": "Exchanging the two operators introduces the sign of the binary support overlap on every amplitude function."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GraphicalCss23.xz_commute_iff",
+          "coverage": "full",
+          "note": "The two operators commute on every state exactly when their binary overlap vanishes."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper analyzes diagrammatic transformations and the code and fault-tolerant circuit resources of examples.",
+      "boundary": "CSS code transformations and examples. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "604a8d1aa52c992cc13aacf7b40a0564cfa01d1b"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "Quantify20",
+  "cite_key": "Quantify20",
+  "title": "QUANTIFY: A framework for resource analysis and design verification of quantum circuits",
+  "authors": [
+    "Oumarou Oumarou",
+    "Alexandru Paler",
+    "Robert Basmadjian"
+  ],
+  "year": "2020",
+  "arxiv_id": "2007.10893",
+  "summary": "Reports a framework for quantum circuit synthesis, resource analysis and verification.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2007.10893v1",
+    "version": "v1",
+    "sha256": "212253d3101e91c3b6906f89444afc7a49d17a2713baab4abd8bb626f93991e7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III.C, CancelCNOT and count",
+      "statement": "Two identical adjacent CNOT gates cancel and removing the pair reduces the CNOT count.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, wider circuit verification and resource analysis",
+      "statement": "The paper gives example data for transpilation, optimized metrics and verification of quantum circuit designs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.Quantify20.cancel_adjacent_cnot",
+      "claims": [
+        "c001"
+      ],
+      "note": "The ordered CNOT circuit parity is unchanged by deleting two adjacent copies in a word with arbitrary fixed context."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Quantify20.cancel_adjacent_cnot_count",
+      "claims": [
+        "c001"
+      ],
+      "note": "The count decreases by exactly two in that CNOT word. The flag optimizer and scheduling context remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Two identical adjacent CNOT gates cancel and removing the pair reduces the CNOT count. The paper gives example data for transpilation, optimized metrics and verification of quantum circuit designs.",
+      "boundary": "§III.C, CancelCNOT and count. The ordered CNOT circuit parity is unchanged by deleting two adjacent copies in a word with arbitrary fixed context. The count decreases by exactly two in that CNOT word. The flag optimizer and scheduling context remain open. §§III–IV, wider circuit verification and resource analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Quantify20.cancel_adjacent_cnot",
+          "coverage": "restricted",
+          "note": "The ordered CNOT circuit parity is unchanged by deleting two adjacent copies in a word with arbitrary fixed context."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Quantify20.cancel_adjacent_cnot_count",
+          "coverage": "restricted",
+          "note": "The count decreases by exactly two in that CNOT word. The flag optimizer and scheduling context remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper gives example data for transpilation, optimized metrics and verification of quantum circuit designs.",
+      "boundary": "§§III–IV, wider circuit verification and resource analysis. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Two identical adjacent CNOT gates cancel and removing the pair reduces the CNOT count. The paper gives example data for transpilation, optimized metrics and verification of quantum circuit designs.",
+      "boundary": "§III.C, CancelCNOT and count. The ordered CNOT circuit parity is unchanged by deleting two adjacent copies in a word with arbitrary fixed context. The count decreases by exactly two in that CNOT word. The flag optimizer and scheduling context remain open. §§III–IV, wider circuit verification and resource analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Quantify20.cancel_adjacent_cnot",
+          "coverage": "restricted",
+          "note": "The ordered CNOT circuit parity is unchanged by deleting two adjacent copies in a word with arbitrary fixed context."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Quantify20.cancel_adjacent_cnot_count",
+          "coverage": "restricted",
+          "note": "The count decreases by exactly two in that CNOT word. The flag optimizer and scheduling context remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Two identical adjacent CNOT gates cancel and removing the pair reduces the CNOT count. The paper gives example data for transpilation, optimized metrics and verification of quantum circuit designs.",
+      "boundary": "§III.C, CancelCNOT and count. The ordered CNOT circuit parity is unchanged by deleting two adjacent copies in a word with arbitrary fixed context. The count decreases by exactly two in that CNOT word. The flag optimizer and scheduling context remain open. §§III–IV, wider circuit verification and resource analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Quantify20.cancel_adjacent_cnot",
+          "coverage": "restricted",
+          "note": "The ordered CNOT circuit parity is unchanged by deleting two adjacent copies in a word with arbitrary fixed context."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Quantify20.cancel_adjacent_cnot_count",
+          "coverage": "restricted",
+          "note": "The count decreases by exactly two in that CNOT word. The flag optimizer and scheduling context remain open."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "604a8d1aa52c992cc13aacf7b40a0564cfa01d1b"
+  }
+}
