@@ -1,0 +1,94 @@
+{
+  "paper_id": "NonCliffRL25",
+  "source_sha256": "38344d215acdbe02561b0eaf5abf3903fc1329f9bfa12c3007968d8d019d2ccf",
+  "library_commit": "32a41381af91406692d5d275b5312c1598ce9d44",
+  "consumer": "verification/Batch09Consumer.lean",
+  "source_version": "2509.21709v2",
+  "dimensions": {
+    "math": {
+      "target": "With the prescribed cap-normalized charge and a valid episode length, success has return in the upper half interval and failure in the negative half interval. The source constructs the search state and action space, trains the synthesis policy, and compares non-Clifford counts and execution resources.",
+      "boundary": "§4.2.2, Eq. (13) and its return bounds. An undiscounted successful episode within the cap has return strictly above one half and at most one. A valid failed episode has return between minus one and minus one half. The exact intervals separate any eligible success and failure. §§2.3, 4–5 and experimental tables. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.NonCliffRL25.success_bounds": {
+              "coverage": "full",
+              "note": "An undiscounted successful episode within the cap has return strictly above one half and at most one."
+            },
+            "QatlibQuantumCircuits.NonCliffRL25.failure_bounds": {
+              "coverage": "full",
+              "note": "A valid failed episode has return between minus one and minus one half."
+            },
+            "QatlibQuantumCircuits.NonCliffRL25.success_outscores_failure": {
+              "coverage": "full",
+              "note": "The exact intervals separate any eligible success and failure."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper claims linear testing time for its two-qubit Clifford+CS setting and asymptotic gate-count benefits for selected larger arithmetic circuits.",
+      "boundary": "§3, inference scaling and §3.1, arithmetic circuits. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source constructs the search state and action space, trains the synthesis policy, and compares non-Clifford counts and execution resources.",
+      "boundary": "§§2.3, 4–5 and experimental tables. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "With the prescribed cap-normalized charge and a valid episode length, success has return in the upper half interval and failure in the negative half interval. The source constructs the search state and action space, trains the synthesis policy, and compares non-Clifford counts and execution resources. The paper claims linear testing time for its two-qubit Clifford+CS setting and asymptotic gate-count benefits for selected larger arithmetic circuits.",
+      "boundary": "§4.2.2, Eq. (13) and its return bounds. An undiscounted successful episode within the cap has return strictly above one half and at most one. A valid failed episode has return between minus one and minus one half. The exact intervals separate any eligible success and failure. §§2.3, 4–5 and experimental tables. The stated source obligation remains open. §3, inference scaling and §3.1, arithmetic circuits. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.NonCliffRL25.success_bounds": {
+              "coverage": "full",
+              "note": "An undiscounted successful episode within the cap has return strictly above one half and at most one."
+            },
+            "QatlibQuantumCircuits.NonCliffRL25.failure_bounds": {
+              "coverage": "full",
+              "note": "A valid failed episode has return between minus one and minus one half."
+            },
+            "QatlibQuantumCircuits.NonCliffRL25.success_outscores_failure": {
+              "coverage": "full",
+              "note": "The exact intervals separate any eligible success and failure."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

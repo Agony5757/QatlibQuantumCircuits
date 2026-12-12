@@ -1,4 +1,21 @@
 {
+  "AdaptiveComp22": {
+    "arxiv_id": "2203.04426",
+    "authors": [
+      "Péter Rakyta",
+      "Zoltán Zimborás"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/AdaptiveComp22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.AdaptiveComp22.FidelityGap"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Efficient quantum gate decomposition via adaptive circuit compression",
+    "year": "2022"
+  },
   "AncillaCT12": {
     "arxiv_id": "1212.0822",
     "authors": [
@@ -144,6 +161,26 @@
     "theorems": 2,
     "title": "Constructive Quantum Shannon Decomposition from Cartan Involutions",
     "year": "2008"
+  },
+  "ChannelSk13": {
+    "arxiv_id": "1305.2783",
+    "authors": [
+      "Dong-Sheng Wang",
+      "Dominic W. Berry",
+      "Marcos C. de Oliveira",
+      "Barry C. Sanders"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevlett.111.130504",
+    "file": "metadata/papers/ChannelSk13.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ChannelSk13.DilationError"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Solovay-Kitaev Decomposition Strategy for Single-Qubit Channels",
+    "year": "2013"
   },
   "CliffAgent24": {
     "arxiv_id": "2404.14865",
@@ -398,6 +435,25 @@
     "title": "Quantum circuit synthesis with diffusion models",
     "year": "2024"
   },
+  "DirtyT18": {
+    "arxiv_id": "1812.00954",
+    "authors": [
+      "Guang Hao Low",
+      "Vadym Kliuchnikov",
+      "Luke Schaeffer"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.22331/q-2024-06-17-1375",
+    "file": "metadata/papers/DirtyT18.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.DirtyT18.DirtyLinear"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Trading T gates for dirty qubits in state preparation and unitary synthesis",
+    "year": "2024"
+  },
   "DynamicAz25": {
     "arxiv_id": "2508.21217",
     "authors": [
@@ -415,6 +471,23 @@
     "theorems": 2,
     "title": "Unitary Synthesis with AlphaZero via Dynamic Circuits",
     "year": "2025"
+  },
+  "EigenLogic17": {
+    "arxiv_id": "1703.10788",
+    "authors": [
+      "Zeno Toffano",
+      "François Dubois"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/EigenLogic17.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.EigenLogic17.SpectralInterpolation"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Interpolation Methods for Binary and Multivalued Logical Quantum Gate Synthesis",
+    "year": "2018"
   },
   "ExactCT14": {
     "arxiv_id": "1408.6202",
@@ -568,6 +641,26 @@
     "title": "Gaussian Elimination versus Greedy Methods for the Synthesis of Linear Reversible Circuits",
     "year": "2022"
   },
+  "HOpt23": {
+    "arxiv_id": "2302.07040",
+    "authors": [
+      "Vivien Vandaele",
+      "Simon Martiel",
+      "Simon Perdrix",
+      "Christophe Vuillot"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1145/3639062",
+    "file": "metadata/papers/HOpt23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.HOpt23.RankTelescope"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Optimal Hadamard gate count for Clifford$+T$ synthesis of Pauli rotations sequences",
+    "year": "2024"
+  },
   "Hopps25": {
     "arxiv_id": "2511.18770",
     "authors": [
@@ -623,6 +716,26 @@
     "theorems": 2,
     "title": "Efficient Universal Quantum Compilation: An Inverse-free Solovay-Kitaev Algorithm",
     "year": "2021"
+  },
+  "IsingBraid25": {
+    "arxiv_id": "2511.13194",
+    "authors": [
+      "Jiangwei Long",
+      "Zihui Liu",
+      "Yizhi Li",
+      "Jianxin Zhong",
+      "Lijun Meng"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/IsingBraid25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.IsingBraid25.UnitarityDefect"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "High-Fidelity Universal Quantum Gate Compilation for Non-semisimple Ising Anyons via Genetic Algorithm-Optimized Solovay-Kitaev Decomposition",
+    "year": "2026"
   },
   "IslandGa21": {
     "arxiv_id": "2106.03115",
@@ -754,6 +867,24 @@
     "theorems": 2,
     "title": "Improving the Fidelity of CNOT Circuits on NISQ Hardware",
     "year": "2024"
+  },
+  "NonCliffRL25": {
+    "arxiv_id": "2509.21709",
+    "authors": [
+      "David Kremer",
+      "Ali Javadi-Abhari",
+      "Priyanka Mukhopadhyay"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/NonCliffRL25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.NonCliffRL25.CurriculumReturn"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Optimizing the non-Clifford-count in unitary synthesis using Reinforcement Learning",
+    "year": "2025"
   },
   "OneQuery23": {
     "arxiv_id": "2310.08870",
@@ -969,6 +1100,27 @@
     "theorems": 1,
     "title": "Normal form for single-qutrit Clifford+T operators and synthesis of single-qutrit gates",
     "year": "2018"
+  },
+  "RandomSynth23": {
+    "arxiv_id": "2311.17298",
+    "authors": [
+      "Sahel Ashhab",
+      "Fumiki Yoshihara",
+      "Miwako Tsuji",
+      "Mitsuhisa Sato",
+      "Kouichi Semba"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.109.052605",
+    "file": "metadata/papers/RandomSynth23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RandomSynth23.ParameterCounts"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Quantum circuit synthesis via a random combinatorial search",
+    "year": "2024"
   },
   "RoutedPhase20": {
     "arxiv_id": "2004.06052",

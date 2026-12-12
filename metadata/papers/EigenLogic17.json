@@ -1,0 +1,144 @@
+{
+  "id": "EigenLogic17",
+  "cite_key": "EigenLogic17",
+  "title": "Interpolation Methods for Binary and Multivalued Logical Quantum Gate Synthesis",
+  "authors": [
+    "Zeno Toffano",
+    "François Dubois"
+  ],
+  "year": "2018",
+  "arxiv_id": "1703.10788",
+  "summary": "Represents logical gates as spectral interpolation polynomials in a seed operator.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1703.10788v4",
+    "version": "v4",
+    "sha256": "8e1b5db740297dc395199f82ede4e51eaa043e75d8748b7b03f26d05643a05a6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Eqs. (1)–(3)",
+      "statement": "Lagrange basis polynomials evaluated at the seed select its spectral projectors, and interpolating the logical labels realizes the associated operator.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§2.3, high-arity model",
+      "statement": "An m-valued system of arity n has m^n basis states and m^(m^n) different logical assignments, giving the stated matrix dimension.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§3–5, binary and multivalued circuit examples",
+      "statement": "The source constructs concrete logical gates and relates tensor-product and exponential spectral constructions.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.EigenLogic17.basis_projector",
+      "claims": [
+        "c001"
+      ],
+      "note": "For an explicitly diagonal seed with distinct finite eigenvalues the basis polynomial evaluates to the coordinate projector."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.EigenLogic17.interpolate_logical_values",
+      "claims": [
+        "c001"
+      ],
+      "note": "The interpolated polynomial evaluated in that basis has exactly the assigned logical diagonal entries."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.EigenLogic17.logical_assignment_counts",
+      "claims": [
+        "c002"
+      ],
+      "note": "The finite input and connective types have the exact stated cardinalities, including zero arity. The tensor-product implementation of the full family is separate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Lagrange basis polynomials evaluated at the seed select its spectral projectors, and interpolating the logical labels realizes the associated operator. An m-valued system of arity n has m^n basis states and m^(m^n) different logical assignments, giving the stated matrix dimension. The source constructs concrete logical gates and relates tensor-product and exponential spectral constructions.",
+      "boundary": "§2, Eqs. (1)–(3). For an explicitly diagonal seed with distinct finite eigenvalues the basis polynomial evaluates to the coordinate projector. The interpolated polynomial evaluated in that basis has exactly the assigned logical diagonal entries. §2.3, high-arity model. The finite input and connective types have the exact stated cardinalities, including zero arity. The tensor-product implementation of the full family is separate. §§3–5, binary and multivalued circuit examples. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.EigenLogic17.basis_projector",
+          "coverage": "restricted",
+          "note": "For an explicitly diagonal seed with distinct finite eigenvalues the basis polynomial evaluates to the coordinate projector."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.EigenLogic17.interpolate_logical_values",
+          "coverage": "restricted",
+          "note": "The interpolated polynomial evaluated in that basis has exactly the assigned logical diagonal entries."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.EigenLogic17.logical_assignment_counts",
+          "coverage": "restricted",
+          "note": "The finite input and connective types have the exact stated cardinalities, including zero arity. The tensor-product implementation of the full family is separate."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "An m-valued system of arity n has m^n basis states and m^(m^n) different logical assignments, giving the stated matrix dimension.",
+      "boundary": "§2.3, high-arity model. The finite input and connective types have the exact stated cardinalities, including zero arity. The tensor-product implementation of the full family is separate.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.EigenLogic17.logical_assignment_counts",
+          "coverage": "restricted",
+          "note": "The finite input and connective types have the exact stated cardinalities, including zero arity. The tensor-product implementation of the full family is separate."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Lagrange basis polynomials evaluated at the seed select its spectral projectors, and interpolating the logical labels realizes the associated operator. The source constructs concrete logical gates and relates tensor-product and exponential spectral constructions.",
+      "boundary": "§2, Eqs. (1)–(3). For an explicitly diagonal seed with distinct finite eigenvalues the basis polynomial evaluates to the coordinate projector. The interpolated polynomial evaluated in that basis has exactly the assigned logical diagonal entries. §§3–5, binary and multivalued circuit examples. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.EigenLogic17.basis_projector",
+          "coverage": "restricted",
+          "note": "For an explicitly diagonal seed with distinct finite eigenvalues the basis polynomial evaluates to the coordinate projector."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.EigenLogic17.interpolate_logical_values",
+          "coverage": "restricted",
+          "note": "The interpolated polynomial evaluated in that basis has exactly the assigned logical diagonal entries."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "An m-valued system of arity n has m^n basis states and m^(m^n) different logical assignments, giving the stated matrix dimension. The source constructs concrete logical gates and relates tensor-product and exponential spectral constructions.",
+      "boundary": "§2.3, high-arity model. The finite input and connective types have the exact stated cardinalities, including zero arity. The tensor-product implementation of the full family is separate. §§3–5, binary and multivalued circuit examples. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.EigenLogic17.logical_assignment_counts",
+          "coverage": "restricted",
+          "note": "The finite input and connective types have the exact stated cardinalities, including zero arity. The tensor-product implementation of the full family is separate."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "32a41381af91406692d5d275b5312c1598ce9d44"
+  }
+}

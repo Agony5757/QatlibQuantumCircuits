@@ -1,0 +1,111 @@
+{
+  "id": "RandomSynth23",
+  "cite_key": "RandomSynth23",
+  "title": "Quantum circuit synthesis via a random combinatorial search",
+  "authors": [
+    "Sahel Ashhab",
+    "Fumiki Yoshihara",
+    "Miwako Tsuji",
+    "Mitsuhisa Sato",
+    "Kouichi Semba"
+  ],
+  "year": "2024",
+  "arxiv_id": "2311.17298",
+  "doi": "10.1103/physreva.109.052605",
+  "summary": "Studies circuit synthesis by sampling entangling-gate configurations and optimizing local parameters.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2311.17298v3",
+    "version": "v3",
+    "sha256": "86cf86edae9ae9aeb4e96c90c4f5eff1f6f569df6c829a616bdf674aeb878fc0"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Eqs. (1)–(2); §4, Eqs. (9)–(10)",
+      "statement": "The parameter-counting model gives four ceiling thresholds for CNOT and B-gate circuits for state preparation and unitary targets.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–5, sampling, gate choices and experiments",
+      "statement": "The paper measures the incidence of successful configurations and compares achievable gate counts and synthesis effort on finite instances.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RandomSynth23.parameter_thresholds",
+      "claims": [
+        "c001"
+      ],
+      "note": "The four integral ceiling equivalents are exact once the source's parameter budgets are fixed. Coverage of the parameter manifold and sufficiency are outside this result."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The parameter-counting model gives four ceiling thresholds for CNOT and B-gate circuits for state preparation and unitary targets. The paper measures the incidence of successful configurations and compares achievable gate counts and synthesis effort on finite instances.",
+      "boundary": "§2, Eqs. (1)–(2); §4, Eqs. (9)–(10). The four integral ceiling equivalents are exact once the source's parameter budgets are fixed. Coverage of the parameter manifold and sufficiency are outside this result. §§3–5, sampling, gate choices and experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RandomSynth23.parameter_thresholds",
+          "coverage": "restricted",
+          "note": "The four integral ceiling equivalents are exact once the source's parameter budgets are fixed. Coverage of the parameter manifold and sufficiency are outside this result."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "The parameter-counting model gives four ceiling thresholds for CNOT and B-gate circuits for state preparation and unitary targets.",
+      "boundary": "§2, Eqs. (1)–(2); §4, Eqs. (9)–(10). The four integral ceiling equivalents are exact once the source's parameter budgets are fixed. Coverage of the parameter manifold and sufficiency are outside this result.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RandomSynth23.parameter_thresholds",
+          "coverage": "restricted",
+          "note": "The four integral ceiling equivalents are exact once the source's parameter budgets are fixed. Coverage of the parameter manifold and sufficiency are outside this result."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The parameter-counting model gives four ceiling thresholds for CNOT and B-gate circuits for state preparation and unitary targets. The paper measures the incidence of successful configurations and compares achievable gate counts and synthesis effort on finite instances.",
+      "boundary": "§2, Eqs. (1)–(2); §4, Eqs. (9)–(10). The four integral ceiling equivalents are exact once the source's parameter budgets are fixed. Coverage of the parameter manifold and sufficiency are outside this result. §§3–5, sampling, gate choices and experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RandomSynth23.parameter_thresholds",
+          "coverage": "restricted",
+          "note": "The four integral ceiling equivalents are exact once the source's parameter budgets are fixed. Coverage of the parameter manifold and sufficiency are outside this result."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The parameter-counting model gives four ceiling thresholds for CNOT and B-gate circuits for state preparation and unitary targets. The paper measures the incidence of successful configurations and compares achievable gate counts and synthesis effort on finite instances.",
+      "boundary": "§2, Eqs. (1)–(2); §4, Eqs. (9)–(10). The four integral ceiling equivalents are exact once the source's parameter budgets are fixed. Coverage of the parameter manifold and sufficiency are outside this result. §§3–5, sampling, gate choices and experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RandomSynth23.parameter_thresholds",
+          "coverage": "restricted",
+          "note": "The four integral ceiling equivalents are exact once the source's parameter budgets are fixed. Coverage of the parameter manifold and sufficiency are outside this result."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "32a41381af91406692d5d275b5312c1598ce9d44"
+  }
+}

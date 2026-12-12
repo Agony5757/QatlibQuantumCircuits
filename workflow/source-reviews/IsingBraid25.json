@@ -1,0 +1,74 @@
+{
+  "paper_id": "IsingBraid25",
+  "source_sha256": "3f1a3ad903db1f6c6219e720bd570ac96a3046ecab83633040e30a88caa049fc",
+  "library_commit": "32a41381af91406692d5d275b5312c1598ce9d44",
+  "consumer": "verification/Batch09Consumer.lean",
+  "source_version": "2511.13194v3",
+  "dimensions": {
+    "math": {
+      "target": "The Gram-error trace measures departure from unitarity of the computational block. The source combines braid representations, approximate local equivalence and leakage constraints with genetic search and reports synthesis resources.",
+      "boundary": "§3, Eq. (7). The defect has nonnegative real part as the sum of squared entry norms of the Gram error. The defect vanishes exactly when the computational block has identity Gram matrix. §§2–5, braid construction, leakage and gate experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.IsingBraid25.unitarityDefect_nonneg": {
+              "coverage": "full",
+              "note": "The defect has nonnegative real part as the sum of squared entry norms of the Gram error."
+            },
+            "QatlibQuantumCircuits.IsingBraid25.unitarityDefect_eq_zero_iff": {
+              "coverage": "full",
+              "note": "The defect vanishes exactly when the computational block has identity Gram matrix."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The proposed genetic optimization is evaluated on finite braid lengths. General algorithmic asymptotic guarantees cited from earlier work are separate.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The Gram-error trace measures departure from unitarity of the computational block. The source combines braid representations, approximate local equivalence and leakage constraints with genetic search and reports synthesis resources.",
+      "boundary": "§3, Eq. (7). The defect has nonnegative real part as the sum of squared entry norms of the Gram error. The defect vanishes exactly when the computational block has identity Gram matrix. §§2–5, braid construction, leakage and gate experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.IsingBraid25.unitarityDefect_nonneg": {
+              "coverage": "full",
+              "note": "The defect has nonnegative real part as the sum of squared entry norms of the Gram error."
+            },
+            "QatlibQuantumCircuits.IsingBraid25.unitarityDefect_eq_zero_iff": {
+              "coverage": "full",
+              "note": "The defect vanishes exactly when the computational block has identity Gram matrix."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source combines braid representations, approximate local equivalence and leakage constraints with genetic search and reports synthesis resources.",
+      "boundary": "§§2–5, braid construction, leakage and gate experiments. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

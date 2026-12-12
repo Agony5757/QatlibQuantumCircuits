@@ -1,4 +1,36 @@
 {
+  "QatlibQuantumCircuits.AdaptiveComp22.fidelity_gap": {
+    "file": "QatlibQuantumCircuits/Papers/AdaptiveComp22/FidelityGap.lean",
+    "module": "QatlibQuantumCircuits.Papers.AdaptiveComp22.FidelityGap",
+    "note": "The gap between the two fidelities comes from the squared imaginary part\nof the trace overlap.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AdaptiveComp22"
+      }
+    ],
+    "statement": "theorem fidelity_gap : ∀ (dimension : ℝ) (overlap : ℂ),\n  QatlibQuantumCircuits.AdaptiveComp22.averageFidelity dimension overlap -\n      QatlibQuantumCircuits.AdaptiveComp22.frobeniusFidelity dimension overlap =\n    overlap.im ^ 2 / (dimension * (dimension + 1))",
+    "statement_sha256": "509f2f3c8e5497ff5df5b711dadef84e7b451de6592a9cef15e180ca68aac6ad"
+  },
+  "QatlibQuantumCircuits.AdaptiveComp22.frobeniusFidelity_le": {
+    "file": "QatlibQuantumCircuits/Papers/AdaptiveComp22/FidelityGap.lean",
+    "module": "QatlibQuantumCircuits.Papers.AdaptiveComp22.FidelityGap",
+    "note": "For a positive dimension, the Frobenius-based expression is bounded by\nthe Haar-average expression.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AdaptiveComp22"
+      }
+    ],
+    "statement": "theorem frobeniusFidelity_le : ∀ (dimension : ℝ) (overlap : ℂ),\n  0 < dimension →\n    QatlibQuantumCircuits.AdaptiveComp22.frobeniusFidelity dimension overlap ≤\n      QatlibQuantumCircuits.AdaptiveComp22.averageFidelity dimension overlap",
+    "statement_sha256": "5851d9b3cb6402e3e1162632380f06c95b0731ba40c3c69132f74abb62657283"
+  },
   "QatlibQuantumCircuits.AncillaCT12.controlled_error": {
     "file": "QatlibQuantumCircuits/Papers/AncillaCT12/ControlledError.lean",
     "module": "QatlibQuantumCircuits.Papers.AncillaCT12.ControlledError",
@@ -228,6 +260,22 @@
     ],
     "statement": "theorem squares_agree : ∀ {G : Type u_1} [inst : Group G] (θ : G →* G) {K L M N : G},\n  θ K = K → θ L = L → θ M = M⁻¹ → θ N = N⁻¹ → K * M = L * N → M ^ 2 = N ^ 2",
     "statement_sha256": "29cbe44088c63289a7cd3db21ba1b816cc685559a18b604fd39c33ea80cdf1b4"
+  },
+  "QatlibQuantumCircuits.ChannelSk13.conjugation_error_le": {
+    "file": "QatlibQuantumCircuits/Papers/ChannelSk13/DilationError.lean",
+    "module": "QatlibQuantumCircuits.Papers.ChannelSk13.DilationError",
+    "note": "If both dilations and the input have norm at most one, conjugation by\nthe two dilations differs by at most twice the dilation error.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ChannelSk13"
+      }
+    ],
+    "statement": "theorem conjugation_error_le : ∀ {A : Type u_1} [inst : NormedRing A] [inst_1 : StarRing A] [NormedStarGroup A] (u v state : A),\n  ‖u‖ ≤ 1 → ‖v‖ ≤ 1 → ‖state‖ ≤ 1 → ‖u * state * star u - v * state * star v‖ ≤ 2 * ‖u - v‖",
+    "statement_sha256": "d19f658ac24e8279e34ae45f61bc1a7fa195dd4afa5ade460078d35986fd68f1"
   },
   "QatlibQuantumCircuits.CliffAgent24.gateReturn_eq": {
     "file": "QatlibQuantumCircuits/Papers/CliffAgent24/GateCharge.lean",
@@ -702,6 +750,38 @@
     "statement": "theorem opposite_scores : ∀ {I : Type u_1} [inst : Fintype I] (token generated : I → ℝ),\n  -token ⬝ᵥ generated = -(token ⬝ᵥ generated) ∧ |-token ⬝ᵥ generated| = |token ⬝ᵥ generated|",
     "statement_sha256": "51281458124865e9468f45a5ee01ed73fc71ed63416d567394726c7fa4dced93"
   },
+  "QatlibQuantumCircuits.DirtyT18.cancel_dirty": {
+    "file": "QatlibQuantumCircuits/Papers/DirtyT18/DirtyLinear.lean",
+    "module": "QatlibQuantumCircuits.Papers.DirtyT18.DirtyLinear",
+    "note": "Applying the two evaluations in the source cancels an arbitrary dirty\noffset because the output is binary and the evaluated map is linear.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DirtyT18"
+      }
+    ],
+    "statement": "theorem cancel_dirty : ∀ {Input : Type u_1} {Output : Type u_2} (transform : (Input → ZMod 2) →ₗ[ZMod 2] Output → ZMod 2)\n  (input dirty : Input → ZMod 2), transform (input + dirty) + transform dirty = transform input",
+    "statement_sha256": "f8526b1fab77da2b4d1da3571e5728420cde9a6b1737eb15cbe6e63789794a5d"
+  },
+  "QatlibQuantumCircuits.DirtyT18.dirty_accumulate": {
+    "file": "QatlibQuantumCircuits/Papers/DirtyT18/DirtyLinear.lean",
+    "module": "QatlibQuantumCircuits.Papers.DirtyT18.DirtyLinear",
+    "note": "With a pre-existing output, the net action is to add the clean\ntransform to that output.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DirtyT18"
+      }
+    ],
+    "statement": "theorem dirty_accumulate : ∀ {Input : Type u_1} {Output : Type u_2} (transform : (Input → ZMod 2) →ₗ[ZMod 2] Output → ZMod 2)\n  (input dirty : Input → ZMod 2) (output : Output → ZMod 2),\n  output + transform (input + dirty) + transform dirty = output + transform input",
+    "statement_sha256": "3c4b533dfd2e81e28c3a6777fd32a490ee5a1c4baa48f57ddbd10c7fe666256e"
+  },
   "QatlibQuantumCircuits.DynamicAz25.after_branch": {
     "file": "QatlibQuantumCircuits/Papers/DynamicAz25/BranchCorrection.lean",
     "module": "QatlibQuantumCircuits.Papers.DynamicAz25.BranchCorrection",
@@ -733,6 +813,54 @@
     ],
     "statement": "theorem branch_factorization : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (U V : Matrix I I ℂ),\n  U * U.conjTranspose = 1 → U * (U.conjTranspose * V) = V",
     "statement_sha256": "0fb570ad2d207d4d8e24af3997959bc8e3f85cd960bebf1ffc910fd9fa7a8327"
+  },
+  "QatlibQuantumCircuits.EigenLogic17.basis_projector": {
+    "file": "QatlibQuantumCircuits/Papers/EigenLogic17/SpectralInterpolation.lean",
+    "module": "QatlibQuantumCircuits.Papers.EigenLogic17.SpectralInterpolation",
+    "note": "The source's Lagrange basis polynomial gives the corresponding coordinate\nprojector when the seed has pairwise distinct eigenvalues.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "EigenLogic17"
+      }
+    ],
+    "statement": "theorem basis_projector : ∀ {ι : Type u_1} {F : Type u_2} [inst : Fintype ι] [inst_1 : DecidableEq ι] [inst_2 : Field F] (spectrum : ι → F),\n  Function.Injective spectrum →\n    ∀ (index : ι),\n      QatlibQuantumCircuits.EigenLogic17.spectralEval spectrum (Lagrange.basis Finset.univ spectrum index) =\n        Matrix.diagonal fun i => if i = index then 1 else 0",
+    "statement_sha256": "bdb4976a4a72dbd0aa43eaf07a666f063c2739925676d25d18264d5931f8b171"
+  },
+  "QatlibQuantumCircuits.EigenLogic17.interpolate_logical_values": {
+    "file": "QatlibQuantumCircuits/Papers/EigenLogic17/SpectralInterpolation.lean",
+    "module": "QatlibQuantumCircuits.Papers.EigenLogic17.SpectralInterpolation",
+    "note": "Interpolating the assigned logical values realizes the specified diagonal\nlogical operator on every eigenvector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "EigenLogic17"
+      }
+    ],
+    "statement": "theorem interpolate_logical_values : ∀ {ι : Type u_1} {F : Type u_2} [inst : Fintype ι] [inst_1 : DecidableEq ι] [inst_2 : Field F] (spectrum : ι → F),\n  Function.Injective spectrum →\n    ∀ (value : ι → F),\n      QatlibQuantumCircuits.EigenLogic17.spectralEval spectrum ((Lagrange.interpolate Finset.univ spectrum) value) =\n        Matrix.diagonal value",
+    "statement_sha256": "e025857e9dfca593cc1e675484f5b8380ddf334fd54037a9d909c42626dee153"
+  },
+  "QatlibQuantumCircuits.EigenLogic17.logical_assignment_counts": {
+    "file": "QatlibQuantumCircuits/Papers/EigenLogic17/SpectralInterpolation.lean",
+    "module": "QatlibQuantumCircuits.Papers.EigenLogic17.SpectralInterpolation",
+    "note": "The truth table of an arity-`n` connective has `m ^ n` entries\nand admits `m ^ (m ^ n)` different label assignments.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "EigenLogic17"
+      }
+    ],
+    "statement": "theorem logical_assignment_counts : ∀ (m n : ℕ), Fintype.card (Fin n → Fin m) = m ^ n ∧ Fintype.card ((Fin n → Fin m) → Fin m) = m ^ m ^ n",
+    "statement_sha256": "ac3b09048a94a9a9492cbdec1327877ea87a1745a9fecf33dd1c6187d8662d6e"
   },
   "QatlibQuantumCircuits.ExactCT14.hadamard_reduction": {
     "file": "QatlibQuantumCircuits/Papers/ExactCT14/HadamardReduction.lean",
@@ -926,6 +1054,38 @@
     "statement": "theorem reverse_synthesizes : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V))\n  (A : Matrix V V (ZMod 2)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A = 1 →\n    QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse = A",
     "statement_sha256": "9c6d0d901a2eb53810fa842c1608203de7b84e0a7224df0b3742ba1f61c5c395"
   },
+  "QatlibQuantumCircuits.HOpt23.count_eq_initial_rank": {
+    "file": "QatlibQuantumCircuits/Papers/HOpt23/RankTelescope.lean",
+    "module": "QatlibQuantumCircuits.Papers.HOpt23.RankTelescope",
+    "note": "The total Hadamard charge equals the initial rank when the algorithm's\ncertificate ends at zero rank.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HOpt23"
+      }
+    ],
+    "statement": "theorem count_eq_initial_rank : ∀ (rank : ℕ → ℕ) (hadamard : ℕ → Bool) (steps : ℕ),\n  (∀ i < steps, rank i = (if hadamard i = true then 1 else 0) + rank (i + 1)) →\n    rank steps = 0 → (∑ i ∈ Finset.range steps, if hadamard i = true then 1 else 0) = rank 0",
+    "statement_sha256": "8798a5b1228ef1eac1d26436e9cc9494400ffd2b3dc5bc49509c6e5449add19c"
+  },
+  "QatlibQuantumCircuits.HOpt23.rank_certificate": {
+    "file": "QatlibQuantumCircuits/Papers/HOpt23/RankTelescope.lean",
+    "module": "QatlibQuantumCircuits.Papers.HOpt23.RankTelescope",
+    "note": "The cumulative charge equals the drop between the first and current rank.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HOpt23"
+      }
+    ],
+    "statement": "theorem rank_certificate : ∀ (rank charge : ℕ → ℕ) (steps : ℕ),\n  (∀ i < steps, rank i = charge i + rank (i + 1)) → ∑ i ∈ Finset.range steps, charge i + rank steps = rank 0",
+    "statement_sha256": "36b902630834e7e4e2c387accd4cc0a3e7949aee1a5d89b325b8069c24d8f4aa"
+  },
   "QatlibQuantumCircuits.Hopps25.decode_serial_step": {
     "file": "QatlibQuantumCircuits/Papers/Hopps25/PhaseExtraction.lean",
     "module": "QatlibQuantumCircuits.Papers.Hopps25.PhaseExtraction",
@@ -1037,6 +1197,38 @@
     ],
     "statement": "theorem twirl_traceless : ∀ (A : Matrix (Fin 2) (Fin 2) ℂ),\n  A.trace = 0 →\n    A + QatlibQuantumCircuits.InvFreeSk21.pauliX * A * QatlibQuantumCircuits.InvFreeSk21.pauliX +\n          QatlibQuantumCircuits.InvFreeSk21.pauliZ * A * QatlibQuantumCircuits.InvFreeSk21.pauliZ +\n        QatlibQuantumCircuits.InvFreeSk21.pauliX * QatlibQuantumCircuits.InvFreeSk21.pauliZ * A *\n            QatlibQuantumCircuits.InvFreeSk21.pauliZ *\n          QatlibQuantumCircuits.InvFreeSk21.pauliX =\n      0",
     "statement_sha256": "bd4e8e9a0af429658c4b32012fb5c032808086e799bb2965b2c948b1681b88fe"
+  },
+  "QatlibQuantumCircuits.IsingBraid25.unitarityDefect_eq_zero_iff": {
+    "file": "QatlibQuantumCircuits/Papers/IsingBraid25/UnitarityDefect.lean",
+    "module": "QatlibQuantumCircuits.Papers.IsingBraid25.UnitarityDefect",
+    "note": "A computational block has zero defect exactly at the unitary Gram matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IsingBraid25"
+      }
+    ],
+    "statement": "theorem unitarityDefect_eq_zero_iff : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (block : Matrix ι ι ℂ),\n  QatlibQuantumCircuits.IsingBraid25.unitarityDefect block = 0 ↔ block.conjTranspose * block = 1",
+    "statement_sha256": "4b4e37ffb5cfb78b0a783f85d28911a1e75f1ff308fa37396a21032dda50ca40"
+  },
+  "QatlibQuantumCircuits.IsingBraid25.unitarityDefect_nonneg": {
+    "file": "QatlibQuantumCircuits/Papers/IsingBraid25/UnitarityDefect.lean",
+    "module": "QatlibQuantumCircuits.Papers.IsingBraid25.UnitarityDefect",
+    "note": "The real part of the source's defect is nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IsingBraid25"
+      }
+    ],
+    "statement": "theorem unitarityDefect_nonneg : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (block : Matrix ι ι ℂ),\n  0 ≤ (QatlibQuantumCircuits.IsingBraid25.unitarityDefect block).re",
+    "statement_sha256": "04106a82a6b2e7b2a7088233a1852b592ea1c459dec7b88911bdd1a0474e1977"
   },
   "QatlibQuantumCircuits.IslandGa21.preferred_tie_iff": {
     "file": "QatlibQuantumCircuits/Papers/IslandGa21/TraceObjective.lean",
@@ -1261,6 +1453,54 @@
     ],
     "statement": "theorem no_opposite_crossing : ∀ {α q : ℝ} {a b : List ℝ},\n  0 < (List.map (fun p => 1 - α * p) a).prod →\n    0 < (List.map (fun p => 1 - α * p) b).prod →\n      0 < α * q →\n        ¬(QatlibQuantumCircuits.NoisyCnot24.pathCost α (a ++ [q]) ≤ QatlibQuantumCircuits.NoisyCnot24.pathCost α b ∧\n            QatlibQuantumCircuits.NoisyCnot24.pathCost α (b ++ [q]) ≤ QatlibQuantumCircuits.NoisyCnot24.pathCost α a)",
     "statement_sha256": "08b064e60e60132e66e074a3bc74a243b4f648314ecca6557026bb91c327b5ca"
+  },
+  "QatlibQuantumCircuits.NonCliffRL25.failure_bounds": {
+    "file": "QatlibQuantumCircuits/Papers/NonCliffRL25/CurriculumReturn.lean",
+    "module": "QatlibQuantumCircuits.Papers.NonCliffRL25.CurriculumReturn",
+    "note": "A completed failure has negative return with the source's lower bound.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonCliffRL25"
+      }
+    ],
+    "statement": "theorem failure_bounds : ∀ (cap actions : ℕ),\n  actions < cap →\n    -1 ≤ QatlibQuantumCircuits.NonCliffRL25.episodeReturn cap actions false ∧\n      QatlibQuantumCircuits.NonCliffRL25.episodeReturn cap actions false ≤ -(1 / 2)",
+    "statement_sha256": "7df8de7212f9a33229346e648b12e48a5f5a3bf120a850ed9745a90fb4b65233"
+  },
+  "QatlibQuantumCircuits.NonCliffRL25.success_bounds": {
+    "file": "QatlibQuantumCircuits/Papers/NonCliffRL25/CurriculumReturn.lean",
+    "module": "QatlibQuantumCircuits.Papers.NonCliffRL25.CurriculumReturn",
+    "note": "A completed success has return in the half-open interval specified in\nthe source.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonCliffRL25"
+      }
+    ],
+    "statement": "theorem success_bounds : ∀ (cap actions : ℕ),\n  actions < cap →\n    1 / 2 < QatlibQuantumCircuits.NonCliffRL25.episodeReturn cap actions true ∧\n      QatlibQuantumCircuits.NonCliffRL25.episodeReturn cap actions true ≤ 1",
+    "statement_sha256": "4170e4117525aea26586911d302ebd5dd2e0309d5ff89bc2e07a1318bfa0f8fd"
+  },
+  "QatlibQuantumCircuits.NonCliffRL25.success_outscores_failure": {
+    "file": "QatlibQuantumCircuits/Papers/NonCliffRL25/CurriculumReturn.lean",
+    "module": "QatlibQuantumCircuits.Papers.NonCliffRL25.CurriculumReturn",
+    "note": "Successful eligible episodes strictly outrank unsuccessful eligible episodes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonCliffRL25"
+      }
+    ],
+    "statement": "theorem success_outscores_failure : ∀ (cap won lost : ℕ),\n  won < cap →\n    lost < cap →\n      QatlibQuantumCircuits.NonCliffRL25.episodeReturn cap lost false <\n        QatlibQuantumCircuits.NonCliffRL25.episodeReturn cap won true",
+    "statement_sha256": "c9834523db96df130e7fe60130e1b1b03dd9a1d04302eed82f27d99196002092"
   },
   "QatlibQuantumCircuits.OneQuery23.diagonal_commute": {
     "file": "QatlibQuantumCircuits/Papers/OneQuery23/DiagonalPhase.lean",
@@ -1581,6 +1821,22 @@
     ],
     "statement": "theorem clock_shift : ∀ {R : Type u_1} [inst : CommSemiring R] (ω : R),\n  ω ^ 3 = 1 →\n    QatlibQuantumCircuits.QutritNormal18.clock ω * QatlibQuantumCircuits.QutritNormal18.shift =\n      ω • (QatlibQuantumCircuits.QutritNormal18.shift * QatlibQuantumCircuits.QutritNormal18.clock ω)",
     "statement_sha256": "f1c34a2cde3289126966cd74488b333a3955c0d67f00190a2ff1b943029f9428"
+  },
+  "QatlibQuantumCircuits.RandomSynth23.parameter_thresholds": {
+    "file": "QatlibQuantumCircuits/Papers/RandomSynth23/ParameterCounts.lean",
+    "module": "QatlibQuantumCircuits.Papers.RandomSynth23.ParameterCounts",
+    "note": "The CNOT and B-gate thresholds are precisely the integer budgets in\nthe four parameter-counting inequalities.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RandomSynth23"
+      }
+    ],
+    "statement": "theorem parameter_thresholds : ∀ (qubits gates : ℕ),\n  (QatlibQuantumCircuits.RandomSynth23.stateRequirement qubits ≤ 2 * gates ↔\n      (QatlibQuantumCircuits.RandomSynth23.stateRequirement qubits + 1) / 2 ≤ gates) ∧\n    (QatlibQuantumCircuits.RandomSynth23.unitaryRequirement qubits ≤ 4 * gates ↔\n        (QatlibQuantumCircuits.RandomSynth23.unitaryRequirement qubits + 3) / 4 ≤ gates) ∧\n      (QatlibQuantumCircuits.RandomSynth23.stateRequirement qubits ≤ 3 * gates ↔\n          (QatlibQuantumCircuits.RandomSynth23.stateRequirement qubits + 2) / 3 ≤ gates) ∧\n        (QatlibQuantumCircuits.RandomSynth23.unitaryRequirement qubits ≤ 6 * gates ↔\n          (QatlibQuantumCircuits.RandomSynth23.unitaryRequirement qubits + 5) / 6 ≤ gates)",
+    "statement_sha256": "d237888d8d4dfff0ba55ae5766d3f46dca9c91f97136ac9e062cbe34c389e856"
   },
   "QatlibQuantumCircuits.RoutedPhase20.commute_gadget": {
     "file": "QatlibQuantumCircuits/Papers/RoutedPhase20/GadgetConjugation.lean",
