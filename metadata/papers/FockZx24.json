@@ -1,0 +1,89 @@
+{
+  "id": "FockZx24",
+  "cite_key": "FockZx24",
+  "title": "The Focked-up ZX Calculus: Picturing Continuous-Variable Quantum Computation",
+  "authors": [
+    "Razin A. Shaikh",
+    "Lia Yeh",
+    "Stefano Gogioso"
+  ],
+  "year": "2024",
+  "arxiv_id": "2406.02905",
+  "summary": "Develops ZX-style reasoning for continuous-variable quantum mechanics and Fock states.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2406.02905v1",
+    "version": "v1",
+    "sha256": "d8d918bdaa9990444f213f5ea06b87a047a6778c7bb29736fd7fc0432abd5689"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.1, creation and annihilation",
+      "statement": "The Fock generators implement the adjacent occupation shifts with their square-root weights.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Diagram interpretation and continuous-variable operations",
+      "statement": "The source develops continuous-variable diagram calculus and interprets further quantum operations and states.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.FockZx24.ladder_commutator",
+      "claims": [
+        "c001"
+      ],
+      "note": "On real Fock coefficient sequences the two ladder maps have commutator equal to identity at every occupation, including zero. Analytic operator domains and full graphical semantics remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The Fock generators implement the adjacent occupation shifts with their square-root weights. The source develops continuous-variable diagram calculus and interprets further quantum operations and states.",
+      "boundary": "§3.1, creation and annihilation. On real Fock coefficient sequences the two ladder maps have commutator equal to identity at every occupation, including zero. Analytic operator domains and full graphical semantics remain open. Diagram interpretation and continuous-variable operations. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FockZx24.ladder_commutator",
+          "coverage": "restricted",
+          "note": "On real Fock coefficient sequences the two ladder maps have commutator equal to identity at every occupation, including zero. Analytic operator domains and full graphical semantics remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The operator and graphical soundness results give no asymptotic performance claim."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The Fock generators implement the adjacent occupation shifts with their square-root weights. The source develops continuous-variable diagram calculus and interprets further quantum operations and states.",
+      "boundary": "§3.1, creation and annihilation. On real Fock coefficient sequences the two ladder maps have commutator equal to identity at every occupation, including zero. Analytic operator domains and full graphical semantics remain open. Diagram interpretation and continuous-variable operations. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FockZx24.ladder_commutator",
+          "coverage": "restricted",
+          "note": "On real Fock coefficient sequences the two ladder maps have commutator equal to identity at every occupation, including zero. Analytic operator domains and full graphical semantics remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The selected source does not assign circuit resource targets to the operator equations."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a8f4f799e771db20091c23f35326d2d40da98407"
+  }
+}

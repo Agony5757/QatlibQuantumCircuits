@@ -1,0 +1,123 @@
+{
+  "source_tools": "qatlas-cli==0.34.0",
+  "metadata_ref": "0072e04454e57e14cbed7e3cdf62c8eeb9e83b5f",
+  "papers": [
+    {
+      "arxiv": "2406.02905",
+      "qatlas_id": "qa_01m0qvgc7bdpp25efanw660d85",
+      "version": "2406.02905v1",
+      "sha256": "d8d918bdaa9990444f213f5ea06b87a047a6778c7bb29736fd7fc0432abd5689",
+      "bytes": 1748112,
+      "pages": 52,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T21:21:26+00:00",
+      "read_scope": "§3.1, creation and annihilation operators"
+    },
+    {
+      "arxiv": "2304.08166",
+      "qatlas_id": "qa_01m0qve987zre3arc3gftb5pp8",
+      "version": "2304.08166v2",
+      "sha256": "e610cd014cfe21cbba0d00318b654fabaf9ec8de418995c79514d62158b09af7",
+      "bytes": 222106,
+      "pages": 17,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T21:21:26+00:00",
+      "read_scope": "Definition 2.4 and vertex splitting support updates"
+    },
+    {
+      "arxiv": "2303.08829",
+      "qatlas_id": "qa_01m0qve5jqhmq5s0q9dh7cy71p",
+      "version": "2303.08829v3",
+      "sha256": "a8a619b29a74fcc7c52df1b6e88765cd393e4a29be0b4933e24ec5374fc6767d",
+      "bytes": 1634695,
+      "pages": 17,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T21:21:27+00:00",
+      "read_scope": "§3, phase-free Pauli webs and overlap"
+    },
+    {
+      "arxiv": "2606.02542",
+      "qatlas_id": "qa_01m323yj5thjhxqszdkce7z15y",
+      "version": "2606.02542v1",
+      "sha256": "4101a0730dfccafb024abb908bb30150c094ca62e0c3b564583827217e50c8cf",
+      "bytes": 2196220,
+      "pages": 32,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T21:21:27+00:00",
+      "read_scope": "Appendix C, Eqs. (C1) and (C3), subsystem encoding"
+    },
+    {
+      "arxiv": "2411.12297",
+      "qatlas_id": "qa_01m0qvh690q5x8p0wbapcqgwev",
+      "version": "2411.12297v1",
+      "sha256": "963cdf887003c4defce94be71b08f2b3e559334d43cc3dcd2ceb015b35d55717",
+      "bytes": 1174434,
+      "pages": 21,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T21:21:27+00:00",
+      "read_scope": "Definition 6 and Theorem 1, finite subpaths"
+    },
+    {
+      "arxiv": "2409.00828",
+      "qatlas_id": "qa_01m0qvgtd32kbb1tex8c360rfh",
+      "version": "2409.00828v1",
+      "sha256": "757c1368f4fb6a0f0894e54dc88d61bad085c16a185cfa68a8f0148d836d8382",
+      "bytes": 808767,
+      "pages": 26,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T21:21:27+00:00",
+      "read_scope": "§3 and Table 1, cross-referencing segment tables"
+    },
+    {
+      "arxiv": "2108.05665",
+      "qatlas_id": "qa_01m0qvbeby2pgvbv9b8035d31z",
+      "version": "2108.05665v2",
+      "sha256": "ceaab1025fa2284da7a6347bc27f5e510613235fe3f16824403b0ac864c33cbe",
+      "bytes": 689001,
+      "pages": 13,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T21:21:27+00:00",
+      "read_scope": "Eq. (1), the linear cross-entropy benchmark"
+    },
+    {
+      "arxiv": "2509.20663",
+      "qatlas_id": "qa_01m0qvk3e97gjgdahxnpxafbnd",
+      "version": "2509.20663v6",
+      "sha256": "518eef1646b5b28bb1b8b9e40f9e6b9538e7e14c508230b1d1d37f9959824efb",
+      "bytes": 910683,
+      "pages": 31,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T21:21:27+00:00",
+      "read_scope": "§7, optimization target metrics"
+    }
+  ],
+  "reproduction": {
+    "command": "python3 -B scripts/fetch_papers.py --download <empty-directory> --batch 26",
+    "verified": 8,
+    "method": "qatlas parser"
+  }
+}

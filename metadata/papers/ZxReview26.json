@@ -1,0 +1,122 @@
+{
+  "id": "ZxReview26",
+  "cite_key": "ZxReview26",
+  "title": "A Review on Quantum Circuit Optimization using ZX-Calculus",
+  "authors": [
+    "Tobias Fischbach",
+    "Pierre Talbot",
+    "Pascal Bouvry"
+  ],
+  "year": "2026",
+  "arxiv_id": "2509.20663",
+  "summary": "Surveys circuit optimization by target metric, optimization strategy and hardware architecture.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2509.20663v6",
+    "version": "v6",
+    "sha256": "518eef1646b5b28bb1b8b9e40f9e6b9538e7e14c508230b1d1d37f9959824efb"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§7, multiple circuit cost metrics",
+      "statement": "Different resource objectives can be considered jointly in comparisons of circuit optimization results.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Survey metrics, optimization strategies and open scaling questions",
+      "statement": "The source reviews optimization methods and the relation between resource costs and hardware constraints.",
+      "aspects": [
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ZxReview26.weighted_cost_monotone",
+      "claims": [
+        "c001"
+      ],
+      "note": "The nonnegative weighted cost of a finite family of metrics respects pointwise cost improvement."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ZxReview26.weighted_cost_strict",
+      "claims": [
+        "c001"
+      ],
+      "note": "A strictly improved positively weighted metric makes the combined score strictly lower when the other metrics also improve weakly. This is a comparison property rather than a claim about hardware trade-offs."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Different resource objectives can be considered jointly in comparisons of circuit optimization results.",
+      "boundary": "§7, multiple circuit cost metrics. The nonnegative weighted cost of a finite family of metrics respects pointwise cost improvement. A strictly improved positively weighted metric makes the combined score strictly lower when the other metrics also improve weakly. This is a comparison property rather than a claim about hardware trade-offs.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxReview26.weighted_cost_monotone",
+          "coverage": "restricted",
+          "note": "The nonnegative weighted cost of a finite family of metrics respects pointwise cost improvement."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxReview26.weighted_cost_strict",
+          "coverage": "restricted",
+          "note": "A strictly improved positively weighted metric makes the combined score strictly lower when the other metrics also improve weakly. This is a comparison property rather than a claim about hardware trade-offs."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source reviews optimization methods and the relation between resource costs and hardware constraints.",
+      "boundary": "Survey metrics, optimization strategies and open scaling questions. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Different resource objectives can be considered jointly in comparisons of circuit optimization results. The source reviews optimization methods and the relation between resource costs and hardware constraints.",
+      "boundary": "§7, multiple circuit cost metrics. The nonnegative weighted cost of a finite family of metrics respects pointwise cost improvement. A strictly improved positively weighted metric makes the combined score strictly lower when the other metrics also improve weakly. This is a comparison property rather than a claim about hardware trade-offs. Survey metrics, optimization strategies and open scaling questions. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxReview26.weighted_cost_monotone",
+          "coverage": "restricted",
+          "note": "The nonnegative weighted cost of a finite family of metrics respects pointwise cost improvement."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxReview26.weighted_cost_strict",
+          "coverage": "restricted",
+          "note": "A strictly improved positively weighted metric makes the combined score strictly lower when the other metrics also improve weakly. This is a comparison property rather than a claim about hardware trade-offs."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Different resource objectives can be considered jointly in comparisons of circuit optimization results. The source reviews optimization methods and the relation between resource costs and hardware constraints.",
+      "boundary": "§7, multiple circuit cost metrics. The nonnegative weighted cost of a finite family of metrics respects pointwise cost improvement. A strictly improved positively weighted metric makes the combined score strictly lower when the other metrics also improve weakly. This is a comparison property rather than a claim about hardware trade-offs. Survey metrics, optimization strategies and open scaling questions. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxReview26.weighted_cost_monotone",
+          "coverage": "restricted",
+          "note": "The nonnegative weighted cost of a finite family of metrics respects pointwise cost improvement."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxReview26.weighted_cost_strict",
+          "coverage": "restricted",
+          "note": "A strictly improved positively weighted metric makes the combined score strictly lower when the other metrics also improve weakly. This is a comparison property rather than a claim about hardware trade-offs."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a8f4f799e771db20091c23f35326d2d40da98407"
+  }
+}

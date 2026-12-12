@@ -1,0 +1,110 @@
+{
+  "id": "FlowRewrite23",
+  "cite_key": "FlowRewrite23",
+  "title": "Flow-preserving ZX-calculus Rewrite Rules for Optimisation and Obfuscation",
+  "authors": [
+    "Tommy McElvanney",
+    "Miriam Backens"
+  ],
+  "year": "2023",
+  "arxiv_id": "2304.08166",
+  "doi": "10.4204/eptcs.384.12",
+  "summary": "Studies preservation of measurement-based flow under rewrites that can add vertices.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2304.08166v2",
+    "version": "v2",
+    "sha256": "e610cd014cfe21cbba0d00318b654fabaf9ec8de418995c79514d62158b09af7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definition 2.4 and vertex splitting, odd neighborhoods",
+      "statement": "Correcting supports determine an odd neighborhood from binary adjacency parities.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Vertex splitting, neighbor unfusion and applications",
+      "statement": "The source proves flow preservation results and analyzes diagram and circuit transformations with optimization applications.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.FlowRewrite23.odd_bit_add",
+      "claims": [
+        "c001"
+      ],
+      "note": "The odd-neighborhood map is additive on the binary support vectors of an arbitrary finite graph."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.FlowRewrite23.odd_bit_double",
+      "claims": [
+        "c001"
+      ],
+      "note": "Taking the same support twice cancels its neighborhood parity. Full Pauli-flow preservation under vertex splitting remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Correcting supports determine an odd neighborhood from binary adjacency parities. The source proves flow preservation results and analyzes diagram and circuit transformations with optimization applications.",
+      "boundary": "Definition 2.4 and vertex splitting, odd neighborhoods. The odd-neighborhood map is additive on the binary support vectors of an arbitrary finite graph. Taking the same support twice cancels its neighborhood parity. Full Pauli-flow preservation under vertex splitting remains open. Vertex splitting, neighbor unfusion and applications. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FlowRewrite23.odd_bit_add",
+          "coverage": "restricted",
+          "note": "The odd-neighborhood map is additive on the binary support vectors of an arbitrary finite graph."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FlowRewrite23.odd_bit_double",
+          "coverage": "restricted",
+          "note": "Taking the same support twice cancels its neighborhood parity. Full Pauli-flow preservation under vertex splitting remains open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source proves flow preservation results and analyzes diagram and circuit transformations with optimization applications.",
+      "boundary": "Vertex splitting, neighbor unfusion and applications. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Correcting supports determine an odd neighborhood from binary adjacency parities. The source proves flow preservation results and analyzes diagram and circuit transformations with optimization applications.",
+      "boundary": "Definition 2.4 and vertex splitting, odd neighborhoods. The odd-neighborhood map is additive on the binary support vectors of an arbitrary finite graph. Taking the same support twice cancels its neighborhood parity. Full Pauli-flow preservation under vertex splitting remains open. Vertex splitting, neighbor unfusion and applications. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FlowRewrite23.odd_bit_add",
+          "coverage": "restricted",
+          "note": "The odd-neighborhood map is additive on the binary support vectors of an arbitrary finite graph."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FlowRewrite23.odd_bit_double",
+          "coverage": "restricted",
+          "note": "Taking the same support twice cancels its neighborhood parity. Full Pauli-flow preservation under vertex splitting remains open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source proves flow preservation results and analyzes diagram and circuit transformations with optimization applications.",
+      "boundary": "Vertex splitting, neighbor unfusion and applications. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a8f4f799e771db20091c23f35326d2d40da98407"
+  }
+}

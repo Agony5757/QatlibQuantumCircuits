@@ -1,0 +1,107 @@
+{
+  "paper_id": "ZxPartition24",
+  "source_sha256": "757c1368f4fb6a0f0894e54dc88d61bad085c16a185cfa68a8f0148d836d8382",
+  "library_commit": "a8f4f799e771db20091c23f35326d2d40da98407",
+  "consumer": "verification/Batch26Consumer.lean",
+  "source_version": "2409.00828v1",
+  "dimensions": {
+    "math": {
+      "target": "A shared boundary is summed out when merging two tables, letting a later contraction use the merged table. The source proposes methods for choosing partitions and compares their computation costs.",
+      "boundary": "§3 and Table 1, pairwise segment regrouping. Each combined table entry is the exact finite sum over the shared label. A cached pair merge computes the complete two-boundary sum when adding a third segment. The expanded lookup index count is the merged index count times the shared boundary cardinality. The graph partition algorithm remains open. Partitioning, scalability and absolute runtime comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ZxPartition24.merge_segment_table": {
+              "coverage": "restricted",
+              "note": "Each combined table entry is the exact finite sum over the shared label."
+            },
+            "QatlibQuantumCircuits.ZxPartition24.cached_pair_contraction": {
+              "coverage": "restricted",
+              "note": "A cached pair merge computes the complete two-boundary sum when adding a third segment."
+            },
+            "QatlibQuantumCircuits.ZxPartition24.segment_table_index_counts": {
+              "coverage": "restricted",
+              "note": "The expanded lookup index count is the merged index count times the shared boundary cardinality. The graph partition algorithm remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source proposes methods for choosing partitions and compares their computation costs.",
+      "boundary": "Partitioning, scalability and absolute runtime comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A shared boundary is summed out when merging two tables, letting a later contraction use the merged table. The source proposes methods for choosing partitions and compares their computation costs.",
+      "boundary": "§3 and Table 1, pairwise segment regrouping. Each combined table entry is the exact finite sum over the shared label. A cached pair merge computes the complete two-boundary sum when adding a third segment. The expanded lookup index count is the merged index count times the shared boundary cardinality. The graph partition algorithm remains open. Partitioning, scalability and absolute runtime comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ZxPartition24.merge_segment_table": {
+              "coverage": "restricted",
+              "note": "Each combined table entry is the exact finite sum over the shared label."
+            },
+            "QatlibQuantumCircuits.ZxPartition24.cached_pair_contraction": {
+              "coverage": "restricted",
+              "note": "A cached pair merge computes the complete two-boundary sum when adding a third segment."
+            },
+            "QatlibQuantumCircuits.ZxPartition24.segment_table_index_counts": {
+              "coverage": "restricted",
+              "note": "The expanded lookup index count is the merged index count times the shared boundary cardinality. The graph partition algorithm remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "A shared boundary is summed out when merging two tables, letting a later contraction use the merged table. The source proposes methods for choosing partitions and compares their computation costs.",
+      "boundary": "§3 and Table 1, pairwise segment regrouping. Each combined table entry is the exact finite sum over the shared label. A cached pair merge computes the complete two-boundary sum when adding a third segment. The expanded lookup index count is the merged index count times the shared boundary cardinality. The graph partition algorithm remains open. Partitioning, scalability and absolute runtime comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ZxPartition24.merge_segment_table": {
+              "coverage": "restricted",
+              "note": "Each combined table entry is the exact finite sum over the shared label."
+            },
+            "QatlibQuantumCircuits.ZxPartition24.cached_pair_contraction": {
+              "coverage": "restricted",
+              "note": "A cached pair merge computes the complete two-boundary sum when adding a third segment."
+            },
+            "QatlibQuantumCircuits.ZxPartition24.segment_table_index_counts": {
+              "coverage": "restricted",
+              "note": "The expanded lookup index count is the merged index count times the shared boundary cardinality. The graph partition algorithm remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
