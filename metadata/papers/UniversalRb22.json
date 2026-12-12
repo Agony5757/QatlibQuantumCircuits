@@ -1,0 +1,124 @@
+{
+  "id": "UniversalRb22",
+  "cite_key": "UniversalRb22",
+  "title": "Randomized Benchmarking Beyond Groups",
+  "authors": [
+    "Jianxin Chen",
+    "Dawei Ding",
+    "Cupjin Huang"
+  ],
+  "year": "2022",
+  "arxiv_id": "2203.12703",
+  "doi": "10.1103/prxquantum.3.030320",
+  "summary": "Provides a randomized benchmarking framework without requiring a group of ideal gates.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2203.12703v2",
+    "version": "v2",
+    "sha256": "b671884db2793a170f0a72864c6de461ad2e3588f447ed4b3a97bf6821fc3b02"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 8 proof, contraction on the remainder block",
+      "statement": "After isolating principal spectral terms a contractive component of the twirling map contributes a geometrically decaying observation.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 8 and subsequent schemes, approximate twirling",
+      "statement": "The paper derives sufficient channel and measurement conditions and analyzes designs and resources for examples beyond groups.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.UniversalRb22.remainder_iterate_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "An arbitrary abstract residual map whose norm is contracted by a nonnegative factor has an exact geometric norm bound for every finite iterate."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.UniversalRb22.observed_remainder_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "A bounded observation contributes its own factor to the geometric error estimate. Constructing the spectral splitting and its constants for actual channels remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "After isolating principal spectral terms a contractive component of the twirling map contributes a geometrically decaying observation. The paper derives sufficient channel and measurement conditions and analyzes designs and resources for examples beyond groups.",
+      "boundary": "Theorem 8 proof, contraction on the remainder block. An arbitrary abstract residual map whose norm is contracted by a nonnegative factor has an exact geometric norm bound for every finite iterate. A bounded observation contributes its own factor to the geometric error estimate. Constructing the spectral splitting and its constants for actual channels remains open. Theorem 8 and subsequent schemes, approximate twirling. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalRb22.observed_remainder_le",
+          "coverage": "restricted",
+          "note": "A bounded observation contributes its own factor to the geometric error estimate. Constructing the spectral splitting and its constants for actual channels remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalRb22.remainder_iterate_le",
+          "coverage": "restricted",
+          "note": "An arbitrary abstract residual map whose norm is contracted by a nonnegative factor has an exact geometric norm bound for every finite iterate."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "After isolating principal spectral terms a contractive component of the twirling map contributes a geometrically decaying observation. The paper derives sufficient channel and measurement conditions and analyzes designs and resources for examples beyond groups.",
+      "boundary": "Theorem 8 proof, contraction on the remainder block. An arbitrary abstract residual map whose norm is contracted by a nonnegative factor has an exact geometric norm bound for every finite iterate. A bounded observation contributes its own factor to the geometric error estimate. Constructing the spectral splitting and its constants for actual channels remains open. Theorem 8 and subsequent schemes, approximate twirling. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalRb22.observed_remainder_le",
+          "coverage": "restricted",
+          "note": "A bounded observation contributes its own factor to the geometric error estimate. Constructing the spectral splitting and its constants for actual channels remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalRb22.remainder_iterate_le",
+          "coverage": "restricted",
+          "note": "An arbitrary abstract residual map whose norm is contracted by a nonnegative factor has an exact geometric norm bound for every finite iterate."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "After isolating principal spectral terms a contractive component of the twirling map contributes a geometrically decaying observation. The paper derives sufficient channel and measurement conditions and analyzes designs and resources for examples beyond groups.",
+      "boundary": "Theorem 8 proof, contraction on the remainder block. An arbitrary abstract residual map whose norm is contracted by a nonnegative factor has an exact geometric norm bound for every finite iterate. A bounded observation contributes its own factor to the geometric error estimate. Constructing the spectral splitting and its constants for actual channels remains open. Theorem 8 and subsequent schemes, approximate twirling. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalRb22.observed_remainder_le",
+          "coverage": "restricted",
+          "note": "A bounded observation contributes its own factor to the geometric error estimate. Constructing the spectral splitting and its constants for actual channels remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalRb22.remainder_iterate_le",
+          "coverage": "restricted",
+          "note": "An arbitrary abstract residual map whose norm is contracted by a nonnegative factor has an exact geometric norm bound for every finite iterate."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper derives sufficient channel and measurement conditions and analyzes designs and resources for examples beyond groups.",
+      "boundary": "Theorem 8 and subsequent schemes, approximate twirling. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a2563ab62d6a80493800a64a2f79348df7eebf27"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "paper_id": "CorrelatedRb20",
+  "source_sha256": "fbda9c17d9d7bca42af79c6c8da67e420e04dd34a9fb4ee6422e43b971f44b4f",
+  "library_commit": "a2563ab62d6a80493800a64a2f79348df7eebf27",
+  "consumer": "verification/Batch31Consumer.lean",
+  "source_version": "2003.02354v1",
+  "dimensions": {
+    "math": {
+      "target": "Pauli transfer coefficients can be inverted to recover support weights of subset-dependent error. The source derives higher-subsystem reconstruction and analyzes locality, measurement cost and finite-device maps.",
+      "boundary": "Eqs. (7), (9) and (12)–(13), two-qubit support weights. For two independently twirled single-qubit subsystems and arbitrary real support weights, the four normalized rate components recover the joint support mass by the exact inclusion-exclusion contrast. §§III–V, higher weights, reduced models and device experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CorrelatedRb20.joint_weight_from_rates": {
+              "coverage": "restricted",
+              "note": "For two independently twirled single-qubit subsystems and arbitrary real support weights, the four normalized rate components recover the joint support mass by the exact inclusion-exclusion contrast."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source derives higher-subsystem reconstruction and analyzes locality, measurement cost and finite-device maps.",
+      "boundary": "§§III–V, higher weights, reduced models and device experiments. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Pauli transfer coefficients can be inverted to recover support weights of subset-dependent error. The source derives higher-subsystem reconstruction and analyzes locality, measurement cost and finite-device maps.",
+      "boundary": "Eqs. (7), (9) and (12)–(13), two-qubit support weights. For two independently twirled single-qubit subsystems and arbitrary real support weights, the four normalized rate components recover the joint support mass by the exact inclusion-exclusion contrast. §§III–V, higher weights, reduced models and device experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CorrelatedRb20.joint_weight_from_rates": {
+              "coverage": "restricted",
+              "note": "For two independently twirled single-qubit subsystems and arbitrary real support weights, the four normalized rate components recover the joint support mass by the exact inclusion-exclusion contrast."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source derives higher-subsystem reconstruction and analyzes locality, measurement cost and finite-device maps.",
+      "boundary": "§§III–V, higher weights, reduced models and device experiments. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

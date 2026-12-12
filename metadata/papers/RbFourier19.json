@@ -1,0 +1,109 @@
+{
+  "id": "RbFourier19",
+  "cite_key": "RbFourier19",
+  "title": "Randomized Benchmarking as Convolution: Fourier Analysis of Gate Dependent Errors",
+  "authors": [
+    "Seth T. Merkel",
+    "Emily J. Pritchett",
+    "Bryan H. Fong"
+  ],
+  "year": "2019",
+  "arxiv_id": "1804.05951",
+  "doi": "10.22331/q-2021-11-16-581",
+  "summary": "Expresses finite-group randomized benchmarking with gate-dependent errors as convolution and Fourier products.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1804.05951v3",
+    "version": "v3",
+    "sha256": "29ad910abda50c7b1634bbc4d3f2727746d7ded6122ca70d734476e11e3546b6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (4) and (7), convolution in Fourier space",
+      "statement": "The Fourier transform of a group convolution is the ordered operator product of the Fourier transforms.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§4–6, decay, representations and gate-dependent error",
+      "statement": "The paper analyzes the full Fourier matrix blocks, stability and asymptotic spectra of randomized benchmarking sequences.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RbFourier19.character_sum_convolution",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any finite group, arbitrary operator-valued inputs and any complex multiplicative character, the unnormalized character block converts the convolution to a product."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RbFourier19.character_average_convolution",
+      "claims": [
+        "c001"
+      ],
+      "note": "Both inverse-cardinality factors give the normalized form of the one-dimensional Fourier identity. Higher-dimensional irreducible representations and spectral stability remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The Fourier transform of a group convolution is the ordered operator product of the Fourier transforms. The paper analyzes the full Fourier matrix blocks, stability and asymptotic spectra of randomized benchmarking sequences.",
+      "boundary": "Eqs. (4) and (7), convolution in Fourier space. For any finite group, arbitrary operator-valued inputs and any complex multiplicative character, the unnormalized character block converts the convolution to a product. Both inverse-cardinality factors give the normalized form of the one-dimensional Fourier identity. Higher-dimensional irreducible representations and spectral stability remain open. §§4–6, decay, representations and gate-dependent error. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RbFourier19.character_average_convolution",
+          "coverage": "restricted",
+          "note": "Both inverse-cardinality factors give the normalized form of the one-dimensional Fourier identity. Higher-dimensional irreducible representations and spectral stability remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RbFourier19.character_sum_convolution",
+          "coverage": "restricted",
+          "note": "For any finite group, arbitrary operator-valued inputs and any complex multiplicative character, the unnormalized character block converts the convolution to a product."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper analyzes the full Fourier matrix blocks, stability and asymptotic spectra of randomized benchmarking sequences.",
+      "boundary": "§§4–6, decay, representations and gate-dependent error. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The Fourier transform of a group convolution is the ordered operator product of the Fourier transforms. The paper analyzes the full Fourier matrix blocks, stability and asymptotic spectra of randomized benchmarking sequences.",
+      "boundary": "Eqs. (4) and (7), convolution in Fourier space. For any finite group, arbitrary operator-valued inputs and any complex multiplicative character, the unnormalized character block converts the convolution to a product. Both inverse-cardinality factors give the normalized form of the one-dimensional Fourier identity. Higher-dimensional irreducible representations and spectral stability remain open. §§4–6, decay, representations and gate-dependent error. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RbFourier19.character_average_convolution",
+          "coverage": "restricted",
+          "note": "Both inverse-cardinality factors give the normalized form of the one-dimensional Fourier identity. Higher-dimensional irreducible representations and spectral stability remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RbFourier19.character_sum_convolution",
+          "coverage": "restricted",
+          "note": "For any finite group, arbitrary operator-valued inputs and any complex multiplicative character, the unnormalized character block converts the convolution to a product."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The manuscript analyzes algebraic convolution and decay, without a benchmarking resource target."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a2563ab62d6a80493800a64a2f79348df7eebf27"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "paper_id": "UniversalRb22",
+  "source_sha256": "b671884db2793a170f0a72864c6de461ad2e3588f447ed4b3a97bf6821fc3b02",
+  "library_commit": "a2563ab62d6a80493800a64a2f79348df7eebf27",
+  "consumer": "verification/Batch31Consumer.lean",
+  "source_version": "2203.12703v2",
+  "dimensions": {
+    "math": {
+      "target": "After isolating principal spectral terms a contractive component of the twirling map contributes a geometrically decaying observation. The paper derives sufficient channel and measurement conditions and analyzes designs and resources for examples beyond groups.",
+      "boundary": "Theorem 8 proof, contraction on the remainder block. An arbitrary abstract residual map whose norm is contracted by a nonnegative factor has an exact geometric norm bound for every finite iterate. A bounded observation contributes its own factor to the geometric error estimate. Constructing the spectral splitting and its constants for actual channels remains open. Theorem 8 and subsequent schemes, approximate twirling. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.UniversalRb22.remainder_iterate_le": {
+              "coverage": "restricted",
+              "note": "An arbitrary abstract residual map whose norm is contracted by a nonnegative factor has an exact geometric norm bound for every finite iterate."
+            },
+            "QatlibQuantumCircuits.UniversalRb22.observed_remainder_le": {
+              "coverage": "restricted",
+              "note": "A bounded observation contributes its own factor to the geometric error estimate. Constructing the spectral splitting and its constants for actual channels remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "After isolating principal spectral terms a contractive component of the twirling map contributes a geometrically decaying observation. The paper derives sufficient channel and measurement conditions and analyzes designs and resources for examples beyond groups.",
+      "boundary": "Theorem 8 proof, contraction on the remainder block. An arbitrary abstract residual map whose norm is contracted by a nonnegative factor has an exact geometric norm bound for every finite iterate. A bounded observation contributes its own factor to the geometric error estimate. Constructing the spectral splitting and its constants for actual channels remains open. Theorem 8 and subsequent schemes, approximate twirling. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.UniversalRb22.remainder_iterate_le": {
+              "coverage": "restricted",
+              "note": "An arbitrary abstract residual map whose norm is contracted by a nonnegative factor has an exact geometric norm bound for every finite iterate."
+            },
+            "QatlibQuantumCircuits.UniversalRb22.observed_remainder_le": {
+              "coverage": "restricted",
+              "note": "A bounded observation contributes its own factor to the geometric error estimate. Constructing the spectral splitting and its constants for actual channels remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "After isolating principal spectral terms a contractive component of the twirling map contributes a geometrically decaying observation. The paper derives sufficient channel and measurement conditions and analyzes designs and resources for examples beyond groups.",
+      "boundary": "Theorem 8 proof, contraction on the remainder block. An arbitrary abstract residual map whose norm is contracted by a nonnegative factor has an exact geometric norm bound for every finite iterate. A bounded observation contributes its own factor to the geometric error estimate. Constructing the spectral splitting and its constants for actual channels remains open. Theorem 8 and subsequent schemes, approximate twirling. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.UniversalRb22.remainder_iterate_le": {
+              "coverage": "restricted",
+              "note": "An arbitrary abstract residual map whose norm is contracted by a nonnegative factor has an exact geometric norm bound for every finite iterate."
+            },
+            "QatlibQuantumCircuits.UniversalRb22.observed_remainder_le": {
+              "coverage": "restricted",
+              "note": "A bounded observation contributes its own factor to the geometric error estimate. Constructing the spectral splitting and its constants for actual channels remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper derives sufficient channel and measurement conditions and analyzes designs and resources for examples beyond groups.",
+      "boundary": "Theorem 8 and subsequent schemes, approximate twirling. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

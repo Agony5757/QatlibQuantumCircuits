@@ -1,0 +1,131 @@
+{
+  "id": "MirrorRb23",
+  "cite_key": "MirrorRb23",
+  "title": "Theory of mirror benchmarking and demonstration on a quantum computer",
+  "authors": [
+    "Karl Mayer",
+    "Alex Hall",
+    "Thomas Gatterman",
+    "Si Khadir Halit",
+    "Kenny Lee",
+    "Justin Bohnet",
+    "Dan Gresh",
+    "Aaron Hankin",
+    "Kevin Gilmore",
+    "Justin Gerber",
+    "John Gaebler"
+  ],
+  "year": "2023",
+  "arxiv_id": "2108.10431",
+  "summary": "Relates mirror-benchmark survival to the first-layer fidelity and the noise unitarity.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2108.10431v2",
+    "version": "v2",
+    "sha256": "212152b945a0705ad042a16074f920e49b9664d8b01cd81c85034098cdfeee7e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (13) and Lemma 1, depth decomposition",
+      "statement": "In the two-sector twirled mirror model the identity block remains fixed and the traceless contribution has a geometric depth factor.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1 and experimental sections",
+      "statement": "The source derives the mirror survival probability for unitary designs and evaluates finite experimental gate sets and noise models.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.MirrorRb23.projector_step",
+      "claims": [
+        "c001"
+      ],
+      "note": "Arbitrary complementary idempotents with vanishing crossed products give the exact product law for two projected operators."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.MirrorRb23.projector_depth",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any depth the reduced mirror block form yields the stated power multiplying the first-layer coefficient. Deriving the twirl and unitarity from channels remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "In the two-sector twirled mirror model the identity block remains fixed and the traceless contribution has a geometric depth factor. The source derives the mirror survival probability for unitary designs and evaluates finite experimental gate sets and noise models.",
+      "boundary": "Eq. (13) and Lemma 1, depth decomposition. Arbitrary complementary idempotents with vanishing crossed products give the exact product law for two projected operators. For any depth the reduced mirror block form yields the stated power multiplying the first-layer coefficient. Deriving the twirl and unitarity from channels remains open. Theorem 1 and experimental sections. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MirrorRb23.projector_depth",
+          "coverage": "restricted",
+          "note": "For any depth the reduced mirror block form yields the stated power multiplying the first-layer coefficient. Deriving the twirl and unitarity from channels remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MirrorRb23.projector_step",
+          "coverage": "restricted",
+          "note": "Arbitrary complementary idempotents with vanishing crossed products give the exact product law for two projected operators."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "In the two-sector twirled mirror model the identity block remains fixed and the traceless contribution has a geometric depth factor. The source derives the mirror survival probability for unitary designs and evaluates finite experimental gate sets and noise models.",
+      "boundary": "Eq. (13) and Lemma 1, depth decomposition. Arbitrary complementary idempotents with vanishing crossed products give the exact product law for two projected operators. For any depth the reduced mirror block form yields the stated power multiplying the first-layer coefficient. Deriving the twirl and unitarity from channels remains open. Theorem 1 and experimental sections. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MirrorRb23.projector_depth",
+          "coverage": "restricted",
+          "note": "For any depth the reduced mirror block form yields the stated power multiplying the first-layer coefficient. Deriving the twirl and unitarity from channels remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MirrorRb23.projector_step",
+          "coverage": "restricted",
+          "note": "Arbitrary complementary idempotents with vanishing crossed products give the exact product law for two projected operators."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "In the two-sector twirled mirror model the identity block remains fixed and the traceless contribution has a geometric depth factor. The source derives the mirror survival probability for unitary designs and evaluates finite experimental gate sets and noise models.",
+      "boundary": "Eq. (13) and Lemma 1, depth decomposition. Arbitrary complementary idempotents with vanishing crossed products give the exact product law for two projected operators. For any depth the reduced mirror block form yields the stated power multiplying the first-layer coefficient. Deriving the twirl and unitarity from channels remains open. Theorem 1 and experimental sections. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MirrorRb23.projector_depth",
+          "coverage": "restricted",
+          "note": "For any depth the reduced mirror block form yields the stated power multiplying the first-layer coefficient. Deriving the twirl and unitarity from channels remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MirrorRb23.projector_step",
+          "coverage": "restricted",
+          "note": "Arbitrary complementary idempotents with vanishing crossed products give the exact product law for two projected operators."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source derives the mirror survival probability for unitary designs and evaluates finite experimental gate sets and noise models.",
+      "boundary": "Theorem 1 and experimental sections. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a2563ab62d6a80493800a64a2f79348df7eebf27"
+  }
+}
