@@ -1,0 +1,66 @@
+{
+  "paper_id": "RandomSk25",
+  "source_sha256": "8759693a690bf31c71004a22589a9f241dc470bd75845db2a9499dae45aa3298",
+  "library_commit": "9ecc3aed0a03b64a1e8497ad803318eba13e68f8",
+  "consumer": "verification/Batch10Consumer.lean",
+  "source_version": "2503.14788v2",
+  "dimensions": {
+    "math": {
+      "target": "The effective Bloch vector is the average of constituent vectors, and the corresponding distance is bounded by the average individual distances. The source constructs ensembles, evaluates T counts and reports error reduction on simulations and hardware.",
+      "boundary": "§III.A, ensemble Bloch vector and distance definition. In any real normed space a normalized nonnegative weighted mean has error at most the weighted errors. The physical derivation of the trace-distance formula from Bloch vectors is separate. §§III–IV, averaged error and gate measurements. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RandomSk25.convex_average_error": {
+              "coverage": "restricted",
+              "note": "In any real normed space a normalized nonnegative weighted mean has error at most the weighted errors. The physical derivation of the trace-distance formula from Bloch vectors is separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The paper measures finite ensemble and precision behavior. The theoretical asymptotic bounds cited from earlier synthesis methods are separate.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The effective Bloch vector is the average of constituent vectors, and the corresponding distance is bounded by the average individual distances. The source constructs ensembles, evaluates T counts and reports error reduction on simulations and hardware.",
+      "boundary": "§III.A, ensemble Bloch vector and distance definition. In any real normed space a normalized nonnegative weighted mean has error at most the weighted errors. The physical derivation of the trace-distance formula from Bloch vectors is separate. §§III–IV, averaged error and gate measurements. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RandomSk25.convex_average_error": {
+              "coverage": "restricted",
+              "note": "In any real normed space a normalized nonnegative weighted mean has error at most the weighted errors. The physical derivation of the trace-distance formula from Bloch vectors is separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source constructs ensembles, evaluates T counts and reports error reduction on simulations and hardware.",
+      "boundary": "§§III–IV, averaged error and gate measurements. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

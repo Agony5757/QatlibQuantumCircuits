@@ -1,0 +1,83 @@
+{
+  "paper_id": "FewerT25",
+  "source_sha256": "2a7eba4d568b1c4c881a3053e6753b7af77bd14a95e40737dce761a86bd30856",
+  "library_commit": "9ecc3aed0a03b64a1e8497ad803318eba13e68f8",
+  "consumer": "verification/Batch10Consumer.lean",
+  "source_version": "2509.25702v1",
+  "dimensions": {
+    "math": {
+      "target": "The source schedules one Toffoli for each monomial support of degree at least two, for a total of 2^n minus n minus one. The complete synthesis construction provides an error guarantee and the stated T-count and workspace tradeoffs.",
+      "boundary": "§2, Lemma 2.2. The binomial sum over high-degree supports is exactly the stated count. The realization by actual reversible gates is outside this proof. Theorem 1.1 and §§2–5. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FewerT25.nonlinear_monomial_count": {
+              "coverage": "restricted",
+              "note": "The binomial sum over high-degree supports is exactly the stated count. The realization by actual reversible gates is outside this proof."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The complete synthesis construction provides an error guarantee and the stated T-count and workspace tradeoffs.",
+      "boundary": "Theorem 1.1 and §§2–5. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source schedules one Toffoli for each monomial support of degree at least two, for a total of 2^n minus n minus one. The complete synthesis construction provides an error guarantee and the stated T-count and workspace tradeoffs.",
+      "boundary": "§2, Lemma 2.2. The binomial sum over high-degree supports is exactly the stated count. The realization by actual reversible gates is outside this proof. Theorem 1.1 and §§2–5. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FewerT25.nonlinear_monomial_count": {
+              "coverage": "restricted",
+              "note": "The binomial sum over high-degree supports is exactly the stated count. The realization by actual reversible gates is outside this proof."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source schedules one Toffoli for each monomial support of degree at least two, for a total of 2^n minus n minus one. The complete synthesis construction provides an error guarantee and the stated T-count and workspace tradeoffs.",
+      "boundary": "§2, Lemma 2.2. The binomial sum over high-degree supports is exactly the stated count. The realization by actual reversible gates is outside this proof. Theorem 1.1 and §§2–5. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FewerT25.nonlinear_monomial_count": {
+              "coverage": "restricted",
+              "note": "The binomial sum over high-degree supports is exactly the stated count. The realization by actual reversible gates is outside this proof."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

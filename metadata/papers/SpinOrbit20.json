@@ -1,0 +1,128 @@
+{
+  "id": "SpinOrbit20",
+  "cite_key": "SpinOrbit20",
+  "title": "Spin-orbit implementation of Solovay-Kitaev decomposition of single-qubit channels",
+  "authors": [
+    "M. H. M. Passos",
+    "A. de Oliveira Junior",
+    "M. C. de Oliveira",
+    "A. Z. Khoury",
+    "J. A. O Huguenin"
+  ],
+  "year": "2020",
+  "arxiv_id": "2008.02631",
+  "doi": "10.1103/physreva.102.062601",
+  "summary": "Implements single-qubit noisy channels using optical polarization and spin-orbit coupling.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2008.02631v2",
+    "version": "v2",
+    "sha256": "119aa031d91f81883b5fd300c76e46f95aea8fa1539420738828d605b6d916de"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III.B, Eq. (24); §IV.B",
+      "statement": "The bit-flip channel exchanges a qubit's basis index with probability lambda and leaves it unchanged with probability one minus lambda.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, channel decomposition and optical data",
+      "statement": "The source derives the implementation of several channels and reports fidelity and coherence measurements.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SpinOrbit20.bitFlip_apply",
+      "claims": [
+        "c001"
+      ],
+      "note": "The summed Kraus mixture has the given entry formula on any complex two-by-two matrix with a real probability parameter, reusing the upstream bit-flip channel under the complementary convention."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SpinOrbit20.bitFlip_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "The matrix mixture preserves trace. Kraus normalization and laboratory realization remain separate."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SpinOrbit20.bitFlip_basis_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "For the first basis state the output is diagonal with the no-flip and flip populations."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The bit-flip channel exchanges a qubit's basis index with probability lambda and leaves it unchanged with probability one minus lambda. The source derives the implementation of several channels and reports fidelity and coherence measurements.",
+      "boundary": "§III.B, Eq. (24); §IV.B. The summed Kraus mixture has the given entry formula on any complex two-by-two matrix with a real probability parameter, reusing the upstream bit-flip channel under the complementary convention. The matrix mixture preserves trace. Kraus normalization and laboratory realization remain separate. For the first basis state the output is diagonal with the no-flip and flip populations. §§III–IV, channel decomposition and optical data. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SpinOrbit20.bitFlip_apply",
+          "coverage": "restricted",
+          "note": "The summed Kraus mixture has the given entry formula on any complex two-by-two matrix with a real probability parameter, reusing the upstream bit-flip channel under the complementary convention."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SpinOrbit20.bitFlip_basis_zero",
+          "coverage": "restricted",
+          "note": "For the first basis state the output is diagonal with the no-flip and flip populations."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SpinOrbit20.bitFlip_trace",
+          "coverage": "restricted",
+          "note": "The matrix mixture preserves trace. Kraus normalization and laboratory realization remain separate."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The work presents a fixed-dimensional optical realization without an asymptotic performance target for it."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The bit-flip channel exchanges a qubit's basis index with probability lambda and leaves it unchanged with probability one minus lambda. The source derives the implementation of several channels and reports fidelity and coherence measurements.",
+      "boundary": "§III.B, Eq. (24); §IV.B. The summed Kraus mixture has the given entry formula on any complex two-by-two matrix with a real probability parameter, reusing the upstream bit-flip channel under the complementary convention. The matrix mixture preserves trace. Kraus normalization and laboratory realization remain separate. For the first basis state the output is diagonal with the no-flip and flip populations. §§III–IV, channel decomposition and optical data. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SpinOrbit20.bitFlip_apply",
+          "coverage": "restricted",
+          "note": "The summed Kraus mixture has the given entry formula on any complex two-by-two matrix with a real probability parameter, reusing the upstream bit-flip channel under the complementary convention."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SpinOrbit20.bitFlip_basis_zero",
+          "coverage": "restricted",
+          "note": "For the first basis state the output is diagonal with the no-flip and flip populations."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SpinOrbit20.bitFlip_trace",
+          "coverage": "restricted",
+          "note": "The matrix mixture preserves trace. Kraus normalization and laboratory realization remain separate."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source derives the implementation of several channels and reports fidelity and coherence measurements.",
+      "boundary": "§§III–IV, channel decomposition and optical data. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9ecc3aed0a03b64a1e8497ad803318eba13e68f8"
+  }
+}

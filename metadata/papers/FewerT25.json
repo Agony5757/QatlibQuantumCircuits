@@ -1,0 +1,99 @@
+{
+  "id": "FewerT25",
+  "cite_key": "FewerT25",
+  "title": "Unitary synthesis with fewer T gates",
+  "authors": [
+    "Xinyu Tan"
+  ],
+  "year": "2025",
+  "arxiv_id": "2509.25702",
+  "summary": "Builds approximate unitary circuits through Boolean oracles and recursive decompositions with a reduced T count.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2509.25702v1",
+    "version": "v1",
+    "sha256": "2a7eba4d568b1c4c881a3053e6753b7af77bd14a95e40737dce761a86bd30856"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Lemma 2.2",
+      "statement": "The source schedules one Toffoli for each monomial support of degree at least two, for a total of 2^n minus n minus one.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1.1 and §§2–5",
+      "statement": "The complete synthesis construction provides an error guarantee and the stated T-count and workspace tradeoffs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.FewerT25.nonlinear_monomial_count",
+      "claims": [
+        "c001"
+      ],
+      "note": "The binomial sum over high-degree supports is exactly the stated count. The realization by actual reversible gates is outside this proof."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The source schedules one Toffoli for each monomial support of degree at least two, for a total of 2^n minus n minus one. The complete synthesis construction provides an error guarantee and the stated T-count and workspace tradeoffs.",
+      "boundary": "§2, Lemma 2.2. The binomial sum over high-degree supports is exactly the stated count. The realization by actual reversible gates is outside this proof. Theorem 1.1 and §§2–5. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FewerT25.nonlinear_monomial_count",
+          "coverage": "restricted",
+          "note": "The binomial sum over high-degree supports is exactly the stated count. The realization by actual reversible gates is outside this proof."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The complete synthesis construction provides an error guarantee and the stated T-count and workspace tradeoffs.",
+      "boundary": "Theorem 1.1 and §§2–5. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The source schedules one Toffoli for each monomial support of degree at least two, for a total of 2^n minus n minus one. The complete synthesis construction provides an error guarantee and the stated T-count and workspace tradeoffs.",
+      "boundary": "§2, Lemma 2.2. The binomial sum over high-degree supports is exactly the stated count. The realization by actual reversible gates is outside this proof. Theorem 1.1 and §§2–5. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FewerT25.nonlinear_monomial_count",
+          "coverage": "restricted",
+          "note": "The binomial sum over high-degree supports is exactly the stated count. The realization by actual reversible gates is outside this proof."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The source schedules one Toffoli for each monomial support of degree at least two, for a total of 2^n minus n minus one. The complete synthesis construction provides an error guarantee and the stated T-count and workspace tradeoffs.",
+      "boundary": "§2, Lemma 2.2. The binomial sum over high-degree supports is exactly the stated count. The realization by actual reversible gates is outside this proof. Theorem 1.1 and §§2–5. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FewerT25.nonlinear_monomial_count",
+          "coverage": "restricted",
+          "note": "The binomial sum over high-degree supports is exactly the stated count. The realization by actual reversible gates is outside this proof."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9ecc3aed0a03b64a1e8497ad803318eba13e68f8"
+  }
+}

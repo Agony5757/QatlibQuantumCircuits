@@ -1,0 +1,81 @@
+{
+  "paper_id": "CoherentState18",
+  "source_sha256": "64612b9a3d2e46728bbb973b8df1d289f833a57b2b29cde77f17416a2e97317a",
+  "library_commit": "9ecc3aed0a03b64a1e8497ad803318eba13e68f8",
+  "consumer": "verification/Batch10Consumer.lean",
+  "source_version": "1811.08479v1",
+  "dimensions": {
+    "math": {
+      "target": "For expectation vectors of bounded purity, the target-weighted overlap is bounded by the target's purity, and saturation identifies the target expectation values. The source analyzes expectation estimation, Hamiltonian recovery, classical diagonalization and preparation complexity.",
+      "boundary": "§IV.A, Eqs. (7)–(10). For arbitrary finite real vectors with the candidate squared norm at most the target's, the overlap is bounded by the target squared norm, and equality forces identical coordinates. The quantum-state uniqueness bridge is separate. The absolute overlap is bounded by target purity by applying the same result to the candidate and its opposite. §IV.B and subsequent examples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CoherentState18.expectation_overlap_bound": {
+              "coverage": "restricted",
+              "note": "For arbitrary finite real vectors with the candidate squared norm at most the target's, the overlap is bounded by the target squared norm, and equality forces identical coordinates. The quantum-state uniqueness bridge is separate."
+            },
+            "QatlibQuantumCircuits.CoherentState18.absolute_overlap_bound": {
+              "coverage": "restricted",
+              "note": "The absolute overlap is bounded by target purity by applying the same result to the candidate and its opposite."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source analyzes expectation estimation, Hamiltonian recovery, classical diagonalization and preparation complexity.",
+      "boundary": "§IV.B and subsequent examples. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "For expectation vectors of bounded purity, the target-weighted overlap is bounded by the target's purity, and saturation identifies the target expectation values. The source analyzes expectation estimation, Hamiltonian recovery, classical diagonalization and preparation complexity.",
+      "boundary": "§IV.A, Eqs. (7)–(10). For arbitrary finite real vectors with the candidate squared norm at most the target's, the overlap is bounded by the target squared norm, and equality forces identical coordinates. The quantum-state uniqueness bridge is separate. The absolute overlap is bounded by target purity by applying the same result to the candidate and its opposite. §IV.B and subsequent examples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CoherentState18.expectation_overlap_bound": {
+              "coverage": "restricted",
+              "note": "For arbitrary finite real vectors with the candidate squared norm at most the target's, the overlap is bounded by the target squared norm, and equality forces identical coordinates. The quantum-state uniqueness bridge is separate."
+            },
+            "QatlibQuantumCircuits.CoherentState18.absolute_overlap_bound": {
+              "coverage": "restricted",
+              "note": "The absolute overlap is bounded by target purity by applying the same result to the candidate and its opposite."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source analyzes expectation estimation, Hamiltonian recovery, classical diagonalization and preparation complexity.",
+      "boundary": "§IV.B and subsequent examples. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
