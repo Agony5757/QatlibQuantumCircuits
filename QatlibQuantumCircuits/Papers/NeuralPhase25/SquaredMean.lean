@@ -12,7 +12,7 @@ phase halving and the subsequent sign convention.
 
 @[expose] public section
 
-namespace QatlibQuantumCircuits.NeuralClifford25
+namespace QatlibQuantumCircuits.NeuralPhase25
 
 open scoped BigOperators
 
@@ -34,4 +34,4 @@ theorem normalized_square (z : ℂ) (hz : z ≠ 0) (U : Matrix I I ℂ) (i j : I
   rw [squaredMean_smul, Matrix.smul_apply, smul_eq_mul, mul_pow]
   exact mul_div_mul_left _ _ (pow_ne_zero _ hz)
 
-end QatlibQuantumCircuits.NeuralClifford25
+end QatlibQuantumCircuits.NeuralPhase25

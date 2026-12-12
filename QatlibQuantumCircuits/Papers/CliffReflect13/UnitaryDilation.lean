@@ -11,7 +11,7 @@ Kliuchnikov, arXiv:1306.3200v1, Lemma 1, the auxiliary qubit dilation.
 
 @[expose] public section
 
-namespace QatlibQuantumCircuits.CliffordReflect13
+namespace QatlibQuantumCircuits.CliffReflect13
 
 open scoped Matrix
 
@@ -32,4 +32,4 @@ theorem dilation_sq [Fintype I] [DecidableEq I] (U : Matrix I I ℂ)
     dilation U * dilation U = 1 := by
   simp [dilation, Matrix.fromBlocks_multiply, Matrix.fromBlocks_one, right, left]
 
-end QatlibQuantumCircuits.CliffordReflect13
+end QatlibQuantumCircuits.CliffReflect13

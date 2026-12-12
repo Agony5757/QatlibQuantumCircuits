@@ -1,11 +1,11 @@
 module
 
 import QatlibQuantumCircuits.Papers.AutoCorrect12.BathProjection
-import QatlibQuantumCircuits.Papers.CliffordReflect13.UnitaryDilation
+import QatlibQuantumCircuits.Papers.CliffReflect13.UnitaryDilation
 import QatlibQuantumCircuits.Papers.CoherentEuler22.PhaseOffsets
 import QatlibQuantumCircuits.Papers.ControlledU03.SwapBudget
 import QatlibQuantumCircuits.Papers.GeneticMut25.WordEdits
-import QatlibQuantumCircuits.Papers.NeuralClifford25.SquaredMean
+import QatlibQuantumCircuits.Papers.NeuralPhase25.SquaredMean
 import QatlibQuantumCircuits.Papers.ProjectiveGhz21.StarFanout
 import QatlibQuantumCircuits.Papers.SkImplement06.LocalNets
 
@@ -18,8 +18,8 @@ example {γ : ℝ} (hγ : 0 < γ) (n : ℕ)
   ControlledU03.swap_budget hγ n (.inr h)
 
 example (U : Matrix (Fin 2) (Fin 2) ℂ) (right : U * Uᴴ = 1) (left : Uᴴ * U = 1) :
-    CliffordReflect13.dilation U * CliffordReflect13.dilation U = 1 :=
-  CliffordReflect13.dilation_sq U right left
+    CliffReflect13.dilation U * CliffReflect13.dilation U = 1 :=
+  CliffReflect13.dilation_sq U right left
 
 example {G : Type*} [Group G] [PseudoMetricSpace G] (a b : Set G)
     (left_dist : ∀ g x y : G, dist (g * x) (g * y) = dist x y)
@@ -43,9 +43,9 @@ example : ProjectiveGhz21.fanout 1 (List.replicate 4 0) = List.replicate 4 1 :=
   ProjectiveGhz21.fanout_clean 1 4
 
 example (z : ℂ) (nz : z ≠ 0) (U : Matrix (Fin 2) (Fin 2) ℂ) :
-    (z • U) 0 1 ^ 2 / NeuralClifford25.squaredMean (z • U) =
-      U 0 1 ^ 2 / NeuralClifford25.squaredMean U :=
-  NeuralClifford25.normalized_square z nz U 0 1
+    (z • U) 0 1 ^ 2 / NeuralPhase25.squaredMean (z • U) =
+      U 0 1 ^ 2 / NeuralPhase25.squaredMean U :=
+  NeuralPhase25.normalized_square z nz U 0 1
 
 example {G : Type*} [Monoid G] (front back : List G) (a b : G) (h : a * b = b * a) :
     (front ++ [a, b] ++ back).prod = (front ++ [b, a] ++ back).prod :=

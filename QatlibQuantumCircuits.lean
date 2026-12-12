@@ -7,7 +7,7 @@ public import QatlibQuantumCircuits.Papers.ApproxDiag24.PhaseOmission
 public import QatlibQuantumCircuits.Papers.AutoCorrect12.BathProjection
 public import QatlibQuantumCircuits.Papers.BlockZxz15.XGroup
 public import QatlibQuantumCircuits.Papers.CartanQsd08.SquareFactor
-public import QatlibQuantumCircuits.Papers.CliffordReflect13.UnitaryDilation
+public import QatlibQuantumCircuits.Papers.CliffReflect13.UnitaryDilation
 public import QatlibQuantumCircuits.Papers.CnotHoles23.OrderedPlugging
 public import QatlibQuantumCircuits.Papers.CoherentEuler22.PhaseOffsets
 public import QatlibQuantumCircuits.Papers.ControlledU03.SwapBudget
@@ -25,7 +25,7 @@ public import QatlibQuantumCircuits.Papers.Hopps25.PhaseExtraction
 public import QatlibQuantumCircuits.Papers.LinearCnot03.Counting
 public import QatlibQuantumCircuits.Papers.ModelCount25.CyclicTrace
 public import QatlibQuantumCircuits.Papers.MultiQudit15.ControlledZ
-public import QatlibQuantumCircuits.Papers.NeuralClifford25.SquaredMean
+public import QatlibQuantumCircuits.Papers.NeuralPhase25.SquaredMean
 public import QatlibQuantumCircuits.Papers.NoisyCnot24.PathCost
 public import QatlibQuantumCircuits.Papers.OneQuery23.DiagonalPhase
 public import QatlibQuantumCircuits.Papers.ParallelSynth16.ExactClaw
