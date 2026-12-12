@@ -1,0 +1,89 @@
+{
+  "id": "DecoheredZx25",
+  "cite_key": "DecoheredZx25",
+  "title": "The decohered ZX-calculus",
+  "authors": [
+    "Titouan Carette",
+    "Daniela Cojocaru",
+    "Renaud Vilmart"
+  ],
+  "year": "2025",
+  "arxiv_id": "2508.04296",
+  "summary": "Investigates the decohered fragment of the discard ZX calculus and affinely supported distributions.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2508.04296v1",
+    "version": "v1",
+    "sha256": "3d13a8bf7cc2a3ea7c1b368ac865a2a3443047e13c9b2287b3dc939a24f8a2eb"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definitions 5–7 and Proposition 2",
+      "statement": "Decohering the input and output of a pure map produces a matrix whose entries are the squared moduli of the original pure map.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Normal forms and completeness sections",
+      "statement": "The paper proves universality and completeness for matrices with nonnegative real coefficients and affine support.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DecoheredZx25.decohered_pure_entry",
+      "claims": [
+        "c001"
+      ],
+      "note": "For every input-output basis pair, inserting the input projector and reading the output diagonal gives the complex embedding of the squared modulus of the pure matrix entry."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Decohering the input and output of a pure map produces a matrix whose entries are the squared moduli of the original pure map. The paper proves universality and completeness for matrices with nonnegative real coefficients and affine support.",
+      "boundary": "Definitions 5–7 and Proposition 2. For every input-output basis pair, inserting the input projector and reading the output diagonal gives the complex embedding of the squared modulus of the pure matrix entry. Normal forms and completeness sections. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DecoheredZx25.decohered_pure_entry",
+          "coverage": "full",
+          "note": "For every input-output basis pair, inserting the input projector and reading the output diagonal gives the complex embedding of the squared modulus of the pure matrix entry."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The stated characterization is extensional, without an asymptotic algorithm bound."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Decohering the input and output of a pure map produces a matrix whose entries are the squared moduli of the original pure map. The paper proves universality and completeness for matrices with nonnegative real coefficients and affine support.",
+      "boundary": "Definitions 5–7 and Proposition 2. For every input-output basis pair, inserting the input projector and reading the output diagonal gives the complex embedding of the squared modulus of the pure matrix entry. Normal forms and completeness sections. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DecoheredZx25.decohered_pure_entry",
+          "coverage": "full",
+          "note": "For every input-output basis pair, inserting the input projector and reading the output diagonal gives the complex embedding of the squared modulus of the pure matrix entry."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The proof constructs diagram normal forms without a quantitative circuit or space resource target."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "30d4a6afdf5e6e1fdacf89ec0089a379cf9ce633"
+  }
+}

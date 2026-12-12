@@ -1,0 +1,67 @@
+{
+  "paper_id": "StabThesis16",
+  "source_sha256": "e96a914c2cbc02657a4c4df246398d03e251aeb532656da50f9e655ae7045084",
+  "library_commit": "30d4a6afdf5e6e1fdacf89ec0089a379cf9ce633",
+  "consumer": "verification/Batch16Consumer.lean",
+  "source_version": "1602.08954v1",
+  "dimensions": {
+    "math": {
+      "target": "A nonzero stabilizer scalar has an integral power of the square root of two as its magnitude and one of eight phases. The thesis defines graphical normal forms and establishes completeness and scalar identities for stabilizer ZX diagrams.",
+      "boundary": "Proposition 5.1.3 and Theorem 5.1.5. The norm of the numerical form is exactly the positive magnitude parameter. Equality of two numerical forms forces equality of their integral magnitude exponents and eight-valued phase indices. Existence and diagrammatic normalization are separate. Chapters 4–6, completeness and zero scalars. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.StabThesis16.scalarForm_norm": {
+              "coverage": "restricted",
+              "note": "The norm of the numerical form is exactly the positive magnitude parameter."
+            },
+            "QatlibQuantumCircuits.StabThesis16.scalarForm_injective": {
+              "coverage": "restricted",
+              "note": "Equality of two numerical forms forces equality of their integral magnitude exponents and eight-valued phase indices. Existence and diagrammatic normalization are separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The relevant stated normal form and completeness goals do not give algorithmic asymptotic bounds.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "A nonzero stabilizer scalar has an integral power of the square root of two as its magnitude and one of eight phases. The thesis defines graphical normal forms and establishes completeness and scalar identities for stabilizer ZX diagrams.",
+      "boundary": "Proposition 5.1.3 and Theorem 5.1.5. The norm of the numerical form is exactly the positive magnitude parameter. Equality of two numerical forms forces equality of their integral magnitude exponents and eight-valued phase indices. Existence and diagrammatic normalization are separate. Chapters 4–6, completeness and zero scalars. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.StabThesis16.scalarForm_norm": {
+              "coverage": "restricted",
+              "note": "The norm of the numerical form is exactly the positive magnitude parameter."
+            },
+            "QatlibQuantumCircuits.StabThesis16.scalarForm_injective": {
+              "coverage": "restricted",
+              "note": "Equality of two numerical forms forces equality of their integral magnitude exponents and eight-valued phase indices. Existence and diagrammatic normalization are separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The source targets exact ZX expressivity and completeness without a quantitative resource goal for these results.",
+      "claims": {}
+    }
+  }
+}

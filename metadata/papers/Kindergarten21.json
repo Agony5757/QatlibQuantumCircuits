@@ -1,0 +1,92 @@
+{
+  "id": "Kindergarten21",
+  "cite_key": "Kindergarten21",
+  "title": "Kindergarden quantum mechanics graduates (...or how I learned to stop gluing LEGO together and love the ZX-calculus)",
+  "authors": [
+    "Bob Coecke",
+    "Dominic Horsman",
+    "Aleks Kissinger",
+    "Quanlong Wang"
+  ],
+  "year": "2021",
+  "arxiv_id": "2102.10984",
+  "summary": "Surveys diagrammatic quantum reasoning and applications of the ZX calculus.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2102.10984v1",
+    "version": "v1",
+    "sha256": "5d41822c72a22c707d69e555cad70c520093f4517fff551aed49baee984c3276"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§1, Eq. (1) and the following teleportation identity",
+      "statement": "Contracting the unnormalized Bell cup and cap with the remaining wire gives the identity operation.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§2–8, diagram rules and applications",
+      "statement": "The survey discusses spider rules, complementarity, graphical completeness and examples in circuit simplification and other applications.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.Kindergarten21.cap_cup_id",
+      "claims": [
+        "c001"
+      ],
+      "note": "The relative positions of the cup and cap define two explicit matrices whose finite contraction is exactly the identity for any finite basis over a semiring."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Contracting the unnormalized Bell cup and cap with the remaining wire gives the identity operation. The survey discusses spider rules, complementarity, graphical completeness and examples in circuit simplification and other applications.",
+      "boundary": "§1, Eq. (1) and the following teleportation identity. The relative positions of the cup and cap define two explicit matrices whose finite contraction is exactly the identity for any finite basis over a semiring. §§2–8, diagram rules and applications. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Kindergarten21.cap_cup_id",
+          "coverage": "full",
+          "note": "The relative positions of the cup and cap define two explicit matrices whose finite contraction is exactly the identity for any finite basis over a semiring."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The review describes applications without independently asserting an asymptotic complexity result."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Contracting the unnormalized Bell cup and cap with the remaining wire gives the identity operation. The survey discusses spider rules, complementarity, graphical completeness and examples in circuit simplification and other applications.",
+      "boundary": "§1, Eq. (1) and the following teleportation identity. The relative positions of the cup and cap define two explicit matrices whose finite contraction is exactly the identity for any finite basis over a semiring. §§2–8, diagram rules and applications. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Kindergarten21.cap_cup_id",
+          "coverage": "full",
+          "note": "The relative positions of the cup and cap define two explicit matrices whose finite contraction is exactly the identity for any finite basis over a semiring."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The survey discusses spider rules, complementarity, graphical completeness and examples in circuit simplification and other applications.",
+      "boundary": "§§2–8, diagram rules and applications. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "30d4a6afdf5e6e1fdacf89ec0089a379cf9ce633"
+  }
+}

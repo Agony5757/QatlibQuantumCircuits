@@ -1,0 +1,81 @@
+{
+  "paper_id": "ZxFlow26",
+  "source_sha256": "76ca6c5d8d833b40773b9196b2adae62a90202aadfda4e1133f4d8287f6d29d4",
+  "library_commit": "30d4a6afdf5e6e1fdacf89ec0089a379cf9ce633",
+  "consumer": "verification/Batch16Consumer.lean",
+  "source_version": "2603.09580v2",
+  "dimensions": {
+    "math": {
+      "target": "A fired Pauli web gives a signed boundary identity, with a sign for each transposed Y on an input or internal wire. The paper relates ZX-flow to Pauli flow, proves preservation under Clifford rewrites, and describes an extraction procedure.",
+      "boundary": "§2, Theorem 2.4 and the sign of a fired Pauli web. The standard Pauli Y is exactly negated by transpose in the Boolean computational basis. Two signed boundary identities compose along a matching intermediate action, multiplying their signs. The local web construction and firing through general ZX syntax remain open. ZX-flow and circuit-extraction results. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ZxFlow26.transpose_y_sign": {
+              "coverage": "restricted",
+              "note": "The standard Pauli Y is exactly negated by transpose in the Boolean computational basis."
+            },
+            "QatlibQuantumCircuits.ZxFlow26.signed_web_comp": {
+              "coverage": "restricted",
+              "note": "Two signed boundary identities compose along a matching intermediate action, multiplying their signs. The local web construction and firing through general ZX syntax remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper relates ZX-flow to Pauli flow, proves preservation under Clifford rewrites, and describes an extraction procedure.",
+      "boundary": "ZX-flow and circuit-extraction results. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A fired Pauli web gives a signed boundary identity, with a sign for each transposed Y on an input or internal wire. The paper relates ZX-flow to Pauli flow, proves preservation under Clifford rewrites, and describes an extraction procedure.",
+      "boundary": "§2, Theorem 2.4 and the sign of a fired Pauli web. The standard Pauli Y is exactly negated by transpose in the Boolean computational basis. Two signed boundary identities compose along a matching intermediate action, multiplying their signs. The local web construction and firing through general ZX syntax remain open. ZX-flow and circuit-extraction results. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ZxFlow26.transpose_y_sign": {
+              "coverage": "restricted",
+              "note": "The standard Pauli Y is exactly negated by transpose in the Boolean computational basis."
+            },
+            "QatlibQuantumCircuits.ZxFlow26.signed_web_comp": {
+              "coverage": "restricted",
+              "note": "Two signed boundary identities compose along a matching intermediate action, multiplying their signs. The local web construction and firing through general ZX syntax remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper relates ZX-flow to Pauli flow, proves preservation under Clifford rewrites, and describes an extraction procedure.",
+      "boundary": "ZX-flow and circuit-extraction results. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

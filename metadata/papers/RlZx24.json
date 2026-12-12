@@ -1,0 +1,143 @@
+{
+  "id": "RlZx24",
+  "cite_key": "RlZx24",
+  "title": "Optimizing ZX-Diagrams with Deep Reinforcement Learning",
+  "authors": [
+    "Maximilian Nägele",
+    "Florian Marquardt"
+  ],
+  "year": "2024",
+  "arxiv_id": "2311.18588",
+  "doi": "10.1088/2632-2153/ad76f7",
+  "summary": "Uses deep reinforcement learning to select semantics-preserving local ZX diagram rewrites.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2311.18588v3",
+    "version": "v3",
+    "sha256": "52dc86803c598b004928c7bde5b7516d328cdbaa053114137d50b8c62b818721"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3, node-count reward and §2, discount factor",
+      "statement": "The immediate reward is the decrease in node count and the agent optimizes a trajectory return.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§4–6, learning architecture and benchmark",
+      "statement": "The source trains a policy over graphs and compares relative reduction and computational performance.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RlZx24.node_reward_telescopes",
+      "claims": [
+        "c001"
+      ],
+      "note": "The undiscounted sum equals the reduction in node count between the trajectory endpoints."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RlZx24.reward_order_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "For equal initial sizes, the order of undiscounted rewards is the reverse order of the final sizes."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RlZx24.discounted_reward_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "An exact geometric weighted formula separates endpoint sizes and the intervening sizes for general finite discount."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The immediate reward is the decrease in node count and the agent optimizes a trajectory return. The source trains a policy over graphs and compares relative reduction and computational performance.",
+      "boundary": "§3, node-count reward and §2, discount factor. The undiscounted sum equals the reduction in node count between the trajectory endpoints. For equal initial sizes, the order of undiscounted rewards is the reverse order of the final sizes. An exact geometric weighted formula separates endpoint sizes and the intervening sizes for general finite discount. §§4–6, learning architecture and benchmark. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RlZx24.discounted_reward_eq",
+          "coverage": "restricted",
+          "note": "An exact geometric weighted formula separates endpoint sizes and the intervening sizes for general finite discount."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RlZx24.node_reward_telescopes",
+          "coverage": "restricted",
+          "note": "The undiscounted sum equals the reduction in node count between the trajectory endpoints."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RlZx24.reward_order_iff",
+          "coverage": "restricted",
+          "note": "For equal initial sizes, the order of undiscounted rewards is the reverse order of the final sizes."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The study compares bounded experimental training and optimization runs without an asymptotic guarantee."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The immediate reward is the decrease in node count and the agent optimizes a trajectory return. The source trains a policy over graphs and compares relative reduction and computational performance.",
+      "boundary": "§3, node-count reward and §2, discount factor. The undiscounted sum equals the reduction in node count between the trajectory endpoints. For equal initial sizes, the order of undiscounted rewards is the reverse order of the final sizes. An exact geometric weighted formula separates endpoint sizes and the intervening sizes for general finite discount. §§4–6, learning architecture and benchmark. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RlZx24.discounted_reward_eq",
+          "coverage": "restricted",
+          "note": "An exact geometric weighted formula separates endpoint sizes and the intervening sizes for general finite discount."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RlZx24.node_reward_telescopes",
+          "coverage": "restricted",
+          "note": "The undiscounted sum equals the reduction in node count between the trajectory endpoints."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RlZx24.reward_order_iff",
+          "coverage": "restricted",
+          "note": "For equal initial sizes, the order of undiscounted rewards is the reverse order of the final sizes."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The immediate reward is the decrease in node count and the agent optimizes a trajectory return. The source trains a policy over graphs and compares relative reduction and computational performance.",
+      "boundary": "§3, node-count reward and §2, discount factor. The undiscounted sum equals the reduction in node count between the trajectory endpoints. For equal initial sizes, the order of undiscounted rewards is the reverse order of the final sizes. An exact geometric weighted formula separates endpoint sizes and the intervening sizes for general finite discount. §§4–6, learning architecture and benchmark. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RlZx24.discounted_reward_eq",
+          "coverage": "restricted",
+          "note": "An exact geometric weighted formula separates endpoint sizes and the intervening sizes for general finite discount."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RlZx24.node_reward_telescopes",
+          "coverage": "restricted",
+          "note": "The undiscounted sum equals the reduction in node count between the trajectory endpoints."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RlZx24.reward_order_iff",
+          "coverage": "restricted",
+          "note": "For equal initial sizes, the order of undiscounted rewards is the reverse order of the final sizes."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "30d4a6afdf5e6e1fdacf89ec0089a379cf9ce633"
+  }
+}
