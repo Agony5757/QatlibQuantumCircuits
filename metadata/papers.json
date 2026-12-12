@@ -333,6 +333,22 @@
     "title": "Optimal quantum circuit synthesis from Controlled-U gates",
     "year": "2004"
   },
+  "CubicSk23": {
+    "arxiv_id": "2306.13158",
+    "authors": [
+      "Greg Kuperberg"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/CubicSk23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CubicSk23.ShortCommutator"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Breaking the cubic barrier in the Solovay-Kitaev algorithm",
+    "year": "2025"
+  },
   "DavioLayout25": {
     "arxiv_id": "2506.20098",
     "authors": [
@@ -525,6 +541,26 @@
     "title": "Interpolation Methods for Binary and Multivalued Logical Quantum Gate Synthesis",
     "year": "2018"
   },
+  "EnergySk20": {
+    "arxiv_id": "2006.06659",
+    "authors": [
+      "Simon Becker",
+      "Nilanjana Datta",
+      "Ludovico Lami",
+      "Cambyse Rouzé"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevlett.126.190504",
+    "file": "metadata/papers/EnergySk20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.EnergySk20.TimeBound"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Energy-constrained discrimination of unitaries, quantum speed limits and a Gaussian Solovay-Kitaev theorem",
+    "year": "2021"
+  },
   "ErrorCraft24": {
     "arxiv_id": "2405.15565",
     "authors": [
@@ -617,6 +653,23 @@
     "title": "Efficient synthesis of probabilistic quantum circuits with fallback",
     "year": "2015"
   },
+  "FermionJw26": {
+    "arxiv_id": "2601.07890",
+    "authors": [
+      "Yu-Hao Chen",
+      "Renata Wong"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/FermionJw26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.FermionJw26.TwoOrbitalSigns"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Quantum circuit synthesis for fermionic excitations in coupled cluster theory",
+    "year": "2026"
+  },
   "FewerT25": {
     "arxiv_id": "2509.25702",
     "authors": [
@@ -632,6 +685,25 @@
     "theorems": 1,
     "title": "Unitary synthesis with fewer T gates",
     "year": "2025"
+  },
+  "FlagSynth26": {
+    "arxiv_id": "2603.20376",
+    "authors": [
+      "Korbinian Kottmann",
+      "David Wierichs",
+      "Guillermo Alonso-Linaje",
+      "Nathan Killoran"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/FlagSynth26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.FlagSynth26.FlagParameters"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Parameter-optimal unitary synthesis with flag decompositions",
+    "year": "2026"
   },
   "FloatGear13": {
     "arxiv_id": "1305.5528",
@@ -903,6 +975,23 @@
     "title": "Reducing Quantum Circuit Synthesis to #SAT",
     "year": "2025"
   },
+  "MultiMode25": {
+    "arxiv_id": "2502.13302",
+    "authors": [
+      "Philip Richerme"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1088/2058-9565/ade560",
+    "file": "metadata/papers/MultiMode25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.MultiMode25.SignedColumns"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Multi-Mode Global Driving of Trapped Ions for Quantum Circuit Synthesis",
+    "year": "2025"
+  },
   "MultiQudit15": {
     "arxiv_id": "1506.04394",
     "authors": [
@@ -1143,6 +1232,25 @@
     "title": "QFlowNet: Fast, Diverse, and Efficient Unitary Synthesis with Generative Flow Networks",
     "year": "2026"
   },
+  "Qfast21": {
+    "arxiv_id": "2103.07093",
+    "authors": [
+      "Ed Younis",
+      "Koushik Sen",
+      "Katherine Yelick",
+      "Costin Iancu"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/Qfast21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.Qfast21.PhaseAlignment"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "QFAST: Conflating Search and Numerical Optimization for Scalable Quantum Circuit Synthesis",
+    "year": "2021"
+  },
   "Qsyn24": {
     "arxiv_id": "2405.07197",
     "authors": [
@@ -1281,6 +1389,27 @@
     "title": "Architecture-Aware Synthesis of Phase Polynomials for NISQ Devices",
     "year": "2023"
   },
+  "SatOracle21": {
+    "arxiv_id": "2101.05430",
+    "authors": [
+      "Shuai Yang",
+      "Wei Zi",
+      "Bujiao Wu",
+      "Cheng Guo",
+      "Jialin Zhang",
+      "Xiaoming Sun"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/SatOracle21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SatOracle21.ClauseRestoration"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Efficient quantum circuit synthesis for SAT-oracle with limited ancillary qubit",
+    "year": "2022"
+  },
   "SelingerApprox": {
     "arxiv_id": "1212.6253",
     "authors": [
@@ -1391,6 +1520,30 @@
     "theorems": 3,
     "title": "Spin-orbit implementation of Solovay-Kitaev decomposition of single-qubit channels",
     "year": "2020"
+  },
+  "SynthSurvey24": {
+    "arxiv_id": "2407.00736",
+    "authors": [
+      "Ge Yan",
+      "Wenjie Wu",
+      "Yuheng Chen",
+      "Kaisen Pan",
+      "Xudong Lu",
+      "Zixiang Zhou",
+      "Yuhan Wang",
+      "Ruocheng Wang",
+      "Junchi Yan"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/SynthSurvey24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SynthSurvey24.ArchitectureCount"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Quantum Circuit Synthesis and Compilation Optimization: Overview and Prospects",
+    "year": "2025"
   },
   "TensorEncode20": {
     "arxiv_id": "2007.01417",

@@ -1,0 +1,66 @@
+{
+  "paper_id": "FermionJw26",
+  "source_sha256": "d4777a6001b92c2afc6ca82a58e67aad050dd6fb37ef04c650068b912d033921",
+  "library_commit": "ce0e8db7fdddb355b076d705f484409060a93eb9",
+  "consumer": "verification/Batch11Consumer.lean",
+  "source_version": "2601.07890v4",
+  "dimensions": {
+    "math": {
+      "target": "The Jordan–Wigner occupation string supplies the sign required for anticommutation of fermionic creation. The source develops single and double fermionic excitations and analyzes their implementations and gate use.",
+      "boundary": "§IV, Eqs. (9)–(11). For two orbital basis bits, exchanging the two signed creation actions negates the coefficient and gives identical final occupation bits. The many-orbital operator linearity and circuit construction remain open. Excitation operator and circuit constructions after §IV. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FermionJw26.creation_anticommutes": {
+              "coverage": "restricted",
+              "note": "For two orbital basis bits, exchanging the two signed creation actions negates the coefficient and gives identical final occupation bits. The many-orbital operator linearity and circuit construction remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The circuit derivations give concrete excitation layouts and gate costs, without an explicit asymptotic result for the proposed constructions.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The Jordan–Wigner occupation string supplies the sign required for anticommutation of fermionic creation. The source develops single and double fermionic excitations and analyzes their implementations and gate use.",
+      "boundary": "§IV, Eqs. (9)–(11). For two orbital basis bits, exchanging the two signed creation actions negates the coefficient and gives identical final occupation bits. The many-orbital operator linearity and circuit construction remain open. Excitation operator and circuit constructions after §IV. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FermionJw26.creation_anticommutes": {
+              "coverage": "restricted",
+              "note": "For two orbital basis bits, exchanging the two signed creation actions negates the coefficient and gives identical final occupation bits. The many-orbital operator linearity and circuit construction remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source develops single and double fermionic excitations and analyzes their implementations and gate use.",
+      "boundary": "Excitation operator and circuit constructions after §IV. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

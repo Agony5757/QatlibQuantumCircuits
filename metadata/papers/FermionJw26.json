@@ -1,0 +1,90 @@
+{
+  "id": "FermionJw26",
+  "cite_key": "FermionJw26",
+  "title": "Quantum circuit synthesis for fermionic excitations in coupled cluster theory",
+  "authors": [
+    "Yu-Hao Chen",
+    "Renata Wong"
+  ],
+  "year": "2026",
+  "arxiv_id": "2601.07890",
+  "summary": "Synthesizes fermionic excitation circuits for coupled-cluster theory using the Jordan–Wigner mapping.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2601.07890v4",
+    "version": "v4",
+    "sha256": "d4777a6001b92c2afc6ca82a58e67aad050dd6fb37ef04c650068b912d033921"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV, Eqs. (9)–(11)",
+      "statement": "The Jordan–Wigner occupation string supplies the sign required for anticommutation of fermionic creation.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Excitation operator and circuit constructions after §IV",
+      "statement": "The source develops single and double fermionic excitations and analyzes their implementations and gate use.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.FermionJw26.creation_anticommutes",
+      "claims": [
+        "c001"
+      ],
+      "note": "For two orbital basis bits, exchanging the two signed creation actions negates the coefficient and gives identical final occupation bits. The many-orbital operator linearity and circuit construction remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The Jordan–Wigner occupation string supplies the sign required for anticommutation of fermionic creation. The source develops single and double fermionic excitations and analyzes their implementations and gate use.",
+      "boundary": "§IV, Eqs. (9)–(11). For two orbital basis bits, exchanging the two signed creation actions negates the coefficient and gives identical final occupation bits. The many-orbital operator linearity and circuit construction remain open. Excitation operator and circuit constructions after §IV. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FermionJw26.creation_anticommutes",
+          "coverage": "restricted",
+          "note": "For two orbital basis bits, exchanging the two signed creation actions negates the coefficient and gives identical final occupation bits. The many-orbital operator linearity and circuit construction remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The circuit derivations give concrete excitation layouts and gate costs, without an explicit asymptotic result for the proposed constructions."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The Jordan–Wigner occupation string supplies the sign required for anticommutation of fermionic creation. The source develops single and double fermionic excitations and analyzes their implementations and gate use.",
+      "boundary": "§IV, Eqs. (9)–(11). For two orbital basis bits, exchanging the two signed creation actions negates the coefficient and gives identical final occupation bits. The many-orbital operator linearity and circuit construction remain open. Excitation operator and circuit constructions after §IV. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FermionJw26.creation_anticommutes",
+          "coverage": "restricted",
+          "note": "For two orbital basis bits, exchanging the two signed creation actions negates the coefficient and gives identical final occupation bits. The many-orbital operator linearity and circuit construction remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source develops single and double fermionic excitations and analyzes their implementations and gate use.",
+      "boundary": "Excitation operator and circuit constructions after §IV. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ce0e8db7fdddb355b076d705f484409060a93eb9"
+  }
+}

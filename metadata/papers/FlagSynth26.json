@@ -1,0 +1,137 @@
+{
+  "id": "FlagSynth26",
+  "cite_key": "FlagSynth26",
+  "title": "Parameter-optimal unitary synthesis with flag decompositions",
+  "authors": [
+    "Korbinian Kottmann",
+    "David Wierichs",
+    "Guillermo Alonso-Linaje",
+    "Nathan Killoran"
+  ],
+  "year": "2026",
+  "arxiv_id": "2603.20376",
+  "summary": "Decomposes a unitary into a complete-flag representation and a diagonal part with parameter-optimal constructions.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2603.20376v1",
+    "version": "v1",
+    "sha256": "a8c5c3836e2ca42990face637e2a441b26c88ba1f407568eff50d478fa33866b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Introduction and Figure 1, flag and diagonal parameter budgets",
+      "statement": "The complete flag and the diagonal phase together give the unitary parameter count, with flag budget 4^n minus 2^n and diagonal budget 2^n.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Flag decomposition and circuit constructions, including selective de-multiplexing",
+      "statement": "The source constructs parameter-optimal circuits and compares their entangling-gate and implementation resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.FlagSynth26.flag_stage_count",
+      "claims": [
+        "c001"
+      ],
+      "note": "Summing the twice-indexed stage budgets gives the dimension product for every finite dimension."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.FlagSynth26.qubit_parameter_split",
+      "claims": [
+        "c001"
+      ],
+      "note": "For dimension 2^n the two arithmetic budgets equal the source's formulas. The manifold dimension and circuit optimality arguments are separate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The complete flag and the diagonal phase together give the unitary parameter count, with flag budget 4^n minus 2^n and diagonal budget 2^n. The source constructs parameter-optimal circuits and compares their entangling-gate and implementation resources.",
+      "boundary": "Introduction and Figure 1, flag and diagonal parameter budgets. Summing the twice-indexed stage budgets gives the dimension product for every finite dimension. For dimension 2^n the two arithmetic budgets equal the source's formulas. The manifold dimension and circuit optimality arguments are separate. Flag decomposition and circuit constructions, including selective de-multiplexing. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FlagSynth26.flag_stage_count",
+          "coverage": "restricted",
+          "note": "Summing the twice-indexed stage budgets gives the dimension product for every finite dimension."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FlagSynth26.qubit_parameter_split",
+          "coverage": "restricted",
+          "note": "For dimension 2^n the two arithmetic budgets equal the source's formulas. The manifold dimension and circuit optimality arguments are separate."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "The complete flag and the diagonal phase together give the unitary parameter count, with flag budget 4^n minus 2^n and diagonal budget 2^n. The source constructs parameter-optimal circuits and compares their entangling-gate and implementation resources.",
+      "boundary": "Introduction and Figure 1, flag and diagonal parameter budgets. Summing the twice-indexed stage budgets gives the dimension product for every finite dimension. For dimension 2^n the two arithmetic budgets equal the source's formulas. The manifold dimension and circuit optimality arguments are separate. Flag decomposition and circuit constructions, including selective de-multiplexing. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FlagSynth26.flag_stage_count",
+          "coverage": "restricted",
+          "note": "Summing the twice-indexed stage budgets gives the dimension product for every finite dimension."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FlagSynth26.qubit_parameter_split",
+          "coverage": "restricted",
+          "note": "For dimension 2^n the two arithmetic budgets equal the source's formulas. The manifold dimension and circuit optimality arguments are separate."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The complete flag and the diagonal phase together give the unitary parameter count, with flag budget 4^n minus 2^n and diagonal budget 2^n. The source constructs parameter-optimal circuits and compares their entangling-gate and implementation resources.",
+      "boundary": "Introduction and Figure 1, flag and diagonal parameter budgets. Summing the twice-indexed stage budgets gives the dimension product for every finite dimension. For dimension 2^n the two arithmetic budgets equal the source's formulas. The manifold dimension and circuit optimality arguments are separate. Flag decomposition and circuit constructions, including selective de-multiplexing. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FlagSynth26.flag_stage_count",
+          "coverage": "restricted",
+          "note": "Summing the twice-indexed stage budgets gives the dimension product for every finite dimension."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FlagSynth26.qubit_parameter_split",
+          "coverage": "restricted",
+          "note": "For dimension 2^n the two arithmetic budgets equal the source's formulas. The manifold dimension and circuit optimality arguments are separate."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The complete flag and the diagonal phase together give the unitary parameter count, with flag budget 4^n minus 2^n and diagonal budget 2^n. The source constructs parameter-optimal circuits and compares their entangling-gate and implementation resources.",
+      "boundary": "Introduction and Figure 1, flag and diagonal parameter budgets. Summing the twice-indexed stage budgets gives the dimension product for every finite dimension. For dimension 2^n the two arithmetic budgets equal the source's formulas. The manifold dimension and circuit optimality arguments are separate. Flag decomposition and circuit constructions, including selective de-multiplexing. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FlagSynth26.flag_stage_count",
+          "coverage": "restricted",
+          "note": "Summing the twice-indexed stage budgets gives the dimension product for every finite dimension."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FlagSynth26.qubit_parameter_split",
+          "coverage": "restricted",
+          "note": "For dimension 2^n the two arithmetic budgets equal the source's formulas. The manifold dimension and circuit optimality arguments are separate."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ce0e8db7fdddb355b076d705f484409060a93eb9"
+  }
+}

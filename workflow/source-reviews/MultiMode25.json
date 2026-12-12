@@ -1,0 +1,95 @@
+{
+  "paper_id": "MultiMode25",
+  "source_sha256": "d4f00948f6a1cc4e790a422558d6728bf42088dc85a91a2fca6daeea31209157",
+  "library_commit": "ce0e8db7fdddb355b076d705f484409060a93eb9",
+  "consumer": "verification/Batch11Consumer.lean",
+  "source_version": "2502.13302v2",
+  "dimensions": {
+    "math": {
+      "target": "Signed coupling coefficients can be represented by nonnegative coefficients on positive and negative copies of each column, using an absolute-weight cost. The source constructs target coupling schedules, optimizes elapsed time, and analyzes scaling and examples.",
+      "boundary": "§III, nonnegative coefficients for opposite coupling columns. The canonical nonnegative split preserves the finite linear combination and has total weight equal to the coefficient absolute values. Any nonnegative split of signed coefficients has total weight at least the sum of absolute values. §§III–V, linear program and implementation analysis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.MultiMode25.canonical_split": {
+              "coverage": "full",
+              "note": "The canonical nonnegative split preserves the finite linear combination and has total weight equal to the coefficient absolute values."
+            },
+            "QatlibQuantumCircuits.MultiMode25.split_cost_lower": {
+              "coverage": "full",
+              "note": "Any nonnegative split of signed coefficients has total weight at least the sum of absolute values."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source constructs target coupling schedules, optimizes elapsed time, and analyzes scaling and examples.",
+      "boundary": "§§III–V, linear program and implementation analysis. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Signed coupling coefficients can be represented by nonnegative coefficients on positive and negative copies of each column, using an absolute-weight cost. The source constructs target coupling schedules, optimizes elapsed time, and analyzes scaling and examples.",
+      "boundary": "§III, nonnegative coefficients for opposite coupling columns. The canonical nonnegative split preserves the finite linear combination and has total weight equal to the coefficient absolute values. Any nonnegative split of signed coefficients has total weight at least the sum of absolute values. §§III–V, linear program and implementation analysis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.MultiMode25.canonical_split": {
+              "coverage": "full",
+              "note": "The canonical nonnegative split preserves the finite linear combination and has total weight equal to the coefficient absolute values."
+            },
+            "QatlibQuantumCircuits.MultiMode25.split_cost_lower": {
+              "coverage": "full",
+              "note": "Any nonnegative split of signed coefficients has total weight at least the sum of absolute values."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Signed coupling coefficients can be represented by nonnegative coefficients on positive and negative copies of each column, using an absolute-weight cost. The source constructs target coupling schedules, optimizes elapsed time, and analyzes scaling and examples.",
+      "boundary": "§III, nonnegative coefficients for opposite coupling columns. The canonical nonnegative split preserves the finite linear combination and has total weight equal to the coefficient absolute values. Any nonnegative split of signed coefficients has total weight at least the sum of absolute values. §§III–V, linear program and implementation analysis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.MultiMode25.canonical_split": {
+              "coverage": "full",
+              "note": "The canonical nonnegative split preserves the finite linear combination and has total weight equal to the coefficient absolute values."
+            },
+            "QatlibQuantumCircuits.MultiMode25.split_cost_lower": {
+              "coverage": "full",
+              "note": "Any nonnegative split of signed coefficients has total weight at least the sum of absolute values."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

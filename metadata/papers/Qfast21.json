@@ -1,0 +1,109 @@
+{
+  "id": "Qfast21",
+  "cite_key": "Qfast21",
+  "title": "QFAST: Conflating Search and Numerical Optimization for Scalable Quantum Circuit Synthesis",
+  "authors": [
+    "Ed Younis",
+    "Koushik Sen",
+    "Katherine Yelick",
+    "Costin Iancu"
+  ],
+  "year": "2021",
+  "arxiv_id": "2103.07093",
+  "summary": "Combines architecture search and continuous optimization for unitary synthesis.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2103.07093v1",
+    "version": "v1",
+    "sha256": "0c86cf41883cfb3d73df877658c14107874db4ead2f224c71828eb201c90bf0d"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4.4, phase-tolerant trace distance",
+      "statement": "Replacing the real trace overlap by its absolute value permits optimal alignment of the global phase.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§4–5, synthesis, recombination and benchmarks",
+      "statement": "The source specifies the block search, optimization and recombination procedures and evaluates gate counts, parallelism and compilation time.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.Qfast21.real_overlap_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "For every complex overlap, no unit-modulus scalar makes its real part exceed the absolute overlap."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Qfast21.exists_aligning_phase",
+      "claims": [
+        "c001"
+      ],
+      "note": "A unit-modulus scalar attains the upper bound for all overlaps, including zero."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Replacing the real trace overlap by its absolute value permits optimal alignment of the global phase. The source specifies the block search, optimization and recombination procedures and evaluates gate counts, parallelism and compilation time.",
+      "boundary": "§4.4, phase-tolerant trace distance. For every complex overlap, no unit-modulus scalar makes its real part exceed the absolute overlap. A unit-modulus scalar attains the upper bound for all overlaps, including zero. §§4–5, synthesis, recombination and benchmarks. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Qfast21.exists_aligning_phase",
+          "coverage": "full",
+          "note": "A unit-modulus scalar attains the upper bound for all overlaps, including zero."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Qfast21.real_overlap_le",
+          "coverage": "full",
+          "note": "For every complex overlap, no unit-modulus scalar makes its real part exceed the absolute overlap."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source evaluates finite synthesis scalability without proving asymptotic behavior for the proposed compiler."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Replacing the real trace overlap by its absolute value permits optimal alignment of the global phase. The source specifies the block search, optimization and recombination procedures and evaluates gate counts, parallelism and compilation time.",
+      "boundary": "§4.4, phase-tolerant trace distance. For every complex overlap, no unit-modulus scalar makes its real part exceed the absolute overlap. A unit-modulus scalar attains the upper bound for all overlaps, including zero. §§4–5, synthesis, recombination and benchmarks. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Qfast21.exists_aligning_phase",
+          "coverage": "full",
+          "note": "A unit-modulus scalar attains the upper bound for all overlaps, including zero."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Qfast21.real_overlap_le",
+          "coverage": "full",
+          "note": "For every complex overlap, no unit-modulus scalar makes its real part exceed the absolute overlap."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source specifies the block search, optimization and recombination procedures and evaluates gate counts, parallelism and compilation time.",
+      "boundary": "§§4–5, synthesis, recombination and benchmarks. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ce0e8db7fdddb355b076d705f484409060a93eb9"
+  }
+}

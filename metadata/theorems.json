@@ -590,6 +590,38 @@
     "statement": "theorem threshold_iff : ∀ {γ : ℝ}, 0 < γ → ∀ (n : ℕ), ⌈3 * Real.pi / 2 / γ⌉₊ ≤ n ↔ 3 * Real.pi / 2 ≤ ↑n * γ",
     "statement_sha256": "841c087bbbe23dd0f4ff8c954002f25e101e23219760fec0bcabd3f8505a9fcd"
   },
+  "QatlibQuantumCircuits.CubicSk23.higherCommutatorWord_length": {
+    "file": "QatlibQuantumCircuits/Papers/CubicSk23/ShortCommutator.lean",
+    "module": "QatlibQuantumCircuits.Papers.CubicSk23.ShortCommutator",
+    "note": "The displayed word uses fourteen letters.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CubicSk23"
+      }
+    ],
+    "statement": "theorem higherCommutatorWord_length : ∀ {G : Type u_1} [inst : Group G] (f g h : G), (QatlibQuantumCircuits.CubicSk23.higherCommutatorWord f g h).length = 14",
+    "statement_sha256": "bf6cbcf468f1677049b92f4d415a3a45768eb9c37ae7727a357247ce869d9219"
+  },
+  "QatlibQuantumCircuits.CubicSk23.higherCommutatorWord_prod": {
+    "file": "QatlibQuantumCircuits/Papers/CubicSk23/ShortCommutator.lean",
+    "module": "QatlibQuantumCircuits.Papers.CubicSk23.ShortCommutator",
+    "note": "The shorter word has the same group product as the higher commutator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CubicSk23"
+      }
+    ],
+    "statement": "theorem higherCommutatorWord_prod : ∀ {G : Type u_1} [inst : Group G] (f g h : G),\n  (QatlibQuantumCircuits.CubicSk23.higherCommutatorWord f g h).prod =\n    QatlibQuantumCircuits.CubicSk23.bracket (QatlibQuantumCircuits.CubicSk23.bracket f g)\n      (QatlibQuantumCircuits.CubicSk23.bracket g h)",
+    "statement_sha256": "993930a5b68ea83f1c467680873abcc971d219cd0adfc482bbc238029a649766"
+  },
   "QatlibQuantumCircuits.DavioLayout25.davio_cofactor": {
     "file": "QatlibQuantumCircuits/Papers/DavioLayout25/Expansion.lean",
     "module": "QatlibQuantumCircuits.Papers.DavioLayout25.Expansion",
@@ -926,6 +958,22 @@
     "statement": "theorem logical_assignment_counts : ∀ (m n : ℕ), Fintype.card (Fin n → Fin m) = m ^ n ∧ Fintype.card ((Fin n → Fin m) → Fin m) = m ^ m ^ n",
     "statement_sha256": "ac3b09048a94a9a9492cbdec1327877ea87a1745a9fecf33dd1c6187d8662d6e"
   },
+  "QatlibQuantumCircuits.EnergySk20.time_lower_bound": {
+    "file": "QatlibQuantumCircuits/Papers/EnergySk20/TimeBound.lean",
+    "module": "QatlibQuantumCircuits.Papers.EnergySk20.TimeBound",
+    "note": "An upper bound on separation by a square-root and linear function of\ntime yields the corresponding lower bound on the time to separate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "EnergySk20"
+      }
+    ],
+    "statement": "theorem time_lower_bound : ∀ (a b separation duration : ℝ),\n  0 ≤ a →\n    0 < b →\n      0 ≤ separation →\n        0 ≤ duration →\n          separation ≤ a * √duration + b * duration → ((√(a ^ 2 + 4 * b * separation) - a) / (2 * b)) ^ 2 ≤ duration",
+    "statement_sha256": "d7d85ca6981d0808e2eece6310d2dfe70bfeda0564e0a6ffe8d013304eceb283"
+  },
   "QatlibQuantumCircuits.ErrorCraft24.axis_pair_offDiagonal": {
     "file": "QatlibQuantumCircuits/Papers/ErrorCraft24/SignedOuterPair.lean",
     "module": "QatlibQuantumCircuits.Papers.ErrorCraft24.SignedOuterPair",
@@ -1022,6 +1070,22 @@
     "statement": "theorem expectedCost_closed : ∀ (q c f : ℝ),\n  q ≠ 1 → ∀ (n : ℕ), QatlibQuantumCircuits.Fallback14.expectedCost q c f n = c / (1 - q) + q ^ n * (f - c / (1 - q))",
     "statement_sha256": "3df2b58db6521a4598ffd1a2af74ffc80891217cc6f0f74a08814717ada56c9b"
   },
+  "QatlibQuantumCircuits.FermionJw26.creation_anticommutes": {
+    "file": "QatlibQuantumCircuits/Papers/FermionJw26/TwoOrbitalSigns.lean",
+    "module": "QatlibQuantumCircuits.Papers.FermionJw26.TwoOrbitalSigns",
+    "note": "Exchanging the two Jordan–Wigner creation operators reverses the signed\ncoefficient on every occupation basis state.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FermionJw26"
+      }
+    ],
+    "statement": "theorem creation_anticommutes : ∀ (x : QatlibQuantumCircuits.FermionJw26.Occupation),\n  (QatlibQuantumCircuits.FermionJw26.compose QatlibQuantumCircuits.FermionJw26.createFirst\n          QatlibQuantumCircuits.FermionJw26.createSecond x).1 =\n      -(QatlibQuantumCircuits.FermionJw26.compose QatlibQuantumCircuits.FermionJw26.createSecond\n            QatlibQuantumCircuits.FermionJw26.createFirst x).1 ∧\n    (QatlibQuantumCircuits.FermionJw26.compose QatlibQuantumCircuits.FermionJw26.createFirst\n          QatlibQuantumCircuits.FermionJw26.createSecond x).2 =\n      (QatlibQuantumCircuits.FermionJw26.compose QatlibQuantumCircuits.FermionJw26.createSecond\n          QatlibQuantumCircuits.FermionJw26.createFirst x).2",
+    "statement_sha256": "bc4bc1f074ee0b579e9d49d1be8145a2fa32eb346b0391a90f3f818f9696f4ab"
+  },
   "QatlibQuantumCircuits.FewerT25.nonlinear_monomial_count": {
     "file": "QatlibQuantumCircuits/Papers/FewerT25/MonomialCount.lean",
     "module": "QatlibQuantumCircuits.Papers.FewerT25.MonomialCount",
@@ -1037,6 +1101,38 @@
     ],
     "statement": "theorem nonlinear_monomial_count : ∀ (qubits : ℕ), ∑ degree ∈ Finset.Ico 2 (qubits + 1), qubits.choose degree = 2 ^ qubits - qubits - 1",
     "statement_sha256": "14c5f0e9de0c84ff4c8b85905b6a83cdcb71bd86b775eb5d021a13840c700e43"
+  },
+  "QatlibQuantumCircuits.FlagSynth26.flag_stage_count": {
+    "file": "QatlibQuantumCircuits/Papers/FlagSynth26/FlagParameters.lean",
+    "module": "QatlibQuantumCircuits.Papers.FlagSynth26.FlagParameters",
+    "note": "Summing two real parameters per preceding pair yields the complete-flag\nparameter budget in dimension `dimension`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FlagSynth26"
+      }
+    ],
+    "statement": "theorem flag_stage_count : ∀ (dimension : ℕ), ∑ i ∈ Finset.range dimension, 2 * i = dimension * (dimension - 1)",
+    "statement_sha256": "bd3ef62d2073cad6af0d23c2171d1ab59757b8a7455fb45204f51f34782c7077"
+  },
+  "QatlibQuantumCircuits.FlagSynth26.qubit_parameter_split": {
+    "file": "QatlibQuantumCircuits/Papers/FlagSynth26/FlagParameters.lean",
+    "module": "QatlibQuantumCircuits.Papers.FlagSynth26.FlagParameters",
+    "note": "For qubit dimension the flag budget and diagonal budget together give\nthe full unitary parameter count.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FlagSynth26"
+      }
+    ],
+    "statement": "theorem qubit_parameter_split : ∀ (qubits : ℕ),\n  ∑ i ∈ Finset.range (2 ^ qubits), 2 * i = 4 ^ qubits - 2 ^ qubits ∧\n    ∑ i ∈ Finset.range (2 ^ qubits), 2 * i + 2 ^ qubits = 4 ^ qubits",
+    "statement_sha256": "f575a51e3ee423dc6b55a1e012b17a7f42883027738647f9bacb99a495c8453b"
   },
   "QatlibQuantumCircuits.FloatGear13.success_bounds": {
     "file": "QatlibQuantumCircuits/Papers/FloatGear13/GearboxSuccess.lean",
@@ -1502,6 +1598,38 @@
     "statement": "theorem identity_closure : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (A : Matrix ι ι ℂ),\n  QatlibQuantumCircuits.ModelCount25.closedWeight A 1 = A.trace",
     "statement_sha256": "4af0f9084ac2a6f8bee7bbc2f688944f2abec431b7a74d9a15c020a521c26105"
   },
+  "QatlibQuantumCircuits.MultiMode25.canonical_split": {
+    "file": "QatlibQuantumCircuits/Papers/MultiMode25/SignedColumns.lean",
+    "module": "QatlibQuantumCircuits.Papers.MultiMode25.SignedColumns",
+    "note": "The canonical nonnegative split over opposite columns preserves both the\nlinear target and the sum of absolute coefficient values.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiMode25"
+      }
+    ],
+    "statement": "theorem canonical_split : ∀ {ι : Type u_1} {V : Type u_2} [inst : Fintype ι] [inst_1 : AddCommGroup V] [inst_2 : Module ℝ V] (columns : ι → V)\n  (coefficient : ι → ℝ),\n  ∑ i, (max (coefficient i) 0 • columns i + max (-coefficient i) 0 • -columns i) = ∑ i, coefficient i • columns i ∧\n    ∑ i, (max (coefficient i) 0 + max (-coefficient i) 0) = ∑ i, |coefficient i|",
+    "statement_sha256": "1dd9feeda45d45ff0b927012032133fadd0fd3fbdc5f1b0ac8e95bbb3931264a"
+  },
+  "QatlibQuantumCircuits.MultiMode25.split_cost_lower": {
+    "file": "QatlibQuantumCircuits/Papers/MultiMode25/SignedColumns.lean",
+    "module": "QatlibQuantumCircuits.Papers.MultiMode25.SignedColumns",
+    "note": "No nonnegative split can have a smaller total weight than the original\nsum of absolute coefficients.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiMode25"
+      }
+    ],
+    "statement": "theorem split_cost_lower : ∀ {ι : Type u_1} [inst : Fintype ι] (positive negative : ι → ℝ),\n  (∀ (i : ι), 0 ≤ positive i) →\n    (∀ (i : ι), 0 ≤ negative i) → ∑ i, |positive i - negative i| ≤ ∑ i, (positive i + negative i)",
+    "statement_sha256": "c7f546b39665c6f74824bbe7239ba6baec08f21694a5c93470097840b51aaf95"
+  },
   "QatlibQuantumCircuits.MultiQudit15.controlledZ_swap": {
     "file": "QatlibQuantumCircuits/Papers/MultiQudit15/ControlledZ.lean",
     "module": "QatlibQuantumCircuits.Papers.MultiQudit15.ControlledZ",
@@ -1918,6 +2046,38 @@
     "statement": "theorem residual_step : ∀ {G : Type u_1} [inst : Group G] (target candidate gate : G),\n  QatlibQuantumCircuits.QFlowNet26.residual target (gate * candidate) =\n    QatlibQuantumCircuits.QFlowNet26.residual target candidate * gate⁻¹",
     "statement_sha256": "d373e66f92db5c20a843ae1d779de73ce63b2f2b613bdec4322a18db332195f5"
   },
+  "QatlibQuantumCircuits.Qfast21.exists_aligning_phase": {
+    "file": "QatlibQuantumCircuits/Papers/Qfast21/PhaseAlignment.lean",
+    "module": "QatlibQuantumCircuits.Papers.Qfast21.PhaseAlignment",
+    "note": "A unit-modulus phase can attain the absolute overlap, including the\nzero-overlap case.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Qfast21"
+      }
+    ],
+    "statement": "theorem exists_aligning_phase : ∀ (overlap : ℂ), ∃ phase, ‖phase‖ = 1 ∧ (overlap * phase).re = ‖overlap‖",
+    "statement_sha256": "a701470b0c2b5e894a12ee0735ecd423dc52570fc83001709606981c7de3ddc8"
+  },
+  "QatlibQuantumCircuits.Qfast21.real_overlap_le": {
+    "file": "QatlibQuantumCircuits/Papers/Qfast21/PhaseAlignment.lean",
+    "module": "QatlibQuantumCircuits.Papers.Qfast21.PhaseAlignment",
+    "note": "An arbitrary unit-modulus phase cannot make the real overlap exceed the\nabsolute overlap.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Qfast21"
+      }
+    ],
+    "statement": "theorem real_overlap_le : ∀ (overlap phase : ℂ), ‖phase‖ = 1 → (overlap * phase).re ≤ ‖overlap‖",
+    "statement_sha256": "0d9dec21596d1c31dc7308b6a549ae9a4d45ca8e58a06c4f3a88f7dd514787c3"
+  },
   "QatlibQuantumCircuits.Qsyn24.equivalence_iff": {
     "file": "QatlibQuantumCircuits/Papers/Qsyn24/ComposeInverse.lean",
     "module": "QatlibQuantumCircuits.Papers.Qsyn24.ComposeInverse",
@@ -2045,6 +2205,38 @@
     ],
     "statement": "theorem transpose_parity : ∀ {V : Type u_1} [inst : DecidableEq V] (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  g.parity.transpose = { control := g.target, target := g.control, distinct := ⋯ }.parity",
     "statement_sha256": "7c70364ec9d5249562606d6132dbedb0245d42e4bd8ea7cc1de04b6f0b396d7b"
+  },
+  "QatlibQuantumCircuits.SatOracle21.loadFlags_twice": {
+    "file": "QatlibQuantumCircuits/Papers/SatOracle21/ClauseRestoration.lean",
+    "module": "QatlibQuantumCircuits.Papers.SatOracle21.ClauseRestoration",
+    "note": "Applying the same loading operation twice restores any scratch register.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SatOracle21"
+      }
+    ],
+    "statement": "theorem loadFlags_twice : ∀ {n : ℕ} (flags scratch : Fin n → Bool),\n  QatlibQuantumCircuits.SatOracle21.loadFlags flags (QatlibQuantumCircuits.SatOracle21.loadFlags flags scratch) =\n    scratch",
+    "statement_sha256": "e58ac05e8377388b0182c2b08edfbb2ef5c93981592e3be46ac0d20b999730de"
+  },
+  "QatlibQuantumCircuits.SatOracle21.query_clean": {
+    "file": "QatlibQuantumCircuits/Papers/SatOracle21/ClauseRestoration.lean",
+    "module": "QatlibQuantumCircuits.Papers.SatOracle21.ClauseRestoration",
+    "note": "For a clean scratch register the resulting bit is the conjunction\nquery, with the scratch register restored.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SatOracle21"
+      }
+    ],
+    "statement": "theorem query_clean : ∀ {n : ℕ} (flags : Fin n → Bool) (target : Bool),\n  QatlibQuantumCircuits.SatOracle21.query flags (fun x => false) target =\n    (fun x => false, target ^^ decide (∀ (i : Fin n), flags i = true))",
+    "statement_sha256": "ca8446c8554b9297b48714244427a03fef3439a9ba0728a9e8712c5d8890305d"
   },
   "QatlibQuantumCircuits.SelingerApprox.norm_remainder": {
     "file": "QatlibQuantumCircuits/Papers/SelingerApprox/TwistedNorm.lean",
@@ -2285,6 +2477,22 @@
     ],
     "statement": "theorem bitFlip_trace : ∀ (probability : ℝ) (state : Matrix (Fin 2) (Fin 2) ℂ),\n  (QatlibQuantumCircuits.SpinOrbit20.bitFlip probability state).trace = state.trace",
     "statement_sha256": "f4920a458cd5e4992ebbd6dfcd32cb91c28dde7bbafa2e3db26f3b48e5114e4d"
+  },
+  "QatlibQuantumCircuits.SynthSurvey24.architecture_card": {
+    "file": "QatlibQuantumCircuits/Papers/SynthSurvey24/ArchitectureCount.lean",
+    "module": "QatlibQuantumCircuits.Papers.SynthSurvey24.ArchitectureCount",
+    "note": "A gate choice for every qubit and layer gives exactly the search-space\ncardinality stated for the survey's unfiltered model.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SynthSurvey24"
+      }
+    ],
+    "statement": "theorem architecture_card : ∀ {Gate : Type u_1} [inst : Fintype Gate] (qubits layers : ℕ),\n  Fintype.card (Fin qubits → Fin layers → Gate) = Fintype.card Gate ^ (qubits * layers)",
+    "statement_sha256": "59c067e6133cc9120898929cf99f310de6545a87257b2808f3bbf2077e1bc6fe"
   },
   "QatlibQuantumCircuits.TensorEncode20.compress_tensor": {
     "file": "QatlibQuantumCircuits/Papers/TensorEncode20/Compression.lean",
