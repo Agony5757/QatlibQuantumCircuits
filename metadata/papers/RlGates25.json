@@ -1,0 +1,126 @@
+{
+  "id": "RlGates25",
+  "cite_key": "RlGates25",
+  "title": "Reinforcement Learning Based Quantum Circuit Optimization via ZX-Calculus",
+  "authors": [
+    "Jordi Riu",
+    "Jan Nogué",
+    "Gerard Vilaplana",
+    "Artur Garcia-Saez",
+    "Marta P. Estarellas"
+  ],
+  "year": "2025",
+  "arxiv_id": "2312.11597",
+  "doi": "10.22331/q-2025-05-28-1758",
+  "summary": "Trains a reinforcement learning agent to optimize circuits via ZX diagram transformations.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2312.11597v4",
+    "version": "v4",
+    "sha256": "6af01d91b10b8567e7299d660e4b1cf4e696ab41539fefc5bdfa1f8d8e4c562e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.3.2, reward and trajectory selection",
+      "statement": "The gate-count reduction is normalized, and the best circuit encountered during an episode may be returned.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Training, circuit extraction and experiments",
+      "statement": "The source presents the agent, extraction procedure and empirical gate-count and performance comparisons.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RlGates25.incumbent_le_seen",
+      "claims": [
+        "c001"
+      ],
+      "note": "A finite minimum accumulator is no worse than the initial count or any visited count."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RlGates25.normalized_reward_order",
+      "claims": [
+        "c001"
+      ],
+      "note": "For a fixed source and positive normalizer, ranking normalized rewards exactly reverses the order of resulting gate counts."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The gate-count reduction is normalized, and the best circuit encountered during an episode may be returned. The source presents the agent, extraction procedure and empirical gate-count and performance comparisons.",
+      "boundary": "§3.3.2, reward and trajectory selection. A finite minimum accumulator is no worse than the initial count or any visited count. For a fixed source and positive normalizer, ranking normalized rewards exactly reverses the order of resulting gate counts. Training, circuit extraction and experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RlGates25.incumbent_le_seen",
+          "coverage": "restricted",
+          "note": "A finite minimum accumulator is no worse than the initial count or any visited count."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RlGates25.normalized_reward_order",
+          "coverage": "restricted",
+          "note": "For a fixed source and positive normalizer, ranking normalized rewards exactly reverses the order of resulting gate counts."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source presents the agent, extraction procedure and empirical gate-count and performance comparisons.",
+      "boundary": "Training, circuit extraction and experiments. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The gate-count reduction is normalized, and the best circuit encountered during an episode may be returned. The source presents the agent, extraction procedure and empirical gate-count and performance comparisons.",
+      "boundary": "§3.3.2, reward and trajectory selection. A finite minimum accumulator is no worse than the initial count or any visited count. For a fixed source and positive normalizer, ranking normalized rewards exactly reverses the order of resulting gate counts. Training, circuit extraction and experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RlGates25.incumbent_le_seen",
+          "coverage": "restricted",
+          "note": "A finite minimum accumulator is no worse than the initial count or any visited count."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RlGates25.normalized_reward_order",
+          "coverage": "restricted",
+          "note": "For a fixed source and positive normalizer, ranking normalized rewards exactly reverses the order of resulting gate counts."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The gate-count reduction is normalized, and the best circuit encountered during an episode may be returned. The source presents the agent, extraction procedure and empirical gate-count and performance comparisons.",
+      "boundary": "§3.3.2, reward and trajectory selection. A finite minimum accumulator is no worse than the initial count or any visited count. For a fixed source and positive normalizer, ranking normalized rewards exactly reverses the order of resulting gate counts. Training, circuit extraction and experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RlGates25.incumbent_le_seen",
+          "coverage": "restricted",
+          "note": "A finite minimum accumulator is no worse than the initial count or any visited count."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RlGates25.normalized_reward_order",
+          "coverage": "restricted",
+          "note": "For a fixed source and positive normalizer, ranking normalized rewards exactly reverses the order of resulting gate counts."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d381dbd8eb0a966d12089fd0f839f5367cf49d75"
+  }
+}

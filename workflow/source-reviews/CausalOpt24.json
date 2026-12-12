@@ -1,0 +1,81 @@
+{
+  "paper_id": "CausalOpt24",
+  "source_sha256": "a98ec56ca347cb4ddca0669b8cf1301738a4c39db9156417ad72bf810e8f2ce8",
+  "library_commit": "d381dbd8eb0a966d12089fd0f839f5367cf49d75",
+  "consumer": "verification/Batch25Consumer.lean",
+  "source_version": "2312.02793v2",
+  "dimensions": {
+    "math": {
+      "target": "Restricting an open graph to a vertex subset inherits the successor and causal order wherever the successor stays in the subset. The source develops flow criteria for diagram rewrites, circuit extraction and resource benchmarks.",
+      "boundary": "Definitions 11 and 18 and Theorem 20, induced causal successor. Adjacency and the order implication force the successor to be injective on the active vertices. The induced subgraph inherits the required adjacency and partial-order conditions on the active set. Input and output boundary definitions and full optimization remain open. Flow-preserving graph transformations, extraction and comparison. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CausalOpt24.successor_injective": {
+              "coverage": "restricted",
+              "note": "Adjacency and the order implication force the successor to be injective on the active vertices."
+            },
+            "QatlibQuantumCircuits.CausalOpt24.induced_causal_conditions": {
+              "coverage": "restricted",
+              "note": "The induced subgraph inherits the required adjacency and partial-order conditions on the active set. Input and output boundary definitions and full optimization remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source develops flow criteria for diagram rewrites, circuit extraction and resource benchmarks.",
+      "boundary": "Flow-preserving graph transformations, extraction and comparison. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Restricting an open graph to a vertex subset inherits the successor and causal order wherever the successor stays in the subset. The source develops flow criteria for diagram rewrites, circuit extraction and resource benchmarks.",
+      "boundary": "Definitions 11 and 18 and Theorem 20, induced causal successor. Adjacency and the order implication force the successor to be injective on the active vertices. The induced subgraph inherits the required adjacency and partial-order conditions on the active set. Input and output boundary definitions and full optimization remain open. Flow-preserving graph transformations, extraction and comparison. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CausalOpt24.successor_injective": {
+              "coverage": "restricted",
+              "note": "Adjacency and the order implication force the successor to be injective on the active vertices."
+            },
+            "QatlibQuantumCircuits.CausalOpt24.induced_causal_conditions": {
+              "coverage": "restricted",
+              "note": "The induced subgraph inherits the required adjacency and partial-order conditions on the active set. Input and output boundary definitions and full optimization remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source develops flow criteria for diagram rewrites, circuit extraction and resource benchmarks.",
+      "boundary": "Flow-preserving graph transformations, extraction and comparison. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

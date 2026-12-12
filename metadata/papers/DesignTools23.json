@@ -1,0 +1,114 @@
+{
+  "id": "DesignTools23",
+  "cite_key": "DesignTools23",
+  "title": "The Basis of Design Tools for Quantum Computing: Arrays, Decision Diagrams, Tensor Networks, and ZX-Calculus",
+  "authors": [
+    "Robert Wille",
+    "Lukas Burgholzer",
+    "Stefan Hillmich",
+    "Thomas Grurl",
+    "Alexander Ploier",
+    "Tom Peham"
+  ],
+  "year": "2023",
+  "arxiv_id": "2301.04147",
+  "doi": "10.1145/3489517.3530627",
+  "summary": "Surveys arrays, decision diagrams, tensor networks and ZX as tools for quantum circuit design.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2301.04147v1",
+    "version": "v1",
+    "sha256": "f9bfe97e27ea0df1e416c1f9760874ebe05aa1ed93558d58cc9d490a21e6a18f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III and Figure 1, decision paths and weights",
+      "statement": "An amplitude in a decision diagram is the product of its path's edge factors.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Representation size and circuit design tools",
+      "statement": "The source compares representational trade-offs and discusses simulation, compilation and equivalence checking.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DesignTools23.root_weight_scales",
+      "claims": [
+        "c001"
+      ],
+      "note": "Factoring a common scalar at the root of a two-level path implements componentwise scaling."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.DesignTools23.bell_path_values",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two-level Bell decision diagram reconstructs exactly the two nonzero entries of the array. General DAG compression and other data structures remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "An amplitude in a decision diagram is the product of its path's edge factors. The source compares representational trade-offs and discusses simulation, compilation and equivalence checking.",
+      "boundary": "§III and Figure 1, decision paths and weights. Factoring a common scalar at the root of a two-level path implements componentwise scaling. The two-level Bell decision diagram reconstructs exactly the two nonzero entries of the array. General DAG compression and other data structures remain open. Representation size and circuit design tools. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DesignTools23.bell_path_values",
+          "coverage": "restricted",
+          "note": "The two-level Bell decision diagram reconstructs exactly the two nonzero entries of the array. General DAG compression and other data structures remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DesignTools23.root_weight_scales",
+          "coverage": "restricted",
+          "note": "Factoring a common scalar at the root of a two-level path implements componentwise scaling."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source compares representational trade-offs and discusses simulation, compilation and equivalence checking.",
+      "boundary": "Representation size and circuit design tools. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "An amplitude in a decision diagram is the product of its path's edge factors. The source compares representational trade-offs and discusses simulation, compilation and equivalence checking.",
+      "boundary": "§III and Figure 1, decision paths and weights. Factoring a common scalar at the root of a two-level path implements componentwise scaling. The two-level Bell decision diagram reconstructs exactly the two nonzero entries of the array. General DAG compression and other data structures remain open. Representation size and circuit design tools. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DesignTools23.bell_path_values",
+          "coverage": "restricted",
+          "note": "The two-level Bell decision diagram reconstructs exactly the two nonzero entries of the array. General DAG compression and other data structures remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DesignTools23.root_weight_scales",
+          "coverage": "restricted",
+          "note": "Factoring a common scalar at the root of a two-level path implements componentwise scaling."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source compares representational trade-offs and discusses simulation, compilation and equivalence checking.",
+      "boundary": "Representation size and circuit design tools. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d381dbd8eb0a966d12089fd0f839f5367cf49d75"
+  }
+}

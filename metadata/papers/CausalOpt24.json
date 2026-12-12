@@ -1,0 +1,108 @@
+{
+  "id": "CausalOpt24",
+  "cite_key": "CausalOpt24",
+  "title": "Causal flow preserving optimisation of quantum circuits in the ZX-calculus",
+  "authors": [
+    "Calum Holker"
+  ],
+  "year": "2024",
+  "arxiv_id": "2312.02793",
+  "summary": "Optimizes ZX diagrams while preserving the conditions of causal flow.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2312.02793v2",
+    "version": "v2",
+    "sha256": "a98ec56ca347cb4ddca0669b8cf1301738a4c39db9156417ad72bf810e8f2ce8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definitions 11 and 18 and Theorem 20, induced causal successor",
+      "statement": "Restricting an open graph to a vertex subset inherits the successor and causal order wherever the successor stays in the subset.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Flow-preserving graph transformations, extraction and comparison",
+      "statement": "The source develops flow criteria for diagram rewrites, circuit extraction and resource benchmarks.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CausalOpt24.successor_injective",
+      "claims": [
+        "c001"
+      ],
+      "note": "Adjacency and the order implication force the successor to be injective on the active vertices."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CausalOpt24.induced_causal_conditions",
+      "claims": [
+        "c001"
+      ],
+      "note": "The induced subgraph inherits the required adjacency and partial-order conditions on the active set. Input and output boundary definitions and full optimization remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Restricting an open graph to a vertex subset inherits the successor and causal order wherever the successor stays in the subset. The source develops flow criteria for diagram rewrites, circuit extraction and resource benchmarks.",
+      "boundary": "Definitions 11 and 18 and Theorem 20, induced causal successor. Adjacency and the order implication force the successor to be injective on the active vertices. The induced subgraph inherits the required adjacency and partial-order conditions on the active set. Input and output boundary definitions and full optimization remain open. Flow-preserving graph transformations, extraction and comparison. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CausalOpt24.induced_causal_conditions",
+          "coverage": "restricted",
+          "note": "The induced subgraph inherits the required adjacency and partial-order conditions on the active set. Input and output boundary definitions and full optimization remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CausalOpt24.successor_injective",
+          "coverage": "restricted",
+          "note": "Adjacency and the order implication force the successor to be injective on the active vertices."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source develops flow criteria for diagram rewrites, circuit extraction and resource benchmarks.",
+      "boundary": "Flow-preserving graph transformations, extraction and comparison. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Restricting an open graph to a vertex subset inherits the successor and causal order wherever the successor stays in the subset. The source develops flow criteria for diagram rewrites, circuit extraction and resource benchmarks.",
+      "boundary": "Definitions 11 and 18 and Theorem 20, induced causal successor. Adjacency and the order implication force the successor to be injective on the active vertices. The induced subgraph inherits the required adjacency and partial-order conditions on the active set. Input and output boundary definitions and full optimization remain open. Flow-preserving graph transformations, extraction and comparison. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CausalOpt24.induced_causal_conditions",
+          "coverage": "restricted",
+          "note": "The induced subgraph inherits the required adjacency and partial-order conditions on the active set. Input and output boundary definitions and full optimization remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CausalOpt24.successor_injective",
+          "coverage": "restricted",
+          "note": "Adjacency and the order implication force the successor to be injective on the active vertices."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source develops flow criteria for diagram rewrites, circuit extraction and resource benchmarks.",
+      "boundary": "Flow-preserving graph transformations, extraction and comparison. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d381dbd8eb0a966d12089fd0f839f5367cf49d75"
+  }
+}
