@@ -1,0 +1,122 @@
+{
+  "id": "BeamSynth26",
+  "cite_key": "BeamSynth26",
+  "title": "Beyond Reinforcement Learning: Fast and Scalable Quantum Circuit Synthesis",
+  "authors": [
+    "Lukas Theißinger",
+    "Thore Gerlach",
+    "David Berghaus",
+    "Christian Bauckhage"
+  ],
+  "year": "2026",
+  "arxiv_id": "2602.15146",
+  "summary": "Uses residual description length as a target for learned guidance in unitary synthesis.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2602.15146v2",
+    "version": "v2",
+    "sha256": "e608097878b90198779b69c9374a7424713481df709fc41ec0965a7138333dc0"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4, Eq. (2) and exact completion interpretation",
+      "statement": "Completing an exact fixed prefix is equivalent to realizing the residual, and the minimum remaining gate count is the residual's minimum description length.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§4.1–5 and Algorithm 1",
+      "statement": "The learned predictor and stochastic beam search are evaluated at finite qubit counts for quality, time and training cost.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.BeamSynth26.completes_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "For a gate word evaluated in the source's multiplication order, exact completion is equivalent to realizing the left-inverse residual."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.BeamSynth26.leastSuffix_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "The feasible gate counts in the two exact problems coincide, including the case in which no exact completion exists."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Completing an exact fixed prefix is equivalent to realizing the residual, and the minimum remaining gate count is the residual's minimum description length. The learned predictor and stochastic beam search are evaluated at finite qubit counts for quality, time and training cost.",
+      "boundary": "§4, Eq. (2) and exact completion interpretation. For a gate word evaluated in the source's multiplication order, exact completion is equivalent to realizing the left-inverse residual. The feasible gate counts in the two exact problems coincide, including the case in which no exact completion exists. §§4.1–5 and Algorithm 1. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BeamSynth26.completes_iff",
+          "coverage": "full",
+          "note": "For a gate word evaluated in the source's multiplication order, exact completion is equivalent to realizing the left-inverse residual."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.BeamSynth26.leastSuffix_iff",
+          "coverage": "full",
+          "note": "The feasible gate counts in the two exact problems coincide, including the case in which no exact completion exists."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The reported scalability is empirical, without a proved asymptotic target for the proposed predictor and beam search."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Completing an exact fixed prefix is equivalent to realizing the residual, and the minimum remaining gate count is the residual's minimum description length. The learned predictor and stochastic beam search are evaluated at finite qubit counts for quality, time and training cost.",
+      "boundary": "§4, Eq. (2) and exact completion interpretation. For a gate word evaluated in the source's multiplication order, exact completion is equivalent to realizing the left-inverse residual. The feasible gate counts in the two exact problems coincide, including the case in which no exact completion exists. §§4.1–5 and Algorithm 1. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BeamSynth26.completes_iff",
+          "coverage": "full",
+          "note": "For a gate word evaluated in the source's multiplication order, exact completion is equivalent to realizing the left-inverse residual."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.BeamSynth26.leastSuffix_iff",
+          "coverage": "full",
+          "note": "The feasible gate counts in the two exact problems coincide, including the case in which no exact completion exists."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Completing an exact fixed prefix is equivalent to realizing the residual, and the minimum remaining gate count is the residual's minimum description length. The learned predictor and stochastic beam search are evaluated at finite qubit counts for quality, time and training cost.",
+      "boundary": "§4, Eq. (2) and exact completion interpretation. For a gate word evaluated in the source's multiplication order, exact completion is equivalent to realizing the left-inverse residual. The feasible gate counts in the two exact problems coincide, including the case in which no exact completion exists. §§4.1–5 and Algorithm 1. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BeamSynth26.completes_iff",
+          "coverage": "full",
+          "note": "For a gate word evaluated in the source's multiplication order, exact completion is equivalent to realizing the left-inverse residual."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.BeamSynth26.leastSuffix_iff",
+          "coverage": "full",
+          "note": "The feasible gate counts in the two exact problems coincide, including the case in which no exact completion exists."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "16bcc2d6319a409d075b5b00a041a631753b6f8e"
+  }
+}

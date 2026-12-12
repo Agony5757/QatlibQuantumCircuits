@@ -1,0 +1,81 @@
+{
+  "paper_id": "SkExpand12",
+  "source_sha256": "2bb15aa64fa1c89855720717356a4054e46f2a3b8e5dde3521b41ccf5221a427",
+  "library_commit": "16bcc2d6319a409d075b5b00a041a631753b6f8e",
+  "consumer": "verification/Batch08Consumer.lean",
+  "source_version": "1209.4139v1",
+  "dimensions": {
+    "math": {
+      "target": "The Frobenius error of the products of two pairs of unitary factors is at most the sum of the two component errors. Initial search expansion and geometric lookup produce approximants and change the observed word lengths, with the stated analysis of recursive length scaling.",
+      "boundary": "§3, Eqs. (12)–(15). The product inequality holds on finite square complex matrices, with just the outer factors used in norm invariance required to be unitary. The component error budgets sum to a valid budget for recombination. §§3–5, Algorithms 1–2 and Eq. (18). The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.SkExpand12.product_error_le": {
+              "coverage": "full",
+              "note": "The product inequality holds on finite square complex matrices, with just the outer factors used in norm invariance required to be unitary."
+            },
+            "QatlibQuantumCircuits.SkExpand12.product_error_budget": {
+              "coverage": "full",
+              "note": "The component error budgets sum to a valid budget for recombination."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Initial search expansion and geometric lookup produce approximants and change the observed word lengths, with the stated analysis of recursive length scaling.",
+      "boundary": "§§3–5, Algorithms 1–2 and Eq. (18). The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The Frobenius error of the products of two pairs of unitary factors is at most the sum of the two component errors. Initial search expansion and geometric lookup produce approximants and change the observed word lengths, with the stated analysis of recursive length scaling.",
+      "boundary": "§3, Eqs. (12)–(15). The product inequality holds on finite square complex matrices, with just the outer factors used in norm invariance required to be unitary. The component error budgets sum to a valid budget for recombination. §§3–5, Algorithms 1–2 and Eq. (18). The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.SkExpand12.product_error_le": {
+              "coverage": "full",
+              "note": "The product inequality holds on finite square complex matrices, with just the outer factors used in norm invariance required to be unitary."
+            },
+            "QatlibQuantumCircuits.SkExpand12.product_error_budget": {
+              "coverage": "full",
+              "note": "The component error budgets sum to a valid budget for recombination."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Initial search expansion and geometric lookup produce approximants and change the observed word lengths, with the stated analysis of recursive length scaling.",
+      "boundary": "§§3–5, Algorithms 1–2 and Eq. (18). The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

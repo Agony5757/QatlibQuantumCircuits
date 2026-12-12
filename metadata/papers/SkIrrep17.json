@@ -1,0 +1,144 @@
+{
+  "id": "SkIrrep17",
+  "cite_key": "SkIrrep17",
+  "title": "Trading inverses for an irrep in the Solovay-Kitaev theorem",
+  "authors": [
+    "Adam Bouland",
+    "Maris Ozols"
+  ],
+  "year": "2018",
+  "arxiv_id": "1712.09798",
+  "doi": "10.4230/lipics.tqc.2018.6",
+  "summary": "Replaces inversion closure in Solovay–Kitaev synthesis by access to an irreducible representation of a finite group.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1712.09798v2",
+    "version": "v2",
+    "sha256": "fb8a72493e459191ce21cafe9488d0a96b925420933c592a303fee99f4e58dc7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3, Eq. (10); Appendix A, Claim 1",
+      "statement": "For a finite group the sum of conjugates by an irreducible representation reduces to the trace-proportional scalar matrix.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–2 and Appendices A–C",
+      "statement": "The finite-group symmetrization contracts the inverse approximation error and supplies inverse-free synthesis with a polylogarithmic word bound under the stated hypotheses.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SkIrrep17.conjugateSum_invariant",
+      "claims": [
+        "c001"
+      ],
+      "note": "Permuting the finite group by left multiplication makes the conjugate sum invariant."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SkIrrep17.conjugateSum_commutes",
+      "claims": [
+        "c001"
+      ],
+      "note": "The sum commutes with every representation element."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SkIrrep17.trace_conjugateSum",
+      "claims": [
+        "c001"
+      ],
+      "note": "The trace of the sum is group order times the original trace."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SkIrrep17.conjugateSum_eq_trace_smul",
+      "claims": [
+        "c001"
+      ],
+      "note": "For an honest representation into invertible matrices with scalar commutant the formula holds in nonempty dimension. The irreducibility bridge and projective representations remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "For a finite group the sum of conjugates by an irreducible representation reduces to the trace-proportional scalar matrix. The finite-group symmetrization contracts the inverse approximation error and supplies inverse-free synthesis with a polylogarithmic word bound under the stated hypotheses.",
+      "boundary": "§3, Eq. (10); Appendix A, Claim 1. Permuting the finite group by left multiplication makes the conjugate sum invariant. The sum commutes with every representation element. The trace of the sum is group order times the original trace. For an honest representation into invertible matrices with scalar commutant the formula holds in nonempty dimension. The irreducibility bridge and projective representations remain open. Theorems 1–2 and Appendices A–C. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SkIrrep17.conjugateSum_commutes",
+          "coverage": "restricted",
+          "note": "The sum commutes with every representation element."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SkIrrep17.conjugateSum_eq_trace_smul",
+          "coverage": "restricted",
+          "note": "For an honest representation into invertible matrices with scalar commutant the formula holds in nonempty dimension. The irreducibility bridge and projective representations remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SkIrrep17.conjugateSum_invariant",
+          "coverage": "restricted",
+          "note": "Permuting the finite group by left multiplication makes the conjugate sum invariant."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SkIrrep17.trace_conjugateSum",
+          "coverage": "restricted",
+          "note": "The trace of the sum is group order times the original trace."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The finite-group symmetrization contracts the inverse approximation error and supplies inverse-free synthesis with a polylogarithmic word bound under the stated hypotheses.",
+      "boundary": "Theorems 1–2 and Appendices A–C. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "For a finite group the sum of conjugates by an irreducible representation reduces to the trace-proportional scalar matrix. The finite-group symmetrization contracts the inverse approximation error and supplies inverse-free synthesis with a polylogarithmic word bound under the stated hypotheses.",
+      "boundary": "§3, Eq. (10); Appendix A, Claim 1. Permuting the finite group by left multiplication makes the conjugate sum invariant. The sum commutes with every representation element. The trace of the sum is group order times the original trace. For an honest representation into invertible matrices with scalar commutant the formula holds in nonempty dimension. The irreducibility bridge and projective representations remain open. Theorems 1–2 and Appendices A–C. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SkIrrep17.conjugateSum_commutes",
+          "coverage": "restricted",
+          "note": "The sum commutes with every representation element."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SkIrrep17.conjugateSum_eq_trace_smul",
+          "coverage": "restricted",
+          "note": "For an honest representation into invertible matrices with scalar commutant the formula holds in nonempty dimension. The irreducibility bridge and projective representations remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SkIrrep17.conjugateSum_invariant",
+          "coverage": "restricted",
+          "note": "Permuting the finite group by left multiplication makes the conjugate sum invariant."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SkIrrep17.trace_conjugateSum",
+          "coverage": "restricted",
+          "note": "The trace of the sum is group order times the original trace."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The finite-group symmetrization contracts the inverse approximation error and supplies inverse-free synthesis with a polylogarithmic word bound under the stated hypotheses.",
+      "boundary": "Theorems 1–2 and Appendices A–C. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "16bcc2d6319a409d075b5b00a041a631753b6f8e"
+  }
+}

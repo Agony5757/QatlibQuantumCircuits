@@ -1,0 +1,126 @@
+{
+  "id": "CliffAgent24",
+  "cite_key": "CliffAgent24",
+  "title": "Unitary Synthesis of Clifford+T Circuits with Reinforcement Learning",
+  "authors": [
+    "Sebastian Rietsch",
+    "Abhishek Y. Dubey",
+    "Christian Ufrecht",
+    "Maniraman Periyasamy",
+    "Axel Plinge",
+    "Christopher Mutschler",
+    "Daniel D. Scherer"
+  ],
+  "year": "2024",
+  "arxiv_id": "2404.14865",
+  "doi": "10.1109/qce60285.2024.00102",
+  "summary": "Evaluates an AlphaZero search for exactly synthesizable Clifford+T targets.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2404.14865v4",
+    "version": "v4",
+    "sha256": "fd4a2bc167e02dc16570e052fe903fe4a7ec0755cea4d8d5dd6e7437ea74b5bd"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§V(a), Action space and observation",
+      "statement": "Charging one unit for gate additions and assigning zero terminal reward encourages shorter solutions.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II, IV–V, Eq. (1), Table I and appendices",
+      "statement": "The phase-invariant cost, training and action restrictions determine synthesis success and the reported finite resource comparison.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CliffAgent24.gateReturn_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "The undiscounted sum for any number of charged actions and a zero terminal reward equals the negative charge count."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CliffAgent24.gateReturn_lt_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Strict return ordering is exactly reverse ordering by number of charged actions. Search behavior is outside this result."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Charging one unit for gate additions and assigning zero terminal reward encourages shorter solutions. The phase-invariant cost, training and action restrictions determine synthesis success and the reported finite resource comparison.",
+      "boundary": "§V(a), Action space and observation. The undiscounted sum for any number of charged actions and a zero terminal reward equals the negative charge count. Strict return ordering is exactly reverse ordering by number of charged actions. Search behavior is outside this result. §§II, IV–V, Eq. (1), Table I and appendices. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CliffAgent24.gateReturn_eq",
+          "coverage": "restricted",
+          "note": "The undiscounted sum for any number of charged actions and a zero terminal reward equals the negative charge count."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CliffAgent24.gateReturn_lt_iff",
+          "coverage": "restricted",
+          "note": "Strict return ordering is exactly reverse ordering by number of charged actions. Search behavior is outside this result."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source's own results compare finite search runs and gate resources without an asymptotic guarantee for the proposed agent."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Charging one unit for gate additions and assigning zero terminal reward encourages shorter solutions. The phase-invariant cost, training and action restrictions determine synthesis success and the reported finite resource comparison.",
+      "boundary": "§V(a), Action space and observation. The undiscounted sum for any number of charged actions and a zero terminal reward equals the negative charge count. Strict return ordering is exactly reverse ordering by number of charged actions. Search behavior is outside this result. §§II, IV–V, Eq. (1), Table I and appendices. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CliffAgent24.gateReturn_eq",
+          "coverage": "restricted",
+          "note": "The undiscounted sum for any number of charged actions and a zero terminal reward equals the negative charge count."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CliffAgent24.gateReturn_lt_iff",
+          "coverage": "restricted",
+          "note": "Strict return ordering is exactly reverse ordering by number of charged actions. Search behavior is outside this result."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Charging one unit for gate additions and assigning zero terminal reward encourages shorter solutions. The phase-invariant cost, training and action restrictions determine synthesis success and the reported finite resource comparison.",
+      "boundary": "§V(a), Action space and observation. The undiscounted sum for any number of charged actions and a zero terminal reward equals the negative charge count. Strict return ordering is exactly reverse ordering by number of charged actions. Search behavior is outside this result. §§II, IV–V, Eq. (1), Table I and appendices. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CliffAgent24.gateReturn_eq",
+          "coverage": "restricted",
+          "note": "The undiscounted sum for any number of charged actions and a zero terminal reward equals the negative charge count."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CliffAgent24.gateReturn_lt_iff",
+          "coverage": "restricted",
+          "note": "Strict return ordering is exactly reverse ordering by number of charged actions. Search behavior is outside this result."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "16bcc2d6319a409d075b5b00a041a631753b6f8e"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "BinaryDepth14",
+  "cite_key": "BinaryDepth14",
+  "title": "Automatic synthesis of quantum circuits for point addition on ordinary binary elliptic curves",
+  "authors": [
+    "Parshuram Budhathoki",
+    "Rainer Steinwandt"
+  ],
+  "year": "2014",
+  "arxiv_id": "1401.2437",
+  "summary": "Uses edge scheduling for binary-linear operations and analyzes reversible arithmetic resources.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1401.2437v1",
+    "version": "v1",
+    "sha256": "51a9b960bd1a4f53dcdf0709c3a7cbfed7f2d800caab804a80f66538c564fac3"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.1, Proposition 2.1",
+      "statement": "A bipartite edge coloring gives an ancilla-free layered CNOT circuit for the binary linear map with gate count equal to matrix weight and depth equal to maximum row or column weight.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§2.2–3, Proposition 2.2 and Theorem 3.1",
+      "statement": "The source constructs reversible arithmetic circuits and gives dimension-dependent T counts, depths, and auxiliary space.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.BinaryDepth14.occupancy_le_depth",
+      "claims": [
+        "c001"
+      ],
+      "note": "In the source model with one gate per nonzero entry, every disjoint layer schedule uses at least the maximum incident row or column weight. Existence of an optimal coloring and the unitary circuit construction are separate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A bipartite edge coloring gives an ancilla-free layered CNOT circuit for the binary linear map with gate count equal to matrix weight and depth equal to maximum row or column weight. The source constructs reversible arithmetic circuits and gives dimension-dependent T counts, depths, and auxiliary space.",
+      "boundary": "§2.1, Proposition 2.1. In the source model with one gate per nonzero entry, every disjoint layer schedule uses at least the maximum incident row or column weight. Existence of an optimal coloring and the unitary circuit construction are separate. §§2.2–3, Proposition 2.2 and Theorem 3.1. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BinaryDepth14.occupancy_le_depth",
+          "coverage": "restricted",
+          "note": "In the source model with one gate per nonzero entry, every disjoint layer schedule uses at least the maximum incident row or column weight. Existence of an optimal coloring and the unitary circuit construction are separate."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source constructs reversible arithmetic circuits and gives dimension-dependent T counts, depths, and auxiliary space.",
+      "boundary": "§§2.2–3, Proposition 2.2 and Theorem 3.1. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A bipartite edge coloring gives an ancilla-free layered CNOT circuit for the binary linear map with gate count equal to matrix weight and depth equal to maximum row or column weight. The source constructs reversible arithmetic circuits and gives dimension-dependent T counts, depths, and auxiliary space.",
+      "boundary": "§2.1, Proposition 2.1. In the source model with one gate per nonzero entry, every disjoint layer schedule uses at least the maximum incident row or column weight. Existence of an optimal coloring and the unitary circuit construction are separate. §§2.2–3, Proposition 2.2 and Theorem 3.1. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BinaryDepth14.occupancy_le_depth",
+          "coverage": "restricted",
+          "note": "In the source model with one gate per nonzero entry, every disjoint layer schedule uses at least the maximum incident row or column weight. Existence of an optimal coloring and the unitary circuit construction are separate."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "A bipartite edge coloring gives an ancilla-free layered CNOT circuit for the binary linear map with gate count equal to matrix weight and depth equal to maximum row or column weight. The source constructs reversible arithmetic circuits and gives dimension-dependent T counts, depths, and auxiliary space.",
+      "boundary": "§2.1, Proposition 2.1. In the source model with one gate per nonzero entry, every disjoint layer schedule uses at least the maximum incident row or column weight. Existence of an optimal coloring and the unitary circuit construction are separate. §§2.2–3, Proposition 2.2 and Theorem 3.1. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BinaryDepth14.occupancy_le_depth",
+          "coverage": "restricted",
+          "note": "In the source model with one gate per nonzero entry, every disjoint layer schedule uses at least the maximum incident row or column weight. Existence of an optimal coloring and the unitary circuit construction are separate."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "16bcc2d6319a409d075b5b00a041a631753b6f8e"
+  }
+}

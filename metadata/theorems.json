@@ -79,6 +79,38 @@
     "statement": "theorem removeBath_idempotent : ∀ {E : Type u_1} {B : Type u_2} [inst : AddCommGroup E] [inst_1 : AddCommGroup B] (reduce : E →+ B) (embed : B →+ E),\n  Function.LeftInverse ⇑reduce ⇑embed →\n    ∀ (err : E),\n      QatlibQuantumCircuits.AutoCorrect12.removeBath reduce embed\n          (QatlibQuantumCircuits.AutoCorrect12.removeBath reduce embed err) =\n        QatlibQuantumCircuits.AutoCorrect12.removeBath reduce embed err",
     "statement_sha256": "f3f9cd387411317dd8af614905cd4af36c72f30ccb2b7958b38667d0bcce3853"
   },
+  "QatlibQuantumCircuits.BeamSynth26.completes_iff": {
+    "file": "QatlibQuantumCircuits/Papers/BeamSynth26/SuffixLength.lean",
+    "module": "QatlibQuantumCircuits.Papers.BeamSynth26.SuffixLength",
+    "note": "With a fixed prefix, a suffix finishes the target exactly when it realizes\nthe residual in Eq. (2).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BeamSynth26"
+      }
+    ],
+    "statement": "theorem completes_iff : ∀ {Gate : Type u_1} {G : Type u_2} [inst : Group G] (gate : Gate → G) (initial suffix : List Gate) (target : G),\n  QatlibQuantumCircuits.BeamSynth26.evaluate gate (initial ++ suffix) = target ↔\n    QatlibQuantumCircuits.BeamSynth26.evaluate gate suffix =\n      (QatlibQuantumCircuits.BeamSynth26.evaluate gate initial)⁻¹ * target",
+    "statement_sha256": "e31817994f55e306bf4bc44b6d2002a188e1baa78dcbaf7c2e8132604ee49402"
+  },
+  "QatlibQuantumCircuits.BeamSynth26.leastSuffix_iff": {
+    "file": "QatlibQuantumCircuits/Papers/BeamSynth26/SuffixLength.lean",
+    "module": "QatlibQuantumCircuits.Papers.BeamSynth26.SuffixLength",
+    "note": "Minimizing the number of gates in an exact continuation is equivalent to\nminimizing the number of gates realizing the residual.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BeamSynth26"
+      }
+    ],
+    "statement": "theorem leastSuffix_iff : ∀ {Gate : Type u_1} {G : Type u_2} [inst : Group G] (gate : Gate → G) (initial : List Gate) (target : G) (steps : ℕ),\n  IsLeast\n      {n | ∃ suffix, suffix.length = n ∧ QatlibQuantumCircuits.BeamSynth26.evaluate gate (initial ++ suffix) = target}\n      steps ↔\n    IsLeast\n      {n |\n        ∃ suffix,\n          suffix.length = n ∧\n            QatlibQuantumCircuits.BeamSynth26.evaluate gate suffix =\n              (QatlibQuantumCircuits.BeamSynth26.evaluate gate initial)⁻¹ * target}\n      steps",
+    "statement_sha256": "8fcc63a3fef502667fc729c22a2a98a54dc140371d4b24d993d10dc7e7781345"
+  },
   "QatlibQuantumCircuits.BinaryCircuit.Cnot.distinct": {
     "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Cnot.lean",
     "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Cnot",
@@ -133,6 +165,22 @@
     "statement": "theorem circuitParity_rev_mul : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse * QatlibQuantumCircuits.BinaryCircuit.circuitParity gs =\n    1",
     "statement_sha256": "c27527809f60d27af6386e446d0aff7128e2e548acb68f94b664829decca4f23"
   },
+  "QatlibQuantumCircuits.BinaryDepth14.occupancy_le_depth": {
+    "file": "QatlibQuantumCircuits/Papers/BinaryDepth14/LayerDepth.lean",
+    "module": "QatlibQuantumCircuits.Papers.BinaryDepth14.LayerDepth",
+    "note": "Every row and every column has weight at most the number of slices in\na disjoint schedule of the corresponding gate support.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BinaryDepth14"
+      }
+    ],
+    "statement": "theorem occupancy_le_depth : ∀ {Row : Type u_1} {Col : Type u_2} [inst : Fintype Row] [inst_1 : Fintype Col] {matrix : Matrix Row Col (ZMod 2)}\n  {depth : ℕ} (slot : QatlibQuantumCircuits.BinaryDepth14.Edge matrix → Fin depth),\n  QatlibQuantumCircuits.BinaryDepth14.DisjointSlots slot →\n    (∀ (row : Row), Fintype.card { col // matrix row col = 1 } ≤ depth) ∧\n      ∀ (col : Col), Fintype.card { row // matrix row col = 1 } ≤ depth",
+    "statement_sha256": "d6a3fadbe6f48c559c26e211773317ada387f4c4421c9aec85d61a704eced62e"
+  },
   "QatlibQuantumCircuits.BlockZxz15.blockX_mul": {
     "file": "QatlibQuantumCircuits/Papers/BlockZxz15/XGroup.lean",
     "module": "QatlibQuantumCircuits.Papers.BlockZxz15.XGroup",
@@ -180,6 +228,38 @@
     ],
     "statement": "theorem squares_agree : ∀ {G : Type u_1} [inst : Group G] (θ : G →* G) {K L M N : G},\n  θ K = K → θ L = L → θ M = M⁻¹ → θ N = N⁻¹ → K * M = L * N → M ^ 2 = N ^ 2",
     "statement_sha256": "29cbe44088c63289a7cd3db21ba1b816cc685559a18b604fd39c33ea80cdf1b4"
+  },
+  "QatlibQuantumCircuits.CliffAgent24.gateReturn_eq": {
+    "file": "QatlibQuantumCircuits/Papers/CliffAgent24/GateCharge.lean",
+    "module": "QatlibQuantumCircuits.Papers.CliffAgent24.GateCharge",
+    "note": "The undiscounted gate-charge return is minus the number of charged gates.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CliffAgent24"
+      }
+    ],
+    "statement": "theorem gateReturn_eq : ∀ (chargedGates : ℕ), QatlibQuantumCircuits.CliffAgent24.gateReturn chargedGates = -↑chargedGates",
+    "statement_sha256": "e1a8d4883ac79b08cef5c84e0a6dd86e2cfca08ce97a817386fa7c97d5830967"
+  },
+  "QatlibQuantumCircuits.CliffAgent24.gateReturn_lt_iff": {
+    "file": "QatlibQuantumCircuits/Papers/CliffAgent24/GateCharge.lean",
+    "module": "QatlibQuantumCircuits.Papers.CliffAgent24.GateCharge",
+    "note": "The gate-charge objective strictly prefers fewer charged gates.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CliffAgent24"
+      }
+    ],
+    "statement": "theorem gateReturn_lt_iff : ∀ (first second : ℕ),\n  QatlibQuantumCircuits.CliffAgent24.gateReturn first < QatlibQuantumCircuits.CliffAgent24.gateReturn second ↔\n    second < first",
+    "statement_sha256": "b6e9841e11d4e71f42f6ad44512ec232f5ef5dcf0959aee3d95121302d8679d3"
   },
   "QatlibQuantumCircuits.CliffCost20.directCost_formula": {
     "file": "QatlibQuantumCircuits/Papers/CliffCost20/CatalystCost.lean",
@@ -340,6 +420,54 @@
     ],
     "statement": "theorem merge_phase_offsets : ∀ {G : Type u_1} [inst : Group G] (Z : ℝ → G),\n  (∀ (x y : ℝ), Z (x + y) = Z x * Z y) →\n    ∀ (X : G) (a b c p q : ℝ),\n      Z a * (Z p * X * Z q) * Z b * (Z p * X * Z q) * Z c = Z (a + p) * X * Z (q + b + p) * X * Z (q + c)",
     "statement_sha256": "9f62b8425f858a994e76d48905fa9f96b77a5c1a3df3f05356a505e7e629fe03"
+  },
+  "QatlibQuantumCircuits.CoherentStart22.controlledPhase_add": {
+    "file": "QatlibQuantumCircuits/Papers/CoherentStart22/PhaseRelaxation.lean",
+    "module": "QatlibQuantumCircuits.Papers.CoherentStart22.PhaseRelaxation",
+    "note": "Controlled phases add their angles under sequential composition.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CoherentStart22"
+      }
+    ],
+    "statement": "theorem controlledPhase_add : ∀ (first second : ℝ),\n  QatlibQuantumCircuits.CoherentStart22.controlledPhase (first + second) =\n    QatlibQuantumCircuits.CoherentStart22.controlledPhase first *\n      QatlibQuantumCircuits.CoherentStart22.controlledPhase second",
+    "statement_sha256": "3284d9f0786a20a03c57659be39b785a3cc3c4d59a5a6b39043877589e7d0503"
+  },
+  "QatlibQuantumCircuits.CoherentStart22.controlledPhase_one": {
+    "file": "QatlibQuantumCircuits/Papers/CoherentStart22/PhaseRelaxation.lean",
+    "module": "QatlibQuantumCircuits.Papers.CoherentStart22.PhaseRelaxation",
+    "note": "At normalized angle one the relaxed block is the computational-basis CZ gate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CoherentStart22"
+      }
+    ],
+    "statement": "theorem controlledPhase_one : QatlibQuantumCircuits.CoherentStart22.controlledPhase 1 = Matrix.diagonal fun basis => if basis = 3 then -1 else 1",
+    "statement_sha256": "99513fb70f48169337e017782b31553605812c0712c85bb4d5932eddc2ed4f0c"
+  },
+  "QatlibQuantumCircuits.CoherentStart22.controlledPhase_zero": {
+    "file": "QatlibQuantumCircuits/Papers/CoherentStart22/PhaseRelaxation.lean",
+    "module": "QatlibQuantumCircuits.Papers.CoherentStart22.PhaseRelaxation",
+    "note": "Zero angle switches the entangling block off.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CoherentStart22"
+      }
+    ],
+    "statement": "theorem controlledPhase_zero : QatlibQuantumCircuits.CoherentStart22.controlledPhase 0 = 1",
+    "statement_sha256": "f68769e07778740f38e0fa3baff0357d3bd62945988a9f8e88d1be9cf69fea16"
   },
   "QatlibQuantumCircuits.Concepts.WirePermutation.wire_permutation_square_eq_one": {
     "file": "QatlibQuantumCircuits/Concepts/WirePermutation/Involutions.lean",
@@ -830,6 +958,54 @@
     "statement": "theorem extract_correct : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.Hopps25.Gate V))\n  (A : Matrix V V (ZMod 2)) (x : V → ZMod 2) (a : ℝ),\n  QatlibQuantumCircuits.Hopps25.run gs (A.mulVec x, a) =\n    ((QatlibQuantumCircuits.Hopps25.extract gs A).1.mulVec x,\n      a + QatlibQuantumCircuits.Hopps25.evalTerms (QatlibQuantumCircuits.Hopps25.extract gs A).2 x)",
     "statement_sha256": "ef86ea295d7adbb70af2fa72f78c93604181196ef0827eacf17a2f39aa759d5a"
   },
+  "QatlibQuantumCircuits.HybridReward25.futureReward_lt_one_iff": {
+    "file": "QatlibQuantumCircuits/Papers/HybridReward25/RewardDecay.lean",
+    "module": "QatlibQuantumCircuits.Papers.HybridReward25.RewardDecay",
+    "note": "The discounted reward first falls below a penalty of one at step fourteen.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HybridReward25"
+      }
+    ],
+    "statement": "theorem futureReward_lt_one_iff : ∀ (steps : ℕ), QatlibQuantumCircuits.HybridReward25.futureReward steps < 1 ↔ 14 ≤ steps",
+    "statement_sha256": "715b8e833fddf93313b638d40d2515970cacde1f970adc2d27bb61be1856efd0"
+  },
+  "QatlibQuantumCircuits.HybridReward25.futureReward_lt_ten_iff": {
+    "file": "QatlibQuantumCircuits/Papers/HybridReward25/RewardDecay.lean",
+    "module": "QatlibQuantumCircuits.Papers.HybridReward25.RewardDecay",
+    "note": "The discounted reward first falls below a penalty of ten at step ten.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HybridReward25"
+      }
+    ],
+    "statement": "theorem futureReward_lt_ten_iff : ∀ (steps : ℕ), QatlibQuantumCircuits.HybridReward25.futureReward steps < 10 ↔ 10 ≤ steps",
+    "statement_sha256": "92e3abaeb7400588e1999d46c610348e7a551b13f389c6a708aec1a1c8bb8975"
+  },
+  "QatlibQuantumCircuits.HybridReward25.futureReward_strictAnti": {
+    "file": "QatlibQuantumCircuits/Papers/HybridReward25/RewardDecay.lean",
+    "module": "QatlibQuantumCircuits.Papers.HybridReward25.RewardDecay",
+    "note": "Each additional step strictly lowers the contribution of the terminal reward.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HybridReward25"
+      }
+    ],
+    "statement": "theorem futureReward_strictAnti : StrictAnti QatlibQuantumCircuits.HybridReward25.futureReward",
+    "statement_sha256": "7014a465da5080dd2e8aeecde2a3d8ca4bb7100064b6cab1e46480f461d29e6b"
+  },
   "QatlibQuantumCircuits.InvFreeSk21.pauli_twirl": {
     "file": "QatlibQuantumCircuits/Papers/InvFreeSk21/PauliTwirl.lean",
     "module": "QatlibQuantumCircuits.Papers.InvFreeSk21.PauliTwirl",
@@ -861,6 +1037,38 @@
     ],
     "statement": "theorem twirl_traceless : ∀ (A : Matrix (Fin 2) (Fin 2) ℂ),\n  A.trace = 0 →\n    A + QatlibQuantumCircuits.InvFreeSk21.pauliX * A * QatlibQuantumCircuits.InvFreeSk21.pauliX +\n          QatlibQuantumCircuits.InvFreeSk21.pauliZ * A * QatlibQuantumCircuits.InvFreeSk21.pauliZ +\n        QatlibQuantumCircuits.InvFreeSk21.pauliX * QatlibQuantumCircuits.InvFreeSk21.pauliZ * A *\n            QatlibQuantumCircuits.InvFreeSk21.pauliZ *\n          QatlibQuantumCircuits.InvFreeSk21.pauliX =\n      0",
     "statement_sha256": "bd4e8e9a0af429658c4b32012fb5c032808086e799bb2965b2c948b1681b88fe"
+  },
+  "QatlibQuantumCircuits.IslandGa21.preferred_tie_iff": {
+    "file": "QatlibQuantumCircuits/Papers/IslandGa21/TraceObjective.lean",
+    "module": "QatlibQuantumCircuits.Papers.IslandGa21.TraceObjective",
+    "note": "At the same fidelity, preference is strict comparison of circuit depth.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IslandGa21"
+      }
+    ],
+    "statement": "theorem preferred_tie_iff : ∀ (fidelity : ℝ) (firstDepth secondDepth : ℕ),\n  QatlibQuantumCircuits.IslandGa21.preferred fidelity fidelity firstDepth secondDepth ↔ firstDepth < secondDepth",
+    "statement_sha256": "1f074e872574ec6d57c6a17b936e44d734ced6d29eb7aaa1a74219f2c29b9422"
+  },
+  "QatlibQuantumCircuits.IslandGa21.traceFidelity_exact": {
+    "file": "QatlibQuantumCircuits/Papers/IslandGa21/TraceObjective.lean",
+    "module": "QatlibQuantumCircuits.Papers.IslandGa21.TraceObjective",
+    "note": "An exact match has trace fidelity one when the target is unitary.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IslandGa21"
+      }
+    ],
+    "statement": "theorem traceFidelity_exact : ∀ (qubits : ℕ) (target : Matrix (Fin (2 ^ qubits)) (Fin (2 ^ qubits)) ℂ),\n  target.conjTranspose * target = 1 → QatlibQuantumCircuits.IslandGa21.traceFidelity qubits target target = 1",
+    "statement_sha256": "c50e1c22d7ff89f6170970484945696dea0d4f9b29968b926820077611910e61"
   },
   "QatlibQuantumCircuits.LearnSynth23.anchor_invariant": {
     "file": "QatlibQuantumCircuits/Papers/LearnSynth23/PhaseAnchor.lean",
@@ -1438,6 +1646,38 @@
     "statement": "theorem rational_parity : ∀ (B a b c d : ℤ), ↑B = 0 → ↑(B - a ^ 2 - 2 * b ^ 2 - c ^ 2 - 2 * d ^ 2) = ↑(a + c)",
     "statement_sha256": "421b0d1188b4ba8cdab93b263f86290a62a3fcb11b9443a4697bf2af6c629ec4"
   },
+  "QatlibQuantumCircuits.SkExpand12.product_error_budget": {
+    "file": "QatlibQuantumCircuits/Papers/SkExpand12/ProductError.lean",
+    "module": "QatlibQuantumCircuits.Papers.SkExpand12.ProductError",
+    "note": "Two local error budgets yield their sum after the SSE recombination.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SkExpand12"
+      }
+    ],
+    "statement": "theorem product_error_budget : ∀ {n : ℕ} (u₁ u₂ v₁ v₂ : Matrix (Fin n) (Fin n) ℂ),\n  u₂ ∈ Matrix.unitaryGroup (Fin n) ℂ →\n    v₁ ∈ Matrix.unitaryGroup (Fin n) ℂ → ∀ {ε₁ ε₂ : ℝ}, ‖u₁ - v₁‖ ≤ ε₁ → ‖u₂ - v₂‖ ≤ ε₂ → ‖u₁ * u₂ - v₁ * v₂‖ ≤ ε₁ + ε₂",
+    "statement_sha256": "c56f7cf10629a0dc78a72ab90b0e0e60f35bf8f78f91d36ee30b3b3a555f52bc"
+  },
+  "QatlibQuantumCircuits.SkExpand12.product_error_le": {
+    "file": "QatlibQuantumCircuits/Papers/SkExpand12/ProductError.lean",
+    "module": "QatlibQuantumCircuits.Papers.SkExpand12.ProductError",
+    "note": "The error of recombining two approximations is at most the sum of their\nseparate Frobenius errors. Only the outer factors used for norm invariance\nneed to be unitary.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SkExpand12"
+      }
+    ],
+    "statement": "theorem product_error_le : ∀ {n : ℕ} (u₁ u₂ v₁ v₂ : Matrix (Fin n) (Fin n) ℂ),\n  u₂ ∈ Matrix.unitaryGroup (Fin n) ℂ → v₁ ∈ Matrix.unitaryGroup (Fin n) ℂ → ‖u₁ * u₂ - v₁ * v₂‖ ≤ ‖u₁ - v₁‖ + ‖u₂ - v₂‖",
+    "statement_sha256": "6d75602100384a6111de50293afb7453838fe31bec42b940f4cc628d05dcff0f"
+  },
   "QatlibQuantumCircuits.SkImplement06.telescope": {
     "file": "QatlibQuantumCircuits/Papers/SkImplement06/LocalNets.lean",
     "module": "QatlibQuantumCircuits.Papers.SkImplement06.LocalNets",
@@ -1453,6 +1693,70 @@
     ],
     "statement": "theorem telescope : ∀ {G : Type u_1} [inst : Group G] [inst_1 : PseudoMetricSpace G] {first second : Set G} {r₁ δ₁ r₂ δ₂ : ℝ},\n  (∀ (g x y : G), dist (g * x) (g * y) = dist x y) →\n    QatlibQuantumCircuits.SkImplement06.LocalNet first r₁ δ₁ →\n      QatlibQuantumCircuits.SkImplement06.LocalNet second r₂ δ₂ →\n        δ₁ ≤ r₂ → QatlibQuantumCircuits.SkImplement06.LocalNet {x | ∃ a ∈ first, ∃ b ∈ second, a * b = x} r₁ δ₂",
     "statement_sha256": "d5ac9afcfa78ac8541b876aa06b8675ec8cbe7191ee19bebe108be0512ddc352"
+  },
+  "QatlibQuantumCircuits.SkIrrep17.conjugateSum_commutes": {
+    "file": "QatlibQuantumCircuits/Papers/SkIrrep17/FiniteTwirl.lean",
+    "module": "QatlibQuantumCircuits.Papers.SkIrrep17.FiniteTwirl",
+    "note": "The twirl lies in the commutant of the representation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SkIrrep17"
+      }
+    ],
+    "statement": "theorem conjugateSum_commutes : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G] {A : Type u_2} [inst_2 : Semiring A] (representation : G →* Aˣ)\n  (x : A) (h : G),\n  ↑(representation h) * QatlibQuantumCircuits.SkIrrep17.conjugateSum representation x =\n    QatlibQuantumCircuits.SkIrrep17.conjugateSum representation x * ↑(representation h)",
+    "statement_sha256": "b5df44b78a8b2995b958fc8913bed2f5611e3486389cf57ba5b6f224986f08f0"
+  },
+  "QatlibQuantumCircuits.SkIrrep17.conjugateSum_eq_trace_smul": {
+    "file": "QatlibQuantumCircuits/Papers/SkIrrep17/FiniteTwirl.lean",
+    "module": "QatlibQuantumCircuits.Papers.SkIrrep17.FiniteTwirl",
+    "note": "If the representation has scalar commutant, the twirl is the scalar\nspecified by its trace, with the normalization in the source's Eq. (10).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SkIrrep17"
+      }
+    ],
+    "statement": "theorem conjugateSum_eq_trace_smul : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G] {ι : Type u_2} [inst_2 : Fintype ι] [inst_3 : DecidableEq ι]\n  [Nonempty ι] (representation : G →* (Matrix ι ι ℂ)ˣ),\n  (∀ (y : Matrix ι ι ℂ), (∀ (g : G), ↑(representation g) * y = y * ↑(representation g)) → ∃ a, y = a • 1) →\n    ∀ (x : Matrix ι ι ℂ),\n      QatlibQuantumCircuits.SkIrrep17.conjugateSum representation x =\n        (↑(Fintype.card G) * x.trace / ↑(Fintype.card ι)) • 1",
+    "statement_sha256": "a06feeaa0dc3da786953cc11c3657069e230c65693ff38831ada2ecef3c8405b"
+  },
+  "QatlibQuantumCircuits.SkIrrep17.conjugateSum_invariant": {
+    "file": "QatlibQuantumCircuits/Papers/SkIrrep17/FiniteTwirl.lean",
+    "module": "QatlibQuantumCircuits.Papers.SkIrrep17.FiniteTwirl",
+    "note": "Left translation of the summation index proves invariance of the twirl.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SkIrrep17"
+      }
+    ],
+    "statement": "theorem conjugateSum_invariant : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G] {A : Type u_2} [inst_2 : Semiring A] (representation : G →* Aˣ)\n  (x : A) (h : G),\n  ↑(representation h) * QatlibQuantumCircuits.SkIrrep17.conjugateSum representation x * ↑(representation h⁻¹) =\n    QatlibQuantumCircuits.SkIrrep17.conjugateSum representation x",
+    "statement_sha256": "065ae6d2b7521c9447ca32c554080fa64bcbf1cfee67a914ca9c1683bcbd2e83"
+  },
+  "QatlibQuantumCircuits.SkIrrep17.trace_conjugateSum": {
+    "file": "QatlibQuantumCircuits/Papers/SkIrrep17/FiniteTwirl.lean",
+    "module": "QatlibQuantumCircuits.Papers.SkIrrep17.FiniteTwirl",
+    "note": "Conjugation preserves trace, so the unnormalized twirl multiplies the\ntrace by the order of the group.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SkIrrep17"
+      }
+    ],
+    "statement": "theorem trace_conjugateSum : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G] {ι : Type u_2} [inst_2 : Fintype ι] [inst_3 : DecidableEq ι]\n  (representation : G →* (Matrix ι ι ℂ)ˣ) (x : Matrix ι ι ℂ),\n  (QatlibQuantumCircuits.SkIrrep17.conjugateSum representation x).trace = ↑(Fintype.card G) * x.trace",
+    "statement_sha256": "bc667b9b7660ddbd07e18b3848f90e6977bb38da409634e157d0f4b207a5cea3"
   },
   "QatlibQuantumCircuits.SpinCoupling13.pulseTime_neg": {
     "file": "QatlibQuantumCircuits/Papers/SpinCoupling13/PulseDuration.lean",

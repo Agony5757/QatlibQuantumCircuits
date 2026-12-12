@@ -1,0 +1,88 @@
+{
+  "paper_id": "CliffAgent24",
+  "source_sha256": "fd4a2bc167e02dc16570e052fe903fe4a7ec0755cea4d8d5dd6e7437ea74b5bd",
+  "library_commit": "16bcc2d6319a409d075b5b00a041a631753b6f8e",
+  "consumer": "verification/Batch08Consumer.lean",
+  "source_version": "2404.14865v4",
+  "dimensions": {
+    "math": {
+      "target": "Charging one unit for gate additions and assigning zero terminal reward encourages shorter solutions. The phase-invariant cost, training and action restrictions determine synthesis success and the reported finite resource comparison.",
+      "boundary": "§V(a), Action space and observation. The undiscounted sum for any number of charged actions and a zero terminal reward equals the negative charge count. Strict return ordering is exactly reverse ordering by number of charged actions. Search behavior is outside this result. §§II, IV–V, Eq. (1), Table I and appendices. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CliffAgent24.gateReturn_eq": {
+              "coverage": "restricted",
+              "note": "The undiscounted sum for any number of charged actions and a zero terminal reward equals the negative charge count."
+            },
+            "QatlibQuantumCircuits.CliffAgent24.gateReturn_lt_iff": {
+              "coverage": "restricted",
+              "note": "Strict return ordering is exactly reverse ordering by number of charged actions. Search behavior is outside this result."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source's own results compare finite search runs and gate resources without an asymptotic guarantee for the proposed agent.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Charging one unit for gate additions and assigning zero terminal reward encourages shorter solutions. The phase-invariant cost, training and action restrictions determine synthesis success and the reported finite resource comparison.",
+      "boundary": "§V(a), Action space and observation. The undiscounted sum for any number of charged actions and a zero terminal reward equals the negative charge count. Strict return ordering is exactly reverse ordering by number of charged actions. Search behavior is outside this result. §§II, IV–V, Eq. (1), Table I and appendices. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CliffAgent24.gateReturn_eq": {
+              "coverage": "restricted",
+              "note": "The undiscounted sum for any number of charged actions and a zero terminal reward equals the negative charge count."
+            },
+            "QatlibQuantumCircuits.CliffAgent24.gateReturn_lt_iff": {
+              "coverage": "restricted",
+              "note": "Strict return ordering is exactly reverse ordering by number of charged actions. Search behavior is outside this result."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Charging one unit for gate additions and assigning zero terminal reward encourages shorter solutions. The phase-invariant cost, training and action restrictions determine synthesis success and the reported finite resource comparison.",
+      "boundary": "§V(a), Action space and observation. The undiscounted sum for any number of charged actions and a zero terminal reward equals the negative charge count. Strict return ordering is exactly reverse ordering by number of charged actions. Search behavior is outside this result. §§II, IV–V, Eq. (1), Table I and appendices. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CliffAgent24.gateReturn_eq": {
+              "coverage": "restricted",
+              "note": "The undiscounted sum for any number of charged actions and a zero terminal reward equals the negative charge count."
+            },
+            "QatlibQuantumCircuits.CliffAgent24.gateReturn_lt_iff": {
+              "coverage": "restricted",
+              "note": "Strict return ordering is exactly reverse ordering by number of charged actions. Search behavior is outside this result."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
