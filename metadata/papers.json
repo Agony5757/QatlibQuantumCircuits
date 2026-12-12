@@ -416,6 +416,26 @@
     "title": "Solovay-Kitaev Decomposition Strategy for Single-Qubit Channels",
     "year": "2013"
   },
+  "CharRb19": {
+    "arxiv_id": "1806.02048",
+    "authors": [
+      "Jonas Helsen",
+      "Xiao Xue",
+      "Lieven M. K. Vandersypen",
+      "Stephanie Wehner"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1038/s41534-019-0182-7",
+    "file": "metadata/papers/CharRb19.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CharRb19.WeightedTrace"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A new class of efficient randomized benchmarking protocols",
+    "year": "2019"
+  },
   "CharacterRb21": {
     "arxiv_id": "2011.00007",
     "authors": [
@@ -712,6 +732,25 @@
     "supplemental_results": 0,
     "theorems": 2,
     "title": "Randomized benchmarking in the presence of time-correlated dephasing noise",
+    "year": "2020"
+  },
+  "CorrelatedRb20": {
+    "arxiv_id": "2003.02354",
+    "authors": [
+      "David C. McKay",
+      "Andrew W. Cross",
+      "Christopher J. Wood",
+      "Jay M. Gambetta"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/CorrelatedRb20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CorrelatedRb20.TwoSubsystemWeights"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Correlated Randomized Benchmarking",
     "year": "2020"
   },
   "CubicSk23": {
@@ -1406,6 +1445,27 @@
     "supplemental_results": 0,
     "theorems": 2,
     "title": "Genetic algorithm enhanced Solovay-Kitaev algorithm for quantum compiling of Fibonacci anyons",
+    "year": "2025"
+  },
+  "FiniteGate25": {
+    "arxiv_id": "2501.06172",
+    "authors": [
+      "Antoine Brillant",
+      "Peter Groszkowski",
+      "Alireza Seif",
+      "Jens Koch",
+      "Aashish A. Clerk"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/tmfd-qc5q",
+    "file": "metadata/papers/FiniteGate25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.FiniteGate25.TwoStepDeterminant"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Randomized benchmarking with non-Markovian noise and realistic finite-time gates",
     "year": "2025"
   },
   "FlagSynth26": {
@@ -2134,6 +2194,32 @@
     "theorems": 1,
     "title": "Towards a Minimal Stabilizer ZX-calculus",
     "year": "2020"
+  },
+  "MirrorRb23": {
+    "arxiv_id": "2108.10431",
+    "authors": [
+      "Karl Mayer",
+      "Alex Hall",
+      "Thomas Gatterman",
+      "Si Khadir Halit",
+      "Kenny Lee",
+      "Justin Bohnet",
+      "Dan Gresh",
+      "Aaron Hankin",
+      "Kevin Gilmore",
+      "Justin Gerber",
+      "John Gaebler"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/MirrorRb23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.MirrorRb23.TwoBlockDepth"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Theory of mirror benchmarking and demonstration on a quantum computer",
+    "year": "2023"
   },
   "MixedZx25": {
     "arxiv_id": "2405.10896",
@@ -3311,6 +3397,25 @@
     "title": "Randomized Benchmarking with Confidence",
     "year": "2015"
   },
+  "RbFourier19": {
+    "arxiv_id": "1804.05951",
+    "authors": [
+      "Seth T. Merkel",
+      "Emily J. Pritchett",
+      "Bryan H. Fong"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.22331/q-2021-11-16-581",
+    "file": "metadata/papers/RbFourier19.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RbFourier19.CharacterConvolution"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized Benchmarking as Convolution: Fourier Analysis of Gate Dependent Errors",
+    "year": "2019"
+  },
   "RbTutorial25": {
     "arxiv_id": "2410.08683",
     "authors": [
@@ -3646,6 +3751,32 @@
     "theorems": 4,
     "title": "Trading inverses for an irrep in the Solovay-Kitaev theorem",
     "year": "2018"
+  },
+  "SolidQubit08": {
+    "arxiv_id": "0811.4387",
+    "authors": [
+      "J. M. Chow",
+      "J. M. Gambetta",
+      "L. Tornberg",
+      "Jens Koch",
+      "Lev S. Bishop",
+      "A. A. Houck",
+      "B. R. Johnson",
+      "L. Frunzio",
+      "S. M. Girvin",
+      "R. J. Schoelkopf"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevlett.102.090502",
+    "file": "metadata/papers/SolidQubit08.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SolidQubit08.ProcessOverlap"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized benchmarking and process tomography for gate errors in a solid-state qubit",
+    "year": "2008"
   },
   "SparseMixed24": {
     "arxiv_id": "2403.19172",
@@ -4037,6 +4168,27 @@
     "title": "Efficient CNOT Synthesis for NISQ Devices",
     "year": "2020"
   },
+  "TomogRb13": {
+    "arxiv_id": "1306.2348",
+    "authors": [
+      "Shelby Kimmel",
+      "Marcus P. da Silva",
+      "Colm A. Ryan",
+      "Blake R. Johnson",
+      "Thomas Ohki"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevx.4.011050",
+    "file": "metadata/papers/TomogRb13.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.TomogRb13.UnitalBlocks"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Robust Extraction of Tomographic Information via Randomized Benchmarking",
+    "year": "2013"
+  },
   "TopoAssem16": {
     "arxiv_id": "1604.08621",
     "authors": [
@@ -4187,6 +4339,25 @@
     "supplemental_results": 0,
     "theorems": 1,
     "title": "Estimation of correlations and non-separability in quantum channels via unitarity benchmarking",
+    "year": "2022"
+  },
+  "UniversalRb22": {
+    "arxiv_id": "2203.12703",
+    "authors": [
+      "Jianxin Chen",
+      "Dawei Ding",
+      "Cupjin Huang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/prxquantum.3.030320",
+    "file": "metadata/papers/UniversalRb22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.UniversalRb22.ContractingRemainder"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized Benchmarking Beyond Groups",
     "year": "2022"
   },
   "UniversalZx17": {

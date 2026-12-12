@@ -1,0 +1,81 @@
+{
+  "paper_id": "SolidQubit08",
+  "source_sha256": "67c409ccaf296156e3404ddf90fe159c484eb8a1fb86ebe755bd6e4403af5517",
+  "library_commit": "a2563ab62d6a80493800a64a2f79348df7eebf27",
+  "consumer": "verification/Batch31Consumer.lean",
+  "source_version": "0811.4387v1",
+  "dimensions": {
+    "math": {
+      "target": "The process-matrix overlap gives process fidelity, which converts linearly to average gate fidelity at fixed dimension. The paper compares pulse calibration and finite experimental errors, including different measurement burdens and scaling of the two protocols.",
+      "boundary": "Process-matrix discussion after Fig. 2, process and average gate fidelity. For any two pure process coefficient columns, the trace overlap is the product of their conjugated inner overlaps. The source's average fidelity conversion gives an exact dimension factor for the corresponding errors. Process tomography and the physical gate-fidelity derivation remain open. Figures 2–4, finite acquisition, calibration and scaling discussion. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SolidQubit08.pure_process_overlap": {
+              "coverage": "restricted",
+              "note": "For any two pure process coefficient columns, the trace overlap is the product of their conjugated inner overlaps."
+            },
+            "QatlibQuantumCircuits.SolidQubit08.average_error_from_process_error": {
+              "coverage": "restricted",
+              "note": "The source's average fidelity conversion gives an exact dimension factor for the corresponding errors. Process tomography and the physical gate-fidelity derivation remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper compares pulse calibration and finite experimental errors, including different measurement burdens and scaling of the two protocols.",
+      "boundary": "Figures 2–4, finite acquisition, calibration and scaling discussion. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The process-matrix overlap gives process fidelity, which converts linearly to average gate fidelity at fixed dimension. The paper compares pulse calibration and finite experimental errors, including different measurement burdens and scaling of the two protocols.",
+      "boundary": "Process-matrix discussion after Fig. 2, process and average gate fidelity. For any two pure process coefficient columns, the trace overlap is the product of their conjugated inner overlaps. The source's average fidelity conversion gives an exact dimension factor for the corresponding errors. Process tomography and the physical gate-fidelity derivation remain open. Figures 2–4, finite acquisition, calibration and scaling discussion. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SolidQubit08.pure_process_overlap": {
+              "coverage": "restricted",
+              "note": "For any two pure process coefficient columns, the trace overlap is the product of their conjugated inner overlaps."
+            },
+            "QatlibQuantumCircuits.SolidQubit08.average_error_from_process_error": {
+              "coverage": "restricted",
+              "note": "The source's average fidelity conversion gives an exact dimension factor for the corresponding errors. Process tomography and the physical gate-fidelity derivation remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper compares pulse calibration and finite experimental errors, including different measurement burdens and scaling of the two protocols.",
+      "boundary": "Figures 2–4, finite acquisition, calibration and scaling discussion. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "TomogRb13",
+  "source_sha256": "b1f66a31afaa0e7896288eaf1ae74b431243d2f2d0f5d9b3062c7d489ec29a5d",
+  "library_commit": "a2563ab62d6a80493800a64a2f79348df7eebf27",
+  "consumer": "verification/Batch31Consumer.lean",
+  "source_version": "1306.2348v2",
+  "dimensions": {
+    "math": {
+      "target": "The traceless block of a trace-preserving composition equals the product of the traceless blocks, so an invertible reference block can be removed. The source establishes spans of unitary channels, converts circuit fidelities to estimates and analyzes sampling and tomography requirements.",
+      "boundary": "Eq. (IV.3), Lemma IV.2 and Appendix B, unital block reconstruction. For any trace-preserving block representation on a scalar coordinate and a module, the composition on the traceless coordinate agrees with the product of the two linear cores. An explicit inverse linear equivalence of the reference core recovers the composed block's later linear map. The Liouville representation of concrete CPTP maps remains open. Theorems and reconstruction protocol, Clifford fidelities and estimation cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TomogRb13.traceless_composition": {
+              "coverage": "restricted",
+              "note": "For any trace-preserving block representation on a scalar coordinate and a module, the composition on the traceless coordinate agrees with the product of the two linear cores."
+            },
+            "QatlibQuantumCircuits.TomogRb13.reconstruct_traceless_block": {
+              "coverage": "restricted",
+              "note": "An explicit inverse linear equivalence of the reference core recovers the composed block's later linear map. The Liouville representation of concrete CPTP maps remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source establishes spans of unitary channels, converts circuit fidelities to estimates and analyzes sampling and tomography requirements.",
+      "boundary": "Theorems and reconstruction protocol, Clifford fidelities and estimation cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The traceless block of a trace-preserving composition equals the product of the traceless blocks, so an invertible reference block can be removed. The source establishes spans of unitary channels, converts circuit fidelities to estimates and analyzes sampling and tomography requirements.",
+      "boundary": "Eq. (IV.3), Lemma IV.2 and Appendix B, unital block reconstruction. For any trace-preserving block representation on a scalar coordinate and a module, the composition on the traceless coordinate agrees with the product of the two linear cores. An explicit inverse linear equivalence of the reference core recovers the composed block's later linear map. The Liouville representation of concrete CPTP maps remains open. Theorems and reconstruction protocol, Clifford fidelities and estimation cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TomogRb13.traceless_composition": {
+              "coverage": "restricted",
+              "note": "For any trace-preserving block representation on a scalar coordinate and a module, the composition on the traceless coordinate agrees with the product of the two linear cores."
+            },
+            "QatlibQuantumCircuits.TomogRb13.reconstruct_traceless_block": {
+              "coverage": "restricted",
+              "note": "An explicit inverse linear equivalence of the reference core recovers the composed block's later linear map. The Liouville representation of concrete CPTP maps remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source establishes spans of unitary channels, converts circuit fidelities to estimates and analyzes sampling and tomography requirements.",
+      "boundary": "Theorems and reconstruction protocol, Clifford fidelities and estimation cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

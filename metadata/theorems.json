@@ -629,6 +629,38 @@
     "statement": "theorem conjugation_error_le : ∀ {A : Type u_1} [inst : NormedRing A] [inst_1 : StarRing A] [NormedStarGroup A] (u v state : A),\n  ‖u‖ ≤ 1 → ‖v‖ ≤ 1 → ‖state‖ ≤ 1 → ‖u * state * star u - v * state * star v‖ ≤ 2 * ‖u - v‖",
     "statement_sha256": "d19f658ac24e8279e34ae45f61bc1a7fa195dd4afa5ade460078d35986fd68f1"
   },
+  "QatlibQuantumCircuits.CharRb19.sector_trace_sum": {
+    "file": "QatlibQuantumCircuits/Papers/CharRb19/WeightedTrace.lean",
+    "module": "QatlibQuantumCircuits.Papers.CharRb19.WeightedTrace",
+    "note": "Splitting the space by a complete finite family of projectors splits an\noperator's trace into the sum of the traces of the sector compressions.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CharRb19"
+      }
+    ],
+    "statement": "theorem sector_trace_sum : ∀ {I : Type u_1} {V : Type u_2} [inst : Fintype I] [inst_1 : Fintype V] [inst_2 : DecidableEq V] (P : I → Matrix V V ℂ)\n  (E : Matrix V V ℂ), ∑ i, P i = 1 → ∑ i, (P i * E).trace = E.trace",
+    "statement_sha256": "1a964171436f37fb81d7e2a0dc3103268a4ea68550895ac921985f9f527815eb"
+  },
+  "QatlibQuantumCircuits.CharRb19.weighted_quality_trace": {
+    "file": "QatlibQuantumCircuits/Papers/CharRb19/WeightedTrace.lean",
+    "module": "QatlibQuantumCircuits.Papers.CharRb19.WeightedTrace",
+    "note": "The trace-weighted sum of sector quality parameters recovers the full trace,\nprovided each sector used to define a quality has nonzero trace.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CharRb19"
+      }
+    ],
+    "statement": "theorem weighted_quality_trace : ∀ {I : Type u_1} {V : Type u_2} [inst : Fintype I] [inst_1 : Fintype V] [inst_2 : DecidableEq V] (P : I → Matrix V V ℂ)\n  (E : Matrix V V ℂ),\n  ∑ i, P i = 1 → (∀ (i : I), (P i).trace ≠ 0) → ∑ i, (P i).trace * ((P i * E).trace / (P i).trace) = E.trace",
+    "statement_sha256": "8bc089c8ed92e9db201f5a3661b77528155c4a1ab9fea86221b17f5630e405df"
+  },
   "QatlibQuantumCircuits.CharacterRb21.order_two_complement": {
     "file": "QatlibQuantumCircuits/Papers/CharacterRb21/OrderTwoProjectors.lean",
     "module": "QatlibQuantumCircuits.Papers.CharacterRb21.OrderTwoProjectors",
@@ -1165,6 +1197,22 @@
     ],
     "statement": "theorem uncorrelated_two_step_le : ∀ (localTerm nextTerm : ℝ),\n  Real.exp (-2 * localTerm) ≤ QatlibQuantumCircuits.CorrDephase20.twoStepPauli localTerm nextTerm",
     "statement_sha256": "4e90bc2566205e67f79d5dac4d9692aeb498233a2fef9a0207635b32b2650483"
+  },
+  "QatlibQuantumCircuits.CorrelatedRb20.joint_weight_from_rates": {
+    "file": "QatlibQuantumCircuits/Papers/CorrelatedRb20/TwoSubsystemWeights.lean",
+    "module": "QatlibQuantumCircuits.Papers.CorrelatedRb20.TwoSubsystemWeights",
+    "note": "The measured inclusion-exclusion contrast isolates the joint support mass.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CorrelatedRb20"
+      }
+    ],
+    "statement": "theorem joint_weight_from_rates : ∀ (w : Fin 2 → Fin 2 → ℝ),\n  w 1 1 =\n    9 / 16 *\n      (QatlibQuantumCircuits.CorrelatedRb20.rate w 1 1 - QatlibQuantumCircuits.CorrelatedRb20.rate w 1 0 -\n          QatlibQuantumCircuits.CorrelatedRb20.rate w 0 1 +\n        QatlibQuantumCircuits.CorrelatedRb20.rate w 0 0)",
+    "statement_sha256": "3b4808bd74aa93af6c3e9fcbd1c5f9adc2040a05deb093c1fbc7e044254071e9"
   },
   "QatlibQuantumCircuits.CubicSk23.higherCommutatorWord_length": {
     "file": "QatlibQuantumCircuits/Papers/CubicSk23/ShortCommutator.lean",
@@ -2221,6 +2269,22 @@
     ],
     "statement": "theorem traceGap_mul_unit : ∀ (overlap phase : ℂ),\n  ‖phase‖ = 1 →\n    QatlibQuantumCircuits.FibBraidSk25.traceGap (overlap * phase) = QatlibQuantumCircuits.FibBraidSk25.traceGap overlap",
     "statement_sha256": "0d17bad527387f9a3bbc67a6efb124d337c578eab64761b21cb53d052460070c"
+  },
+  "QatlibQuantumCircuits.FiniteGate25.diagonal_covariance_determinant": {
+    "file": "QatlibQuantumCircuits/Papers/FiniteGate25/TwoStepDeterminant.lean",
+    "module": "QatlibQuantumCircuits.Papers.FiniteGate25.TwoStepDeterminant",
+    "note": "For two gates with diagonal covariance, the finite determinant entering\nthe survival model has the explicit local and neighboring contributions.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FiniteGate25"
+      }
+    ],
+    "statement": "theorem diagonal_covariance_determinant : ∀ (s t localTerm adjacent : ℝ),\n  (1 + 8 • (Matrix.diagonal ![s, t] * QatlibQuantumCircuits.FiniteGate25.filterBlock localTerm adjacent)).det =\n    (1 + 8 * s * localTerm) * (1 + 8 * t * localTerm) - 16 * s * t * adjacent ^ 2",
+    "statement_sha256": "fb6de15a0b77334ae32f314dbf347c57c9e35c5f0bb271d3a91ea283956ef594"
   },
   "QatlibQuantumCircuits.FlagSynth26.flag_stage_count": {
     "file": "QatlibQuantumCircuits/Papers/FlagSynth26/FlagParameters.lean",
@@ -3485,6 +3549,38 @@
     ],
     "statement": "theorem green_periodic : ∀ (n m : ℕ) (angle : ℝ),\n  QatlibQuantumCircuits.Zx.green n m (Complex.exp (↑(angle + 2 * Real.pi) * Complex.I)) =\n    QatlibQuantumCircuits.Zx.green n m (Complex.exp (↑angle * Complex.I))",
     "statement_sha256": "b439a4ff2100d85b14670ef69dadd7529988f496ca2409eed92cce7a6755925c"
+  },
+  "QatlibQuantumCircuits.MirrorRb23.projector_depth": {
+    "file": "QatlibQuantumCircuits/Papers/MirrorRb23/TwoBlockDepth.lean",
+    "module": "QatlibQuantumCircuits.Papers.MirrorRb23.TwoBlockDepth",
+    "note": "Starting from the first nontrivial block coefficient, each extra layer\ncontributes exactly one additional power of the traceless decay.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MirrorRb23"
+      }
+    ],
+    "statement": "theorem projector_depth : ∀ {A : Type u_1} [inst : Ring A] [inst_1 : Algebra ℝ A] (P Q : A),\n  P * P = P →\n    Q * Q = Q →\n      P * Q = 0 → Q * P = 0 → ∀ (u f : ℝ) (depth : ℕ), (P + u • Q) ^ depth * (P + f • Q) = P + (u ^ depth * f) • Q",
+    "statement_sha256": "b5bc60126014fe2400d5d5970eb2bec01894eac1ba0637cf5600336eb42051a8"
+  },
+  "QatlibQuantumCircuits.MirrorRb23.projector_step": {
+    "file": "QatlibQuantumCircuits/Papers/MirrorRb23/TwoBlockDepth.lean",
+    "module": "QatlibQuantumCircuits.Papers.MirrorRb23.TwoBlockDepth",
+    "note": "On complementary projector blocks a depth step multiplies only the\ncoefficient in the traceless block.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MirrorRb23"
+      }
+    ],
+    "statement": "theorem projector_step : ∀ {A : Type u_1} [inst : Ring A] [inst_1 : Algebra ℝ A] (P Q : A),\n  P * P = P → Q * Q = Q → P * Q = 0 → Q * P = 0 → ∀ (u f : ℝ), (P + u • Q) * (P + f • Q) = P + (u * f) • Q",
+    "statement_sha256": "279932d92c288152b11eb99113e6dd11eaa63669e1480a5be8e28e1550445cbd"
   },
   "QatlibQuantumCircuits.MixedZx25.mixed_unary_fusion": {
     "file": "QatlibQuantumCircuits/Papers/MixedZx25/MixedDimensions.lean",
@@ -5470,6 +5566,38 @@
     "statement": "theorem concentration_budget_iff : ∀ {factor risk : ℝ},\n  0 < factor →\n    factor < 1 →\n      0 < risk → ∀ (samples : ℕ), 2 * factor ^ samples ≤ risk ↔ Real.log (2 / risk) / -Real.log factor ≤ ↑samples",
     "statement_sha256": "90b3ed36198952a3eaab7f63ce9963637a8fd08ac27543073e4c91a2b1ec9e52"
   },
+  "QatlibQuantumCircuits.RbFourier19.character_average_convolution": {
+    "file": "QatlibQuantumCircuits/Papers/RbFourier19/CharacterConvolution.lean",
+    "module": "QatlibQuantumCircuits.Papers.RbFourier19.CharacterConvolution",
+    "note": "Including both inverse-cardinality factors gives the source's normalized\none-dimensional Fourier product for probability averages.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RbFourier19"
+      }
+    ],
+    "statement": "theorem character_average_convolution : ∀ {G : Type u_1} {A : Type u_2} [inst : Group G] [inst_1 : Fintype G] [inst_2 : Semiring A] [inst_3 : Algebra ℂ A]\n  (χ : G →* ℂ) (f g : G → A),\n  ((↑(Fintype.card G))⁻¹ •\n      QatlibQuantumCircuits.RbFourier19.characterSum χ fun x =>\n        (↑(Fintype.card G))⁻¹ • QatlibQuantumCircuits.RbFourier19.convolutionSum f g x) =\n    (↑(Fintype.card G))⁻¹ • QatlibQuantumCircuits.RbFourier19.characterSum χ f *\n      (↑(Fintype.card G))⁻¹ • QatlibQuantumCircuits.RbFourier19.characterSum χ g",
+    "statement_sha256": "eb39309e6d0194e113fd90f0ce344a5fe8a2ddbbcf72d02c3fb3a3e93f298332"
+  },
+  "QatlibQuantumCircuits.RbFourier19.character_sum_convolution": {
+    "file": "QatlibQuantumCircuits/Papers/RbFourier19/CharacterConvolution.lean",
+    "module": "QatlibQuantumCircuits.Papers.RbFourier19.CharacterConvolution",
+    "note": "A finite change of variables turns the character block of convolution into\nthe ordered product of the two character blocks.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RbFourier19"
+      }
+    ],
+    "statement": "theorem character_sum_convolution : ∀ {G : Type u_1} {A : Type u_2} [inst : Group G] [inst_1 : Fintype G] [inst_2 : Semiring A] [inst_3 : Algebra ℂ A]\n  (χ : G →* ℂ) (f g : G → A),\n  QatlibQuantumCircuits.RbFourier19.characterSum χ (QatlibQuantumCircuits.RbFourier19.convolutionSum f g) =\n    QatlibQuantumCircuits.RbFourier19.characterSum χ f * QatlibQuantumCircuits.RbFourier19.characterSum χ g",
+    "statement_sha256": "1bb0ba1f09956211a65128c279516efdad73ec831bcf4ceb559b6e0d4dac9ec1"
+  },
   "QatlibQuantumCircuits.RbTutorial25.depolarizing_projector_overlap": {
     "file": "QatlibQuantumCircuits/Papers/RbTutorial25/PureDepolarizing.lean",
     "module": "QatlibQuantumCircuits.Papers.RbTutorial25.PureDepolarizing",
@@ -6061,6 +6189,38 @@
     ],
     "statement": "theorem trace_conjugateSum : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G] {ι : Type u_2} [inst_2 : Fintype ι] [inst_3 : DecidableEq ι]\n  (representation : G →* (Matrix ι ι ℂ)ˣ) (x : Matrix ι ι ℂ),\n  (QatlibQuantumCircuits.SkIrrep17.conjugateSum representation x).trace = ↑(Fintype.card G) * x.trace",
     "statement_sha256": "bc667b9b7660ddbd07e18b3848f90e6977bb38da409634e157d0f4b207a5cea3"
+  },
+  "QatlibQuantumCircuits.SolidQubit08.average_error_from_process_error": {
+    "file": "QatlibQuantumCircuits/Papers/SolidQubit08/ProcessOverlap.lean",
+    "module": "QatlibQuantumCircuits.Papers.SolidQubit08.ProcessOverlap",
+    "note": "The average gate error is the process error scaled by dimension over\ndimension plus one, with the same normalization as the source relation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SolidQubit08"
+      }
+    ],
+    "statement": "theorem average_error_from_process_error : ∀ (dimension processFidelity : ℝ),\n  dimension + 1 ≠ 0 →\n    1 - (dimension * processFidelity + 1) / (1 + dimension) = dimension / (dimension + 1) * (1 - processFidelity)",
+    "statement_sha256": "edd2f7bf65389e4c4716938d6a3ed90a62c817f0e793bede9a497d532b51758d"
+  },
+  "QatlibQuantumCircuits.SolidQubit08.pure_process_overlap": {
+    "file": "QatlibQuantumCircuits/Papers/SolidQubit08/ProcessOverlap.lean",
+    "module": "QatlibQuantumCircuits.Papers.SolidQubit08.ProcessOverlap",
+    "note": "For two pure process coefficient columns, the process-matrix trace overlap\nis the product of their two mutually conjugated overlaps.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SolidQubit08"
+      }
+    ],
+    "statement": "theorem pure_process_overlap : ∀ {V : Type u_1} [inst : Fintype V] (ideal actual : V → ℂ),\n  (Matrix.vecMulVec ideal (star ideal) * Matrix.vecMulVec actual (star actual)).trace =\n    star ideal ⬝ᵥ actual * star (star ideal ⬝ᵥ actual)",
+    "statement_sha256": "8585c26431207287994aa34a133ca11a8f7a24357cbb61afa283606e35e5b2db"
   },
   "QatlibQuantumCircuits.SparseMixed24.component_flip_not_global": {
     "file": "QatlibQuantumCircuits/Papers/SparseMixed24/GlobalPhaseObstruction.lean",
@@ -6702,6 +6862,38 @@
     "statement": "theorem transpose_reduction : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V))\n  (A P : Matrix V V (ZMod 2)),\n  P.transpose * P = 1 →\n    QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A.transpose = P.transpose →\n      (QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse).transpose = P.transpose * A",
     "statement_sha256": "c7442318506ddd112d2780823665909208b4bb09227c655da70180306c7a7f37"
   },
+  "QatlibQuantumCircuits.TomogRb13.reconstruct_traceless_block": {
+    "file": "QatlibQuantumCircuits/Papers/TomogRb13/UnitalBlocks.lean",
+    "module": "QatlibQuantumCircuits.Papers.TomogRb13.UnitalBlocks",
+    "note": "Applying an inverse of the prior traceless block recovers the later core.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TomogRb13"
+      }
+    ],
+    "statement": "theorem reconstruct_traceless_block : ∀ {R : Type u_1} {V : Type u_2} [inst : Semiring R] [inst_1 : AddCommMonoid V] [inst_2 : Module R V] (after : V →ₗ[R] V)\n  (before : V ≃ₗ[R] V) (afterShift beforeShift v : V),\n  (QatlibQuantumCircuits.TomogRb13.tracePreservingBlock after afterShift\n        (QatlibQuantumCircuits.TomogRb13.tracePreservingBlock (↑before) beforeShift (0, before.symm v))).2 =\n    after v",
+    "statement_sha256": "894a3eeddb6e3b6df8e455bdf884c5dfcfd3e183886b651ab8d7c5433e0a664b"
+  },
+  "QatlibQuantumCircuits.TomogRb13.traceless_composition": {
+    "file": "QatlibQuantumCircuits/Papers/TomogRb13/UnitalBlocks.lean",
+    "module": "QatlibQuantumCircuits.Papers.TomogRb13.UnitalBlocks",
+    "note": "On any traceless input, the traceless block of a composition is the\ncomposition of its two traceless blocks.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TomogRb13"
+      }
+    ],
+    "statement": "theorem traceless_composition : ∀ {R : Type u_1} {V : Type u_2} [inst : Semiring R] [inst_1 : AddCommMonoid V] [inst_2 : Module R V]\n  (after before : V →ₗ[R] V) (afterShift beforeShift v : V),\n  QatlibQuantumCircuits.TomogRb13.tracePreservingBlock after afterShift\n      (QatlibQuantumCircuits.TomogRb13.tracePreservingBlock before beforeShift (0, v)) =\n    (0, after (before v))",
+    "statement_sha256": "84a31bdf85c759e34e5f4ad95778dae68af6124b09622db4e13f3327da7c85fe"
+  },
   "QatlibQuantumCircuits.TopoAssem16.aligned_two_segments": {
     "file": "QatlibQuantumCircuits/Papers/TopoAssem16/AlignedPins.lean",
     "module": "QatlibQuantumCircuits.Papers.TopoAssem16.AlignedPins",
@@ -6893,6 +7085,38 @@
     ],
     "statement": "theorem block_trace_orthogonal : ∀ {X : Type u_1} {Y : Type u_2} [inst : Fintype X] [inst_1 : Fintype Y] [inst_2 : DecidableEq X]\n  [inst_3 : DecidableEq Y] (T : Matrix Y X ℝ) (L : Matrix Y Y ℝ) (R : Matrix X X ℝ),\n  L.transpose * L = 1 →\n    R.transpose * R = 1 → ((L * T * R.transpose).transpose * (L * T * R.transpose)).trace = (T.transpose * T).trace",
     "statement_sha256": "0ca4c5a58dfa4cc611d14a3921f9f96b2042a87f0ffb5792b094eaaf621a977a"
+  },
+  "QatlibQuantumCircuits.UniversalRb22.observed_remainder_le": {
+    "file": "QatlibQuantumCircuits/Papers/UniversalRb22/ContractingRemainder.lean",
+    "module": "QatlibQuantumCircuits.Papers.UniversalRb22.ContractingRemainder",
+    "note": "Composing with a bounded observation preserves the rate and adds its prefactor.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "UniversalRb22"
+      }
+    ],
+    "statement": "theorem observed_remainder_le : ∀ {V : Type u_1} [inst : NormedAddCommGroup V] (step : V → V) (observe : V → ℝ) (rate prefactor : ℝ),\n  0 ≤ rate →\n    0 ≤ prefactor →\n      (∀ (v : V), ‖step v‖ ≤ rate * ‖v‖) →\n        (∀ (v : V), |observe v| ≤ prefactor * ‖v‖) →\n          ∀ (v : V) (m : ℕ), |observe (step^[m] v)| ≤ prefactor * ‖v‖ * rate ^ m",
+    "statement_sha256": "4b80aa137e9c38f1053f39047fccf49e102278f0b385fa88a284944581bd0103"
+  },
+  "QatlibQuantumCircuits.UniversalRb22.remainder_iterate_le": {
+    "file": "QatlibQuantumCircuits/Papers/UniversalRb22/ContractingRemainder.lean",
+    "module": "QatlibQuantumCircuits.Papers.UniversalRb22.ContractingRemainder",
+    "note": "An invariant contractive remainder has a geometric norm bound at every depth.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "UniversalRb22"
+      }
+    ],
+    "statement": "theorem remainder_iterate_le : ∀ {V : Type u_1} [inst : NormedAddCommGroup V] (step : V → V) (rate : ℝ),\n  0 ≤ rate → (∀ (v : V), ‖step v‖ ≤ rate * ‖v‖) → ∀ (v : V) (m : ℕ), ‖step^[m] v‖ ≤ rate ^ m * ‖v‖",
+    "statement_sha256": "6b257a26cffcbfb73d8bd4ad69148056737826b205b32615b457e34d0b692dd8"
   },
   "QatlibQuantumCircuits.UniversalZx17.lambda_commutes_with_phase": {
     "file": "QatlibQuantumCircuits/Papers/UniversalZx17/LambdaComposition.lean",

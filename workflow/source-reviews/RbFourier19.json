@@ -1,0 +1,74 @@
+{
+  "paper_id": "RbFourier19",
+  "source_sha256": "29ad910abda50c7b1634bbc4d3f2727746d7ded6122ca70d734476e11e3546b6",
+  "library_commit": "a2563ab62d6a80493800a64a2f79348df7eebf27",
+  "consumer": "verification/Batch31Consumer.lean",
+  "source_version": "1804.05951v3",
+  "dimensions": {
+    "math": {
+      "target": "The Fourier transform of a group convolution is the ordered operator product of the Fourier transforms. The paper analyzes the full Fourier matrix blocks, stability and asymptotic spectra of randomized benchmarking sequences.",
+      "boundary": "Eqs. (4) and (7), convolution in Fourier space. For any finite group, arbitrary operator-valued inputs and any complex multiplicative character, the unnormalized character block converts the convolution to a product. Both inverse-cardinality factors give the normalized form of the one-dimensional Fourier identity. Higher-dimensional irreducible representations and spectral stability remain open. §§4–6, decay, representations and gate-dependent error. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RbFourier19.character_sum_convolution": {
+              "coverage": "restricted",
+              "note": "For any finite group, arbitrary operator-valued inputs and any complex multiplicative character, the unnormalized character block converts the convolution to a product."
+            },
+            "QatlibQuantumCircuits.RbFourier19.character_average_convolution": {
+              "coverage": "restricted",
+              "note": "Both inverse-cardinality factors give the normalized form of the one-dimensional Fourier identity. Higher-dimensional irreducible representations and spectral stability remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper analyzes the full Fourier matrix blocks, stability and asymptotic spectra of randomized benchmarking sequences.",
+      "boundary": "§§4–6, decay, representations and gate-dependent error. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The Fourier transform of a group convolution is the ordered operator product of the Fourier transforms. The paper analyzes the full Fourier matrix blocks, stability and asymptotic spectra of randomized benchmarking sequences.",
+      "boundary": "Eqs. (4) and (7), convolution in Fourier space. For any finite group, arbitrary operator-valued inputs and any complex multiplicative character, the unnormalized character block converts the convolution to a product. Both inverse-cardinality factors give the normalized form of the one-dimensional Fourier identity. Higher-dimensional irreducible representations and spectral stability remain open. §§4–6, decay, representations and gate-dependent error. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RbFourier19.character_sum_convolution": {
+              "coverage": "restricted",
+              "note": "For any finite group, arbitrary operator-valued inputs and any complex multiplicative character, the unnormalized character block converts the convolution to a product."
+            },
+            "QatlibQuantumCircuits.RbFourier19.character_average_convolution": {
+              "coverage": "restricted",
+              "note": "Both inverse-cardinality factors give the normalized form of the one-dimensional Fourier identity. Higher-dimensional irreducible representations and spectral stability remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The manuscript analyzes algebraic convolution and decay, without a benchmarking resource target.",
+      "claims": {}
+    }
+  }
+}

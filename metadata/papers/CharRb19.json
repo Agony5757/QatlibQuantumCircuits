@@ -1,0 +1,112 @@
+{
+  "id": "CharRb19",
+  "cite_key": "CharRb19",
+  "title": "A new class of efficient randomized benchmarking protocols",
+  "authors": [
+    "Jonas Helsen",
+    "Xiao Xue",
+    "Lieven M. K. Vandersypen",
+    "Stephanie Wehner"
+  ],
+  "year": "2019",
+  "arxiv_id": "1806.02048",
+  "doi": "10.1038/s41534-019-0182-7",
+  "summary": "Uses representation characters to isolate decay rates in efficient randomized benchmarking protocols.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1806.02048v2",
+    "version": "v2",
+    "sha256": "44b3fba72c3f9e1bce7eb84bd341a8093cd047392ee89a839a8cbb4f63525540"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (4)–(5), trace and quality factors",
+      "statement": "The weighted sector quality factors contribute their individual compressed traces to the total gate fidelity formula.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Character isolation and interleaved benchmark protocols",
+      "statement": "The paper proves estimates for character-selected channels, applies them to multi-qubit gate sets and studies experimental overhead.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CharRb19.sector_trace_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "A complete finite identity resolution gives a sum of sector traces equal to the full trace for any finite complex operator."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CharRb19.weighted_quality_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonzero sector traces make the weighted trace-ratio sum equal to the full trace. Group representation projectors and the gate-fidelity normalization beyond the trace factor remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The weighted sector quality factors contribute their individual compressed traces to the total gate fidelity formula. The paper proves estimates for character-selected channels, applies them to multi-qubit gate sets and studies experimental overhead.",
+      "boundary": "Eqs. (4)–(5), trace and quality factors. A complete finite identity resolution gives a sum of sector traces equal to the full trace for any finite complex operator. Nonzero sector traces make the weighted trace-ratio sum equal to the full trace. Group representation projectors and the gate-fidelity normalization beyond the trace factor remain open. Character isolation and interleaved benchmark protocols. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CharRb19.sector_trace_sum",
+          "coverage": "restricted",
+          "note": "A complete finite identity resolution gives a sum of sector traces equal to the full trace for any finite complex operator."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CharRb19.weighted_quality_trace",
+          "coverage": "restricted",
+          "note": "Nonzero sector traces make the weighted trace-ratio sum equal to the full trace. Group representation projectors and the gate-fidelity normalization beyond the trace factor remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper proves estimates for character-selected channels, applies them to multi-qubit gate sets and studies experimental overhead.",
+      "boundary": "Character isolation and interleaved benchmark protocols. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The weighted sector quality factors contribute their individual compressed traces to the total gate fidelity formula. The paper proves estimates for character-selected channels, applies them to multi-qubit gate sets and studies experimental overhead.",
+      "boundary": "Eqs. (4)–(5), trace and quality factors. A complete finite identity resolution gives a sum of sector traces equal to the full trace for any finite complex operator. Nonzero sector traces make the weighted trace-ratio sum equal to the full trace. Group representation projectors and the gate-fidelity normalization beyond the trace factor remain open. Character isolation and interleaved benchmark protocols. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CharRb19.sector_trace_sum",
+          "coverage": "restricted",
+          "note": "A complete finite identity resolution gives a sum of sector traces equal to the full trace for any finite complex operator."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CharRb19.weighted_quality_trace",
+          "coverage": "restricted",
+          "note": "Nonzero sector traces make the weighted trace-ratio sum equal to the full trace. Group representation projectors and the gate-fidelity normalization beyond the trace factor remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper proves estimates for character-selected channels, applies them to multi-qubit gate sets and studies experimental overhead.",
+      "boundary": "Character isolation and interleaved benchmark protocols. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a2563ab62d6a80493800a64a2f79348df7eebf27"
+  }
+}

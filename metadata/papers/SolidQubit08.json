@@ -1,0 +1,118 @@
+{
+  "id": "SolidQubit08",
+  "cite_key": "SolidQubit08",
+  "title": "Randomized benchmarking and process tomography for gate errors in a solid-state qubit",
+  "authors": [
+    "J. M. Chow",
+    "J. M. Gambetta",
+    "L. Tornberg",
+    "Jens Koch",
+    "Lev S. Bishop",
+    "A. A. Houck",
+    "B. R. Johnson",
+    "L. Frunzio",
+    "S. M. Girvin",
+    "R. J. Schoelkopf"
+  ],
+  "year": "2008",
+  "arxiv_id": "0811.4387",
+  "doi": "10.1103/physrevlett.102.090502",
+  "summary": "Compares quantum process tomography and randomized benchmarking in a superconducting qubit.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0811.4387v1",
+    "version": "v1",
+    "sha256": "67c409ccaf296156e3404ddf90fe159c484eb8a1fb86ebe755bd6e4403af5517"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Process-matrix discussion after Fig. 2, process and average gate fidelity",
+      "statement": "The process-matrix overlap gives process fidelity, which converts linearly to average gate fidelity at fixed dimension.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Figures 2–4, finite acquisition, calibration and scaling discussion",
+      "statement": "The paper compares pulse calibration and finite experimental errors, including different measurement burdens and scaling of the two protocols.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SolidQubit08.pure_process_overlap",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any two pure process coefficient columns, the trace overlap is the product of their conjugated inner overlaps."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SolidQubit08.average_error_from_process_error",
+      "claims": [
+        "c001"
+      ],
+      "note": "The source's average fidelity conversion gives an exact dimension factor for the corresponding errors. Process tomography and the physical gate-fidelity derivation remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The process-matrix overlap gives process fidelity, which converts linearly to average gate fidelity at fixed dimension. The paper compares pulse calibration and finite experimental errors, including different measurement burdens and scaling of the two protocols.",
+      "boundary": "Process-matrix discussion after Fig. 2, process and average gate fidelity. For any two pure process coefficient columns, the trace overlap is the product of their conjugated inner overlaps. The source's average fidelity conversion gives an exact dimension factor for the corresponding errors. Process tomography and the physical gate-fidelity derivation remain open. Figures 2–4, finite acquisition, calibration and scaling discussion. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SolidQubit08.average_error_from_process_error",
+          "coverage": "restricted",
+          "note": "The source's average fidelity conversion gives an exact dimension factor for the corresponding errors. Process tomography and the physical gate-fidelity derivation remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SolidQubit08.pure_process_overlap",
+          "coverage": "restricted",
+          "note": "For any two pure process coefficient columns, the trace overlap is the product of their conjugated inner overlaps."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper compares pulse calibration and finite experimental errors, including different measurement burdens and scaling of the two protocols.",
+      "boundary": "Figures 2–4, finite acquisition, calibration and scaling discussion. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The process-matrix overlap gives process fidelity, which converts linearly to average gate fidelity at fixed dimension. The paper compares pulse calibration and finite experimental errors, including different measurement burdens and scaling of the two protocols.",
+      "boundary": "Process-matrix discussion after Fig. 2, process and average gate fidelity. For any two pure process coefficient columns, the trace overlap is the product of their conjugated inner overlaps. The source's average fidelity conversion gives an exact dimension factor for the corresponding errors. Process tomography and the physical gate-fidelity derivation remain open. Figures 2–4, finite acquisition, calibration and scaling discussion. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SolidQubit08.average_error_from_process_error",
+          "coverage": "restricted",
+          "note": "The source's average fidelity conversion gives an exact dimension factor for the corresponding errors. Process tomography and the physical gate-fidelity derivation remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SolidQubit08.pure_process_overlap",
+          "coverage": "restricted",
+          "note": "For any two pure process coefficient columns, the trace overlap is the product of their conjugated inner overlaps."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper compares pulse calibration and finite experimental errors, including different measurement burdens and scaling of the two protocols.",
+      "boundary": "Figures 2–4, finite acquisition, calibration and scaling discussion. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a2563ab62d6a80493800a64a2f79348df7eebf27"
+  }
+}

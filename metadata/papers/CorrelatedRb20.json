@@ -1,0 +1,94 @@
+{
+  "id": "CorrelatedRb20",
+  "cite_key": "CorrelatedRb20",
+  "title": "Correlated Randomized Benchmarking",
+  "authors": [
+    "David C. McKay",
+    "Andrew W. Cross",
+    "Christopher J. Wood",
+    "Jay M. Gambetta"
+  ],
+  "year": "2020",
+  "arxiv_id": "2003.02354",
+  "summary": "Uses simultaneous subsystem benchmarking to estimate correlations in quantum errors.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2003.02354v1",
+    "version": "v1",
+    "sha256": "fbda9c17d9d7bca42af79c6c8da67e420e04dd34a9fb4ee6422e43b971f44b4f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (7), (9) and (12)–(13), two-qubit support weights",
+      "statement": "Pauli transfer coefficients can be inverted to recover support weights of subset-dependent error.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, higher weights, reduced models and device experiments",
+      "statement": "The source derives higher-subsystem reconstruction and analyzes locality, measurement cost and finite-device maps.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CorrelatedRb20.joint_weight_from_rates",
+      "claims": [
+        "c001"
+      ],
+      "note": "For two independently twirled single-qubit subsystems and arbitrary real support weights, the four normalized rate components recover the joint support mass by the exact inclusion-exclusion contrast."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Pauli transfer coefficients can be inverted to recover support weights of subset-dependent error. The source derives higher-subsystem reconstruction and analyzes locality, measurement cost and finite-device maps.",
+      "boundary": "Eqs. (7), (9) and (12)–(13), two-qubit support weights. For two independently twirled single-qubit subsystems and arbitrary real support weights, the four normalized rate components recover the joint support mass by the exact inclusion-exclusion contrast. §§III–V, higher weights, reduced models and device experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CorrelatedRb20.joint_weight_from_rates",
+          "coverage": "restricted",
+          "note": "For two independently twirled single-qubit subsystems and arbitrary real support weights, the four normalized rate components recover the joint support mass by the exact inclusion-exclusion contrast."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source derives higher-subsystem reconstruction and analyzes locality, measurement cost and finite-device maps.",
+      "boundary": "§§III–V, higher weights, reduced models and device experiments. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Pauli transfer coefficients can be inverted to recover support weights of subset-dependent error. The source derives higher-subsystem reconstruction and analyzes locality, measurement cost and finite-device maps.",
+      "boundary": "Eqs. (7), (9) and (12)–(13), two-qubit support weights. For two independently twirled single-qubit subsystems and arbitrary real support weights, the four normalized rate components recover the joint support mass by the exact inclusion-exclusion contrast. §§III–V, higher weights, reduced models and device experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CorrelatedRb20.joint_weight_from_rates",
+          "coverage": "restricted",
+          "note": "For two independently twirled single-qubit subsystems and arbitrary real support weights, the four normalized rate components recover the joint support mass by the exact inclusion-exclusion contrast."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source derives higher-subsystem reconstruction and analyzes locality, measurement cost and finite-device maps.",
+      "boundary": "§§III–V, higher weights, reduced models and device experiments. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a2563ab62d6a80493800a64a2f79348df7eebf27"
+  }
+}

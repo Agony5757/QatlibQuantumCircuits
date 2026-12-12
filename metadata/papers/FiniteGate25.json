@@ -1,0 +1,94 @@
+{
+  "id": "FiniteGate25",
+  "cite_key": "FiniteGate25",
+  "title": "Randomized benchmarking with non-Markovian noise and realistic finite-time gates",
+  "authors": [
+    "Antoine Brillant",
+    "Peter Groszkowski",
+    "Alireza Seif",
+    "Jens Koch",
+    "Aashish A. Clerk"
+  ],
+  "year": "2025",
+  "arxiv_id": "2501.06172",
+  "doi": "10.1103/tmfd-qc5q",
+  "summary": "Models randomized benchmarking in the presence of correlated noise and finite-duration gate pulses.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2501.06172v3",
+    "version": "v3",
+    "sha256": "ffc3dafc43ed6becb4c5f3eeb0f84ca6b070992abfd90ec999a3d3d029be0c52"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (16)–(18), the two-step determinant",
+      "statement": "The approximated survival at finite depth is governed by the determinant of identity plus a covariance-filter product.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV and supplemental derivations, full pulses and depth",
+      "statement": "The source relates pulse implementation to non-Markovian corrections, coarse graining and decay across different time scales.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.FiniteGate25.diagonal_covariance_determinant",
+      "claims": [
+        "c001"
+      ],
+      "note": "For the two-gate tridiagonal filter and arbitrary diagonal covariance entries, a real determinant factor has an explicit formula including the neighboring filter coefficient. The coarse graining and Gaussian expectation derivations remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The approximated survival at finite depth is governed by the determinant of identity plus a covariance-filter product. The source relates pulse implementation to non-Markovian corrections, coarse graining and decay across different time scales.",
+      "boundary": "Eqs. (16)–(18), the two-step determinant. For the two-gate tridiagonal filter and arbitrary diagonal covariance entries, a real determinant factor has an explicit formula including the neighboring filter coefficient. The coarse graining and Gaussian expectation derivations remain open. §§III–IV and supplemental derivations, full pulses and depth. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FiniteGate25.diagonal_covariance_determinant",
+          "coverage": "restricted",
+          "note": "For the two-gate tridiagonal filter and arbitrary diagonal covariance entries, a real determinant factor has an explicit formula including the neighboring filter coefficient. The coarse graining and Gaussian expectation derivations remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source relates pulse implementation to non-Markovian corrections, coarse graining and decay across different time scales.",
+      "boundary": "§§III–IV and supplemental derivations, full pulses and depth. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The approximated survival at finite depth is governed by the determinant of identity plus a covariance-filter product. The source relates pulse implementation to non-Markovian corrections, coarse graining and decay across different time scales.",
+      "boundary": "Eqs. (16)–(18), the two-step determinant. For the two-gate tridiagonal filter and arbitrary diagonal covariance entries, a real determinant factor has an explicit formula including the neighboring filter coefficient. The coarse graining and Gaussian expectation derivations remain open. §§III–IV and supplemental derivations, full pulses and depth. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FiniteGate25.diagonal_covariance_determinant",
+          "coverage": "restricted",
+          "note": "For the two-gate tridiagonal filter and arbitrary diagonal covariance entries, a real determinant factor has an explicit formula including the neighboring filter coefficient. The coarse graining and Gaussian expectation derivations remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The study characterizes finite-time dynamics and statistical noise, with no resource or gate-budget objective."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a2563ab62d6a80493800a64a2f79348df7eebf27"
+  }
+}
