@@ -1,0 +1,95 @@
+{
+  "paper_id": "PrimeAffine26",
+  "source_sha256": "b37027523d0e24e298b7d44b4af6ca57f31e50ed23d1215525c24b0b9f640bac",
+  "library_commit": "66979e7708d8bd956a812fc6f880451ca548cef5",
+  "consumer": "verification/Batch03Consumer.lean",
+  "source_version": "2603.06466v4",
+  "dimensions": {
+    "math": {
+      "target": "Composition multiplies the linear parts and transports translations; an affine label function uniquely determines its two affine coordinates. Odd-prime quadratic binomial coordinates transform under translation, coordinate addition and scaling by the stated Pascal identities. Semantic equality coincides with equational derivability via affine and phase normal forms in the stated fragments.",
+      "boundary": "§2.1, Definition of the affine semantics and Lemma 2. Over any ring the composition law is proved for all matrices and label vectors, including invertible maps over a prime field. Evaluation at zero and at every basis vector recovers the translation and all entries of the linear part. §3.2, Lemma 4, Eqs. (9)–(11). Coordinate addition produces the two individual binomial coordinates plus the mixed term, for every field of characteristic other than two. Specializing to a unit input yields the translation identity. Scaling produces the squared scale factor times the binomial coordinate and a linear correction, for every field of characteristic other than two. Theorems 1–2, higher-degree transport and completeness proofs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.PrimeAffine26.eval_comp": {
+              "coverage": "full",
+              "note": "Over any ring the composition law is proved for all matrices and label vectors, including invertible maps over a prime field."
+            },
+            "QatlibQuantumCircuits.PrimeAffine26.eval_injective": {
+              "coverage": "full",
+              "note": "Evaluation at zero and at every basis vector recovers the translation and all entries of the linear part."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.PrimeAffine26.binomTwo_add": {
+              "coverage": "restricted",
+              "note": "Coordinate addition produces the two individual binomial coordinates plus the mixed term, for every field of characteristic other than two. Specializing to a unit input yields the translation identity."
+            },
+            "QatlibQuantumCircuits.PrimeAffine26.binomTwo_scale": {
+              "coverage": "restricted",
+              "note": "Scaling produces the squared scale factor times the binomial coordinate and a linear correction, for every field of characteristic other than two."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source proves semantic completeness for fixed fragments, without an asymptotic cost bound.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Composition multiplies the linear parts and transports translations; an affine label function uniquely determines its two affine coordinates. Odd-prime quadratic binomial coordinates transform under translation, coordinate addition and scaling by the stated Pascal identities. Semantic equality coincides with equational derivability via affine and phase normal forms in the stated fragments.",
+      "boundary": "§2.1, Definition of the affine semantics and Lemma 2. Over any ring the composition law is proved for all matrices and label vectors, including invertible maps over a prime field. Evaluation at zero and at every basis vector recovers the translation and all entries of the linear part. §3.2, Lemma 4, Eqs. (9)–(11). Coordinate addition produces the two individual binomial coordinates plus the mixed term, for every field of characteristic other than two. Specializing to a unit input yields the translation identity. Scaling produces the squared scale factor times the binomial coordinate and a linear correction, for every field of characteristic other than two. Theorems 1–2, higher-degree transport and completeness proofs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.PrimeAffine26.eval_comp": {
+              "coverage": "full",
+              "note": "Over any ring the composition law is proved for all matrices and label vectors, including invertible maps over a prime field."
+            },
+            "QatlibQuantumCircuits.PrimeAffine26.eval_injective": {
+              "coverage": "full",
+              "note": "Evaluation at zero and at every basis vector recovers the translation and all entries of the linear part."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.PrimeAffine26.binomTwo_add": {
+              "coverage": "restricted",
+              "note": "Coordinate addition produces the two individual binomial coordinates plus the mixed term, for every field of characteristic other than two. Specializing to a unit input yields the translation identity."
+            },
+            "QatlibQuantumCircuits.PrimeAffine26.binomTwo_scale": {
+              "coverage": "restricted",
+              "note": "Scaling produces the squared scale factor times the binomial coordinate and a linear correction, for every field of characteristic other than two."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The source gives equational normal forms and transport identities without a physical gate or circuit resource budget.",
+      "claims": {}
+    }
+  }
+}

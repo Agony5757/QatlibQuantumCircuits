@@ -1,0 +1,118 @@
+{
+  "id": "ParallelSynth16",
+  "cite_key": "ParallelSynth16",
+  "title": "Parallelizing quantum circuit synthesis",
+  "authors": [
+    "Olivia Di Matteo",
+    "Michele Mosca"
+  ],
+  "year": "2016",
+  "arxiv_id": "1606.07413",
+  "doi": "10.1088/2058-9565/1/1/015003",
+  "summary": "Adapts parallel claw finding to exact gate synthesis and applies it to optimal T-count search.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1606.07413v2",
+    "version": "v2",
+    "sha256": "9211dd95a7f04de6e8c5a5147cabc8e3a189d93a4d35519b5074831248491232"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3, Eqs. (1)–(5)",
+      "statement": "At the level of exact products a prefix equals the inverse suffix times the target precisely when the assembled circuit implements the target.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–4, Eqs. (8)–(9)",
+      "statement": "The parallel distinguished-point search implements the claw procedure with model-based runtime and memory estimates and is specialized to exact optimal T-count synthesis.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§5 and the appendix",
+      "statement": "Parallel performance and the reported synthesis optima are evaluated on the stated processor configurations and circuits.",
+      "aspects": [
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ParallelSynth16.claw_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Composition and inverse cancellation give a biconditional for any split word in a group and any desired target."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ParallelSynth16.split_claw",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every word decomposes into a valid claw at every list split, with the original word's product as target."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "At the level of exact products a prefix equals the inverse suffix times the target precisely when the assembled circuit implements the target. The parallel distinguished-point search implements the claw procedure with model-based runtime and memory estimates and is specialized to exact optimal T-count synthesis.",
+      "boundary": "§3, Eqs. (1)–(5). Composition and inverse cancellation give a biconditional for any split word in a group and any desired target. Every word decomposes into a valid claw at every list split, with the original word's product as target. §§3–4, Eqs. (8)–(9). The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelSynth16.claw_iff",
+          "coverage": "full",
+          "note": "Composition and inverse cancellation give a biconditional for any split word in a group and any desired target."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelSynth16.split_claw",
+          "coverage": "full",
+          "note": "Every word decomposes into a valid claw at every list split, with the original word's product as target."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The parallel distinguished-point search implements the claw procedure with model-based runtime and memory estimates and is specialized to exact optimal T-count synthesis.",
+      "boundary": "§§3–4, Eqs. (8)–(9). The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "At the level of exact products a prefix equals the inverse suffix times the target precisely when the assembled circuit implements the target. The parallel distinguished-point search implements the claw procedure with model-based runtime and memory estimates and is specialized to exact optimal T-count synthesis.",
+      "boundary": "§3, Eqs. (1)–(5). Composition and inverse cancellation give a biconditional for any split word in a group and any desired target. Every word decomposes into a valid claw at every list split, with the original word's product as target. §§3–4, Eqs. (8)–(9). The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelSynth16.claw_iff",
+          "coverage": "full",
+          "note": "Composition and inverse cancellation give a biconditional for any split word in a group and any desired target."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelSynth16.split_claw",
+          "coverage": "full",
+          "note": "Every word decomposes into a valid claw at every list split, with the original word's product as target."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The parallel distinguished-point search implements the claw procedure with model-based runtime and memory estimates and is specialized to exact optimal T-count synthesis. Parallel performance and the reported synthesis optima are evaluated on the stated processor configurations and circuits.",
+      "boundary": "§§3–4, Eqs. (8)–(9). The stated source obligation remains open. §5 and the appendix. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "66979e7708d8bd956a812fc6f880451ca548cef5"
+  }
+}

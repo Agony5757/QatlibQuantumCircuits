@@ -7,8 +7,10 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 from collections import Counter, defaultdict
 from pathlib import Path
+from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -84,6 +86,18 @@ def digest(path):
     return hashlib.sha256(data).hexdigest() if data.startswith(b"%PDF-") else ""
 
 
+def read_fixed_pdf(request, target):
+    for attempt in range(3):
+        try:
+            with urlopen(request, timeout=45) as response, target.open("wb") as handle:
+                shutil.copyfileobj(response, handle)
+            return
+        except (URLError, TimeoutError, ConnectionError) as error:
+            if attempt == 2 or (isinstance(error, HTTPError) and error.code not in {429, 502, 503, 504}):
+                raise
+            time.sleep(2 ** attempt)
+
+
 def download(paper, directory):
     version = paper["source_version"]
     filename = version.replace("/", "__") + ".pdf"
@@ -105,8 +119,7 @@ def download(paper, directory):
         fallback = root / "fixed-source.pdf"
         request = Request(paper["source_url"], headers={"User-Agent": "Qatlib domain source verification"})
         try:
-            with urlopen(request, timeout=45) as response, fallback.open("wb") as handle:
-                shutil.copyfileobj(response, handle)
+            read_fixed_pdf(request, fallback)
         except OSError as error:
             raise ValueError(f"{version}: {parser_state}; fixed PDF request failed: {error}") from error
         actual = digest(fallback)

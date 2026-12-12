@@ -1,0 +1,119 @@
+{
+  "id": "TwoQExact26",
+  "cite_key": "TwoQExact26",
+  "title": "High-Performance Exact Synthesis of Two-Qubit Quantum Circuits",
+  "authors": [
+    "Andrew N. Glaudell",
+    "Michael Jarret",
+    "Swan Klein",
+    "Samuel S. Mendelson",
+    "T. C. Mooney",
+    "Mingzhen Tian"
+  ],
+  "year": "2026",
+  "arxiv_id": "2601.19166",
+  "summary": "Builds canonically indexed bounded searches and meet-in-the-middle synthesis for optimal two-qubit Clifford+T words.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2601.19166v1",
+    "version": "v1",
+    "sha256": "cdb5de1c68c9ab99100f4278889b867d742cef2b853329c6f80594c222c76826"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4, Theorems 4.1–4.2",
+      "statement": "Even T-count relations in the two-qubit presentation make T-count parity invariant under equality of represented operators.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§3, Theorems 3.1, 3.5–3.6; §4, Theorems 4.3–4.4",
+      "statement": "Canonicalization and the finite search preserve coverage, and the synthesis procedure returns a word of minimum T-count within its stated guarantee.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§5–7, implementation and benchmarks",
+      "statement": "The lookup-table engine is evaluated for practical runtime, search-space growth and depth costs on its bounded domain.",
+      "aspects": [
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.TwoQExact26.word_parity",
+      "claims": [
+        "c001"
+      ],
+      "note": "For a monoid with a parity homomorphism agreeing on the generator costs, the T-count parity of every word equals the image of its semantic product."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.TwoQExact26.collision_parity",
+      "claims": [
+        "c001"
+      ],
+      "note": "Words with the same semantic product have equal T-count parity under the same certificate. Verifying the concrete presentation and constructing its homomorphism remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Even T-count relations in the two-qubit presentation make T-count parity invariant under equality of represented operators. Canonicalization and the finite search preserve coverage, and the synthesis procedure returns a word of minimum T-count within its stated guarantee.",
+      "boundary": "§4, Theorems 4.1–4.2. For a monoid with a parity homomorphism agreeing on the generator costs, the T-count parity of every word equals the image of its semantic product. Words with the same semantic product have equal T-count parity under the same certificate. Verifying the concrete presentation and constructing its homomorphism remain open. §3, Theorems 3.1, 3.5–3.6; §4, Theorems 4.3–4.4. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TwoQExact26.collision_parity",
+          "coverage": "restricted",
+          "note": "Words with the same semantic product have equal T-count parity under the same certificate. Verifying the concrete presentation and constructing its homomorphism remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TwoQExact26.word_parity",
+          "coverage": "restricted",
+          "note": "For a monoid with a parity homomorphism agreeing on the generator costs, the T-count parity of every word equals the image of its semantic product."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper develops a bounded exact search and reports finite frontier and performance measurements for two qubits, with no asymptotic gate-count or runtime bound for the engine."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Even T-count relations in the two-qubit presentation make T-count parity invariant under equality of represented operators. Canonicalization and the finite search preserve coverage, and the synthesis procedure returns a word of minimum T-count within its stated guarantee.",
+      "boundary": "§4, Theorems 4.1–4.2. For a monoid with a parity homomorphism agreeing on the generator costs, the T-count parity of every word equals the image of its semantic product. Words with the same semantic product have equal T-count parity under the same certificate. Verifying the concrete presentation and constructing its homomorphism remain open. §3, Theorems 3.1, 3.5–3.6; §4, Theorems 4.3–4.4. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TwoQExact26.collision_parity",
+          "coverage": "restricted",
+          "note": "Words with the same semantic product have equal T-count parity under the same certificate. Verifying the concrete presentation and constructing its homomorphism remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TwoQExact26.word_parity",
+          "coverage": "restricted",
+          "note": "For a monoid with a parity homomorphism agreeing on the generator costs, the T-count parity of every word equals the image of its semantic product."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Canonicalization and the finite search preserve coverage, and the synthesis procedure returns a word of minimum T-count within its stated guarantee. The lookup-table engine is evaluated for practical runtime, search-space growth and depth costs on its bounded domain.",
+      "boundary": "§3, Theorems 3.1, 3.5–3.6; §4, Theorems 4.3–4.4. The stated source obligation remains open. §§5–7, implementation and benchmarks. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "66979e7708d8bd956a812fc6f880451ca548cef5"
+  }
+}

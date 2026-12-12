@@ -1,0 +1,86 @@
+{
+  "paper_id": "ParallelSynth16",
+  "source_sha256": "9211dd95a7f04de6e8c5a5147cabc8e3a189d93a4d35519b5074831248491232",
+  "library_commit": "66979e7708d8bd956a812fc6f880451ca548cef5",
+  "consumer": "verification/Batch03Consumer.lean",
+  "source_version": "1606.07413v2",
+  "dimensions": {
+    "math": {
+      "target": "At the level of exact products a prefix equals the inverse suffix times the target precisely when the assembled circuit implements the target. The parallel distinguished-point search implements the claw procedure with model-based runtime and memory estimates and is specialized to exact optimal T-count synthesis.",
+      "boundary": "§3, Eqs. (1)–(5). Composition and inverse cancellation give a biconditional for any split word in a group and any desired target. Every word decomposes into a valid claw at every list split, with the original word's product as target. §§3–4, Eqs. (8)–(9). The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ParallelSynth16.claw_iff": {
+              "coverage": "full",
+              "note": "Composition and inverse cancellation give a biconditional for any split word in a group and any desired target."
+            },
+            "QatlibQuantumCircuits.ParallelSynth16.split_claw": {
+              "coverage": "full",
+              "note": "Every word decomposes into a valid claw at every list split, with the original word's product as target."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The parallel distinguished-point search implements the claw procedure with model-based runtime and memory estimates and is specialized to exact optimal T-count synthesis.",
+      "boundary": "§§3–4, Eqs. (8)–(9). The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "At the level of exact products a prefix equals the inverse suffix times the target precisely when the assembled circuit implements the target. The parallel distinguished-point search implements the claw procedure with model-based runtime and memory estimates and is specialized to exact optimal T-count synthesis.",
+      "boundary": "§3, Eqs. (1)–(5). Composition and inverse cancellation give a biconditional for any split word in a group and any desired target. Every word decomposes into a valid claw at every list split, with the original word's product as target. §§3–4, Eqs. (8)–(9). The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ParallelSynth16.claw_iff": {
+              "coverage": "full",
+              "note": "Composition and inverse cancellation give a biconditional for any split word in a group and any desired target."
+            },
+            "QatlibQuantumCircuits.ParallelSynth16.split_claw": {
+              "coverage": "full",
+              "note": "Every word decomposes into a valid claw at every list split, with the original word's product as target."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The parallel distinguished-point search implements the claw procedure with model-based runtime and memory estimates and is specialized to exact optimal T-count synthesis. Parallel performance and the reported synthesis optima are evaluated on the stated processor configurations and circuits.",
+      "boundary": "§§3–4, Eqs. (8)–(9). The stated source obligation remains open. §5 and the appendix. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

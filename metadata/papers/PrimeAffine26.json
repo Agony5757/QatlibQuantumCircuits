@@ -1,0 +1,147 @@
+{
+  "id": "PrimeAffine26",
+  "cite_key": "PrimeAffine26",
+  "title": "Completeness for Prime-Dimensional Phase-Affine Circuits",
+  "authors": [
+    "Colin Blake"
+  ],
+  "year": "2026",
+  "arxiv_id": "2603.06466",
+  "summary": "Develops affine and finite-angle phase circuit calculi for prime-dimensional qudits.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2603.06466v4",
+    "version": "v4",
+    "sha256": "b37027523d0e24e298b7d44b4af6ca57f31e50ed23d1215525c24b0b9f640bac"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.1, Definition of the affine semantics and Lemma 2",
+      "statement": "Composition multiplies the linear parts and transports translations; an affine label function uniquely determines its two affine coordinates.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§3.2, Lemma 4, Eqs. (9)–(11)",
+      "statement": "Odd-prime quadratic binomial coordinates transform under translation, coordinate addition and scaling by the stated Pascal identities.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorems 1–2, higher-degree transport and completeness proofs",
+      "statement": "Semantic equality coincides with equational derivability via affine and phase normal forms in the stated fragments.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.PrimeAffine26.eval_comp",
+      "claims": [
+        "c001"
+      ],
+      "note": "Over any ring the composition law is proved for all matrices and label vectors, including invertible maps over a prime field."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.PrimeAffine26.eval_injective",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluation at zero and at every basis vector recovers the translation and all entries of the linear part."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.PrimeAffine26.binomTwo_add",
+      "claims": [
+        "c002"
+      ],
+      "note": "Coordinate addition produces the two individual binomial coordinates plus the mixed term, for every field of characteristic other than two. Specializing to a unit input yields the translation identity."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.PrimeAffine26.binomTwo_scale",
+      "claims": [
+        "c002"
+      ],
+      "note": "Scaling produces the squared scale factor times the binomial coordinate and a linear correction, for every field of characteristic other than two."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Composition multiplies the linear parts and transports translations; an affine label function uniquely determines its two affine coordinates. Odd-prime quadratic binomial coordinates transform under translation, coordinate addition and scaling by the stated Pascal identities. Semantic equality coincides with equational derivability via affine and phase normal forms in the stated fragments.",
+      "boundary": "§2.1, Definition of the affine semantics and Lemma 2. Over any ring the composition law is proved for all matrices and label vectors, including invertible maps over a prime field. Evaluation at zero and at every basis vector recovers the translation and all entries of the linear part. §3.2, Lemma 4, Eqs. (9)–(11). Coordinate addition produces the two individual binomial coordinates plus the mixed term, for every field of characteristic other than two. Specializing to a unit input yields the translation identity. Scaling produces the squared scale factor times the binomial coordinate and a linear correction, for every field of characteristic other than two. Theorems 1–2, higher-degree transport and completeness proofs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PrimeAffine26.binomTwo_add",
+          "coverage": "restricted",
+          "note": "Coordinate addition produces the two individual binomial coordinates plus the mixed term, for every field of characteristic other than two. Specializing to a unit input yields the translation identity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PrimeAffine26.binomTwo_scale",
+          "coverage": "restricted",
+          "note": "Scaling produces the squared scale factor times the binomial coordinate and a linear correction, for every field of characteristic other than two."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PrimeAffine26.eval_comp",
+          "coverage": "full",
+          "note": "Over any ring the composition law is proved for all matrices and label vectors, including invertible maps over a prime field."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PrimeAffine26.eval_injective",
+          "coverage": "full",
+          "note": "Evaluation at zero and at every basis vector recovers the translation and all entries of the linear part."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source proves semantic completeness for fixed fragments, without an asymptotic cost bound."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Composition multiplies the linear parts and transports translations; an affine label function uniquely determines its two affine coordinates. Odd-prime quadratic binomial coordinates transform under translation, coordinate addition and scaling by the stated Pascal identities. Semantic equality coincides with equational derivability via affine and phase normal forms in the stated fragments.",
+      "boundary": "§2.1, Definition of the affine semantics and Lemma 2. Over any ring the composition law is proved for all matrices and label vectors, including invertible maps over a prime field. Evaluation at zero and at every basis vector recovers the translation and all entries of the linear part. §3.2, Lemma 4, Eqs. (9)–(11). Coordinate addition produces the two individual binomial coordinates plus the mixed term, for every field of characteristic other than two. Specializing to a unit input yields the translation identity. Scaling produces the squared scale factor times the binomial coordinate and a linear correction, for every field of characteristic other than two. Theorems 1–2, higher-degree transport and completeness proofs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PrimeAffine26.binomTwo_add",
+          "coverage": "restricted",
+          "note": "Coordinate addition produces the two individual binomial coordinates plus the mixed term, for every field of characteristic other than two. Specializing to a unit input yields the translation identity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PrimeAffine26.binomTwo_scale",
+          "coverage": "restricted",
+          "note": "Scaling produces the squared scale factor times the binomial coordinate and a linear correction, for every field of characteristic other than two."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PrimeAffine26.eval_comp",
+          "coverage": "full",
+          "note": "Over any ring the composition law is proved for all matrices and label vectors, including invertible maps over a prime field."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PrimeAffine26.eval_injective",
+          "coverage": "full",
+          "note": "Evaluation at zero and at every basis vector recovers the translation and all entries of the linear part."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source gives equational normal forms and transport identities without a physical gate or circuit resource budget."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "66979e7708d8bd956a812fc6f880451ca548cef5"
+  }
+}

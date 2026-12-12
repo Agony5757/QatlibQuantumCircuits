@@ -1,0 +1,74 @@
+{
+  "paper_id": "NoisyCnot24",
+  "source_sha256": "07b8675a7f1956305c173d80bae95b074bbc9799338d3e80a39b44b5214921d6",
+  "library_commit": "66979e7708d8bd956a812fc6f880451ca548cef5",
+  "consumer": "verification/Batch03Consumer.lean",
+  "source_version": "2405.19891v1",
+  "dimensions": {
+    "math": {
+      "target": "The serial gate cost uses a product of scaled survival factors; extending competing paths by the same edge preserves cost order, and oppositely crossing candidate minima contradict strict positivity. The channel analysis motivates the cost surrogate and the algorithm uses it to choose graph-constrained row and column eliminations.",
+      "boundary": "§3.3, Definition 3.3; §4, Lemma 4.1, Eqs. (26)–(30). A common edge with a nonnegative survival factor preserves the ordering of two serial path costs. For positive prefix products and a strictly positive common scaled error, the two opposite crossing inequalities cannot both hold. This proves the scalar argument when the graph construction yields those inequalities. §§3.1–3.3, noise channel formulas; §4, NAPermRowCol. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.NoisyCnot24.extend_cost_le": {
+              "coverage": "full",
+              "note": "A common edge with a nonnegative survival factor preserves the ordering of two serial path costs."
+            },
+            "QatlibQuantumCircuits.NoisyCnot24.no_opposite_crossing": {
+              "coverage": "full",
+              "note": "For positive prefix products and a strictly positive common scaled error, the two opposite crossing inequalities cannot both hold. This proves the scalar argument when the graph construction yields those inequalities."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The cost and routing study evaluates measured and simulated instances without deriving an asymptotic resource bound.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The serial gate cost uses a product of scaled survival factors; extending competing paths by the same edge preserves cost order, and oppositely crossing candidate minima contradict strict positivity. The channel analysis motivates the cost surrogate and the algorithm uses it to choose graph-constrained row and column eliminations.",
+      "boundary": "§3.3, Definition 3.3; §4, Lemma 4.1, Eqs. (26)–(30). A common edge with a nonnegative survival factor preserves the ordering of two serial path costs. For positive prefix products and a strictly positive common scaled error, the two opposite crossing inequalities cannot both hold. This proves the scalar argument when the graph construction yields those inequalities. §§3.1–3.3, noise channel formulas; §4, NAPermRowCol. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.NoisyCnot24.extend_cost_le": {
+              "coverage": "full",
+              "note": "A common edge with a nonnegative survival factor preserves the ordering of two serial path costs."
+            },
+            "QatlibQuantumCircuits.NoisyCnot24.no_opposite_crossing": {
+              "coverage": "full",
+              "note": "For positive prefix products and a strictly positive common scaled error, the two opposite crossing inequalities cannot both hold. This proves the scalar argument when the graph construction yields those inequalities."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The experiments compare approximation error, average gate fidelity and CNOT counts for named hardware models and benchmark circuits.",
+      "boundary": "§5 and Appendix C. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

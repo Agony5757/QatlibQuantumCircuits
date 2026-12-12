@@ -1,0 +1,120 @@
+{
+  "id": "DecodeCnot22",
+  "cite_key": "DecodeCnot22",
+  "title": "Decoding techniques applied to the compilation of CNOT circuits for NISQ architectures",
+  "authors": [
+    "Timothée Goubault de Brugière",
+    "Marc Baboulin",
+    "Benoît Valiron",
+    "Simon Martiel",
+    "Cyril Allouche"
+  ],
+  "year": "2022",
+  "arxiv_id": "2201.06457",
+  "doi": "10.1016/j.scico.2021.102726",
+  "summary": "Synthesizes CNOT circuits using syndrome decoding, including a constrained-connectivity extension.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2201.06457v1",
+    "version": "v1",
+    "sha256": "89752957d2f75aa5ba722b5d472baeab157cfaf7242e7865eb948e97a539c7e2"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.1.1, Eq. (2)",
+      "statement": "A binary syndrome equation can be enforced by one nonnegative integer slack per row, using a column of the negative twice-identity matrix for each slack.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§3.1.2 and §§4.1–4.2",
+      "statement": "The greedy decoding and connectivity-aware algorithms choose circuit updates under their parity and graph invariants, with operation bounds in the paper's parameters.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§3.2 and 4.3",
+      "statement": "The reported benchmarks compare circuit size and running time for full and restricted connectivity.",
+      "aspects": [
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DecodeCnot22.row_slack",
+      "claims": [
+        "c001"
+      ],
+      "note": "A row's natural dot-product sum has a specified binary residue exactly when it equals that bit plus twice a natural slack."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.DecodeCnot22.syndrome_slack",
+      "claims": [
+        "c001"
+      ],
+      "note": "The row equivalence applies simultaneously to every row of a rectangular syndrome matrix and arbitrary nonnegative selectors, hence to all binary selectors in the paper's formulation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A binary syndrome equation can be enforced by one nonnegative integer slack per row, using a column of the negative twice-identity matrix for each slack. The greedy decoding and connectivity-aware algorithms choose circuit updates under their parity and graph invariants, with operation bounds in the paper's parameters.",
+      "boundary": "§3.1.1, Eq. (2). A row's natural dot-product sum has a specified binary residue exactly when it equals that bit plus twice a natural slack. The row equivalence applies simultaneously to every row of a rectangular syndrome matrix and arbitrary nonnegative selectors, hence to all binary selectors in the paper's formulation. §3.1.2 and §§4.1–4.2. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DecodeCnot22.row_slack",
+          "coverage": "full",
+          "note": "A row's natural dot-product sum has a specified binary residue exactly when it equals that bit plus twice a natural slack."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DecodeCnot22.syndrome_slack",
+          "coverage": "full",
+          "note": "The row equivalence applies simultaneously to every row of a rectangular syndrome matrix and arbitrary nonnegative selectors, hence to all binary selectors in the paper's formulation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The greedy decoding and connectivity-aware algorithms choose circuit updates under their parity and graph invariants, with operation bounds in the paper's parameters.",
+      "boundary": "§3.1.2 and §§4.1–4.2. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A binary syndrome equation can be enforced by one nonnegative integer slack per row, using a column of the negative twice-identity matrix for each slack. The greedy decoding and connectivity-aware algorithms choose circuit updates under their parity and graph invariants, with operation bounds in the paper's parameters.",
+      "boundary": "§3.1.1, Eq. (2). A row's natural dot-product sum has a specified binary residue exactly when it equals that bit plus twice a natural slack. The row equivalence applies simultaneously to every row of a rectangular syndrome matrix and arbitrary nonnegative selectors, hence to all binary selectors in the paper's formulation. §3.1.2 and §§4.1–4.2. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DecodeCnot22.row_slack",
+          "coverage": "full",
+          "note": "A row's natural dot-product sum has a specified binary residue exactly when it equals that bit plus twice a natural slack."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DecodeCnot22.syndrome_slack",
+          "coverage": "full",
+          "note": "The row equivalence applies simultaneously to every row of a rectangular syndrome matrix and arbitrary nonnegative selectors, hence to all binary selectors in the paper's formulation."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The reported benchmarks compare circuit size and running time for full and restricted connectivity.",
+      "boundary": "§§3.2 and 4.3. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "66979e7708d8bd956a812fc6f880451ca548cef5"
+  }
+}

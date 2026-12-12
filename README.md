@@ -10,8 +10,8 @@ claims, verified declarations, and remaining proof obligations.
 
 The [intake](workflow/intake.json) assigns 830 works to 104 paper batches.
 Batch 105 checks the completed inventory. Field and paper ordinals follow
-the original corpus. The first two batches cover 酉门综合、线性可逆及相位电路优化 (A21), entries 1–16.
-The [source roster](workflow/batch-roster.json) records the reading order,
+the original corpus. The [source roster](workflow/batch-roster.json) records
+which batches have fixed originals, their reading order,
 versioned originals, SHA-256 digests, and initial proof targets.
 
 Use the [repository issues](https://github.com/Agony5757/QatlibQuantumCircuits/issues) for the full plan,
