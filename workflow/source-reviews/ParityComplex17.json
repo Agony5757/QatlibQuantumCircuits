@@ -1,0 +1,82 @@
+{
+  "paper_id": "ParityComplex17",
+  "source_sha256": "8ef822b93f004d17fd138841fadcb90398b7bd47280045d450def924da80c2cf",
+  "library_commit": "66979e7708d8bd956a812fc6f880451ca548cef5",
+  "consumer": "verification/Batch03Consumer.lean",
+  "source_version": "1712.01859v2",
+  "dimensions": {
+    "math": {
+      "target": "The Fourier coefficients of an integer-valued function on binary words in the bit-valued parity basis are dyadic. The circuit polynomial and final parity map characterize the circuit action, and the Fourier support reduction transfers minimal parity-network costs to CNOT minimization. Fixed-target and encoded parity-network problems are NP-complete, and the paper develops parity-network circuit synthesis heuristics.",
+      "boundary": "§2, Proposition 2.6 and Appendix A. The normalized Walsh sign coefficient has an explicit integer numerator with denominator 2^n, for any integer-valued function on n-bit words. Multiplying that coefficient by -2 to convert a nonconstant sign character to the bit-valued parity basis keeps the same dyadic denominator bound. Expansion uniqueness and the constant-term conversion are separate obligations. §2, Propositions 2.2–2.5 and Theorem 2.8. The stated source obligation remains open. §§3–4, Theorems 3.2 and 3.4; synthesis heuristics. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ParityComplex17.walsh_dyadic": {
+              "coverage": "restricted",
+              "note": "The normalized Walsh sign coefficient has an explicit integer numerator with denominator 2^n, for any integer-valued function on n-bit words."
+            },
+            "QatlibQuantumCircuits.ParityComplex17.parity_dyadic": {
+              "coverage": "restricted",
+              "note": "Multiplying that coefficient by -2 to convert a nonconstant sign character to the bit-valued parity basis keeps the same dyadic denominator bound. Expansion uniqueness and the constant-term conversion are separate obligations."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Fixed-target and encoded parity-network problems are NP-complete, and the paper develops parity-network circuit synthesis heuristics.",
+      "boundary": "§§3–4, Theorems 3.2 and 3.4; synthesis heuristics. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The circuit polynomial and final parity map characterize the circuit action, and the Fourier support reduction transfers minimal parity-network costs to CNOT minimization. Fixed-target and encoded parity-network problems are NP-complete, and the paper develops parity-network circuit synthesis heuristics.",
+      "boundary": "§2, Propositions 2.2–2.5 and Theorem 2.8. The stated source obligation remains open. §§3–4, Theorems 3.2 and 3.4; synthesis heuristics. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The circuit polynomial and final parity map characterize the circuit action, and the Fourier support reduction transfers minimal parity-network costs to CNOT minimization. Fixed-target and encoded parity-network problems are NP-complete, and the paper develops parity-network circuit synthesis heuristics.",
+      "boundary": "§2, Propositions 2.2–2.5 and Theorem 2.8. The stated source obligation remains open. §§3–4, Theorems 3.2 and 3.4; synthesis heuristics. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

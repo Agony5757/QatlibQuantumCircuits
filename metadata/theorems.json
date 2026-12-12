@@ -158,6 +158,38 @@
     "statement": "theorem wire_permutation_square_eq_one : ∀ {n : ℕ} (e : Qatlib.Concepts.CircuitLang.WireReg.Wire n ≃ Qatlib.Concepts.CircuitLang.WireReg.Wire n),\n  e.symm = e →\n    Qatlib.Concepts.CircuitLang.WirePerm.WirePermGate e * Qatlib.Concepts.CircuitLang.WirePerm.WirePermGate e = 1",
     "statement_sha256": "58f6d7c5c2d81398cdc9758c3adb821eab078a629000d8a023f81a9feb18d990"
   },
+  "QatlibQuantumCircuits.DecodeCnot22.row_slack": {
+    "file": "QatlibQuantumCircuits/Papers/DecodeCnot22/IntegerSyndrome.lean",
+    "module": "QatlibQuantumCircuits.Papers.DecodeCnot22.IntegerSyndrome",
+    "note": "A natural row sum has binary residue equal to a bit just when it equals\nthat bit plus an even nonnegative integer slack.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DecodeCnot22"
+      }
+    ],
+    "statement": "theorem row_slack : ∀ (sum bit : ℕ), bit < 2 → (↑sum = ↑bit ↔ ∃ t, sum = bit + 2 * t)",
+    "statement_sha256": "c452a0f28964227880cfdaba84cc484632670b46dd849a1198d1ba321406f1ee"
+  },
+  "QatlibQuantumCircuits.DecodeCnot22.syndrome_slack": {
+    "file": "QatlibQuantumCircuits/Papers/DecodeCnot22/IntegerSyndrome.lean",
+    "module": "QatlibQuantumCircuits.Papers.DecodeCnot22.IntegerSyndrome",
+    "note": "In a whole syndrome system, rowwise slack variables enforce exactly the binary\nmatrix product constraints, with no extra solutions on the selector vector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DecodeCnot22"
+      }
+    ],
+    "statement": "theorem syndrome_slack : ∀ {I : Type u_1} {J : Type u_2} [inst : Fintype J] (H : Matrix I J ℕ) (x : J → ℕ) (s : I → ℕ),\n  (∀ (i : I), s i < 2) → ((∀ (i : I), ↑(H.mulVec x i) = ↑(s i)) ↔ ∃ t, ∀ (i : I), H.mulVec x i = s i + 2 * t i)",
+    "statement_sha256": "53938d986e2763160860a55d2e96a4a403b2e5ccc3ddbdc2ce537e0c40a01f08"
+  },
   "QatlibQuantumCircuits.DepthOpt12.balanced_iff": {
     "file": "QatlibQuantumCircuits/Papers/DepthOpt12/MeetInMiddle.lean",
     "module": "QatlibQuantumCircuits.Papers.DepthOpt12.MeetInMiddle",
@@ -253,6 +285,22 @@
     ],
     "statement": "theorem hadamard_reduction : ∀ {R : Type u_1} [inst : CommRing R] {w a b : R},\n  w ^ 4 = -1 → (1 + w) ^ 3 ∣ a - b → ∃ x y, 1 + w ∣ x ∧ 1 + w ∣ y ∧ (w - w ^ 3) * x = a + b ∧ (w - w ^ 3) * y = a - b",
     "statement_sha256": "6d9ee2ce061b6bbc76427d73d57f5862d578f89db471a7ba5045358f7a8b0323"
+  },
+  "QatlibQuantumCircuits.ExactSingle12.word_entries": {
+    "file": "QatlibQuantumCircuits/Papers/ExactSingle12/EntryRing.lean",
+    "module": "QatlibQuantumCircuits.Papers.ExactSingle12.EntryRing",
+    "note": "A finite product of generator matrices takes entries in every subring containing\n(1/√2) and the imaginary unit, including their generated subring in the complex realization.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ExactSingle12"
+      }
+    ],
+    "statement": "theorem word_entries : ∀ {R : Type u_1} [inst : Ring R] (S : Subring R) {a i : R},\n  a ∈ S →\n    i ∈ S →\n      ∀ (word : List QatlibQuantumCircuits.ExactSingle12.Gate) (r c : Fin 2),\n        (List.map (QatlibQuantumCircuits.ExactSingle12.gateMatrix a i) word).prod r c ∈ S",
+    "statement_sha256": "e6d365af4a9790d6c09b2bee8a0121ed811041a2682737a1e33728b575405ed8"
   },
   "QatlibQuantumCircuits.GraphCnot23.edge_cnot_elimination": {
     "file": "QatlibQuantumCircuits/Papers/GraphCnot23/KeyQubits.lean",
@@ -430,6 +478,102 @@
     "statement": "theorem identity_closure : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (A : Matrix ι ι ℂ),\n  QatlibQuantumCircuits.ModelCount25.closedWeight A 1 = A.trace",
     "statement_sha256": "4af0f9084ac2a6f8bee7bbc2f688944f2abec431b7a74d9a15c020a521c26105"
   },
+  "QatlibQuantumCircuits.NoisyCnot24.extend_cost_le": {
+    "file": "QatlibQuantumCircuits/Papers/NoisyCnot24/PathCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.NoisyCnot24.PathCost",
+    "note": "Adding a common final edge with a nonnegative survival factor preserves cost ordering.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NoisyCnot24"
+      }
+    ],
+    "statement": "theorem extend_cost_le : ∀ {α q : ℝ} {rates other : List ℝ},\n  0 ≤ 1 - α * q →\n    QatlibQuantumCircuits.NoisyCnot24.pathCost α rates ≤ QatlibQuantumCircuits.NoisyCnot24.pathCost α other →\n      QatlibQuantumCircuits.NoisyCnot24.pathCost α (rates ++ [q]) ≤\n        QatlibQuantumCircuits.NoisyCnot24.pathCost α (other ++ [q])",
+    "statement_sha256": "2ebb86653d45cdd2f19f7f502426456829a25ab52501650c3b307beb66e44c82"
+  },
+  "QatlibQuantumCircuits.NoisyCnot24.no_opposite_crossing": {
+    "file": "QatlibQuantumCircuits/Papers/NoisyCnot24/PathCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.NoisyCnot24.PathCost",
+    "note": "The two comparisons in the crossing argument are contradictory if both prefixes\nhave positive survival factors and the common edge strictly decreases survival.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NoisyCnot24"
+      }
+    ],
+    "statement": "theorem no_opposite_crossing : ∀ {α q : ℝ} {a b : List ℝ},\n  0 < (List.map (fun p => 1 - α * p) a).prod →\n    0 < (List.map (fun p => 1 - α * p) b).prod →\n      0 < α * q →\n        ¬(QatlibQuantumCircuits.NoisyCnot24.pathCost α (a ++ [q]) ≤ QatlibQuantumCircuits.NoisyCnot24.pathCost α b ∧\n            QatlibQuantumCircuits.NoisyCnot24.pathCost α (b ++ [q]) ≤ QatlibQuantumCircuits.NoisyCnot24.pathCost α a)",
+    "statement_sha256": "08b064e60e60132e66e074a3bc74a243b4f648314ecca6557026bb91c327b5ca"
+  },
+  "QatlibQuantumCircuits.ParallelSynth16.claw_iff": {
+    "file": "QatlibQuantumCircuits/Papers/ParallelSynth16/ExactClaw.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParallelSynth16.ExactClaw",
+    "note": "An exact claw against the inverse suffix gives exactly a synthesis of the target.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParallelSynth16"
+      }
+    ],
+    "statement": "theorem claw_iff : ∀ {G : Type u_1} [inst : Group G] (front back : List G) (target : G),\n  QatlibQuantumCircuits.ParallelSynth16.run front = (QatlibQuantumCircuits.ParallelSynth16.run back)⁻¹ * target ↔\n    QatlibQuantumCircuits.ParallelSynth16.run (front ++ back) = target",
+    "statement_sha256": "8f950e0496319f0e29306a0781ce37de4b0116484bca0fe766e137bcaa3a20fc"
+  },
+  "QatlibQuantumCircuits.ParallelSynth16.split_claw": {
+    "file": "QatlibQuantumCircuits/Papers/ParallelSynth16/ExactClaw.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParallelSynth16.ExactClaw",
+    "note": "A genuine circuit yields an exact claw for every split point.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParallelSynth16"
+      }
+    ],
+    "statement": "theorem split_claw : ∀ {G : Type u_1} [inst : Group G] (word : List G) (split : ℕ),\n  QatlibQuantumCircuits.ParallelSynth16.run (List.take split word) =\n    (QatlibQuantumCircuits.ParallelSynth16.run (List.drop split word))⁻¹ *\n      QatlibQuantumCircuits.ParallelSynth16.run word",
+    "statement_sha256": "0778f749ccd0e58130d61528d1592d746b93d9704f4b11673244f29bb914bf7f"
+  },
+  "QatlibQuantumCircuits.ParityComplex17.parity_dyadic": {
+    "file": "QatlibQuantumCircuits/Papers/ParityComplex17/DyadicCoefficients.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParityComplex17.DyadicCoefficients",
+    "note": "Converting the nonconstant sign coefficient to the bit-valued parity basis\nmultiplies it by `-2`, so its denominator still divides `2^n`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParityComplex17"
+      }
+    ],
+    "statement": "theorem parity_dyadic : ∀ {n : ℕ} (k : (Fin n → ZMod 2) → ℤ) (y : Fin n → ZMod 2),\n  ∃ z, -2 * QatlibQuantumCircuits.ParityComplex17.walshCoefficient k y * 2 ^ n = ↑z",
+    "statement_sha256": "d463ad15dccd94a9bdebb5cbeb3707ebc6e43390efc692fd8ba691133a0d1457"
+  },
+  "QatlibQuantumCircuits.ParityComplex17.walsh_dyadic": {
+    "file": "QatlibQuantumCircuits/Papers/ParityComplex17/DyadicCoefficients.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParityComplex17.DyadicCoefficients",
+    "note": "A Walsh coefficient of an integer-valued function has an integer numerator\nover the dyadic denominator `2^n`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParityComplex17"
+      }
+    ],
+    "statement": "theorem walsh_dyadic : ∀ {n : ℕ} (k : (Fin n → ZMod 2) → ℤ) (y : Fin n → ZMod 2),\n  ∃ z, QatlibQuantumCircuits.ParityComplex17.walshCoefficient k y * 2 ^ n = ↑z",
+    "statement_sha256": "1ab3cc0fdcba2bd1cc550178c2a501a3066f8a6e4ffb5c8b0cb1f0263c09a7db"
+  },
   "QatlibQuantumCircuits.ParityNet21.weight_delta": {
     "file": "QatlibQuantumCircuits/Papers/ParityNet21/RowCost.lean",
     "module": "QatlibQuantumCircuits.Papers.ParityNet21.RowCost",
@@ -445,6 +589,86 @@
     ],
     "statement": "theorem weight_delta : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {J : Type u_2} (weight : (J → ZMod 2) → ℤ)\n  (A : Matrix V J (ZMod 2)) (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  ∑ i, weight ((g.parity * A) i) = ∑ i, weight (A i) + (weight (A g.target + A g.control) - weight (A g.target))",
     "statement_sha256": "fab65d9db310274c73b8ac61114267d12e0e02315b20291a87fc2563b9fa3eff"
+  },
+  "QatlibQuantumCircuits.Perceptron22.oracle_clean": {
+    "file": "QatlibQuantumCircuits/Papers/Perceptron22/ThresholdOracle.lean",
+    "module": "QatlibQuantumCircuits.Papers.Perceptron22.ThresholdOracle",
+    "note": "The work register is restored and an initially clean register gives exactly the\nthreshold-controlled phase for the source topology.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Perceptron22"
+      }
+    ],
+    "statement": "theorem oracle_clean : ∀ {R : Type u_1} [inst : Ring R] [inst_1 : LE R] [inst_2 : DecidableLE R] (i : Fin 4 → R) (w : Fin 6 → R)\n  (threshold : R) (phase : ZMod 2),\n  QatlibQuantumCircuits.Perceptron22.thresholdOracle i w threshold (0, phase) =\n    (0, phase + if threshold ≤ QatlibQuantumCircuits.Perceptron22.output i w then 1 else 0)",
+    "statement_sha256": "d52b80411506389d415e6e07fe1cbf5304f5d53005f54b6b8273e8576fa7d1b0"
+  },
+  "QatlibQuantumCircuits.PrimeAffine26.binomTwo_add": {
+    "file": "QatlibQuantumCircuits/Papers/PrimeAffine26/AffineSemantics.lean",
+    "module": "QatlibQuantumCircuits.Papers.PrimeAffine26.AffineSemantics",
+    "note": "Adding input coordinates transports a quadratic binomial coordinate to the two\nindividual coordinates and the mixed quadratic term.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "PrimeAffine26"
+      }
+    ],
+    "statement": "theorem binomTwo_add : ∀ {K : Type u_3} [inst : Field K],\n  2 ≠ 0 →\n    ∀ (x y : K),\n      QatlibQuantumCircuits.PrimeAffine26.binomTwo (x + y) =\n        QatlibQuantumCircuits.PrimeAffine26.binomTwo x + QatlibQuantumCircuits.PrimeAffine26.binomTwo y + x * y",
+    "statement_sha256": "a84aab348a440a4397d2c09eb9ab5c877cb32850c8e92cdd83594e89e3d08d3b"
+  },
+  "QatlibQuantumCircuits.PrimeAffine26.binomTwo_scale": {
+    "file": "QatlibQuantumCircuits/Papers/PrimeAffine26/AffineSemantics.lean",
+    "module": "QatlibQuantumCircuits.Papers.PrimeAffine26.AffineSemantics",
+    "note": "Scaling the input transports a quadratic binomial coordinate to its scaled\nquadratic coordinate plus a linear correction.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "PrimeAffine26"
+      }
+    ],
+    "statement": "theorem binomTwo_scale : ∀ {K : Type u_3} [inst : Field K],\n  2 ≠ 0 →\n    ∀ (k x : K),\n      QatlibQuantumCircuits.PrimeAffine26.binomTwo (k * x) =\n        k ^ 2 * QatlibQuantumCircuits.PrimeAffine26.binomTwo x + QatlibQuantumCircuits.PrimeAffine26.binomTwo k * x",
+    "statement_sha256": "bd00afa51cb3e09bd33793e92113db9f7b87d02cac09478b28d4ca795b94ff5f"
+  },
+  "QatlibQuantumCircuits.PrimeAffine26.eval_comp": {
+    "file": "QatlibQuantumCircuits/Papers/PrimeAffine26/AffineSemantics.lean",
+    "module": "QatlibQuantumCircuits.Papers.PrimeAffine26.AffineSemantics",
+    "note": "Composition multiplies the linear parts and transports the first translation\nthrough the second linear map.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PrimeAffine26"
+      }
+    ],
+    "statement": "theorem eval_comp : ∀ {R : Type u_1} {V : Type u_2} [inst : Ring R] [inst_1 : Fintype V] (A B : Matrix V V R) (a b x : V → R),\n  QatlibQuantumCircuits.PrimeAffine26.eval B b (QatlibQuantumCircuits.PrimeAffine26.eval A a x) =\n    QatlibQuantumCircuits.PrimeAffine26.eval (B * A) (B.mulVec a + b) x",
+    "statement_sha256": "da3b96554b7f7de9804c964eb78ff30842390982b26a17b27f0ee17882a73cea"
+  },
+  "QatlibQuantumCircuits.PrimeAffine26.eval_injective": {
+    "file": "QatlibQuantumCircuits/Papers/PrimeAffine26/AffineSemantics.lean",
+    "module": "QatlibQuantumCircuits.Papers.PrimeAffine26.AffineSemantics",
+    "note": "The basis-label function determines both the translation and all entries of\nthe linear part of an affine map.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PrimeAffine26"
+      }
+    ],
+    "statement": "theorem eval_injective : ∀ {R : Type u_1} {V : Type u_2} [inst : Ring R] [inst_1 : Fintype V] [DecidableEq V] {A B : Matrix V V R} {a b : V → R},\n  (∀ (x : V → R), QatlibQuantumCircuits.PrimeAffine26.eval A a x = QatlibQuantumCircuits.PrimeAffine26.eval B b x) →\n    A = B ∧ a = b",
+    "statement_sha256": "6a8dd213c3a01e375770f912f165398cf0ecacab7b452b4c5db253ce376f5293"
   },
   "QatlibQuantumCircuits.RoutedPhase20.commute_gadget": {
     "file": "QatlibQuantumCircuits/Papers/RoutedPhase20/GadgetConjugation.lean",
@@ -525,6 +749,38 @@
     ],
     "statement": "theorem transpose_reduction : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V))\n  (A P : Matrix V V (ZMod 2)),\n  P.transpose * P = 1 →\n    QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A.transpose = P.transpose →\n      (QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse).transpose = P.transpose * A",
     "statement_sha256": "c7442318506ddd112d2780823665909208b4bb09227c655da70180306c7a7f37"
+  },
+  "QatlibQuantumCircuits.TwoQExact26.collision_parity": {
+    "file": "QatlibQuantumCircuits/Papers/TwoQExact26/CountParity.lean",
+    "module": "QatlibQuantumCircuits.Papers.TwoQExact26.CountParity",
+    "note": "Semantic collisions between candidate words preserve T-count parity under that certificate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQExact26"
+      }
+    ],
+    "statement": "theorem collision_parity : ∀ {G : Type u_1} {S : Type u_2} [inst : Monoid G] (eval : S → G) (count : S → ℕ)\n  (parity : G →* Multiplicative (ZMod 2)),\n  (∀ (s : S), parity (eval s) = Multiplicative.ofAdd ↑(count s)) →\n    ∀ (left right : List S),\n      (List.map eval left).prod = (List.map eval right).prod → ↑(List.map count left).sum = ↑(List.map count right).sum",
+    "statement_sha256": "b67209137e22b2580a126e4ea4eb7ac3f2c8d16d7ab6b6d102ec3fc2c1873954"
+  },
+  "QatlibQuantumCircuits.TwoQExact26.word_parity": {
+    "file": "QatlibQuantumCircuits/Papers/TwoQExact26/CountParity.lean",
+    "module": "QatlibQuantumCircuits.Papers.TwoQExact26.CountParity",
+    "note": "A word's additive T-count parity is the image of its semantic product when a\nparity homomorphism agrees with the specified generator costs.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQExact26"
+      }
+    ],
+    "statement": "theorem word_parity : ∀ {G : Type u_1} {S : Type u_2} [inst : Monoid G] (eval : S → G) (count : S → ℕ)\n  (parity : G →* Multiplicative (ZMod 2)),\n  (∀ (s : S), parity (eval s) = Multiplicative.ofAdd ↑(count s)) →\n    ∀ (word : List S), parity (List.map eval word).prod = Multiplicative.ofAdd ↑(List.map count word).sum",
+    "statement_sha256": "bce9895d0cd9fdfd9d0c99e70cb8f933ac8689a6a5e95e29ae998a28a42d39ae"
   },
   "QatlibQuantumCircuits.WelchDiag14.entangle_adjacent": {
     "file": "QatlibQuantumCircuits/Papers/WelchDiag14/IntervalEntangler.lean",

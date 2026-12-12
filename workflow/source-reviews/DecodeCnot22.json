@@ -1,0 +1,81 @@
+{
+  "paper_id": "DecodeCnot22",
+  "source_sha256": "89752957d2f75aa5ba722b5d472baeab157cfaf7242e7865eb948e97a539c7e2",
+  "library_commit": "66979e7708d8bd956a812fc6f880451ca548cef5",
+  "consumer": "verification/Batch03Consumer.lean",
+  "source_version": "2201.06457v1",
+  "dimensions": {
+    "math": {
+      "target": "A binary syndrome equation can be enforced by one nonnegative integer slack per row, using a column of the negative twice-identity matrix for each slack. The greedy decoding and connectivity-aware algorithms choose circuit updates under their parity and graph invariants, with operation bounds in the paper's parameters.",
+      "boundary": "§3.1.1, Eq. (2). A row's natural dot-product sum has a specified binary residue exactly when it equals that bit plus twice a natural slack. The row equivalence applies simultaneously to every row of a rectangular syndrome matrix and arbitrary nonnegative selectors, hence to all binary selectors in the paper's formulation. §3.1.2 and §§4.1–4.2. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DecodeCnot22.row_slack": {
+              "coverage": "full",
+              "note": "A row's natural dot-product sum has a specified binary residue exactly when it equals that bit plus twice a natural slack."
+            },
+            "QatlibQuantumCircuits.DecodeCnot22.syndrome_slack": {
+              "coverage": "full",
+              "note": "The row equivalence applies simultaneously to every row of a rectangular syndrome matrix and arbitrary nonnegative selectors, hence to all binary selectors in the paper's formulation."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The greedy decoding and connectivity-aware algorithms choose circuit updates under their parity and graph invariants, with operation bounds in the paper's parameters.",
+      "boundary": "§3.1.2 and §§4.1–4.2. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A binary syndrome equation can be enforced by one nonnegative integer slack per row, using a column of the negative twice-identity matrix for each slack. The greedy decoding and connectivity-aware algorithms choose circuit updates under their parity and graph invariants, with operation bounds in the paper's parameters.",
+      "boundary": "§3.1.1, Eq. (2). A row's natural dot-product sum has a specified binary residue exactly when it equals that bit plus twice a natural slack. The row equivalence applies simultaneously to every row of a rectangular syndrome matrix and arbitrary nonnegative selectors, hence to all binary selectors in the paper's formulation. §3.1.2 and §§4.1–4.2. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DecodeCnot22.row_slack": {
+              "coverage": "full",
+              "note": "A row's natural dot-product sum has a specified binary residue exactly when it equals that bit plus twice a natural slack."
+            },
+            "QatlibQuantumCircuits.DecodeCnot22.syndrome_slack": {
+              "coverage": "full",
+              "note": "The row equivalence applies simultaneously to every row of a rectangular syndrome matrix and arbitrary nonnegative selectors, hence to all binary selectors in the paper's formulation."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The reported benchmarks compare circuit size and running time for full and restricted connectivity.",
+      "boundary": "§§3.2 and 4.3. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "Perceptron22",
+  "cite_key": "Perceptron22",
+  "title": "Parametric Synthesis of Quantum Circuits for Training Perceptron Neural Networks",
+  "authors": [
+    "Cesar Borisovich Pronin",
+    "Andrey Vladimirovich Ostroukh"
+  ],
+  "year": "2022",
+  "arxiv_id": "2209.09496",
+  "summary": "Builds parameterized quantum circuits to search for perceptron weights using a customized Grover oracle.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2209.09496v1",
+    "version": "v1",
+    "sha256": "d15e5bd5cbee9aed4392ab6754690e8a9d2a81afc0d699176461d0097e22344d"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Algorithm steps 1–4, Eqs. (1)–(2), Figures 1.1–1.2",
+      "statement": "The linear-activation example computes two hidden sums and a linear output, marks assignments satisfying a threshold by a phase, then reverses the arithmetic.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Algorithm and circuit examples 1–3",
+      "statement": "The paper synthesizes concrete Grover circuits and reports measured weight-register outcomes on its stated simulator.",
+      "aspects": [
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.Perceptron22.oracle_clean",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact displayed linear topology is evaluated over an ordered input model. With a clean additive work register, the compute–mark–uncompute map restores it and implements the threshold-dependent sign on basis labels. Arithmetic register decomposition and the amplification circuit remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The linear-activation example computes two hidden sums and a linear output, marks assignments satisfying a threshold by a phase, then reverses the arithmetic.",
+      "boundary": "Algorithm steps 1–4, Eqs. (1)–(2), Figures 1.1–1.2. The exact displayed linear topology is evaluated over an ordered input model. With a clean additive work register, the compute–mark–uncompute map restores it and implements the threshold-dependent sign on basis labels. Arithmetic register decomposition and the amplification circuit remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Perceptron22.oracle_clean",
+          "coverage": "restricted",
+          "note": "The exact displayed linear topology is evaluated over an ordered input model. With a clean additive work register, the compute–mark–uncompute map restores it and implements the threshold-dependent sign on basis labels. Arithmetic register decomposition and the amplification circuit remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The three worked examples give finite simulator results and no asymptotic scaling theorem."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The linear-activation example computes two hidden sums and a linear output, marks assignments satisfying a threshold by a phase, then reverses the arithmetic. The paper synthesizes concrete Grover circuits and reports measured weight-register outcomes on its stated simulator.",
+      "boundary": "Algorithm steps 1–4, Eqs. (1)–(2), Figures 1.1–1.2. The exact displayed linear topology is evaluated over an ordered input model. With a clean additive work register, the compute–mark–uncompute map restores it and implements the threshold-dependent sign on basis labels. Arithmetic register decomposition and the amplification circuit remain open. Algorithm and circuit examples 1–3. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Perceptron22.oracle_clean",
+          "coverage": "restricted",
+          "note": "The exact displayed linear topology is evaluated over an ordered input model. With a clean additive work register, the compute–mark–uncompute map restores it and implements the threshold-dependent sign on basis labels. Arithmetic register decomposition and the amplification circuit remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper synthesizes concrete Grover circuits and reports measured weight-register outcomes on its stated simulator.",
+      "boundary": "Algorithm and circuit examples 1–3. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "66979e7708d8bd956a812fc6f880451ca548cef5"
+  }
+}
