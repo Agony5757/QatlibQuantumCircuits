@@ -1,0 +1,123 @@
+{
+  "source_tools": "qatlas-cli==0.34.0",
+  "metadata_ref": "0072e04454e57e14cbed7e3cdf62c8eeb9e83b5f",
+  "papers": [
+    {
+      "arxiv": "1512.01098",
+      "qatlas_id": "qa_01m0qv4kbtfj5mmfkgwgsaj3v7",
+      "version": "1512.01098v3",
+      "sha256": "3523cd63a507d09ae4c3ef49674b216e2fe5c26f7e4e841b76288e9e8b8509fb",
+      "bytes": 499973,
+      "pages": 10,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T21:41:19+00:00",
+      "read_scope": "Figure 1 and Eq. (6), dressed gate cycles"
+    },
+    {
+      "arxiv": "2212.07500",
+      "qatlas_id": "qa_01m0qvdnfwp0m0v0t8ks5taqw0",
+      "version": "2212.07500v1",
+      "sha256": "5302ca85b447911832a4b187a23847d8d940a7ce3b1b36a698944f6b001b6536",
+      "bytes": 688313,
+      "pages": 11,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T21:41:20+00:00",
+      "read_scope": "Theorem 1, independent twirl averages"
+    },
+    {
+      "arxiv": "2602.08464",
+      "qatlas_id": "qa_01m0qvm1d3r7wevhqswdkzja1q",
+      "version": "2602.08464v1",
+      "sha256": "b65af29fa819e206ae8a929e0681b38d2ab0c891a3b6e280ca4c00d76fff6c34",
+      "bytes": 1478045,
+      "pages": 9,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T21:41:20+00:00",
+      "read_scope": "Eqs. (9) and (15), Hadamard dephasing"
+    },
+    {
+      "arxiv": "1801.04042",
+      "qatlas_id": "qa_01m0qv6jfmv186wt2jd6t5t0vr",
+      "version": "1801.04042v1",
+      "sha256": "032a218ba8f809f322d88df04390791f13b01c81c891a34ab46dced27a7b01da",
+      "bytes": 146890,
+      "pages": 6,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T21:41:20+00:00",
+      "read_scope": "§II, Pauli eigenvalues and repeated decay"
+    },
+    {
+      "arxiv": "1701.04299",
+      "qatlas_id": "qa_01m0qv5mx8s5c5qve1grvs4rzv",
+      "version": "1701.04299v3",
+      "sha256": "a8081f183612e913f58001395aa84fa6f4bd2377ff478ca6b58babac9838c15f",
+      "bytes": 953365,
+      "pages": 41,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T21:41:20+00:00",
+      "read_scope": "§II and Eq. (6), paired state contrast"
+    },
+    {
+      "arxiv": "2312.15836",
+      "qatlas_id": "qa_01m0qvfgqvakxaz22md9y6rvnc",
+      "version": "2312.15836v2",
+      "sha256": "79fce70769302e5bce9e8f4796aa417e50f93f4c914608596bf225227d587523",
+      "bytes": 882413,
+      "pages": 31,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T21:41:20+00:00",
+      "read_scope": "§2, binomial outcome record"
+    },
+    {
+      "arxiv": "1810.07914",
+      "qatlas_id": "qa_01m0qv7bwskeyj0d7z3w8d3sf7",
+      "version": "1810.07914v2",
+      "sha256": "73f67635d8d7e64d40257e7d218aefcaf6fb18bde9841371414b02d48d3268a1",
+      "bytes": 926029,
+      "pages": 9,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T21:41:20+00:00",
+      "read_scope": "Figure 1 and Eq. (1), power-law noise spectrum"
+    },
+    {
+      "arxiv": "2010.00215",
+      "qatlas_id": "qa_01m0qva1kw059aztkdq2cefq8j",
+      "version": "2010.00215v2",
+      "sha256": "e36429604a50559ec55c9b16a6ad703b570d2c81a7b92968a6f5027117e35a48",
+      "bytes": 16693391,
+      "pages": 37,
+      "identity": "registry_verified",
+      "version_evidence": "arXiv submission history and exact edition URL",
+      "method": "qatlas parser",
+      "cli_version": "0.34.0",
+      "utc": "2026-12-12T21:41:20+00:00",
+      "read_scope": "Eq. (1), output total variation"
+    }
+  ],
+  "reproduction": {
+    "command": "python3 -B scripts/fetch_papers.py --download <empty-directory> --batch 27",
+    "verified": 8,
+    "method": "qatlas parser"
+  }
+}

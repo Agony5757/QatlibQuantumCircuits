@@ -1,0 +1,81 @@
+{
+  "paper_id": "FewSamples19",
+  "source_sha256": "a8081f183612e913f58001395aa84fa6f4bd2377ff478ca6b58babac9838c15f",
+  "library_commit": "c4779171d31e0162ab7983197b99f98a126f5761",
+  "consumer": "verification/Batch27Consumer.lean",
+  "source_version": "1701.04299v3",
+  "dimensions": {
+    "math": {
+      "target": "Replacing the input state by the half-difference of two preparations yields a traceless input and cancels a common offset. The source proves bounds on sequence variance and constructs confidence regions and sample complexity estimates.",
+      "boundary": "§II and Eq. (6), the paired input contrast. The finite half-difference of any equal-trace preparations has trace zero. The paired statistic with a constant affine offset equals the linear measurement on the contrast. Sequence variance and confidence guarantees. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.FewSamples19.contrast_traceless": {
+              "coverage": "full",
+              "note": "The finite half-difference of any equal-trace preparations has trace zero."
+            },
+            "QatlibQuantumCircuits.FewSamples19.paired_expectation_cancels_offset": {
+              "coverage": "full",
+              "note": "The paired statistic with a constant affine offset equals the linear measurement on the contrast."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source proves bounds on sequence variance and constructs confidence regions and sample complexity estimates.",
+      "boundary": "Sequence variance and confidence guarantees. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Replacing the input state by the half-difference of two preparations yields a traceless input and cancels a common offset. The source proves bounds on sequence variance and constructs confidence regions and sample complexity estimates.",
+      "boundary": "§II and Eq. (6), the paired input contrast. The finite half-difference of any equal-trace preparations has trace zero. The paired statistic with a constant affine offset equals the linear measurement on the contrast. Sequence variance and confidence guarantees. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.FewSamples19.contrast_traceless": {
+              "coverage": "full",
+              "note": "The finite half-difference of any equal-trace preparations has trace zero."
+            },
+            "QatlibQuantumCircuits.FewSamples19.paired_expectation_cancels_offset": {
+              "coverage": "full",
+              "note": "The paired statistic with a constant affine offset equals the linear measurement on the contrast."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source proves bounds on sequence variance and constructs confidence regions and sample complexity estimates.",
+      "boundary": "Sequence variance and confidence guarantees. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

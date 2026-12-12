@@ -1,0 +1,110 @@
+{
+  "id": "RestrictedRb18",
+  "cite_key": "RestrictedRb18",
+  "title": "Randomized Benchmarking with Restricted Gate Sets",
+  "authors": [
+    "Winton G. Brown",
+    "Bryan Eastin"
+  ],
+  "year": "2018",
+  "arxiv_id": "1801.04042",
+  "doi": "10.1103/physreva.97.062323",
+  "summary": "Develops benchmarking with restricted Clifford groups and orbit-dependent Pauli decay.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1801.04042v1",
+    "version": "v1",
+    "sha256": "032a218ba8f809f322d88df04390791f13b01c81c891a34ab46dced27a7b01da"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Pauli eigenvalues and exponential decay",
+      "statement": "The sign of a Pauli term gives a decay eigenvalue determined by the weight of anticommuting terms.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Restricted-group estimates, accuracy and applications",
+      "statement": "The source analyzes specific gate groups, estimator accuracy and scaling across qubit counts.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RestrictedRb18.pauli_eigenvalue_from_anticommuting_weight",
+      "claims": [
+        "c001"
+      ],
+      "note": "The normalized finite signed sum equals one minus twice the anticommuting weight."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RestrictedRb18.iterate_eigenvector",
+      "claims": [
+        "c001"
+      ],
+      "note": "The n-step action on that eigenvector uses the nth power of the one-cycle eigenvalue. Orbit counting and experimental inference remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The sign of a Pauli term gives a decay eigenvalue determined by the weight of anticommuting terms. The source analyzes specific gate groups, estimator accuracy and scaling across qubit counts.",
+      "boundary": "§II, Pauli eigenvalues and exponential decay. The normalized finite signed sum equals one minus twice the anticommuting weight. The n-step action on that eigenvector uses the nth power of the one-cycle eigenvalue. Orbit counting and experimental inference remain open. Restricted-group estimates, accuracy and applications. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RestrictedRb18.iterate_eigenvector",
+          "coverage": "restricted",
+          "note": "The n-step action on that eigenvector uses the nth power of the one-cycle eigenvalue. Orbit counting and experimental inference remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RestrictedRb18.pauli_eigenvalue_from_anticommuting_weight",
+          "coverage": "restricted",
+          "note": "The normalized finite signed sum equals one minus twice the anticommuting weight."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source analyzes specific gate groups, estimator accuracy and scaling across qubit counts.",
+      "boundary": "Restricted-group estimates, accuracy and applications. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The sign of a Pauli term gives a decay eigenvalue determined by the weight of anticommuting terms. The source analyzes specific gate groups, estimator accuracy and scaling across qubit counts.",
+      "boundary": "§II, Pauli eigenvalues and exponential decay. The normalized finite signed sum equals one minus twice the anticommuting weight. The n-step action on that eigenvector uses the nth power of the one-cycle eigenvalue. Orbit counting and experimental inference remain open. Restricted-group estimates, accuracy and applications. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RestrictedRb18.iterate_eigenvector",
+          "coverage": "restricted",
+          "note": "The n-step action on that eigenvector uses the nth power of the one-cycle eigenvalue. Orbit counting and experimental inference remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RestrictedRb18.pauli_eigenvalue_from_anticommuting_weight",
+          "coverage": "restricted",
+          "note": "The normalized finite signed sum equals one minus twice the anticommuting weight."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source analyzes specific gate groups, estimator accuracy and scaling across qubit counts.",
+      "boundary": "Restricted-group estimates, accuracy and applications. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c4779171d31e0162ab7983197b99f98a126f5761"
+  }
+}

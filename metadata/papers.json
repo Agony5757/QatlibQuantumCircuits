@@ -1259,6 +1259,26 @@
     "title": "Classical verification of quantum circuits containing few basis changes",
     "year": "2018"
   },
+  "FewSamples19": {
+    "arxiv_id": "1701.04299",
+    "authors": [
+      "Jonas Helsen",
+      "Joel J. Wallman",
+      "Steven T. Flammia",
+      "Stephanie Wehner"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.100.032304",
+    "file": "metadata/papers/FewSamples19.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.FewSamples19.PairedContrast"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Multi-qubit Randomized Benchmarking Using Few Samples",
+    "year": "2019"
+  },
   "FewerT25": {
     "arxiv_id": "2509.25702",
     "authors": [
@@ -1367,6 +1387,30 @@
     "theorems": 1,
     "title": "The Focked-up ZX Calculus: Picturing Continuous-Variable Quantum Computation",
     "year": "2024"
+  },
+  "FullRandom26": {
+    "arxiv_id": "2312.15836",
+    "authors": [
+      "Alex Kwiatkowski",
+      "Laurent J. Stephenson",
+      "Hannah M. Knaack",
+      "Alejandra L. Collopy",
+      "Christina M. Bowers",
+      "Dietrich Leibfried",
+      "Daniel H. Slichter",
+      "Scott Glancy",
+      "Emanuel Knill"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/FullRandom26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.FullRandom26.BinomialRecord"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Optimized experiment design and analysis for fully randomized benchmarking",
+    "year": "2026"
   },
   "GateLimit21": {
     "arxiv_id": "2109.06770",
@@ -2068,6 +2112,45 @@
     "theorems": 2,
     "title": "Making Neural Networks More Suitable for Approximate Clifford+T Circuit Synthesis",
     "year": "2025"
+  },
+  "NoiseSupp22": {
+    "arxiv_id": "2212.07500",
+    "authors": [
+      "Adam Winick",
+      "Joel J. Wallman",
+      "Dar Dahlen",
+      "Ian Hincks",
+      "Egor Ospadov",
+      "Joseph Emerson"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/NoiseSupp22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.NoiseSupp22.IndependentAverage"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Concepts and conditions for error suppression through randomized compiling",
+    "year": "2022"
+  },
+  "NoiseTailor16": {
+    "arxiv_id": "1512.01098",
+    "authors": [
+      "Joel J. Wallman",
+      "Joseph Emerson"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.94.052325",
+    "file": "metadata/papers/NoiseTailor16.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.NoiseTailor16.DressedCycles"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Noise tailoring for scalable quantum computation via randomized compiling",
+    "year": "2016"
   },
   "NoisyApprox25": {
     "arxiv_id": "2503.10340",
@@ -2934,6 +3017,24 @@
     "title": "RedCarD: A Quantum Assisted Algorithm for Fixed-Depth Unitary Synthesis via Cartan Decomposition",
     "year": "2025"
   },
+  "RestrictedRb18": {
+    "arxiv_id": "1801.04042",
+    "authors": [
+      "Winton G. Brown",
+      "Bryan Eastin"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.97.062323",
+    "file": "metadata/papers/RestrictedRb18.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RestrictedRb18.OrbitDecay"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized Benchmarking with Restricted Gate Sets",
+    "year": "2018"
+  },
   "RlGates25": {
     "arxiv_id": "2312.11597",
     "authors": [
@@ -3251,6 +3352,24 @@
     "title": "Spin-orbit implementation of Solovay-Kitaev decomposition of single-qubit channels",
     "year": "2020"
   },
+  "SpinSpectra19": {
+    "arxiv_id": "1810.07914",
+    "authors": [
+      "Chengxian Zhang",
+      "Xin Wang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.99.042316",
+    "file": "metadata/papers/SpinSpectra19.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SpinSpectra19.LogPowerSpectrum"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Spin-qubit noise spectroscopy from randomized benchmarking by supervised learning",
+    "year": "2019"
+  },
   "SpinZx26": {
     "arxiv_id": "2511.06012",
     "authors": [
@@ -3322,6 +3441,36 @@
     "theorems": 2,
     "title": "The ZX-calculus is complete for stabilizer quantum mechanics",
     "year": "2014"
+  },
+  "Superconduct21": {
+    "arxiv_id": "2010.00215",
+    "authors": [
+      "Akel Hashim",
+      "Ravi K. Naik",
+      "Alexis Morvan",
+      "Jean-Loup Ville",
+      "Bradley Mitchell",
+      "John Mark Kreikebaum",
+      "Marc Davis",
+      "Ethan Smith",
+      "Costin Iancu",
+      "Kevin P. O'Brien",
+      "Ian Hincks",
+      "Joel J. Wallman",
+      "Joseph Emerson",
+      "Irfan Siddiqi"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevx.11.041039",
+    "file": "metadata/papers/Superconduct21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.Superconduct21.VariationMixtures"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Randomized compiling for scalable quantum computing on a noisy superconducting quantum processor",
+    "year": "2021"
   },
   "SurgeryZx20": {
     "arxiv_id": "1704.08670",
@@ -3550,6 +3699,24 @@
     "theorems": 2,
     "title": "A ZX-Calculus with Triangles for Toffoli-Hadamard, Clifford+T, and Beyond",
     "year": "2019"
+  },
+  "TwirlMemory26": {
+    "arxiv_id": "2602.08464",
+    "authors": [
+      "Joris Kattemölle",
+      "Balázs Gulácsi",
+      "Guido Burkard"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/TwirlMemory26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.TwirlMemory26.HadamardRate"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Non-Markovianity induced by Pauli-twirling",
+    "year": "2026"
   },
   "TwoQExact26": {
     "arxiv_id": "2601.19166",

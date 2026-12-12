@@ -1,0 +1,67 @@
+{
+  "paper_id": "TwirlMemory26",
+  "source_sha256": "b65af29fa819e206ae8a929e0681b38d2ab0c891a3b6e280ca4c00d76fff6c34",
+  "library_commit": "c4779171d31e0162ab7983197b99f98a126f5761",
+  "consumer": "verification/Batch27Consumer.lean",
+  "source_version": "2602.08464v1",
+  "dimensions": {
+    "math": {
+      "target": "The Pauli–Lindblad Y rate derived from the twirled eigenvalues is minus one half times the logarithm of a hyperbolic cosine. The paper characterizes Pauli channels and relates twirling and Markovian properties of several noise families.",
+      "boundary": "Eqs. (9) and (15), the Y rate in the Hadamard-dephasing example. The logarithmic rule applied to the supplied eigenvalue formulas gives the exact claimed Y rate. Every nonzero integrated dephasing gives a strictly negative rate. Deriving the channel eigenvalues and the general Markovianity criterion remain open. General semigroup criterion, frame changes and other examples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TwirlMemory26.inferred_y_rate_formula": {
+              "coverage": "restricted",
+              "note": "The logarithmic rule applied to the supplied eigenvalue formulas gives the exact claimed Y rate."
+            },
+            "QatlibQuantumCircuits.TwirlMemory26.inferred_y_rate_negative": {
+              "coverage": "restricted",
+              "note": "Every nonzero integrated dephasing gives a strictly negative rate. Deriving the channel eigenvalues and the general Markovianity criterion remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source's Markovianity criterion and examples do not give an asymptotic algorithmic bound.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The Pauli–Lindblad Y rate derived from the twirled eigenvalues is minus one half times the logarithm of a hyperbolic cosine. The paper characterizes Pauli channels and relates twirling and Markovian properties of several noise families.",
+      "boundary": "Eqs. (9) and (15), the Y rate in the Hadamard-dephasing example. The logarithmic rule applied to the supplied eigenvalue formulas gives the exact claimed Y rate. Every nonzero integrated dephasing gives a strictly negative rate. Deriving the channel eigenvalues and the general Markovianity criterion remain open. General semigroup criterion, frame changes and other examples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TwirlMemory26.inferred_y_rate_formula": {
+              "coverage": "restricted",
+              "note": "The logarithmic rule applied to the supplied eigenvalue formulas gives the exact claimed Y rate."
+            },
+            "QatlibQuantumCircuits.TwirlMemory26.inferred_y_rate_negative": {
+              "coverage": "restricted",
+              "note": "Every nonzero integrated dephasing gives a strictly negative rate. Deriving the channel eigenvalues and the general Markovianity criterion remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The rate-sign results and channel examples do not prescribe a resource cost.",
+      "claims": {}
+    }
+  }
+}

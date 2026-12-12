@@ -1,0 +1,110 @@
+{
+  "id": "NoiseTailor16",
+  "cite_key": "NoiseTailor16",
+  "title": "Noise tailoring for scalable quantum computation via randomized compiling",
+  "authors": [
+    "Joel J. Wallman",
+    "Joseph Emerson"
+  ],
+  "year": "2016",
+  "arxiv_id": "1512.01098",
+  "doi": "10.1103/physreva.94.052325",
+  "summary": "Tailors noise with randomized compiling while preserving the ideal gate sequence.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1512.01098v3",
+    "version": "v3",
+    "sha256": "3523cd63a507d09ae4c3ef49674b216e2fe5c26f7e4e841b76288e9e8b8509fb"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Figure 1 and Eq. (6), internal twirl correction",
+      "statement": "The ideal gates of adjacent randomized cycles cancel the intervening twirl corrections.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–4, stochastic noise and bounds",
+      "statement": "The source proves noise tailoring and gives performance bounds for gate-dependent and gate-independent errors.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.NoiseTailor16.dressed_run_telescopes",
+      "claims": [
+        "c001"
+      ],
+      "note": "An arbitrary ordered finite group word of dressed cycles leaves only its input and output twirling choices."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.NoiseTailor16.dressed_run_preserves_ideal",
+      "claims": [
+        "c001"
+      ],
+      "note": "When both boundary choices are identity, the ideal product is unchanged."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The ideal gates of adjacent randomized cycles cancel the intervening twirl corrections. The source proves noise tailoring and gives performance bounds for gate-dependent and gate-independent errors.",
+      "boundary": "Figure 1 and Eq. (6), internal twirl correction. An arbitrary ordered finite group word of dressed cycles leaves only its input and output twirling choices. When both boundary choices are identity, the ideal product is unchanged. Theorems 1–4, stochastic noise and bounds. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NoiseTailor16.dressed_run_preserves_ideal",
+          "coverage": "full",
+          "note": "When both boundary choices are identity, the ideal product is unchanged."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NoiseTailor16.dressed_run_telescopes",
+          "coverage": "full",
+          "note": "An arbitrary ordered finite group word of dressed cycles leaves only its input and output twirling choices."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source proves noise tailoring and gives performance bounds for gate-dependent and gate-independent errors.",
+      "boundary": "Theorems 1–4, stochastic noise and bounds. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The ideal gates of adjacent randomized cycles cancel the intervening twirl corrections. The source proves noise tailoring and gives performance bounds for gate-dependent and gate-independent errors.",
+      "boundary": "Figure 1 and Eq. (6), internal twirl correction. An arbitrary ordered finite group word of dressed cycles leaves only its input and output twirling choices. When both boundary choices are identity, the ideal product is unchanged. Theorems 1–4, stochastic noise and bounds. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NoiseTailor16.dressed_run_preserves_ideal",
+          "coverage": "full",
+          "note": "When both boundary choices are identity, the ideal product is unchanged."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NoiseTailor16.dressed_run_telescopes",
+          "coverage": "full",
+          "note": "An arbitrary ordered finite group word of dressed cycles leaves only its input and output twirling choices."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source proves noise tailoring and gives performance bounds for gate-dependent and gate-independent errors.",
+      "boundary": "Theorems 1–4, stochastic noise and bounds. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c4779171d31e0162ab7983197b99f98a126f5761"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "SpinSpectra19",
+  "source_sha256": "73f67635d8d7e64d40257e7d218aefcaf6fb18bde9841371414b02d48d3268a1",
+  "library_commit": "c4779171d31e0162ab7983197b99f98a126f5761",
+  "consumer": "verification/Batch27Consumer.lean",
+  "source_version": "1810.07914v2",
+  "dimensions": {
+    "math": {
+      "target": "The power-law spectrum gives a line of slope minus the noise exponent on logarithmic axes. The source studies different pulse sequences, trained inference and quantitative error and simulation costs.",
+      "boundary": "Figure 1 and Eq. (1), the positive-frequency spectrum. The exact log expression has the specified slope with positive amplitude, frequency and time unit. The two-frequency difference cancels amplitude and units and isolates the exponent factor. Spectral reconstruction from randomized benchmarking data. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.SpinSpectra19.log_spectrum": {
+              "coverage": "full",
+              "note": "The exact log expression has the specified slope with positive amplitude, frequency and time unit."
+            },
+            "QatlibQuantumCircuits.SpinSpectra19.log_spectrum_difference": {
+              "coverage": "full",
+              "note": "The two-frequency difference cancels amplitude and units and isolates the exponent factor."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source studies different pulse sequences, trained inference and quantitative error and simulation costs.",
+      "boundary": "Spectral reconstruction from randomized benchmarking data. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The power-law spectrum gives a line of slope minus the noise exponent on logarithmic axes. The source studies different pulse sequences, trained inference and quantitative error and simulation costs.",
+      "boundary": "Figure 1 and Eq. (1), the positive-frequency spectrum. The exact log expression has the specified slope with positive amplitude, frequency and time unit. The two-frequency difference cancels amplitude and units and isolates the exponent factor. Spectral reconstruction from randomized benchmarking data. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.SpinSpectra19.log_spectrum": {
+              "coverage": "full",
+              "note": "The exact log expression has the specified slope with positive amplitude, frequency and time unit."
+            },
+            "QatlibQuantumCircuits.SpinSpectra19.log_spectrum_difference": {
+              "coverage": "full",
+              "note": "The two-frequency difference cancels amplitude and units and isolates the exponent factor."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source studies different pulse sequences, trained inference and quantitative error and simulation costs.",
+      "boundary": "Spectral reconstruction from randomized benchmarking data. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

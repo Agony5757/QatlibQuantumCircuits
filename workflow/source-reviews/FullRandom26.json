@@ -1,0 +1,81 @@
+{
+  "paper_id": "FullRandom26",
+  "source_sha256": "79fce70769302e5bce9e8f4796aa417e50f93f4c914608596bf225227d587523",
+  "library_commit": "c4779171d31e0162ab7983197b99f98a126f5761",
+  "consumer": "verification/Batch27Consumer.lean",
+  "source_version": "2312.15836v2",
+  "dimensions": {
+    "math": {
+      "target": "The number of successes in independent trials with common success probability has a binomial count model. The source develops experiment design and statistical inference and analyzes resource and time trade-offs.",
+      "boundary": "§2, count likelihood at each sequence length. The finite binomial formula sums to one, including the zero-trial case. All count masses are nonnegative for a valid probability. Statistical independence assumptions and the experiment-design optimization remain open. Fisher information, optimized allocation and data fitting. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FullRandom26.count_mass_normalized": {
+              "coverage": "restricted",
+              "note": "The finite binomial formula sums to one, including the zero-trial case."
+            },
+            "QatlibQuantumCircuits.FullRandom26.count_mass_nonnegative": {
+              "coverage": "restricted",
+              "note": "All count masses are nonnegative for a valid probability. Statistical independence assumptions and the experiment-design optimization remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source develops experiment design and statistical inference and analyzes resource and time trade-offs.",
+      "boundary": "Fisher information, optimized allocation and data fitting. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The number of successes in independent trials with common success probability has a binomial count model. The source develops experiment design and statistical inference and analyzes resource and time trade-offs.",
+      "boundary": "§2, count likelihood at each sequence length. The finite binomial formula sums to one, including the zero-trial case. All count masses are nonnegative for a valid probability. Statistical independence assumptions and the experiment-design optimization remain open. Fisher information, optimized allocation and data fitting. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FullRandom26.count_mass_normalized": {
+              "coverage": "restricted",
+              "note": "The finite binomial formula sums to one, including the zero-trial case."
+            },
+            "QatlibQuantumCircuits.FullRandom26.count_mass_nonnegative": {
+              "coverage": "restricted",
+              "note": "All count masses are nonnegative for a valid probability. Statistical independence assumptions and the experiment-design optimization remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source develops experiment design and statistical inference and analyzes resource and time trade-offs.",
+      "boundary": "Fisher information, optimized allocation and data fitting. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
