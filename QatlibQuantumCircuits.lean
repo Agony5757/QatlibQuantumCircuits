@@ -34,6 +34,7 @@ public import QatlibQuantumCircuits.Papers.CyclotomicZx17.CyclotomicProduct
 public import QatlibQuantumCircuits.Papers.DavioLayout25.Expansion
 public import QatlibQuantumCircuits.Papers.Ddmf08.EdgeNormalize
 public import QatlibQuantumCircuits.Papers.DecodeCnot22.IntegerSyndrome
+public import QatlibQuantumCircuits.Papers.DecoheredZx25.DecoheredEntries
 public import QatlibQuantumCircuits.Papers.DepthOpt12.MeetInMiddle
 public import QatlibQuantumCircuits.Papers.DiagDepth22.StageCounts
 public import QatlibQuantumCircuits.Papers.DiagPrecision24.RowBound
@@ -49,7 +50,9 @@ public import QatlibQuantumCircuits.Papers.ErrorCraft24.SignedOuterPair
 public import QatlibQuantumCircuits.Papers.ExactCT14.HadamardReduction
 public import QatlibQuantumCircuits.Papers.ExactMulti12.FirstColumn
 public import QatlibQuantumCircuits.Papers.ExactSingle12.EntryRing
+public import QatlibQuantumCircuits.Papers.ExhaustZx25.BoundedRewrite
 public import QatlibQuantumCircuits.Papers.Fallback14.ExpectedCost
+public import QatlibQuantumCircuits.Papers.FastEquiv10.ReversibleMiter
 public import QatlibQuantumCircuits.Papers.FaultZx26.WeightedFaults
 public import QatlibQuantumCircuits.Papers.FermionJw26.TwoOrbitalSigns
 public import QatlibQuantumCircuits.Papers.FewerT25.MonomialCount
@@ -69,6 +72,7 @@ public import QatlibQuantumCircuits.Papers.HybridReward25.RewardDecay
 public import QatlibQuantumCircuits.Papers.InvFreeSk21.PauliTwirl
 public import QatlibQuantumCircuits.Papers.IsingBraid25.UnitarityDefect
 public import QatlibQuantumCircuits.Papers.IslandGa21.TraceObjective
+public import QatlibQuantumCircuits.Papers.Kindergarten21.BellYanking
 public import QatlibQuantumCircuits.Papers.LearnSynth23.PhaseAnchor
 public import QatlibQuantumCircuits.Papers.LevelCompact08.IdentityTemplate
 public import QatlibQuantumCircuits.Papers.LinearCnot03.Counting
@@ -82,6 +86,7 @@ public import QatlibQuantumCircuits.Papers.NeuralPhase25.SquaredMean
 public import QatlibQuantumCircuits.Papers.NoisyCnot24.PathCost
 public import QatlibQuantumCircuits.Papers.NoisyEquiv21.KrausTrace
 public import QatlibQuantumCircuits.Papers.NonCliffRL25.CurriculumReturn
+public import QatlibQuantumCircuits.Papers.OneQubitZx15.PauliThroughWord
 public import QatlibQuantumCircuits.Papers.OneQuery23.DiagonalPhase
 public import QatlibQuantumCircuits.Papers.OptimalDepth21.LightConeCount
 public import QatlibQuantumCircuits.Papers.ParallelSynth16.ExactClaw
@@ -101,6 +106,7 @@ public import QatlibQuantumCircuits.Papers.QutritNormal18.WeylPair
 public import QatlibQuantumCircuits.Papers.RandomSk25.EnsembleDistance
 public import QatlibQuantumCircuits.Papers.RandomSynth23.ParameterCounts
 public import QatlibQuantumCircuits.Papers.RedCard25.BracketCentralizer
+public import QatlibQuantumCircuits.Papers.RlZx24.NodeReward
 public import QatlibQuantumCircuits.Papers.RoutedPhase20.GadgetConjugation
 public import QatlibQuantumCircuits.Papers.SatOracle21.ClauseRestoration
 public import QatlibQuantumCircuits.Papers.SelingerApprox.TwistedNorm
@@ -112,6 +118,7 @@ public import QatlibQuantumCircuits.Papers.SparseMixed24.GlobalPhaseObstruction
 public import QatlibQuantumCircuits.Papers.SpinCoupling13.PulseDuration
 public import QatlibQuantumCircuits.Papers.SpinOrbit20.BitFlipChannel
 public import QatlibQuantumCircuits.Papers.SpinZx26.Symmetrizer
+public import QatlibQuantumCircuits.Papers.StabThesis16.ScalarNormalForm
 public import QatlibQuantumCircuits.Papers.SymTdd23.LocalFactors
 public import QatlibQuantumCircuits.Papers.SynthSurvey24.ArchitectureCount
 public import QatlibQuantumCircuits.Papers.TensorEncode20.Compression
@@ -123,3 +130,4 @@ public import QatlibQuantumCircuits.Papers.TwoQExact26.CountParity
 public import QatlibQuantumCircuits.Papers.WelchDiag14.IntervalEntangler
 public import QatlibQuantumCircuits.Papers.XySynthesis23.EnergyBlocks
 public import QatlibQuantumCircuits.Papers.ZxDb25.ZRewrite
+public import QatlibQuantumCircuits.Papers.ZxFlow26.WebComposition
