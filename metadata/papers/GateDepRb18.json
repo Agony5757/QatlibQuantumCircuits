@@ -1,0 +1,120 @@
+{
+  "id": "GateDepRb18",
+  "cite_key": "GateDepRb18",
+  "title": "Randomized benchmarking with gate-dependent noise",
+  "authors": [
+    "Joel J. Wallman"
+  ],
+  "year": "2018",
+  "arxiv_id": "1703.09835",
+  "doi": "10.22331/q-2018-01-29-47",
+  "summary": "Analyzes how gate-dependent noise contributes a decreasing term to randomized benchmarking.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1703.09835v4",
+    "version": "v4",
+    "sha256": "62e972be88db632cad2f8bab6993ab05924792170c955d0817df370f5fd62b8b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 4, Eqs. (28) and (39)–(40), independent norm estimate",
+      "statement": "Independent residual gates yield a product bound on the norm of the ordered residual product.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 2–4, actual channel recovery and estimation",
+      "statement": "The paper constructs gauge decompositions for gate-dependent noise and relates perturbations and decay parameters to measured survival.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.GateDepRb18.independent_residual_norm_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Any finite word with independent nonnegative finite weights in a normed ring admits the product bound at arbitrary depth."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.GateDepRb18.identical_residual_norm_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "With identical single-step distributions and residual maps, the product bound equals the depth power. Constructing the gauge maps, the recovery-gate term and the induced channel norm remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Independent residual gates yield a product bound on the norm of the ordered residual product. The paper constructs gauge decompositions for gate-dependent noise and relates perturbations and decay parameters to measured survival.",
+      "boundary": "Theorem 4, Eqs. (28) and (39)–(40), independent norm estimate. Any finite word with independent nonnegative finite weights in a normed ring admits the product bound at arbitrary depth. With identical single-step distributions and residual maps, the product bound equals the depth power. Constructing the gauge maps, the recovery-gate term and the induced channel norm remain open. Theorems 2–4, actual channel recovery and estimation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GateDepRb18.identical_residual_norm_le",
+          "coverage": "restricted",
+          "note": "With identical single-step distributions and residual maps, the product bound equals the depth power. Constructing the gauge maps, the recovery-gate term and the induced channel norm remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GateDepRb18.independent_residual_norm_le",
+          "coverage": "restricted",
+          "note": "Any finite word with independent nonnegative finite weights in a normed ring admits the product bound at arbitrary depth."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Independent residual gates yield a product bound on the norm of the ordered residual product. The paper constructs gauge decompositions for gate-dependent noise and relates perturbations and decay parameters to measured survival.",
+      "boundary": "Theorem 4, Eqs. (28) and (39)–(40), independent norm estimate. Any finite word with independent nonnegative finite weights in a normed ring admits the product bound at arbitrary depth. With identical single-step distributions and residual maps, the product bound equals the depth power. Constructing the gauge maps, the recovery-gate term and the induced channel norm remain open. Theorems 2–4, actual channel recovery and estimation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GateDepRb18.identical_residual_norm_le",
+          "coverage": "restricted",
+          "note": "With identical single-step distributions and residual maps, the product bound equals the depth power. Constructing the gauge maps, the recovery-gate term and the induced channel norm remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GateDepRb18.independent_residual_norm_le",
+          "coverage": "restricted",
+          "note": "Any finite word with independent nonnegative finite weights in a normed ring admits the product bound at arbitrary depth."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Independent residual gates yield a product bound on the norm of the ordered residual product. The paper constructs gauge decompositions for gate-dependent noise and relates perturbations and decay parameters to measured survival.",
+      "boundary": "Theorem 4, Eqs. (28) and (39)–(40), independent norm estimate. Any finite word with independent nonnegative finite weights in a normed ring admits the product bound at arbitrary depth. With identical single-step distributions and residual maps, the product bound equals the depth power. Constructing the gauge maps, the recovery-gate term and the induced channel norm remain open. Theorems 2–4, actual channel recovery and estimation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GateDepRb18.identical_residual_norm_le",
+          "coverage": "restricted",
+          "note": "With identical single-step distributions and residual maps, the product bound equals the depth power. Constructing the gauge maps, the recovery-gate term and the induced channel norm remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GateDepRb18.independent_residual_norm_le",
+          "coverage": "restricted",
+          "note": "Any finite word with independent nonnegative finite weights in a normed ring admits the product bound at arbitrary depth."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The main results study survival and channel-norm contributions without a gate, measurement or sample-complexity objective."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "7ad60a42cdfed272e0ddccfd804d4288012e97e8"
+  }
+}

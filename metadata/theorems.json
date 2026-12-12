@@ -2286,6 +2286,38 @@
     "statement": "theorem count_mass_normalized : ∀ (trials : ℕ) (success : ℝ),\n  ∑ count ∈ Finset.range (trials + 1), QatlibQuantumCircuits.FullRandom26.countMass trials success count = 1",
     "statement_sha256": "0877772db16159638fa0feeb5035508ce21be3f29eb64d61762a4ce39c0adcc4"
   },
+  "QatlibQuantumCircuits.GateDepRb18.identical_residual_norm_le": {
+    "file": "QatlibQuantumCircuits/Papers/GateDepRb18/ResidualProduct.lean",
+    "module": "QatlibQuantumCircuits.Papers.GateDepRb18.ResidualProduct",
+    "note": "If each cycle has the same mean residual norm, the product bound is a power.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GateDepRb18"
+      }
+    ],
+    "statement": "theorem identical_residual_norm_le : ∀ {G : Type u_1} {A : Type u_2} [inst : Fintype G] [inst_1 : NormedRing A] [NormOneClass A] (depth : ℕ) (weight : G → ℝ)\n  (residual : G → A),\n  (∀ (g : G), 0 ≤ weight g) →\n    ∑ word, (∏ i, weight (word i)) * ‖(List.ofFn fun i => residual (word i)).prod‖ ≤\n      (∑ g, weight g * ‖residual g‖) ^ depth",
+    "statement_sha256": "c9dc2d4b3223eb413535a6aa83ac56b0bff72892d04b7993836b589075fc778f"
+  },
+  "QatlibQuantumCircuits.GateDepRb18.independent_residual_norm_le": {
+    "file": "QatlibQuantumCircuits/Papers/GateDepRb18/ResidualProduct.lean",
+    "module": "QatlibQuantumCircuits.Papers.GateDepRb18.ResidualProduct",
+    "note": "For any depth, the expected norm of the ordered residual product is bounded\nby the product of the expected single-step norms under independent sampling.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GateDepRb18"
+      }
+    ],
+    "statement": "theorem independent_residual_norm_le : ∀ {G : Type u_1} {A : Type u_2} [inst : Fintype G] [inst_1 : NormedRing A] [NormOneClass A] (depth : ℕ)\n  (weight : Fin depth → G → ℝ) (residual : Fin depth → G → A),\n  (∀ (i : Fin depth) (g : G), 0 ≤ weight i g) →\n    ∑ word, (∏ i, weight i (word i)) * ‖(List.ofFn fun i => residual i (word i)).prod‖ ≤\n      ∏ i, ∑ g, weight i g * ‖residual i g‖",
+    "statement_sha256": "df8049814275c349f7152a195ec537a00ef29688a3f60c4c56ffdd247bebb529"
+  },
   "QatlibQuantumCircuits.GateLimit21.scalar_blocks_zero_defect": {
     "file": "QatlibQuantumCircuits/Papers/GateLimit21/BlockDefect.lean",
     "module": "QatlibQuantumCircuits.Papers.GateLimit21.BlockDefect",
@@ -2798,6 +2830,38 @@
     "statement": "theorem controlled_dephase : ∀ {C : Type u_1} {X : Type u_2} [inst : Fintype C] [inst_1 : DecidableEq C] [inst_2 : Fintype X] (U : C → Matrix X X ℂ)\n  (ρ : Matrix (C × X) (C × X) ℂ),\n  QatlibQuantumCircuits.HybridBridge25.dephase\n      (QatlibQuantumCircuits.NonUnitary21.controlled U * ρ *\n        (QatlibQuantumCircuits.NonUnitary21.controlled U).conjTranspose) =\n    QatlibQuantumCircuits.NonUnitary21.controlled U * QatlibQuantumCircuits.HybridBridge25.dephase ρ *\n      (QatlibQuantumCircuits.NonUnitary21.controlled U).conjTranspose",
     "statement_sha256": "bbe424f7f5ffa3ee30d564fac311d848bb97f7c29836eb27cf369e1cad121da2"
   },
+  "QatlibQuantumCircuits.HybridRb20.epc_from_three_samples": {
+    "file": "QatlibQuantumCircuits/Papers/HybridRb20/EpcDifferences.lean",
+    "module": "QatlibQuantumCircuits.Papers.HybridRb20.EpcDifferences",
+    "note": "Three consecutive exact samples recover the paper's one-qubit EPC whenever\nthe first difference is nonzero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HybridRb20"
+      }
+    ],
+    "statement": "theorem epc_from_three_samples : ∀ (offset amplitude decay : ℝ) (m : ℕ),\n  QatlibQuantumCircuits.HybridRb20.survival offset amplitude decay (m + 1) -\n        QatlibQuantumCircuits.HybridRb20.survival offset amplitude decay m ≠\n      0 →\n    (1 -\n          (QatlibQuantumCircuits.HybridRb20.survival offset amplitude decay (m + 2) -\n              QatlibQuantumCircuits.HybridRb20.survival offset amplitude decay (m + 1)) /\n            (QatlibQuantumCircuits.HybridRb20.survival offset amplitude decay (m + 1) -\n              QatlibQuantumCircuits.HybridRb20.survival offset amplitude decay m)) /\n        2 =\n      (1 - decay) / 2",
+    "statement_sha256": "827fa399e5215e95aa81df226fc0303bdd1bf1c63030eef4fbbdae28f1925002"
+  },
+  "QatlibQuantumCircuits.HybridRb20.survival_difference_step": {
+    "file": "QatlibQuantumCircuits/Papers/HybridRb20/EpcDifferences.lean",
+    "module": "QatlibQuantumCircuits.Papers.HybridRb20.EpcDifferences",
+    "note": "Consecutive differences of the ideal fit eliminate the offset and have ratio\nequal to the reference decay factor.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HybridRb20"
+      }
+    ],
+    "statement": "theorem survival_difference_step : ∀ (offset amplitude decay : ℝ) (m : ℕ),\n  QatlibQuantumCircuits.HybridRb20.survival offset amplitude decay (m + 2) -\n      QatlibQuantumCircuits.HybridRb20.survival offset amplitude decay (m + 1) =\n    decay *\n      (QatlibQuantumCircuits.HybridRb20.survival offset amplitude decay (m + 1) -\n        QatlibQuantumCircuits.HybridRb20.survival offset amplitude decay m)",
+    "statement_sha256": "5b823f6cf908541a224f7e6160a26a0fb87ec52b8c9d7b8e3b27761fd110aec2"
+  },
   "QatlibQuantumCircuits.HybridReward25.futureReward_lt_one_iff": {
     "file": "QatlibQuantumCircuits/Papers/HybridReward25/RewardDecay.lean",
     "module": "QatlibQuantumCircuits.Papers.HybridReward25.RewardDecay",
@@ -2990,6 +3054,54 @@
     "statement": "theorem cap_cup_id : ∀ {A : Type u_1} {R : Type u_2} [inst : Fintype A] [inst_1 : DecidableEq A] [inst_2 : Semiring R],\n  QatlibQuantumCircuits.Kindergarten21.capWire * QatlibQuantumCircuits.Kindergarten21.wireCup = 1",
     "statement_sha256": "8d7300f517faf7038a83cba6c59fcc42d4b5bfbc47ef9f5bcb86101604c9244a"
   },
+  "QatlibQuantumCircuits.LeakageRb15.one_cycle_probability": {
+    "file": "QatlibQuantumCircuits/Papers/LeakageRb15/TwoPopulations.lean",
+    "module": "QatlibQuantumCircuits.Papers.LeakageRb15.TwoPopulations",
+    "note": "The computational population remains a valid probability after one step.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LeakageRb15"
+      }
+    ],
+    "statement": "theorem one_cycle_probability : ∀ {leak back population : ℝ},\n  0 ≤ leak →\n    leak ≤ 1 →\n      0 ≤ back →\n        back ≤ 1 →\n          0 ≤ population →\n            population ≤ 1 →\n              0 ≤ QatlibQuantumCircuits.LeakageRb15.oneCycle leak back population ∧\n                QatlibQuantumCircuits.LeakageRb15.oneCycle leak back population ≤ 1",
+    "statement_sha256": "96f33f4abe0b2770ae2043e6cb66ff907af28e63e3d32250d8a3f9fd27bad4ae"
+  },
+  "QatlibQuantumCircuits.LeakageRb15.population_closed_form": {
+    "file": "QatlibQuantumCircuits/Papers/LeakageRb15/TwoPopulations.lean",
+    "module": "QatlibQuantumCircuits.Papers.LeakageRb15.TwoPopulations",
+    "note": "For nonzero total exchange, the two-sector population is a stationary value\nplus a single signed exponential component.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LeakageRb15"
+      }
+    ],
+    "statement": "theorem population_closed_form : ∀ (leak back start : ℝ),\n  leak + back ≠ 0 →\n    ∀ (m : ℕ),\n      QatlibQuantumCircuits.LeakageRb15.iterate leak back start m =\n        back / (leak + back) + (1 - leak - back) ^ m * (start - back / (leak + back))",
+    "statement_sha256": "964f0a4b1546939e340a852f0d8cf7be85d475f37919148623c594d3b141ae85"
+  },
+  "QatlibQuantumCircuits.LeakageRb15.population_mass": {
+    "file": "QatlibQuantumCircuits/Papers/LeakageRb15/TwoPopulations.lean",
+    "module": "QatlibQuantumCircuits.Papers.LeakageRb15.TwoPopulations",
+    "note": "The complementary sector receives the population that leaves the computational sector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LeakageRb15"
+      }
+    ],
+    "statement": "theorem population_mass : ∀ (leak back population : ℝ),\n  QatlibQuantumCircuits.LeakageRb15.oneCycle leak back population +\n      (leak * population + (1 - back) * (1 - population)) =\n    1",
+    "statement_sha256": "4fd174b40a2e43445b525fc15446f78d6852f446a00585ba1bb60b83190863fb"
+  },
   "QatlibQuantumCircuits.LearnSynth23.anchor_invariant": {
     "file": "QatlibQuantumCircuits/Papers/LearnSynth23/PhaseAnchor.lean",
     "module": "QatlibQuantumCircuits.Papers.LearnSynth23.PhaseAnchor",
@@ -3149,6 +3261,38 @@
     ],
     "statement": "theorem fingerprint_self_adjoint : ∀ {Q : Type u_1} [inst : Fintype Q] (circuit projection : Matrix Q Q ℂ),\n  projection.conjTranspose = projection →\n    (QatlibQuantumCircuits.Manjushri26.fingerprint circuit projection).conjTranspose =\n      QatlibQuantumCircuits.Manjushri26.fingerprint circuit projection",
     "statement_sha256": "31298be5b1520af2bac1fb9b019b749a3df8aeec9c3d7f4e4974fdffd8cfa065"
+  },
+  "QatlibQuantumCircuits.MbqcRb16.negative_outcome_swap": {
+    "file": "QatlibQuantumCircuits/Papers/MbqcRb16/ClusterMeasurement.lean",
+    "module": "QatlibQuantumCircuits.Papers.MbqcRb16.ClusterMeasurement",
+    "note": "The negative measurement outcome exchanges the two output amplitudes,\nso its correction is exactly a Pauli X.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MbqcRb16"
+      }
+    ],
+    "statement": "theorem negative_outcome_swap : ∀ (input : Fin 2 → ℂ) (phase : ℂ) (i : Fin 2),\n  QatlibQuantumCircuits.MbqcRb16.measured input phase true i =\n    QatlibQuantumCircuits.MbqcRb16.measured input phase false i.rev",
+    "statement_sha256": "74ed2786959ab6aa65efc01f0209f4ae5a124b16b304013c5f7d56baba2020ec"
+  },
+  "QatlibQuantumCircuits.MbqcRb16.positive_outcome": {
+    "file": "QatlibQuantumCircuits/Papers/MbqcRb16/ClusterMeasurement.lean",
+    "module": "QatlibQuantumCircuits.Papers.MbqcRb16.ClusterMeasurement",
+    "note": "The positive measurement branch gives the explicit Hadamard-phase output column.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MbqcRb16"
+      }
+    ],
+    "statement": "theorem positive_outcome : ∀ (input : Fin 2 → ℂ) (phase : ℂ),\n  QatlibQuantumCircuits.MbqcRb16.measured input phase false = ![input 0 + phase * input 1, input 0 - phase * input 1]",
+    "statement_sha256": "8442c1914228c8183ab745f83b8df1c122fe7b45be5ee787fc00b74e6be84d20"
   },
   "QatlibQuantumCircuits.MeierRb18.after_error_same_frame_iff": {
     "file": "QatlibQuantumCircuits/Papers/MeierRb18/ClosedWords.lean",
@@ -4670,6 +4814,38 @@
     "statement": "theorem real_overlap_le : ∀ (overlap phase : ℂ), ‖phase‖ = 1 → (overlap * phase).re ≤ ‖overlap‖",
     "statement_sha256": "0d9dec21596d1c31dc7308b6a549ae9a4d45ca8e58a06c4f3a88f7dd514787c3"
   },
+  "QatlibQuantumCircuits.QiteRc22.nonuniform_attenuation_residual": {
+    "file": "QatlibQuantumCircuits/Papers/QiteRc22/RescaledObservable.lean",
+    "module": "QatlibQuantumCircuits.Papers.QiteRc22.RescaledObservable",
+    "note": "After common rescaling, the residual error is the observable's weighted\nsum of the deviations of its individual attenuation factors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QiteRc22"
+      }
+    ],
+    "statement": "theorem nonuniform_attenuation_residual : ∀ {P : Type u_1} [inst : Fintype P] (weight ideal decay : P → ℝ) {scale : ℝ},\n  scale ≠ 0 →\n    (∑ p, weight p * (decay p * ideal p)) / scale - ∑ p, weight p * ideal p =\n      ∑ p, weight p * ((decay p - scale) / scale * ideal p)",
+    "statement_sha256": "695f431f0eec16209d6f821c63cc1cb7b9068002386f87b0876cad95d4ce830a"
+  },
+  "QatlibQuantumCircuits.QiteRc22.uniform_attenuation_rescales": {
+    "file": "QatlibQuantumCircuits/Papers/QiteRc22/RescaledObservable.lean",
+    "module": "QatlibQuantumCircuits.Papers.QiteRc22.RescaledObservable",
+    "note": "A common nonzero attenuation can be removed from every finite Pauli-linear\nobservable by the same division.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QiteRc22"
+      }
+    ],
+    "statement": "theorem uniform_attenuation_rescales : ∀ {P : Type u_1} [inst : Fintype P] (weight ideal : P → ℝ) {decay : ℝ},\n  decay ≠ 0 → (∑ p, weight p * (decay * ideal p)) / decay = ∑ p, weight p * ideal p",
+    "statement_sha256": "8b3cf446f3d333ae16396c833996ee309ac6391a53ed07b6bca1bb3f9c4c2ba8"
+  },
   "QatlibQuantumCircuits.Qsyn24.equivalence_iff": {
     "file": "QatlibQuantumCircuits/Papers/Qsyn24/ComposeInverse.lean",
     "module": "QatlibQuantumCircuits.Papers.Qsyn24.ComposeInverse",
@@ -6014,6 +6190,38 @@
     "statement": "theorem graph_actions_commute : ∀ {V : Type u_1} [inst : DecidableEq V] [inst_1 : Fintype V] (graph : SimpleGraph V) (u v : V) (state : (V → Bool) → ℂ),\n  QatlibQuantumCircuits.StabilizerZx14.graphAction graph u\n      (QatlibQuantumCircuits.StabilizerZx14.graphAction graph v state) =\n    QatlibQuantumCircuits.StabilizerZx14.graphAction graph v\n      (QatlibQuantumCircuits.StabilizerZx14.graphAction graph u state)",
     "statement_sha256": "4d712c0bfd73ab81eb29d3e98f379eeacffc3dbc1249a76659c9c7c2a2be2927"
   },
+  "QatlibQuantumCircuits.SteaneRc23.coherent_pair_sum": {
+    "file": "QatlibQuantumCircuits/Papers/SteaneRc23/CoherentPair.lean",
+    "module": "QatlibQuantumCircuits.Papers.SteaneRc23.CoherentPair",
+    "note": "In a sign-paired rotation twirl, expanding the two conjugations cancels\nthe coherent mixed terms. The equality clears the common denominator two.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SteaneRc23"
+      }
+    ],
+    "statement": "theorem coherent_pair_sum : ∀ {A : Type u_1} [inst : Ring A] (even odd state : A),\n  (even + odd) * state * (even - odd) + (even - odd) * state * (even + odd) =\n    even * state * even - odd * state * odd + (even * state * even - odd * state * odd)",
+    "statement_sha256": "52137aeb43ea8ccaf60717b6bfbd172b582b4b5fc2ab915793ca2fdc438f6cc8"
+  },
+  "QatlibQuantumCircuits.SteaneRc23.rotation_weights": {
+    "file": "QatlibQuantumCircuits/Papers/SteaneRc23/CoherentPair.lean",
+    "module": "QatlibQuantumCircuits.Papers.SteaneRc23.CoherentPair",
+    "note": "The two rotation probabilities from the surviving terms form a normalized pair.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SteaneRc23"
+      }
+    ],
+    "statement": "theorem rotation_weights : ∀ (θ : ℝ), 0 ≤ Real.cos θ ^ 2 ∧ 0 ≤ Real.sin θ ^ 2 ∧ Real.cos θ ^ 2 + Real.sin θ ^ 2 = 1",
+    "statement_sha256": "fcc85e8f858a033f10a6dc82d9558b084aa29d1af896207491d332ba3c59ad24"
+  },
   "QatlibQuantumCircuits.Superconduct21.variation_mixture_le": {
     "file": "QatlibQuantumCircuits/Papers/Superconduct21/VariationMixtures.lean",
     "module": "QatlibQuantumCircuits.Papers.Superconduct21.VariationMixtures",
@@ -6462,6 +6670,22 @@
     "statement": "theorem word_parity : ∀ {G : Type u_1} {S : Type u_2} [inst : Monoid G] (eval : S → G) (count : S → ℕ)\n  (parity : G →* Multiplicative (ZMod 2)),\n  (∀ (s : S), parity (eval s) = Multiplicative.ofAdd ↑(count s)) →\n    ∀ (word : List S), parity (List.map eval word).prod = Multiplicative.ofAdd ↑(List.map count word).sum",
     "statement_sha256": "bce9895d0cd9fdfd9d0c99e70cb8f933ac8689a6a5e95e29ae998a28a42d39ae"
   },
+  "QatlibQuantumCircuits.UnitaryCorr22.block_trace_orthogonal": {
+    "file": "QatlibQuantumCircuits/Papers/UnitaryCorr22/BasisInvariance.lean",
+    "module": "QatlibQuantumCircuits.Papers.UnitaryCorr22.BasisInvariance",
+    "note": "The squared block norm in the sub-unitarity is invariant under independent\northogonal changes on its input and output bases.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "UnitaryCorr22"
+      }
+    ],
+    "statement": "theorem block_trace_orthogonal : ∀ {X : Type u_1} {Y : Type u_2} [inst : Fintype X] [inst_1 : Fintype Y] [inst_2 : DecidableEq X]\n  [inst_3 : DecidableEq Y] (T : Matrix Y X ℝ) (L : Matrix Y Y ℝ) (R : Matrix X X ℝ),\n  L.transpose * L = 1 →\n    R.transpose * R = 1 → ((L * T * R.transpose).transpose * (L * T * R.transpose)).trace = (T.transpose * T).trace",
+    "statement_sha256": "0ca4c5a58dfa4cc611d14a3921f9f96b2042a87f0ffb5792b094eaaf621a977a"
+  },
   "QatlibQuantumCircuits.UniversalZx17.lambda_commutes_with_phase": {
     "file": "QatlibQuantumCircuits/Papers/UniversalZx17/LambdaComposition.lean",
     "module": "QatlibQuantumCircuits.Papers.UniversalZx17.LambdaComposition",
@@ -6509,6 +6733,54 @@
     ],
     "statement": "theorem lambda_one : QatlibQuantumCircuits.UniversalZx17.lambdaBox 1 = 1",
     "statement_sha256": "3de695226f7d3caed8c5a921735c2d5f6ba79484e0e9f29c1ba588d68d78787d"
+  },
+  "QatlibQuantumCircuits.VqeZne23.affine_intercept": {
+    "file": "QatlibQuantumCircuits/Papers/VqeZne23/TwoNoiseLevels.lean",
+    "module": "QatlibQuantumCircuits.Papers.VqeZne23.TwoNoiseLevels",
+    "note": "The first-order extrapolator returns the constant exactly for every affine noise response.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "VqeZne23"
+      }
+    ],
+    "statement": "theorem affine_intercept : ∀ (intercept slope noise r₁ r₂ : ℝ),\n  r₂ ≠ r₁ →\n    r₂ / (r₂ - r₁) * (intercept + slope * r₁ * noise) - r₁ / (r₂ - r₁) * (intercept + slope * r₂ * noise) = intercept",
+    "statement_sha256": "9b8576cf9f68e483a2b9cdb3e95bdc2750a0e30321715a173853fa7d80272a48"
+  },
+  "QatlibQuantumCircuits.VqeZne23.inverse_pairs_preserve_gate": {
+    "file": "QatlibQuantumCircuits/Papers/VqeZne23/TwoNoiseLevels.lean",
+    "module": "QatlibQuantumCircuits.Papers.VqeZne23.TwoNoiseLevels",
+    "note": "Alternating each unitary with its inverse keeps the ideal gate at every odd fold.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "VqeZne23"
+      }
+    ],
+    "statement": "theorem inverse_pairs_preserve_gate : ∀ {G : Type u_1} [inst : Group G] (g : G) (k : ℕ), g * (g⁻¹ * g) ^ k = g",
+    "statement_sha256": "1f982a35a2ad353b16b6327ee1a01aa231bf439d6eea53be7e35e0fa8650ed06"
+  },
+  "QatlibQuantumCircuits.VqeZne23.quadratic_bias": {
+    "file": "QatlibQuantumCircuits/Papers/VqeZne23/TwoNoiseLevels.lean",
+    "module": "QatlibQuantumCircuits.Papers.VqeZne23.TwoNoiseLevels",
+    "note": "For an exact quadratic response, the extrapolated bias is the product of the\ntwo noise magnifications times the quadratic coefficient, with a minus sign.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "VqeZne23"
+      }
+    ],
+    "statement": "theorem quadratic_bias : ∀ (a b c noise r₁ r₂ : ℝ),\n  r₂ ≠ r₁ →\n    r₂ / (r₂ - r₁) * (a + b * (r₁ * noise) + c * (r₁ * noise) ^ 2) -\n        r₁ / (r₂ - r₁) * (a + b * (r₂ * noise) + c * (r₂ * noise) ^ 2) =\n      a - c * r₁ * r₂ * noise ^ 2",
+    "statement_sha256": "b54c17cab1edce0c5c61a2c2c2c4d690dc0475d4c7044eebe187a9df448bcaf0"
   },
   "QatlibQuantumCircuits.VyZx22.proportional_compose": {
     "file": "QatlibQuantumCircuits/Papers/VyZx22/ProportionalSemantics.lean",

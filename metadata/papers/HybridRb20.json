@@ -1,0 +1,108 @@
+{
+  "id": "HybridRb20",
+  "cite_key": "HybridRb20",
+  "title": "On the robustness of the hybrid qubit computational gates through simulated randomized benchmarking protocols",
+  "authors": [
+    "Elena Ferraro",
+    "Marco De Michielis"
+  ],
+  "year": "2020",
+  "arxiv_id": "2011.01585",
+  "doi": "10.1038/s41598-020-74817-z",
+  "summary": "Simulates reference and interleaved randomized benchmarking under semiconductor qubit control noise.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2011.01585v1",
+    "version": "v1",
+    "sha256": "d673fb3469feee5df7d7e7a16db9395fb7089dbeeeccbefe9b338b5cd75e066b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Results, Figure 1 and the single-qubit EPC formula",
+      "statement": "A single-mode survival fit estimates average error per Clifford as one half of one minus its depth decay factor.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Figures 1–8, hybrid-qubit noise and simulation protocol",
+      "statement": "The authors analyze quasistatic and colored noise in finite numerical experiments and compare different gate durations and noise strengths.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.HybridRb20.survival_difference_step",
+      "claims": [
+        "c001"
+      ],
+      "note": "Consecutive exact finite differences remove the fit offset and have the ratio of the depth factor."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.HybridRb20.epc_from_three_samples",
+      "claims": [
+        "c001"
+      ],
+      "note": "Three exact nondegenerate fit values yield the specified one-qubit error from their difference ratio."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A single-mode survival fit estimates average error per Clifford as one half of one minus its depth decay factor. The authors analyze quasistatic and colored noise in finite numerical experiments and compare different gate durations and noise strengths.",
+      "boundary": "Results, Figure 1 and the single-qubit EPC formula. Consecutive exact finite differences remove the fit offset and have the ratio of the depth factor. Three exact nondegenerate fit values yield the specified one-qubit error from their difference ratio. Figures 1–8, hybrid-qubit noise and simulation protocol. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.HybridRb20.epc_from_three_samples",
+          "coverage": "restricted",
+          "note": "Three exact nondegenerate fit values yield the specified one-qubit error from their difference ratio."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.HybridRb20.survival_difference_step",
+          "coverage": "restricted",
+          "note": "Consecutive exact finite differences remove the fit offset and have the ratio of the depth factor."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper compares finite simulations under specified noise spectra and gate counts without an asymptotic performance theorem."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A single-mode survival fit estimates average error per Clifford as one half of one minus its depth decay factor. The authors analyze quasistatic and colored noise in finite numerical experiments and compare different gate durations and noise strengths.",
+      "boundary": "Results, Figure 1 and the single-qubit EPC formula. Consecutive exact finite differences remove the fit offset and have the ratio of the depth factor. Three exact nondegenerate fit values yield the specified one-qubit error from their difference ratio. Figures 1–8, hybrid-qubit noise and simulation protocol. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.HybridRb20.epc_from_three_samples",
+          "coverage": "restricted",
+          "note": "Three exact nondegenerate fit values yield the specified one-qubit error from their difference ratio."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.HybridRb20.survival_difference_step",
+          "coverage": "restricted",
+          "note": "Consecutive exact finite differences remove the fit offset and have the ratio of the depth factor."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The authors analyze quasistatic and colored noise in finite numerical experiments and compare different gate durations and noise strengths.",
+      "boundary": "Figures 1–8, hybrid-qubit noise and simulation protocol. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "7ad60a42cdfed272e0ddccfd804d4288012e97e8"
+  }
+}

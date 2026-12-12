@@ -1,0 +1,107 @@
+{
+  "paper_id": "VqeZne23",
+  "source_sha256": "6087666bae1bf162a6cb49517457337eb16d4de126a2c3dd98289837b17e1efb",
+  "library_commit": "7ad60a42cdfed272e0ddccfd804d4288012e97e8",
+  "consumer": "verification/Batch29Consumer.lean",
+  "source_version": "2212.11198v3",
+  "dimensions": {
+    "math": {
+      "target": "Folding with inverse pairs preserves the ideal circuit. Two distinct magnifications give a first-order extrapolation to zero noise. The source studies randomized compiling, extrapolation remainders and empirical energy accuracy and budgets in chemistry instances.",
+      "boundary": "Figure 19 and Appendix A.2, Eqs. (6)–(7). The specified weights recover the zero-noise intercept for any affine real response. For an exact quadratic response the residual equals minus the quadratic coefficient times both magnifications and the squared noise level. An arbitrary group element survives any number of appended inverse pairs. §§3–5 and Appendix A.2, stochastic noise, estimators and shot budgets. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.VqeZne23.affine_intercept": {
+              "coverage": "restricted",
+              "note": "The specified weights recover the zero-noise intercept for any affine real response."
+            },
+            "QatlibQuantumCircuits.VqeZne23.quadratic_bias": {
+              "coverage": "restricted",
+              "note": "For an exact quadratic response the residual equals minus the quadratic coefficient times both magnifications and the squared noise level."
+            },
+            "QatlibQuantumCircuits.VqeZne23.inverse_pairs_preserve_gate": {
+              "coverage": "restricted",
+              "note": "An arbitrary group element survives any number of appended inverse pairs."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Folding with inverse pairs preserves the ideal circuit. Two distinct magnifications give a first-order extrapolation to zero noise. The source studies randomized compiling, extrapolation remainders and empirical energy accuracy and budgets in chemistry instances.",
+      "boundary": "Figure 19 and Appendix A.2, Eqs. (6)–(7). The specified weights recover the zero-noise intercept for any affine real response. For an exact quadratic response the residual equals minus the quadratic coefficient times both magnifications and the squared noise level. An arbitrary group element survives any number of appended inverse pairs. §§3–5 and Appendix A.2, stochastic noise, estimators and shot budgets. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.VqeZne23.affine_intercept": {
+              "coverage": "restricted",
+              "note": "The specified weights recover the zero-noise intercept for any affine real response."
+            },
+            "QatlibQuantumCircuits.VqeZne23.quadratic_bias": {
+              "coverage": "restricted",
+              "note": "For an exact quadratic response the residual equals minus the quadratic coefficient times both magnifications and the squared noise level."
+            },
+            "QatlibQuantumCircuits.VqeZne23.inverse_pairs_preserve_gate": {
+              "coverage": "restricted",
+              "note": "An arbitrary group element survives any number of appended inverse pairs."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Folding with inverse pairs preserves the ideal circuit. Two distinct magnifications give a first-order extrapolation to zero noise. The source studies randomized compiling, extrapolation remainders and empirical energy accuracy and budgets in chemistry instances.",
+      "boundary": "Figure 19 and Appendix A.2, Eqs. (6)–(7). The specified weights recover the zero-noise intercept for any affine real response. For an exact quadratic response the residual equals minus the quadratic coefficient times both magnifications and the squared noise level. An arbitrary group element survives any number of appended inverse pairs. §§3–5 and Appendix A.2, stochastic noise, estimators and shot budgets. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.VqeZne23.affine_intercept": {
+              "coverage": "restricted",
+              "note": "The specified weights recover the zero-noise intercept for any affine real response."
+            },
+            "QatlibQuantumCircuits.VqeZne23.quadratic_bias": {
+              "coverage": "restricted",
+              "note": "For an exact quadratic response the residual equals minus the quadratic coefficient times both magnifications and the squared noise level."
+            },
+            "QatlibQuantumCircuits.VqeZne23.inverse_pairs_preserve_gate": {
+              "coverage": "restricted",
+              "note": "An arbitrary group element survives any number of appended inverse pairs."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source studies randomized compiling, extrapolation remainders and empirical energy accuracy and budgets in chemistry instances.",
+      "boundary": "§§3–5 and Appendix A.2, stochastic noise, estimators and shot budgets. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

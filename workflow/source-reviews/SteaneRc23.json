@@ -1,0 +1,81 @@
+{
+  "paper_id": "SteaneRc23",
+  "source_sha256": "9139facc7c52d2649b4551f8036c321657a94335a90cfbe1cc261590419c42c3",
+  "library_commit": "7ad60a42cdfed272e0ddccfd804d4288012e97e8",
+  "consumer": "verification/Batch29Consumer.lean",
+  "source_version": "2303.06846v1",
+  "dimensions": {
+    "math": {
+      "target": "Pauli twirling removes the off-diagonal coherent terms in an operator expansion. The source analyzes logical-error rates, noise-axis dependence and the resource implications of concatenating the Steane code.",
+      "boundary": "§II A, Eq. (1), sign-paired rotation terms. Two opposite sign conjugation factors cancel the mixed terms in any ring, giving a pairwise algebraic instance. The real squared sine and cosine weights are nonnegative and normalized. The full n-qubit Pauli twirl and logical channel concatenation remain open. §§III–V, logical improvements and concatenation cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SteaneRc23.coherent_pair_sum": {
+              "coverage": "restricted",
+              "note": "Two opposite sign conjugation factors cancel the mixed terms in any ring, giving a pairwise algebraic instance."
+            },
+            "QatlibQuantumCircuits.SteaneRc23.rotation_weights": {
+              "coverage": "restricted",
+              "note": "The real squared sine and cosine weights are nonnegative and normalized. The full n-qubit Pauli twirl and logical channel concatenation remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source analyzes logical-error rates, noise-axis dependence and the resource implications of concatenating the Steane code.",
+      "boundary": "§§III–V, logical improvements and concatenation cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Pauli twirling removes the off-diagonal coherent terms in an operator expansion. The source analyzes logical-error rates, noise-axis dependence and the resource implications of concatenating the Steane code.",
+      "boundary": "§II A, Eq. (1), sign-paired rotation terms. Two opposite sign conjugation factors cancel the mixed terms in any ring, giving a pairwise algebraic instance. The real squared sine and cosine weights are nonnegative and normalized. The full n-qubit Pauli twirl and logical channel concatenation remain open. §§III–V, logical improvements and concatenation cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SteaneRc23.coherent_pair_sum": {
+              "coverage": "restricted",
+              "note": "Two opposite sign conjugation factors cancel the mixed terms in any ring, giving a pairwise algebraic instance."
+            },
+            "QatlibQuantumCircuits.SteaneRc23.rotation_weights": {
+              "coverage": "restricted",
+              "note": "The real squared sine and cosine weights are nonnegative and normalized. The full n-qubit Pauli twirl and logical channel concatenation remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source analyzes logical-error rates, noise-axis dependence and the resource implications of concatenating the Steane code.",
+      "boundary": "§§III–V, logical improvements and concatenation cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

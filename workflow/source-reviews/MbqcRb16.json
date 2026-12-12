@@ -1,0 +1,81 @@
+{
+  "paper_id": "MbqcRb16",
+  "source_sha256": "e2e31b3f611a22d8db459bb426bfa5daf082b0ab0e808e7332a91238b8f5a61c",
+  "library_commit": "7ad60a42cdfed272e0ddccfd804d4288012e97e8",
+  "consumer": "verification/Batch29Consumer.lean",
+  "source_version": "1605.08053v2",
+  "dimensions": {
+    "math": {
+      "target": "A single equatorial measurement gives a Hadamard-phase operation and a Pauli-X byproduct determined by the outcome bit. The source gives Clifford and non-Clifford measurement-based gate sets and analyzes their design, noise assumptions and measurement overhead.",
+      "boundary": "Figure 1 and Eqs. (2.11)–(2.12), one-site cluster measurement. An arbitrary two-component complex input gives the explicit unnormalized Hadamard-phase column in the positive branch. The negative branch swaps the two output components exactly. Normalization, multi-site adaptations and full benchmarking noise remain open. §§III–IV and Appendix A, two-design measurement protocols. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.MbqcRb16.positive_outcome": {
+              "coverage": "restricted",
+              "note": "An arbitrary two-component complex input gives the explicit unnormalized Hadamard-phase column in the positive branch."
+            },
+            "QatlibQuantumCircuits.MbqcRb16.negative_outcome_swap": {
+              "coverage": "restricted",
+              "note": "The negative branch swaps the two output components exactly. Normalization, multi-site adaptations and full benchmarking noise remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source gives Clifford and non-Clifford measurement-based gate sets and analyzes their design, noise assumptions and measurement overhead.",
+      "boundary": "§§III–IV and Appendix A, two-design measurement protocols. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A single equatorial measurement gives a Hadamard-phase operation and a Pauli-X byproduct determined by the outcome bit. The source gives Clifford and non-Clifford measurement-based gate sets and analyzes their design, noise assumptions and measurement overhead.",
+      "boundary": "Figure 1 and Eqs. (2.11)–(2.12), one-site cluster measurement. An arbitrary two-component complex input gives the explicit unnormalized Hadamard-phase column in the positive branch. The negative branch swaps the two output components exactly. Normalization, multi-site adaptations and full benchmarking noise remain open. §§III–IV and Appendix A, two-design measurement protocols. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.MbqcRb16.positive_outcome": {
+              "coverage": "restricted",
+              "note": "An arbitrary two-component complex input gives the explicit unnormalized Hadamard-phase column in the positive branch."
+            },
+            "QatlibQuantumCircuits.MbqcRb16.negative_outcome_swap": {
+              "coverage": "restricted",
+              "note": "The negative branch swaps the two output components exactly. Normalization, multi-site adaptations and full benchmarking noise remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source gives Clifford and non-Clifford measurement-based gate sets and analyzes their design, noise assumptions and measurement overhead.",
+      "boundary": "§§III–IV and Appendix A, two-design measurement protocols. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

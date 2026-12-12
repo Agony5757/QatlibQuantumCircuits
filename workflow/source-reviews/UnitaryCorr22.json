@@ -1,0 +1,73 @@
+{
+  "paper_id": "UnitaryCorr22",
+  "source_sha256": "e06d59de42e1d3dd944acb67c1bf60122c1064a7bf617c762898ac7f176f4eeb",
+  "library_commit": "7ad60a42cdfed272e0ddccfd804d4288012e97e8",
+  "consumer": "verification/Batch29Consumer.lean",
+  "source_version": "2104.04352v3",
+  "dimensions": {
+    "math": {
+      "target": "The squared trace norm in each sub-unitarity is invariant under independent local orthogonal basis changes. The paper decomposes total unitarity, bounds correlated unitarity for separable channels and develops the randomized estimation procedure.",
+      "boundary": "Eqs. (24)–(26), squared trace of a sub-unitarity block. For arbitrary compatible real matrices, the trace of the transposed block times the block is preserved by the two orthogonal changes. Connecting the matrices to the operator bases of concrete quantum channels remains open. Theorems II.2–II.4 and the experiment design. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.UnitaryCorr22.block_trace_orthogonal": {
+              "coverage": "restricted",
+              "note": "For arbitrary compatible real matrices, the trace of the transposed block times the block is preserved by the two orthogonal changes. Connecting the matrices to the operator bases of concrete quantum channels remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper decomposes total unitarity, bounds correlated unitarity for separable channels and develops the randomized estimation procedure.",
+      "boundary": "Theorems II.2–II.4 and the experiment design. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The squared trace norm in each sub-unitarity is invariant under independent local orthogonal basis changes. The paper decomposes total unitarity, bounds correlated unitarity for separable channels and develops the randomized estimation procedure.",
+      "boundary": "Eqs. (24)–(26), squared trace of a sub-unitarity block. For arbitrary compatible real matrices, the trace of the transposed block times the block is preserved by the two orthogonal changes. Connecting the matrices to the operator bases of concrete quantum channels remains open. Theorems II.2–II.4 and the experiment design. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.UnitaryCorr22.block_trace_orthogonal": {
+              "coverage": "restricted",
+              "note": "For arbitrary compatible real matrices, the trace of the transposed block times the block is preserved by the two orthogonal changes. Connecting the matrices to the operator bases of concrete quantum channels remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper decomposes total unitarity, bounds correlated unitarity for separable channels and develops the randomized estimation procedure.",
+      "boundary": "Theorems II.2–II.4 and the experiment design. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

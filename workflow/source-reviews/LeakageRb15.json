@@ -1,0 +1,107 @@
+{
+  "paper_id": "LeakageRb15",
+  "source_sha256": "75f283b45e54ed4054822f578e3c239be9b9ce8e967a9cca26bf7dd734785cad",
+  "library_commit": "7ad60a42cdfed272e0ddccfd804d4288012e97e8",
+  "consumer": "verification/Batch29Consumer.lean",
+  "source_version": "1505.00580v2",
+  "dimensions": {
+    "math": {
+      "target": "A population transfer model preserves probability, and powers of the transition matrix govern the computational survival. The paper treats enlarged sets, multiple leakage states and measurement protocols under several physical noise assumptions.",
+      "boundary": "§§II–III, Eqs. (6) and (14)–(16), two-sector population dynamics. The two entries of the two-sector stochastic reduction always sum to one for an initially complementary population. Rates and input population in the unit interval yield a computational population in that interval. The two-sector model has an exact stationary-plus-exponential population for any depth when the exchange-rate sum is nonzero. §§II–IV, enlarged Clifford sets and experimental protocols. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.LeakageRb15.population_mass": {
+              "coverage": "restricted",
+              "note": "The two entries of the two-sector stochastic reduction always sum to one for an initially complementary population."
+            },
+            "QatlibQuantumCircuits.LeakageRb15.one_cycle_probability": {
+              "coverage": "restricted",
+              "note": "Rates and input population in the unit interval yield a computational population in that interval."
+            },
+            "QatlibQuantumCircuits.LeakageRb15.population_closed_form": {
+              "coverage": "restricted",
+              "note": "The two-sector model has an exact stationary-plus-exponential population for any depth when the exchange-rate sum is nonzero."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "A population transfer model preserves probability, and powers of the transition matrix govern the computational survival. The paper treats enlarged sets, multiple leakage states and measurement protocols under several physical noise assumptions.",
+      "boundary": "§§II–III, Eqs. (6) and (14)–(16), two-sector population dynamics. The two entries of the two-sector stochastic reduction always sum to one for an initially complementary population. Rates and input population in the unit interval yield a computational population in that interval. The two-sector model has an exact stationary-plus-exponential population for any depth when the exchange-rate sum is nonzero. §§II–IV, enlarged Clifford sets and experimental protocols. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.LeakageRb15.population_mass": {
+              "coverage": "restricted",
+              "note": "The two entries of the two-sector stochastic reduction always sum to one for an initially complementary population."
+            },
+            "QatlibQuantumCircuits.LeakageRb15.one_cycle_probability": {
+              "coverage": "restricted",
+              "note": "Rates and input population in the unit interval yield a computational population in that interval."
+            },
+            "QatlibQuantumCircuits.LeakageRb15.population_closed_form": {
+              "coverage": "restricted",
+              "note": "The two-sector model has an exact stationary-plus-exponential population for any depth when the exchange-rate sum is nonzero."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A population transfer model preserves probability, and powers of the transition matrix govern the computational survival. The paper treats enlarged sets, multiple leakage states and measurement protocols under several physical noise assumptions.",
+      "boundary": "§§II–III, Eqs. (6) and (14)–(16), two-sector population dynamics. The two entries of the two-sector stochastic reduction always sum to one for an initially complementary population. Rates and input population in the unit interval yield a computational population in that interval. The two-sector model has an exact stationary-plus-exponential population for any depth when the exchange-rate sum is nonzero. §§II–IV, enlarged Clifford sets and experimental protocols. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.LeakageRb15.population_mass": {
+              "coverage": "restricted",
+              "note": "The two entries of the two-sector stochastic reduction always sum to one for an initially complementary population."
+            },
+            "QatlibQuantumCircuits.LeakageRb15.one_cycle_probability": {
+              "coverage": "restricted",
+              "note": "Rates and input population in the unit interval yield a computational population in that interval."
+            },
+            "QatlibQuantumCircuits.LeakageRb15.population_closed_form": {
+              "coverage": "restricted",
+              "note": "The two-sector model has an exact stationary-plus-exponential population for any depth when the exchange-rate sum is nonzero."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper treats enlarged sets, multiple leakage states and measurement protocols under several physical noise assumptions.",
+      "boundary": "§§II–IV, enlarged Clifford sets and experimental protocols. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
