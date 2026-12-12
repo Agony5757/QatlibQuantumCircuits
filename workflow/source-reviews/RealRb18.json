@@ -1,0 +1,89 @@
+{
+  "paper_id": "RealRb18",
+  "source_sha256": "de8784a0471eb0cf2c7a7c8515734cdba31eda92b5eb91f009410661b65d6e0a",
+  "library_commit": "a33411e41778a52d412837359504ef5c5f637e31",
+  "consumer": "verification/Batch32Consumer.lean",
+  "source_version": "1801.06121v3",
+  "dimensions": {
+    "math": {
+      "target": "The swap action separates symmetric and antisymmetric parts, with the latter traceless. The source characterizes orthogonal twirls, gives multi-parameter decay laws and discusses implementing and interpreting the protocol.",
+      "boundary": "§2.1, Eqs. (11a)–(11c), symmetric and antisymmetric sectors. A complex matrix decomposes into its two half-sum and half-difference transpose parts. The transpose has respective eigenvalues one and minus one on the two resulting parts. On every finite basis, the antisymmetric part has zero trace. The Choi representation and identity-versus-symmetric-traceless refinement remain open. Theorems and experimental protocol, orthogonal designs and decays. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RealRb18.transpose_sector_sum": {
+              "coverage": "restricted",
+              "note": "A complex matrix decomposes into its two half-sum and half-difference transpose parts."
+            },
+            "QatlibQuantumCircuits.RealRb18.transpose_sector_actions": {
+              "coverage": "restricted",
+              "note": "The transpose has respective eigenvalues one and minus one on the two resulting parts."
+            },
+            "QatlibQuantumCircuits.RealRb18.antisymmetric_trace_zero": {
+              "coverage": "restricted",
+              "note": "On every finite basis, the antisymmetric part has zero trace. The Choi representation and identity-versus-symmetric-traceless refinement remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source characterizes orthogonal twirls, gives multi-parameter decay laws and discusses implementing and interpreting the protocol.",
+      "boundary": "Theorems and experimental protocol, orthogonal designs and decays. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The swap action separates symmetric and antisymmetric parts, with the latter traceless. The source characterizes orthogonal twirls, gives multi-parameter decay laws and discusses implementing and interpreting the protocol.",
+      "boundary": "§2.1, Eqs. (11a)–(11c), symmetric and antisymmetric sectors. A complex matrix decomposes into its two half-sum and half-difference transpose parts. The transpose has respective eigenvalues one and minus one on the two resulting parts. On every finite basis, the antisymmetric part has zero trace. The Choi representation and identity-versus-symmetric-traceless refinement remain open. Theorems and experimental protocol, orthogonal designs and decays. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RealRb18.transpose_sector_sum": {
+              "coverage": "restricted",
+              "note": "A complex matrix decomposes into its two half-sum and half-difference transpose parts."
+            },
+            "QatlibQuantumCircuits.RealRb18.transpose_sector_actions": {
+              "coverage": "restricted",
+              "note": "The transpose has respective eigenvalues one and minus one on the two resulting parts."
+            },
+            "QatlibQuantumCircuits.RealRb18.antisymmetric_trace_zero": {
+              "coverage": "restricted",
+              "note": "On every finite basis, the antisymmetric part has zero trace. The Choi representation and identity-versus-symmetric-traceless refinement remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source characterizes orthogonal twirls, gives multi-parameter decay laws and discusses implementing and interpreting the protocol.",
+      "boundary": "Theorems and experimental protocol, orthogonal designs and decays. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

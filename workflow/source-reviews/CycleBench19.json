@@ -1,0 +1,81 @@
+{
+  "paper_id": "CycleBench19",
+  "source_sha256": "17a5352a1f768c323443fe2874a55164efe54a793a436872487f218570a0ef12",
+  "library_commit": "a33411e41778a52d412837359504ef5c5f637e31",
+  "consumer": "verification/Batch32Consumer.lean",
+  "source_version": "1902.08543v1",
+  "dimensions": {
+    "math": {
+      "target": "The common preparation and measurement factor cancels from the ratio, isolating the additional cycle fidelities. The paper proves a scalable cycle estimator, characterizes different gate cycles and studies sample sizes and deployment across processors.",
+      "boundary": "Theorem 1 and Eq. (27), two-length ratio. The exact ratio of finite ordered real product signals with a nonzero common factor is precisely the product over additional cycle indices. Equal additional factors give the explicit depth power. The Pauli orbit and equivalence of prefactors for measured circuits remain open. Theorems 1–2 and experimental demonstrations. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CycleBench19.survival_two_length_ratio": {
+              "coverage": "restricted",
+              "note": "The exact ratio of finite ordered real product signals with a nonzero common factor is precisely the product over additional cycle indices."
+            },
+            "QatlibQuantumCircuits.CycleBench19.constant_cycle_ratio": {
+              "coverage": "restricted",
+              "note": "Equal additional factors give the explicit depth power. The Pauli orbit and equivalence of prefactors for measured circuits remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper proves a scalable cycle estimator, characterizes different gate cycles and studies sample sizes and deployment across processors.",
+      "boundary": "Theorems 1–2 and experimental demonstrations. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The common preparation and measurement factor cancels from the ratio, isolating the additional cycle fidelities. The paper proves a scalable cycle estimator, characterizes different gate cycles and studies sample sizes and deployment across processors.",
+      "boundary": "Theorem 1 and Eq. (27), two-length ratio. The exact ratio of finite ordered real product signals with a nonzero common factor is precisely the product over additional cycle indices. Equal additional factors give the explicit depth power. The Pauli orbit and equivalence of prefactors for measured circuits remain open. Theorems 1–2 and experimental demonstrations. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CycleBench19.survival_two_length_ratio": {
+              "coverage": "restricted",
+              "note": "The exact ratio of finite ordered real product signals with a nonzero common factor is precisely the product over additional cycle indices."
+            },
+            "QatlibQuantumCircuits.CycleBench19.constant_cycle_ratio": {
+              "coverage": "restricted",
+              "note": "Equal additional factors give the explicit depth power. The Pauli orbit and equivalence of prefactors for measured circuits remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper proves a scalable cycle estimator, characterizes different gate cycles and studies sample sizes and deployment across processors.",
+      "boundary": "Theorems 1–2 and experimental demonstrations. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

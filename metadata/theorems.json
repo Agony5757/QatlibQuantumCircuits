@@ -1029,6 +1029,22 @@
     "statement": "theorem merge_phase_offsets : ∀ {G : Type u_1} [inst : Group G] (Z : ℝ → G),\n  (∀ (x y : ℝ), Z (x + y) = Z x * Z y) →\n    ∀ (X : G) (a b c p q : ℝ),\n      Z a * (Z p * X * Z q) * Z b * (Z p * X * Z q) * Z c = Z (a + p) * X * Z (q + b + p) * X * Z (q + c)",
     "statement_sha256": "9f62b8425f858a994e76d48905fa9f96b77a5c1a3df3f05356a505e7e629fe03"
   },
+  "QatlibQuantumCircuits.CoherentRb21.coherent_branch_pairs": {
+    "file": "QatlibQuantumCircuits/Papers/CoherentRb21/AverageBranch.lean",
+    "module": "QatlibQuantumCircuits.Papers.CoherentRb21.AverageBranch",
+    "note": "The coherent overlap probability includes the cross terms between all\nordered pairs of branches.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CoherentRb21"
+      }
+    ],
+    "statement": "theorem coherent_branch_pairs : ∀ {I : Type u_1} [inst : Fintype I] (amplitude : I → ℂ),\n  QatlibQuantumCircuits.CoherentRb21.branchAmplitude amplitude *\n      star (QatlibQuantumCircuits.CoherentRb21.branchAmplitude amplitude) =\n    (↑(Fintype.card I))⁻¹ ^ 2 * ∑ i, ∑ j, amplitude i * star (amplitude j)",
+    "statement_sha256": "ba225a2d31b8866addd88dbee651812e8beb2fe430a2b89625a82f8f3511da71"
+  },
   "QatlibQuantumCircuits.CoherentStart22.controlledPhase_add": {
     "file": "QatlibQuantumCircuits/Papers/CoherentStart22/PhaseRelaxation.lean",
     "module": "QatlibQuantumCircuits.Papers.CoherentStart22.PhaseRelaxation",
@@ -1245,6 +1261,38 @@
     ],
     "statement": "theorem higherCommutatorWord_prod : ∀ {G : Type u_1} [inst : Group G] (f g h : G),\n  (QatlibQuantumCircuits.CubicSk23.higherCommutatorWord f g h).prod =\n    QatlibQuantumCircuits.CubicSk23.bracket (QatlibQuantumCircuits.CubicSk23.bracket f g)\n      (QatlibQuantumCircuits.CubicSk23.bracket g h)",
     "statement_sha256": "993930a5b68ea83f1c467680873abcc971d219cd0adfc482bbc238029a649766"
+  },
+  "QatlibQuantumCircuits.CycleBench19.constant_cycle_ratio": {
+    "file": "QatlibQuantumCircuits/Papers/CycleBench19/TwoLengthRatio.lean",
+    "module": "QatlibQuantumCircuits.Papers.CycleBench19.TwoLengthRatio",
+    "note": "For constant per-cycle fidelity the ratio is the additional-depth power.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CycleBench19"
+      }
+    ],
+    "statement": "theorem constant_cycle_ratio : ∀ (factor scale : ℝ) (short extra : ℕ),\n  scale * factor ^ short ≠ 0 → scale * factor ^ (short + extra) / (scale * factor ^ short) = factor ^ extra",
+    "statement_sha256": "0720e7728e3ee31282970eff7a933f848527e82d4f9e41b6cc739d9e21bb06de"
+  },
+  "QatlibQuantumCircuits.CycleBench19.survival_two_length_ratio": {
+    "file": "QatlibQuantumCircuits/Papers/CycleBench19/TwoLengthRatio.lean",
+    "module": "QatlibQuantumCircuits.Papers.CycleBench19.TwoLengthRatio",
+    "note": "A ratio between two exact length signals cancels the common prefix and\ncommon preparation-and-measurement factor, leaving only the additional cycles.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CycleBench19"
+      }
+    ],
+    "statement": "theorem survival_two_length_ratio : ∀ (factor : ℕ → ℝ) (scale : ℝ) (short extra : ℕ),\n  scale * ∏ j ∈ Finset.range short, factor j ≠ 0 →\n    (scale * ∏ j ∈ Finset.range (short + extra), factor j) / (scale * ∏ j ∈ Finset.range short, factor j) =\n      ∏ j ∈ Finset.range extra, factor (short + j)",
+    "statement_sha256": "0b9cce76a9935dac24640aec460ce553ca9409b6aa3fbdbe1cb0755d9cbe1cc8"
   },
   "QatlibQuantumCircuits.CyclotomicZx17.phase_product": {
     "file": "QatlibQuantumCircuits/Papers/CyclotomicZx17/CyclotomicProduct.lean",
@@ -3230,6 +3278,38 @@
     "statement": "theorem repeated_pulse_error : ∀ (fixed pulse : ℝ) (depth : ℕ),\n  (QatlibQuantumCircuits.KnillRb07.noiseStep pulse)^[depth] (fixed / 2) = (1 - (1 - fixed) * (1 - pulse) ^ depth) / 2",
     "statement_sha256": "24bd6932742de098bbc377ffab64dc2b693587a472c26b5978751cd55bb319b2"
   },
+  "QatlibQuantumCircuits.LeakageModel25.postselected_survival": {
+    "file": "QatlibQuantumCircuits/Papers/LeakageModel25/RetainedPopulation.lean",
+    "module": "QatlibQuantumCircuits.Papers.LeakageModel25.RetainedPopulation",
+    "note": "Normalizing the no-seepage computational survival by the retained\npopulation converts the signal to the ratio of the two powers.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LeakageModel25"
+      }
+    ],
+    "statement": "theorem postselected_survival : ∀ (dimension decay retention : ℝ) (depth : ℕ),\n  dimension ≠ 0 →\n    retention ≠ 0 →\n      ((dimension - 1) / dimension * decay ^ depth + retention ^ depth / dimension) / retention ^ depth =\n        (dimension - 1) / dimension * (decay / retention) ^ depth + 1 / dimension",
+    "statement_sha256": "b30bb9fda5d739511b6f85b0dc4476cbcb3bef7ffc2d2b28dfd1b3c7e68d0f29"
+  },
+  "QatlibQuantumCircuits.LeakageModel25.retention_power": {
+    "file": "QatlibQuantumCircuits/Papers/LeakageModel25/RetainedPopulation.lean",
+    "module": "QatlibQuantumCircuits.Papers.LeakageModel25.RetainedPopulation",
+    "note": "The no-return model multiplies computational population by retention\nwith each application.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LeakageModel25"
+      }
+    ],
+    "statement": "theorem retention_power : ∀ (retention initial : ℝ) (depth : ℕ), (fun p => retention * p)^[depth] initial = retention ^ depth * initial",
+    "statement_sha256": "b84f296278c46ae1c806e556dfc8dfff04b837f5ddf92f4cee9795b435c2a9c3"
+  },
   "QatlibQuantumCircuits.LeakageRb15.one_cycle_probability": {
     "file": "QatlibQuantumCircuits/Papers/LeakageRb15/TwoPopulations.lean",
     "module": "QatlibQuantumCircuits.Papers.LeakageRb15.TwoPopulations",
@@ -4606,6 +4686,54 @@
     "statement": "theorem probability_eq_gram : ∀ {X : Type u_1} {Y : Type u_2} [inst : Fintype X] [inst_1 : Fintype Y] (block : Matrix Y X ℂ) (state : X → ℂ),\n  ↑(QatlibQuantumCircuits.PartialEquiv22.outcomeProbability block state) =\n    star state ⬝ᵥ (block.conjTranspose * block).mulVec state",
     "statement_sha256": "f41a734467daced9552143a0da8000d7f159581e937a095f45bd48e374a2b1d2"
   },
+  "QatlibQuantumCircuits.PartialRb22.antisymmetric_mode": {
+    "file": "QatlibQuantumCircuits/Papers/PartialRb22/ThreeDecayModes.lean",
+    "module": "QatlibQuantumCircuits.Papers.PartialRb22.ThreeDecayModes",
+    "note": "The antisymmetric parameter vector has exactly the difference eigenvalue.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PartialRb22"
+      }
+    ],
+    "statement": "theorem antisymmetric_mode : ∀ (m₁ m₂ : ℝ), (QatlibQuantumCircuits.PartialRb22.iteration m₁ m₂).mulVec ![1, -1, 0] = (m₁ - m₂) • ![1, -1, 0]",
+    "statement_sha256": "0ffdebde7a221d0d70340aeff540bcbea8b0ba2df99dec7c91b7b6f62f36f103"
+  },
+  "QatlibQuantumCircuits.PartialRb22.symmetric_mode": {
+    "file": "QatlibQuantumCircuits/Papers/PartialRb22/ThreeDecayModes.lean",
+    "module": "QatlibQuantumCircuits.Papers.PartialRb22.ThreeDecayModes",
+    "note": "The other traceless parameter vector has the symmetric eigenvalue.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PartialRb22"
+      }
+    ],
+    "statement": "theorem symmetric_mode : ∀ (m₁ m₂ : ℝ),\n  (QatlibQuantumCircuits.PartialRb22.iteration m₁ m₂).mulVec ![3, 3, -2] = ((5 * m₁ + 5 * m₂ - 2) / 3) • ![3, 3, -2]",
+    "statement_sha256": "2ed294daa8c52370c5e5d592d75a1ce0c54d3e8e981f158ef6e3a57ae26899f9"
+  },
+  "QatlibQuantumCircuits.PartialRb22.uniform_mode": {
+    "file": "QatlibQuantumCircuits/Papers/PartialRb22/ThreeDecayModes.lean",
+    "module": "QatlibQuantumCircuits.Papers.PartialRb22.ThreeDecayModes",
+    "note": "The common uniform parameter vector is fixed.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PartialRb22"
+      }
+    ],
+    "statement": "theorem uniform_mode : ∀ (m₁ m₂ : ℝ), (QatlibQuantumCircuits.PartialRb22.iteration m₁ m₂).mulVec ![1, 1, 1] = ![1, 1, 1]",
+    "statement_sha256": "eee6e65b7d18d16b647c64fd38af9f3049d3de7af8352a0d78ef480267d65aaf"
+  },
   "QatlibQuantumCircuits.PathEquiv24.contextual_amplitudes_equal": {
     "file": "QatlibQuantumCircuits/Papers/PathEquiv24/SubpathRegroup.lean",
     "module": "QatlibQuantumCircuits.Papers.PathEquiv24.SubpathRegroup",
@@ -5230,6 +5358,38 @@
     "statement": "theorem sum_transport : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] {d : ℕ} (control target : I) (k : ZMod d)\n  (r x : I → ZMod d),\n  r ⬝ᵥ (Matrix.transvection target control k).mulVec x = Function.update r control (r control + k * r target) ⬝ᵥ x",
     "statement_sha256": "5e7138136fd2af9df5719dca2bfd25eeebf0e033d8481b5629cffc34d02d5c73"
   },
+  "QatlibQuantumCircuits.QuditInter24.permute_diagonal": {
+    "file": "QatlibQuantumCircuits/Papers/QuditInter24/PermutedDiagonals.lean",
+    "module": "QatlibQuantumCircuits.Papers.QuditInter24.PermutedDiagonals",
+    "note": "Conjugation by the permutation alone places each diagonal entry at\nthe permuted basis index.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuditInter24"
+      }
+    ],
+    "statement": "theorem permute_diagonal : ∀ {V : Type u_1} {R : Type u_2} [inst : Monoid R] (p a : V → R) (σ : V ≃ V),\n  QatlibQuantumCircuits.QuditInter24.phasedPermutation (fun x => 1) σ\n      (QatlibQuantumCircuits.QuditInter24.phasedPermutation p (Equiv.refl V)\n        (QatlibQuantumCircuits.QuditInter24.phasedPermutation (fun x => 1) σ.symm a)) =\n    fun i => p (σ.symm i) * a i",
+    "statement_sha256": "69f5df2dbd1b8ae757f6f3a661bd86c80d91982666a4b4b9d1ad5d1d65553091"
+  },
+  "QatlibQuantumCircuits.QuditInter24.phased_permutation_comp": {
+    "file": "QatlibQuantumCircuits/Papers/QuditInter24/PermutedDiagonals.lean",
+    "module": "QatlibQuantumCircuits.Papers.QuditInter24.PermutedDiagonals",
+    "note": "Composing two permuted diagonal maps permutes the interior diagonal\nentries and multiplies the corresponding phases pointwise.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuditInter24"
+      }
+    ],
+    "statement": "theorem phased_permutation_comp : ∀ {V : Type u_1} {R : Type u_2} [inst : Semigroup R] (p q : V → R) (σ τ : V ≃ V) (a : V → R),\n  QatlibQuantumCircuits.QuditInter24.phasedPermutation p σ\n      (QatlibQuantumCircuits.QuditInter24.phasedPermutation q τ a) =\n    QatlibQuantumCircuits.QuditInter24.phasedPermutation (fun i => p i * q (σ.symm i)) (τ.trans σ) a",
+    "statement_sha256": "18c5afcbb4e89b586fc6c1dad1c89ef34a6f07d62269743a7868a9d21f542589"
+  },
   "QatlibQuantumCircuits.QueryBound25.signed_block_sum": {
     "file": "QatlibQuantumCircuits/Papers/QueryBound25/SubsetDeviation.lean",
     "module": "QatlibQuantumCircuits.Papers.QueryBound25.SubsetDeviation",
@@ -5373,6 +5533,38 @@
     ],
     "statement": "theorem clock_shift : ∀ {R : Type u_1} [inst : CommSemiring R] (ω : R),\n  ω ^ 3 = 1 →\n    QatlibQuantumCircuits.QutritNormal18.clock ω * QatlibQuantumCircuits.QutritNormal18.shift =\n      ω • (QatlibQuantumCircuits.QutritNormal18.shift * QatlibQuantumCircuits.QutritNormal18.clock ω)",
     "statement_sha256": "f1c34a2cde3289126966cd74488b333a3955c0d67f00190a2ff1b943029f9428"
+  },
+  "QatlibQuantumCircuits.QutritRb20.depolarized_phase_contrast": {
+    "file": "QatlibQuantumCircuits/Papers/QutritRb20/PopulationContrast.lean",
+    "module": "QatlibQuantumCircuits.Papers.QutritRb20.PopulationContrast",
+    "note": "Depolarization adds a uniform population to each outcome, so it rescales\nthe phase contrast by exactly the retained nonuniform coefficient.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QutritRb20"
+      }
+    ],
+    "statement": "theorem depolarized_phase_contrast : ∀ {ω : ℂ},\n  ω ^ 3 = 1 →\n    ω ≠ 1 →\n      ∀ (scale uniform a b c : ℂ),\n        QatlibQuantumCircuits.QutritRb20.phaseContrast ω (scale * a + uniform) (scale * b + uniform)\n            (scale * c + uniform) =\n          scale * QatlibQuantumCircuits.QutritRb20.phaseContrast ω a b c",
+    "statement_sha256": "e81fe19a66f46b70de9b32091d413fb4afdd62621a0005273e059a54eaf5fc16"
+  },
+  "QatlibQuantumCircuits.QutritRb20.uniform_phase_contrast_zero": {
+    "file": "QatlibQuantumCircuits/Papers/QutritRb20/PopulationContrast.lean",
+    "module": "QatlibQuantumCircuits.Papers.QutritRb20.PopulationContrast",
+    "note": "A nontrivial cube root has zero uniform qutrit phase contrast.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QutritRb20"
+      }
+    ],
+    "statement": "theorem uniform_phase_contrast_zero : ∀ {ω : ℂ}, ω ^ 3 = 1 → ω ≠ 1 → ∀ (a : ℂ), QatlibQuantumCircuits.QutritRb20.phaseContrast ω a a a = 0",
+    "statement_sha256": "fcb7a15df1a00b04e6535b29d1dd94bd89130ad1ff3a75bca7c378f48d1f9a9f"
   },
   "QatlibQuantumCircuits.QutritStab18.hadamard_gram": {
     "file": "QatlibQuantumCircuits/Papers/QutritStab18/FourierColumns.lean",
@@ -5629,6 +5821,54 @@
     ],
     "statement": "theorem average_z_conjugation : ∀ (A : Matrix (Fin 2) (Fin 2) ℂ),\n  2⁻¹ •\n      (A +\n        Matrix.diagonal QatlibQuantumCircuits.ReadoutRc23.zPhase * A *\n          Matrix.diagonal QatlibQuantumCircuits.ReadoutRc23.zPhase) =\n    Matrix.diagonal fun i => A i i",
     "statement_sha256": "e6e54ea6aefc1bfb6a9e0daf584128bd62c948021e3a649908b92b16cc39d528"
+  },
+  "QatlibQuantumCircuits.RealRb18.antisymmetric_trace_zero": {
+    "file": "QatlibQuantumCircuits/Papers/RealRb18/TransposeSectors.lean",
+    "module": "QatlibQuantumCircuits.Papers.RealRb18.TransposeSectors",
+    "note": "All trace is carried by the symmetric part.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RealRb18"
+      }
+    ],
+    "statement": "theorem antisymmetric_trace_zero : ∀ {V : Type u_1} [inst : Fintype V] (A : Matrix V V ℂ), (QatlibQuantumCircuits.RealRb18.antisymmetricPart A).trace = 0",
+    "statement_sha256": "d3be3df13df9bbcda6e40393ead27749af913029c92e4c9919d0262a76abfbe9"
+  },
+  "QatlibQuantumCircuits.RealRb18.transpose_sector_actions": {
+    "file": "QatlibQuantumCircuits/Papers/RealRb18/TransposeSectors.lean",
+    "module": "QatlibQuantumCircuits.Papers.RealRb18.TransposeSectors",
+    "note": "The two sectors have transpose eigenvalues one and minus one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RealRb18"
+      }
+    ],
+    "statement": "theorem transpose_sector_actions : ∀ {V : Type u_1} (A : Matrix V V ℂ),\n  (QatlibQuantumCircuits.RealRb18.symmetricPart A).transpose = QatlibQuantumCircuits.RealRb18.symmetricPart A ∧\n    (QatlibQuantumCircuits.RealRb18.antisymmetricPart A).transpose = -QatlibQuantumCircuits.RealRb18.antisymmetricPart A",
+    "statement_sha256": "13109413b9098be6b04ee801c1533e40dfea26deb07b283b6b8a55cbc193c63c"
+  },
+  "QatlibQuantumCircuits.RealRb18.transpose_sector_sum": {
+    "file": "QatlibQuantumCircuits/Papers/RealRb18/TransposeSectors.lean",
+    "module": "QatlibQuantumCircuits.Papers.RealRb18.TransposeSectors",
+    "note": "The two transpose eigenspaces give a complete split of every matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RealRb18"
+      }
+    ],
+    "statement": "theorem transpose_sector_sum : ∀ {V : Type u_1} (A : Matrix V V ℂ),\n  QatlibQuantumCircuits.RealRb18.symmetricPart A + QatlibQuantumCircuits.RealRb18.antisymmetricPart A = A",
+    "statement_sha256": "8767adfb7388e53cbd8cf675a5017546c7a81dc075757d9eecfcc3daa35f9cda"
   },
   "QatlibQuantumCircuits.RedCard25.commute_bracket": {
     "file": "QatlibQuantumCircuits/Papers/RedCard25/BracketCentralizer.lean",
@@ -7069,6 +7309,22 @@
     ],
     "statement": "theorem word_parity : ∀ {G : Type u_1} {S : Type u_2} [inst : Monoid G] (eval : S → G) (count : S → ℕ)\n  (parity : G →* Multiplicative (ZMod 2)),\n  (∀ (s : S), parity (eval s) = Multiplicative.ofAdd ↑(count s)) →\n    ∀ (word : List S), parity (List.map eval word).prod = Multiplicative.ofAdd ↑(List.map count word).sum",
     "statement_sha256": "bce9895d0cd9fdfd9d0c99e70cb8f933ac8689a6a5e95e29ae998a28a42d39ae"
+  },
+  "QatlibQuantumCircuits.UnitarityRb19.normalized_trace_sq_le": {
+    "file": "QatlibQuantumCircuits/Papers/UnitarityRb19/TraceSquareBound.lean",
+    "module": "QatlibQuantumCircuits.Papers.UnitarityRb19.TraceSquareBound",
+    "note": "The squared normalized diagonal trace of a finite real transfer matrix\nis bounded by its normalized sum of squared entries.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "UnitarityRb19"
+      }
+    ],
+    "statement": "theorem normalized_trace_sq_le : ∀ {V : Type u_1} [inst : Fintype V] [Nonempty V] (A : Matrix V V ℝ),\n  (A.trace / ↑(Fintype.card V)) ^ 2 ≤ (∑ i, ∑ j, A i j ^ 2) / ↑(Fintype.card V)",
+    "statement_sha256": "730e7cd28a7e4301bb8f86a8d196591ecaf2201887e98f4a4ab300cde0773ea9"
   },
   "QatlibQuantumCircuits.UnitaryCorr22.block_trace_orthogonal": {
     "file": "QatlibQuantumCircuits/Papers/UnitaryCorr22/BasisInvariance.lean",

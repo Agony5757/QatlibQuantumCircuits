@@ -1,0 +1,94 @@
+{
+  "id": "CoherentRb21",
+  "cite_key": "CoherentRb21",
+  "title": "Coherent randomized benchmarking",
+  "authors": [
+    "Jorge Miguel-Ramiro",
+    "Alexander Pirker",
+    "Wolfgang Dür"
+  ],
+  "year": "2021",
+  "arxiv_id": "2010.13810",
+  "doi": "10.1103/physrevresearch.3.033038",
+  "summary": "Benchmarks randomized sequences prepared in coherent superposition within a control register.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2010.13810v2",
+    "version": "v2",
+    "sha256": "e6bc3b3cacbddb3f3f86c86c51c7202aa3ee82c129ce62f3e4876441e67b3413"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II A, steps (i)–(iv), Eq. (3), coherent readout",
+      "statement": "Uniform coherent preparation and projection combine branch amplitudes before computing survival probability.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eq. (4), appendices and quantum resources",
+      "statement": "The source derives the coherent decay, characterizes its gate-set coverage and analyzes resources and noise assumptions for the controlled benchmark.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CoherentRb21.coherent_branch_pairs",
+      "claims": [
+        "c001"
+      ],
+      "note": "For arbitrary finite complex branch amplitudes, the projected coherent probability expands exactly into all ordered pairs with the inverse-square branch weight. The controlled quantum operations and noise model remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Uniform coherent preparation and projection combine branch amplitudes before computing survival probability. The source derives the coherent decay, characterizes its gate-set coverage and analyzes resources and noise assumptions for the controlled benchmark.",
+      "boundary": "§II A, steps (i)–(iv), Eq. (3), coherent readout. For arbitrary finite complex branch amplitudes, the projected coherent probability expands exactly into all ordered pairs with the inverse-square branch weight. The controlled quantum operations and noise model remain open. Eq. (4), appendices and quantum resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CoherentRb21.coherent_branch_pairs",
+          "coverage": "restricted",
+          "note": "For arbitrary finite complex branch amplitudes, the projected coherent probability expands exactly into all ordered pairs with the inverse-square branch weight. The controlled quantum operations and noise model remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source derives the coherent decay, characterizes its gate-set coverage and analyzes resources and noise assumptions for the controlled benchmark.",
+      "boundary": "Eq. (4), appendices and quantum resources. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Uniform coherent preparation and projection combine branch amplitudes before computing survival probability. The source derives the coherent decay, characterizes its gate-set coverage and analyzes resources and noise assumptions for the controlled benchmark.",
+      "boundary": "§II A, steps (i)–(iv), Eq. (3), coherent readout. For arbitrary finite complex branch amplitudes, the projected coherent probability expands exactly into all ordered pairs with the inverse-square branch weight. The controlled quantum operations and noise model remain open. Eq. (4), appendices and quantum resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CoherentRb21.coherent_branch_pairs",
+          "coverage": "restricted",
+          "note": "For arbitrary finite complex branch amplitudes, the projected coherent probability expands exactly into all ordered pairs with the inverse-square branch weight. The controlled quantum operations and noise model remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source derives the coherent decay, characterizes its gate-set coverage and analyzes resources and noise assumptions for the controlled benchmark.",
+      "boundary": "Eq. (4), appendices and quantum resources. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a33411e41778a52d412837359504ef5c5f637e31"
+  }
+}

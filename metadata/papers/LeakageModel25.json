@@ -1,0 +1,123 @@
+{
+  "id": "LeakageModel25",
+  "cite_key": "LeakageModel25",
+  "title": "Randomized Benchmarking with Leakage Errors",
+  "authors": [
+    "Yi-Hsiang Chen",
+    "Charles H. Baldwin"
+  ],
+  "year": "2025",
+  "arxiv_id": "2502.00154",
+  "doi": "10.1103/j8sz-6ws9",
+  "summary": "Analyzes randomized benchmarking and measurement in the presence of leakage.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2502.00154v2",
+    "version": "v2",
+    "sha256": "96b249358ce221934c35b39c0beaf7e6b12aa8f94887f96eb22a8d1378559167"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Table I and §IV C, no-seepage postselection",
+      "statement": "Without seepage the retention signal is a power, and conditioning on retained events yields a power of the ratio of decay and retention.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V and appendices, leakage regimes and apparatus",
+      "statement": "The source derives multiple leakage models, studies fit bias and establishes experimental measurement and postselection comparisons.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.LeakageModel25.retention_power",
+      "claims": [
+        "c001"
+      ],
+      "note": "The arbitrary finite iterate of multiplication by a retention coefficient gives its exact depth power."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.LeakageModel25.postselected_survival",
+      "claims": [
+        "c001"
+      ],
+      "note": "Normalizing the stated no-seepage computational signal by the nonzero retained weight gives the exact source expression. Connecting these signals to channels and experimental state detection remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Without seepage the retention signal is a power, and conditioning on retained events yields a power of the ratio of decay and retention. The source derives multiple leakage models, studies fit bias and establishes experimental measurement and postselection comparisons.",
+      "boundary": "Table I and §IV C, no-seepage postselection. The arbitrary finite iterate of multiplication by a retention coefficient gives its exact depth power. Normalizing the stated no-seepage computational signal by the nonzero retained weight gives the exact source expression. Connecting these signals to channels and experimental state detection remains open. §§III–V and appendices, leakage regimes and apparatus. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.LeakageModel25.postselected_survival",
+          "coverage": "restricted",
+          "note": "Normalizing the stated no-seepage computational signal by the nonzero retained weight gives the exact source expression. Connecting these signals to channels and experimental state detection remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.LeakageModel25.retention_power",
+          "coverage": "restricted",
+          "note": "The arbitrary finite iterate of multiplication by a retention coefficient gives its exact depth power."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Without seepage the retention signal is a power, and conditioning on retained events yields a power of the ratio of decay and retention. The source derives multiple leakage models, studies fit bias and establishes experimental measurement and postselection comparisons.",
+      "boundary": "Table I and §IV C, no-seepage postselection. The arbitrary finite iterate of multiplication by a retention coefficient gives its exact depth power. Normalizing the stated no-seepage computational signal by the nonzero retained weight gives the exact source expression. Connecting these signals to channels and experimental state detection remains open. §§III–V and appendices, leakage regimes and apparatus. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.LeakageModel25.postselected_survival",
+          "coverage": "restricted",
+          "note": "Normalizing the stated no-seepage computational signal by the nonzero retained weight gives the exact source expression. Connecting these signals to channels and experimental state detection remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.LeakageModel25.retention_power",
+          "coverage": "restricted",
+          "note": "The arbitrary finite iterate of multiplication by a retention coefficient gives its exact depth power."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Without seepage the retention signal is a power, and conditioning on retained events yields a power of the ratio of decay and retention. The source derives multiple leakage models, studies fit bias and establishes experimental measurement and postselection comparisons.",
+      "boundary": "Table I and §IV C, no-seepage postselection. The arbitrary finite iterate of multiplication by a retention coefficient gives its exact depth power. Normalizing the stated no-seepage computational signal by the nonzero retained weight gives the exact source expression. Connecting these signals to channels and experimental state detection remains open. §§III–V and appendices, leakage regimes and apparatus. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.LeakageModel25.postselected_survival",
+          "coverage": "restricted",
+          "note": "Normalizing the stated no-seepage computational signal by the nonzero retained weight gives the exact source expression. Connecting these signals to channels and experimental state detection remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.LeakageModel25.retention_power",
+          "coverage": "restricted",
+          "note": "The arbitrary finite iterate of multiplication by a retention coefficient gives its exact depth power."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source derives multiple leakage models, studies fit bias and establishes experimental measurement and postselection comparisons.",
+      "boundary": "§§III–V and appendices, leakage regimes and apparatus. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a33411e41778a52d412837359504ef5c5f637e31"
+  }
+}

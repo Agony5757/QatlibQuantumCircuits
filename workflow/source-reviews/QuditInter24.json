@@ -1,0 +1,81 @@
+{
+  "paper_id": "QuditInter24",
+  "source_sha256": "ac99cb1f97da88fc34cd8df82d6e5569f7699452d84fb456638662e5b53b9a8f",
+  "library_commit": "a33411e41778a52d412837359504ef5c5f637e31",
+  "consumer": "verification/Batch32Consumer.lean",
+  "source_version": "2407.14963v2",
+  "dimensions": {
+    "math": {
+      "target": "Conjugating the target diagonal gate by a basis permutation permutes its diagonal entries. The source constructs Clifford-like groups, derives benchmarking models and discusses gate-set size and circuit design.",
+      "boundary": "Eqs. (III.3)–(III.5), basis permutations of diagonal gates. A composition of arbitrary finite-basis phase and permutation actions has the exact phase multiplication and permutation law. Conjugation by any basis equivalence permutes the phase entries as proposed. The normalizer and physical interleaved circuit remain open. §§III–V, qudit representation and protocol. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QuditInter24.phased_permutation_comp": {
+              "coverage": "restricted",
+              "note": "A composition of arbitrary finite-basis phase and permutation actions has the exact phase multiplication and permutation law."
+            },
+            "QatlibQuantumCircuits.QuditInter24.permute_diagonal": {
+              "coverage": "restricted",
+              "note": "Conjugation by any basis equivalence permutes the phase entries as proposed. The normalizer and physical interleaved circuit remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source constructs Clifford-like groups, derives benchmarking models and discusses gate-set size and circuit design.",
+      "boundary": "§§III–V, qudit representation and protocol. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Conjugating the target diagonal gate by a basis permutation permutes its diagonal entries. The source constructs Clifford-like groups, derives benchmarking models and discusses gate-set size and circuit design.",
+      "boundary": "Eqs. (III.3)–(III.5), basis permutations of diagonal gates. A composition of arbitrary finite-basis phase and permutation actions has the exact phase multiplication and permutation law. Conjugation by any basis equivalence permutes the phase entries as proposed. The normalizer and physical interleaved circuit remain open. §§III–V, qudit representation and protocol. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QuditInter24.phased_permutation_comp": {
+              "coverage": "restricted",
+              "note": "A composition of arbitrary finite-basis phase and permutation actions has the exact phase multiplication and permutation law."
+            },
+            "QatlibQuantumCircuits.QuditInter24.permute_diagonal": {
+              "coverage": "restricted",
+              "note": "Conjugation by any basis equivalence permutes the phase entries as proposed. The normalizer and physical interleaved circuit remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source constructs Clifford-like groups, derives benchmarking models and discusses gate-set size and circuit design.",
+      "boundary": "§§III–V, qudit representation and protocol. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

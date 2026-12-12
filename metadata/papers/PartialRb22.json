@@ -1,0 +1,145 @@
+{
+  "id": "PartialRb22",
+  "cite_key": "PartialRb22",
+  "title": "Partial randomized benchmarking",
+  "authors": [
+    "Kirill Dubovitskii",
+    "Yuriy Makhlin"
+  ],
+  "year": "2022",
+  "arxiv_id": "2111.04192",
+  "doi": "10.1038/s41598-022-13813-x",
+  "summary": "Studies randomized benchmarking with local twirling on two-qubit gates.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2111.04192v2",
+    "version": "v2",
+    "sha256": "6b2cee3c9cad553d9496e30ee499e35b6437b9d71660a50748f11b421762f6ad"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (23)–(24), eigenvectors of the error-free iteration",
+      "statement": "The two-qubit partial-twirl iteration matrix has the three explicitly listed eigenvectors and eigenvalues.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, local invariants and gate-dependent crossover",
+      "statement": "The source derives the iteration and its local invariants and assesses the effectiveness and overhead of local gate averages.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.PartialRb22.uniform_mode",
+      "claims": [
+        "c001"
+      ],
+      "note": "The vector of three ones is fixed by the displayed matrix."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.PartialRb22.antisymmetric_mode",
+      "claims": [
+        "c001"
+      ],
+      "note": "The vector with entries one, minus one and zero has the asserted difference eigenvalue."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.PartialRb22.symmetric_mode",
+      "claims": [
+        "c001"
+      ],
+      "note": "The vector with entries three, three and minus two has the asserted third eigenvalue."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The two-qubit partial-twirl iteration matrix has the three explicitly listed eigenvectors and eigenvalues. The source derives the iteration and its local invariants and assesses the effectiveness and overhead of local gate averages.",
+      "boundary": "Eqs. (23)–(24), eigenvectors of the error-free iteration. The vector of three ones is fixed by the displayed matrix. The vector with entries one, minus one and zero has the asserted difference eigenvalue. The vector with entries three, three and minus two has the asserted third eigenvalue. §§III–V, local invariants and gate-dependent crossover. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PartialRb22.antisymmetric_mode",
+          "coverage": "full",
+          "note": "The vector with entries one, minus one and zero has the asserted difference eigenvalue."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PartialRb22.symmetric_mode",
+          "coverage": "full",
+          "note": "The vector with entries three, three and minus two has the asserted third eigenvalue."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PartialRb22.uniform_mode",
+          "coverage": "full",
+          "note": "The vector of three ones is fixed by the displayed matrix."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "The two-qubit partial-twirl iteration matrix has the three explicitly listed eigenvectors and eigenvalues. The source derives the iteration and its local invariants and assesses the effectiveness and overhead of local gate averages.",
+      "boundary": "Eqs. (23)–(24), eigenvectors of the error-free iteration. The vector of three ones is fixed by the displayed matrix. The vector with entries one, minus one and zero has the asserted difference eigenvalue. The vector with entries three, three and minus two has the asserted third eigenvalue. §§III–V, local invariants and gate-dependent crossover. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PartialRb22.antisymmetric_mode",
+          "coverage": "full",
+          "note": "The vector with entries one, minus one and zero has the asserted difference eigenvalue."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PartialRb22.symmetric_mode",
+          "coverage": "full",
+          "note": "The vector with entries three, three and minus two has the asserted third eigenvalue."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PartialRb22.uniform_mode",
+          "coverage": "full",
+          "note": "The vector of three ones is fixed by the displayed matrix."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The two-qubit partial-twirl iteration matrix has the three explicitly listed eigenvectors and eigenvalues. The source derives the iteration and its local invariants and assesses the effectiveness and overhead of local gate averages.",
+      "boundary": "Eqs. (23)–(24), eigenvectors of the error-free iteration. The vector of three ones is fixed by the displayed matrix. The vector with entries one, minus one and zero has the asserted difference eigenvalue. The vector with entries three, three and minus two has the asserted third eigenvalue. §§III–V, local invariants and gate-dependent crossover. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PartialRb22.antisymmetric_mode",
+          "coverage": "full",
+          "note": "The vector with entries one, minus one and zero has the asserted difference eigenvalue."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PartialRb22.symmetric_mode",
+          "coverage": "full",
+          "note": "The vector with entries three, three and minus two has the asserted third eigenvalue."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PartialRb22.uniform_mode",
+          "coverage": "full",
+          "note": "The vector of three ones is fixed by the displayed matrix."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source derives the iteration and its local invariants and assesses the effectiveness and overhead of local gate averages.",
+      "boundary": "§§III–V, local invariants and gate-dependent crossover. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a33411e41778a52d412837359504ef5c5f637e31"
+  }
+}
