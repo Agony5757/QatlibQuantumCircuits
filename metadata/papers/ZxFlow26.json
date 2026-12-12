@@ -1,0 +1,109 @@
+{
+  "id": "ZxFlow26",
+  "cite_key": "ZxFlow26",
+  "title": "ZX-Flow: A Flexible Criterion for Deterministic Computation with ZX-Diagrams",
+  "authors": [
+    "Aleks Kissinger",
+    "John van de Wetering"
+  ],
+  "year": "2026",
+  "arxiv_id": "2603.09580",
+  "summary": "Defines ZX-flow using Pauli semiwebs and relates it to extraction of deterministic computations.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2603.09580v2",
+    "version": "v2",
+    "sha256": "76ca6c5d8d833b40773b9196b2adae62a90202aadfda4e1133f4d8287f6d29d4"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Theorem 2.4 and the sign of a fired Pauli web",
+      "statement": "A fired Pauli web gives a signed boundary identity, with a sign for each transposed Y on an input or internal wire.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "ZX-flow and circuit-extraction results",
+      "statement": "The paper relates ZX-flow to Pauli flow, proves preservation under Clifford rewrites, and describes an extraction procedure.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ZxFlow26.transpose_y_sign",
+      "claims": [
+        "c001"
+      ],
+      "note": "The standard Pauli Y is exactly negated by transpose in the Boolean computational basis."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ZxFlow26.signed_web_comp",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two signed boundary identities compose along a matching intermediate action, multiplying their signs. The local web construction and firing through general ZX syntax remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A fired Pauli web gives a signed boundary identity, with a sign for each transposed Y on an input or internal wire. The paper relates ZX-flow to Pauli flow, proves preservation under Clifford rewrites, and describes an extraction procedure.",
+      "boundary": "§2, Theorem 2.4 and the sign of a fired Pauli web. The standard Pauli Y is exactly negated by transpose in the Boolean computational basis. Two signed boundary identities compose along a matching intermediate action, multiplying their signs. The local web construction and firing through general ZX syntax remain open. ZX-flow and circuit-extraction results. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxFlow26.signed_web_comp",
+          "coverage": "restricted",
+          "note": "Two signed boundary identities compose along a matching intermediate action, multiplying their signs. The local web construction and firing through general ZX syntax remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxFlow26.transpose_y_sign",
+          "coverage": "restricted",
+          "note": "The standard Pauli Y is exactly negated by transpose in the Boolean computational basis."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper relates ZX-flow to Pauli flow, proves preservation under Clifford rewrites, and describes an extraction procedure.",
+      "boundary": "ZX-flow and circuit-extraction results. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A fired Pauli web gives a signed boundary identity, with a sign for each transposed Y on an input or internal wire. The paper relates ZX-flow to Pauli flow, proves preservation under Clifford rewrites, and describes an extraction procedure.",
+      "boundary": "§2, Theorem 2.4 and the sign of a fired Pauli web. The standard Pauli Y is exactly negated by transpose in the Boolean computational basis. Two signed boundary identities compose along a matching intermediate action, multiplying their signs. The local web construction and firing through general ZX syntax remain open. ZX-flow and circuit-extraction results. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxFlow26.signed_web_comp",
+          "coverage": "restricted",
+          "note": "Two signed boundary identities compose along a matching intermediate action, multiplying their signs. The local web construction and firing through general ZX syntax remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxFlow26.transpose_y_sign",
+          "coverage": "restricted",
+          "note": "The standard Pauli Y is exactly negated by transpose in the Boolean computational basis."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper relates ZX-flow to Pauli flow, proves preservation under Clifford rewrites, and describes an extraction procedure.",
+      "boundary": "ZX-flow and circuit-extraction results. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "30d4a6afdf5e6e1fdacf89ec0089a379cf9ce633"
+  }
+}

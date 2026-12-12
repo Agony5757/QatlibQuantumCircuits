@@ -1,0 +1,163 @@
+{
+  "id": "ExhaustZx25",
+  "cite_key": "ExhaustZx25",
+  "title": "Exhaustive Search for Quantum Circuit Optimization using ZX Calculus",
+  "authors": [
+    "Tobias Fischbach",
+    "Pierre Talbot",
+    "Pascal Bouvry"
+  ],
+  "year": "2025",
+  "arxiv_id": "2503.10983",
+  "summary": "Optimizes ZX circuits with depth-first and iterative-deepening searches and pruning rules.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2503.10983v2",
+    "version": "v2",
+    "sha256": "b48a09f659c493a61dc886f2e0170ad4cc32cb625c1b9d2881dbe2d81ce4e69b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4, depth-bounded search and candidate extraction",
+      "statement": "Iterative deepening searches bounded rewrite trees and compares objective values of extractable candidates.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§4–6, pruning and benchmark comparison",
+      "statement": "The source implements depth-first and iterative-deepening variants, and compares their output costs and search times.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ExhaustZx25.candidates_monotone",
+      "claims": [
+        "c001"
+      ],
+      "note": "The finite reachable candidate set is monotone in the bound."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ExhaustZx25.candidates_preserve",
+      "claims": [
+        "c001"
+      ],
+      "note": "A locally semantics-preserving rewrite relation preserves the start semantics through every bounded candidate."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ExhaustZx25.exists_best_candidate",
+      "claims": [
+        "c001"
+      ],
+      "note": "With a nonempty finite extractable set, some eligible diagram attains the minimum objective. The implemented pruning, exact leaf policy and complexity are separate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Iterative deepening searches bounded rewrite trees and compares objective values of extractable candidates. The source implements depth-first and iterative-deepening variants, and compares their output costs and search times.",
+      "boundary": "§4, depth-bounded search and candidate extraction. The finite reachable candidate set is monotone in the bound. A locally semantics-preserving rewrite relation preserves the start semantics through every bounded candidate. With a nonempty finite extractable set, some eligible diagram attains the minimum objective. The implemented pruning, exact leaf policy and complexity are separate. §§4–6, pruning and benchmark comparison. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ExhaustZx25.candidates_monotone",
+          "coverage": "restricted",
+          "note": "The finite reachable candidate set is monotone in the bound."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ExhaustZx25.candidates_preserve",
+          "coverage": "restricted",
+          "note": "A locally semantics-preserving rewrite relation preserves the start semantics through every bounded candidate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ExhaustZx25.exists_best_candidate",
+          "coverage": "restricted",
+          "note": "With a nonempty finite extractable set, some eligible diagram attains the minimum objective. The implemented pruning, exact leaf policy and complexity are separate."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Iterative deepening searches bounded rewrite trees and compares objective values of extractable candidates. The source implements depth-first and iterative-deepening variants, and compares their output costs and search times.",
+      "boundary": "§4, depth-bounded search and candidate extraction. The finite reachable candidate set is monotone in the bound. A locally semantics-preserving rewrite relation preserves the start semantics through every bounded candidate. With a nonempty finite extractable set, some eligible diagram attains the minimum objective. The implemented pruning, exact leaf policy and complexity are separate. §§4–6, pruning and benchmark comparison. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ExhaustZx25.candidates_monotone",
+          "coverage": "restricted",
+          "note": "The finite reachable candidate set is monotone in the bound."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ExhaustZx25.candidates_preserve",
+          "coverage": "restricted",
+          "note": "A locally semantics-preserving rewrite relation preserves the start semantics through every bounded candidate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ExhaustZx25.exists_best_candidate",
+          "coverage": "restricted",
+          "note": "With a nonempty finite extractable set, some eligible diagram attains the minimum objective. The implemented pruning, exact leaf policy and complexity are separate."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Iterative deepening searches bounded rewrite trees and compares objective values of extractable candidates. The source implements depth-first and iterative-deepening variants, and compares their output costs and search times.",
+      "boundary": "§4, depth-bounded search and candidate extraction. The finite reachable candidate set is monotone in the bound. A locally semantics-preserving rewrite relation preserves the start semantics through every bounded candidate. With a nonempty finite extractable set, some eligible diagram attains the minimum objective. The implemented pruning, exact leaf policy and complexity are separate. §§4–6, pruning and benchmark comparison. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ExhaustZx25.candidates_monotone",
+          "coverage": "restricted",
+          "note": "The finite reachable candidate set is monotone in the bound."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ExhaustZx25.candidates_preserve",
+          "coverage": "restricted",
+          "note": "A locally semantics-preserving rewrite relation preserves the start semantics through every bounded candidate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ExhaustZx25.exists_best_candidate",
+          "coverage": "restricted",
+          "note": "With a nonempty finite extractable set, some eligible diagram attains the minimum objective. The implemented pruning, exact leaf policy and complexity are separate."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Iterative deepening searches bounded rewrite trees and compares objective values of extractable candidates. The source implements depth-first and iterative-deepening variants, and compares their output costs and search times.",
+      "boundary": "§4, depth-bounded search and candidate extraction. The finite reachable candidate set is monotone in the bound. A locally semantics-preserving rewrite relation preserves the start semantics through every bounded candidate. With a nonempty finite extractable set, some eligible diagram attains the minimum objective. The implemented pruning, exact leaf policy and complexity are separate. §§4–6, pruning and benchmark comparison. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ExhaustZx25.candidates_monotone",
+          "coverage": "restricted",
+          "note": "The finite reachable candidate set is monotone in the bound."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ExhaustZx25.candidates_preserve",
+          "coverage": "restricted",
+          "note": "A locally semantics-preserving rewrite relation preserves the start semantics through every bounded candidate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ExhaustZx25.exists_best_candidate",
+          "coverage": "restricted",
+          "note": "With a nonempty finite extractable set, some eligible diagram attains the minimum objective. The implemented pruning, exact leaf policy and complexity are separate."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "30d4a6afdf5e6e1fdacf89ec0089a379cf9ce633"
+  }
+}

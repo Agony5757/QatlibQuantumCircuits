@@ -1,0 +1,109 @@
+{
+  "id": "FastEquiv10",
+  "cite_key": "FastEquiv10",
+  "title": "Fast Equivalence-checking for Quantum Circuits",
+  "authors": [
+    "Shigeru Yamashita",
+    "Igor L. Markov"
+  ],
+  "year": "2010",
+  "arxiv_id": "0909.4119",
+  "summary": "Introduces reversible miters and combines algebraic simplification with circuit verification techniques.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0909.4119v3",
+    "version": "v3",
+    "sha256": "c7862772d1f6e56313fa70c5d33606dc88b96508d86c8056899f91666d4d0223"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.2, Definition 1, four reversible miters",
+      "statement": "Each of the four products of an operator with the inverse of the other gives the identity exactly when the original operations agree.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§4, integrated checking and experimental performance",
+      "statement": "The source integrates several synthesis and verification techniques and measures the scaling of verification examples.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.FastEquiv10.reversible_miters_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "All four miter identities are equivalent to equality for arbitrary operations in a group."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.FastEquiv10.reversible_miter_cancel_prefix",
+      "claims": [
+        "c001"
+      ],
+      "note": "A common leading factor cancels from the inverse-on-the-left miter by group associativity and inverse cancellation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Each of the four products of an operator with the inverse of the other gives the identity exactly when the original operations agree. The source integrates several synthesis and verification techniques and measures the scaling of verification examples.",
+      "boundary": "§3.2, Definition 1, four reversible miters. All four miter identities are equivalent to equality for arbitrary operations in a group. A common leading factor cancels from the inverse-on-the-left miter by group associativity and inverse cancellation. §4, integrated checking and experimental performance. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FastEquiv10.reversible_miter_cancel_prefix",
+          "coverage": "full",
+          "note": "A common leading factor cancels from the inverse-on-the-left miter by group associativity and inverse cancellation."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FastEquiv10.reversible_miters_iff",
+          "coverage": "full",
+          "note": "All four miter identities are equivalent to equality for arbitrary operations in a group."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source integrates several synthesis and verification techniques and measures the scaling of verification examples.",
+      "boundary": "§4, integrated checking and experimental performance. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Each of the four products of an operator with the inverse of the other gives the identity exactly when the original operations agree. The source integrates several synthesis and verification techniques and measures the scaling of verification examples.",
+      "boundary": "§3.2, Definition 1, four reversible miters. All four miter identities are equivalent to equality for arbitrary operations in a group. A common leading factor cancels from the inverse-on-the-left miter by group associativity and inverse cancellation. §4, integrated checking and experimental performance. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FastEquiv10.reversible_miter_cancel_prefix",
+          "coverage": "full",
+          "note": "A common leading factor cancels from the inverse-on-the-left miter by group associativity and inverse cancellation."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FastEquiv10.reversible_miters_iff",
+          "coverage": "full",
+          "note": "All four miter identities are equivalent to equality for arbitrary operations in a group."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source integrates several synthesis and verification techniques and measures the scaling of verification examples.",
+      "boundary": "§4, integrated checking and experimental performance. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "30d4a6afdf5e6e1fdacf89ec0089a379cf9ce633"
+  }
+}

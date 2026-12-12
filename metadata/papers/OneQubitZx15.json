@@ -1,0 +1,88 @@
+{
+  "id": "OneQubitZx15",
+  "cite_key": "OneQubitZx15",
+  "title": "The ZX-calculus is complete for the single-qubit Clifford+T group",
+  "authors": [
+    "Miriam Backens"
+  ],
+  "year": "2015",
+  "arxiv_id": "1412.8553",
+  "doi": "10.4204/eptcs.172.21",
+  "summary": "Establishes completeness of the ZX calculus for single-qubit Clifford+T operators.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1412.8553v1",
+    "version": "v1",
+    "sha256": "844af56363c9ea03cc2fc87f58603c7d42617de0ca241feb4d1b890607658dbd"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Lemmas 3–4, propagating Pauli corrections through syllables",
+      "statement": "A Pauli correction moved through successive normal-form syllables gives another legal syllable sequence and a terminal correction.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 5 and §3, single-qubit normal form and completeness",
+      "statement": "The paper constructs and proves uniqueness of single-qubit Clifford+T normal forms and derives completeness.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.OneQubitZx15.move_correction_through_word",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any normal-form word, the local move law inductively yields a legal word of the same length and an admissible terminal correction with equal product. The particular syllable rewrite identities remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A Pauli correction moved through successive normal-form syllables gives another legal syllable sequence and a terminal correction. The paper constructs and proves uniqueness of single-qubit Clifford+T normal forms and derives completeness.",
+      "boundary": "Lemmas 3–4, propagating Pauli corrections through syllables. For any normal-form word, the local move law inductively yields a legal word of the same length and an admissible terminal correction with equal product. The particular syllable rewrite identities remain open. Theorem 5 and §3, single-qubit normal form and completeness. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.OneQubitZx15.move_correction_through_word",
+          "coverage": "restricted",
+          "note": "For any normal-form word, the local move law inductively yields a legal word of the same length and an admissible terminal correction with equal product. The particular syllable rewrite identities remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The stated completeness and uniqueness results have no asymptotic runtime target."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A Pauli correction moved through successive normal-form syllables gives another legal syllable sequence and a terminal correction. The paper constructs and proves uniqueness of single-qubit Clifford+T normal forms and derives completeness.",
+      "boundary": "Lemmas 3–4, propagating Pauli corrections through syllables. For any normal-form word, the local move law inductively yields a legal word of the same length and an admissible terminal correction with equal product. The particular syllable rewrite identities remain open. Theorem 5 and §3, single-qubit normal form and completeness. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.OneQubitZx15.move_correction_through_word",
+          "coverage": "restricted",
+          "note": "For any normal-form word, the local move law inductively yields a legal word of the same length and an admissible terminal correction with equal product. The particular syllable rewrite identities remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The normal form is used for expressivity and completeness without an explicit depth, gate-count or workspace target."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "30d4a6afdf5e6e1fdacf89ec0089a379cf9ce633"
+  }
+}

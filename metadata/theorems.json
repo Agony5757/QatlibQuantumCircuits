@@ -926,6 +926,22 @@
     "statement": "theorem syndrome_slack : ∀ {I : Type u_1} {J : Type u_2} [inst : Fintype J] (H : Matrix I J ℕ) (x : J → ℕ) (s : I → ℕ),\n  (∀ (i : I), s i < 2) → ((∀ (i : I), ↑(H.mulVec x i) = ↑(s i)) ↔ ∃ t, ∀ (i : I), H.mulVec x i = s i + 2 * t i)",
     "statement_sha256": "53938d986e2763160860a55d2e96a4a403b2e5ccc3ddbdc2ce537e0c40a01f08"
   },
+  "QatlibQuantumCircuits.DecoheredZx25.decohered_pure_entry": {
+    "file": "QatlibQuantumCircuits/Papers/DecoheredZx25/DecoheredEntries.lean",
+    "module": "QatlibQuantumCircuits.Papers.DecoheredZx25.DecoheredEntries",
+    "note": "Inserting a computational basis projector and reading the output\ndiagonal gives the squared modulus of the corresponding matrix entry.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DecoheredZx25"
+      }
+    ],
+    "statement": "theorem decohered_pure_entry : ∀ {X : Type u_1} {Y : Type u_2} [inst : Fintype X] [inst_1 : DecidableEq X] (pureMap : Matrix Y X ℂ) (x : X) (y : Y),\n  (pureMap * Matrix.single x x 1 * pureMap.conjTranspose) y y = ↑(Complex.normSq (pureMap y x))",
+    "statement_sha256": "e76e4132e83e2fe5038cb41554d313597d1a510cb91410874ae0815a3b0cc2d6"
+  },
   "QatlibQuantumCircuits.DepthOpt12.balanced_iff": {
     "file": "QatlibQuantumCircuits/Papers/DepthOpt12/MeetInMiddle.lean",
     "module": "QatlibQuantumCircuits.Papers.DepthOpt12.MeetInMiddle",
@@ -1342,6 +1358,54 @@
     "statement": "theorem word_entries : ∀ {R : Type u_1} [inst : Ring R] (S : Subring R) {a i : R},\n  a ∈ S →\n    i ∈ S →\n      ∀ (word : List QatlibQuantumCircuits.ExactSingle12.Gate) (r c : Fin 2),\n        (List.map (QatlibQuantumCircuits.ExactSingle12.gateMatrix a i) word).prod r c ∈ S",
     "statement_sha256": "e6d365af4a9790d6c09b2bee8a0121ed811041a2682737a1e33728b575405ed8"
   },
+  "QatlibQuantumCircuits.ExhaustZx25.candidates_monotone": {
+    "file": "QatlibQuantumCircuits/Papers/ExhaustZx25/BoundedRewrite.lean",
+    "module": "QatlibQuantumCircuits.Papers.ExhaustZx25.BoundedRewrite",
+    "note": "Increasing the depth bound keeps all previous candidates.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ExhaustZx25"
+      }
+    ],
+    "statement": "theorem candidates_monotone : ∀ {Diagram : Type u_1} [inst : DecidableEq Diagram] (next : Diagram → Finset Diagram) (start : Diagram),\n  Monotone (QatlibQuantumCircuits.ExhaustZx25.candidates next start)",
+    "statement_sha256": "97847d3d113d02292c2f2918abb1c2306162f8503e36d4f6434e850302535ea3"
+  },
+  "QatlibQuantumCircuits.ExhaustZx25.candidates_preserve": {
+    "file": "QatlibQuantumCircuits/Papers/ExhaustZx25/BoundedRewrite.lean",
+    "module": "QatlibQuantumCircuits.Papers.ExhaustZx25.BoundedRewrite",
+    "note": "Every bounded candidate preserves semantics when each individual\nrewrite does.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ExhaustZx25"
+      }
+    ],
+    "statement": "theorem candidates_preserve : ∀ {Diagram : Type u_1} {Value : Type u_2} [inst : DecidableEq Diagram] (next : Diagram → Finset Diagram)\n  (semantics : Diagram → Value),\n  (∀ (d d' : Diagram), d' ∈ next d → semantics d' = semantics d) →\n    ∀ (start : Diagram) (depth : ℕ),\n      ∀ target ∈ QatlibQuantumCircuits.ExhaustZx25.candidates next start depth, semantics target = semantics start",
+    "statement_sha256": "31d430d1c3403ede393c3b8ad95d608d009ec18856abc40de5592568a5f28dc6"
+  },
+  "QatlibQuantumCircuits.ExhaustZx25.exists_best_candidate": {
+    "file": "QatlibQuantumCircuits/Papers/ExhaustZx25/BoundedRewrite.lean",
+    "module": "QatlibQuantumCircuits.Papers.ExhaustZx25.BoundedRewrite",
+    "note": "If at least one bounded candidate is extractable, some extractable\ncandidate attains the best objective value at that depth.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ExhaustZx25"
+      }
+    ],
+    "statement": "theorem exists_best_candidate : ∀ {Diagram : Type u_1} {Cost : Type u_2} [inst : DecidableEq Diagram] [inst_1 : LinearOrder Cost]\n  (next : Diagram → Finset Diagram) (extractable : Diagram → Prop) [inst_2 : DecidablePred extractable]\n  (objective : Diagram → Cost) (start : Diagram) (depth : ℕ),\n  (Finset.filter extractable (QatlibQuantumCircuits.ExhaustZx25.candidates next start depth)).Nonempty →\n    ∃ d ∈ Finset.filter extractable (QatlibQuantumCircuits.ExhaustZx25.candidates next start depth),\n      ∀ other ∈ QatlibQuantumCircuits.ExhaustZx25.candidates next start depth,\n        extractable other → objective d ≤ objective other",
+    "statement_sha256": "4cfdda850cb34effa65f732ac23fdadfb22a35d224c814b3c3f866599a053c21"
+  },
   "QatlibQuantumCircuits.Fallback14.expectedCost_closed": {
     "file": "QatlibQuantumCircuits/Papers/Fallback14/ExpectedCost.lean",
     "module": "QatlibQuantumCircuits.Papers.Fallback14.ExpectedCost",
@@ -1357,6 +1421,38 @@
     ],
     "statement": "theorem expectedCost_closed : ∀ (q c f : ℝ),\n  q ≠ 1 → ∀ (n : ℕ), QatlibQuantumCircuits.Fallback14.expectedCost q c f n = c / (1 - q) + q ^ n * (f - c / (1 - q))",
     "statement_sha256": "3df2b58db6521a4598ffd1a2af74ffc80891217cc6f0f74a08814717ada56c9b"
+  },
+  "QatlibQuantumCircuits.FastEquiv10.reversible_miter_cancel_prefix": {
+    "file": "QatlibQuantumCircuits/Papers/FastEquiv10/ReversibleMiter.lean",
+    "module": "QatlibQuantumCircuits.Papers.FastEquiv10.ReversibleMiter",
+    "note": "Matching leading factors cancel from an inverse-on-the-left miter.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FastEquiv10"
+      }
+    ],
+    "statement": "theorem reversible_miter_cancel_prefix : ∀ {G : Type u_1} [inst : Group G] (common left right : G), (common * left)⁻¹ * (common * right) = left⁻¹ * right",
+    "statement_sha256": "595764bb5a4b49670071e875c1e4ecc8262c684128126bfc5f4ff48048ec0810"
+  },
+  "QatlibQuantumCircuits.FastEquiv10.reversible_miters_iff": {
+    "file": "QatlibQuantumCircuits/Papers/FastEquiv10/ReversibleMiter.lean",
+    "module": "QatlibQuantumCircuits.Papers.FastEquiv10.ReversibleMiter",
+    "note": "Any of the four reversible miters has identity action exactly\nwhen the original two operations agree.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FastEquiv10"
+      }
+    ],
+    "statement": "theorem reversible_miters_iff : ∀ {G : Type u_1} [inst : Group G] (first second : G),\n  (first * second⁻¹ = 1 ↔ first = second) ∧\n    (second⁻¹ * first = 1 ↔ first = second) ∧\n      (second * first⁻¹ = 1 ↔ first = second) ∧ (first⁻¹ * second = 1 ↔ first = second)",
+    "statement_sha256": "831fea8c15d554f139263f6cbeb082727bb387cc4175e97114391b7e2a8414df"
   },
   "QatlibQuantumCircuits.FaultZx26.boundedBy_trans": {
     "file": "QatlibQuantumCircuits/Papers/FaultZx26/WeightedFaults.lean",
@@ -1950,6 +2046,22 @@
     "statement": "theorem traceFidelity_exact : ∀ (qubits : ℕ) (target : Matrix (Fin (2 ^ qubits)) (Fin (2 ^ qubits)) ℂ),\n  target.conjTranspose * target = 1 → QatlibQuantumCircuits.IslandGa21.traceFidelity qubits target target = 1",
     "statement_sha256": "c50e1c22d7ff89f6170970484945696dea0d4f9b29968b926820077611910e61"
   },
+  "QatlibQuantumCircuits.Kindergarten21.cap_cup_id": {
+    "file": "QatlibQuantumCircuits/Papers/Kindergarten21/BellYanking.lean",
+    "module": "QatlibQuantumCircuits.Papers.Kindergarten21.BellYanking",
+    "note": "The cap–cup contraction reproduces the original wire exactly,\nfor each finite computational basis and any semiring of scalars.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Kindergarten21"
+      }
+    ],
+    "statement": "theorem cap_cup_id : ∀ {A : Type u_1} {R : Type u_2} [inst : Fintype A] [inst_1 : DecidableEq A] [inst_2 : Semiring R],\n  QatlibQuantumCircuits.Kindergarten21.capWire * QatlibQuantumCircuits.Kindergarten21.wireCup = 1",
+    "statement_sha256": "8d7300f517faf7038a83cba6c59fcc42d4b5bfbc47ef9f5bcb86101604c9244a"
+  },
   "QatlibQuantumCircuits.LearnSynth23.anchor_invariant": {
     "file": "QatlibQuantumCircuits/Papers/LearnSynth23/PhaseAnchor.lean",
     "module": "QatlibQuantumCircuits.Papers.LearnSynth23.PhaseAnchor",
@@ -2413,6 +2525,22 @@
     ],
     "statement": "theorem success_outscores_failure : ∀ (cap won lost : ℕ),\n  won < cap →\n    lost < cap →\n      QatlibQuantumCircuits.NonCliffRL25.episodeReturn cap lost false <\n        QatlibQuantumCircuits.NonCliffRL25.episodeReturn cap won true",
     "statement_sha256": "c9834523db96df130e7fe60130e1b1b03dd9a1d04302eed82f27d99196002092"
+  },
+  "QatlibQuantumCircuits.OneQubitZx15.move_correction_through_word": {
+    "file": "QatlibQuantumCircuits/Papers/OneQubitZx15/PauliThroughWord.lean",
+    "module": "QatlibQuantumCircuits.Papers.OneQubitZx15.PauliThroughWord",
+    "note": "A local rule that moves an admissible correction through a single\nsyllable, possibly changing both, propagates through any syllable word.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OneQubitZx15"
+      }
+    ],
+    "statement": "theorem move_correction_through_word : ∀ {G : Type u_1} [inst : Monoid G] (correction syllable : G → Prop),\n  (∀ (p v : G), correction p → syllable v → ∃ v' p', syllable v' ∧ correction p' ∧ p * v = v' * p') →\n    ∀ (word : List G),\n      (∀ v ∈ word, syllable v) →\n        ∀ (p : G),\n          correction p →\n            ∃ word' p',\n              word'.length = word.length ∧ (∀ v ∈ word', syllable v) ∧ correction p' ∧ p * word.prod = word'.prod * p'",
+    "statement_sha256": "1b96fb4d1af4f5e49cc7d1d4917fd9b44ef006226eafa7ced0e051707fc6639c"
   },
   "QatlibQuantumCircuits.OneQuery23.diagonal_commute": {
     "file": "QatlibQuantumCircuits/Papers/OneQuery23/DiagonalPhase.lean",
@@ -2942,6 +3070,54 @@
     "statement": "theorem commute_bracket : ∀ {A : Type u_1} [inst : Ring A] (constraints : Set A) (x y : A),\n  (∀ z ∈ constraints, Commute x z) → (∀ z ∈ constraints, Commute y z) → ∀ z ∈ constraints, Commute (x * y - y * x) z",
     "statement_sha256": "6a83589f5d8cb659a4d7c330a55ff667fa4ff2f4a52ef87f51791bf7cd952895"
   },
+  "QatlibQuantumCircuits.RlZx24.discounted_reward_eq": {
+    "file": "QatlibQuantumCircuits/Papers/RlZx24/NodeReward.lean",
+    "module": "QatlibQuantumCircuits.Papers.RlZx24.NodeReward",
+    "note": "The discounted return is determined by the initial and final\nsizes and a geometric sum over the intervening sizes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RlZx24"
+      }
+    ],
+    "statement": "theorem discounted_reward_eq : ∀ {R : Type u_1} [inst : CommRing R] (size : ℕ → R) (discount : R) (steps : ℕ),\n  ∑ i ∈ Finset.range steps, discount ^ i * (size i - size (i + 1)) =\n    size 0 - discount ^ steps * size steps - (1 - discount) * ∑ i ∈ Finset.range steps, discount ^ i * size (i + 1)",
+    "statement_sha256": "aadb5b1d47f3d2bf107c6186e51a4cf0aed96a9ebce4fb790bd7aedc270f343e"
+  },
+  "QatlibQuantumCircuits.RlZx24.node_reward_telescopes": {
+    "file": "QatlibQuantumCircuits/Papers/RlZx24/NodeReward.lean",
+    "module": "QatlibQuantumCircuits.Papers.RlZx24.NodeReward",
+    "note": "On a finite trajectory the sum of undiscounted changes in node\ncount is exactly the reduction from the initial to the final diagram.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RlZx24"
+      }
+    ],
+    "statement": "theorem node_reward_telescopes : ∀ (size : ℕ → ℕ) (steps : ℕ), ∑ i ∈ Finset.range steps, (↑(size i) - ↑(size (i + 1))) = ↑(size 0) - ↑(size steps)",
+    "statement_sha256": "e42ebc8b4aa312884dc9939dff89e00ca929fad4573b823ce6f02c5b291c3a20"
+  },
+  "QatlibQuantumCircuits.RlZx24.reward_order_iff": {
+    "file": "QatlibQuantumCircuits/Papers/RlZx24/NodeReward.lean",
+    "module": "QatlibQuantumCircuits.Papers.RlZx24.NodeReward",
+    "note": "For trajectories of the same initial size, a larger undiscounted\nreturn is equivalent to a smaller final size.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RlZx24"
+      }
+    ],
+    "statement": "theorem reward_order_iff : ∀ {first second : ℕ → ℕ} {m n : ℕ},\n  first 0 = second 0 →\n    (∑ i ∈ Finset.range m, (↑(first i) - ↑(first (i + 1))) ≤ ∑ i ∈ Finset.range n, (↑(second i) - ↑(second (i + 1))) ↔\n      second n ≤ first m)",
+    "statement_sha256": "ad347bb64942cb7a433206eab0137f3c97ca4de425de643c4a57d0a661bb1fd9"
+  },
   "QatlibQuantumCircuits.RoutedPhase20.commute_gadget": {
     "file": "QatlibQuantumCircuits/Papers/RoutedPhase20/GadgetConjugation.lean",
     "module": "QatlibQuantumCircuits.Papers.RoutedPhase20.GadgetConjugation",
@@ -3310,6 +3486,38 @@
     "statement": "theorem symmetrizer_idempotent : ∀ {R : Type u_1} {G : Type u_2} {V : Type u_3} [inst : CommRing R] [inst_1 : Group G] [inst_2 : Fintype G]\n  [inst_3 : AddCommGroup V] [inst_4 : Module R V] [inst_5 : Invertible ↑(Fintype.card G)]\n  (action : Representation R G V), action.averageMap ∘ₗ action.averageMap = action.averageMap",
     "statement_sha256": "1d22d24bb7ec02602a45f85cb82a83e866eb1f96f730ffd130656ff1573f9644"
   },
+  "QatlibQuantumCircuits.StabThesis16.scalarForm_injective": {
+    "file": "QatlibQuantumCircuits/Papers/StabThesis16/ScalarNormalForm.lean",
+    "module": "QatlibQuantumCircuits.Papers.StabThesis16.ScalarNormalForm",
+    "note": "Equality of nonzero scalar normal forms forces both their integral\nexponents and their chosen phase indices to coincide.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabThesis16"
+      }
+    ],
+    "statement": "theorem scalarForm_injective : Function.Injective fun p => QatlibQuantumCircuits.StabThesis16.scalarForm p.1 p.2",
+    "statement_sha256": "adc05d0ab4e225eb4e3677764d2a4db236726d938095f649fb7a0ef5341d87fb"
+  },
+  "QatlibQuantumCircuits.StabThesis16.scalarForm_norm": {
+    "file": "QatlibQuantumCircuits/Papers/StabThesis16/ScalarNormalForm.lean",
+    "module": "QatlibQuantumCircuits.Papers.StabThesis16.ScalarNormalForm",
+    "note": "The norm recovers the positive magnitude term, independently of\nthe phase index.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabThesis16"
+      }
+    ],
+    "statement": "theorem scalarForm_norm : ∀ (exponent : ℤ) (phase : Fin 8), ‖QatlibQuantumCircuits.StabThesis16.scalarForm exponent phase‖ = √2 ^ exponent",
+    "statement_sha256": "5a7befb88860c7140f9eacae19023fd9712d5e7c334e438dc113bff9bcc8febf"
+  },
   "QatlibQuantumCircuits.SymTdd23.normalize_reconstruct": {
     "file": "QatlibQuantumCircuits/Papers/SymTdd23/LocalFactors.lean",
     "module": "QatlibQuantumCircuits.Papers.SymTdd23.LocalFactors",
@@ -3597,5 +3805,37 @@
     ],
     "statement": "theorem remove_identity : ∀ {Input : Type u_1} {Output : Type u_2} (before : Matrix Bool Input ℂ) (after : Matrix Output Bool ℂ),\n  after * QatlibQuantumCircuits.Zx.wire (Complex.exp 0) * before = after * before",
     "statement_sha256": "31fa294d37dc93aca385da1c5bc727590424b0514976b69eccc18515b87020be"
+  },
+  "QatlibQuantumCircuits.ZxFlow26.signed_web_comp": {
+    "file": "QatlibQuantumCircuits/Papers/ZxFlow26/WebComposition.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxFlow26.WebComposition",
+    "note": "Matrices intertwining a common intermediate action compose, and\nthe scalar signs multiply.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxFlow26"
+      }
+    ],
+    "statement": "theorem signed_web_comp : ∀ {I : Type u_1} {M : Type u_2} {O : Type u_3} {R : Type u_4} [inst : CommSemiring R] [inst_1 : Fintype I]\n  [inst_2 : Fintype M] [inst_3 : Fintype O] (first : Matrix M I R) (second : Matrix O M R) (input : Matrix I I R)\n  (middle : Matrix M M R) (output : Matrix O O R) (a b : R),\n  middle * first = a • (first * input) →\n    output * second = b • (second * middle) → output * (second * first) = (b * a) • (second * first * input)",
+    "statement_sha256": "6f413a41f78f23bf2efd423a5876fce46c773efb1a8b17391f823898819c2591"
+  },
+  "QatlibQuantumCircuits.ZxFlow26.transpose_y_sign": {
+    "file": "QatlibQuantumCircuits/Papers/ZxFlow26/WebComposition.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxFlow26.WebComposition",
+    "note": "Bending a single Y action transposes its matrix and introduces\nthe sign used by the source on an input or internal wire.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxFlow26"
+      }
+    ],
+    "statement": "theorem transpose_y_sign : QatlibQuantumCircuits.ZxFlow26.pauliY.transpose = -QatlibQuantumCircuits.ZxFlow26.pauliY",
+    "statement_sha256": "8cb77c109930e33c32ce98f1fe04bbe4d103aaddf0aeb21fc84928b4d8708d25"
   }
 }
