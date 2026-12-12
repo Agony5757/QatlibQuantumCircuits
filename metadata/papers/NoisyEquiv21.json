@@ -1,0 +1,112 @@
+{
+  "id": "NoisyEquiv21",
+  "cite_key": "NoisyEquiv21",
+  "title": "Approximate Equivalence Checking of Noisy Quantum Circuits",
+  "authors": [
+    "Xin Hong",
+    "Mingsheng Ying",
+    "Yuan Feng",
+    "Xiangzhen Zhou",
+    "Sanjiang Li"
+  ],
+  "year": "2021",
+  "arxiv_id": "2103.11595",
+  "summary": "Checks approximate equivalence of noisy circuits using Jamiolkowski fidelity and tensor contraction.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2103.11595v2",
+    "version": "v2",
+    "sha256": "a28d745baeeca01e020759040c17b5f0f7f1d6dedc9bd98c66d8f9abc43df71e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III, ease of calculation, and §IV.A, trace reconstruction",
+      "statement": "For a unitary reference, Jamiolkowski fidelity is a sum of squared normalized traces of relative Kraus operators.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, approximate checking and tensor algorithms",
+      "statement": "The paper analyzes contraction strategies over noisy circuits with different noise patterns, including their time and scaling.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.NoisyEquiv21.bell_overlap_eq_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "The finite equal-index Bell contraction evaluates to the normalized trace for every square matrix."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.NoisyEquiv21.fidelity_eq_trace_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Squaring and summing these contractions gives the exact trace formula. The channel-to-Choi and measurement interpretation is separate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "For a unitary reference, Jamiolkowski fidelity is a sum of squared normalized traces of relative Kraus operators. The paper analyzes contraction strategies over noisy circuits with different noise patterns, including their time and scaling.",
+      "boundary": "§III, ease of calculation, and §IV.A, trace reconstruction. The finite equal-index Bell contraction evaluates to the normalized trace for every square matrix. Squaring and summing these contractions gives the exact trace formula. The channel-to-Choi and measurement interpretation is separate. §§III–V, approximate checking and tensor algorithms. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NoisyEquiv21.bell_overlap_eq_trace",
+          "coverage": "restricted",
+          "note": "The finite equal-index Bell contraction evaluates to the normalized trace for every square matrix."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NoisyEquiv21.fidelity_eq_trace_sum",
+          "coverage": "restricted",
+          "note": "Squaring and summing these contractions gives the exact trace formula. The channel-to-Choi and measurement interpretation is separate."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper analyzes contraction strategies over noisy circuits with different noise patterns, including their time and scaling.",
+      "boundary": "§§III–V, approximate checking and tensor algorithms. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "For a unitary reference, Jamiolkowski fidelity is a sum of squared normalized traces of relative Kraus operators. The paper analyzes contraction strategies over noisy circuits with different noise patterns, including their time and scaling.",
+      "boundary": "§III, ease of calculation, and §IV.A, trace reconstruction. The finite equal-index Bell contraction evaluates to the normalized trace for every square matrix. Squaring and summing these contractions gives the exact trace formula. The channel-to-Choi and measurement interpretation is separate. §§III–V, approximate checking and tensor algorithms. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NoisyEquiv21.bell_overlap_eq_trace",
+          "coverage": "restricted",
+          "note": "The finite equal-index Bell contraction evaluates to the normalized trace for every square matrix."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NoisyEquiv21.fidelity_eq_trace_sum",
+          "coverage": "restricted",
+          "note": "Squaring and summing these contractions gives the exact trace formula. The channel-to-Choi and measurement interpretation is separate."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper analyzes contraction strategies over noisy circuits with different noise patterns, including their time and scaling.",
+      "boundary": "§§III–V, approximate checking and tensor algorithms. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "2b9f138b39c1c9cf73497c0b94355c7e413052c1"
+  }
+}

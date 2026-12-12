@@ -1,0 +1,129 @@
+{
+  "id": "LevelCompact08",
+  "cite_key": "LevelCompact08",
+  "title": "Quantum Circuit Simplification and Level Compaction",
+  "authors": [
+    "Dmitri Maslov",
+    "Gerhard W. Dueck",
+    "D. Michael Miller",
+    "Camille Negrevergne"
+  ],
+  "year": "2008",
+  "arxiv_id": "quant-ph/0604001",
+  "doi": "10.1109/tcad.2007.911334",
+  "summary": "Uses identity templates to simplify and compact quantum gate sequences.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/0604001v2",
+    "version": "v2",
+    "sha256": "5964ffc59162bee79914afa7c120844ab5ec88b3df37ad7e36c61c9c643eb2e3"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Appendix A, Lemmas 1, 3–4",
+      "statement": "The inverse gate word is obtained by inverting and reversing its gates; identity words give equivalent rewrites and can be cyclically rotated.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§2–5, template search, compacting procedure and costs",
+      "statement": "The paper builds templates and compares their circuit-depth and gate-cost performance.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.LevelCompact08.reverse_inverse_prod",
+      "claims": [
+        "c001"
+      ],
+      "note": "The reversed inverses of any group-valued word produce the exact inverse."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.LevelCompact08.substitute_identity_template",
+      "claims": [
+        "c001"
+      ],
+      "note": "Replacing a prefix of an identity template by the reversed inverse suffix preserves the word product in all surrounding words."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.LevelCompact08.rotate_identity_template",
+      "claims": [
+        "c001"
+      ],
+      "note": "Rotating either split of an identity word preserves its product."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The inverse gate word is obtained by inverting and reversing its gates; identity words give equivalent rewrites and can be cyclically rotated. The paper builds templates and compares their circuit-depth and gate-cost performance.",
+      "boundary": "Appendix A, Lemmas 1, 3–4. The reversed inverses of any group-valued word produce the exact inverse. Replacing a prefix of an identity template by the reversed inverse suffix preserves the word product in all surrounding words. Rotating either split of an identity word preserves its product. §§2–5, template search, compacting procedure and costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.LevelCompact08.reverse_inverse_prod",
+          "coverage": "full",
+          "note": "The reversed inverses of any group-valued word produce the exact inverse."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.LevelCompact08.rotate_identity_template",
+          "coverage": "full",
+          "note": "Rotating either split of an identity word preserves its product."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.LevelCompact08.substitute_identity_template",
+          "coverage": "full",
+          "note": "Replacing a prefix of an identity template by the reversed inverse suffix preserves the word product in all surrounding words."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper builds templates and compares their circuit-depth and gate-cost performance.",
+      "boundary": "§§2–5, template search, compacting procedure and costs. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The inverse gate word is obtained by inverting and reversing its gates; identity words give equivalent rewrites and can be cyclically rotated. The paper builds templates and compares their circuit-depth and gate-cost performance.",
+      "boundary": "Appendix A, Lemmas 1, 3–4. The reversed inverses of any group-valued word produce the exact inverse. Replacing a prefix of an identity template by the reversed inverse suffix preserves the word product in all surrounding words. Rotating either split of an identity word preserves its product. §§2–5, template search, compacting procedure and costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.LevelCompact08.reverse_inverse_prod",
+          "coverage": "full",
+          "note": "The reversed inverses of any group-valued word produce the exact inverse."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.LevelCompact08.rotate_identity_template",
+          "coverage": "full",
+          "note": "Rotating either split of an identity word preserves its product."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.LevelCompact08.substitute_identity_template",
+          "coverage": "full",
+          "note": "Replacing a prefix of an identity template by the reversed inverse suffix preserves the word product in all surrounding words."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper builds templates and compares their circuit-depth and gate-cost performance.",
+      "boundary": "§§2–5, template search, compacting procedure and costs. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "2b9f138b39c1c9cf73497c0b94355c7e413052c1"
+  }
+}

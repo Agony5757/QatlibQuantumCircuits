@@ -1,0 +1,106 @@
+{
+  "id": "CliffordZx18",
+  "cite_key": "CliffordZx18",
+  "title": "A Complete Axiomatisation of the ZX-Calculus for Clifford+T Quantum Mechanics",
+  "authors": [
+    "Emmanuel Jeandel",
+    "Simon Perdrix",
+    "Renaud Vilmart"
+  ],
+  "year": "2018",
+  "arxiv_id": "1705.11151",
+  "summary": "Presents a complete Clifford+T ZX axiomatisation and describes the coefficient ring of its matrix semantics.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1705.11151v2",
+    "version": "v2",
+    "sha256": "8d6534fcea273443f84fd7a20fe196243f0679d3568bcd7cafdc34b550b23495"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§5.1, dyadic coefficients and four powers of the T phase",
+      "statement": "The ring extension is represented by linear combinations of the first four powers of the T phase over the dyadic rationals.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1 and §5, axiom completeness and interpretations",
+      "statement": "The paper proves completeness by translating to and from an extension of the ZW calculus.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CliffordZx18.omega_pow_four",
+      "claims": [
+        "c001"
+      ],
+      "note": "The fourth power of the exact exponential T phase is minus one."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CliffordZx18.omega_pow_reduce",
+      "claims": [
+        "c001"
+      ],
+      "note": "Division by four reduces every nonnegative power to one of the four generating powers with a sign. Uniqueness and the diagram representation of every matrix remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The ring extension is represented by linear combinations of the first four powers of the T phase over the dyadic rationals. The paper proves completeness by translating to and from an extension of the ZW calculus.",
+      "boundary": "§5.1, dyadic coefficients and four powers of the T phase. The fourth power of the exact exponential T phase is minus one. Division by four reduces every nonnegative power to one of the four generating powers with a sign. Uniqueness and the diagram representation of every matrix remain open. Theorem 1 and §5, axiom completeness and interpretations. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CliffordZx18.omega_pow_four",
+          "coverage": "restricted",
+          "note": "The fourth power of the exact exponential T phase is minus one."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CliffordZx18.omega_pow_reduce",
+          "coverage": "restricted",
+          "note": "Division by four reduces every nonnegative power to one of the four generating powers with a sign. Uniqueness and the diagram representation of every matrix remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The stated classification and axiom completeness are algebraic with no asymptotic algorithm target."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The ring extension is represented by linear combinations of the first four powers of the T phase over the dyadic rationals. The paper proves completeness by translating to and from an extension of the ZW calculus.",
+      "boundary": "§5.1, dyadic coefficients and four powers of the T phase. The fourth power of the exact exponential T phase is minus one. Division by four reduces every nonnegative power to one of the four generating powers with a sign. Uniqueness and the diagram representation of every matrix remain open. Theorem 1 and §5, axiom completeness and interpretations. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CliffordZx18.omega_pow_four",
+          "coverage": "restricted",
+          "note": "The fourth power of the exact exponential T phase is minus one."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CliffordZx18.omega_pow_reduce",
+          "coverage": "restricted",
+          "note": "Division by four reduces every nonnegative power to one of the four generating powers with a sign. Uniqueness and the diagram representation of every matrix remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not assign gate-count, depth or workspace targets to its expressive completeness result."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "2b9f138b39c1c9cf73497c0b94355c7e413052c1"
+  }
+}

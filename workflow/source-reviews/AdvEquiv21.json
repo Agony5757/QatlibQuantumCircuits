@@ -1,0 +1,73 @@
+{
+  "paper_id": "AdvEquiv21",
+  "source_sha256": "0c840c33a07a631be054254d03ccaf1b8120610811d9ab928c74518c732e0816",
+  "library_commit": "2b9f138b39c1c9cf73497c0b94355c7e413052c1",
+  "consumer": "verification/Batch15Consumer.lean",
+  "source_version": "2004.08420v2",
+  "dimensions": {
+    "math": {
+      "target": "Composing a circuit with the inverse reference circuit gives an identity when their action agrees, with a scalar identity when equality is up to global phase. The paper chooses cancellation-sensitive comparison orders, combines structural checks with simulations and compares runtime and decision diagram size.",
+      "boundary": "§IV.A, reversible miter and Fig. 8. For a unitary reference matrix and a fixed scalar, the relative adjoint product is the corresponding scalar identity exactly when the two matrices differ by that scalar. §§IV–V, decision diagrams and simulation strategy. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.AdvEquiv21.adjoint_miter_iff": {
+              "coverage": "full",
+              "note": "For a unitary reference matrix and a fixed scalar, the relative adjoint product is the corresponding scalar identity exactly when the two matrices differ by that scalar."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper chooses cancellation-sensitive comparison orders, combines structural checks with simulations and compares runtime and decision diagram size.",
+      "boundary": "§§IV–V, decision diagrams and simulation strategy. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Composing a circuit with the inverse reference circuit gives an identity when their action agrees, with a scalar identity when equality is up to global phase. The paper chooses cancellation-sensitive comparison orders, combines structural checks with simulations and compares runtime and decision diagram size.",
+      "boundary": "§IV.A, reversible miter and Fig. 8. For a unitary reference matrix and a fixed scalar, the relative adjoint product is the corresponding scalar identity exactly when the two matrices differ by that scalar. §§IV–V, decision diagrams and simulation strategy. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.AdvEquiv21.adjoint_miter_iff": {
+              "coverage": "full",
+              "note": "For a unitary reference matrix and a fixed scalar, the relative adjoint product is the corresponding scalar identity exactly when the two matrices differ by that scalar."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper chooses cancellation-sensitive comparison orders, combines structural checks with simulations and compares runtime and decision diagram size.",
+      "boundary": "§§IV–V, decision diagrams and simulation strategy. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

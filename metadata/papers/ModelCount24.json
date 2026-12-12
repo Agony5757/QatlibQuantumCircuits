@@ -1,0 +1,145 @@
+{
+  "id": "ModelCount24",
+  "cite_key": "ModelCount24",
+  "title": "Equivalence Checking of Quantum Circuits by Model Counting",
+  "authors": [
+    "Jingyi Mei",
+    "Tim Coopmans",
+    "Marcello Bonsangue",
+    "Alfons Laarman"
+  ],
+  "year": "2024",
+  "arxiv_id": "2403.18813",
+  "summary": "Reduces quantum circuit equivalence checking to weighted model counting through Pauli-basis conjugation.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2403.18813v1",
+    "version": "v1",
+    "sha256": "983b355f0c2ee2080160e1a199ec957176cadc38a955fdf14e54ce18f46bd05e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3 Theorem 1, equivalence via single-wire X and Z conjugations",
+      "statement": "Two unitary matrices agree up to global phase exactly when the conjugated single-wire X and Z matrices agree at every wire.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Proposition 1 and §§4–6",
+      "statement": "The source proves that weighted model counts reproduce Pauli coefficients and evaluates the resulting decision procedure.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ModelCount24.scalar_of_pauli_commute",
+      "claims": [
+        "c001"
+      ],
+      "note": "The finite computational-basis commutant of all coordinate flips and sign gates is precisely scalar in the required direction."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ModelCount24.phase_equiv_iff_pauli_conjugates",
+      "claims": [
+        "c001"
+      ],
+      "note": "For the two unitary matrices expressed on a finite Boolean computational basis, the theorem proves both directions and obtains a single scalar of norm squared one."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ModelCount24.scalar_of_pauli_actions",
+      "claims": [
+        "c001"
+      ],
+      "note": "The entrywise form of the local X and Z tests implies a scalar matrix by eliminating all off-diagonal entries and connecting the diagonal along bit flips."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ModelCount24.phase_equiv_of_pauli_conjugates",
+      "claims": [
+        "c001"
+      ],
+      "note": "The common conjugation images give a scalar relative unitary of modulus one, proving the implication from agreement on the generators."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Two unitary matrices agree up to global phase exactly when the conjugated single-wire X and Z matrices agree at every wire. The source proves that weighted model counts reproduce Pauli coefficients and evaluates the resulting decision procedure.",
+      "boundary": "§3 Theorem 1, equivalence via single-wire X and Z conjugations. The finite computational-basis commutant of all coordinate flips and sign gates is precisely scalar in the required direction. For the two unitary matrices expressed on a finite Boolean computational basis, the theorem proves both directions and obtains a single scalar of norm squared one. Proposition 1 and §§4–6. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ModelCount24.phase_equiv_iff_pauli_conjugates",
+          "coverage": "full",
+          "note": "For the two unitary matrices expressed on a finite Boolean computational basis, the theorem proves both directions and obtains a single scalar of norm squared one."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ModelCount24.phase_equiv_of_pauli_conjugates",
+          "coverage": "restricted",
+          "note": "The common conjugation images give a scalar relative unitary of modulus one, proving the implication from agreement on the generators."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ModelCount24.scalar_of_pauli_actions",
+          "coverage": "restricted",
+          "note": "The entrywise form of the local X and Z tests implies a scalar matrix by eliminating all off-diagonal entries and connecting the diagonal along bit flips."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ModelCount24.scalar_of_pauli_commute",
+          "coverage": "full",
+          "note": "The finite computational-basis commutant of all coordinate flips and sign gates is precisely scalar in the required direction."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source proves that weighted model counts reproduce Pauli coefficients and evaluates the resulting decision procedure.",
+      "boundary": "Proposition 1 and §§4–6. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Two unitary matrices agree up to global phase exactly when the conjugated single-wire X and Z matrices agree at every wire. The source proves that weighted model counts reproduce Pauli coefficients and evaluates the resulting decision procedure.",
+      "boundary": "§3 Theorem 1, equivalence via single-wire X and Z conjugations. The finite computational-basis commutant of all coordinate flips and sign gates is precisely scalar in the required direction. For the two unitary matrices expressed on a finite Boolean computational basis, the theorem proves both directions and obtains a single scalar of norm squared one. Proposition 1 and §§4–6. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ModelCount24.phase_equiv_iff_pauli_conjugates",
+          "coverage": "full",
+          "note": "For the two unitary matrices expressed on a finite Boolean computational basis, the theorem proves both directions and obtains a single scalar of norm squared one."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ModelCount24.phase_equiv_of_pauli_conjugates",
+          "coverage": "restricted",
+          "note": "The common conjugation images give a scalar relative unitary of modulus one, proving the implication from agreement on the generators."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ModelCount24.scalar_of_pauli_actions",
+          "coverage": "restricted",
+          "note": "The entrywise form of the local X and Z tests implies a scalar matrix by eliminating all off-diagonal entries and connecting the diagonal along bit flips."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ModelCount24.scalar_of_pauli_commute",
+          "coverage": "full",
+          "note": "The finite computational-basis commutant of all coordinate flips and sign gates is precisely scalar in the required direction."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source proves that weighted model counts reproduce Pauli coefficients and evaluates the resulting decision procedure.",
+      "boundary": "Proposition 1 and §§4–6. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "2b9f138b39c1c9cf73497c0b94355c7e413052c1"
+  }
+}
