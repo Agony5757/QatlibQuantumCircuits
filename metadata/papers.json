@@ -1448,6 +1448,23 @@
     "title": "Optimized experiment design and analysis for fully randomized benchmarking",
     "year": "2026"
   },
+  "GateDepRb18": {
+    "arxiv_id": "1703.09835",
+    "authors": [
+      "Joel J. Wallman"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.22331/q-2018-01-29-47",
+    "file": "metadata/papers/GateDepRb18.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.GateDepRb18.ResidualProduct"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized benchmarking with gate-dependent noise",
+    "year": "2018"
+  },
   "GateLimit21": {
     "arxiv_id": "2109.06770",
     "authors": [
@@ -1757,6 +1774,24 @@
     "title": "Quantum Circuit Equivalence Checking: A Tractable Bridge From Unitary to Hybrid Circuits",
     "year": "2025"
   },
+  "HybridRb20": {
+    "arxiv_id": "2011.01585",
+    "authors": [
+      "Elena Ferraro",
+      "Marco De Michielis"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1038/s41598-020-74817-z",
+    "file": "metadata/papers/HybridRb20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.HybridRb20.EpcDifferences"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "On the robustness of the hybrid qubit computational gates through simulated randomized benchmarking protocols",
+    "year": "2020"
+  },
   "HybridReward25": {
     "arxiv_id": "2507.16641",
     "authors": [
@@ -1868,6 +1903,24 @@
     "title": "Kindergarden quantum mechanics graduates (...or how I learned to stop gluing LEGO together and love the ZX-calculus)",
     "year": "2021"
   },
+  "LeakageRb15": {
+    "arxiv_id": "1505.00580",
+    "authors": [
+      "T. Chasseur",
+      "F. K. Wilhelm"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.92.042333",
+    "file": "metadata/papers/LeakageRb15.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.LeakageRb15.TwoPopulations"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "A complete Randomized Benchmarking Protocol accounting for Leakage Errors",
+    "year": "2015"
+  },
   "LearnSynth23": {
     "arxiv_id": "2306.05622",
     "authors": [
@@ -1944,6 +1997,25 @@
     "theorems": 3,
     "title": "Manjushri: A Tool for Equivalence Checking of Quantum Circuits",
     "year": "2026"
+  },
+  "MbqcRb16": {
+    "arxiv_id": "1605.08053",
+    "authors": [
+      "Rafael N. Alexander",
+      "Peter S. Turner",
+      "Stephen D. Bartlett"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.94.032303",
+    "file": "metadata/papers/MbqcRb16.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.MbqcRb16.ClusterMeasurement"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized benchmarking in measurement-based quantum computing",
+    "year": "2016"
   },
   "MeierRb18": {
     "arxiv_id": "1811.10040",
@@ -2780,6 +2852,38 @@
     "title": "QFAST: Conflating Search and Numerical Optimization for Scalable Quantum Circuit Synthesis",
     "year": "2021"
   },
+  "QiteRc22": {
+    "arxiv_id": "2104.08785",
+    "authors": [
+      "Jean-Loup Ville",
+      "Alexis Morvan",
+      "Akel Hashim",
+      "Ravi K. Naik",
+      "Marie Lu",
+      "Bradley Mitchell",
+      "John-Mark Kreikebaum",
+      "Kevin P. O'Brien",
+      "Joel J. Wallman",
+      "Ian Hincks",
+      "Joseph Emerson",
+      "Ethan Smith",
+      "Ed Younis",
+      "Costin Iancu",
+      "David I. Santiago",
+      "Irfan Siddiqi"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevresearch.4.033140",
+    "file": "metadata/papers/QiteRc22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QiteRc22.RescaledObservable"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Leveraging Randomized Compiling for the QITE Algorithm",
+    "year": "2022"
+  },
   "Qsyn24": {
     "arxiv_id": "2405.07197",
     "authors": [
@@ -3565,6 +3669,26 @@
     "title": "The ZX-calculus is complete for stabilizer quantum mechanics",
     "year": "2014"
   },
+  "SteaneRc23": {
+    "arxiv_id": "2303.06846",
+    "authors": [
+      "Aditya Jain",
+      "Pavithran Iyer",
+      "Stephen D. Bartlett",
+      "Joseph Emerson"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevresearch.5.033049",
+    "file": "metadata/papers/SteaneRc23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SteaneRc23.CoherentPair"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Improved quantum error correction with randomized compiling",
+    "year": "2023"
+  },
   "Superconduct21": {
     "arxiv_id": "2010.00215",
     "authors": [
@@ -3882,6 +4006,25 @@
     "title": "High-Performance Exact Synthesis of Two-Qubit Quantum Circuits",
     "year": "2026"
   },
+  "UnitaryCorr22": {
+    "arxiv_id": "2104.04352",
+    "authors": [
+      "Matthew Girling",
+      "Cristina Cirstoiu",
+      "David Jennings"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevresearch.4.023041",
+    "file": "metadata/papers/UnitaryCorr22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.UnitaryCorr22.BasisInvariance"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Estimation of correlations and non-separability in quantum channels via unitarity benchmarking",
+    "year": "2022"
+  },
   "UniversalZx17": {
     "arxiv_id": "1706.09877",
     "authors": [
@@ -3898,6 +4041,28 @@
     "theorems": 3,
     "title": "A universal completion of the ZX-calculus",
     "year": "2017"
+  },
+  "VqeZne23": {
+    "arxiv_id": "2212.11198",
+    "authors": [
+      "Tomochika Kurita",
+      "Hammam Qassim",
+      "Masatoshi Ishii",
+      "Hirotaka Oshima",
+      "Shintaro Sato",
+      "Joseph Emerson"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.22331/q-2023-11-20-1184",
+    "file": "metadata/papers/VqeZne23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.VqeZne23.TwoNoiseLevels"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Synergetic quantum error mitigation by randomized compiling and zero-noise extrapolation for the variational quantum eigensolver",
+    "year": "2023"
   },
   "VyZx22": {
     "arxiv_id": "2205.05781",

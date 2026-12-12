@@ -1,0 +1,111 @@
+{
+  "id": "MbqcRb16",
+  "cite_key": "MbqcRb16",
+  "title": "Randomized benchmarking in measurement-based quantum computing",
+  "authors": [
+    "Rafael N. Alexander",
+    "Peter S. Turner",
+    "Stephen D. Bartlett"
+  ],
+  "year": "2016",
+  "arxiv_id": "1605.08053",
+  "doi": "10.1103/physreva.94.032303",
+  "summary": "Adapts randomized benchmarking to protocols using measurements of linear cluster states.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1605.08053v2",
+    "version": "v2",
+    "sha256": "e2e31b3f611a22d8db459bb426bfa5daf082b0ab0e808e7332a91238b8f5a61c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Figure 1 and Eqs. (2.11)–(2.12), one-site cluster measurement",
+      "statement": "A single equatorial measurement gives a Hadamard-phase operation and a Pauli-X byproduct determined by the outcome bit.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV and Appendix A, two-design measurement protocols",
+      "statement": "The source gives Clifford and non-Clifford measurement-based gate sets and analyzes their design, noise assumptions and measurement overhead.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.MbqcRb16.positive_outcome",
+      "claims": [
+        "c001"
+      ],
+      "note": "An arbitrary two-component complex input gives the explicit unnormalized Hadamard-phase column in the positive branch."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.MbqcRb16.negative_outcome_swap",
+      "claims": [
+        "c001"
+      ],
+      "note": "The negative branch swaps the two output components exactly. Normalization, multi-site adaptations and full benchmarking noise remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A single equatorial measurement gives a Hadamard-phase operation and a Pauli-X byproduct determined by the outcome bit. The source gives Clifford and non-Clifford measurement-based gate sets and analyzes their design, noise assumptions and measurement overhead.",
+      "boundary": "Figure 1 and Eqs. (2.11)–(2.12), one-site cluster measurement. An arbitrary two-component complex input gives the explicit unnormalized Hadamard-phase column in the positive branch. The negative branch swaps the two output components exactly. Normalization, multi-site adaptations and full benchmarking noise remain open. §§III–IV and Appendix A, two-design measurement protocols. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MbqcRb16.negative_outcome_swap",
+          "coverage": "restricted",
+          "note": "The negative branch swaps the two output components exactly. Normalization, multi-site adaptations and full benchmarking noise remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MbqcRb16.positive_outcome",
+          "coverage": "restricted",
+          "note": "An arbitrary two-component complex input gives the explicit unnormalized Hadamard-phase column in the positive branch."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source gives Clifford and non-Clifford measurement-based gate sets and analyzes their design, noise assumptions and measurement overhead.",
+      "boundary": "§§III–IV and Appendix A, two-design measurement protocols. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A single equatorial measurement gives a Hadamard-phase operation and a Pauli-X byproduct determined by the outcome bit. The source gives Clifford and non-Clifford measurement-based gate sets and analyzes their design, noise assumptions and measurement overhead.",
+      "boundary": "Figure 1 and Eqs. (2.11)–(2.12), one-site cluster measurement. An arbitrary two-component complex input gives the explicit unnormalized Hadamard-phase column in the positive branch. The negative branch swaps the two output components exactly. Normalization, multi-site adaptations and full benchmarking noise remain open. §§III–IV and Appendix A, two-design measurement protocols. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MbqcRb16.negative_outcome_swap",
+          "coverage": "restricted",
+          "note": "The negative branch swaps the two output components exactly. Normalization, multi-site adaptations and full benchmarking noise remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MbqcRb16.positive_outcome",
+          "coverage": "restricted",
+          "note": "An arbitrary two-component complex input gives the explicit unnormalized Hadamard-phase column in the positive branch."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source gives Clifford and non-Clifford measurement-based gate sets and analyzes their design, noise assumptions and measurement overhead.",
+      "boundary": "§§III–IV and Appendix A, two-design measurement protocols. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "7ad60a42cdfed272e0ddccfd804d4288012e97e8"
+  }
+}

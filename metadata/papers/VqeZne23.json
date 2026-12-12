@@ -1,0 +1,149 @@
+{
+  "id": "VqeZne23",
+  "cite_key": "VqeZne23",
+  "title": "Synergetic quantum error mitigation by randomized compiling and zero-noise extrapolation for the variational quantum eigensolver",
+  "authors": [
+    "Tomochika Kurita",
+    "Hammam Qassim",
+    "Masatoshi Ishii",
+    "Hirotaka Oshima",
+    "Shintaro Sato",
+    "Joseph Emerson"
+  ],
+  "year": "2023",
+  "arxiv_id": "2212.11198",
+  "doi": "10.22331/q-2023-11-20-1184",
+  "summary": "Combines randomized compiling and zero-noise extrapolation for variational energy estimation.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2212.11198v3",
+    "version": "v3",
+    "sha256": "6087666bae1bf162a6cb49517457337eb16d4de126a2c3dd98289837b17e1efb"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Figure 19 and Appendix A.2, Eqs. (6)–(7)",
+      "statement": "Folding with inverse pairs preserves the ideal circuit. Two distinct magnifications give a first-order extrapolation to zero noise.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–5 and Appendix A.2, stochastic noise, estimators and shot budgets",
+      "statement": "The source studies randomized compiling, extrapolation remainders and empirical energy accuracy and budgets in chemistry instances.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.VqeZne23.affine_intercept",
+      "claims": [
+        "c001"
+      ],
+      "note": "The specified weights recover the zero-noise intercept for any affine real response."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.VqeZne23.quadratic_bias",
+      "claims": [
+        "c001"
+      ],
+      "note": "For an exact quadratic response the residual equals minus the quadratic coefficient times both magnifications and the squared noise level."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.VqeZne23.inverse_pairs_preserve_gate",
+      "claims": [
+        "c001"
+      ],
+      "note": "An arbitrary group element survives any number of appended inverse pairs."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Folding with inverse pairs preserves the ideal circuit. Two distinct magnifications give a first-order extrapolation to zero noise. The source studies randomized compiling, extrapolation remainders and empirical energy accuracy and budgets in chemistry instances.",
+      "boundary": "Figure 19 and Appendix A.2, Eqs. (6)–(7). The specified weights recover the zero-noise intercept for any affine real response. For an exact quadratic response the residual equals minus the quadratic coefficient times both magnifications and the squared noise level. An arbitrary group element survives any number of appended inverse pairs. §§3–5 and Appendix A.2, stochastic noise, estimators and shot budgets. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.VqeZne23.affine_intercept",
+          "coverage": "restricted",
+          "note": "The specified weights recover the zero-noise intercept for any affine real response."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.VqeZne23.inverse_pairs_preserve_gate",
+          "coverage": "restricted",
+          "note": "An arbitrary group element survives any number of appended inverse pairs."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.VqeZne23.quadratic_bias",
+          "coverage": "restricted",
+          "note": "For an exact quadratic response the residual equals minus the quadratic coefficient times both magnifications and the squared noise level."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Folding with inverse pairs preserves the ideal circuit. Two distinct magnifications give a first-order extrapolation to zero noise. The source studies randomized compiling, extrapolation remainders and empirical energy accuracy and budgets in chemistry instances.",
+      "boundary": "Figure 19 and Appendix A.2, Eqs. (6)–(7). The specified weights recover the zero-noise intercept for any affine real response. For an exact quadratic response the residual equals minus the quadratic coefficient times both magnifications and the squared noise level. An arbitrary group element survives any number of appended inverse pairs. §§3–5 and Appendix A.2, stochastic noise, estimators and shot budgets. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.VqeZne23.affine_intercept",
+          "coverage": "restricted",
+          "note": "The specified weights recover the zero-noise intercept for any affine real response."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.VqeZne23.inverse_pairs_preserve_gate",
+          "coverage": "restricted",
+          "note": "An arbitrary group element survives any number of appended inverse pairs."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.VqeZne23.quadratic_bias",
+          "coverage": "restricted",
+          "note": "For an exact quadratic response the residual equals minus the quadratic coefficient times both magnifications and the squared noise level."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Folding with inverse pairs preserves the ideal circuit. Two distinct magnifications give a first-order extrapolation to zero noise. The source studies randomized compiling, extrapolation remainders and empirical energy accuracy and budgets in chemistry instances.",
+      "boundary": "Figure 19 and Appendix A.2, Eqs. (6)–(7). The specified weights recover the zero-noise intercept for any affine real response. For an exact quadratic response the residual equals minus the quadratic coefficient times both magnifications and the squared noise level. An arbitrary group element survives any number of appended inverse pairs. §§3–5 and Appendix A.2, stochastic noise, estimators and shot budgets. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.VqeZne23.affine_intercept",
+          "coverage": "restricted",
+          "note": "The specified weights recover the zero-noise intercept for any affine real response."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.VqeZne23.inverse_pairs_preserve_gate",
+          "coverage": "restricted",
+          "note": "An arbitrary group element survives any number of appended inverse pairs."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.VqeZne23.quadratic_bias",
+          "coverage": "restricted",
+          "note": "For an exact quadratic response the residual equals minus the quadratic coefficient times both magnifications and the squared noise level."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source studies randomized compiling, extrapolation remainders and empirical energy accuracy and budgets in chemistry instances.",
+      "boundary": "§§3–5 and Appendix A.2, stochastic noise, estimators and shot budgets. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "7ad60a42cdfed272e0ddccfd804d4288012e97e8"
+  }
+}

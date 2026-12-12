@@ -1,0 +1,124 @@
+{
+  "id": "QiteRc22",
+  "cite_key": "QiteRc22",
+  "title": "Leveraging Randomized Compiling for the QITE Algorithm",
+  "authors": [
+    "Jean-Loup Ville",
+    "Alexis Morvan",
+    "Akel Hashim",
+    "Ravi K. Naik",
+    "Marie Lu",
+    "Bradley Mitchell",
+    "John-Mark Kreikebaum",
+    "Kevin P. O'Brien",
+    "Joel J. Wallman",
+    "Ian Hincks",
+    "Joseph Emerson",
+    "Ethan Smith",
+    "Ed Younis",
+    "Costin Iancu",
+    "David I. Santiago",
+    "Irfan Siddiqi"
+  ],
+  "year": "2022",
+  "arxiv_id": "2104.08785",
+  "doi": "10.1103/physrevresearch.4.033140",
+  "summary": "Combines randomized compiling, cycle benchmarking and observable rescaling in imaginary-time evolution circuits.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2104.08785v2",
+    "version": "v2",
+    "sha256": "2bc2db4ad8a58c8b9bb14809b21dddd25338d3e2b0c55eef78a02c188067b2df"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1)–(2) and (8), Pauli expectation rescaling",
+      "statement": "Dividing by a common attenuation recovers traceless observable expectations in the depolarizing model.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Figures 1–4 and Appendices, cycle benchmarking and physical estimates",
+      "statement": "The paper estimates circuit and observable fidelities, compares hardware data and discusses shot and tomography costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.QiteRc22.uniform_attenuation_rescales",
+      "claims": [
+        "c001"
+      ],
+      "note": "The same nonzero coefficient rescales every linear combination of finite Pauli components with common attenuation."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.QiteRc22.nonuniform_attenuation_residual",
+      "claims": [
+        "c001"
+      ],
+      "note": "When factors differ, the resulting exact residual is the sum weighted by relative deviations. The physical depolarization approximation and process-tomography bounds remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Dividing by a common attenuation recovers traceless observable expectations in the depolarizing model. The paper estimates circuit and observable fidelities, compares hardware data and discusses shot and tomography costs.",
+      "boundary": "Eqs. (1)–(2) and (8), Pauli expectation rescaling. The same nonzero coefficient rescales every linear combination of finite Pauli components with common attenuation. When factors differ, the resulting exact residual is the sum weighted by relative deviations. The physical depolarization approximation and process-tomography bounds remain open. Figures 1–4 and Appendices, cycle benchmarking and physical estimates. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QiteRc22.nonuniform_attenuation_residual",
+          "coverage": "restricted",
+          "note": "When factors differ, the resulting exact residual is the sum weighted by relative deviations. The physical depolarization approximation and process-tomography bounds remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QiteRc22.uniform_attenuation_rescales",
+          "coverage": "restricted",
+          "note": "The same nonzero coefficient rescales every linear combination of finite Pauli components with common attenuation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper estimates circuit and observable fidelities, compares hardware data and discusses shot and tomography costs.",
+      "boundary": "Figures 1–4 and Appendices, cycle benchmarking and physical estimates. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Dividing by a common attenuation recovers traceless observable expectations in the depolarizing model. The paper estimates circuit and observable fidelities, compares hardware data and discusses shot and tomography costs.",
+      "boundary": "Eqs. (1)–(2) and (8), Pauli expectation rescaling. The same nonzero coefficient rescales every linear combination of finite Pauli components with common attenuation. When factors differ, the resulting exact residual is the sum weighted by relative deviations. The physical depolarization approximation and process-tomography bounds remain open. Figures 1–4 and Appendices, cycle benchmarking and physical estimates. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QiteRc22.nonuniform_attenuation_residual",
+          "coverage": "restricted",
+          "note": "When factors differ, the resulting exact residual is the sum weighted by relative deviations. The physical depolarization approximation and process-tomography bounds remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QiteRc22.uniform_attenuation_rescales",
+          "coverage": "restricted",
+          "note": "The same nonzero coefficient rescales every linear combination of finite Pauli components with common attenuation."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper estimates circuit and observable fidelities, compares hardware data and discusses shot and tomography costs.",
+      "boundary": "Figures 1–4 and Appendices, cycle benchmarking and physical estimates. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "7ad60a42cdfed272e0ddccfd804d4288012e97e8"
+  }
+}

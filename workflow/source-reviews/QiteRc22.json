@@ -1,0 +1,81 @@
+{
+  "paper_id": "QiteRc22",
+  "source_sha256": "2bc2db4ad8a58c8b9bb14809b21dddd25338d3e2b0c55eef78a02c188067b2df",
+  "library_commit": "7ad60a42cdfed272e0ddccfd804d4288012e97e8",
+  "consumer": "verification/Batch29Consumer.lean",
+  "source_version": "2104.08785v2",
+  "dimensions": {
+    "math": {
+      "target": "Dividing by a common attenuation recovers traceless observable expectations in the depolarizing model. The paper estimates circuit and observable fidelities, compares hardware data and discusses shot and tomography costs.",
+      "boundary": "Eqs. (1)–(2) and (8), Pauli expectation rescaling. The same nonzero coefficient rescales every linear combination of finite Pauli components with common attenuation. When factors differ, the resulting exact residual is the sum weighted by relative deviations. The physical depolarization approximation and process-tomography bounds remain open. Figures 1–4 and Appendices, cycle benchmarking and physical estimates. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QiteRc22.uniform_attenuation_rescales": {
+              "coverage": "restricted",
+              "note": "The same nonzero coefficient rescales every linear combination of finite Pauli components with common attenuation."
+            },
+            "QatlibQuantumCircuits.QiteRc22.nonuniform_attenuation_residual": {
+              "coverage": "restricted",
+              "note": "When factors differ, the resulting exact residual is the sum weighted by relative deviations. The physical depolarization approximation and process-tomography bounds remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper estimates circuit and observable fidelities, compares hardware data and discusses shot and tomography costs.",
+      "boundary": "Figures 1–4 and Appendices, cycle benchmarking and physical estimates. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Dividing by a common attenuation recovers traceless observable expectations in the depolarizing model. The paper estimates circuit and observable fidelities, compares hardware data and discusses shot and tomography costs.",
+      "boundary": "Eqs. (1)–(2) and (8), Pauli expectation rescaling. The same nonzero coefficient rescales every linear combination of finite Pauli components with common attenuation. When factors differ, the resulting exact residual is the sum weighted by relative deviations. The physical depolarization approximation and process-tomography bounds remain open. Figures 1–4 and Appendices, cycle benchmarking and physical estimates. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QiteRc22.uniform_attenuation_rescales": {
+              "coverage": "restricted",
+              "note": "The same nonzero coefficient rescales every linear combination of finite Pauli components with common attenuation."
+            },
+            "QatlibQuantumCircuits.QiteRc22.nonuniform_attenuation_residual": {
+              "coverage": "restricted",
+              "note": "When factors differ, the resulting exact residual is the sum weighted by relative deviations. The physical depolarization approximation and process-tomography bounds remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper estimates circuit and observable fidelities, compares hardware data and discusses shot and tomography costs.",
+      "boundary": "Figures 1–4 and Appendices, cycle benchmarking and physical estimates. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "SteaneRc23",
+  "cite_key": "SteaneRc23",
+  "title": "Improved quantum error correction with randomized compiling",
+  "authors": [
+    "Aditya Jain",
+    "Pavithran Iyer",
+    "Stephen D. Bartlett",
+    "Joseph Emerson"
+  ],
+  "year": "2023",
+  "arxiv_id": "2303.06846",
+  "doi": "10.1103/physrevresearch.5.033049",
+  "summary": "Investigates improvement in concatenated Steane error correction from randomized compilation of coherent noise.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2303.06846v1",
+    "version": "v1",
+    "sha256": "9139facc7c52d2649b4551f8036c321657a94335a90cfbe1cc261590419c42c3"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II A, Eq. (1), sign-paired rotation terms",
+      "statement": "Pauli twirling removes the off-diagonal coherent terms in an operator expansion.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, logical improvements and concatenation cost",
+      "statement": "The source analyzes logical-error rates, noise-axis dependence and the resource implications of concatenating the Steane code.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SteaneRc23.coherent_pair_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two opposite sign conjugation factors cancel the mixed terms in any ring, giving a pairwise algebraic instance."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SteaneRc23.rotation_weights",
+      "claims": [
+        "c001"
+      ],
+      "note": "The real squared sine and cosine weights are nonnegative and normalized. The full n-qubit Pauli twirl and logical channel concatenation remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Pauli twirling removes the off-diagonal coherent terms in an operator expansion. The source analyzes logical-error rates, noise-axis dependence and the resource implications of concatenating the Steane code.",
+      "boundary": "§II A, Eq. (1), sign-paired rotation terms. Two opposite sign conjugation factors cancel the mixed terms in any ring, giving a pairwise algebraic instance. The real squared sine and cosine weights are nonnegative and normalized. The full n-qubit Pauli twirl and logical channel concatenation remain open. §§III–V, logical improvements and concatenation cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SteaneRc23.coherent_pair_sum",
+          "coverage": "restricted",
+          "note": "Two opposite sign conjugation factors cancel the mixed terms in any ring, giving a pairwise algebraic instance."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SteaneRc23.rotation_weights",
+          "coverage": "restricted",
+          "note": "The real squared sine and cosine weights are nonnegative and normalized. The full n-qubit Pauli twirl and logical channel concatenation remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source analyzes logical-error rates, noise-axis dependence and the resource implications of concatenating the Steane code.",
+      "boundary": "§§III–V, logical improvements and concatenation cost. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Pauli twirling removes the off-diagonal coherent terms in an operator expansion. The source analyzes logical-error rates, noise-axis dependence and the resource implications of concatenating the Steane code.",
+      "boundary": "§II A, Eq. (1), sign-paired rotation terms. Two opposite sign conjugation factors cancel the mixed terms in any ring, giving a pairwise algebraic instance. The real squared sine and cosine weights are nonnegative and normalized. The full n-qubit Pauli twirl and logical channel concatenation remain open. §§III–V, logical improvements and concatenation cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SteaneRc23.coherent_pair_sum",
+          "coverage": "restricted",
+          "note": "Two opposite sign conjugation factors cancel the mixed terms in any ring, giving a pairwise algebraic instance."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SteaneRc23.rotation_weights",
+          "coverage": "restricted",
+          "note": "The real squared sine and cosine weights are nonnegative and normalized. The full n-qubit Pauli twirl and logical channel concatenation remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source analyzes logical-error rates, noise-axis dependence and the resource implications of concatenating the Steane code.",
+      "boundary": "§§III–V, logical improvements and concatenation cost. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "7ad60a42cdfed272e0ddccfd804d4288012e97e8"
+  }
+}
