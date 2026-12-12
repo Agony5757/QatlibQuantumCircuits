@@ -1,0 +1,81 @@
+{
+  "paper_id": "Barrier24",
+  "source_sha256": "135c6ea61e1d2b160aea2ef2411420ef2331a778388d91fc306f66cd75a974b3",
+  "library_commit": "b6bb4d1e534fc2306f32b5691dfbe9971f13be5b",
+  "consumer": "verification/Batch24Consumer.lean",
+  "source_version": "2408.07591v1",
+  "dimensions": {
+    "math": {
+      "target": "Bounded single-step drift and nonincrease at block boundaries imply that a barrier strictly separated from unsafe states guarantees safety. The paper also constructs certificates by optimization and applies the method to quantum circuits.",
+      "boundary": "Theorem 4.2 and Eqs. (4a)–(4e), k-step hybrid barrier. Euclidean division into complete blocks and the remainder bounds the barrier at every natural time. For an arbitrary trace of time-dependent steps, the initial, separation, state/time drift and block conditions imply absence of unsafe states. Certificate search, Hermitian sums of squares and examples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Barrier24.bounded_barrier_excursion": {
+              "coverage": "full",
+              "note": "Euclidean division into complete blocks and the remainder bounds the barrier at every natural time."
+            },
+            "QatlibQuantumCircuits.Barrier24.hybrid_barrier_safe": {
+              "coverage": "full",
+              "note": "For an arbitrary trace of time-dependent steps, the initial, separation, state/time drift and block conditions imply absence of unsafe states."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper also constructs certificates by optimization and applies the method to quantum circuits.",
+      "boundary": "Certificate search, Hermitian sums of squares and examples. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Bounded single-step drift and nonincrease at block boundaries imply that a barrier strictly separated from unsafe states guarantees safety. The paper also constructs certificates by optimization and applies the method to quantum circuits.",
+      "boundary": "Theorem 4.2 and Eqs. (4a)–(4e), k-step hybrid barrier. Euclidean division into complete blocks and the remainder bounds the barrier at every natural time. For an arbitrary trace of time-dependent steps, the initial, separation, state/time drift and block conditions imply absence of unsafe states. Certificate search, Hermitian sums of squares and examples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Barrier24.bounded_barrier_excursion": {
+              "coverage": "full",
+              "note": "Euclidean division into complete blocks and the remainder bounds the barrier at every natural time."
+            },
+            "QatlibQuantumCircuits.Barrier24.hybrid_barrier_safe": {
+              "coverage": "full",
+              "note": "For an arbitrary trace of time-dependent steps, the initial, separation, state/time drift and block conditions imply absence of unsafe states."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper also constructs certificates by optimization and applies the method to quantum circuits.",
+      "boundary": "Certificate search, Hermitian sums of squares and examples. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

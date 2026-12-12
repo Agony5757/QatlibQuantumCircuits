@@ -70,6 +70,25 @@
     "title": "An Algebraic Axiomatisation of ZX-calculus",
     "year": "2021"
   },
+  "AnalyticZx24": {
+    "arxiv_id": "2201.13250",
+    "authors": [
+      "Quanlong Wang",
+      "Richie Yeung",
+      "Mark Koch"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.22331/q-2024-10-04-1491",
+    "file": "metadata/papers/AnalyticZx24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.AnalyticZx24.SpiderDerivative"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Differentiating and Integrating ZX Diagrams with Applications to Quantum Machine Learning",
+    "year": "2024"
+  },
   "AncillaBudget22": {
     "arxiv_id": "2202.11302",
     "authors": [
@@ -161,6 +180,24 @@
     "theorems": 2,
     "title": "Automated Synthesis of Dynamically Corrected Quantum Gates",
     "year": "2012"
+  },
+  "Barrier24": {
+    "arxiv_id": "2408.07591",
+    "authors": [
+      "Marco Lewis",
+      "Sadegh Soudjani",
+      "Paolo Zuliani"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/Barrier24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.Barrier24.HybridInduction"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Verification of Quantum Circuits through Discrete-Time Barrier Certificates",
+    "year": "2024"
   },
   "BeamSynth26": {
     "arxiv_id": "2602.15146",
@@ -384,6 +421,42 @@
     "theorems": 2,
     "title": "Completeness of the ZX-calculus for Pure Qubit Clifford+T Quantum Mechanics",
     "year": "2018"
+  },
+  "CliffordEq23": {
+    "arxiv_id": "2308.01206",
+    "authors": [
+      "Dimitrios Thanos",
+      "Tim Coopmans",
+      "Alfons Laarman"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1007/978-3-031-45332-8_10",
+    "file": "metadata/papers/CliffordEq23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CliffordEq23.CnotPauliPropagation"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Fast equivalence checking of quantum circuits of Clifford gates",
+    "year": "2023"
+  },
+  "CliffordSplit25": {
+    "arxiv_id": "2504.16004",
+    "authors": [
+      "Fernando Lima",
+      "Arcesio Castañeda Medina"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/CliffordSplit25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CliffordSplit25.GreenPhasePartition"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Clifford and Non-Clifford Splitting in Quantum Circuits: Applications and ZX-Calculus Detection Procedure",
+    "year": "2025"
   },
   "CliffordZx18": {
     "arxiv_id": "1705.11151",
@@ -1277,6 +1350,24 @@
     "title": "Nearest neighbor synthesis of CNOT circuits on general quantum architectures",
     "year": "2025"
   },
+  "GraphCode24": {
+    "arxiv_id": "2304.08363",
+    "authors": [
+      "Zipeng Wu",
+      "Song Cheng",
+      "Bei Zeng"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/GraphCode24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.GraphCode24.CodewordOrthogonality"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A ZX-Calculus Approach for the Construction of Graph Codes",
+    "year": "2024"
+  },
   "GraphZx20": {
     "arxiv_id": "1902.03178",
     "authors": [
@@ -1753,6 +1844,27 @@
     "title": "Multi-Mode Global Driving of Trapped Ions for Quantum Circuit Synthesis",
     "year": "2025"
   },
+  "MultiPhase24": {
+    "arxiv_id": "2403.10864",
+    "authors": [
+      "Korbinian Staudacher",
+      "Ludwig Schmid",
+      "Johannes Zeiher",
+      "Robert Wille",
+      "Dieter Kranzlmüller"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.4204/eptcs.406.5",
+    "file": "metadata/papers/MultiPhase24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.MultiPhase24.SubsetParities"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Multi-controlled Phase Gate Synthesis with ZX-calculus applied to Neutral Atom Hardware",
+    "year": "2024"
+  },
   "MultiQudit15": {
     "arxiv_id": "1506.04394",
     "authors": [
@@ -1881,6 +1993,24 @@
     "theorems": 3,
     "title": "Optimizing the non-Clifford-count in unitary synthesis using Reinforcement Learning",
     "year": "2025"
+  },
+  "NonUnitary21": {
+    "arxiv_id": "2106.01099",
+    "authors": [
+      "Lukas Burgholzer",
+      "Robert Wille"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1145/3489517.3530482",
+    "file": "metadata/papers/NonUnitary21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.NonUnitary21.DeferredMeasurement"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Handling Non-Unitaries in Quantum Circuit Equivalence Checking",
+    "year": "2021"
   },
   "NonlocalEq22": {
     "arxiv_id": "2105.02634",
@@ -2930,6 +3060,24 @@
     "theorems": 2,
     "title": "Beyond Penrose tensor diagrams with the ZX calculus: Applications to quantum computing, quantum machine learning, condensed matter physics, and quantum gravity",
     "year": "2026"
+  },
+  "StabDecomp21": {
+    "arxiv_id": "2109.01076",
+    "authors": [
+      "Aleks Kissinger",
+      "John van de Wetering"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1088/2058-9565/ac5d20",
+    "file": "metadata/papers/StabDecomp21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.StabDecomp21.PairedMagic"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Simulating quantum circuits with ZX-calculus reduced stabiliser decompositions",
+    "year": "2021"
   },
   "StabThesis16": {
     "arxiv_id": "1602.08954",

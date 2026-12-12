@@ -1,0 +1,73 @@
+{
+  "paper_id": "MultiPhase24",
+  "source_sha256": "65079de5a21b35d4a74cb9dbb856d3591681af0202c64e8a2948acd479ae67f1",
+  "library_commit": "b6bb4d1e534fc2306f32b5691dfbe9971f13be5b",
+  "consumer": "verification/Batch24Consumer.lean",
+  "source_version": "2403.10864v2",
+  "dimensions": {
+    "math": {
+      "target": "The signed parity of each support contributes to the controlled phase and the sum vanishes away from an all-one basis input. The source gives full graph and hardware syntheses and evaluates gate costs under device constraints.",
+      "boundary": "Theorem 1 and Appendix B, alternating parity exponents. The integer sum of doubled parity indicators equals two to the arity times the product of the bit indicators for every nonempty support. Circuit extraction and physical hardware resources remain open. Synthesis, extraction and experimental resource assessment. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.MultiPhase24.alternating_parity_sum": {
+              "coverage": "restricted",
+              "note": "The integer sum of doubled parity indicators equals two to the arity times the product of the bit indicators for every nonempty support. Circuit extraction and physical hardware resources remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source gives full graph and hardware syntheses and evaluates gate costs under device constraints.",
+      "boundary": "Synthesis, extraction and experimental resource assessment. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The signed parity of each support contributes to the controlled phase and the sum vanishes away from an all-one basis input. The source gives full graph and hardware syntheses and evaluates gate costs under device constraints.",
+      "boundary": "Theorem 1 and Appendix B, alternating parity exponents. The integer sum of doubled parity indicators equals two to the arity times the product of the bit indicators for every nonempty support. Circuit extraction and physical hardware resources remain open. Synthesis, extraction and experimental resource assessment. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.MultiPhase24.alternating_parity_sum": {
+              "coverage": "restricted",
+              "note": "The integer sum of doubled parity indicators equals two to the arity times the product of the bit indicators for every nonempty support. Circuit extraction and physical hardware resources remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source gives full graph and hardware syntheses and evaluates gate costs under device constraints.",
+      "boundary": "Synthesis, extraction and experimental resource assessment. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

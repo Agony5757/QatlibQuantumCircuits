@@ -1,0 +1,109 @@
+{
+  "id": "CliffordSplit25",
+  "cite_key": "CliffordSplit25",
+  "title": "Clifford and Non-Clifford Splitting in Quantum Circuits: Applications and ZX-Calculus Detection Procedure",
+  "authors": [
+    "Fernando Lima",
+    "Arcesio Castañeda Medina"
+  ],
+  "year": "2025",
+  "arxiv_id": "2504.16004",
+  "summary": "Detects a boundary separating a Clifford section from a non-Clifford section of a circuit diagram.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2504.16004v1",
+    "version": "v1",
+    "sha256": "a744d81663739dc6ad6eae0d06ce65458178d4be7a58fd6fa5fbb508c4ea126a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2 and Figure 3, pushing one-wire green phases",
+      "statement": "Same-colour phase gates can be moved through adjacent phases while preserving the circuit action.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Clifford border detection and execution use cases",
+      "statement": "The source constructs a diagram parsing procedure and evaluates boundary positions and circuit costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CliffordSplit25.green_phase_fuse",
+      "claims": [
+        "c001"
+      ],
+      "note": "Sequential one-wire green phases multiply their complex phase factors."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CliffordSplit25.partition_green_word",
+      "claims": [
+        "c001"
+      ],
+      "note": "Any finite all-green one-wire list separates according to an arbitrary Boolean classifier without changing its matrix. Mixed colours, noncommuting gates and the full procedure remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Same-colour phase gates can be moved through adjacent phases while preserving the circuit action. The source constructs a diagram parsing procedure and evaluates boundary positions and circuit costs.",
+      "boundary": "§2 and Figure 3, pushing one-wire green phases. Sequential one-wire green phases multiply their complex phase factors. Any finite all-green one-wire list separates according to an arbitrary Boolean classifier without changing its matrix. Mixed colours, noncommuting gates and the full procedure remain open. Clifford border detection and execution use cases. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CliffordSplit25.green_phase_fuse",
+          "coverage": "restricted",
+          "note": "Sequential one-wire green phases multiply their complex phase factors."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CliffordSplit25.partition_green_word",
+          "coverage": "restricted",
+          "note": "Any finite all-green one-wire list separates according to an arbitrary Boolean classifier without changing its matrix. Mixed colours, noncommuting gates and the full procedure remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source constructs a diagram parsing procedure and evaluates boundary positions and circuit costs.",
+      "boundary": "Clifford border detection and execution use cases. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Same-colour phase gates can be moved through adjacent phases while preserving the circuit action. The source constructs a diagram parsing procedure and evaluates boundary positions and circuit costs.",
+      "boundary": "§2 and Figure 3, pushing one-wire green phases. Sequential one-wire green phases multiply their complex phase factors. Any finite all-green one-wire list separates according to an arbitrary Boolean classifier without changing its matrix. Mixed colours, noncommuting gates and the full procedure remain open. Clifford border detection and execution use cases. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CliffordSplit25.green_phase_fuse",
+          "coverage": "restricted",
+          "note": "Sequential one-wire green phases multiply their complex phase factors."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CliffordSplit25.partition_green_word",
+          "coverage": "restricted",
+          "note": "Any finite all-green one-wire list separates according to an arbitrary Boolean classifier without changing its matrix. Mixed colours, noncommuting gates and the full procedure remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source constructs a diagram parsing procedure and evaluates boundary positions and circuit costs.",
+      "boundary": "Clifford border detection and execution use cases. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b6bb4d1e534fc2306f32b5691dfbe9971f13be5b"
+  }
+}
