@@ -31,6 +31,38 @@
     "statement": "theorem omit_one : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (active : Finset I) (base : I → ℂ),\n  (∀ (i : I), ‖base i‖ = 1) →\n    ∀ (z : ℂ),\n      (QatlibQuantumCircuits.ApproxDiag24.diagonalErrorSq base fun i => base i * if i ∈ active then z else 1) =\n        ↑active.card * (‖1 - z‖ / 2) ^ 2",
     "statement_sha256": "1382d9f2f838151aff849235d90d59f00f2ebf11226ffed649db78f1f6f0b9c1"
   },
+  "QatlibQuantumCircuits.AutoCorrect12.reduced_residual": {
+    "file": "QatlibQuantumCircuits/Papers/AutoCorrect12/BathProjection.lean",
+    "module": "QatlibQuantumCircuits.Papers.AutoCorrect12.BathProjection",
+    "note": "The residual has zero reduced bath component if reduction is a left inverse\nto the embedding.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AutoCorrect12"
+      }
+    ],
+    "statement": "theorem reduced_residual : ∀ {E : Type u_1} {B : Type u_2} [inst : AddCommGroup E] [inst_1 : AddCommGroup B] (reduce : E →+ B) (embed : B →+ E),\n  Function.LeftInverse ⇑reduce ⇑embed →\n    ∀ (err : E), reduce (QatlibQuantumCircuits.AutoCorrect12.removeBath reduce embed err) = 0",
+    "statement_sha256": "7c816ef12b53d981e9edd04d24427daac663ff7b38d166789e87b600c89eaa72"
+  },
+  "QatlibQuantumCircuits.AutoCorrect12.removeBath_idempotent": {
+    "file": "QatlibQuantumCircuits/Papers/AutoCorrect12/BathProjection.lean",
+    "module": "QatlibQuantumCircuits.Papers.AutoCorrect12.BathProjection",
+    "note": "Removing the bath component a second time leaves the first residual intact.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AutoCorrect12"
+      }
+    ],
+    "statement": "theorem removeBath_idempotent : ∀ {E : Type u_1} {B : Type u_2} [inst : AddCommGroup E] [inst_1 : AddCommGroup B] (reduce : E →+ B) (embed : B →+ E),\n  Function.LeftInverse ⇑reduce ⇑embed →\n    ∀ (err : E),\n      QatlibQuantumCircuits.AutoCorrect12.removeBath reduce embed\n          (QatlibQuantumCircuits.AutoCorrect12.removeBath reduce embed err) =\n        QatlibQuantumCircuits.AutoCorrect12.removeBath reduce embed err",
+    "statement_sha256": "f3f9cd387411317dd8af614905cd4af36c72f30ccb2b7958b38667d0bcce3853"
+  },
   "QatlibQuantumCircuits.BinaryCircuit.Cnot.distinct": {
     "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Cnot.lean",
     "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Cnot",
@@ -133,6 +165,38 @@
     "statement": "theorem squares_agree : ∀ {G : Type u_1} [inst : Group G] (θ : G →* G) {K L M N : G},\n  θ K = K → θ L = L → θ M = M⁻¹ → θ N = N⁻¹ → K * M = L * N → M ^ 2 = N ^ 2",
     "statement_sha256": "29cbe44088c63289a7cd3db21ba1b816cc685559a18b604fd39c33ea80cdf1b4"
   },
+  "QatlibQuantumCircuits.CliffReflect13.dilation_adjoint": {
+    "file": "QatlibQuantumCircuits/Papers/CliffReflect13/UnitaryDilation.lean",
+    "module": "QatlibQuantumCircuits.Papers.CliffReflect13.UnitaryDilation",
+    "note": "The dilation is self-adjoint, for any complex square matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CliffReflect13"
+      }
+    ],
+    "statement": "theorem dilation_adjoint : ∀ {I : Type u_1} (U : Matrix I I ℂ),\n  (QatlibQuantumCircuits.CliffReflect13.dilation U).conjTranspose = QatlibQuantumCircuits.CliffReflect13.dilation U",
+    "statement_sha256": "e5fe7239769d212957f437a888ba4a897495aa607a250b75439a4e9b1763536d"
+  },
+  "QatlibQuantumCircuits.CliffReflect13.dilation_sq": {
+    "file": "QatlibQuantumCircuits/Papers/CliffReflect13/UnitaryDilation.lean",
+    "module": "QatlibQuantumCircuits.Papers.CliffReflect13.UnitaryDilation",
+    "note": "When the two adjoint products of the gate are identities, the auxiliary\ndilation squares to the identity on the joined signal and ancilla space.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CliffReflect13"
+      }
+    ],
+    "statement": "theorem dilation_sq : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (U : Matrix I I ℂ),\n  U * U.conjTranspose = 1 →\n    U.conjTranspose * U = 1 →\n      QatlibQuantumCircuits.CliffReflect13.dilation U * QatlibQuantumCircuits.CliffReflect13.dilation U = 1",
+    "statement_sha256": "79ea8f188f9810ac98d6c71fd34b31b458df6ff2bff9c39111e534785256e068"
+  },
   "QatlibQuantumCircuits.CnotHoles23.blockAction_eq": {
     "file": "QatlibQuantumCircuits/Papers/CnotHoles23/OrderedPlugging.lean",
     "module": "QatlibQuantumCircuits.Papers.CnotHoles23.OrderedPlugging",
@@ -197,6 +261,38 @@
     "statement": "theorem reorder_cnot : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (g h : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  g.control ≠ h.target → h.control ≠ g.target → g.parity * h.parity = h.parity * g.parity",
     "statement_sha256": "2d5efb5f91968077d3b4a8eecf583851c774de43368b5fcd8d2eed1b350dfca9"
   },
+  "QatlibQuantumCircuits.CoherentEuler22.correct_phase_offsets": {
+    "file": "QatlibQuantumCircuits/Papers/CoherentEuler22/PhaseOffsets.lean",
+    "module": "QatlibQuantumCircuits.Papers.CoherentEuler22.PhaseOffsets",
+    "note": "Subtracting the compiled offsets realizes every ideal word from the same\nphase-only faulty X pulses.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CoherentEuler22"
+      }
+    ],
+    "statement": "theorem correct_phase_offsets : ∀ {G : Type u_1} [inst : Group G] (Z : ℝ → G),\n  (∀ (x y : ℝ), Z (x + y) = Z x * Z y) →\n    ∀ (X : G) (a b c p q : ℝ),\n      Z (a - p) * (Z p * X * Z q) * Z (b - q - p) * (Z p * X * Z q) * Z (c - q) = Z a * X * Z b * X * Z c",
+    "statement_sha256": "ab360e4a24e3a6069f19f5f82cd2de83c35131f200b984240841b448f9834e73"
+  },
+  "QatlibQuantumCircuits.CoherentEuler22.merge_phase_offsets": {
+    "file": "QatlibQuantumCircuits/Papers/CoherentEuler22/PhaseOffsets.lean",
+    "module": "QatlibQuantumCircuits.Papers.CoherentEuler22.PhaseOffsets",
+    "note": "In the phase-only error model, the endpoint Z rotations of the two faulty X\ngates merge into the three available Z angles.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CoherentEuler22"
+      }
+    ],
+    "statement": "theorem merge_phase_offsets : ∀ {G : Type u_1} [inst : Group G] (Z : ℝ → G),\n  (∀ (x y : ℝ), Z (x + y) = Z x * Z y) →\n    ∀ (X : G) (a b c p q : ℝ),\n      Z a * (Z p * X * Z q) * Z b * (Z p * X * Z q) * Z c = Z (a + p) * X * Z (q + b + p) * X * Z (q + c)",
+    "statement_sha256": "9f62b8425f858a994e76d48905fa9f96b77a5c1a3df3f05356a505e7e629fe03"
+  },
   "QatlibQuantumCircuits.Concepts.WirePermutation.wire_permutation_square_eq_one": {
     "file": "QatlibQuantumCircuits/Concepts/WirePermutation/Involutions.lean",
     "module": "QatlibQuantumCircuits.Concepts.WirePermutation.Involutions",
@@ -205,6 +301,38 @@
     "paper_links": [],
     "statement": "theorem wire_permutation_square_eq_one : ∀ {n : ℕ} (e : Qatlib.Concepts.CircuitLang.WireReg.Wire n ≃ Qatlib.Concepts.CircuitLang.WireReg.Wire n),\n  e.symm = e →\n    Qatlib.Concepts.CircuitLang.WirePerm.WirePermGate e * Qatlib.Concepts.CircuitLang.WirePerm.WirePermGate e = 1",
     "statement_sha256": "58f6d7c5c2d81398cdc9758c3adb821eab078a629000d8a023f81a9feb18d990"
+  },
+  "QatlibQuantumCircuits.ControlledU03.swap_budget": {
+    "file": "QatlibQuantumCircuits/Papers/ControlledU03/SwapBudget.lean",
+    "module": "QatlibQuantumCircuits.Papers.ControlledU03.SwapBudget",
+    "note": "At the SWAP coordinates, either of the two chamber bounds in Theorem 1\nimposes the same lower bound on the number of applications.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ControlledU03"
+      }
+    ],
+    "statement": "theorem swap_budget : ∀ {γ : ℝ},\n  0 < γ →\n    ∀ (n : ℕ),\n      Real.pi / 2 + Real.pi / 2 + Real.pi / 2 ≤ ↑n * γ ∨ Real.pi / 2 - Real.pi / 2 - Real.pi / 2 ≥ Real.pi - ↑n * γ →\n        ⌈3 * Real.pi / 2 / γ⌉₊ ≤ n",
+    "statement_sha256": "26b422f812a8c7e073ea1945980f5e42e7553551216889206c276b5be19627e2"
+  },
+  "QatlibQuantumCircuits.ControlledU03.threshold_iff": {
+    "file": "QatlibQuantumCircuits/Papers/ControlledU03/SwapBudget.lean",
+    "module": "QatlibQuantumCircuits.Papers.ControlledU03.SwapBudget",
+    "note": "The real threshold and the natural ceiling formulation agree for every\npositive controlled-U angle.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ControlledU03"
+      }
+    ],
+    "statement": "theorem threshold_iff : ∀ {γ : ℝ}, 0 < γ → ∀ (n : ℕ), ⌈3 * Real.pi / 2 / γ⌉₊ ≤ n ↔ 3 * Real.pi / 2 ≤ ↑n * γ",
+    "statement_sha256": "841c087bbbe23dd0f4ff8c954002f25e101e23219760fec0bcabd3f8505a9fcd"
   },
   "QatlibQuantumCircuits.DavioLayout25.davio_cofactor": {
     "file": "QatlibQuantumCircuits/Papers/DavioLayout25/Expansion.lean",
@@ -414,6 +542,38 @@
     "statement": "theorem word_entries : ∀ {R : Type u_1} [inst : Ring R] (S : Subring R) {a i : R},\n  a ∈ S →\n    i ∈ S →\n      ∀ (word : List QatlibQuantumCircuits.ExactSingle12.Gate) (r c : Fin 2),\n        (List.map (QatlibQuantumCircuits.ExactSingle12.gateMatrix a i) word).prod r c ∈ S",
     "statement_sha256": "e6d365af4a9790d6c09b2bee8a0121ed811041a2682737a1e33728b575405ed8"
   },
+  "QatlibQuantumCircuits.GeneticMut25.edit_lengths": {
+    "file": "QatlibQuantumCircuits/Papers/GeneticMut25/WordEdits.lean",
+    "module": "QatlibQuantumCircuits.Papers.GeneticMut25.WordEdits",
+    "note": "The source's one-gate change, insertion and deletion moves respectively\npreserve, increase and decrease the number of gates by the stated amounts.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GeneticMut25"
+      }
+    ],
+    "statement": "theorem edit_lengths : ∀ {G : Type u_1} (front back : List G) (old new : G),\n  (front ++ [new] ++ back).length = (front ++ [old] ++ back).length ∧\n    (front ++ [old, new] ++ back).length = (front ++ [old] ++ back).length + 1 ∧\n      (front ++ [old] ++ back).length = (front ++ back).length + 1",
+    "statement_sha256": "7a89c0f203672f7c75622c77c1a4f83b6208fecf9c45a98feb041197c061f0dd"
+  },
+  "QatlibQuantumCircuits.GeneticMut25.swap_commuting": {
+    "file": "QatlibQuantumCircuits/Papers/GeneticMut25/WordEdits.lean",
+    "module": "QatlibQuantumCircuits.Papers.GeneticMut25.WordEdits",
+    "note": "Swapping two adjacent commuting gates keeps the product of the whole word unchanged.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GeneticMut25"
+      }
+    ],
+    "statement": "theorem swap_commuting : ∀ {G : Type u_1} [inst : Monoid G] (front back : List G) {a b : G},\n  a * b = b * a → (front ++ [a, b] ++ back).prod = (front ++ [b, a] ++ back).prod",
+    "statement_sha256": "9312019ec7f1f7480c4c0f8b7f6c6ef23d1ce2e70bcc74f2a6e80e066078ab16"
+  },
   "QatlibQuantumCircuits.GraphCnot23.edge_cnot_elimination": {
     "file": "QatlibQuantumCircuits/Papers/GraphCnot23/KeyQubits.lean",
     "module": "QatlibQuantumCircuits.Papers.GraphCnot23.KeyQubits",
@@ -621,6 +781,38 @@
     ],
     "statement": "theorem rotation_sign : ∀ (c s : ℂ), Matrix.diagonal ![1, -1] * !![c, -s; s, c] * Matrix.diagonal ![1, -1] = !![c, s; -s, c]",
     "statement_sha256": "7dae5a61fdb8cab161cb2dd36f0fce598b8c8a9d4b404b23d83b1c137205f742"
+  },
+  "QatlibQuantumCircuits.NeuralPhase25.normalized_square": {
+    "file": "QatlibQuantumCircuits/Papers/NeuralPhase25/SquaredMean.lean",
+    "module": "QatlibQuantumCircuits.Papers.NeuralPhase25.SquaredMean",
+    "note": "When the squared mean is nonzero, the entrywise squared ratios after normalization\ndo not depend on the choice of nonzero global scalar.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NeuralPhase25"
+      }
+    ],
+    "statement": "theorem normalized_square : ∀ {I : Type u_1} [inst : Fintype I] (z : ℂ),\n  z ≠ 0 →\n    ∀ (U : Matrix I I ℂ) (i j : I),\n      (z • U) i j ^ 2 / QatlibQuantumCircuits.NeuralPhase25.squaredMean (z • U) =\n        U i j ^ 2 / QatlibQuantumCircuits.NeuralPhase25.squaredMean U",
+    "statement_sha256": "bd10ac3ded2f07e2f685f101013390330e621c46b0012150b666b770d276df89"
+  },
+  "QatlibQuantumCircuits.NeuralPhase25.squaredMean_smul": {
+    "file": "QatlibQuantumCircuits/Papers/NeuralPhase25/SquaredMean.lean",
+    "module": "QatlibQuantumCircuits.Papers.NeuralPhase25.SquaredMean",
+    "note": "Multiplication by a common scalar multiplies the squared-entry mean by the squared scalar.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NeuralPhase25"
+      }
+    ],
+    "statement": "theorem squaredMean_smul : ∀ {I : Type u_1} [inst : Fintype I] (z : ℂ) (U : Matrix I I ℂ),\n  QatlibQuantumCircuits.NeuralPhase25.squaredMean (z • U) = z ^ 2 * QatlibQuantumCircuits.NeuralPhase25.squaredMean U",
+    "statement_sha256": "b3ad4ecf34790c3cf7a80f5578c78ae84d889bcc9f536b94da5d2527c142db99"
   },
   "QatlibQuantumCircuits.NoisyCnot24.extend_cost_le": {
     "file": "QatlibQuantumCircuits/Papers/NoisyCnot24/PathCost.lean",
@@ -846,6 +1038,38 @@
     "statement": "theorem eval_injective : ∀ {R : Type u_1} {V : Type u_2} [inst : Ring R] [inst_1 : Fintype V] [DecidableEq V] {A B : Matrix V V R} {a b : V → R},\n  (∀ (x : V → R), QatlibQuantumCircuits.PrimeAffine26.eval A a x = QatlibQuantumCircuits.PrimeAffine26.eval B b x) →\n    A = B ∧ a = b",
     "statement_sha256": "6a8dd213c3a01e375770f912f165398cf0ecacab7b452b4c5db253ce376f5293"
   },
+  "QatlibQuantumCircuits.ProjectiveGhz21.fanout_clean": {
+    "file": "QatlibQuantumCircuits/Papers/ProjectiveGhz21/StarFanout.lean",
+    "module": "QatlibQuantumCircuits.Papers.ProjectiveGhz21.StarFanout",
+    "note": "The all-zero target register becomes all copies of the seed basis label.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ProjectiveGhz21"
+      }
+    ],
+    "statement": "theorem fanout_clean : ∀ (control : ZMod 2) (targets : ℕ),\n  QatlibQuantumCircuits.ProjectiveGhz21.fanout control (List.replicate targets 0) = List.replicate targets control",
+    "statement_sha256": "20d30651fcfdb973718ea90d9caf5e9b8a2ea973a3439d2212cce6a6762154af"
+  },
+  "QatlibQuantumCircuits.ProjectiveGhz21.ghz_branches": {
+    "file": "QatlibQuantumCircuits/Papers/ProjectiveGhz21/StarFanout.lean",
+    "module": "QatlibQuantumCircuits.Papers.ProjectiveGhz21.StarFanout",
+    "note": "For the two Hadamard seed labels, the target registers become all-zero and\nall-one respectively, the two computational-basis branches of the GHZ circuit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ProjectiveGhz21"
+      }
+    ],
+    "statement": "theorem ghz_branches : ∀ (targets : ℕ),\n  (QatlibQuantumCircuits.ProjectiveGhz21.fanout 0 (List.replicate targets 0),\n      QatlibQuantumCircuits.ProjectiveGhz21.fanout 1 (List.replicate targets 0)) =\n    (List.replicate targets 0, List.replicate targets 1)",
+    "statement_sha256": "b97c1bcede2444bbf4d6242e77b836c7f7a299ac6c8602bf38db701d75b33aee"
+  },
   "QatlibQuantumCircuits.QutritNormal18.clock_shift": {
     "file": "QatlibQuantumCircuits/Papers/QutritNormal18/WeylPair.lean",
     "module": "QatlibQuantumCircuits.Papers.QutritNormal18.WeylPair",
@@ -893,6 +1117,22 @@
     ],
     "statement": "theorem transpose_parity : ∀ {V : Type u_1} [inst : DecidableEq V] (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  g.parity.transpose = { control := g.target, target := g.control, distinct := ⋯ }.parity",
     "statement_sha256": "7c70364ec9d5249562606d6132dbedb0245d42e4bd8ea7cc1de04b6f0b396d7b"
+  },
+  "QatlibQuantumCircuits.SkImplement06.telescope": {
+    "file": "QatlibQuantumCircuits/Papers/SkImplement06/LocalNets.lean",
+    "module": "QatlibQuantumCircuits.Papers.SkImplement06.LocalNets",
+    "note": "If the first tolerance fits inside the second radius, composing two local\nnets yields the first radius and the second tolerance.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SkImplement06"
+      }
+    ],
+    "statement": "theorem telescope : ∀ {G : Type u_1} [inst : Group G] [inst_1 : PseudoMetricSpace G] {first second : Set G} {r₁ δ₁ r₂ δ₂ : ℝ},\n  (∀ (g x y : G), dist (g * x) (g * y) = dist x y) →\n    QatlibQuantumCircuits.SkImplement06.LocalNet first r₁ δ₁ →\n      QatlibQuantumCircuits.SkImplement06.LocalNet second r₂ δ₂ →\n        δ₁ ≤ r₂ → QatlibQuantumCircuits.SkImplement06.LocalNet {x | ∃ a ∈ first, ∃ b ∈ second, a * b = x} r₁ δ₂",
+    "statement_sha256": "d5ac9afcfa78ac8541b876aa06b8675ec8cbe7191ee19bebe108be0512ddc352"
   },
   "QatlibQuantumCircuits.TensorEncode20.compress_tensor": {
     "file": "QatlibQuantumCircuits/Papers/TensorEncode20/Compression.lean",

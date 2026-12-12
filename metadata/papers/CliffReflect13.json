@@ -1,0 +1,115 @@
+{
+  "id": "CliffReflect13",
+  "cite_key": "CliffReflect13",
+  "title": "Synthesis of unitaries with Clifford+T circuits",
+  "authors": [
+    "Vadym Kliuchnikov"
+  ],
+  "year": "2013",
+  "arxiv_id": "1306.3200",
+  "summary": "Synthesizes exact and approximate Clifford+T circuits through a structured reflection decomposition.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1306.3200v1",
+    "version": "v1",
+    "sha256": "8bbbbd4eec6ca07f645814922075b2d9103f9d87f05bc6d3f00753228473e8d8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Lemma 1, first numbered display and the subsequent calculation",
+      "statement": "The off-diagonal auxiliary-qubit dilation of a unitary is a self-adjoint involution used to obtain a reflection decomposition.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Lemma 1, spectral factorization; Lemmas 2–3 and Proposition 1",
+      "statement": "The dilation decomposes into a family of orthogonal reflections, and each reflection is synthesized exactly or approximated under the stated arithmetic constraints.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorems 1–2",
+      "statement": "The method gives finite ancillary-qubit guarantees and an error-dependent bound on Clifford+T circuit length.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CliffReflect13.dilation_adjoint",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two-by-two block matrix with the gate and adjoint in opposite off-diagonal blocks is self-adjoint for any complex matrix."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CliffReflect13.dilation_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "When both adjoint products of the gate are identities, a multiplication of the two blocks proves that the dilation squares to identity."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The off-diagonal auxiliary-qubit dilation of a unitary is a self-adjoint involution used to obtain a reflection decomposition. The dilation decomposes into a family of orthogonal reflections, and each reflection is synthesized exactly or approximated under the stated arithmetic constraints.",
+      "boundary": "Lemma 1, first numbered display and the subsequent calculation. The two-by-two block matrix with the gate and adjoint in opposite off-diagonal blocks is self-adjoint for any complex matrix. When both adjoint products of the gate are identities, a multiplication of the two blocks proves that the dilation squares to identity. Lemma 1, spectral factorization; Lemmas 2–3 and Proposition 1. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CliffReflect13.dilation_adjoint",
+          "coverage": "full",
+          "note": "The two-by-two block matrix with the gate and adjoint in opposite off-diagonal blocks is self-adjoint for any complex matrix."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CliffReflect13.dilation_sq",
+          "coverage": "full",
+          "note": "When both adjoint products of the gate are identities, a multiplication of the two blocks proves that the dilation squares to identity."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The method gives finite ancillary-qubit guarantees and an error-dependent bound on Clifford+T circuit length.",
+      "boundary": "Theorems 1–2. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The off-diagonal auxiliary-qubit dilation of a unitary is a self-adjoint involution used to obtain a reflection decomposition. The dilation decomposes into a family of orthogonal reflections, and each reflection is synthesized exactly or approximated under the stated arithmetic constraints.",
+      "boundary": "Lemma 1, first numbered display and the subsequent calculation. The two-by-two block matrix with the gate and adjoint in opposite off-diagonal blocks is self-adjoint for any complex matrix. When both adjoint products of the gate are identities, a multiplication of the two blocks proves that the dilation squares to identity. Lemma 1, spectral factorization; Lemmas 2–3 and Proposition 1. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CliffReflect13.dilation_adjoint",
+          "coverage": "full",
+          "note": "The two-by-two block matrix with the gate and adjoint in opposite off-diagonal blocks is self-adjoint for any complex matrix."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CliffReflect13.dilation_sq",
+          "coverage": "full",
+          "note": "When both adjoint products of the gate are identities, a multiplication of the two blocks proves that the dilation squares to identity."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The method gives finite ancillary-qubit guarantees and an error-dependent bound on Clifford+T circuit length.",
+      "boundary": "Theorems 1–2. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e86d994d3d858ffe526f414d1389051e569ab428"
+  }
+}

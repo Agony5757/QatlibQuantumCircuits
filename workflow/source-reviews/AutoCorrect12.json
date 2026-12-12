@@ -1,0 +1,81 @@
+{
+  "paper_id": "AutoCorrect12",
+  "source_sha256": "fd3b85172ab575e1f05f404c08267140668df4cfc1048a4f0f71cb4deeb9f3dc",
+  "library_commit": "e86d994d3d858ffe526f414d1389051e569ab428",
+  "consumer": "verification/Batch05Consumer.lean",
+  "source_version": "1205.0217v3",
+  "dimensions": {
+    "math": {
+      "target": "Subtracting the normalized pure-bath part of the error action acts as a projection onto errors with vanishing reduced bath component. Appropriately parameterized primitive controls and projection blocks realize first-order compensated target gates.",
+      "boundary": "§II, Eq. (4) and the subsequent bath quotient. For additive reduction and embedding with the normalized left-inverse law, the residual always has zero reduction. Once the pure-bath component is subtracted, another subtraction has no effect under the same normalization. §III, existential and constructive schemes; §IV. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.AutoCorrect12.reduced_residual": {
+              "coverage": "full",
+              "note": "For additive reduction and embedding with the normalized left-inverse law, the residual always has zero reduction."
+            },
+            "QatlibQuantumCircuits.AutoCorrect12.removeBath_idempotent": {
+              "coverage": "full",
+              "note": "Once the pure-bath component is subtracted, another subtraction has no effect under the same normalization."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The first-order construction has a quadratic residual-error objective and is assessed with pulse-duration and fidelity measures.",
+      "boundary": "§§II–IV, error-per-gate and numerical application. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Subtracting the normalized pure-bath part of the error action acts as a projection onto errors with vanishing reduced bath component. Appropriately parameterized primitive controls and projection blocks realize first-order compensated target gates.",
+      "boundary": "§II, Eq. (4) and the subsequent bath quotient. For additive reduction and embedding with the normalized left-inverse law, the residual always has zero reduction. Once the pure-bath component is subtracted, another subtraction has no effect under the same normalization. §III, existential and constructive schemes; §IV. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.AutoCorrect12.reduced_residual": {
+              "coverage": "full",
+              "note": "For additive reduction and embedding with the normalized left-inverse law, the residual always has zero reduction."
+            },
+            "QatlibQuantumCircuits.AutoCorrect12.removeBath_idempotent": {
+              "coverage": "full",
+              "note": "Once the pure-bath component is subtracted, another subtraction has no effect under the same normalization."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The first-order construction has a quadratic residual-error objective and is assessed with pulse-duration and fidelity measures.",
+      "boundary": "§§II–IV, error-per-gate and numerical application. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

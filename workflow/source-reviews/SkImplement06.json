@@ -1,0 +1,73 @@
+{
+  "paper_id": "SkImplement06",
+  "source_sha256": "df2ea7f3b10a7c644101ba5a961e31626a483b41f134d60f56954c9c54e693a1",
+  "library_commit": "e86d994d3d858ffe526f414d1389051e569ab428",
+  "consumer": "verification/Batch05Consumer.lean",
+  "source_version": "quant-ph/0606077v1",
+  "dimensions": {
+    "math": {
+      "target": "A product of two local nets approximates the original radius at the second tolerance when the first tolerance fits in the second radius. A chain of sparse nets and near-identity commutators implements recursive unitary approximation under the stated starting conditions.",
+      "boundary": "§2, Lemma 2.4(1). For any group with a left-invariant metric, the two-factor witness is obtained by approximating the residual of the first approximation. The theorem includes the source's SU(d) operator metric as a case. §2, Lemmas 2.2 and 2.4(2); §§3–4. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.SkImplement06.telescope": {
+              "coverage": "full",
+              "note": "For any group with a left-invariant metric, the two-factor witness is obtained by approximating the residual of the first approximation. The theorem includes the source's SU(d) operator metric as a case."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The implementation bounds and compares the gate word length, runtime and memory in the precision and system dimension.",
+      "boundary": "§§1 and 3–4, preparatory stage and resource discussion. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A product of two local nets approximates the original radius at the second tolerance when the first tolerance fits in the second radius. A chain of sparse nets and near-identity commutators implements recursive unitary approximation under the stated starting conditions.",
+      "boundary": "§2, Lemma 2.4(1). For any group with a left-invariant metric, the two-factor witness is obtained by approximating the residual of the first approximation. The theorem includes the source's SU(d) operator metric as a case. §2, Lemmas 2.2 and 2.4(2); §§3–4. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.SkImplement06.telescope": {
+              "coverage": "full",
+              "note": "For any group with a left-invariant metric, the two-factor witness is obtained by approximating the residual of the first approximation. The theorem includes the source's SU(d) operator metric as a case."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The implementation bounds and compares the gate word length, runtime and memory in the precision and system dimension.",
+      "boundary": "§§1 and 3–4, preparatory stage and resource discussion. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
