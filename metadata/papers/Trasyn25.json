@@ -1,0 +1,94 @@
+{
+  "id": "Trasyn25",
+  "cite_key": "Trasyn25",
+  "title": "Reducing T Gates with Unitary Synthesis",
+  "authors": [
+    "Tianyi Hao",
+    "Amanda Xu",
+    "Swamit Tannu"
+  ],
+  "year": "2026",
+  "arxiv_id": "2503.15843",
+  "doi": "10.1145/3779212.3790210",
+  "summary": "Searches for low-T implementations through tensor-assisted unitary synthesis and pruning.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2503.15843v2",
+    "version": "v2",
+    "sha256": "b02a574f7df6285582b63c24795ed002306da31ef7c021f38e78668130da0c21"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.4, circuit simplification using the control-side Z rotation",
+      "statement": "A diagonal Z rotation on the control commutes through CNOT, allowing neighboring phase rotations to be combined.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–4, tensor construction, pruning and evaluations",
+      "statement": "The paper develops a search with tensor representations and pruning and benchmarks it by approximation error, T count and runtime.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.Trasyn25.control_phase_commutes",
+      "claims": [
+        "c001"
+      ],
+      "note": "For every computational basis label, arbitrary control-dependent complex phase and incoming amplitude, a single CNOT preserves the control coordinate and the two application orders agree. The search and the resulting gate-count savings remain separate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A diagonal Z rotation on the control commutes through CNOT, allowing neighboring phase rotations to be combined. The paper develops a search with tensor representations and pruning and benchmarks it by approximation error, T count and runtime.",
+      "boundary": "§3.4, circuit simplification using the control-side Z rotation. For every computational basis label, arbitrary control-dependent complex phase and incoming amplitude, a single CNOT preserves the control coordinate and the two application orders agree. The search and the resulting gate-count savings remain separate. §§3–4, tensor construction, pruning and evaluations. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Trasyn25.control_phase_commutes",
+          "coverage": "restricted",
+          "note": "For every computational basis label, arbitrary control-dependent complex phase and incoming amplitude, a single CNOT preserves the control coordinate and the two application orders agree. The search and the resulting gate-count savings remain separate."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper develops a search with tensor representations and pruning and benchmarks it by approximation error, T count and runtime.",
+      "boundary": "§§3–4, tensor construction, pruning and evaluations. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A diagonal Z rotation on the control commutes through CNOT, allowing neighboring phase rotations to be combined. The paper develops a search with tensor representations and pruning and benchmarks it by approximation error, T count and runtime.",
+      "boundary": "§3.4, circuit simplification using the control-side Z rotation. For every computational basis label, arbitrary control-dependent complex phase and incoming amplitude, a single CNOT preserves the control coordinate and the two application orders agree. The search and the resulting gate-count savings remain separate. §§3–4, tensor construction, pruning and evaluations. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Trasyn25.control_phase_commutes",
+          "coverage": "restricted",
+          "note": "For every computational basis label, arbitrary control-dependent complex phase and incoming amplitude, a single CNOT preserves the control coordinate and the two application orders agree. The search and the resulting gate-count savings remain separate."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper develops a search with tensor representations and pruning and benchmarks it by approximation error, T count and runtime.",
+      "boundary": "§§3–4, tensor construction, pruning and evaluations. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "84916c0525e55a403609aba5d5c2d1a31326e960"
+  }
+}

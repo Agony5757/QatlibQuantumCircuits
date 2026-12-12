@@ -1,0 +1,73 @@
+{
+  "paper_id": "GateLimit21",
+  "source_sha256": "7eb529dcfcd1e8157aa9e38bc2134553d5c276fae7a7a5c7575bb19f52838500",
+  "library_commit": "84916c0525e55a403609aba5d5c2d1a31326e960",
+  "consumer": "verification/Batch13Consumer.lean",
+  "source_version": "2109.06770v4",
+  "dimensions": {
+    "math": {
+      "target": "The source subtracts from each cross-block product the identity scaled by the upper-left entry of that product. The source optimizes a block-recursive decomposition, compares theoretical CNOT-count limits and presents decomposition results.",
+      "boundary": "§2.2, Eqs. (3)–(4), cross-block submatrix defects. For any two scalar multiples of one finite unitary block, the exact defect contribution vanishes using any designated row and column for the common diagonal entry. §§2–3, decomposition and CNOT counts. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GateLimit21.scalar_blocks_zero_defect": {
+              "coverage": "restricted",
+              "note": "For any two scalar multiples of one finite unitary block, the exact defect contribution vanishes using any designated row and column for the common diagonal entry."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source optimizes a block-recursive decomposition, compares theoretical CNOT-count limits and presents decomposition results.",
+      "boundary": "§§2–3, decomposition and CNOT counts. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source subtracts from each cross-block product the identity scaled by the upper-left entry of that product. The source optimizes a block-recursive decomposition, compares theoretical CNOT-count limits and presents decomposition results.",
+      "boundary": "§2.2, Eqs. (3)–(4), cross-block submatrix defects. For any two scalar multiples of one finite unitary block, the exact defect contribution vanishes using any designated row and column for the common diagonal entry. §§2–3, decomposition and CNOT counts. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GateLimit21.scalar_blocks_zero_defect": {
+              "coverage": "restricted",
+              "note": "For any two scalar multiples of one finite unitary block, the exact defect contribution vanishes using any designated row and column for the common diagonal entry."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source optimizes a block-recursive decomposition, compares theoretical CNOT-count limits and presents decomposition results.",
+      "boundary": "§§2–3, decomposition and CNOT counts. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

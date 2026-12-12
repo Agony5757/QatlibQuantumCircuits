@@ -1,0 +1,100 @@
+{
+  "id": "CompileTrade25",
+  "cite_key": "CompileTrade25",
+  "title": "Quantum Gate Decomposition: A Study of Compilation Time vs. Execution Time Trade-offs",
+  "authors": [
+    "Evandro C. R. Rosa",
+    "Jerusa Marchi",
+    "Eduardo I. Duzzioni",
+    "Rafael de Santiago"
+  ],
+  "year": "2025",
+  "arxiv_id": "2504.20291",
+  "summary": "Compares decomposition choices by classical compilation time, quantum execution time and generated circuit structure.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2504.20291v2",
+    "version": "v2",
+    "sha256": "a90fcf6e555afbf86d736f41e552f73b62b768c5d40418f7231bfa89ff6a76e8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§1, circuit depth as a proxy for execution time",
+      "statement": "The trade-off favors paying a longer compilation cost when the saving in circuit execution offsets that cost.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–5, decomposition methods and empirical metrics",
+      "statement": "The source implements decomposition choices and compares compilation, depth, gate counts and runtime on selected inputs.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CompileTrade25.shallower_time_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "In a uniform per-layer latency model with two depths in strict order, the end-to-end comparison is equivalent to an explicit inequality on the latency. The measured execution model is outside this theorem."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The trade-off favors paying a longer compilation cost when the saving in circuit execution offsets that cost. The source implements decomposition choices and compares compilation, depth, gate counts and runtime on selected inputs.",
+      "boundary": "§1, circuit depth as a proxy for execution time. In a uniform per-layer latency model with two depths in strict order, the end-to-end comparison is equivalent to an explicit inequality on the latency. The measured execution model is outside this theorem. §§3–5, decomposition methods and empirical metrics. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CompileTrade25.shallower_time_iff",
+          "coverage": "restricted",
+          "note": "In a uniform per-layer latency model with two depths in strict order, the end-to-end comparison is equivalent to an explicit inequality on the latency. The measured execution model is outside this theorem."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The stated comparison evaluates compilation time and execution proxies on a finite benchmark suite without an asymptotic gate-synthesis guarantee."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The trade-off favors paying a longer compilation cost when the saving in circuit execution offsets that cost. The source implements decomposition choices and compares compilation, depth, gate counts and runtime on selected inputs.",
+      "boundary": "§1, circuit depth as a proxy for execution time. In a uniform per-layer latency model with two depths in strict order, the end-to-end comparison is equivalent to an explicit inequality on the latency. The measured execution model is outside this theorem. §§3–5, decomposition methods and empirical metrics. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CompileTrade25.shallower_time_iff",
+          "coverage": "restricted",
+          "note": "In a uniform per-layer latency model with two depths in strict order, the end-to-end comparison is equivalent to an explicit inequality on the latency. The measured execution model is outside this theorem."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The trade-off favors paying a longer compilation cost when the saving in circuit execution offsets that cost. The source implements decomposition choices and compares compilation, depth, gate counts and runtime on selected inputs.",
+      "boundary": "§1, circuit depth as a proxy for execution time. In a uniform per-layer latency model with two depths in strict order, the end-to-end comparison is equivalent to an explicit inequality on the latency. The measured execution model is outside this theorem. §§3–5, decomposition methods and empirical metrics. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CompileTrade25.shallower_time_iff",
+          "coverage": "restricted",
+          "note": "In a uniform per-layer latency model with two depths in strict order, the end-to-end comparison is equivalent to an explicit inequality on the latency. The measured execution model is outside this theorem."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "84916c0525e55a403609aba5d5c2d1a31326e960"
+  }
+}

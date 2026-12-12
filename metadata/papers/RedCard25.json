@@ -1,0 +1,94 @@
+{
+  "id": "RedCard25",
+  "cite_key": "RedCard25",
+  "title": "RedCarD: A Quantum Assisted Algorithm for Fixed-Depth Unitary Synthesis via Cartan Decomposition",
+  "authors": [
+    "Omar Alsheikh",
+    "Efekan Kökcü",
+    "Bojko N. Bakalov",
+    "A. F. Kemper"
+  ],
+  "year": "2025",
+  "arxiv_id": "2512.06070",
+  "summary": "Introduces a fixed-depth Cartan synthesis method based on reductive commutation constraints.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2512.06070v1",
+    "version": "v1",
+    "sha256": "003efe3b86c816ae6e4d015711bdddf3f223306f539ac5800b06ab51a9a6b9a5"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Lemma 1 and Eqs. (6)–(7), commuting subspaces",
+      "statement": "The spaces in the reductive sequence retain operators commuting with the operators that have already been fixed.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II–IV, reductive decomposition and fixed-depth circuits",
+      "statement": "The paper derives the decomposition algorithm and studies how classical costs and circuit resources depend on the decomposition.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RedCard25.commute_bracket",
+      "claims": [
+        "c001"
+      ],
+      "note": "In any ring the common centralizer of an arbitrary set of operators is closed under the commutator. This is the bracket closure step; the Cartan grading and reductive sequence are additional structure."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The spaces in the reductive sequence retain operators commuting with the operators that have already been fixed. The paper derives the decomposition algorithm and studies how classical costs and circuit resources depend on the decomposition.",
+      "boundary": "§II, Lemma 1 and Eqs. (6)–(7), commuting subspaces. In any ring the common centralizer of an arbitrary set of operators is closed under the commutator. This is the bracket closure step; the Cartan grading and reductive sequence are additional structure. §§II–IV, reductive decomposition and fixed-depth circuits. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RedCard25.commute_bracket",
+          "coverage": "restricted",
+          "note": "In any ring the common centralizer of an arbitrary set of operators is closed under the commutator. This is the bracket closure step; the Cartan grading and reductive sequence are additional structure."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper derives the decomposition algorithm and studies how classical costs and circuit resources depend on the decomposition.",
+      "boundary": "§§II–IV, reductive decomposition and fixed-depth circuits. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The spaces in the reductive sequence retain operators commuting with the operators that have already been fixed. The paper derives the decomposition algorithm and studies how classical costs and circuit resources depend on the decomposition.",
+      "boundary": "§II, Lemma 1 and Eqs. (6)–(7), commuting subspaces. In any ring the common centralizer of an arbitrary set of operators is closed under the commutator. This is the bracket closure step; the Cartan grading and reductive sequence are additional structure. §§II–IV, reductive decomposition and fixed-depth circuits. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RedCard25.commute_bracket",
+          "coverage": "restricted",
+          "note": "In any ring the common centralizer of an arbitrary set of operators is closed under the commutator. This is the bracket closure step; the Cartan grading and reductive sequence are additional structure."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper derives the decomposition algorithm and studies how classical costs and circuit resources depend on the decomposition.",
+      "boundary": "§§II–IV, reductive decomposition and fixed-depth circuits. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "84916c0525e55a403609aba5d5c2d1a31326e960"
+  }
+}

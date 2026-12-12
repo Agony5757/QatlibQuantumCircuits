@@ -1,0 +1,123 @@
+{
+  "id": "AncillaBudget22",
+  "cite_key": "AncillaBudget22",
+  "title": "Optimal (controlled) quantum state preparation and improved unitary synthesis by quantum circuits with any number of ancillary qubits",
+  "authors": [
+    "Pei Yuan",
+    "Shengyu Zhang"
+  ],
+  "year": "2023",
+  "arxiv_id": "2202.11302",
+  "doi": "10.22331/q-2023-03-20-956",
+  "summary": "Constructs state preparation and unitary synthesis circuits with explicit dependence on available ancillas.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2202.11302v3",
+    "version": "v3",
+    "sha256": "1c1033d4127110873a1bbd2d1db9cbd2cc3b0a617bf0f4fb62ce3a34fc52f36e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 2, depth of quantum state preparation",
+      "statement": "The state preparation depth bound uses a linear qubit term plus a term with the workspace sum in its denominator.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–3, controlled preparation and synthesis",
+      "statement": "The source constructs the circuits, proves depth and gate bounds and compares them with lower bounds.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.AncillaBudget22.preparationBudget_antitone",
+      "claims": [
+        "c001"
+      ],
+      "note": "For a positive qubit count the displayed depth expression is antitone in the ancilla count."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.AncillaBudget22.preparationBudget_le_twice",
+      "claims": [
+        "c001"
+      ],
+      "note": "When the workspace denominator times the qubit count covers the exponential numerator, the expression is bounded by twice the qubit count."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The state preparation depth bound uses a linear qubit term plus a term with the workspace sum in its denominator. The source constructs the circuits, proves depth and gate bounds and compares them with lower bounds.",
+      "boundary": "Theorem 2, depth of quantum state preparation. For a positive qubit count the displayed depth expression is antitone in the ancilla count. When the workspace denominator times the qubit count covers the exponential numerator, the expression is bounded by twice the qubit count. Theorems 1–3, controlled preparation and synthesis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AncillaBudget22.preparationBudget_antitone",
+          "coverage": "restricted",
+          "note": "For a positive qubit count the displayed depth expression is antitone in the ancilla count."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AncillaBudget22.preparationBudget_le_twice",
+          "coverage": "restricted",
+          "note": "When the workspace denominator times the qubit count covers the exponential numerator, the expression is bounded by twice the qubit count."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "The state preparation depth bound uses a linear qubit term plus a term with the workspace sum in its denominator. The source constructs the circuits, proves depth and gate bounds and compares them with lower bounds.",
+      "boundary": "Theorem 2, depth of quantum state preparation. For a positive qubit count the displayed depth expression is antitone in the ancilla count. When the workspace denominator times the qubit count covers the exponential numerator, the expression is bounded by twice the qubit count. Theorems 1–3, controlled preparation and synthesis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AncillaBudget22.preparationBudget_antitone",
+          "coverage": "restricted",
+          "note": "For a positive qubit count the displayed depth expression is antitone in the ancilla count."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AncillaBudget22.preparationBudget_le_twice",
+          "coverage": "restricted",
+          "note": "When the workspace denominator times the qubit count covers the exponential numerator, the expression is bounded by twice the qubit count."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The source constructs the circuits, proves depth and gate bounds and compares them with lower bounds.",
+      "boundary": "Theorems 1–3, controlled preparation and synthesis. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The state preparation depth bound uses a linear qubit term plus a term with the workspace sum in its denominator. The source constructs the circuits, proves depth and gate bounds and compares them with lower bounds.",
+      "boundary": "Theorem 2, depth of quantum state preparation. For a positive qubit count the displayed depth expression is antitone in the ancilla count. When the workspace denominator times the qubit count covers the exponential numerator, the expression is bounded by twice the qubit count. Theorems 1–3, controlled preparation and synthesis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AncillaBudget22.preparationBudget_antitone",
+          "coverage": "restricted",
+          "note": "For a positive qubit count the displayed depth expression is antitone in the ancilla count."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AncillaBudget22.preparationBudget_le_twice",
+          "coverage": "restricted",
+          "note": "When the workspace denominator times the qubit count covers the exponential numerator, the expression is bounded by twice the qubit count."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "84916c0525e55a403609aba5d5c2d1a31326e960"
+  }
+}

@@ -35,6 +35,24 @@
     "title": "Efficient quantum gate decomposition via adaptive circuit compression",
     "year": "2022"
   },
+  "AncillaBudget22": {
+    "arxiv_id": "2202.11302",
+    "authors": [
+      "Pei Yuan",
+      "Shengyu Zhang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.22331/q-2023-03-20-956",
+    "file": "metadata/papers/AncillaBudget22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.AncillaBudget22.AncillaBudget"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Optimal (controlled) quantum state preparation and improved unitary synthesis by quantum circuits with any number of ancillary qubits",
+    "year": "2023"
+  },
   "AncillaCT12": {
     "arxiv_id": "1212.0822",
     "authors": [
@@ -368,6 +386,25 @@
     "title": "Quantum circuit synthesis for generalized coherent states",
     "year": "2019"
   },
+  "CompileTrade25": {
+    "arxiv_id": "2504.20291",
+    "authors": [
+      "Evandro C. R. Rosa",
+      "Jerusa Marchi",
+      "Eduardo I. Duzzioni",
+      "Rafael de Santiago"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/CompileTrade25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CompileTrade25.LatencyThreshold"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Quantum Gate Decomposition: A Study of Compilation Time vs. Execution Time Trade-offs",
+    "year": "2025"
+  },
   "ControlledU03": {
     "arxiv_id": "quant-ph/0308167",
     "authors": [
@@ -578,6 +615,25 @@
     "title": "Trading T gates for dirty qubits in state preparation and unitary synthesis",
     "year": "2024"
   },
+  "DistribSynth25": {
+    "arxiv_id": "2511.04250",
+    "authors": [
+      "Longcheng Li",
+      "Xiaoming Sun",
+      "Jialin Zhang",
+      "Jiadong Zhu"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/DistribSynth25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.DistribSynth25.ProbabilityRank"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Communication Complexity of Distributed Unitary Synthesis",
+    "year": "2025"
+  },
   "DynamicAz25": {
     "arxiv_id": "2508.21217",
     "authors": [
@@ -758,6 +814,26 @@
     "title": "Unitary synthesis with fewer T gates",
     "year": "2025"
   },
+  "FibBraidSk25": {
+    "arxiv_id": "2501.01746",
+    "authors": [
+      "Jiangwei Long",
+      "Xuyang Huang",
+      "Jianxin Zhong",
+      "Lijun Meng"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1088/1402-4896/ae1d30",
+    "file": "metadata/papers/FibBraidSk25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.FibBraidSk25.BraidTraceCost"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Genetic algorithm enhanced Solovay-Kitaev algorithm for quantum compiling of Fibonacci anyons",
+    "year": "2025"
+  },
   "FlagSynth26": {
     "arxiv_id": "2603.20376",
     "authors": [
@@ -794,6 +870,24 @@
     "theorems": 2,
     "title": "Floating Point Representations in Quantum Circuit Synthesis",
     "year": "2013"
+  },
+  "GateLimit21": {
+    "arxiv_id": "2109.06770",
+    "authors": [
+      "Péter Rakyta",
+      "Zoltán Zimborás"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.22331/q-2022-05-11-710",
+    "file": "metadata/papers/GateLimit21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.GateLimit21.BlockDefect"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Approaching the theoretical limit in quantum gate decomposition",
+    "year": "2022"
   },
   "GeneticMut25": {
     "arxiv_id": "2504.06413",
@@ -1174,6 +1268,26 @@
     "title": "A one-query lower bound for unitary synthesis and breaking quantum cryptography",
     "year": "2023"
   },
+  "OptimalDepth21": {
+    "arxiv_id": "2108.06150",
+    "authors": [
+      "Xiaoming Sun",
+      "Guojing Tian",
+      "Shuai Yang",
+      "Pei Yuan",
+      "Shengyu Zhang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/OptimalDepth21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.OptimalDepth21.LightConeCount"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Asymptotically Optimal Circuit Depth for Quantum State Preparation and General Unitary Synthesis",
+    "year": "2023"
+  },
   "ParallelSynth16": {
     "arxiv_id": "1606.07413",
     "authors": [
@@ -1496,6 +1610,25 @@
     "title": "Quantum circuit synthesis via a random combinatorial search",
     "year": "2024"
   },
+  "RedCard25": {
+    "arxiv_id": "2512.06070",
+    "authors": [
+      "Omar Alsheikh",
+      "Efekan Kökcü",
+      "Bojko N. Bakalov",
+      "A. F. Kemper"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/RedCard25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RedCard25.BracketCentralizer"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "RedCarD: A Quantum Assisted Algorithm for Fixed-Depth Unitary Synthesis via Cartan Decomposition",
+    "year": "2025"
+  },
   "RoutedPhase20": {
     "arxiv_id": "2004.06052",
     "authors": [
@@ -1760,6 +1893,25 @@
     "theorems": 1,
     "title": "Synthesis of Topological Quantum Circuits",
     "year": "2013"
+  },
+  "Trasyn25": {
+    "arxiv_id": "2503.15843",
+    "authors": [
+      "Tianyi Hao",
+      "Amanda Xu",
+      "Swamit Tannu"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1145/3779212.3790210",
+    "file": "metadata/papers/Trasyn25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.Trasyn25.ControlPhase"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Reducing T Gates with Unitary Synthesis",
+    "year": "2026"
   },
   "TwoQExact26": {
     "arxiv_id": "2601.19166",

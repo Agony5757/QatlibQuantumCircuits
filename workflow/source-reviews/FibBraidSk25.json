@@ -1,0 +1,81 @@
+{
+  "paper_id": "FibBraidSk25",
+  "source_sha256": "8eaef50806f197167622c4337b70dae8bff60cb18daede86b592fc443ffddf4f",
+  "library_commit": "84916c0525e55a403609aba5d5c2d1a31326e960",
+  "consumer": "verification/Batch13Consumer.lean",
+  "source_version": "2501.01746v4",
+  "dimensions": {
+    "math": {
+      "target": "The two-dimensional overlap gap is one minus half the modulus of the trace overlap and is invariant under a common unit phase. The source combines a genetic braid search with Solovay–Kitaev recursion and measures accuracy, convergence and braid length.",
+      "boundary": "Eq. (3), global-phase-invariant error metric. The normalized absolute-trace gap is phase invariant for every complex overlap and unit-modulus multiplier. The same gap is the attained minimum of the normalized real-trace gap over all unit phases. §§3–4, genetic search, recursive compiling and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.FibBraidSk25.traceGap_mul_unit": {
+              "coverage": "full",
+              "note": "The normalized absolute-trace gap is phase invariant for every complex overlap and unit-modulus multiplier."
+            },
+            "QatlibQuantumCircuits.FibBraidSk25.traceGap_attained": {
+              "coverage": "full",
+              "note": "The same gap is the attained minimum of the normalized real-trace gap over all unit phases."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source combines a genetic braid search with Solovay–Kitaev recursion and measures accuracy, convergence and braid length.",
+      "boundary": "§§3–4, genetic search, recursive compiling and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The two-dimensional overlap gap is one minus half the modulus of the trace overlap and is invariant under a common unit phase. The source combines a genetic braid search with Solovay–Kitaev recursion and measures accuracy, convergence and braid length.",
+      "boundary": "Eq. (3), global-phase-invariant error metric. The normalized absolute-trace gap is phase invariant for every complex overlap and unit-modulus multiplier. The same gap is the attained minimum of the normalized real-trace gap over all unit phases. §§3–4, genetic search, recursive compiling and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.FibBraidSk25.traceGap_mul_unit": {
+              "coverage": "full",
+              "note": "The normalized absolute-trace gap is phase invariant for every complex overlap and unit-modulus multiplier."
+            },
+            "QatlibQuantumCircuits.FibBraidSk25.traceGap_attained": {
+              "coverage": "full",
+              "note": "The same gap is the attained minimum of the normalized real-trace gap over all unit phases."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source combines a genetic braid search with Solovay–Kitaev recursion and measures accuracy, convergence and braid length.",
+      "boundary": "§§3–4, genetic search, recursive compiling and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
