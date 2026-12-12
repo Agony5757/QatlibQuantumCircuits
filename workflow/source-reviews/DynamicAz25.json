@@ -1,0 +1,69 @@
+{
+  "paper_id": "DynamicAz25",
+  "source_sha256": "b6ed1ee13941ce33a72142e9f1efe13a0a6189f60fc0fe61b90f9c13aae5c711",
+  "library_commit": "a15a572570a3f1a668ca003994d00785e774bd81",
+  "consumer": "verification/Batch07Consumer.lean",
+  "source_version": "2508.21217v1",
+  "dimensions": {
+    "math": {
+      "target": "An outcome-one branch that implements a unitary can be corrected by composing with its adjoint and the target, respecting the chosen multiplication convention.",
+      "boundary": "§2, measurement outcome one and classically controlled correction. Multiplying the unitary branch by its adjoint followed by the target gives the target in the factorization order displayed in the source. For execution on column states, the post-branch correction is the target multiplied by the branch adjoint, and the resulting product is the target.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DynamicAz25.branch_factorization": {
+              "coverage": "full",
+              "note": "Multiplying the unitary branch by its adjoint followed by the target gives the target in the factorization order displayed in the source."
+            },
+            "QatlibQuantumCircuits.DynamicAz25.after_branch": {
+              "coverage": "full",
+              "note": "For execution on column states, the post-branch correction is the target multiplied by the branch adjoint, and the resulting product is the target."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The work measures synthesis and training on bounded instances without claiming an asymptotic bound for the AlphaZero approach.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "An outcome-one branch that implements a unitary can be corrected by composing with its adjoint and the target, respecting the chosen multiplication convention. The agent learns dynamic implementations and reports concrete exact circuits, T counts and training costs.",
+      "boundary": "§2, measurement outcome one and classically controlled correction. Multiplying the unitary branch by its adjoint followed by the target gives the target in the factorization order displayed in the source. For execution on column states, the post-branch correction is the target multiplied by the branch adjoint, and the resulting product is the target. §4, conditionally clean ancilla circuits and Appendix C. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DynamicAz25.branch_factorization": {
+              "coverage": "full",
+              "note": "Multiplying the unitary branch by its adjoint followed by the target gives the target in the factorization order displayed in the source."
+            },
+            "QatlibQuantumCircuits.DynamicAz25.after_branch": {
+              "coverage": "full",
+              "note": "For execution on column states, the post-branch correction is the target multiplied by the branch adjoint, and the resulting product is the target."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The agent learns dynamic implementations and reports concrete exact circuits, T counts and training costs.",
+      "boundary": "§4, conditionally clean ancilla circuits and Appendix C. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

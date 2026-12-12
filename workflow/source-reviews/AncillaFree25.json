@@ -1,0 +1,73 @@
+{
+  "paper_id": "AncillaFree25",
+  "source_sha256": "c4b5088d8559a304c882ae6297bd4f559486e53265d6b8061f0d2a7c3e340663",
+  "library_commit": "a15a572570a3f1a668ca003994d00785e774bd81",
+  "consumer": "verification/Batch07Consumer.lean",
+  "source_version": "2510.05816v1",
+  "dimensions": {
+    "math": {
+      "target": "For the two eigenvalues of the relative unitary, the normalized squared chord equals the trace complement appearing in the normalized diamond metric. The paper characterizes deterministic and probabilistic T-optimal searches without ancillas and derives their cost and efficiency under the stated number-theoretic assumptions.",
+      "boundary": "§2.1, Proposition 2.1, Eqs. (2.8)–(2.11). For any two complex scalars of squared modulus one, their quarter squared difference is the complement of their quarter squared sum. The spectral reduction of diamond distance is outside this proof. §§3–4, Theorems 1.2–1.3 and algorithms. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AncillaFree25.chord_trace_complement": {
+              "coverage": "restricted",
+              "note": "For any two complex scalars of squared modulus one, their quarter squared difference is the complement of their quarter squared sum. The spectral reduction of diamond distance is outside this proof."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper characterizes deterministic and probabilistic T-optimal searches without ancillas and derives their cost and efficiency under the stated number-theoretic assumptions.",
+      "boundary": "§§3–4, Theorems 1.2–1.3 and algorithms. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "For the two eigenvalues of the relative unitary, the normalized squared chord equals the trace complement appearing in the normalized diamond metric. The paper characterizes deterministic and probabilistic T-optimal searches without ancillas and derives their cost and efficiency under the stated number-theoretic assumptions.",
+      "boundary": "§2.1, Proposition 2.1, Eqs. (2.8)–(2.11). For any two complex scalars of squared modulus one, their quarter squared difference is the complement of their quarter squared sum. The spectral reduction of diamond distance is outside this proof. §§3–4, Theorems 1.2–1.3 and algorithms. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AncillaFree25.chord_trace_complement": {
+              "coverage": "restricted",
+              "note": "For any two complex scalars of squared modulus one, their quarter squared difference is the complement of their quarter squared sum. The spectral reduction of diamond distance is outside this proof."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper characterizes deterministic and probabilistic T-optimal searches without ancillas and derives their cost and efficiency under the stated number-theoretic assumptions.",
+      "boundary": "§§3–4, Theorems 1.2–1.3 and algorithms. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

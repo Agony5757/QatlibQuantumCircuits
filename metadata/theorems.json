@@ -15,6 +15,22 @@
     "statement": "theorem controlled_error : ∀ {z γ β : ℂ} {ε : ℝ},\n  ‖z‖ = 1 → ‖γ‖ ≤ 1 → ‖β‖ ≤ 1 → ‖z - γ‖ ≤ ε → ‖β * (z - γ)‖ ^ 2 + ‖β‖ ^ 2 * (1 - ‖γ‖ ^ 2) ≤ ε ^ 2 + 2 * ε",
     "statement_sha256": "925025b21f6ed361520ae2424d0d7751473e666cb0f6d864ceaca22208c76d48"
   },
+  "QatlibQuantumCircuits.AncillaFree25.chord_trace_complement": {
+    "file": "QatlibQuantumCircuits/Papers/AncillaFree25/SpectralGap.lean",
+    "module": "QatlibQuantumCircuits.Papers.AncillaFree25.SpectralGap",
+    "note": "For two unit-modulus eigenvalues, the quarter squared chord length\nis one minus the quarter squared modulus of their sum.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AncillaFree25"
+      }
+    ],
+    "statement": "theorem chord_trace_complement : ∀ (e₁ e₂ : ℂ),\n  Complex.normSq e₁ = 1 → Complex.normSq e₂ = 1 → Complex.normSq (e₁ - e₂) / 4 = 1 - Complex.normSq (e₁ + e₂) / 4",
+    "statement_sha256": "2da3142b86fa50679674bcfd384adf2abbf408fe824dfea1b4f30195bf0a91ee"
+  },
   "QatlibQuantumCircuits.ApproxDiag24.omit_one": {
     "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/PhaseOmission.lean",
     "module": "QatlibQuantumCircuits.Papers.ApproxDiag24.PhaseOmission",
@@ -164,6 +180,38 @@
     ],
     "statement": "theorem squares_agree : ∀ {G : Type u_1} [inst : Group G] (θ : G →* G) {K L M N : G},\n  θ K = K → θ L = L → θ M = M⁻¹ → θ N = N⁻¹ → K * M = L * N → M ^ 2 = N ^ 2",
     "statement_sha256": "29cbe44088c63289a7cd3db21ba1b816cc685559a18b604fd39c33ea80cdf1b4"
+  },
+  "QatlibQuantumCircuits.CliffCost20.directCost_formula": {
+    "file": "QatlibQuantumCircuits/Papers/CliffCost20/CatalystCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.CliffCost20.CatalystCost",
+    "note": "The direct-use recurrence approaches four with an exact geometric correction.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CliffCost20"
+      }
+    ],
+    "statement": "theorem directCost_formula : ∀ (n : ℕ), QatlibQuantumCircuits.CliffCost20.directCost n = 4 - 3 * (1 / 2) ^ n",
+    "statement_sha256": "f6948375d7dbac7580a8410f2e1e7291fbd0fb15501e5c744b2e29f3fb086a5f"
+  },
+  "QatlibQuantumCircuits.CliffCost20.stateCost_formula": {
+    "file": "QatlibQuantumCircuits/Papers/CliffCost20/CatalystCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.CliffCost20.CatalystCost",
+    "note": "The intermediate-state recurrence grows by exactly two for each extra level.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CliffCost20"
+      }
+    ],
+    "statement": "theorem stateCost_formula : ∀ (n : ℕ), QatlibQuantumCircuits.CliffCost20.stateCost n = 1 + 2 * ↑n",
+    "statement_sha256": "e073885de974959596c0cbbb9f068566f096a66a60b9f5dd4af537e45fcbac06"
   },
   "QatlibQuantumCircuits.CliffReflect13.dilation_adjoint": {
     "file": "QatlibQuantumCircuits/Papers/CliffReflect13/UnitaryDilation.lean",
@@ -510,6 +558,54 @@
     "statement": "theorem infidelity_phase : ∀ {ι : Type u_1} [inst : Fintype ι] (relative : Matrix ι ι ℂ) (phase : ℂ),\n  Complex.normSq phase = 1 →\n    QatlibQuantumCircuits.DiffuseSynth25.infidelity (phase • relative) =\n      QatlibQuantumCircuits.DiffuseSynth25.infidelity relative",
     "statement_sha256": "7c0cbb52f3055f94ddd1fa37c88c39199a4c54e631f57cf6f20ff9a5b72ef382"
   },
+  "QatlibQuantumCircuits.DiffusionTok23.opposite_scores": {
+    "file": "QatlibQuantumCircuits/Papers/DiffusionTok23/SignedToken.lean",
+    "module": "QatlibQuantumCircuits.Papers.DiffusionTok23.SignedToken",
+    "note": "Negating the gate embedding negates the dot-product score of a generated vector,\nwhile leaving its absolute score unchanged.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DiffusionTok23"
+      }
+    ],
+    "statement": "theorem opposite_scores : ∀ {I : Type u_1} [inst : Fintype I] (token generated : I → ℝ),\n  -token ⬝ᵥ generated = -(token ⬝ᵥ generated) ∧ |-token ⬝ᵥ generated| = |token ⬝ᵥ generated|",
+    "statement_sha256": "51281458124865e9468f45a5ee01ed73fc71ed63416d567394726c7fa4dced93"
+  },
+  "QatlibQuantumCircuits.DynamicAz25.after_branch": {
+    "file": "QatlibQuantumCircuits/Papers/DynamicAz25/BranchCorrection.lean",
+    "module": "QatlibQuantumCircuits.Papers.DynamicAz25.BranchCorrection",
+    "note": "Applied after the branch in the column-vector execution convention,\nthe correction is the target times the branch adjoint.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DynamicAz25"
+      }
+    ],
+    "statement": "theorem after_branch : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (U V : Matrix I I ℂ),\n  U.conjTranspose * U = 1 → V * U.conjTranspose * U = V",
+    "statement_sha256": "5ad11d394ae53f690647b54ccff409c7d4c2ce57ed0b016241634bf99cde7321"
+  },
+  "QatlibQuantumCircuits.DynamicAz25.branch_factorization": {
+    "file": "QatlibQuantumCircuits/Papers/DynamicAz25/BranchCorrection.lean",
+    "module": "QatlibQuantumCircuits.Papers.DynamicAz25.BranchCorrection",
+    "note": "In the branch-first factorization, the branch unitary times the\nadjoint-prefixed correction gives the target unitary.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DynamicAz25"
+      }
+    ],
+    "statement": "theorem branch_factorization : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (U V : Matrix I I ℂ),\n  U * U.conjTranspose = 1 → U * (U.conjTranspose * V) = V",
+    "statement_sha256": "0fb570ad2d207d4d8e24af3997959bc8e3f85cd960bebf1ffc910fd9fa7a8327"
+  },
   "QatlibQuantumCircuits.ExactCT14.hadamard_reduction": {
     "file": "QatlibQuantumCircuits/Papers/ExactCT14/HadamardReduction.lean",
     "module": "QatlibQuantumCircuits.Papers.ExactCT14.HadamardReduction",
@@ -525,6 +621,22 @@
     ],
     "statement": "theorem hadamard_reduction : ∀ {R : Type u_1} [inst : CommRing R] {w a b : R},\n  w ^ 4 = -1 → (1 + w) ^ 3 ∣ a - b → ∃ x y, 1 + w ∣ x ∧ 1 + w ∣ y ∧ (w - w ^ 3) * x = a + b ∧ (w - w ^ 3) * y = a - b",
     "statement_sha256": "6d9ee2ce061b6bbc76427d73d57f5862d578f89db471a7ba5045358f7a8b0323"
+  },
+  "QatlibQuantumCircuits.ExactMulti12.first_row_zero": {
+    "file": "QatlibQuantumCircuits/Papers/ExactMulti12/FirstColumn.lean",
+    "module": "QatlibQuantumCircuits.Papers.ExactMulti12.FirstColumn",
+    "note": "An orthonormal column matrix whose first column is the first basis vector\nhas a zero off-diagonal first row.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ExactMulti12"
+      }
+    ],
+    "statement": "theorem first_row_zero : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (U : Matrix (Option I) (Option I) ℂ),\n  U.conjTranspose * U = 1 → U none none = 1 → (∀ (i : I), U (some i) none = 0) → ∀ (j : I), U none (some j) = 0",
+    "statement_sha256": "b3dd7114700b1da8682356eef6d149380ddc0859d2ad522b93ea7e5bea38fc85"
   },
   "QatlibQuantumCircuits.ExactSingle12.word_entries": {
     "file": "QatlibQuantumCircuits/Papers/ExactSingle12/EntryRing.lean",
@@ -589,6 +701,22 @@
     ],
     "statement": "theorem swap_commuting : ∀ {G : Type u_1} [inst : Monoid G] (front back : List G) {a b : G},\n  a * b = b * a → (front ++ [a, b] ++ back).prod = (front ++ [b, a] ++ back).prod",
     "statement_sha256": "9312019ec7f1f7480c4c0f8b7f6c6ef23d1ce2e70bcc74f2a6e80e066078ab16"
+  },
+  "QatlibQuantumCircuits.GlobalGate25.commute_disjoint_roles": {
+    "file": "QatlibQuantumCircuits/Papers/GlobalGate25/CommutingCnot.lean",
+    "module": "QatlibQuantumCircuits.Papers.GlobalGate25.CommutingCnot",
+    "note": "Two CNOTs commute in binary parity semantics when neither control is\nthe other CNOT's target. Sharing a control or sharing a target is permitted.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GlobalGate25"
+      }
+    ],
+    "statement": "theorem commute_disjoint_roles : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (g h : QatlibQuantumCircuits.BinaryCircuit.Cnot I),\n  g.control ≠ h.target → h.control ≠ g.target → g.parity * h.parity = h.parity * g.parity",
+    "statement_sha256": "2b95a2bf7872f941ad3096559bb94cb1f1d6e5530019c7396e36f54890312b6a"
   },
   "QatlibQuantumCircuits.GraphCnot23.edge_cnot_elimination": {
     "file": "QatlibQuantumCircuits/Papers/GraphCnot23/KeyQubits.lean",
@@ -1278,6 +1406,38 @@
     "statement": "theorem transpose_parity : ∀ {V : Type u_1} [inst : DecidableEq V] (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  g.parity.transpose = { control := g.target, target := g.control, distinct := ⋯ }.parity",
     "statement_sha256": "7c70364ec9d5249562606d6132dbedb0245d42e4bd8ea7cc1de04b6f0b396d7b"
   },
+  "QatlibQuantumCircuits.SelingerApprox.norm_remainder": {
+    "file": "QatlibQuantumCircuits/Papers/SelingerApprox/TwistedNorm.lean",
+    "module": "QatlibQuantumCircuits.Papers.SelingerApprox.TwistedNorm",
+    "note": "The scaled norm remainder has the rational and irrational coefficients\nin Eq. (28) for any real square root of two.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SelingerApprox"
+      }
+    ],
+    "statement": "theorem norm_remainder : ∀ (s B a b c d : ℝ),\n  s ^ 2 = 2 →\n    B - (a + b * s) ^ 2 - (c + d * s) ^ 2 = B - a ^ 2 - 2 * b ^ 2 - c ^ 2 - 2 * d ^ 2 - (2 * a * b + 2 * c * d) * s",
+    "statement_sha256": "a01421f91f9ab1e08ad2c5bf4bc23dae27bc9423afc275154c266c7ac9ffc583"
+  },
+  "QatlibQuantumCircuits.SelingerApprox.rational_parity": {
+    "file": "QatlibQuantumCircuits/Papers/SelingerApprox/TwistedNorm.lean",
+    "module": "QatlibQuantumCircuits.Papers.SelingerApprox.TwistedNorm",
+    "note": "For an even integer budget, the rational coefficient of the scaled\nnorm remainder is odd exactly when the two integer components sum to an odd value.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SelingerApprox"
+      }
+    ],
+    "statement": "theorem rational_parity : ∀ (B a b c d : ℤ), ↑B = 0 → ↑(B - a ^ 2 - 2 * b ^ 2 - c ^ 2 - 2 * d ^ 2) = ↑(a + c)",
+    "statement_sha256": "421b0d1188b4ba8cdab93b263f86290a62a3fcb11b9443a4697bf2af6c629ec4"
+  },
   "QatlibQuantumCircuits.SkImplement06.telescope": {
     "file": "QatlibQuantumCircuits/Papers/SkImplement06/LocalNets.lean",
     "module": "QatlibQuantumCircuits.Papers.SkImplement06.LocalNets",
@@ -1293,6 +1453,54 @@
     ],
     "statement": "theorem telescope : ∀ {G : Type u_1} [inst : Group G] [inst_1 : PseudoMetricSpace G] {first second : Set G} {r₁ δ₁ r₂ δ₂ : ℝ},\n  (∀ (g x y : G), dist (g * x) (g * y) = dist x y) →\n    QatlibQuantumCircuits.SkImplement06.LocalNet first r₁ δ₁ →\n      QatlibQuantumCircuits.SkImplement06.LocalNet second r₂ δ₂ →\n        δ₁ ≤ r₂ → QatlibQuantumCircuits.SkImplement06.LocalNet {x | ∃ a ∈ first, ∃ b ∈ second, a * b = x} r₁ δ₂",
     "statement_sha256": "d5ac9afcfa78ac8541b876aa06b8675ec8cbe7191ee19bebe108be0512ddc352"
+  },
+  "QatlibQuantumCircuits.SpinCoupling13.pulseTime_neg": {
+    "file": "QatlibQuantumCircuits/Papers/SpinCoupling13/PulseDuration.lean",
+    "module": "QatlibQuantumCircuits.Papers.SpinCoupling13.PulseDuration",
+    "note": "Turning the angle around preserves the schedule duration.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SpinCoupling13"
+      }
+    ],
+    "statement": "theorem pulseTime_neg : ∀ (α : ℝ), QatlibQuantumCircuits.SpinCoupling13.pulseTime (-α) = QatlibQuantumCircuits.SpinCoupling13.pulseTime α",
+    "statement_sha256": "cad5cb3f4876bf9d52ce4361fc723d4200b9a7f07acef9356ac6f231cc255178"
+  },
+  "QatlibQuantumCircuits.SpinCoupling13.pulseTime_nonneg": {
+    "file": "QatlibQuantumCircuits/Papers/SpinCoupling13/PulseDuration.lean",
+    "module": "QatlibQuantumCircuits.Papers.SpinCoupling13.PulseDuration",
+    "note": "The stated duration is always nonnegative wherever used as a time model.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SpinCoupling13"
+      }
+    ],
+    "statement": "theorem pulseTime_nonneg : ∀ (α : ℝ), 0 ≤ QatlibQuantumCircuits.SpinCoupling13.pulseTime α",
+    "statement_sha256": "7121b9ba75b847918f62dccc1557f89b6decd78ffeb527d5722139fe114d8796"
+  },
+  "QatlibQuantumCircuits.SpinCoupling13.pulseTime_zero": {
+    "file": "QatlibQuantumCircuits/Papers/SpinCoupling13/PulseDuration.lean",
+    "module": "QatlibQuantumCircuits.Papers.SpinCoupling13.PulseDuration",
+    "note": "The four-pulse duration vanishes at the identity angle.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SpinCoupling13"
+      }
+    ],
+    "statement": "theorem pulseTime_zero : QatlibQuantumCircuits.SpinCoupling13.pulseTime 0 = 0",
+    "statement_sha256": "eb570c502262d43347622a015a7671cecac5ce28758b151d2c9e37413c3d1c24"
   },
   "QatlibQuantumCircuits.TensorEncode20.compress_tensor": {
     "file": "QatlibQuantumCircuits/Papers/TensorEncode20/Compression.lean",

@@ -1,0 +1,101 @@
+{
+  "id": "ExactMulti12",
+  "cite_key": "ExactMulti12",
+  "title": "Exact synthesis of multiqubit Clifford+T circuits",
+  "authors": [
+    "Brett Giles",
+    "Peter Selinger"
+  ],
+  "year": "2013",
+  "arxiv_id": "1212.0506",
+  "doi": "10.1103/physreva.87.032332",
+  "summary": "Characterizes exact multiqubit Clifford+T synthesis and constructs circuits with at most one ancilla.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1212.0506v3",
+    "version": "v3",
+    "sha256": "14ef7a276792a66504ec1a0637ac5b5c494791a308840be10db134499f2a65ca"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4, Lemma 6, block reduction in the proof",
+      "statement": "When the first column of the reduced unitary is the first basis vector, orthogonality leaves the first row equal to its transpose and separates the remaining block for induction.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§4, Lemmas 4–6 and §5, Theorem 1",
+      "statement": "The paper reduces least denominator exponents and decomposes any representable unitary into Clifford and T gates, with the stated clean ancilla guarantee.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§7, matrix reduction and circuit size",
+      "statement": "The source bounds the growth in least denominator exponent during the reduction and derives a worst-case elementary Clifford+T gate count in terms of qubit count and the initial exponent.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ExactMulti12.first_row_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "For a complex matrix with orthonormal columns and the first column fixed to the first basis vector, the other first-row entries are zero. Finding the required row-operation word and recursing remain separate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "When the first column of the reduced unitary is the first basis vector, orthogonality leaves the first row equal to its transpose and separates the remaining block for induction. The paper reduces least denominator exponents and decomposes any representable unitary into Clifford and T gates, with the stated clean ancilla guarantee.",
+      "boundary": "§4, Lemma 6, block reduction in the proof. For a complex matrix with orthonormal columns and the first column fixed to the first basis vector, the other first-row entries are zero. Finding the required row-operation word and recursing remain separate. §4, Lemmas 4–6 and §5, Theorem 1. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ExactMulti12.first_row_zero",
+          "coverage": "restricted",
+          "note": "For a complex matrix with orthonormal columns and the first column fixed to the first basis vector, the other first-row entries are zero. Finding the required row-operation word and recursing remain separate."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source bounds the growth in least denominator exponent during the reduction and derives a worst-case elementary Clifford+T gate count in terms of qubit count and the initial exponent.",
+      "boundary": "§7, matrix reduction and circuit size. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "When the first column of the reduced unitary is the first basis vector, orthogonality leaves the first row equal to its transpose and separates the remaining block for induction. The paper reduces least denominator exponents and decomposes any representable unitary into Clifford and T gates, with the stated clean ancilla guarantee.",
+      "boundary": "§4, Lemma 6, block reduction in the proof. For a complex matrix with orthonormal columns and the first column fixed to the first basis vector, the other first-row entries are zero. Finding the required row-operation word and recursing remain separate. §4, Lemmas 4–6 and §5, Theorem 1. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ExactMulti12.first_row_zero",
+          "coverage": "restricted",
+          "note": "For a complex matrix with orthonormal columns and the first column fixed to the first basis vector, the other first-row entries are zero. Finding the required row-operation word and recursing remain separate."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper reduces least denominator exponents and decomposes any representable unitary into Clifford and T gates, with the stated clean ancilla guarantee. The source bounds the growth in least denominator exponent during the reduction and derives a worst-case elementary Clifford+T gate count in terms of qubit count and the initial exponent.",
+      "boundary": "§4, Lemmas 4–6 and §5, Theorem 1. The stated source obligation remains open. §7, matrix reduction and circuit size. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a15a572570a3f1a668ca003994d00785e774bd81"
+  }
+}

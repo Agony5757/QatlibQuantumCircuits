@@ -17,6 +17,24 @@
     "title": "Asymptotically optimal approximation of single qubit unitaries by Clifford and T circuits using a constant number of ancillary qubits",
     "year": "2012"
   },
+  "AncillaFree25": {
+    "arxiv_id": "2510.05816",
+    "authors": [
+      "Hayata Morisaki",
+      "Kaoru Sano",
+      "Seiseki Akibue"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/AncillaFree25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.AncillaFree25.SpectralGap"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Optimal ancilla-free Clifford+T synthesis for general single-qubit unitaries",
+    "year": "2025"
+  },
   "ApproxDiag24": {
     "arxiv_id": "2412.01869",
     "authors": [
@@ -90,6 +108,25 @@
     "theorems": 2,
     "title": "Constructive Quantum Shannon Decomposition from Cartan Involutions",
     "year": "2008"
+  },
+  "CliffCost20": {
+    "arxiv_id": "2005.05581",
+    "authors": [
+      "Gary J. Mooney",
+      "Charles D. Hill",
+      "Lloyd C. L. Hollenberg"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.22331/q-2021-02-15-396",
+    "file": "metadata/papers/CliffCost20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CliffCost20.CatalystCost"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Cost-optimal single-qubit gate synthesis in the Clifford hierarchy",
+    "year": "2021"
   },
   "CliffReflect13": {
     "arxiv_id": "1306.3200",
@@ -263,6 +300,43 @@
     "title": "Synthesis of discrete-continuous quantum circuits with multimodal diffusion models",
     "year": "2026"
   },
+  "DiffusionTok23": {
+    "arxiv_id": "2311.02041",
+    "authors": [
+      "Florian Fürrutter",
+      "Gorka Muñoz-Gil",
+      "Hans J. Briegel"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1038/s42256-024-00831-9",
+    "file": "metadata/papers/DiffusionTok23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.DiffusionTok23.SignedToken"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Quantum circuit synthesis with diffusion models",
+    "year": "2024"
+  },
+  "DynamicAz25": {
+    "arxiv_id": "2508.21217",
+    "authors": [
+      "Xavier Valcarce",
+      "Bastien Grivet",
+      "Nicolas Sangouard"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/DynamicAz25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.DynamicAz25.BranchCorrection"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Unitary Synthesis with AlphaZero via Dynamic Circuits",
+    "year": "2025"
+  },
   "ExactCT14": {
     "arxiv_id": "1408.6202",
     "authors": [
@@ -278,6 +352,24 @@
     "theorems": 1,
     "title": "The exact synthesis of 1- and 2-qubit Clifford+T circuits",
     "year": "2014"
+  },
+  "ExactMulti12": {
+    "arxiv_id": "1212.0506",
+    "authors": [
+      "Brett Giles",
+      "Peter Selinger"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1103/physreva.87.032332",
+    "file": "metadata/papers/ExactMulti12.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ExactMulti12.FirstColumn"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Exact synthesis of multiqubit Clifford+T circuits",
+    "year": "2013"
   },
   "ExactSingle12": {
     "arxiv_id": "1206.5236",
@@ -336,6 +428,24 @@
     "supplemental_results": 0,
     "theorems": 2,
     "title": "Evaluating Mutation Techniques in Genetic Algorithm-Based Quantum Circuit Synthesis",
+    "year": "2025"
+  },
+  "GlobalGate25": {
+    "arxiv_id": "2507.20694",
+    "authors": [
+      "Alejandro Villoria",
+      "Henning Basold",
+      "Alfons Laarman"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/GlobalGate25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.GlobalGate25.CommutingCnot"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Optimization and Synthesis of Quantum Circuits with Global Gates",
     "year": "2025"
   },
   "GraphCnot23": {
@@ -762,6 +872,22 @@
     "title": "Architecture-Aware Synthesis of Phase Polynomials for NISQ Devices",
     "year": "2023"
   },
+  "SelingerApprox": {
+    "arxiv_id": "1212.6253",
+    "authors": [
+      "Peter Selinger"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/SelingerApprox.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SelingerApprox.TwistedNorm"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Efficient Clifford+T approximation of single-qubit operators",
+    "year": "2015"
+  },
   "SkImplement06": {
     "arxiv_id": "quant-ph/0606077",
     "authors": [
@@ -777,6 +903,27 @@
     "theorems": 1,
     "title": "On an implementation of the Solovay-Kitaev algorithm",
     "year": "2006"
+  },
+  "SpinCoupling13": {
+    "arxiv_id": "1309.3837",
+    "authors": [
+      "Haidong Yuan",
+      "Daxiu Wei",
+      "Yajuan Zhang",
+      "Steffen Glaser",
+      "Navin Khaneja"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.89.042315",
+    "file": "metadata/papers/SpinCoupling13.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SpinCoupling13.PulseDuration"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Efficient synthesis of quantum gates on indirectly coupled spins",
+    "year": "2013"
   },
   "TensorEncode20": {
     "arxiv_id": "2007.01417",
