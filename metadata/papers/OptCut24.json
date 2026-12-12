@@ -1,0 +1,110 @@
+{
+  "id": "OptCut24",
+  "cite_key": "OptCut24",
+  "title": "Procedurally Optimised ZX-Diagram Cutting for Efficient T-Decomposition in Classical Simulation",
+  "authors": [
+    "Matthew Sutcliffe",
+    "Aleks Kissinger"
+  ],
+  "year": "2024",
+  "arxiv_id": "2403.10964",
+  "doi": "10.4204/eptcs.406.3",
+  "summary": "Chooses spider cuts to accelerate classical simulation by reducing the number of non-Clifford terms.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2403.10964v2",
+    "version": "v2",
+    "sha256": "c52d3ea20ac01b8d71311e27de812f1b5ef2ba2107f5aee35a8b9c1686b4d81e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.1, splitting a spider",
+      "statement": "Cutting a spider expands it as the sum of two basis branches with the second weighted by the phase.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3.2–4, cut search and stabilizer decomposition",
+      "statement": "The paper develops a procedure for choosing cuts and evaluates the resulting decomposition resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.OptCut24.spider_cut",
+      "claims": [
+        "c001"
+      ],
+      "note": "For the finite computational-basis green spider, including zero legs, the two branches are exact rank-one expressions."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.OptCut24.contract_spider_cut",
+      "claims": [
+        "c001"
+      ],
+      "note": "Any linear scalar contraction preserves the two-term expansion. The graph cut search and T counts remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Cutting a spider expands it as the sum of two basis branches with the second weighted by the phase. The paper develops a procedure for choosing cuts and evaluates the resulting decomposition resources.",
+      "boundary": "§3.1, splitting a spider. For the finite computational-basis green spider, including zero legs, the two branches are exact rank-one expressions. Any linear scalar contraction preserves the two-term expansion. The graph cut search and T counts remain open. §§3.2–4, cut search and stabilizer decomposition. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.OptCut24.contract_spider_cut",
+          "coverage": "restricted",
+          "note": "Any linear scalar contraction preserves the two-term expansion. The graph cut search and T counts remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.OptCut24.spider_cut",
+          "coverage": "restricted",
+          "note": "For the finite computational-basis green spider, including zero legs, the two branches are exact rank-one expressions."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper develops a procedure for choosing cuts and evaluates the resulting decomposition resources.",
+      "boundary": "§§3.2–4, cut search and stabilizer decomposition. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Cutting a spider expands it as the sum of two basis branches with the second weighted by the phase. The paper develops a procedure for choosing cuts and evaluates the resulting decomposition resources.",
+      "boundary": "§3.1, splitting a spider. For the finite computational-basis green spider, including zero legs, the two branches are exact rank-one expressions. Any linear scalar contraction preserves the two-term expansion. The graph cut search and T counts remain open. §§3.2–4, cut search and stabilizer decomposition. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.OptCut24.contract_spider_cut",
+          "coverage": "restricted",
+          "note": "Any linear scalar contraction preserves the two-term expansion. The graph cut search and T counts remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.OptCut24.spider_cut",
+          "coverage": "restricted",
+          "note": "For the finite computational-basis green spider, including zero legs, the two branches are exact rank-one expressions."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper develops a procedure for choosing cuts and evaluates the resulting decomposition resources.",
+      "boundary": "§§3.2–4, cut search and stabilizer decomposition. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6a3d7805de0cf43ea3d1022e5f93635eaef85909"
+  }
+}

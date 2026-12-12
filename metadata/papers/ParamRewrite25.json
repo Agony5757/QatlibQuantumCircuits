@@ -1,0 +1,110 @@
+{
+  "id": "ParamRewrite25",
+  "cite_key": "ParamRewrite25",
+  "title": "Fast Classical Simulation of Quantum Circuits via Parametric Rewriting in the ZX-Calculus",
+  "authors": [
+    "Matthew Sutcliffe",
+    "Aleks Kissinger"
+  ],
+  "year": "2025",
+  "arxiv_id": "2403.06777",
+  "doi": "10.4204/eptcs.426.10",
+  "summary": "Shares classical simulation work across circuit branches using polar parameterized ZX rewrites.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2403.06777v3",
+    "version": "v3",
+    "sha256": "899fb0e7c8f07cbe2d2ca46aec4518d85deed5adf45860d22cfc0ed5cb03c0e2"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Lemma 1, T-like phase and loss of polar form",
+      "statement": "Commuting a polar pi correction through a fixed pi-over-four phase produces two angles that are not a polar pair.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Parametric simplification and simulation performance",
+      "statement": "The source develops shared rewrite strategies across branches and analyzes empirical simulation costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ParamRewrite25.transformed_not_polar",
+      "claims": [
+        "c001"
+      ],
+      "note": "The range of the two transformed real angles cannot equal a translated pi-separated pair."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ParamRewrite25.transformed_difference_not_pi",
+      "claims": [
+        "c001"
+      ],
+      "note": "The failure also holds after identifying differences by any integer number of full turns. The diagrammatic commutation step and the wider T-like class remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Commuting a polar pi correction through a fixed pi-over-four phase produces two angles that are not a polar pair. The source develops shared rewrite strategies across branches and analyzes empirical simulation costs.",
+      "boundary": "Lemma 1, T-like phase and loss of polar form. The range of the two transformed real angles cannot equal a translated pi-separated pair. The failure also holds after identifying differences by any integer number of full turns. The diagrammatic commutation step and the wider T-like class remain open. Parametric simplification and simulation performance. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParamRewrite25.transformed_difference_not_pi",
+          "coverage": "restricted",
+          "note": "The failure also holds after identifying differences by any integer number of full turns. The diagrammatic commutation step and the wider T-like class remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParamRewrite25.transformed_not_polar",
+          "coverage": "restricted",
+          "note": "The range of the two transformed real angles cannot equal a translated pi-separated pair."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source develops shared rewrite strategies across branches and analyzes empirical simulation costs.",
+      "boundary": "Parametric simplification and simulation performance. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Commuting a polar pi correction through a fixed pi-over-four phase produces two angles that are not a polar pair. The source develops shared rewrite strategies across branches and analyzes empirical simulation costs.",
+      "boundary": "Lemma 1, T-like phase and loss of polar form. The range of the two transformed real angles cannot equal a translated pi-separated pair. The failure also holds after identifying differences by any integer number of full turns. The diagrammatic commutation step and the wider T-like class remain open. Parametric simplification and simulation performance. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParamRewrite25.transformed_difference_not_pi",
+          "coverage": "restricted",
+          "note": "The failure also holds after identifying differences by any integer number of full turns. The diagrammatic commutation step and the wider T-like class remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParamRewrite25.transformed_not_polar",
+          "coverage": "restricted",
+          "note": "The range of the two transformed real angles cannot equal a translated pi-separated pair."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source develops shared rewrite strategies across branches and analyzes empirical simulation costs.",
+      "boundary": "Parametric simplification and simulation performance. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6a3d7805de0cf43ea3d1022e5f93635eaef85909"
+  }
+}

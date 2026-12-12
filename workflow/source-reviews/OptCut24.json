@@ -1,0 +1,81 @@
+{
+  "paper_id": "OptCut24",
+  "source_sha256": "c52d3ea20ac01b8d71311e27de812f1b5ef2ba2107f5aee35a8b9c1686b4d81e",
+  "library_commit": "6a3d7805de0cf43ea3d1022e5f93635eaef85909",
+  "consumer": "verification/Batch23Consumer.lean",
+  "source_version": "2403.10964v2",
+  "dimensions": {
+    "math": {
+      "target": "Cutting a spider expands it as the sum of two basis branches with the second weighted by the phase. The paper develops a procedure for choosing cuts and evaluates the resulting decomposition resources.",
+      "boundary": "§3.1, splitting a spider. For the finite computational-basis green spider, including zero legs, the two branches are exact rank-one expressions. Any linear scalar contraction preserves the two-term expansion. The graph cut search and T counts remain open. §§3.2–4, cut search and stabilizer decomposition. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.OptCut24.spider_cut": {
+              "coverage": "restricted",
+              "note": "For the finite computational-basis green spider, including zero legs, the two branches are exact rank-one expressions."
+            },
+            "QatlibQuantumCircuits.OptCut24.contract_spider_cut": {
+              "coverage": "restricted",
+              "note": "Any linear scalar contraction preserves the two-term expansion. The graph cut search and T counts remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper develops a procedure for choosing cuts and evaluates the resulting decomposition resources.",
+      "boundary": "§§3.2–4, cut search and stabilizer decomposition. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Cutting a spider expands it as the sum of two basis branches with the second weighted by the phase. The paper develops a procedure for choosing cuts and evaluates the resulting decomposition resources.",
+      "boundary": "§3.1, splitting a spider. For the finite computational-basis green spider, including zero legs, the two branches are exact rank-one expressions. Any linear scalar contraction preserves the two-term expansion. The graph cut search and T counts remain open. §§3.2–4, cut search and stabilizer decomposition. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.OptCut24.spider_cut": {
+              "coverage": "restricted",
+              "note": "For the finite computational-basis green spider, including zero legs, the two branches are exact rank-one expressions."
+            },
+            "QatlibQuantumCircuits.OptCut24.contract_spider_cut": {
+              "coverage": "restricted",
+              "note": "Any linear scalar contraction preserves the two-term expansion. The graph cut search and T counts remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper develops a procedure for choosing cuts and evaluates the resulting decomposition resources.",
+      "boundary": "§§3.2–4, cut search and stabilizer decomposition. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

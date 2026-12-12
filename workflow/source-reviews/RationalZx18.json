@@ -1,0 +1,67 @@
+{
+  "paper_id": "RationalZx18",
+  "source_sha256": "e5fc0704ed5e664f53db18861af267479ec816066e7676b38c4145d404118033",
+  "library_commit": "6a3d7805de0cf43ea3d1022e5f93635eaef85909",
+  "consumer": "verification/Batch23Consumer.lean",
+  "source_version": "1810.05377v1",
+  "dimensions": {
+    "math": {
+      "target": "Products of the shifted complex phase factors collapse to a powered phase, with sign determined by the order. The source compares the calculus to rational limits and derives cyclotomic provability and completeness.",
+      "boundary": "Figure 4 and §4, cyclotomic supplementarity factors. For each positive odd order and complex phase, the exact product over the roots of unity has the plus sign. The corresponding positive even order has the minus sign. The graphical derivation and remaining rational completeness proof are outside the algebraic statement. Theorems 1–3 and rational completeness. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RationalZx18.odd_cyclotomic_phase_product": {
+              "coverage": "restricted",
+              "note": "For each positive odd order and complex phase, the exact product over the roots of unity has the plus sign."
+            },
+            "QatlibQuantumCircuits.RationalZx18.even_cyclotomic_phase_product": {
+              "coverage": "restricted",
+              "note": "The corresponding positive even order has the minus sign. The graphical derivation and remaining rational completeness proof are outside the algebraic statement."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The rational-fragment theorem characterizes derivability without resource growth estimates.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Products of the shifted complex phase factors collapse to a powered phase, with sign determined by the order. The source compares the calculus to rational limits and derives cyclotomic provability and completeness.",
+      "boundary": "Figure 4 and §4, cyclotomic supplementarity factors. For each positive odd order and complex phase, the exact product over the roots of unity has the plus sign. The corresponding positive even order has the minus sign. The graphical derivation and remaining rational completeness proof are outside the algebraic statement. Theorems 1–3 and rational completeness. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RationalZx18.odd_cyclotomic_phase_product": {
+              "coverage": "restricted",
+              "note": "For each positive odd order and complex phase, the exact product over the roots of unity has the plus sign."
+            },
+            "QatlibQuantumCircuits.RationalZx18.even_cyclotomic_phase_product": {
+              "coverage": "restricted",
+              "note": "The corresponding positive even order has the minus sign. The graphical derivation and remaining rational completeness proof are outside the algebraic statement."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The paper's scope is an axiomatisation rather than a circuit cost measure.",
+      "claims": {}
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "ParamRewrite25",
+  "source_sha256": "899fb0e7c8f07cbe2d2ca46aec4518d85deed5adf45860d22cfc0ed5cb03c0e2",
+  "library_commit": "6a3d7805de0cf43ea3d1022e5f93635eaef85909",
+  "consumer": "verification/Batch23Consumer.lean",
+  "source_version": "2403.06777v3",
+  "dimensions": {
+    "math": {
+      "target": "Commuting a polar pi correction through a fixed pi-over-four phase produces two angles that are not a polar pair. The source develops shared rewrite strategies across branches and analyzes empirical simulation costs.",
+      "boundary": "Lemma 1, T-like phase and loss of polar form. The range of the two transformed real angles cannot equal a translated pi-separated pair. The failure also holds after identifying differences by any integer number of full turns. The diagrammatic commutation step and the wider T-like class remain open. Parametric simplification and simulation performance. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ParamRewrite25.transformed_not_polar": {
+              "coverage": "restricted",
+              "note": "The range of the two transformed real angles cannot equal a translated pi-separated pair."
+            },
+            "QatlibQuantumCircuits.ParamRewrite25.transformed_difference_not_pi": {
+              "coverage": "restricted",
+              "note": "The failure also holds after identifying differences by any integer number of full turns. The diagrammatic commutation step and the wider T-like class remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source develops shared rewrite strategies across branches and analyzes empirical simulation costs.",
+      "boundary": "Parametric simplification and simulation performance. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Commuting a polar pi correction through a fixed pi-over-four phase produces two angles that are not a polar pair. The source develops shared rewrite strategies across branches and analyzes empirical simulation costs.",
+      "boundary": "Lemma 1, T-like phase and loss of polar form. The range of the two transformed real angles cannot equal a translated pi-separated pair. The failure also holds after identifying differences by any integer number of full turns. The diagrammatic commutation step and the wider T-like class remain open. Parametric simplification and simulation performance. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ParamRewrite25.transformed_not_polar": {
+              "coverage": "restricted",
+              "note": "The range of the two transformed real angles cannot equal a translated pi-separated pair."
+            },
+            "QatlibQuantumCircuits.ParamRewrite25.transformed_difference_not_pi": {
+              "coverage": "restricted",
+              "note": "The failure also holds after identifying differences by any integer number of full turns. The diagrammatic commutation step and the wider T-like class remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source develops shared rewrite strategies across branches and analyzes empirical simulation costs.",
+      "boundary": "Parametric simplification and simulation performance. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

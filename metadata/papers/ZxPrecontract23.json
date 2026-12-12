@@ -1,0 +1,92 @@
+{
+  "id": "ZxPrecontract23",
+  "cite_key": "ZxPrecontract23",
+  "title": "Speeding up quantum circuits simulation using ZX-Calculus",
+  "authors": [
+    "Tristan Cam",
+    "Simon Martiel"
+  ],
+  "year": "2023",
+  "arxiv_id": "2305.02669",
+  "summary": "Accelerates contraction of circuit tensor networks through ZX simplification and pre-contraction.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2305.02669v1",
+    "version": "v1",
+    "sha256": "b3bab710e154933c0facdac482c65260248ecb970dfcf15462d3595fc30a0c93"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Definition 1, local leaf absorption",
+      "statement": "Leaf factors may be contracted into their neighboring tensor before later network contraction.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Graph simplification, ordering and benchmarks",
+      "statement": "The source develops procedures for simplifying and contracting graph-like networks and compares classical contraction costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ZxPrecontract23.absorb_two_leaves",
+      "claims": [
+        "c001"
+      ],
+      "note": "When two leaves meet at the same tensor, the finite coefficient contractions commute by reordering the sums. Graph reconstruction and contraction cost estimates remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Leaf factors may be contracted into their neighboring tensor before later network contraction. The source develops procedures for simplifying and contracting graph-like networks and compares classical contraction costs.",
+      "boundary": "§2, Definition 1, local leaf absorption. When two leaves meet at the same tensor, the finite coefficient contractions commute by reordering the sums. Graph reconstruction and contraction cost estimates remain open. Graph simplification, ordering and benchmarks. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxPrecontract23.absorb_two_leaves",
+          "coverage": "restricted",
+          "note": "When two leaves meet at the same tensor, the finite coefficient contractions commute by reordering the sums. Graph reconstruction and contraction cost estimates remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source develops procedures for simplifying and contracting graph-like networks and compares classical contraction costs.",
+      "boundary": "Graph simplification, ordering and benchmarks. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Leaf factors may be contracted into their neighboring tensor before later network contraction. The source develops procedures for simplifying and contracting graph-like networks and compares classical contraction costs.",
+      "boundary": "§2, Definition 1, local leaf absorption. When two leaves meet at the same tensor, the finite coefficient contractions commute by reordering the sums. Graph reconstruction and contraction cost estimates remain open. Graph simplification, ordering and benchmarks. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxPrecontract23.absorb_two_leaves",
+          "coverage": "restricted",
+          "note": "When two leaves meet at the same tensor, the finite coefficient contractions commute by reordering the sums. Graph reconstruction and contraction cost estimates remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source develops procedures for simplifying and contracting graph-like networks and compares classical contraction costs.",
+      "boundary": "Graph simplification, ordering and benchmarks. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6a3d7805de0cf43ea3d1022e5f93635eaef85909"
+  }
+}

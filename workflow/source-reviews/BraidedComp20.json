@@ -1,0 +1,81 @@
+{
+  "paper_id": "BraidedComp20",
+  "source_sha256": "f0c3dcaf9d5dd615b5dd0f2ab9b680a3c37b6245b6c5539e8b66a35250ce4b7d",
+  "library_commit": "6a3d7805de0cf43ea3d1022e5f93635eaef85909",
+  "consumer": "verification/Batch23Consumer.lean",
+  "source_version": "1912.11503v2",
+  "dimensions": {
+    "math": {
+      "target": "The common controlling label toggles both distinct targets in the logical interpretation of the depicted interaction. The source presents circuit compression, verification examples and space-time resource measurements.",
+      "boundary": "Figure 2(d–e), a two-target logical CNOT. Two CNOT parity matrices with common control give exactly the simultaneous target update for every Boolean computational label. The target updates commute. Topological soundness, measurement corrections and geometry are outside the model. Braided transformations and space-time volume. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.BraidedComp20.two_target_action": {
+              "coverage": "restricted",
+              "note": "Two CNOT parity matrices with common control give exactly the simultaneous target update for every Boolean computational label."
+            },
+            "QatlibQuantumCircuits.BraidedComp20.two_target_commute": {
+              "coverage": "restricted",
+              "note": "The target updates commute. Topological soundness, measurement corrections and geometry are outside the model."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source presents circuit compression, verification examples and space-time resource measurements.",
+      "boundary": "Braided transformations and space-time volume. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The common controlling label toggles both distinct targets in the logical interpretation of the depicted interaction. The source presents circuit compression, verification examples and space-time resource measurements.",
+      "boundary": "Figure 2(d–e), a two-target logical CNOT. Two CNOT parity matrices with common control give exactly the simultaneous target update for every Boolean computational label. The target updates commute. Topological soundness, measurement corrections and geometry are outside the model. Braided transformations and space-time volume. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.BraidedComp20.two_target_action": {
+              "coverage": "restricted",
+              "note": "Two CNOT parity matrices with common control give exactly the simultaneous target update for every Boolean computational label."
+            },
+            "QatlibQuantumCircuits.BraidedComp20.two_target_commute": {
+              "coverage": "restricted",
+              "note": "The target updates commute. Topological soundness, measurement corrections and geometry are outside the model."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source presents circuit compression, verification examples and space-time resource measurements.",
+      "boundary": "Braided transformations and space-time volume. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

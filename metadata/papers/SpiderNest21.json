@@ -1,0 +1,111 @@
+{
+  "id": "SpiderNest21",
+  "cite_key": "SpiderNest21",
+  "title": "AND-gates in ZX-calculus: Spider Nest Identities and QBC-completeness",
+  "authors": [
+    "Anthony Munson",
+    "Bob Coecke",
+    "Quanlong Wang"
+  ],
+  "year": "2021",
+  "arxiv_id": "1910.06818",
+  "doi": "10.4204/eptcs.340.12",
+  "summary": "Derives spider-nest identities using generalized AND gates and develops quantum Boolean circuit completeness.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1910.06818v3",
+    "version": "v3",
+    "sha256": "2060716ada958783d49098ebed9150762f552451353be01bb101bdfa2953c950"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 5.1 and its proof, Boolean arithmetic of the parity phase",
+      "statement": "The active-bit parity controls the phase, and its Boolean expansion groups terms by subsets of active bits.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Spider-nest rewrites, QBC completeness and optimization",
+      "statement": "The source derives graph identities and discusses circuit constructions and optimization of non-Clifford gate counts.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SpiderNest21.parity_sign_product",
+      "claims": [
+        "c001"
+      ],
+      "note": "The product of the integer single-bit signs is minus one to the number of active bits."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SpiderNest21.parity_subset_expansion",
+      "claims": [
+        "c001"
+      ],
+      "note": "The parity sign equals an exact sum of active-input subset monomials with alternating powers of two. The diagrammatic AND decomposition and controlled phase synthesis remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The active-bit parity controls the phase, and its Boolean expansion groups terms by subsets of active bits. The source derives graph identities and discusses circuit constructions and optimization of non-Clifford gate counts.",
+      "boundary": "Theorem 5.1 and its proof, Boolean arithmetic of the parity phase. The product of the integer single-bit signs is minus one to the number of active bits. The parity sign equals an exact sum of active-input subset monomials with alternating powers of two. The diagrammatic AND decomposition and controlled phase synthesis remain open. Spider-nest rewrites, QBC completeness and optimization. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SpiderNest21.parity_sign_product",
+          "coverage": "restricted",
+          "note": "The product of the integer single-bit signs is minus one to the number of active bits."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SpiderNest21.parity_subset_expansion",
+          "coverage": "restricted",
+          "note": "The parity sign equals an exact sum of active-input subset monomials with alternating powers of two. The diagrammatic AND decomposition and controlled phase synthesis remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source derives graph identities and discusses circuit constructions and optimization of non-Clifford gate counts.",
+      "boundary": "Spider-nest rewrites, QBC completeness and optimization. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The active-bit parity controls the phase, and its Boolean expansion groups terms by subsets of active bits. The source derives graph identities and discusses circuit constructions and optimization of non-Clifford gate counts.",
+      "boundary": "Theorem 5.1 and its proof, Boolean arithmetic of the parity phase. The product of the integer single-bit signs is minus one to the number of active bits. The parity sign equals an exact sum of active-input subset monomials with alternating powers of two. The diagrammatic AND decomposition and controlled phase synthesis remain open. Spider-nest rewrites, QBC completeness and optimization. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SpiderNest21.parity_sign_product",
+          "coverage": "restricted",
+          "note": "The product of the integer single-bit signs is minus one to the number of active bits."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SpiderNest21.parity_subset_expansion",
+          "coverage": "restricted",
+          "note": "The parity sign equals an exact sum of active-input subset monomials with alternating powers of two. The diagrammatic AND decomposition and controlled phase synthesis remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source derives graph identities and discusses circuit constructions and optimization of non-Clifford gate counts.",
+      "boundary": "Spider-nest rewrites, QBC completeness and optimization. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6a3d7805de0cf43ea3d1022e5f93635eaef85909"
+  }
+}

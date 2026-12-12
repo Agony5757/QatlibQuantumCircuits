@@ -1,0 +1,73 @@
+{
+  "paper_id": "ZxPrecontract23",
+  "source_sha256": "b3bab710e154933c0facdac482c65260248ecb970dfcf15462d3595fc30a0c93",
+  "library_commit": "6a3d7805de0cf43ea3d1022e5f93635eaef85909",
+  "consumer": "verification/Batch23Consumer.lean",
+  "source_version": "2305.02669v1",
+  "dimensions": {
+    "math": {
+      "target": "Leaf factors may be contracted into their neighboring tensor before later network contraction. The source develops procedures for simplifying and contracting graph-like networks and compares classical contraction costs.",
+      "boundary": "§2, Definition 1, local leaf absorption. When two leaves meet at the same tensor, the finite coefficient contractions commute by reordering the sums. Graph reconstruction and contraction cost estimates remain open. Graph simplification, ordering and benchmarks. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ZxPrecontract23.absorb_two_leaves": {
+              "coverage": "restricted",
+              "note": "When two leaves meet at the same tensor, the finite coefficient contractions commute by reordering the sums. Graph reconstruction and contraction cost estimates remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source develops procedures for simplifying and contracting graph-like networks and compares classical contraction costs.",
+      "boundary": "Graph simplification, ordering and benchmarks. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Leaf factors may be contracted into their neighboring tensor before later network contraction. The source develops procedures for simplifying and contracting graph-like networks and compares classical contraction costs.",
+      "boundary": "§2, Definition 1, local leaf absorption. When two leaves meet at the same tensor, the finite coefficient contractions commute by reordering the sums. Graph reconstruction and contraction cost estimates remain open. Graph simplification, ordering and benchmarks. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ZxPrecontract23.absorb_two_leaves": {
+              "coverage": "restricted",
+              "note": "When two leaves meet at the same tensor, the finite coefficient contractions commute by reordering the sums. Graph reconstruction and contraction cost estimates remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source develops procedures for simplifying and contracting graph-like networks and compares classical contraction costs.",
+      "boundary": "Graph simplification, ordering and benchmarks. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

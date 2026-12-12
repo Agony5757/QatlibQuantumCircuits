@@ -1,0 +1,81 @@
+{
+  "paper_id": "PhaseFreeCss22",
+  "source_sha256": "ad8400c205c7163f13d22874b97277df52838c47bb1337cf4ca7db38b4ce7dbb",
+  "library_commit": "6a3d7805de0cf43ea3d1022e5f93635eaef85909",
+  "consumer": "verification/Batch23Consumer.lean",
+  "source_version": "2204.14038v1",
+  "dimensions": {
+    "math": {
+      "target": "A uniform subspace state is stabilized by the shifts from the subspace and the phase operators from its binary orthogonal complement. The source gives diagrammatic reduction and the full correspondence and applies them to error correcting codes.",
+      "boundary": "§5, Theorem 5.1, exact subspace-state stabilizers. The characteristic amplitude function is invariant under an X translation exactly when the translation is in the subspace. The same state is invariant under a Z phase exactly when its support is orthogonal to every subspace vector. Normal forms, correspondence with diagrams, and code examples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.PhaseFreeCss22.shift_fixes_state_iff": {
+              "coverage": "full",
+              "note": "The characteristic amplitude function is invariant under an X translation exactly when the translation is in the subspace."
+            },
+            "QatlibQuantumCircuits.PhaseFreeCss22.phase_fixes_state_iff": {
+              "coverage": "full",
+              "note": "The same state is invariant under a Z phase exactly when its support is orthogonal to every subspace vector."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source gives diagrammatic reduction and the full correspondence and applies them to error correcting codes.",
+      "boundary": "Normal forms, correspondence with diagrams, and code examples. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A uniform subspace state is stabilized by the shifts from the subspace and the phase operators from its binary orthogonal complement. The source gives diagrammatic reduction and the full correspondence and applies them to error correcting codes.",
+      "boundary": "§5, Theorem 5.1, exact subspace-state stabilizers. The characteristic amplitude function is invariant under an X translation exactly when the translation is in the subspace. The same state is invariant under a Z phase exactly when its support is orthogonal to every subspace vector. Normal forms, correspondence with diagrams, and code examples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.PhaseFreeCss22.shift_fixes_state_iff": {
+              "coverage": "full",
+              "note": "The characteristic amplitude function is invariant under an X translation exactly when the translation is in the subspace."
+            },
+            "QatlibQuantumCircuits.PhaseFreeCss22.phase_fixes_state_iff": {
+              "coverage": "full",
+              "note": "The same state is invariant under a Z phase exactly when its support is orthogonal to every subspace vector."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source gives diagrammatic reduction and the full correspondence and applies them to error correcting codes.",
+      "boundary": "Normal forms, correspondence with diagrams, and code examples. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "SpiderNest21",
+  "source_sha256": "2060716ada958783d49098ebed9150762f552451353be01bb101bdfa2953c950",
+  "library_commit": "6a3d7805de0cf43ea3d1022e5f93635eaef85909",
+  "consumer": "verification/Batch23Consumer.lean",
+  "source_version": "1910.06818v3",
+  "dimensions": {
+    "math": {
+      "target": "The active-bit parity controls the phase, and its Boolean expansion groups terms by subsets of active bits. The source derives graph identities and discusses circuit constructions and optimization of non-Clifford gate counts.",
+      "boundary": "Theorem 5.1 and its proof, Boolean arithmetic of the parity phase. The product of the integer single-bit signs is minus one to the number of active bits. The parity sign equals an exact sum of active-input subset monomials with alternating powers of two. The diagrammatic AND decomposition and controlled phase synthesis remain open. Spider-nest rewrites, QBC completeness and optimization. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SpiderNest21.parity_sign_product": {
+              "coverage": "restricted",
+              "note": "The product of the integer single-bit signs is minus one to the number of active bits."
+            },
+            "QatlibQuantumCircuits.SpiderNest21.parity_subset_expansion": {
+              "coverage": "restricted",
+              "note": "The parity sign equals an exact sum of active-input subset monomials with alternating powers of two. The diagrammatic AND decomposition and controlled phase synthesis remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source derives graph identities and discusses circuit constructions and optimization of non-Clifford gate counts.",
+      "boundary": "Spider-nest rewrites, QBC completeness and optimization. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The active-bit parity controls the phase, and its Boolean expansion groups terms by subsets of active bits. The source derives graph identities and discusses circuit constructions and optimization of non-Clifford gate counts.",
+      "boundary": "Theorem 5.1 and its proof, Boolean arithmetic of the parity phase. The product of the integer single-bit signs is minus one to the number of active bits. The parity sign equals an exact sum of active-input subset monomials with alternating powers of two. The diagrammatic AND decomposition and controlled phase synthesis remain open. Spider-nest rewrites, QBC completeness and optimization. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SpiderNest21.parity_sign_product": {
+              "coverage": "restricted",
+              "note": "The product of the integer single-bit signs is minus one to the number of active bits."
+            },
+            "QatlibQuantumCircuits.SpiderNest21.parity_subset_expansion": {
+              "coverage": "restricted",
+              "note": "The parity sign equals an exact sum of active-input subset monomials with alternating powers of two. The diagrammatic AND decomposition and controlled phase synthesis remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source derives graph identities and discusses circuit constructions and optimization of non-Clifford gate counts.",
+      "boundary": "Spider-nest rewrites, QBC completeness and optimization. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
