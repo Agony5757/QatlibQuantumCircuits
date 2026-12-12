@@ -1,0 +1,111 @@
+{
+  "id": "ZxExtraction22",
+  "cite_key": "ZxExtraction22",
+  "title": "Circuit Extraction for ZX-diagrams can be #P-hard",
+  "authors": [
+    "Niel de Beaudrap",
+    "Aleks Kissinger",
+    "John van de Wetering"
+  ],
+  "year": "2022",
+  "arxiv_id": "2202.09194",
+  "doi": "10.4230/lipics.icalp.2022.119",
+  "summary": "Relates extraction of circuits from ZX diagrams to counting complexity.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2202.09194v1",
+    "version": "v1",
+    "sha256": "2f403946876bbf4d2b445c805960db95bc5b53249c60584bc0387b4845e0d70f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (8), complementary count amplitudes and normalization",
+      "statement": "The normalized pair of two output amplitudes is determined by the satisfying fraction and its complement.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Circuit extraction hardness and upper bounds",
+      "statement": "The paper gives the hardness reduction and analyzes related extraction problems and resource bounds.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ZxExtraction22.recover_fraction",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any real fraction, the ratio of the second normalized amplitude to their sum is exactly the original fraction."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ZxExtraction22.normalizedCounts_injective",
+      "claims": [
+        "c001"
+      ],
+      "note": "The normalized real pair is injective as a function of that fraction. Construction of the diagram and the computational reduction remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The normalized pair of two output amplitudes is determined by the satisfying fraction and its complement. The paper gives the hardness reduction and analyzes related extraction problems and resource bounds.",
+      "boundary": "Eq. (8), complementary count amplitudes and normalization. For any real fraction, the ratio of the second normalized amplitude to their sum is exactly the original fraction. The normalized real pair is injective as a function of that fraction. Construction of the diagram and the computational reduction remain open. Circuit extraction hardness and upper bounds. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxExtraction22.normalizedCounts_injective",
+          "coverage": "restricted",
+          "note": "The normalized real pair is injective as a function of that fraction. Construction of the diagram and the computational reduction remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxExtraction22.recover_fraction",
+          "coverage": "restricted",
+          "note": "For any real fraction, the ratio of the second normalized amplitude to their sum is exactly the original fraction."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper gives the hardness reduction and analyzes related extraction problems and resource bounds.",
+      "boundary": "Circuit extraction hardness and upper bounds. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The normalized pair of two output amplitudes is determined by the satisfying fraction and its complement. The paper gives the hardness reduction and analyzes related extraction problems and resource bounds.",
+      "boundary": "Eq. (8), complementary count amplitudes and normalization. For any real fraction, the ratio of the second normalized amplitude to their sum is exactly the original fraction. The normalized real pair is injective as a function of that fraction. Construction of the diagram and the computational reduction remain open. Circuit extraction hardness and upper bounds. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxExtraction22.normalizedCounts_injective",
+          "coverage": "restricted",
+          "note": "The normalized real pair is injective as a function of that fraction. Construction of the diagram and the computational reduction remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxExtraction22.recover_fraction",
+          "coverage": "restricted",
+          "note": "For any real fraction, the ratio of the second normalized amplitude to their sum is exactly the original fraction."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper gives the hardness reduction and analyzes related extraction problems and resource bounds.",
+      "boundary": "Circuit extraction hardness and upper bounds. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "150819fb3be4773176a961438fcb05a1fc946cd0"
+  }
+}

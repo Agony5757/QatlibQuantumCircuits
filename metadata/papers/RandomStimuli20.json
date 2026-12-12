@@ -1,0 +1,164 @@
+{
+  "id": "RandomStimuli20",
+  "cite_key": "RandomStimuli20",
+  "title": "Random Stimuli Generation for the Verification of Quantum Circuits",
+  "authors": [
+    "Lukas Burgholzer",
+    "Richard Kueng",
+    "Robert Wille"
+  ],
+  "year": "2020",
+  "arxiv_id": "2011.07288",
+  "doi": "10.1145/3394885.3431590",
+  "summary": "Compares random stimulus schemes for detecting mismatches between quantum circuits.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2011.07288v1",
+    "version": "v1",
+    "sha256": "4f6af85149aac93009c0a87f0294721ee0133da6170f30e9be694fc6b3c279f8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§III–IV, uniform random basis stimuli and detection rates",
+      "statement": "Detection probability for basis stimuli is the fraction of detecting inputs, and repeated independent draws amplify detection.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Stimulus schemes, detection analysis and benchmarks",
+      "statement": "The source derives scheme-dependent detection behavior and compares resource and runtime trade-offs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RandomStimuli20.uniform_detection_ratio",
+      "claims": [
+        "c001"
+      ],
+      "note": "The detection probability for uniform finite basis labels is their detecting cardinality divided by total cardinality."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RandomStimuli20.miss_probability",
+      "claims": [
+        "c001"
+      ],
+      "note": "Independent equal-rate trials give a power of the per-trial miss probability."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RandomStimuli20.detection_monotone",
+      "claims": [
+        "c001"
+      ],
+      "note": "The resulting detection probability is monotone in the trial count when the rate is between zero and one. Circuit-specific rates and empirical comparisons remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Detection probability for basis stimuli is the fraction of detecting inputs, and repeated independent draws amplify detection. The source derives scheme-dependent detection behavior and compares resource and runtime trade-offs.",
+      "boundary": "§§III–IV, uniform random basis stimuli and detection rates. The detection probability for uniform finite basis labels is their detecting cardinality divided by total cardinality. Independent equal-rate trials give a power of the per-trial miss probability. The resulting detection probability is monotone in the trial count when the rate is between zero and one. Circuit-specific rates and empirical comparisons remain open. Stimulus schemes, detection analysis and benchmarks. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RandomStimuli20.detection_monotone",
+          "coverage": "restricted",
+          "note": "The resulting detection probability is monotone in the trial count when the rate is between zero and one. Circuit-specific rates and empirical comparisons remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RandomStimuli20.miss_probability",
+          "coverage": "restricted",
+          "note": "Independent equal-rate trials give a power of the per-trial miss probability."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RandomStimuli20.uniform_detection_ratio",
+          "coverage": "restricted",
+          "note": "The detection probability for uniform finite basis labels is their detecting cardinality divided by total cardinality."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Detection probability for basis stimuli is the fraction of detecting inputs, and repeated independent draws amplify detection. The source derives scheme-dependent detection behavior and compares resource and runtime trade-offs.",
+      "boundary": "§§III–IV, uniform random basis stimuli and detection rates. The detection probability for uniform finite basis labels is their detecting cardinality divided by total cardinality. Independent equal-rate trials give a power of the per-trial miss probability. The resulting detection probability is monotone in the trial count when the rate is between zero and one. Circuit-specific rates and empirical comparisons remain open. Stimulus schemes, detection analysis and benchmarks. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RandomStimuli20.detection_monotone",
+          "coverage": "restricted",
+          "note": "The resulting detection probability is monotone in the trial count when the rate is between zero and one. Circuit-specific rates and empirical comparisons remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RandomStimuli20.miss_probability",
+          "coverage": "restricted",
+          "note": "Independent equal-rate trials give a power of the per-trial miss probability."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RandomStimuli20.uniform_detection_ratio",
+          "coverage": "restricted",
+          "note": "The detection probability for uniform finite basis labels is their detecting cardinality divided by total cardinality."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Detection probability for basis stimuli is the fraction of detecting inputs, and repeated independent draws amplify detection. The source derives scheme-dependent detection behavior and compares resource and runtime trade-offs.",
+      "boundary": "§§III–IV, uniform random basis stimuli and detection rates. The detection probability for uniform finite basis labels is their detecting cardinality divided by total cardinality. Independent equal-rate trials give a power of the per-trial miss probability. The resulting detection probability is monotone in the trial count when the rate is between zero and one. Circuit-specific rates and empirical comparisons remain open. Stimulus schemes, detection analysis and benchmarks. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RandomStimuli20.detection_monotone",
+          "coverage": "restricted",
+          "note": "The resulting detection probability is monotone in the trial count when the rate is between zero and one. Circuit-specific rates and empirical comparisons remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RandomStimuli20.miss_probability",
+          "coverage": "restricted",
+          "note": "Independent equal-rate trials give a power of the per-trial miss probability."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RandomStimuli20.uniform_detection_ratio",
+          "coverage": "restricted",
+          "note": "The detection probability for uniform finite basis labels is their detecting cardinality divided by total cardinality."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Detection probability for basis stimuli is the fraction of detecting inputs, and repeated independent draws amplify detection. The source derives scheme-dependent detection behavior and compares resource and runtime trade-offs.",
+      "boundary": "§§III–IV, uniform random basis stimuli and detection rates. The detection probability for uniform finite basis labels is their detecting cardinality divided by total cardinality. Independent equal-rate trials give a power of the per-trial miss probability. The resulting detection probability is monotone in the trial count when the rate is between zero and one. Circuit-specific rates and empirical comparisons remain open. Stimulus schemes, detection analysis and benchmarks. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RandomStimuli20.detection_monotone",
+          "coverage": "restricted",
+          "note": "The resulting detection probability is monotone in the trial count when the rate is between zero and one. Circuit-specific rates and empirical comparisons remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RandomStimuli20.miss_probability",
+          "coverage": "restricted",
+          "note": "Independent equal-rate trials give a power of the per-trial miss probability."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RandomStimuli20.uniform_detection_ratio",
+          "coverage": "restricted",
+          "note": "The detection probability for uniform finite basis labels is their detecting cardinality divided by total cardinality."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "150819fb3be4773176a961438fcb05a1fc946cd0"
+  }
+}

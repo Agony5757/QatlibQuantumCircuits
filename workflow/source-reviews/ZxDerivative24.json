@@ -1,0 +1,81 @@
+{
+  "paper_id": "ZxDerivative24",
+  "source_sha256": "ed6bff0b1d0036d78bf1277bab23c59711e2af1f01dab883417682e8e9d5dcab",
+  "library_commit": "150819fb3be4773176a961438fcb05a1fc946cd0",
+  "consumer": "verification/Batch19Consumer.lean",
+  "source_version": "2202.11386v5",
+  "dimensions": {
+    "math": {
+      "target": "Differentiation of composed matrices obeys the sum of the two products with one differentiated factor. The source constructs controlled sums and derivative diagrams and discusses their complexity and compact application-specific formulas.",
+      "boundary": "§4, sequential and parallel product rules. Matrix multiplication of real-parameter complex matrix functions satisfies the entrywise product rule after summing over the finite common index. The corresponding Kronecker-product law holds on each pair of entries. The controlizer and diagram-level derivative synthesis remain open. §§3–5, controlizers and differentiation algorithms. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ZxDerivative24.composition_hasDerivAt": {
+              "coverage": "restricted",
+              "note": "Matrix multiplication of real-parameter complex matrix functions satisfies the entrywise product rule after summing over the finite common index."
+            },
+            "QatlibQuantumCircuits.ZxDerivative24.tensor_hasDerivAt": {
+              "coverage": "restricted",
+              "note": "The corresponding Kronecker-product law holds on each pair of entries. The controlizer and diagram-level derivative synthesis remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source constructs controlled sums and derivative diagrams and discusses their complexity and compact application-specific formulas.",
+      "boundary": "§§3–5, controlizers and differentiation algorithms. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Differentiation of composed matrices obeys the sum of the two products with one differentiated factor. The source constructs controlled sums and derivative diagrams and discusses their complexity and compact application-specific formulas.",
+      "boundary": "§4, sequential and parallel product rules. Matrix multiplication of real-parameter complex matrix functions satisfies the entrywise product rule after summing over the finite common index. The corresponding Kronecker-product law holds on each pair of entries. The controlizer and diagram-level derivative synthesis remain open. §§3–5, controlizers and differentiation algorithms. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ZxDerivative24.composition_hasDerivAt": {
+              "coverage": "restricted",
+              "note": "Matrix multiplication of real-parameter complex matrix functions satisfies the entrywise product rule after summing over the finite common index."
+            },
+            "QatlibQuantumCircuits.ZxDerivative24.tensor_hasDerivAt": {
+              "coverage": "restricted",
+              "note": "The corresponding Kronecker-product law holds on each pair of entries. The controlizer and diagram-level derivative synthesis remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source constructs controlled sums and derivative diagrams and discusses their complexity and compact application-specific formulas.",
+      "boundary": "§§3–5, controlizers and differentiation algorithms. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

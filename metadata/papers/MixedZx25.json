@@ -1,0 +1,90 @@
+{
+  "id": "MixedZx25",
+  "cite_key": "MixedZx25",
+  "title": "ZX-calculus is Complete for Finite-Dimensional Hilbert Spaces",
+  "authors": [
+    "Boldizsár Poór",
+    "Razin A. Shaikh",
+    "Quanlong Wang"
+  ],
+  "year": "2025",
+  "arxiv_id": "2405.10896",
+  "doi": "10.4204/eptcs.426.5",
+  "summary": "Proves completeness of finite-dimensional ZX diagrams with mixed-dimensional Z-spiders.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2405.10896v2",
+    "version": "v2",
+    "sha256": "3fdacc392bcda525134d2dbddf981117725e348f7360442d2e53864c80d01086"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.2 and rule (S1), mixed-dimensional spider fusion",
+      "statement": "A basis label can propagate through a mixed-dimensional spider only when all incident leg dimensions admit it.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1 and translations in §4",
+      "statement": "The source proves full finite-dimensional completeness using semantics-preserving translations with the ZW calculus.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.MixedZx25.mixed_unary_fusion",
+      "claims": [
+        "c001"
+      ],
+      "note": "Composition along one shared finite basis multiplies both unary coefficient lists pointwise, and excludes indices outside the shared wire dimension. The general arity rule and diagram derivation remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A basis label can propagate through a mixed-dimensional spider only when all incident leg dimensions admit it. The source proves full finite-dimensional completeness using semantics-preserving translations with the ZW calculus.",
+      "boundary": "§2.2 and rule (S1), mixed-dimensional spider fusion. Composition along one shared finite basis multiplies both unary coefficient lists pointwise, and excludes indices outside the shared wire dimension. The general arity rule and diagram derivation remain open. Theorem 1 and translations in §4. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MixedZx25.mixed_unary_fusion",
+          "coverage": "restricted",
+          "note": "Composition along one shared finite basis multiplies both unary coefficient lists pointwise, and excludes indices outside the shared wire dimension. The general arity rule and diagram derivation remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The stated completeness result has no asymptotic algorithm target."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A basis label can propagate through a mixed-dimensional spider only when all incident leg dimensions admit it. The source proves full finite-dimensional completeness using semantics-preserving translations with the ZW calculus.",
+      "boundary": "§2.2 and rule (S1), mixed-dimensional spider fusion. Composition along one shared finite basis multiplies both unary coefficient lists pointwise, and excludes indices outside the shared wire dimension. The general arity rule and diagram derivation remain open. Theorem 1 and translations in §4. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MixedZx25.mixed_unary_fusion",
+          "coverage": "restricted",
+          "note": "Composition along one shared finite basis multiplies both unary coefficient lists pointwise, and excludes indices outside the shared wire dimension. The general arity rule and diagram derivation remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source characterizes semantic expressiveness and completeness without hardware or computational resource estimates."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "150819fb3be4773176a961438fcb05a1fc946cd0"
+  }
+}

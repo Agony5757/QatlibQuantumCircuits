@@ -1,0 +1,81 @@
+{
+  "paper_id": "ZxExtraction22",
+  "source_sha256": "2f403946876bbf4d2b445c805960db95bc5b53249c60584bc0387b4845e0d70f",
+  "library_commit": "150819fb3be4773176a961438fcb05a1fc946cd0",
+  "consumer": "verification/Batch19Consumer.lean",
+  "source_version": "2202.09194v1",
+  "dimensions": {
+    "math": {
+      "target": "The normalized pair of two output amplitudes is determined by the satisfying fraction and its complement. The paper gives the hardness reduction and analyzes related extraction problems and resource bounds.",
+      "boundary": "Eq. (8), complementary count amplitudes and normalization. For any real fraction, the ratio of the second normalized amplitude to their sum is exactly the original fraction. The normalized real pair is injective as a function of that fraction. Construction of the diagram and the computational reduction remain open. Circuit extraction hardness and upper bounds. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ZxExtraction22.recover_fraction": {
+              "coverage": "restricted",
+              "note": "For any real fraction, the ratio of the second normalized amplitude to their sum is exactly the original fraction."
+            },
+            "QatlibQuantumCircuits.ZxExtraction22.normalizedCounts_injective": {
+              "coverage": "restricted",
+              "note": "The normalized real pair is injective as a function of that fraction. Construction of the diagram and the computational reduction remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper gives the hardness reduction and analyzes related extraction problems and resource bounds.",
+      "boundary": "Circuit extraction hardness and upper bounds. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The normalized pair of two output amplitudes is determined by the satisfying fraction and its complement. The paper gives the hardness reduction and analyzes related extraction problems and resource bounds.",
+      "boundary": "Eq. (8), complementary count amplitudes and normalization. For any real fraction, the ratio of the second normalized amplitude to their sum is exactly the original fraction. The normalized real pair is injective as a function of that fraction. Construction of the diagram and the computational reduction remain open. Circuit extraction hardness and upper bounds. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ZxExtraction22.recover_fraction": {
+              "coverage": "restricted",
+              "note": "For any real fraction, the ratio of the second normalized amplitude to their sum is exactly the original fraction."
+            },
+            "QatlibQuantumCircuits.ZxExtraction22.normalizedCounts_injective": {
+              "coverage": "restricted",
+              "note": "The normalized real pair is injective as a function of that fraction. Construction of the diagram and the computational reduction remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper gives the hardness reduction and analyzes related extraction problems and resource bounds.",
+      "boundary": "Circuit extraction hardness and upper bounds. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
