@@ -1,0 +1,95 @@
+{
+  "paper_id": "CubicSk23",
+  "source_sha256": "29fee6b50a28ca27f4a7204fbad9bb5a98d2dbdf8cc50fcb0339bfa26bf2cee1",
+  "library_commit": "ce0e8db7fdddb355b076d705f484409060a93eb9",
+  "consumer": "verification/Batch11Consumer.lean",
+  "source_version": "2306.13158v2",
+  "dimensions": {
+    "math": {
+      "target": "The displayed fourteen-letter word realizes the nested commutator of two ordinary commutators. The source proves an improved approximation word-length exponent and supplies compressed-word and arithmetic complexity guarantees.",
+      "boundary": "§4.2, Eq. (4.7). The identity holds in every group in the source's commutator convention. The displayed word has exactly fourteen letters. No claim of minimal length is needed. Theorems 1.1–1.2 and §§4–7. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CubicSk23.higherCommutatorWord_prod": {
+              "coverage": "full",
+              "note": "The identity holds in every group in the source's commutator convention."
+            },
+            "QatlibQuantumCircuits.CubicSk23.higherCommutatorWord_length": {
+              "coverage": "full",
+              "note": "The displayed word has exactly fourteen letters. No claim of minimal length is needed."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source proves an improved approximation word-length exponent and supplies compressed-word and arithmetic complexity guarantees.",
+      "boundary": "Theorems 1.1–1.2 and §§4–7. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The displayed fourteen-letter word realizes the nested commutator of two ordinary commutators. The source proves an improved approximation word-length exponent and supplies compressed-word and arithmetic complexity guarantees.",
+      "boundary": "§4.2, Eq. (4.7). The identity holds in every group in the source's commutator convention. The displayed word has exactly fourteen letters. No claim of minimal length is needed. Theorems 1.1–1.2 and §§4–7. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CubicSk23.higherCommutatorWord_prod": {
+              "coverage": "full",
+              "note": "The identity holds in every group in the source's commutator convention."
+            },
+            "QatlibQuantumCircuits.CubicSk23.higherCommutatorWord_length": {
+              "coverage": "full",
+              "note": "The displayed word has exactly fourteen letters. No claim of minimal length is needed."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The displayed fourteen-letter word realizes the nested commutator of two ordinary commutators. The source proves an improved approximation word-length exponent and supplies compressed-word and arithmetic complexity guarantees.",
+      "boundary": "§4.2, Eq. (4.7). The identity holds in every group in the source's commutator convention. The displayed word has exactly fourteen letters. No claim of minimal length is needed. Theorems 1.1–1.2 and §§4–7. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CubicSk23.higherCommutatorWord_prod": {
+              "coverage": "full",
+              "note": "The identity holds in every group in the source's commutator convention."
+            },
+            "QatlibQuantumCircuits.CubicSk23.higherCommutatorWord_length": {
+              "coverage": "full",
+              "note": "The displayed word has exactly fourteen letters. No claim of minimal length is needed."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

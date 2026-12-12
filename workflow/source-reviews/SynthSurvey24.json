@@ -1,0 +1,78 @@
+{
+  "paper_id": "SynthSurvey24",
+  "source_sha256": "356b0291a7b72377b4547b0da993287041a1b482d8d9fe1813bc9738e58ecbf8",
+  "library_commit": "ce0e8db7fdddb355b076d705f484409060a93eb9",
+  "consumer": "verification/Batch11Consumer.lean",
+  "source_version": "2407.00736v2",
+  "dimensions": {
+    "math": {
+      "target": "An unfiltered architecture with one choice of k gates per register and layer has exactly k^(n m) possible assignments. The survey presents how gate-choice matrices are interpreted as circuits and compares techniques and resource measures under additional constraints.",
+      "boundary": "§III.A, candidate gate set and Eq. (4). The finite type of gate-choice matrices has the stated cardinality, for all qubit and layer counts. §§III–V, synthesis and compilation methods. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.SynthSurvey24.architecture_card": {
+              "coverage": "full",
+              "note": "The finite type of gate-choice matrices has the stated cardinality, for all qubit and layer counts."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "An unfiltered architecture with one choice of k gates per register and layer has exactly k^(n m) possible assignments.",
+      "boundary": "§III.A, candidate gate set and Eq. (4). The finite type of gate-choice matrices has the stated cardinality, for all qubit and layer counts.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.SynthSurvey24.architecture_card": {
+              "coverage": "full",
+              "note": "The finite type of gate-choice matrices has the stated cardinality, for all qubit and layer counts."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "target": "The survey presents how gate-choice matrices are interpreted as circuits and compares techniques and resource measures under additional constraints.",
+      "boundary": "§§III–V, synthesis and compilation methods. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "An unfiltered architecture with one choice of k gates per register and layer has exactly k^(n m) possible assignments. The survey presents how gate-choice matrices are interpreted as circuits and compares techniques and resource measures under additional constraints.",
+      "boundary": "§III.A, candidate gate set and Eq. (4). The finite type of gate-choice matrices has the stated cardinality, for all qubit and layer counts. §§III–V, synthesis and compilation methods. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.SynthSurvey24.architecture_card": {
+              "coverage": "full",
+              "note": "The finite type of gate-choice matrices has the stated cardinality, for all qubit and layer counts."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

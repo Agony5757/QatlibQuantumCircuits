@@ -1,0 +1,113 @@
+{
+  "id": "SatOracle21",
+  "cite_key": "SatOracle21",
+  "title": "Efficient quantum circuit synthesis for SAT-oracle with limited ancillary qubit",
+  "authors": [
+    "Shuai Yang",
+    "Wei Zi",
+    "Bujiao Wu",
+    "Cheng Guo",
+    "Jialin Zhang",
+    "Xiaoming Sun"
+  ],
+  "year": "2022",
+  "arxiv_id": "2101.05430",
+  "summary": "Develops reversible SAT-oracle synthesis with bounded workspace and size-depth tradeoffs.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2101.05430v2",
+    "version": "v2",
+    "sha256": "dd1fc175eee9d1bd55fd880d6f8ac6c85de06a9ddb36c1bed93ab1fa2779b3c6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Result and Method, Algorithm 1, compute and restore",
+      "statement": "A clean clause-flag computation can toggle the target by the clause conjunction and restore the temporary registers.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Lemma 1, Theorems 1–2 and complexity analysis",
+      "statement": "The source constructs ancilla-adjustable circuits and gives query, gate-count and depth bounds.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SatOracle21.loadFlags_twice",
+      "claims": [
+        "c001"
+      ],
+      "note": "The pointwise XOR update is an involution on all initial scratch values."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SatOracle21.query_clean",
+      "claims": [
+        "c001"
+      ],
+      "note": "For clean scratch, exact conjunction-controlled toggle and scratch restoration hold. The optimized gate scheduling and dirty workspace constructions are outside these proofs."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A clean clause-flag computation can toggle the target by the clause conjunction and restore the temporary registers. The source constructs ancilla-adjustable circuits and gives query, gate-count and depth bounds.",
+      "boundary": "Result and Method, Algorithm 1, compute and restore. The pointwise XOR update is an involution on all initial scratch values. For clean scratch, exact conjunction-controlled toggle and scratch restoration hold. The optimized gate scheduling and dirty workspace constructions are outside these proofs. Lemma 1, Theorems 1–2 and complexity analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SatOracle21.loadFlags_twice",
+          "coverage": "restricted",
+          "note": "The pointwise XOR update is an involution on all initial scratch values."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SatOracle21.query_clean",
+          "coverage": "restricted",
+          "note": "For clean scratch, exact conjunction-controlled toggle and scratch restoration hold. The optimized gate scheduling and dirty workspace constructions are outside these proofs."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source constructs ancilla-adjustable circuits and gives query, gate-count and depth bounds.",
+      "boundary": "Lemma 1, Theorems 1–2 and complexity analysis. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A clean clause-flag computation can toggle the target by the clause conjunction and restore the temporary registers. The source constructs ancilla-adjustable circuits and gives query, gate-count and depth bounds.",
+      "boundary": "Result and Method, Algorithm 1, compute and restore. The pointwise XOR update is an involution on all initial scratch values. For clean scratch, exact conjunction-controlled toggle and scratch restoration hold. The optimized gate scheduling and dirty workspace constructions are outside these proofs. Lemma 1, Theorems 1–2 and complexity analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SatOracle21.loadFlags_twice",
+          "coverage": "restricted",
+          "note": "The pointwise XOR update is an involution on all initial scratch values."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SatOracle21.query_clean",
+          "coverage": "restricted",
+          "note": "For clean scratch, exact conjunction-controlled toggle and scratch restoration hold. The optimized gate scheduling and dirty workspace constructions are outside these proofs."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source constructs ancilla-adjustable circuits and gives query, gate-count and depth bounds.",
+      "boundary": "Lemma 1, Theorems 1–2 and complexity analysis. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ce0e8db7fdddb355b076d705f484409060a93eb9"
+  }
+}

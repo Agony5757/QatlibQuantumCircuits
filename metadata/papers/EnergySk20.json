@@ -1,0 +1,95 @@
+{
+  "id": "EnergySk20",
+  "cite_key": "EnergySk20",
+  "title": "Energy-constrained discrimination of unitaries, quantum speed limits and a Gaussian Solovay-Kitaev theorem",
+  "authors": [
+    "Simon Becker",
+    "Nilanjana Datta",
+    "Ludovico Lami",
+    "Cambyse Rouzé"
+  ],
+  "year": "2021",
+  "arxiv_id": "2006.06659",
+  "doi": "10.1103/physrevlett.126.190504",
+  "summary": "Derives bounds for energy-constrained unitary discrimination and a Gaussian synthesis theorem.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2006.06659v3",
+    "version": "v3",
+    "sha256": "e7ce50bb5924b3d7ecede093baf1b9bb630d7be3453421b6fbc60f728e1de7e4"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 3, Eqs. (S25)–(S27)",
+      "statement": "Inverting the sum of square-root and linear terms in elapsed time yields a lower bound on the time to achieve a given separation.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–6 and supplemental proofs",
+      "statement": "The source proves energy-constrained channel discrimination results, dynamical distance estimates, and approximation by Gaussian unitary gates.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.EnergySk20.time_lower_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any nonnegative scalar separation and time, nonnegative square-root coefficient, and positive linear coefficient, the displayed quadratic inversion is valid. The unitary evolution bound feeding it is separate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Inverting the sum of square-root and linear terms in elapsed time yields a lower bound on the time to achieve a given separation. The source proves energy-constrained channel discrimination results, dynamical distance estimates, and approximation by Gaussian unitary gates.",
+      "boundary": "Theorem 3, Eqs. (S25)–(S27). For any nonnegative scalar separation and time, nonnegative square-root coefficient, and positive linear coefficient, the displayed quadratic inversion is valid. The unitary evolution bound feeding it is separate. Theorems 1–6 and supplemental proofs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.EnergySk20.time_lower_bound",
+          "coverage": "restricted",
+          "note": "For any nonnegative scalar separation and time, nonnegative square-root coefficient, and positive linear coefficient, the displayed quadratic inversion is valid. The unitary evolution bound feeding it is separate."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source proves energy-constrained channel discrimination results, dynamical distance estimates, and approximation by Gaussian unitary gates.",
+      "boundary": "Theorems 1–6 and supplemental proofs. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The source proves energy-constrained channel discrimination results, dynamical distance estimates, and approximation by Gaussian unitary gates.",
+      "boundary": "Theorems 1–6 and supplemental proofs. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Inverting the sum of square-root and linear terms in elapsed time yields a lower bound on the time to achieve a given separation. The source proves energy-constrained channel discrimination results, dynamical distance estimates, and approximation by Gaussian unitary gates.",
+      "boundary": "Theorem 3, Eqs. (S25)–(S27). For any nonnegative scalar separation and time, nonnegative square-root coefficient, and positive linear coefficient, the displayed quadratic inversion is valid. The unitary evolution bound feeding it is separate. Theorems 1–6 and supplemental proofs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.EnergySk20.time_lower_bound",
+          "coverage": "restricted",
+          "note": "For any nonnegative scalar separation and time, nonnegative square-root coefficient, and positive linear coefficient, the displayed quadratic inversion is valid. The unitary evolution bound feeding it is separate."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ce0e8db7fdddb355b076d705f484409060a93eb9"
+  }
+}

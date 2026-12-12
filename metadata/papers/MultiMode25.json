@@ -1,0 +1,122 @@
+{
+  "id": "MultiMode25",
+  "cite_key": "MultiMode25",
+  "title": "Multi-Mode Global Driving of Trapped Ions for Quantum Circuit Synthesis",
+  "authors": [
+    "Philip Richerme"
+  ],
+  "year": "2025",
+  "arxiv_id": "2502.13302",
+  "doi": "10.1088/2058-9565/ade560",
+  "summary": "Constructs multimode trapped-ion coupling sequences with a linear program for driving times.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2502.13302v2",
+    "version": "v2",
+    "sha256": "d4f00948f6a1cc4e790a422558d6728bf42088dc85a91a2fca6daeea31209157"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III, nonnegative coefficients for opposite coupling columns",
+      "statement": "Signed coupling coefficients can be represented by nonnegative coefficients on positive and negative copies of each column, using an absolute-weight cost.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, linear program and implementation analysis",
+      "statement": "The source constructs target coupling schedules, optimizes elapsed time, and analyzes scaling and examples.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.MultiMode25.canonical_split",
+      "claims": [
+        "c001"
+      ],
+      "note": "The canonical nonnegative split preserves the finite linear combination and has total weight equal to the coefficient absolute values."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.MultiMode25.split_cost_lower",
+      "claims": [
+        "c001"
+      ],
+      "note": "Any nonnegative split of signed coefficients has total weight at least the sum of absolute values."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Signed coupling coefficients can be represented by nonnegative coefficients on positive and negative copies of each column, using an absolute-weight cost. The source constructs target coupling schedules, optimizes elapsed time, and analyzes scaling and examples.",
+      "boundary": "§III, nonnegative coefficients for opposite coupling columns. The canonical nonnegative split preserves the finite linear combination and has total weight equal to the coefficient absolute values. Any nonnegative split of signed coefficients has total weight at least the sum of absolute values. §§III–V, linear program and implementation analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MultiMode25.canonical_split",
+          "coverage": "full",
+          "note": "The canonical nonnegative split preserves the finite linear combination and has total weight equal to the coefficient absolute values."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MultiMode25.split_cost_lower",
+          "coverage": "full",
+          "note": "Any nonnegative split of signed coefficients has total weight at least the sum of absolute values."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source constructs target coupling schedules, optimizes elapsed time, and analyzes scaling and examples.",
+      "boundary": "§§III–V, linear program and implementation analysis. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Signed coupling coefficients can be represented by nonnegative coefficients on positive and negative copies of each column, using an absolute-weight cost. The source constructs target coupling schedules, optimizes elapsed time, and analyzes scaling and examples.",
+      "boundary": "§III, nonnegative coefficients for opposite coupling columns. The canonical nonnegative split preserves the finite linear combination and has total weight equal to the coefficient absolute values. Any nonnegative split of signed coefficients has total weight at least the sum of absolute values. §§III–V, linear program and implementation analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MultiMode25.canonical_split",
+          "coverage": "full",
+          "note": "The canonical nonnegative split preserves the finite linear combination and has total weight equal to the coefficient absolute values."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MultiMode25.split_cost_lower",
+          "coverage": "full",
+          "note": "Any nonnegative split of signed coefficients has total weight at least the sum of absolute values."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Signed coupling coefficients can be represented by nonnegative coefficients on positive and negative copies of each column, using an absolute-weight cost. The source constructs target coupling schedules, optimizes elapsed time, and analyzes scaling and examples.",
+      "boundary": "§III, nonnegative coefficients for opposite coupling columns. The canonical nonnegative split preserves the finite linear combination and has total weight equal to the coefficient absolute values. Any nonnegative split of signed coefficients has total weight at least the sum of absolute values. §§III–V, linear program and implementation analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MultiMode25.canonical_split",
+          "coverage": "full",
+          "note": "The canonical nonnegative split preserves the finite linear combination and has total weight equal to the coefficient absolute values."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MultiMode25.split_cost_lower",
+          "coverage": "full",
+          "note": "Any nonnegative split of signed coefficients has total weight at least the sum of absolute values."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ce0e8db7fdddb355b076d705f484409060a93eb9"
+  }
+}
