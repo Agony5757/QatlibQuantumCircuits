@@ -1,0 +1,89 @@
+{
+  "paper_id": "PartialEquiv22",
+  "source_sha256": "22e33bcae7b18c41dff60204e8f1910c8459fe914f390d72e89157a63048663b",
+  "library_commit": "efa3c980db046124c1838b7389e74f42bb981242",
+  "consumer": "verification/Batch18Consumer.lean",
+  "source_version": "2208.07564v1",
+  "dimensions": {
+    "math": {
+      "target": "Two partially observed circuits have the same outcome probabilities exactly when the corresponding outcome Gram blocks agree. The paper gives specialized algorithms for different initialization and comparison regimes and studies their costs.",
+      "boundary": "Theorem 1 and its proof, the output-block Gram criterion. The sum of squared amplitudes of a rectangular output block is its Gram quadratic form. Equal Gram matrices imply equal probabilities for each common input, regardless of the sizes of the hidden output index sets. The algebraic block criterion holds in both directions, with complex polarization proving necessity for arbitrary input vectors. The encoding of initialized circuit slices remains open. Theorem 2 and verification algorithms. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.PartialEquiv22.probability_eq_gram": {
+              "coverage": "restricted",
+              "note": "The sum of squared amplitudes of a rectangular output block is its Gram quadratic form."
+            },
+            "QatlibQuantumCircuits.PartialEquiv22.equal_grams_equal_probability": {
+              "coverage": "restricted",
+              "note": "Equal Gram matrices imply equal probabilities for each common input, regardless of the sizes of the hidden output index sets."
+            },
+            "QatlibQuantumCircuits.PartialEquiv22.equal_probability_iff_grams": {
+              "coverage": "restricted",
+              "note": "The algebraic block criterion holds in both directions, with complex polarization proving necessity for arbitrary input vectors. The encoding of initialized circuit slices remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper gives specialized algorithms for different initialization and comparison regimes and studies their costs.",
+      "boundary": "Theorem 2 and verification algorithms. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Two partially observed circuits have the same outcome probabilities exactly when the corresponding outcome Gram blocks agree. The paper gives specialized algorithms for different initialization and comparison regimes and studies their costs.",
+      "boundary": "Theorem 1 and its proof, the output-block Gram criterion. The sum of squared amplitudes of a rectangular output block is its Gram quadratic form. Equal Gram matrices imply equal probabilities for each common input, regardless of the sizes of the hidden output index sets. The algebraic block criterion holds in both directions, with complex polarization proving necessity for arbitrary input vectors. The encoding of initialized circuit slices remains open. Theorem 2 and verification algorithms. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.PartialEquiv22.probability_eq_gram": {
+              "coverage": "restricted",
+              "note": "The sum of squared amplitudes of a rectangular output block is its Gram quadratic form."
+            },
+            "QatlibQuantumCircuits.PartialEquiv22.equal_grams_equal_probability": {
+              "coverage": "restricted",
+              "note": "Equal Gram matrices imply equal probabilities for each common input, regardless of the sizes of the hidden output index sets."
+            },
+            "QatlibQuantumCircuits.PartialEquiv22.equal_probability_iff_grams": {
+              "coverage": "restricted",
+              "note": "The algebraic block criterion holds in both directions, with complex polarization proving necessity for arbitrary input vectors. The encoding of initialized circuit slices remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper gives specialized algorithms for different initialization and comparison regimes and studies their costs.",
+      "boundary": "Theorem 2 and verification algorithms. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

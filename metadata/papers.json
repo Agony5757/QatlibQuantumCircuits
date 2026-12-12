@@ -976,6 +976,24 @@
     "title": "Quantum circuit synthesis for fermionic excitations in coupled cluster theory",
     "year": "2026"
   },
+  "FermionZx25": {
+    "arxiv_id": "2505.06212",
+    "authors": [
+      "Haytham McDowall-Rose",
+      "Razin A. Shaikh",
+      "Lia Yeh"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/FermionZx25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.FermionZx25.FermionParity"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "From Fermions to Qubits: A ZX-Calculus Perspective",
+    "year": "2025"
+  },
   "FewerT25": {
     "arxiv_id": "2509.25702",
     "authors": [
@@ -1244,6 +1262,24 @@
     "title": "Optimal Hadamard gate count for Clifford$+T$ synthesis of Pauli rotations sequences",
     "year": "2024"
   },
+  "HoloZx26": {
+    "arxiv_id": "2601.04467",
+    "authors": [
+      "Kwok Ho Wan",
+      "H. C. W. Price",
+      "Qing Yao"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/HoloZx26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.HoloZx26.OperatorPushing"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Holographic codes seen through ZX-calculus",
+    "year": "2026"
+  },
   "Hopps25": {
     "arxiv_id": "2511.18770",
     "authors": [
@@ -1491,6 +1527,25 @@
     "title": "Reducing Quantum Circuit Synthesis to #SAT",
     "year": "2025"
   },
+  "MpoEquiv25": {
+    "arxiv_id": "2410.10946",
+    "authors": [
+      "Aaron Sander",
+      "Lukas Burgholzer",
+      "Robert Wille"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/3q71-y8cf",
+    "file": "metadata/papers/MpoEquiv25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.MpoEquiv25.MpoTraceCheck"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Equivalence checking of quantum circuits via intermediary matrix product operator",
+    "year": "2025"
+  },
   "MultiCtrl24": {
     "arxiv_id": "2407.05162",
     "authors": [
@@ -1731,6 +1786,25 @@
     "title": "Phase polynomials synthesis algorithms for NISQ architectures and beyond",
     "year": "2021"
   },
+  "PartialEquiv22": {
+    "arxiv_id": "2208.07564",
+    "authors": [
+      "Tian-Fu Chen",
+      "Jie-Hong R. Jiang",
+      "Min-Hsiu Hsieh"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1109/qce53715.2022.00082",
+    "file": "metadata/papers/PartialEquiv22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.PartialEquiv22.PartialGram"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Partial Equivalence Checking of Quantum Circuits",
+    "year": "2022"
+  },
   "Perceptron22": {
     "arxiv_id": "2209.09496",
     "authors": [
@@ -1927,6 +2001,22 @@
     "title": "A 1.5-Query Lower Bound for the Unitary Synthesis Problem",
     "year": "2025"
   },
+  "QufiniteZx22": {
+    "arxiv_id": "2104.06429",
+    "authors": [
+      "Quanlong Wang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/QufiniteZx22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QufiniteZx22.DimensionSplit"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Qufinite ZX-calculus: a unified framework of qudit ZX-calculi",
+    "year": "2022"
+  },
   "QutritNormal18": {
     "arxiv_id": "1803.03228",
     "authors": [
@@ -2089,6 +2179,22 @@
     "title": "Efficient Clifford+T approximation of single-qubit operators",
     "year": "2015"
   },
+  "SemiringZx20": {
+    "arxiv_id": "1912.01003",
+    "authors": [
+      "Quanlong Wang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/SemiringZx20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SemiringZx20.RowScaling"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Completeness of algebraic ZX-calculus over arbitrary commutative rings and semirings",
+    "year": "2020"
+  },
   "SeqEquiv22": {
     "arxiv_id": "1811.07722",
     "authors": [
@@ -2107,6 +2213,25 @@
     "theorems": 1,
     "title": "Equivalence Checking of Sequential Quantum Circuits",
     "year": "2022"
+  },
+  "SimpleStabZx17": {
+    "arxiv_id": "1602.04744",
+    "authors": [
+      "Miriam Backens",
+      "Simon Perdrix",
+      "Quanlong Wang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.4204/eptcs.236.1",
+    "file": "metadata/papers/SimpleStabZx17.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SimpleStabZx17.ZeroScalar"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A Simplified Stabilizer ZX-calculus",
+    "year": "2017"
   },
   "SkExpand12": {
     "arxiv_id": "1209.4139",
@@ -2257,6 +2382,23 @@
     "theorems": 2,
     "title": "Completeness and the ZX-calculus",
     "year": "2016"
+  },
+  "StabilizerZx14": {
+    "arxiv_id": "1307.7025",
+    "authors": [
+      "Miriam Backens"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1088/1367-2630/16/9/093021",
+    "file": "metadata/papers/StabilizerZx14.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.StabilizerZx14.GraphStabilizer"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "The ZX-calculus is complete for stabilizer quantum mechanics",
+    "year": "2014"
   },
   "SymTdd23": {
     "arxiv_id": "2308.00440",

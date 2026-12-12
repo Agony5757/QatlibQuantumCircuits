@@ -1,0 +1,128 @@
+{
+  "id": "MpoEquiv25",
+  "cite_key": "MpoEquiv25",
+  "title": "Equivalence checking of quantum circuits via intermediary matrix product operator",
+  "authors": [
+    "Aaron Sander",
+    "Lukas Burgholzer",
+    "Robert Wille"
+  ],
+  "year": "2025",
+  "arxiv_id": "2410.10946",
+  "doi": "10.1103/3q71-y8cf",
+  "summary": "Checks circuit equivalence by contractions into an intermediary matrix product operator.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2410.10946v2",
+    "version": "v2",
+    "sha256": "25c438c00e5f1e81aded98565b1bff9c834e25541fc77c030adebdd3a19bfd0c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV.C, Eqs. (14)–(16), normalized trace test",
+      "statement": "For a unitary intermediary the phase-insensitive exact equivalence test is attainment of the maximal trace magnitude.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§IV–VIII, intermediary contraction and evaluation",
+      "statement": "The source implements MPO contraction strategies, approximate checking and resource benchmarks.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.MpoEquiv25.residual_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "The trace of the squared identity residual equals twice the gap between the dimension and the real trace."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.MpoEquiv25.real_trace_eq_dim_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Maximal real trace is equivalent to exact identity for any finite unitary."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.MpoEquiv25.trace_norm_eq_dim_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Maximal trace magnitude is equivalent to scalar identity with a unit-modulus scalar. This is the exact equality boundary of the numerical test."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "For a unitary intermediary the phase-insensitive exact equivalence test is attainment of the maximal trace magnitude. The source implements MPO contraction strategies, approximate checking and resource benchmarks.",
+      "boundary": "§IV.C, Eqs. (14)–(16), normalized trace test. The trace of the squared identity residual equals twice the gap between the dimension and the real trace. Maximal real trace is equivalent to exact identity for any finite unitary. Maximal trace magnitude is equivalent to scalar identity with a unit-modulus scalar. This is the exact equality boundary of the numerical test. §§IV–VIII, intermediary contraction and evaluation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MpoEquiv25.real_trace_eq_dim_iff",
+          "coverage": "full",
+          "note": "Maximal real trace is equivalent to exact identity for any finite unitary."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MpoEquiv25.residual_trace",
+          "coverage": "full",
+          "note": "The trace of the squared identity residual equals twice the gap between the dimension and the real trace."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MpoEquiv25.trace_norm_eq_dim_iff",
+          "coverage": "full",
+          "note": "Maximal trace magnitude is equivalent to scalar identity with a unit-modulus scalar. This is the exact equality boundary of the numerical test."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source implements MPO contraction strategies, approximate checking and resource benchmarks.",
+      "boundary": "§§IV–VIII, intermediary contraction and evaluation. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "For a unitary intermediary the phase-insensitive exact equivalence test is attainment of the maximal trace magnitude. The source implements MPO contraction strategies, approximate checking and resource benchmarks.",
+      "boundary": "§IV.C, Eqs. (14)–(16), normalized trace test. The trace of the squared identity residual equals twice the gap between the dimension and the real trace. Maximal real trace is equivalent to exact identity for any finite unitary. Maximal trace magnitude is equivalent to scalar identity with a unit-modulus scalar. This is the exact equality boundary of the numerical test. §§IV–VIII, intermediary contraction and evaluation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MpoEquiv25.real_trace_eq_dim_iff",
+          "coverage": "full",
+          "note": "Maximal real trace is equivalent to exact identity for any finite unitary."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MpoEquiv25.residual_trace",
+          "coverage": "full",
+          "note": "The trace of the squared identity residual equals twice the gap between the dimension and the real trace."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MpoEquiv25.trace_norm_eq_dim_iff",
+          "coverage": "full",
+          "note": "Maximal trace magnitude is equivalent to scalar identity with a unit-modulus scalar. This is the exact equality boundary of the numerical test."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source implements MPO contraction strategies, approximate checking and resource benchmarks.",
+      "boundary": "§§IV–VIII, intermediary contraction and evaluation. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "efa3c980db046124c1838b7389e74f42bb981242"
+  }
+}

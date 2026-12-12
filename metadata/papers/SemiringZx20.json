@@ -1,0 +1,104 @@
+{
+  "id": "SemiringZx20",
+  "cite_key": "SemiringZx20",
+  "title": "Completeness of algebraic ZX-calculus over arbitrary commutative rings and semirings",
+  "authors": [
+    "Quanlong Wang"
+  ],
+  "year": "2020",
+  "arxiv_id": "1912.01003",
+  "summary": "Presents matrix normal forms for algebraic ZX diagrams over arbitrary commutative rings and semirings.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1912.01003v3",
+    "version": "v3",
+    "sha256": "b6bf4fbeac78bd40b581f8fde8da79d38f1b5f6b8786dd513a859b1c7fe6f55b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§5.1, elementary diagonal row multiplication",
+      "statement": "A row multiplication in the normal form changes one row coefficient and preserves the other coordinates.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 5.1 and 5.3 and semiring extension",
+      "statement": "The paper constructs matrix representations for the normal forms and proves the corresponding completeness results.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SemiringZx20.row_scale_apply",
+      "claims": [
+        "c001"
+      ],
+      "note": "A diagonal elementary matrix scales precisely its target row over a semiring."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SemiringZx20.row_scale_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Composition of two scalings at a common row multiplies their coefficients. This covers row multiplication rather than proving the full normal form or its diagram derivation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A row multiplication in the normal form changes one row coefficient and preserves the other coordinates. The paper constructs matrix representations for the normal forms and proves the corresponding completeness results.",
+      "boundary": "§5.1, elementary diagonal row multiplication. A diagonal elementary matrix scales precisely its target row over a semiring. Composition of two scalings at a common row multiplies their coefficients. This covers row multiplication rather than proving the full normal form or its diagram derivation. Theorems 5.1 and 5.3 and semiring extension. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SemiringZx20.row_scale_apply",
+          "coverage": "restricted",
+          "note": "A diagonal elementary matrix scales precisely its target row over a semiring."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SemiringZx20.row_scale_mul",
+          "coverage": "restricted",
+          "note": "Composition of two scalings at a common row multiplies their coefficients. This covers row multiplication rather than proving the full normal form or its diagram derivation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The work proves a normal form and completeness without an asymptotic implementation guarantee."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A row multiplication in the normal form changes one row coefficient and preserves the other coordinates. The paper constructs matrix representations for the normal forms and proves the corresponding completeness results.",
+      "boundary": "§5.1, elementary diagonal row multiplication. A diagonal elementary matrix scales precisely its target row over a semiring. Composition of two scalings at a common row multiplies their coefficients. This covers row multiplication rather than proving the full normal form or its diagram derivation. Theorems 5.1 and 5.3 and semiring extension. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SemiringZx20.row_scale_apply",
+          "coverage": "restricted",
+          "note": "A diagonal elementary matrix scales precisely its target row over a semiring."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SemiringZx20.row_scale_mul",
+          "coverage": "restricted",
+          "note": "Composition of two scalings at a common row multiplies their coefficients. This covers row multiplication rather than proving the full normal form or its diagram derivation."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "Its matrix expressiveness goal does not assign a gate or auxiliary-space target."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "efa3c980db046124c1838b7389e74f42bb981242"
+  }
+}

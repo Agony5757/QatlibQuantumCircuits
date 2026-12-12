@@ -1534,6 +1534,38 @@
     "statement": "theorem creation_anticommutes : ∀ (x : QatlibQuantumCircuits.FermionJw26.Occupation),\n  (QatlibQuantumCircuits.FermionJw26.compose QatlibQuantumCircuits.FermionJw26.createFirst\n          QatlibQuantumCircuits.FermionJw26.createSecond x).1 =\n      -(QatlibQuantumCircuits.FermionJw26.compose QatlibQuantumCircuits.FermionJw26.createSecond\n            QatlibQuantumCircuits.FermionJw26.createFirst x).1 ∧\n    (QatlibQuantumCircuits.FermionJw26.compose QatlibQuantumCircuits.FermionJw26.createFirst\n          QatlibQuantumCircuits.FermionJw26.createSecond x).2 =\n      (QatlibQuantumCircuits.FermionJw26.compose QatlibQuantumCircuits.FermionJw26.createSecond\n          QatlibQuantumCircuits.FermionJw26.createFirst x).2",
     "statement_sha256": "bc4bc1f074ee0b579e9d49d1be8145a2fa32eb346b0391a90f3f818f9696f4ab"
   },
+  "QatlibQuantumCircuits.FermionZx25.parity_decodes": {
+    "file": "QatlibQuantumCircuits/Papers/FermionZx25/FermionParity.lean",
+    "module": "QatlibQuantumCircuits.Papers.FermionZx25.FermionParity",
+    "note": "Consecutive prefix parities add to the original occupation bit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FermionZx25"
+      }
+    ],
+    "statement": "theorem parity_decodes : ∀ (occupation : ℕ → ZMod 2) (index : ℕ),\n  QatlibQuantumCircuits.FermionZx25.prefixParity occupation (index + 1) +\n      QatlibQuantumCircuits.FermionZx25.prefixParity occupation index =\n    occupation index",
+    "statement_sha256": "e8e6755be98d69106d30af6a5a04c723b685c1aa5f608014444fe12c60d8d85a"
+  },
+  "QatlibQuantumCircuits.FermionZx25.parity_step": {
+    "file": "QatlibQuantumCircuits/Papers/FermionZx25/FermionParity.lean",
+    "module": "QatlibQuantumCircuits.Papers.FermionZx25.FermionParity",
+    "note": "The next prefix parity adds the current occupation bit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FermionZx25"
+      }
+    ],
+    "statement": "theorem parity_step : ∀ (occupation : ℕ → ZMod 2) (index : ℕ),\n  QatlibQuantumCircuits.FermionZx25.prefixParity occupation (index + 1) =\n    QatlibQuantumCircuits.FermionZx25.prefixParity occupation index + occupation index",
+    "statement_sha256": "61ca0f0c10baba2623fdc43714dc113099a82040766ed7df4f02659c3849273e"
+  },
   "QatlibQuantumCircuits.FewerT25.nonlinear_monomial_count": {
     "file": "QatlibQuantumCircuits/Papers/FewerT25/MonomialCount.lean",
     "module": "QatlibQuantumCircuits.Papers.FewerT25.MonomialCount",
@@ -1965,6 +1997,38 @@
     ],
     "statement": "theorem rank_certificate : ∀ (rank charge : ℕ → ℕ) (steps : ℕ),\n  (∀ i < steps, rank i = charge i + rank (i + 1)) → ∑ i ∈ Finset.range steps, charge i + rank steps = rank 0",
     "statement_sha256": "36b902630834e7e4e2c387accd4cc0a3e7949aee1a5d89b325b8069c24d8f4aa"
+  },
+  "QatlibQuantumCircuits.HoloZx26.compress_stabilizer": {
+    "file": "QatlibQuantumCircuits/Papers/HoloZx26/OperatorPushing.lean",
+    "module": "QatlibQuantumCircuits.Papers.HoloZx26.OperatorPushing",
+    "note": "A boundary stabilizer compresses to identity on the logical basis.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HoloZx26"
+      }
+    ],
+    "statement": "theorem compress_stabilizer : ∀ {Logical : Type u_1} {Boundary : Type u_2} [Fintype Logical] [inst : Fintype Boundary] [inst_1 : DecidableEq Logical]\n  (encode : Matrix Boundary Logical ℂ) (boundary : Matrix Boundary Boundary ℂ),\n  encode.conjTranspose * encode = 1 → boundary * encode = encode → encode.conjTranspose * boundary * encode = 1",
+    "statement_sha256": "64934d35f29e60250bf5ac0d641a856c35b2131d54206c4c07d668d1e0a23705"
+  },
+  "QatlibQuantumCircuits.HoloZx26.push_mul": {
+    "file": "QatlibQuantumCircuits/Papers/HoloZx26/OperatorPushing.lean",
+    "module": "QatlibQuantumCircuits.Papers.HoloZx26.OperatorPushing",
+    "note": "Composing two boundary operators that realize logical actions\npushes their product to the logical side in the same order.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HoloZx26"
+      }
+    ],
+    "statement": "theorem push_mul : ∀ {Logical : Type u_1} {Boundary : Type u_2} [inst : Fintype Logical] [inst_1 : Fintype Boundary]\n  (encode : Matrix Boundary Logical ℂ) (first second : Matrix Boundary Boundary ℂ) (x y : Matrix Logical Logical ℂ),\n  first * encode = encode * x → second * encode = encode * y → first * second * encode = encode * (x * y)",
+    "statement_sha256": "fa76efc5ca75e71172dbcc6153e8bfcc4637ec57652d9468e8755989985b7aa1"
   },
   "QatlibQuantumCircuits.Hopps25.decode_serial_step": {
     "file": "QatlibQuantumCircuits/Papers/Hopps25/PhaseExtraction.lean",
@@ -2430,6 +2494,54 @@
     "statement": "theorem identity_closure : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (A : Matrix ι ι ℂ),\n  QatlibQuantumCircuits.ModelCount25.closedWeight A 1 = A.trace",
     "statement_sha256": "4af0f9084ac2a6f8bee7bbc2f688944f2abec431b7a74d9a15c020a521c26105"
   },
+  "QatlibQuantumCircuits.MpoEquiv25.real_trace_eq_dim_iff": {
+    "file": "QatlibQuantumCircuits/Papers/MpoEquiv25/MpoTraceCheck.lean",
+    "module": "QatlibQuantumCircuits.Papers.MpoEquiv25.MpoTraceCheck",
+    "note": "The maximal real trace forces the intermediary unitary to be the\nidentity matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MpoEquiv25"
+      }
+    ],
+    "statement": "theorem real_trace_eq_dim_iff : ∀ {Q : Type u_1} [inst : Fintype Q] [inst_1 : DecidableEq Q] (unitary : Matrix Q Q ℂ),\n  unitary.conjTranspose * unitary = 1 → (unitary.trace.re = ↑(Fintype.card Q) ↔ unitary = 1)",
+    "statement_sha256": "11c49c4ed6dbb5d0ccf75e8e31c4433d5319fc352445a2548393410fd1c2f44f"
+  },
+  "QatlibQuantumCircuits.MpoEquiv25.residual_trace": {
+    "file": "QatlibQuantumCircuits/Papers/MpoEquiv25/MpoTraceCheck.lean",
+    "module": "QatlibQuantumCircuits.Papers.MpoEquiv25.MpoTraceCheck",
+    "note": "Expand the trace of the squared identity residual in terms of the\nreal part of the intermediary unitary's trace.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MpoEquiv25"
+      }
+    ],
+    "statement": "theorem residual_trace : ∀ {Q : Type u_1} [inst : Fintype Q] [inst_1 : DecidableEq Q] (unitary : Matrix Q Q ℂ),\n  unitary.conjTranspose * unitary = 1 →\n    ((unitary - 1).conjTranspose * (unitary - 1)).trace = ↑(2 * (↑(Fintype.card Q) - unitary.trace.re))",
+    "statement_sha256": "90ede1f41f9b7c2d18b68faab543ba75a6163cca1144570362312e1cc9638595"
+  },
+  "QatlibQuantumCircuits.MpoEquiv25.trace_norm_eq_dim_iff": {
+    "file": "QatlibQuantumCircuits/Papers/MpoEquiv25/MpoTraceCheck.lean",
+    "module": "QatlibQuantumCircuits.Papers.MpoEquiv25.MpoTraceCheck",
+    "note": "The trace magnitude equals the dimension exactly for scalar\nunitaries of unit modulus.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MpoEquiv25"
+      }
+    ],
+    "statement": "theorem trace_norm_eq_dim_iff : ∀ {Q : Type u_1} [inst : Fintype Q] [inst_1 : DecidableEq Q] (unitary : Matrix Q Q ℂ),\n  unitary.conjTranspose * unitary = 1 →\n    (‖unitary.trace‖ = ↑(Fintype.card Q) ↔ ∃ phase, ‖phase‖ = 1 ∧ unitary = phase • 1)",
+    "statement_sha256": "bbfa8d2cd5f0c4e7c18ae723f2cab4bc6ca22a47c9c871c4a57f247adb0092d7"
+  },
   "QatlibQuantumCircuits.MultiCtrl24.dyadic_depth_bound": {
     "file": "QatlibQuantumCircuits/Papers/MultiCtrl24/DyadicDepth.lean",
     "module": "QatlibQuantumCircuits.Papers.MultiCtrl24.DyadicDepth",
@@ -2846,6 +2958,54 @@
     "statement": "theorem weight_delta : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {J : Type u_2} (weight : (J → ZMod 2) → ℤ)\n  (A : Matrix V J (ZMod 2)) (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  ∑ i, weight ((g.parity * A) i) = ∑ i, weight (A i) + (weight (A g.target + A g.control) - weight (A g.target))",
     "statement_sha256": "fab65d9db310274c73b8ac61114267d12e0e02315b20291a87fc2563b9fa3eff"
   },
+  "QatlibQuantumCircuits.PartialEquiv22.equal_grams_equal_probability": {
+    "file": "QatlibQuantumCircuits/Papers/PartialEquiv22/PartialGram.lean",
+    "module": "QatlibQuantumCircuits.Papers.PartialEquiv22.PartialGram",
+    "note": "Equal Gram matrices give the same probability for every input,\neven when the unobserved output index sets have different sizes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PartialEquiv22"
+      }
+    ],
+    "statement": "theorem equal_grams_equal_probability : ∀ {X : Type u_1} {Y : Type u_2} {Z : Type u_3} [inst : Fintype X] [inst_1 : Fintype Y] [inst_2 : Fintype Z]\n  (first : Matrix Y X ℂ) (second : Matrix Z X ℂ),\n  first.conjTranspose * first = second.conjTranspose * second →\n    ∀ (state : X → ℂ),\n      QatlibQuantumCircuits.PartialEquiv22.outcomeProbability first state =\n        QatlibQuantumCircuits.PartialEquiv22.outcomeProbability second state",
+    "statement_sha256": "1601058311cba0bb3116bffad63c79762ce0b9add2fe5625def6a56994707d19"
+  },
+  "QatlibQuantumCircuits.PartialEquiv22.equal_probability_iff_grams": {
+    "file": "QatlibQuantumCircuits/Papers/PartialEquiv22/PartialGram.lean",
+    "module": "QatlibQuantumCircuits.Papers.PartialEquiv22.PartialGram",
+    "note": "If the probabilities agree for every input vector, the outcome\nGram matrices agree. The proof polarizes the quadratic form.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PartialEquiv22"
+      }
+    ],
+    "statement": "theorem equal_probability_iff_grams : ∀ {X : Type u_1} {Y : Type u_2} {Z : Type u_3} [inst : Fintype X] [inst_1 : Fintype Y] [inst_2 : Fintype Z]\n  (first : Matrix Y X ℂ) (second : Matrix Z X ℂ),\n  (∀ (state : X → ℂ),\n      QatlibQuantumCircuits.PartialEquiv22.outcomeProbability first state =\n        QatlibQuantumCircuits.PartialEquiv22.outcomeProbability second state) ↔\n    first.conjTranspose * first = second.conjTranspose * second",
+    "statement_sha256": "5d5809c8d5db33aba9835e351d5aa6cc688b4d86cca52d40ee242eb244e3599f"
+  },
+  "QatlibQuantumCircuits.PartialEquiv22.probability_eq_gram": {
+    "file": "QatlibQuantumCircuits/Papers/PartialEquiv22/PartialGram.lean",
+    "module": "QatlibQuantumCircuits.Papers.PartialEquiv22.PartialGram",
+    "note": "The outcome probability equals the quadratic form of the\ncorresponding Gram matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PartialEquiv22"
+      }
+    ],
+    "statement": "theorem probability_eq_gram : ∀ {X : Type u_1} {Y : Type u_2} [inst : Fintype X] [inst_1 : Fintype Y] (block : Matrix Y X ℂ) (state : X → ℂ),\n  ↑(QatlibQuantumCircuits.PartialEquiv22.outcomeProbability block state) =\n    star state ⬝ᵥ (block.conjTranspose * block).mulVec state",
+    "statement_sha256": "f41a734467daced9552143a0da8000d7f159581e937a095f45bd48e374a2b1d2"
+  },
   "QatlibQuantumCircuits.Perceptron22.oracle_clean": {
     "file": "QatlibQuantumCircuits/Papers/Perceptron22/ThresholdOracle.lean",
     "module": "QatlibQuantumCircuits.Papers.Perceptron22.ThresholdOracle",
@@ -3150,6 +3310,54 @@
     "statement": "theorem subset_norm_le : ∀ {ι : Type u_1} {V : Type u_2} [inst : Fintype ι] [inst_1 : NormedAddCommGroup V] (blocks : ι → V)\n  (indices : Finset ι), ‖∑ i ∈ indices, blocks i‖ ≤ ∑ i, ‖blocks i‖",
     "statement_sha256": "2404197bcaf4ca660a6f0aab64949db75db2846cf938e2b1b4e88055de7a2c19"
   },
+  "QatlibQuantumCircuits.QufiniteZx22.bind_split": {
+    "file": "QatlibQuantumCircuits/Papers/QufiniteZx22/DimensionSplit.lean",
+    "module": "QatlibQuantumCircuits.Papers.QufiniteZx22.DimensionSplit",
+    "note": "Binding after splitting restores every flat index.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QufiniteZx22"
+      }
+    ],
+    "statement": "theorem bind_split : ∀ (m n : ℕ) {R : Type u_1} [inst : Semiring R],\n  (QatlibQuantumCircuits.QufiniteZx22.splitDim m n).transpose * QatlibQuantumCircuits.QufiniteZx22.splitDim m n = 1",
+    "statement_sha256": "82375abf3c15a99cd9d081da81ae92afa9dfdffc2e16622e3458cbbb5a361436"
+  },
+  "QatlibQuantumCircuits.QufiniteZx22.split_bind": {
+    "file": "QatlibQuantumCircuits/Papers/QufiniteZx22/DimensionSplit.lean",
+    "module": "QatlibQuantumCircuits.Papers.QufiniteZx22.DimensionSplit",
+    "note": "Splitting after binding restores every ordered pair of indices.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QufiniteZx22"
+      }
+    ],
+    "statement": "theorem split_bind : ∀ (m n : ℕ) {R : Type u_1} [inst : Semiring R],\n  QatlibQuantumCircuits.QufiniteZx22.splitDim m n * (QatlibQuantumCircuits.QufiniteZx22.splitDim m n).transpose = 1",
+    "statement_sha256": "4dd31168340fcda195c325429a2663039a7afa1d0a5ac00bc3f80a11dd132782"
+  },
+  "QatlibQuantumCircuits.QufiniteZx22.split_entry": {
+    "file": "QatlibQuantumCircuits/Papers/QufiniteZx22/DimensionSplit.lean",
+    "module": "QatlibQuantumCircuits.Papers.QufiniteZx22.DimensionSplit",
+    "note": "The lexicographic label read by the splitter.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QufiniteZx22"
+      }
+    ],
+    "statement": "theorem split_entry : ∀ (m n : ℕ) {R : Type u_1} [inst : Zero R] [inst_1 : One R] (i : Fin m) (j : Fin n) (k : Fin (m * n)),\n  QatlibQuantumCircuits.QufiniteZx22.splitDim m n (i, j) k = if ↑k = ↑j + n * ↑i then 1 else 0",
+    "statement_sha256": "c749de6acc313476a486b216c74b4abf8ddd7a6a51bd539941ab10ae07e44a56"
+  },
   "QatlibQuantumCircuits.QutritNormal18.clock_shift": {
     "file": "QatlibQuantumCircuits/Papers/QutritNormal18/WeylPair.lean",
     "module": "QatlibQuantumCircuits.Papers.QutritNormal18.WeylPair",
@@ -3358,6 +3566,38 @@
     "statement": "theorem rational_parity : ∀ (B a b c d : ℤ), ↑B = 0 → ↑(B - a ^ 2 - 2 * b ^ 2 - c ^ 2 - 2 * d ^ 2) = ↑(a + c)",
     "statement_sha256": "421b0d1188b4ba8cdab93b263f86290a62a3fcb11b9443a4697bf2af6c629ec4"
   },
+  "QatlibQuantumCircuits.SemiringZx20.row_scale_apply": {
+    "file": "QatlibQuantumCircuits/Papers/SemiringZx20/RowScaling.lean",
+    "module": "QatlibQuantumCircuits.Papers.SemiringZx20.RowScaling",
+    "note": "This diagonal operation scales exactly one row of the matrix\nand preserves the other rows.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SemiringZx20"
+      }
+    ],
+    "statement": "theorem row_scale_apply : ∀ {I : Type u_1} {J : Type u_2} {R : Type u_3} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Semiring R]\n  (row : I) (coefficient : R) (matrix : Matrix I J R) (i : I) (j : J),\n  (QatlibQuantumCircuits.SemiringZx20.rowScale row coefficient * matrix) i j =\n    if i = row then coefficient * matrix i j else matrix i j",
+    "statement_sha256": "41b0428296e461b0c790da121267b0da622521b90a5ebe2b98053358459a0962"
+  },
+  "QatlibQuantumCircuits.SemiringZx20.row_scale_mul": {
+    "file": "QatlibQuantumCircuits/Papers/SemiringZx20/RowScaling.lean",
+    "module": "QatlibQuantumCircuits.Papers.SemiringZx20.RowScaling",
+    "note": "Two scalings on the same row multiply the two coefficients.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SemiringZx20"
+      }
+    ],
+    "statement": "theorem row_scale_mul : ∀ {I : Type u_1} {R : Type u_2} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Semiring R] (row : I)\n  (first second : R),\n  QatlibQuantumCircuits.SemiringZx20.rowScale row first * QatlibQuantumCircuits.SemiringZx20.rowScale row second =\n    QatlibQuantumCircuits.SemiringZx20.rowScale row (first * second)",
+    "statement_sha256": "df4b69dea2cfb490c45c65c26ed11841f3ceb1d17dc725fed43be3ca6702c84d"
+  },
   "QatlibQuantumCircuits.SeqEquiv22.responses_eq_iff_basis_words": {
     "file": "QatlibQuantumCircuits/Papers/SeqEquiv22/BasisWords.lean",
     "module": "QatlibQuantumCircuits.Papers.SeqEquiv22.BasisWords",
@@ -3373,6 +3613,38 @@
     ],
     "statement": "theorem responses_eq_iff_basis_words : ∀ {R : Type u_1} {I : Type u_2} [inst : CommSemiring R] [Finite I] {M : I → Type u_3}\n  [inst_2 : (i : I) → AddCommMonoid (M i)] [inst_3 : (i : I) → Module R (M i)] {O : Type u_4} [inst_4 : AddCommMonoid O]\n  [inst_5 : Module R O] {J : I → Type u_5} (basis : (i : I) → Module.Basis (J i) R (M i))\n  (left right : MultilinearMap R M O),\n  left = right ↔ ∀ (word : (i : I) → J i), (left fun i => (basis i) (word i)) = right fun i => (basis i) (word i)",
     "statement_sha256": "73cf6251d2f99dbf22e303f10e0afb91da4e7f05cd97c80459879ff4c2972488"
+  },
+  "QatlibQuantumCircuits.SimpleStabZx17.nullary_pi_absorbs": {
+    "file": "QatlibQuantumCircuits/Papers/SimpleStabZx17/ZeroScalar.lean",
+    "module": "QatlibQuantumCircuits.Papers.SimpleStabZx17.ZeroScalar",
+    "note": "A disconnected nullary π-spider annihilates any matrix semantics\nunder tensoring with that scalar.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SimpleStabZx17"
+      }
+    ],
+    "statement": "theorem nullary_pi_absorbs : ∀ {M : Type u_1} {N : Type u_2} (matrix : Matrix M N ℂ),\n  (QatlibQuantumCircuits.Zx.green 0 0 (Complex.exp (↑Real.pi * Complex.I)) (fun i => i.elim0) fun i => i.elim0) •\n      matrix =\n    0",
+    "statement_sha256": "109d95f0adac78cd0e922f97359e1d7152bf49cfbb5094fb638da0b9a6680940"
+  },
+  "QatlibQuantumCircuits.SimpleStabZx17.nullary_pi_zero": {
+    "file": "QatlibQuantumCircuits/Papers/SimpleStabZx17/ZeroScalar.lean",
+    "module": "QatlibQuantumCircuits.Papers.SimpleStabZx17.ZeroScalar",
+    "note": "Evaluate the nullary π-spider at the unique empty boundary labels.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SimpleStabZx17"
+      }
+    ],
+    "statement": "theorem nullary_pi_zero : (QatlibQuantumCircuits.Zx.green 0 0 (Complex.exp (↑Real.pi * Complex.I)) (fun i => i.elim0) fun i => i.elim0) = 0",
+    "statement_sha256": "26473379b79e38a30824766e6df930ef62985e12aac4514bc7f2aed5ad6f7072"
   },
   "QatlibQuantumCircuits.SkExpand12.product_error_budget": {
     "file": "QatlibQuantumCircuits/Papers/SkExpand12/ProductError.lean",
@@ -3661,6 +3933,38 @@
     ],
     "statement": "theorem scalarForm_norm : ∀ (exponent : ℤ) (phase : Fin 8), ‖QatlibQuantumCircuits.StabThesis16.scalarForm exponent phase‖ = √2 ^ exponent",
     "statement_sha256": "5a7befb88860c7140f9eacae19023fd9712d5e7c334e438dc113bff9bcc8febf"
+  },
+  "QatlibQuantumCircuits.StabilizerZx14.graph_action_involutive": {
+    "file": "QatlibQuantumCircuits/Papers/StabilizerZx14/GraphStabilizer.lean",
+    "module": "QatlibQuantumCircuits.Papers.StabilizerZx14.GraphStabilizer",
+    "note": "Applying the same graph-state generator twice restores every\namplitude. The center has no self-loop, so the intervening flip\nleaves all the neighbor signs unchanged.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerZx14"
+      }
+    ],
+    "statement": "theorem graph_action_involutive : ∀ {V : Type u_1} [inst : DecidableEq V] [inst_1 : Fintype V] (graph : SimpleGraph V) (center : V)\n  (state : (V → Bool) → ℂ),\n  QatlibQuantumCircuits.StabilizerZx14.graphAction graph center\n      (QatlibQuantumCircuits.StabilizerZx14.graphAction graph center state) =\n    state",
+    "statement_sha256": "b702f7eab3236941b69040278e7bfecdcc1f6eea11332641071c3b956f34085f"
+  },
+  "QatlibQuantumCircuits.StabilizerZx14.graph_actions_commute": {
+    "file": "QatlibQuantumCircuits/Papers/StabilizerZx14/GraphStabilizer.lean",
+    "module": "QatlibQuantumCircuits.Papers.StabilizerZx14.GraphStabilizer",
+    "note": "Graph-state generators commute. If the two centers are adjacent,\neach flip changes the other generator's phase by the same sign.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerZx14"
+      }
+    ],
+    "statement": "theorem graph_actions_commute : ∀ {V : Type u_1} [inst : DecidableEq V] [inst_1 : Fintype V] (graph : SimpleGraph V) (u v : V) (state : (V → Bool) → ℂ),\n  QatlibQuantumCircuits.StabilizerZx14.graphAction graph u\n      (QatlibQuantumCircuits.StabilizerZx14.graphAction graph v state) =\n    QatlibQuantumCircuits.StabilizerZx14.graphAction graph v\n      (QatlibQuantumCircuits.StabilizerZx14.graphAction graph u state)",
+    "statement_sha256": "4d712c0bfd73ab81eb29d3e98f379eeacffc3dbc1249a76659c9c7c2a2be2927"
   },
   "QatlibQuantumCircuits.SymTdd23.normalize_reconstruct": {
     "file": "QatlibQuantumCircuits/Papers/SymTdd23/LocalFactors.lean",
