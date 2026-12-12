@@ -1,0 +1,90 @@
+{
+  "id": "CyclotomicZx17",
+  "cite_key": "CyclotomicZx17",
+  "title": "ZX-Calculus: Cyclotomic Supplementarity and Incompleteness for Clifford+T quantum mechanics",
+  "authors": [
+    "Emmanuel Jeandel",
+    "Simon Perdrix",
+    "Renaud Vilmart",
+    "Quanlong Wang"
+  ],
+  "year": "2017",
+  "arxiv_id": "1702.01945",
+  "summary": "Introduces cyclotomic supplementarity and proves independence results for ZX rewrite rules.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1702.01945v2",
+    "version": "v2",
+    "sha256": "d70ba8ba9fd29980176f31cead94d23e4d85409476302593722547d7a2601b79"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4 and Appendix B, Proposition 5 and Eq. (1)",
+      "statement": "The scalar product over a phase orbit reduces to the single scalar used in the cyclotomic supplementarity proof.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 7 and 10, derivability and incompleteness",
+      "statement": "The paper studies when supplementarity families can be derived and constructs diagram interpretations witnessing incompleteness.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CyclotomicZx17.phase_product",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any primitive n-th root with n positive in a commutative domain, the product over the scaled root factors equals one minus the n-th power of the negative scale. This verifies the scalar algebra in the proof."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The scalar product over a phase orbit reduces to the single scalar used in the cyclotomic supplementarity proof. The paper studies when supplementarity families can be derived and constructs diagram interpretations witnessing incompleteness.",
+      "boundary": "§4 and Appendix B, Proposition 5 and Eq. (1). For any primitive n-th root with n positive in a commutative domain, the product over the scaled root factors equals one minus the n-th power of the negative scale. This verifies the scalar algebra in the proof. Theorems 7 and 10, derivability and incompleteness. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CyclotomicZx17.phase_product",
+          "coverage": "restricted",
+          "note": "For any primitive n-th root with n positive in a commutative domain, the product over the scaled root factors equals one minus the n-th power of the negative scale. This verifies the scalar algebra in the proof."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source studies soundness and independence across arities without an asymptotic cost assertion."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The scalar product over a phase orbit reduces to the single scalar used in the cyclotomic supplementarity proof. The paper studies when supplementarity families can be derived and constructs diagram interpretations witnessing incompleteness.",
+      "boundary": "§4 and Appendix B, Proposition 5 and Eq. (1). For any primitive n-th root with n positive in a commutative domain, the product over the scaled root factors equals one minus the n-th power of the negative scale. This verifies the scalar algebra in the proof. Theorems 7 and 10, derivability and incompleteness. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CyclotomicZx17.phase_product",
+          "coverage": "restricted",
+          "note": "For any primitive n-th root with n positive in a commutative domain, the product over the scaled root factors equals one minus the n-th power of the negative scale. This verifies the scalar algebra in the proof."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The work does not target computation or circuit resource counts."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f4aab9c23d197818fd58182098dc959af13fa2fe"
+  }
+}

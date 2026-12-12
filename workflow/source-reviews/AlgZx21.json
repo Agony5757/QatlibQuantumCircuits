@@ -1,0 +1,59 @@
+{
+  "paper_id": "AlgZx21",
+  "source_sha256": "c48122b34636218762c9e8ed16ad42dccbd841e66df50afb87f31c94e51c8984",
+  "library_commit": "f4aab9c23d197818fd58182098dc959af13fa2fe",
+  "consumer": "verification/Batch14Consumer.lean",
+  "source_version": "1911.06752v3",
+  "dimensions": {
+    "math": {
+      "target": "The green generator is a sum of two basis projectors with a free algebraic phase coefficient; same-color fusion multiplies the coefficients. The article proves completeness for pure-qubit diagrams and derives standard ZH rules after their translation to ZX.",
+      "boundary": "§2, Table 1 and Fig. 1 (S1). Contracting a shared Boolean-basis wire gives the exact fused matrix for all external arities, including empty boundaries. The diagrammatic derivation and fusion of more shared wires remain open. Theorems 3.3 and 4.1. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AlgZx21.algebraic_fusion": {
+              "coverage": "restricted",
+              "note": "Contracting a shared Boolean-basis wire gives the exact fused matrix for all external arities, including empty boundaries. The diagrammatic derivation and fusion of more shared wires remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The statements concern soundness and completeness without asymptotic complexity claims.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The green generator is a sum of two basis projectors with a free algebraic phase coefficient; same-color fusion multiplies the coefficients. The article proves completeness for pure-qubit diagrams and derives standard ZH rules after their translation to ZX.",
+      "boundary": "§2, Table 1 and Fig. 1 (S1). Contracting a shared Boolean-basis wire gives the exact fused matrix for all external arities, including empty boundaries. The diagrammatic derivation and fusion of more shared wires remain open. Theorems 3.3 and 4.1. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AlgZx21.algebraic_fusion": {
+              "coverage": "restricted",
+              "note": "Contracting a shared Boolean-basis wire gives the exact fused matrix for all external arities, including empty boundaries. The diagrammatic derivation and fusion of more shared wires remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The paper gives diagram identities and completeness without a quantitative resource target.",
+      "claims": {}
+    }
+  }
+}

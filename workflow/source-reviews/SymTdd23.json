@@ -1,0 +1,104 @@
+{
+  "paper_id": "SymTdd23",
+  "source_sha256": "a8fd941e74889a077d27d7f9c19dbdb0aab7bf89e393a14fcad4e7ec5f290902",
+  "library_commit": "f4aab9c23d197818fd58182098dc959af13fa2fe",
+  "consumer": "verification/Batch14Consumer.lean",
+  "source_version": "2308.00440v1",
+  "dimensions": {
+    "math": {
+      "target": "At each assignment, the first nonzero outgoing weight is extracted and a compatible common weight changes only this extracted factor. The paper proves a global normalization and canonicity result and derives methods for symbolic circuit verification. The source describes symbolic tensor operations on diagrams and analyzes their complexity and empirical performance.",
+      "boundary": "§III.C, local normalization and Lemma 1. The original branch weights are reconstructed exactly at each assignment and the extracted support is the union of their supports. A nonzero common factor preserves both residual branch weights while scaling the extracted weight. For an arbitrary assignment where the common factor can vanish, the same result holds when both outgoing weights vanish there. Theorems 1–2 and §IV. The stated source obligation remains open. §§IV–V, diagram operations and application. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.SymTdd23.normalize_reconstruct": {
+              "coverage": "full",
+              "note": "The original branch weights are reconstructed exactly at each assignment and the extracted support is the union of their supports."
+            },
+            "QatlibQuantumCircuits.SymTdd23.normalize_scale": {
+              "coverage": "full",
+              "note": "A nonzero common factor preserves both residual branch weights while scaling the extracted weight."
+            },
+            "QatlibQuantumCircuits.SymTdd23.normalize_scale_of_support": {
+              "coverage": "full",
+              "note": "For an arbitrary assignment where the common factor can vanish, the same result holds when both outgoing weights vanish there."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source describes symbolic tensor operations on diagrams and analyzes their complexity and empirical performance.",
+      "boundary": "§§IV–V, diagram operations and application. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "At each assignment, the first nonzero outgoing weight is extracted and a compatible common weight changes only this extracted factor. The paper proves a global normalization and canonicity result and derives methods for symbolic circuit verification. The source describes symbolic tensor operations on diagrams and analyzes their complexity and empirical performance.",
+      "boundary": "§III.C, local normalization and Lemma 1. The original branch weights are reconstructed exactly at each assignment and the extracted support is the union of their supports. A nonzero common factor preserves both residual branch weights while scaling the extracted weight. For an arbitrary assignment where the common factor can vanish, the same result holds when both outgoing weights vanish there. Theorems 1–2 and §IV. The stated source obligation remains open. §§IV–V, diagram operations and application. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.SymTdd23.normalize_reconstruct": {
+              "coverage": "full",
+              "note": "The original branch weights are reconstructed exactly at each assignment and the extracted support is the union of their supports."
+            },
+            "QatlibQuantumCircuits.SymTdd23.normalize_scale": {
+              "coverage": "full",
+              "note": "A nonzero common factor preserves both residual branch weights while scaling the extracted weight."
+            },
+            "QatlibQuantumCircuits.SymTdd23.normalize_scale_of_support": {
+              "coverage": "full",
+              "note": "For an arbitrary assignment where the common factor can vanish, the same result holds when both outgoing weights vanish there."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper proves a global normalization and canonicity result and derives methods for symbolic circuit verification. The source describes symbolic tensor operations on diagrams and analyzes their complexity and empirical performance.",
+      "boundary": "Theorems 1–2 and §IV. The stated source obligation remains open. §§IV–V, diagram operations and application. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

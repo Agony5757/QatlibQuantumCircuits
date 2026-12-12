@@ -1,0 +1,108 @@
+{
+  "id": "ZxDb25",
+  "cite_key": "ZxDb25",
+  "title": "ZX-DB: A Graph Database for Quantum Circuit Simplification and Rewriting via the ZX-Calculus",
+  "authors": [
+    "Valter Uotila",
+    "Cong Yu",
+    "Bo Zhao"
+  ],
+  "year": "2025",
+  "arxiv_id": "2511.13033",
+  "summary": "Implements ZX rewriting in a graph database and evaluates the approach against established simplification software.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2511.13033v1",
+    "version": "v1",
+    "sha256": "341a9c41c30dba17afb974a5bf6e83af67b0464f0ff4925f82c981c528eb4402"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II.C, Figs. 4–5, identity removal and spider fusion",
+      "statement": "A zero-phase degree-two spider can be removed, and connected same-color spiders fuse by adding their phases.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, query implementation and benchmark",
+      "statement": "The source implements graph rewrite queries and compares their graph matching and simplification costs on circuits.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ZxDb25.remove_identity",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unary green identity removal is sound in arbitrary incoming and outgoing matrix contexts."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ZxDb25.fuse_phases",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unary green fusion is an exact matrix equality for the exponential phases. General graph matching, orientations and complex rewrites remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A zero-phase degree-two spider can be removed, and connected same-color spiders fuse by adding their phases. The source implements graph rewrite queries and compares their graph matching and simplification costs on circuits.",
+      "boundary": "§II.C, Figs. 4–5, identity removal and spider fusion. Unary green identity removal is sound in arbitrary incoming and outgoing matrix contexts. Unary green fusion is an exact matrix equality for the exponential phases. General graph matching, orientations and complex rewrites remain open. §§III–V, query implementation and benchmark. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxDb25.fuse_phases",
+          "coverage": "restricted",
+          "note": "Unary green fusion is an exact matrix equality for the exponential phases. General graph matching, orientations and complex rewrites remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxDb25.remove_identity",
+          "coverage": "restricted",
+          "note": "Unary green identity removal is sound in arbitrary incoming and outgoing matrix contexts."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The target is an implementation and empirical comparison of graph-query performance; there is no asymptotic bound in the stated results."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A zero-phase degree-two spider can be removed, and connected same-color spiders fuse by adding their phases. The source implements graph rewrite queries and compares their graph matching and simplification costs on circuits.",
+      "boundary": "§II.C, Figs. 4–5, identity removal and spider fusion. Unary green identity removal is sound in arbitrary incoming and outgoing matrix contexts. Unary green fusion is an exact matrix equality for the exponential phases. General graph matching, orientations and complex rewrites remain open. §§III–V, query implementation and benchmark. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxDb25.fuse_phases",
+          "coverage": "restricted",
+          "note": "Unary green fusion is an exact matrix equality for the exponential phases. General graph matching, orientations and complex rewrites remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxDb25.remove_identity",
+          "coverage": "restricted",
+          "note": "Unary green identity removal is sound in arbitrary incoming and outgoing matrix contexts."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source implements graph rewrite queries and compares their graph matching and simplification costs on circuits.",
+      "boundary": "§§III–V, query implementation and benchmark. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f4aab9c23d197818fd58182098dc959af13fa2fe"
+  }
+}

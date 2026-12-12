@@ -1,0 +1,73 @@
+{
+  "paper_id": "SeqEquiv22",
+  "source_sha256": "80d93d51c9dfd4e324c86fd7b1b4ded8cc122c03e915404b62f529f5d2d34b10",
+  "library_commit": "f4aab9c23d197818fd58182098dc959af13fa2fe",
+  "consumer": "verification/Batch14Consumer.lean",
+  "source_version": "1811.07722v3",
+  "dimensions": {
+    "math": {
+      "target": "Agreement of multilinear responses on input words from a basis extends to all input words in the span. The source derives finite length bounds for equivalence witnesses and gives a checking algorithm with a stated time bound.",
+      "boundary": "Theorem 5.1, step (ii), and Appendix B. For any fixed finite word positions and chosen input basis at each position, multilinear maps coincide exactly when all basis words have the same output. The quantum operational interpretation is a separate step. Theorem 5.1 and §5.3. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SeqEquiv22.responses_eq_iff_basis_words": {
+              "coverage": "restricted",
+              "note": "For any fixed finite word positions and chosen input basis at each position, multilinear maps coincide exactly when all basis words have the same output. The quantum operational interpretation is a separate step."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source derives finite length bounds for equivalence witnesses and gives a checking algorithm with a stated time bound.",
+      "boundary": "Theorem 5.1 and §5.3. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Agreement of multilinear responses on input words from a basis extends to all input words in the span. The source derives finite length bounds for equivalence witnesses and gives a checking algorithm with a stated time bound.",
+      "boundary": "Theorem 5.1, step (ii), and Appendix B. For any fixed finite word positions and chosen input basis at each position, multilinear maps coincide exactly when all basis words have the same output. The quantum operational interpretation is a separate step. Theorem 5.1 and §5.3. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SeqEquiv22.responses_eq_iff_basis_words": {
+              "coverage": "restricted",
+              "note": "For any fixed finite word positions and chosen input basis at each position, multilinear maps coincide exactly when all basis words have the same output. The quantum operational interpretation is a separate step."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source derives finite length bounds for equivalence witnesses and gives a checking algorithm with a stated time bound.",
+      "boundary": "Theorem 5.1 and §5.3. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

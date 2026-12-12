@@ -35,6 +35,23 @@
     "title": "Efficient quantum gate decomposition via adaptive circuit compression",
     "year": "2022"
   },
+  "AlgZx21": {
+    "arxiv_id": "1911.06752",
+    "authors": [
+      "Quanlong Wang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.4204/eptcs.340.16",
+    "file": "metadata/papers/AlgZx21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.AlgZx21.AlgebraicFusion"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "An Algebraic Axiomatisation of ZX-calculus",
+    "year": "2021"
+  },
   "AncillaBudget22": {
     "arxiv_id": "2202.11302",
     "authors": [
@@ -441,6 +458,25 @@
     "title": "Breaking the cubic barrier in the Solovay-Kitaev algorithm",
     "year": "2025"
   },
+  "CyclotomicZx17": {
+    "arxiv_id": "1702.01945",
+    "authors": [
+      "Emmanuel Jeandel",
+      "Simon Perdrix",
+      "Renaud Vilmart",
+      "Quanlong Wang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/CyclotomicZx17.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CyclotomicZx17.CyclotomicProduct"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "ZX-Calculus: Cyclotomic Supplementarity and Incompleteness for Clifford+T quantum mechanics",
+    "year": "2017"
+  },
   "DavioLayout25": {
     "arxiv_id": "2506.20098",
     "authors": [
@@ -458,6 +494,25 @@
     "theorems": 2,
     "title": "A Cost-Effective Layout-Aware Quantum Circuit Synthesis For Triangular, Square, and Heavy-Hex Layouts",
     "year": "2026"
+  },
+  "Ddmf08": {
+    "arxiv_id": "0809.2336",
+    "authors": [
+      "Shigeru Yamashita",
+      "Shin-ichi Minato",
+      "D. Michael Miller"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1093/ietfec/e91-a.12.3793",
+    "file": "metadata/papers/Ddmf08.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.Ddmf08.EdgeNormalize"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "DDMF: An Efficient Decision Diagram Structure for Design Verification of Quantum Circuits under a Practical Restriction",
+    "year": "2008"
   },
   "DecodeCnot22": {
     "arxiv_id": "2201.06457",
@@ -781,6 +836,24 @@
     "title": "Efficient synthesis of probabilistic quantum circuits with fallback",
     "year": "2015"
   },
+  "FaultZx26": {
+    "arxiv_id": "2510.08477",
+    "authors": [
+      "Maximilian Rüsch",
+      "Aleks Kissinger",
+      "Benjamin Rodatz"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/FaultZx26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.FaultZx26.WeightedFaults"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Completeness for Fault Equivalence of Clifford ZX Diagrams",
+    "year": "2026"
+  },
   "FermionJw26": {
     "arxiv_id": "2601.07890",
     "authors": [
@@ -969,6 +1042,27 @@
     "theorems": 3,
     "title": "Gaussian Elimination versus Greedy Methods for the Synthesis of Linear Reversible Circuits",
     "year": "2022"
+  },
+  "GroverEquiv24": {
+    "arxiv_id": "2408.14539",
+    "authors": [
+      "Nils Quetschlich",
+      "Tobias V. Forster",
+      "Adrian Osterwind",
+      "Domenik Helms",
+      "Robert Wille"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1109/qce60285.2024.00040",
+    "file": "metadata/papers/GroverEquiv24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.GroverEquiv24.BooleanMiter"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Towards Equivalence Checking of Classical Circuits Using Quantum Computing",
+    "year": "2024"
   },
   "HOpt23": {
     "arxiv_id": "2302.07040",
@@ -1684,6 +1778,25 @@
     "title": "Efficient Clifford+T approximation of single-qubit operators",
     "year": "2015"
   },
+  "SeqEquiv22": {
+    "arxiv_id": "1811.07722",
+    "authors": [
+      "Qisheng Wang",
+      "Riling Li",
+      "Mingsheng Ying"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1109/tcad.2021.3117506",
+    "file": "metadata/papers/SeqEquiv22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SeqEquiv22.BasisWords"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Equivalence Checking of Sequential Quantum Circuits",
+    "year": "2022"
+  },
   "SkExpand12": {
     "arxiv_id": "1209.4139",
     "authors": [
@@ -1796,6 +1909,29 @@
     "theorems": 3,
     "title": "Spin-orbit implementation of Solovay-Kitaev decomposition of single-qubit channels",
     "year": "2020"
+  },
+  "SymTdd23": {
+    "arxiv_id": "2308.00440",
+    "authors": [
+      "Xin Hong",
+      "Wei-Jia Huang",
+      "Wei-Chen Chien",
+      "Yuan Feng",
+      "Min-Hsiu Hsieh",
+      "Sanjiang Li",
+      "Chia-Shun Yeh",
+      "Mingsheng Ying"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/SymTdd23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SymTdd23.LocalFactors"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Decision Diagrams for Symbolic Verification of Quantum Circuits",
+    "year": "2023"
   },
   "SynthSurvey24": {
     "arxiv_id": "2407.00736",
@@ -1969,5 +2105,23 @@
     "theorems": 1,
     "title": "Synthesis of Energy-Conserving Quantum Circuits with XY interaction",
     "year": "2024"
+  },
+  "ZxDb25": {
+    "arxiv_id": "2511.13033",
+    "authors": [
+      "Valter Uotila",
+      "Cong Yu",
+      "Bo Zhao"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/ZxDb25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ZxDb25.ZRewrite"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "ZX-DB: A Graph Database for Quantum Circuit Simplification and Rewriting via the ZX-Calculus",
+    "year": "2025"
   }
 }

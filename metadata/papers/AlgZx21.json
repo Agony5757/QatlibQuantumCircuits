@@ -1,0 +1,88 @@
+{
+  "id": "AlgZx21",
+  "cite_key": "AlgZx21",
+  "title": "An Algebraic Axiomatisation of ZX-calculus",
+  "authors": [
+    "Quanlong Wang"
+  ],
+  "year": "2021",
+  "arxiv_id": "1911.06752",
+  "doi": "10.4204/eptcs.340.16",
+  "summary": "Presents an algebraic axiomatisation of the ZX calculus and relates it to the ZH calculus.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1911.06752v3",
+    "version": "v3",
+    "sha256": "c48122b34636218762c9e8ed16ad42dccbd841e66df50afb87f31c94e51c8984"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Table 1 and Fig. 1 (S1)",
+      "statement": "The green generator is a sum of two basis projectors with a free algebraic phase coefficient; same-color fusion multiplies the coefficients.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 3.3 and 4.1",
+      "statement": "The article proves completeness for pure-qubit diagrams and derives standard ZH rules after their translation to ZX.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.AlgZx21.algebraic_fusion",
+      "claims": [
+        "c001"
+      ],
+      "note": "Contracting a shared Boolean-basis wire gives the exact fused matrix for all external arities, including empty boundaries. The diagrammatic derivation and fusion of more shared wires remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The green generator is a sum of two basis projectors with a free algebraic phase coefficient; same-color fusion multiplies the coefficients. The article proves completeness for pure-qubit diagrams and derives standard ZH rules after their translation to ZX.",
+      "boundary": "§2, Table 1 and Fig. 1 (S1). Contracting a shared Boolean-basis wire gives the exact fused matrix for all external arities, including empty boundaries. The diagrammatic derivation and fusion of more shared wires remain open. Theorems 3.3 and 4.1. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AlgZx21.algebraic_fusion",
+          "coverage": "restricted",
+          "note": "Contracting a shared Boolean-basis wire gives the exact fused matrix for all external arities, including empty boundaries. The diagrammatic derivation and fusion of more shared wires remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The statements concern soundness and completeness without asymptotic complexity claims."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The green generator is a sum of two basis projectors with a free algebraic phase coefficient; same-color fusion multiplies the coefficients. The article proves completeness for pure-qubit diagrams and derives standard ZH rules after their translation to ZX.",
+      "boundary": "§2, Table 1 and Fig. 1 (S1). Contracting a shared Boolean-basis wire gives the exact fused matrix for all external arities, including empty boundaries. The diagrammatic derivation and fusion of more shared wires remain open. Theorems 3.3 and 4.1. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AlgZx21.algebraic_fusion",
+          "coverage": "restricted",
+          "note": "Contracting a shared Boolean-basis wire gives the exact fused matrix for all external arities, including empty boundaries. The diagrammatic derivation and fusion of more shared wires remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper gives diagram identities and completeness without a quantitative resource target."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f4aab9c23d197818fd58182098dc959af13fa2fe"
+  }
+}

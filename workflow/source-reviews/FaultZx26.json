@@ -1,0 +1,74 @@
+{
+  "paper_id": "FaultZx26",
+  "source_sha256": "03eb8d54c4e82dd498a3363086dbeb336b2f737c62245c8d6738386ae9beb194",
+  "library_commit": "f4aab9c23d197818fd58182098dc959af13fa2fe",
+  "consumer": "verification/Batch14Consumer.lean",
+  "source_version": "2510.08477v4",
+  "dimensions": {
+    "math": {
+      "target": "Fault boundedness compares effects at weights below a cutoff and mutual boundedness defines equivalence at that cutoff. The paper proves that weighted fault equivalence of Clifford diagrams is captured by a rewrite system and canonical normal form.",
+      "boundary": "§§2.2–2.3, Definitions 2.6 and 2.10–2.11. In an abstract weighted effect model with detection as the zero effect, matching effects through an intermediate model gives a direct match at no greater weight. The mutual relation is reflexive, symmetric and transitive at every fixed cutoff. Clifford ZX syntax and membership in a physical fault model remain separate. §§3–6, fault gadgets, normal form and completeness. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FaultZx26.boundedBy_trans": {
+              "coverage": "restricted",
+              "note": "In an abstract weighted effect model with detection as the zero effect, matching effects through an intermediate model gives a direct match at no greater weight."
+            },
+            "QatlibQuantumCircuits.FaultZx26.equivalent_at": {
+              "coverage": "restricted",
+              "note": "The mutual relation is reflexive, symmetric and transitive at every fixed cutoff. Clifford ZX syntax and membership in a physical fault model remain separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source gives weighted equivalence and completeness without an asymptotic bound on the rewrite procedure or circuit resources.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Fault boundedness compares effects at weights below a cutoff and mutual boundedness defines equivalence at that cutoff. The paper proves that weighted fault equivalence of Clifford diagrams is captured by a rewrite system and canonical normal form.",
+      "boundary": "§§2.2–2.3, Definitions 2.6 and 2.10–2.11. In an abstract weighted effect model with detection as the zero effect, matching effects through an intermediate model gives a direct match at no greater weight. The mutual relation is reflexive, symmetric and transitive at every fixed cutoff. Clifford ZX syntax and membership in a physical fault model remain separate. §§3–6, fault gadgets, normal form and completeness. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FaultZx26.boundedBy_trans": {
+              "coverage": "restricted",
+              "note": "In an abstract weighted effect model with detection as the zero effect, matching effects through an intermediate model gives a direct match at no greater weight."
+            },
+            "QatlibQuantumCircuits.FaultZx26.equivalent_at": {
+              "coverage": "restricted",
+              "note": "The mutual relation is reflexive, symmetric and transitive at every fixed cutoff. Clifford ZX syntax and membership in a physical fault model remain separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper proves that weighted fault equivalence of Clifford diagrams is captured by a rewrite system and canonical normal form.",
+      "boundary": "§§3–6, fault gadgets, normal form and completeness. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

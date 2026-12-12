@@ -47,6 +47,22 @@
     "statement": "theorem frobeniusFidelity_le : ∀ (dimension : ℝ) (overlap : ℂ),\n  0 < dimension →\n    QatlibQuantumCircuits.AdaptiveComp22.frobeniusFidelity dimension overlap ≤\n      QatlibQuantumCircuits.AdaptiveComp22.averageFidelity dimension overlap",
     "statement_sha256": "5851d9b3cb6402e3e1162632380f06c95b0731ba40c3c69132f74abb62657283"
   },
+  "QatlibQuantumCircuits.AlgZx21.algebraic_fusion": {
+    "file": "QatlibQuantumCircuits/Papers/AlgZx21/AlgebraicFusion.lean",
+    "module": "QatlibQuantumCircuits.Papers.AlgZx21.AlgebraicFusion",
+    "note": "Contracting two green spiders along one wire multiplies their\nalgebraic coefficients, including when either external boundary is empty.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AlgZx21"
+      }
+    ],
+    "statement": "theorem algebraic_fusion : ∀ {R : Type u_1} [inst : CommSemiring R] (n m : ℕ) (a b : R),\n  QatlibQuantumCircuits.Zx.fromWire m b * QatlibQuantumCircuits.Zx.toWire n a =\n    QatlibQuantumCircuits.Zx.green n m (a * b)",
+    "statement_sha256": "a887aeaa1700ca4f96c84f07e3d8f6bf8737d4ffaf329cd3aff057782dcdbe74"
+  },
   "QatlibQuantumCircuits.AncillaBudget22.preparationBudget_antitone": {
     "file": "QatlibQuantumCircuits/Papers/AncillaBudget22/AncillaBudget.lean",
     "module": "QatlibQuantumCircuits.Papers.AncillaBudget22.AncillaBudget",
@@ -734,6 +750,22 @@
     "statement": "theorem higherCommutatorWord_prod : ∀ {G : Type u_1} [inst : Group G] (f g h : G),\n  (QatlibQuantumCircuits.CubicSk23.higherCommutatorWord f g h).prod =\n    QatlibQuantumCircuits.CubicSk23.bracket (QatlibQuantumCircuits.CubicSk23.bracket f g)\n      (QatlibQuantumCircuits.CubicSk23.bracket g h)",
     "statement_sha256": "993930a5b68ea83f1c467680873abcc971d219cd0adfc482bbc238029a649766"
   },
+  "QatlibQuantumCircuits.CyclotomicZx17.phase_product": {
+    "file": "QatlibQuantumCircuits/Papers/CyclotomicZx17/CyclotomicProduct.lean",
+    "module": "QatlibQuantumCircuits.Papers.CyclotomicZx17.CyclotomicProduct",
+    "note": "The product of scalar factors at equally spaced phases reduces\nto a single factor with the phase multiplied by the number of roots.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CyclotomicZx17"
+      }
+    ],
+    "statement": "theorem phase_product : ∀ {K : Type u_1} [inst : CommRing K] [IsDomain K] {n : ℕ} {ζ : K},\n  IsPrimitiveRoot ζ n → 0 < n → ∀ (phase : K), ∏ k ∈ Finset.range n, (1 + phase * ζ ^ k) = 1 - (-phase) ^ n",
+    "statement_sha256": "95a2f5424b8b3e43cb4eb34949804217eaed7dfca3e0a1a2d6eb77fe57027976"
+  },
   "QatlibQuantumCircuits.DavioLayout25.davio_cofactor": {
     "file": "QatlibQuantumCircuits/Papers/DavioLayout25/Expansion.lean",
     "module": "QatlibQuantumCircuits.Papers.DavioLayout25.Expansion",
@@ -765,6 +797,54 @@
     ],
     "statement": "theorem toggle_twice : ∀ (a b t : ZMod 2),\n  QatlibQuantumCircuits.DavioLayout25.toggle a b (QatlibQuantumCircuits.DavioLayout25.toggle a b t) = t",
     "statement_sha256": "9ab3e89d28b92d123cc82033b8b3d26e629558503ab772a3ed975fab80b6b084"
+  },
+  "QatlibQuantumCircuits.Ddmf08.normalize_node": {
+    "file": "QatlibQuantumCircuits/Papers/Ddmf08/EdgeNormalize.lean",
+    "module": "QatlibQuantumCircuits.Papers.Ddmf08.EdgeNormalize",
+    "note": "Moving the zero-edge weight to the incoming edge preserves both\nevaluations when the corresponding inverse acts on the left of the\none-edge weight.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Ddmf08"
+      }
+    ],
+    "statement": "theorem normalize_node : ∀ {G : Type u_1} [inst : Group G] (incoming low high lowTail highTail : G) (bit : Bool),\n  QatlibQuantumCircuits.Ddmf08.evaluateNode (incoming * low) 1 (low⁻¹ * high) lowTail highTail bit =\n    QatlibQuantumCircuits.Ddmf08.evaluateNode incoming low high lowTail highTail bit",
+    "statement_sha256": "b223dbeab4e60472b2767177cfd1512ae14d00089f1c872987864651a8674539"
+  },
+  "QatlibQuantumCircuits.Ddmf08.right_inverse_update_fails": {
+    "file": "QatlibQuantumCircuits/Papers/Ddmf08/EdgeNormalize.lean",
+    "module": "QatlibQuantumCircuits.Papers.Ddmf08.EdgeNormalize",
+    "note": "The phase gate S and bit flip X give a failure even for two-by-two\nunitary weights. The printed update changes the branch beyond a global scalar.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Ddmf08"
+      }
+    ],
+    "statement": "theorem right_inverse_update_fails : ∃ low high,\n  low * low.conjTranspose = 1 ∧\n    high * high.conjTranspose = 1 ∧ ∀ (phase : ℂ), low * (high * low.conjTranspose) ≠ phase • high",
+    "statement_sha256": "ad914332e78c6f82742e260c4c384dcaaa7716ba7b189a826318fb63c58390e3"
+  },
+  "QatlibQuantumCircuits.Ddmf08.right_inverse_update_iff": {
+    "file": "QatlibQuantumCircuits/Papers/Ddmf08/EdgeNormalize.lean",
+    "module": "QatlibQuantumCircuits.Papers.Ddmf08.EdgeNormalize",
+    "note": "The right-inverse update shown in Fig. 6 preserves the one branch\nexactly when the two outgoing edge weights commute.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Ddmf08"
+      }
+    ],
+    "statement": "theorem right_inverse_update_iff : ∀ {G : Type u_1} [inst : Group G] (incoming low high lowTail highTail : G),\n  QatlibQuantumCircuits.Ddmf08.evaluateNode (incoming * low) 1 (high * low⁻¹) lowTail highTail true =\n      QatlibQuantumCircuits.Ddmf08.evaluateNode incoming low high lowTail highTail true ↔\n    low * high = high * low",
+    "statement_sha256": "101b68dea37477fe96befe43efe394d71668d531a424150dc9f1c358e0646172"
   },
   "QatlibQuantumCircuits.DecodeCnot22.row_slack": {
     "file": "QatlibQuantumCircuits/Papers/DecodeCnot22/IntegerSyndrome.lean",
@@ -1230,6 +1310,38 @@
     "statement": "theorem expectedCost_closed : ∀ (q c f : ℝ),\n  q ≠ 1 → ∀ (n : ℕ), QatlibQuantumCircuits.Fallback14.expectedCost q c f n = c / (1 - q) + q ^ n * (f - c / (1 - q))",
     "statement_sha256": "3df2b58db6521a4598ffd1a2af74ffc80891217cc6f0f74a08814717ada56c9b"
   },
+  "QatlibQuantumCircuits.FaultZx26.boundedBy_trans": {
+    "file": "QatlibQuantumCircuits/Papers/FaultZx26/WeightedFaults.lean",
+    "module": "QatlibQuantumCircuits.Papers.FaultZx26.WeightedFaults",
+    "note": "A match followed by a second match gives a direct match.\nDetectability of either intermediate effect gives zero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FaultZx26"
+      }
+    ],
+    "statement": "theorem boundedBy_trans : ∀ {Effect : Type u_1} [inst : Zero Effect] {threshold : ℕ} {first : QatlibQuantumCircuits.FaultZx26.FaultModel Effect}\n  {second : QatlibQuantumCircuits.FaultZx26.FaultModel Effect}\n  {third : QatlibQuantumCircuits.FaultZx26.FaultModel Effect},\n  QatlibQuantumCircuits.FaultZx26.BoundedBy threshold first second →\n    QatlibQuantumCircuits.FaultZx26.BoundedBy threshold second third →\n      QatlibQuantumCircuits.FaultZx26.BoundedBy threshold first third",
+    "statement_sha256": "48b0e60b48618eeae88d429673b5707b85cc116fe47d4137aca10be21a772e28"
+  },
+  "QatlibQuantumCircuits.FaultZx26.equivalent_at": {
+    "file": "QatlibQuantumCircuits/Papers/FaultZx26/WeightedFaults.lean",
+    "module": "QatlibQuantumCircuits.Papers.FaultZx26.WeightedFaults",
+    "note": "Mutual fault boundedness at any fixed cutoff is an equivalence relation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FaultZx26"
+      }
+    ],
+    "statement": "theorem equivalent_at : ∀ {Effect : Type u_1} [inst : Zero Effect] (threshold : ℕ),\n  Equivalence fun first second =>\n    QatlibQuantumCircuits.FaultZx26.BoundedBy threshold first second ∧\n      QatlibQuantumCircuits.FaultZx26.BoundedBy threshold second first",
+    "statement_sha256": "b82501c8e0665caffec34612c055ee9026d88ac376ac7d2fc010e8a65b77a0b9"
+  },
   "QatlibQuantumCircuits.FermionJw26.creation_anticommutes": {
     "file": "QatlibQuantumCircuits/Papers/FermionJw26/TwoOrbitalSigns.lean",
     "module": "QatlibQuantumCircuits.Papers.FermionJw26.TwoOrbitalSigns",
@@ -1501,6 +1613,38 @@
     ],
     "statement": "theorem reverse_synthesizes : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V))\n  (A : Matrix V V (ZMod 2)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A = 1 →\n    QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse = A",
     "statement_sha256": "9c6d0d901a2eb53810fa842c1608203de7b84e0a7224df0b3742ba1f61c5c395"
+  },
+  "QatlibQuantumCircuits.GroverEquiv24.miter_false_iff": {
+    "file": "QatlibQuantumCircuits/Papers/GroverEquiv24/BooleanMiter.lean",
+    "module": "QatlibQuantumCircuits.Papers.GroverEquiv24.BooleanMiter",
+    "note": "A miter vanishes on every input exactly when the two circuit\nfunctions agree.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GroverEquiv24"
+      }
+    ],
+    "statement": "theorem miter_false_iff : ∀ {Input : Type u_1} {Output : Type u_2} [inst : Fintype Output] (left right : Input → Output → Bool),\n  (∀ (x : Input), QatlibQuantumCircuits.GroverEquiv24.miter left right x = false) ↔ left = right",
+    "statement_sha256": "c462945e1c9389e8094b68cc469e46defb5e2d86889bd292d4012e07d044e689"
+  },
+  "QatlibQuantumCircuits.GroverEquiv24.miter_true_iff": {
+    "file": "QatlibQuantumCircuits/Papers/GroverEquiv24/BooleanMiter.lean",
+    "module": "QatlibQuantumCircuits.Papers.GroverEquiv24.BooleanMiter",
+    "note": "A true miter output gives an actual differing output coordinate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GroverEquiv24"
+      }
+    ],
+    "statement": "theorem miter_true_iff : ∀ {Input : Type u_1} {Output : Type u_2} [inst : Fintype Output] (left right : Input → Output → Bool) (x : Input),\n  QatlibQuantumCircuits.GroverEquiv24.miter left right x = true ↔ ∃ wire, left x wire ≠ right x wire",
+    "statement_sha256": "66bd1f2c36d9f81e7e63d26bdd149c93443d834a68f4761fd1714fe886c7392a"
   },
   "QatlibQuantumCircuits.HOpt23.count_eq_initial_rank": {
     "file": "QatlibQuantumCircuits/Papers/HOpt23/RankTelescope.lean",
@@ -2638,6 +2782,22 @@
     "statement": "theorem rational_parity : ∀ (B a b c d : ℤ), ↑B = 0 → ↑(B - a ^ 2 - 2 * b ^ 2 - c ^ 2 - 2 * d ^ 2) = ↑(a + c)",
     "statement_sha256": "421b0d1188b4ba8cdab93b263f86290a62a3fcb11b9443a4697bf2af6c629ec4"
   },
+  "QatlibQuantumCircuits.SeqEquiv22.responses_eq_iff_basis_words": {
+    "file": "QatlibQuantumCircuits/Papers/SeqEquiv22/BasisWords.lean",
+    "module": "QatlibQuantumCircuits.Papers.SeqEquiv22.BasisWords",
+    "note": "Two multilinear responses agree on every input tuple if and only\nif they agree on every tuple of basis vectors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SeqEquiv22"
+      }
+    ],
+    "statement": "theorem responses_eq_iff_basis_words : ∀ {R : Type u_1} {I : Type u_2} [inst : CommSemiring R] [Finite I] {M : I → Type u_3}\n  [inst_2 : (i : I) → AddCommMonoid (M i)] [inst_3 : (i : I) → Module R (M i)] {O : Type u_4} [inst_4 : AddCommMonoid O]\n  [inst_5 : Module R O] {J : I → Type u_5} (basis : (i : I) → Module.Basis (J i) R (M i))\n  (left right : MultilinearMap R M O),\n  left = right ↔ ∀ (word : (i : I) → J i), (left fun i => (basis i) (word i)) = right fun i => (basis i) (word i)",
+    "statement_sha256": "73cf6251d2f99dbf22e303f10e0afb91da4e7f05cd97c80459879ff4c2972488"
+  },
   "QatlibQuantumCircuits.SkExpand12.product_error_budget": {
     "file": "QatlibQuantumCircuits/Papers/SkExpand12/ProductError.lean",
     "module": "QatlibQuantumCircuits.Papers.SkExpand12.ProductError",
@@ -2862,6 +3022,54 @@
     "statement": "theorem bitFlip_trace : ∀ (probability : ℝ) (state : Matrix (Fin 2) (Fin 2) ℂ),\n  (QatlibQuantumCircuits.SpinOrbit20.bitFlip probability state).trace = state.trace",
     "statement_sha256": "f4920a458cd5e4992ebbd6dfcd32cb91c28dde7bbafa2e3db26f3b48e5114e4d"
   },
+  "QatlibQuantumCircuits.SymTdd23.normalize_reconstruct": {
+    "file": "QatlibQuantumCircuits/Papers/SymTdd23/LocalFactors.lean",
+    "module": "QatlibQuantumCircuits.Papers.SymTdd23.LocalFactors",
+    "note": "The extracted factor reconstructs both inputs and is nonzero\nexactly when either input is nonzero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SymTdd23"
+      }
+    ],
+    "statement": "theorem normalize_reconstruct : ∀ {K : Type u_1} [inst : Field K] [inst_1 : DecidableEq K] (low high : K),\n  match QatlibQuantumCircuits.SymTdd23.normalize low high with\n  | (factor, left, right) => factor * left = low ∧ factor * right = high ∧ (factor ≠ 0 ↔ low ≠ 0 ∨ high ≠ 0)",
+    "statement_sha256": "17ffeb367f2d08f1c78a2148950d6933ec68d1a4dcd92fa6bcdb4f86c601aaa4"
+  },
+  "QatlibQuantumCircuits.SymTdd23.normalize_scale": {
+    "file": "QatlibQuantumCircuits/Papers/SymTdd23/LocalFactors.lean",
+    "module": "QatlibQuantumCircuits.Papers.SymTdd23.LocalFactors",
+    "note": "Scaling both weights by a common nonzero weight scales the extracted\nfactor and leaves the residual weights unchanged.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SymTdd23"
+      }
+    ],
+    "statement": "theorem normalize_scale : ∀ {K : Type u_1} [inst : Field K] [inst_1 : DecidableEq K] (scale low high : K),\n  scale ≠ 0 →\n    match QatlibQuantumCircuits.SymTdd23.normalize low high with\n    | (factor, left, right) =>\n      QatlibQuantumCircuits.SymTdd23.normalize (scale * low) (scale * high) = (scale * factor, left, right)",
+    "statement_sha256": "8f31caf54c06ddc64a8495dbcacbdb8f69f23f9edc16ef36479cc9ac4d98e00c"
+  },
+  "QatlibQuantumCircuits.SymTdd23.normalize_scale_of_support": {
+    "file": "QatlibQuantumCircuits/Papers/SymTdd23/LocalFactors.lean",
+    "module": "QatlibQuantumCircuits.Papers.SymTdd23.LocalFactors",
+    "note": "The common-weight scaling rule also allows a zero scale where both\noriginal weights vanish. Applied at each assignment, this is the\nsupport-inclusion premise of the symbolic normalization rule.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SymTdd23"
+      }
+    ],
+    "statement": "theorem normalize_scale_of_support : ∀ {K : Type u_1} [inst : Field K] [inst_1 : DecidableEq K] (scale low high : K),\n  (scale = 0 → low = 0 ∧ high = 0) →\n    match QatlibQuantumCircuits.SymTdd23.normalize low high with\n    | (factor, left, right) =>\n      QatlibQuantumCircuits.SymTdd23.normalize (scale * low) (scale * high) = (scale * factor, left, right)",
+    "statement_sha256": "c259cf9f2692a79bd6d5dd97dc67375b1a78747a316eadb9a2d9156a660b5338"
+  },
   "QatlibQuantumCircuits.SynthSurvey24.architecture_card": {
     "file": "QatlibQuantumCircuits/Papers/SynthSurvey24/ArchitectureCount.lean",
     "module": "QatlibQuantumCircuits.Papers.SynthSurvey24.ArchitectureCount",
@@ -3069,5 +3277,37 @@
     ],
     "statement": "theorem commute_iff_blocks : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (w : ι → ℕ) (U : Matrix ι ι ℂ),\n  QatlibQuantumCircuits.XySynthesis23.numberOp w * U = U * QatlibQuantumCircuits.XySynthesis23.numberOp w ↔\n    ∀ (i j : ι), w i ≠ w j → U i j = 0",
     "statement_sha256": "9904fafc5a661b5e008c5e5525b1c9dffe774a29786d1c329113e5b775ed1174"
+  },
+  "QatlibQuantumCircuits.ZxDb25.fuse_phases": {
+    "file": "QatlibQuantumCircuits/Papers/ZxDb25/ZRewrite.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxDb25.ZRewrite",
+    "note": "Two unary green spiders have the same semantics as the spider with\nthe sum of the two angles.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxDb25"
+      }
+    ],
+    "statement": "theorem fuse_phases : ∀ (a b : ℂ),\n  QatlibQuantumCircuits.Zx.wire (Complex.exp a) * QatlibQuantumCircuits.Zx.wire (Complex.exp b) =\n    QatlibQuantumCircuits.Zx.wire (Complex.exp (a + b))",
+    "statement_sha256": "5740156b5c6b5d2f219fe04f9d5b716ab80ac3ffb6b10c7f2a1dc99f79ccef42"
+  },
+  "QatlibQuantumCircuits.ZxDb25.remove_identity": {
+    "file": "QatlibQuantumCircuits/Papers/ZxDb25/ZRewrite.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxDb25.ZRewrite",
+    "note": "A zero-phase unary spider can be removed inside any two matrix contexts.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxDb25"
+      }
+    ],
+    "statement": "theorem remove_identity : ∀ {Input : Type u_1} {Output : Type u_2} (before : Matrix Bool Input ℂ) (after : Matrix Output Bool ℂ),\n  after * QatlibQuantumCircuits.Zx.wire (Complex.exp 0) * before = after * before",
+    "statement_sha256": "31fa294d37dc93aca385da1c5bc727590424b0514976b69eccc18515b87020be"
   }
 }
