@@ -13,7 +13,9 @@ public import QatlibQuantumCircuits.Papers.AncillaBudget22.AncillaBudget
 public import QatlibQuantumCircuits.Papers.AncillaCT12.ControlledError
 public import QatlibQuantumCircuits.Papers.AncillaFree25.SpectralGap
 public import QatlibQuantumCircuits.Papers.ApproxDiag24.PhaseOmission
+public import QatlibQuantumCircuits.Papers.ApproxRb18.PrefixVariation
 public import QatlibQuantumCircuits.Papers.AutoCorrect12.BathProjection
+public import QatlibQuantumCircuits.Papers.BalancedPauli25.RestrictedSigns
 public import QatlibQuantumCircuits.Papers.Barrier24.HybridInduction
 public import QatlibQuantumCircuits.Papers.BeamSynth26.SuffixLength
 public import QatlibQuantumCircuits.Papers.BinaryDepth14.LayerDepth
@@ -105,6 +107,7 @@ public import QatlibQuantumCircuits.Papers.LearnSynth23.PhaseAnchor
 public import QatlibQuantumCircuits.Papers.LevelCompact08.IdentityTemplate
 public import QatlibQuantumCircuits.Papers.LinearCnot03.Counting
 public import QatlibQuantumCircuits.Papers.Manjushri26.ProjectionFingerprint
+public import QatlibQuantumCircuits.Papers.MeierRb18.ClosedWords
 public import QatlibQuantumCircuits.Papers.MinStabZx20.PhasePeriodicity
 public import QatlibQuantumCircuits.Papers.MixedZx25.MixedDimensions
 public import QatlibQuantumCircuits.Papers.ModelCount24.PauliCentralizer
@@ -128,6 +131,7 @@ public import QatlibQuantumCircuits.Papers.OneQubitZx15.PauliThroughWord
 public import QatlibQuantumCircuits.Papers.OneQuery23.DiagonalPhase
 public import QatlibQuantumCircuits.Papers.OptCut24.SpiderExpansion
 public import QatlibQuantumCircuits.Papers.OptimalDepth21.LightConeCount
+public import QatlibQuantumCircuits.Papers.OscillatingRb22.ParitySurvival
 public import QatlibQuantumCircuits.Papers.ParallelSynth16.ExactClaw
 public import QatlibQuantumCircuits.Papers.ParamEquiv24.TrigReduction
 public import QatlibQuantumCircuits.Papers.ParamRewrite25.PolarObstruction
@@ -146,6 +150,7 @@ public import QatlibQuantumCircuits.Papers.PrimeAffine26.AffineSemantics
 public import QatlibQuantumCircuits.Papers.ProbSynth23.PhaseMixture
 public import QatlibQuantumCircuits.Papers.ProjectiveGhz21.StarFanout
 public import QatlibQuantumCircuits.Papers.QFlowNet26.Residual
+public import QatlibQuantumCircuits.Papers.QaoaFrames25.IsingExpectation
 public import QatlibQuantumCircuits.Papers.Qfast21.PhaseAlignment
 public import QatlibQuantumCircuits.Papers.Qsyn24.ComposeInverse
 public import QatlibQuantumCircuits.Papers.Quantify20.CancelAdjacentCnot
@@ -163,6 +168,7 @@ public import QatlibQuantumCircuits.Papers.RandomStimuli20.StimulusCount
 public import QatlibQuantumCircuits.Papers.RandomSynth23.ParameterCounts
 public import QatlibQuantumCircuits.Papers.RankWidth26.CutContractionBound
 public import QatlibQuantumCircuits.Papers.RationalZx18.CyclotomicProduct
+public import QatlibQuantumCircuits.Papers.ReadoutRc23.DiagonalAverage
 public import QatlibQuantumCircuits.Papers.RedCard25.BracketCentralizer
 public import QatlibQuantumCircuits.Papers.RestrictedRb18.OrbitDecay
 public import QatlibQuantumCircuits.Papers.RlGates25.RewardSelection
@@ -180,6 +186,7 @@ public import QatlibQuantumCircuits.Papers.SkImplement06.LocalNets
 public import QatlibQuantumCircuits.Papers.SkIrrep17.FiniteTwirl
 public import QatlibQuantumCircuits.Papers.SparseMixed24.GlobalPhaseObstruction
 public import QatlibQuantumCircuits.Papers.SpiderNest21.ParityExpansion
+public import QatlibQuantumCircuits.Papers.SpinBosonRb25.RefreshedBath
 public import QatlibQuantumCircuits.Papers.SpinCoupling13.PulseDuration
 public import QatlibQuantumCircuits.Papers.SpinOrbit20.BitFlipChannel
 public import QatlibQuantumCircuits.Papers.SpinSpectra19.LogPowerSpectrum
@@ -191,6 +198,7 @@ public import QatlibQuantumCircuits.Papers.Superconduct21.VariationMixtures
 public import QatlibQuantumCircuits.Papers.SurgeryZx20.SmoothSurgery
 public import QatlibQuantumCircuits.Papers.SymTdd23.LocalFactors
 public import QatlibQuantumCircuits.Papers.SymbolicVer20.BooleanMatrixExpressions
+public import QatlibQuantumCircuits.Papers.SymmTwirl24.InvariantComponent
 public import QatlibQuantumCircuits.Papers.SynthSurvey24.ArchitectureCount
 public import QatlibQuantumCircuits.Papers.TCount20.PhaseGadget
 public import QatlibQuantumCircuits.Papers.TensorEncode20.Compression
