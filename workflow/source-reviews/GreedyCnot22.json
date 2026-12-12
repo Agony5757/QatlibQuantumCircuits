@@ -1,0 +1,101 @@
+{
+  "paper_id": "GreedyCnot22",
+  "source_sha256": "38eaaec0ffdba786c75a349e6635fecef99523207e6924f807bcd96b0866f6d4",
+  "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f",
+  "consumer": "verification/Batch01Consumer.lean",
+  "source_version": "2201.06508v1",
+  "dimensions": {
+    "math": {
+      "target": "Selector correctness, triangular elimination and synthesis of invertible binary matrices.",
+      "boundary": "§3.1, Algorithm 1, Synthesis: Earlier-to-later row addition preserves unit lower triangular form and zeros every matching coefficient, including common ones. The reversed trace implements the initial operator whenever the forward trace reduces it to identity. §§3.1–3.2, SelectRowOperation and Algorithm 2; §4: The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.GreedyCnot22.greedy_step": {
+              "coverage": "full",
+              "note": "Earlier-to-later row addition preserves unit lower triangular form and zeros every matching coefficient, including common ones."
+            },
+            "QatlibQuantumCircuits.GreedyCnot22.reverse_synthesizes": {
+              "coverage": "full",
+              "note": "The reversed trace implements the initial operator whenever the forward trace reduces it to identity."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Implementation by the reverse CNOT trace and synthesis of both triangular factors.",
+      "boundary": "§3.1, Algorithm 1, Synthesis: Earlier-to-later row addition preserves unit lower triangular form and zeros every matching coefficient, including common ones. The reversed trace implements the initial operator whenever the forward trace reduces it to identity. §§3.1–3.2, SelectRowOperation and Algorithm 2; §4: The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.GreedyCnot22.greedy_step": {
+              "coverage": "full",
+              "note": "Earlier-to-later row addition preserves unit lower triangular form and zeros every matching coefficient, including common ones."
+            },
+            "QatlibQuantumCircuits.GreedyCnot22.reverse_synthesizes": {
+              "coverage": "full",
+              "note": "The reversed trace implements the initial operator whenever the forward trace reduces it to identity."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Asymptotic CNOT count and classical work of the synthesis procedures.",
+      "boundary": "§3.3, Eqs. (2)–(5): Proves the exact finite weighted row-operation sum for the distinct-prefix phase (and hence its 3·2^k bound). The count of duplicate-row steps and the synthesis recurrence remain open. §3.2 and numerical evaluation: The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GreedyCnot22.distinct_prefix_bound": {
+              "coverage": "partial_support",
+              "note": "Proves the exact finite weighted row-operation sum for the distinct-prefix phase (and hence its 3·2^k bound). The count of duplicate-row steps and the synthesis recurrence remain open."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Blockwise CNOT count bounds and empirical counts.",
+      "boundary": "§3.3, Eqs. (2)–(5): Proves the exact finite weighted row-operation sum for the distinct-prefix phase (and hence its 3·2^k bound). The count of duplicate-row steps and the synthesis recurrence remain open. §3.2 and numerical evaluation: The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GreedyCnot22.distinct_prefix_bound": {
+              "coverage": "partial_support",
+              "note": "Proves the exact finite weighted row-operation sum for the distinct-prefix phase (and hence its 3·2^k bound). The count of duplicate-row steps and the synthesis recurrence remain open."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "DepthOpt12",
+  "cite_key": "DepthOpt12",
+  "title": "A meet-in-the-middle algorithm for fast synthesis of depth-optimal quantum circuits",
+  "authors": [
+    "Matthew Amy",
+    "Dmitri Maslov",
+    "Michele Mosca",
+    "Martin Roetteler"
+  ],
+  "year": "2013",
+  "arxiv_id": "1206.0758",
+  "summary": "Uses exact layer-product intersections to search for depth-optimal quantum circuits and studies resource variants and T-depth.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1206.0758v3",
+    "version": "v3",
+    "sha256": "b9224111682cd16035c7658be05e1b47004bc1123ca74eca113f6016b6e2b3ea"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3, Lemma 1",
+      "statement": "For inversion-closed allowed parallel layers, a unitary has a depth-l realization exactly when the target-translated inverse-prefix set at depth floor(l/2) meets the suffix set at depth ceil(l/2).",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§3 and §5, meet-in-the-middle enumeration and implementation",
+      "statement": "The search enumerates layers only through ceil(l/2); searching increasing depth and reconstructing the witnesses gives a minimum-depth circuit. Implementation reductions and reported synthesis costs are evaluated separately.",
+      "aspects": [
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§6.3–6.4, Theorems 1–2 and Lemma 2",
+      "statement": "The paper studies weighted gate costs, a normal form for CNOT+T circuits, and a T-depth bound using clean ancillae.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DepthOpt12.balanced_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the balanced intersection over any group, with allowed complete layers and exact depth."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.DepthOpt12.split_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves factorization for any split d+e by a list split and inverse-prefix cancellation."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.DepthOpt12.inv_mem_depthSet",
+      "claims": [
+        "c001"
+      ],
+      "note": "Inverting and reversing the complete layers preserves membership in the depth set, under the source's closure hypothesis."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Exact depth-split intersection and resource-dependent circuit normal forms.",
+      "boundary": "§3, Lemma 1: Proves the balanced intersection over any group, with allowed complete layers and exact depth. Proves factorization for any split d+e by a list split and inverse-prefix cancellation. Inverting and reversing the complete layers preserves membership in the depth set, under the source's closure hypothesis. §§6.3–6.4, Theorems 1–2 and Lemma 2: The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DepthOpt12.balanced_iff",
+          "coverage": "generalization",
+          "note": "Proves the balanced intersection over any group, with allowed complete layers and exact depth."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DepthOpt12.inv_mem_depthSet",
+          "coverage": "generalization",
+          "note": "Inverting and reversing the complete layers preserves membership in the depth set, under the source's closure hypothesis."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DepthOpt12.split_iff",
+          "coverage": "generalization",
+          "note": "Proves factorization for any split d+e by a list split and inverse-prefix cancellation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Search complexity in the number of enumerated parallel layers.",
+      "boundary": "§3 and §5, meet-in-the-middle enumeration and implementation: The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Depth-optimal circuit synthesis, exact split correctness and ancillary circuit transformations.",
+      "boundary": "§3, Lemma 1: Proves the balanced intersection over any group, with allowed complete layers and exact depth. Proves factorization for any split d+e by a list split and inverse-prefix cancellation. Inverting and reversing the complete layers preserves membership in the depth set, under the source's closure hypothesis. §3 and §5, meet-in-the-middle enumeration and implementation: The stated source obligation remains open. §§6.3–6.4, Theorems 1–2 and Lemma 2: The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DepthOpt12.balanced_iff",
+          "coverage": "generalization",
+          "note": "Proves the balanced intersection over any group, with allowed complete layers and exact depth."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DepthOpt12.inv_mem_depthSet",
+          "coverage": "generalization",
+          "note": "Inverting and reversing the complete layers preserves membership in the depth set, under the source's closure hypothesis."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DepthOpt12.split_iff",
+          "coverage": "generalization",
+          "note": "Proves factorization for any split d+e by a list split and inverse-prefix cancellation."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Minimum depth, enumeration work, weighted gate costs, T-depth and ancilla budgets.",
+      "boundary": "§3 and §5, meet-in-the-middle enumeration and implementation: The stated source obligation remains open. §§6.3–6.4, Theorems 1–2 and Lemma 2: The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f"
+  }
+}

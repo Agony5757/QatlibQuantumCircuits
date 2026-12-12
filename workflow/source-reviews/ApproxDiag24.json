@@ -1,0 +1,83 @@
+{
+  "paper_id": "ApproxDiag24",
+  "source_sha256": "f9b5cef82337dd810e933d338d370ddcfad602af99ccc92ae8d5510f01400553",
+  "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f",
+  "consumer": "verification/Batch01Consumer.lean",
+  "source_version": "2412.01869v1",
+  "dimensions": {
+    "math": {
+      "target": "The diagonal distance, omitted phase contribution and error estimates for a selected subset.",
+      "boundary": "§3.2, Eq. (2); §3.3.1, single omitted phase: Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real. §3.3 and §4, Algorithms 1–6: The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.omit_one": {
+              "coverage": "restricted",
+              "note": "Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Phase-gadget path synthesis of approximate diagonal unitaries.",
+      "boundary": "§3.2, Eq. (2); §3.3.1, single omitted phase: Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real. §3.3 and §4, Algorithms 1–6: The stated source obligation remains open. §5, tables and comparison with exact synthesis: The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.omit_one": {
+              "coverage": "restricted",
+              "note": "Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Scale of the exact-synthesis baseline and reported growth in synthesis work.",
+      "boundary": "§5, tables and comparison with exact synthesis: The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "CNOT budget, gate savings and runtime/error tradeoff.",
+      "boundary": "§3.3 and §4, Algorithms 1–6: The stated source obligation remains open. §5, tables and comparison with exact synthesis: The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "Hopps25",
+  "cite_key": "Hopps25",
+  "title": "HOPPS: Hardware-Aware Optimal Phase Polynomial Synthesis with Blockwise Optimization for Quantum Circuits",
+  "authors": [
+    "Xinpeng Li",
+    "Ji Liu",
+    "Shuai Xu",
+    "Paul Hovland",
+    "Vipin Chaudhary"
+  ],
+  "year": "2025",
+  "arxiv_id": "2511.18770",
+  "summary": "Extracts phase polynomials and uses hardware-aware SAT encodings to optimize CNOT count or depth, with a blockwise extension.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2511.18770v1",
+    "version": "v1",
+    "sha256": "f74ec9559ef1661b4c63f09c911055192ea155090aa86e178505e6f9429c8f04"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II.B, Eqs. (1)–(3) and Fig. 1",
+      "statement": "Traversing a CNOT/rotation circuit updates the parity matrix by row XOR and records the current wire parity when a rotation is applied. The final basis permutation and weighted parity sum determine the relative-phase action on each basis state.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, hardware graph, parity constraints and count/depth objectives",
+      "statement": "The SAT encoding searches bounded graph-legal gate schedules with the required final parity and realized rotation rows, minimizing CNOT count or CNOT depth under the corresponding objective.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§V–VII, blockwise optimization and evaluation",
+      "statement": "Blockwise refinement addresses the cost of the SAT search and gives empirical count, depth and running-time comparisons on the tested circuits.",
+      "aspects": [
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.extract_correct",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every input label and phase offset agree with execution, for arbitrary initial parity. Relative phases are expressed in turns as in Eq. (1)."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.decode_serial_step",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eqs. (8)–(12) give one graph-legal CNOT and exactly the parity update assigned at one serial time step. Multi-step completeness, phase-placement constraints and optimality remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Basis action, encoding equivalence and optimality of the bounded SAT search.",
+      "boundary": "§II.B, Eqs. (1)–(3) and Fig. 1: Every input label and phase offset agree with execution, for arbitrary initial parity. Relative phases are expressed in turns as in Eq. (1). §§III–IV, hardware graph, parity constraints and count/depth objectives: Eqs. (8)–(12) give one graph-legal CNOT and exactly the parity update assigned at one serial time step. Multi-step completeness, phase-placement constraints and optimality remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.decode_serial_step",
+          "coverage": "restricted",
+          "note": "Eqs. (8)–(12) give one graph-legal CNOT and exactly the parity update assigned at one serial time step. Multi-step completeness, phase-placement constraints and optimality remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.extract_correct",
+          "coverage": "full",
+          "note": "Every input label and phase offset agree with execution, for arbitrary initial parity. Relative phases are expressed in turns as in Eq. (1)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Representation scaling and solver/search work as circuit sizes grow.",
+      "boundary": "§§V–VII, blockwise optimization and evaluation: The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Parity-row extraction, physical graph constraints and decoding CNOT/rotation circuits.",
+      "boundary": "§II.B, Eqs. (1)–(3) and Fig. 1: Every input label and phase offset agree with execution, for arbitrary initial parity. Relative phases are expressed in turns as in Eq. (1). §§III–IV, hardware graph, parity constraints and count/depth objectives: Eqs. (8)–(12) give one graph-legal CNOT and exactly the parity update assigned at one serial time step. Multi-step completeness, phase-placement constraints and optimality remain open. §§V–VII, blockwise optimization and evaluation: The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.decode_serial_step",
+          "coverage": "restricted",
+          "note": "Eqs. (8)–(12) give one graph-legal CNOT and exactly the parity update assigned at one serial time step. Multi-step completeness, phase-placement constraints and optimality remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.extract_correct",
+          "coverage": "full",
+          "note": "Every input label and phase offset agree with execution, for arbitrary initial parity. Relative phases are expressed in turns as in Eq. (1)."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "CNOT count, CNOT depth and synthesis work under graph constraints.",
+      "boundary": "§§III–IV, hardware graph, parity constraints and count/depth objectives: the optimal gate count and depth remain open. §§V–VII, blockwise optimization and evaluation: The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f"
+  }
+}

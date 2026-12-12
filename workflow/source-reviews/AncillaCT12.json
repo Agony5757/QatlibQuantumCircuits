@@ -1,0 +1,88 @@
+{
+  "paper_id": "AncillaCT12",
+  "source_sha256": "61887ef7bfb5352d5e1ea7f472f6b057da4de6997736ba06d282d9d412119989",
+  "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f",
+  "consumer": "verification/Batch01Consumer.lean",
+  "source_version": "1212.0822v2",
+  "dimensions": {
+    "math": {
+      "target": "Controlled phase approximation, normalized dyadic state preparation and the volume lower bound.",
+      "boundary": "§§2.1–2.2, dyadic state and controlled-preparation error: Bounds the exact scalar error formula in terms of an arbitrary amplitude approximation ε. It uses the normalization bound on the prepared amplitude and does not use a synthesized state. §§2.1–2.3, approximation construction and count: The stated source obligation remains open. §3, Lemma 1: The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AncillaCT12.controlled_error": {
+              "coverage": "restricted",
+              "note": "Bounds the exact scalar error formula in terms of an arbitrary amplitude approximation ε. It uses the normalization bound on the prepared amplitude and does not use a synthesized state."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Clifford+T implementation of the controlled preparation and arbitrary single-qubit unitary.",
+      "boundary": "§§2.1–2.2, dyadic state and controlled-preparation error: Bounds the exact scalar error formula in terms of an arbitrary amplitude approximation ε. It uses the normalization bound on the prepared amplitude and does not use a synthesized state. §§2.1–2.3, approximation construction and count: The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AncillaCT12.controlled_error": {
+              "coverage": "restricted",
+              "note": "Bounds the exact scalar error formula in terms of an arbitrary amplitude approximation ε. It uses the normalization bound on the prepared amplitude and does not use a synthesized state."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Precision scaling, gate upper and lower bounds, and expected classical runtime.",
+      "boundary": "§§2.1–2.3, approximation construction and count: The stated source obligation remains open. §3, Lemma 1: The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Clifford+T gate count, two clean ancillae and finite-library lower bounds.",
+      "boundary": "§§2.1–2.3, approximation construction and count: The stated source obligation remains open. §3, Lemma 1: The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

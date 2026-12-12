@@ -1,0 +1,93 @@
+{
+  "paper_id": "GraphCnot23",
+  "source_sha256": "9988a28b99de4b20892e8ecc67fe367427e4289258d3cc77972c4c6d5327d5ea",
+  "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f",
+  "consumer": "verification/Batch01Consumer.lean",
+  "source_version": "2310.00592v2",
+  "dimensions": {
+    "math": {
+      "target": "Local XOR semantics, graph preservation and constrained elimination of an invertible parity matrix.",
+      "boundary": "§II.C; §IV.B, Definition 3: Both sides of the matrix update are proved for every square binary matrix and every legal oriented graph edge. §III.B, Lemma 1 and Definition 1; Algorithm 1: A finite connected coupling graph with at least two vertices has two distinct deletion choices preserving connectivity, via leaves of a spanning tree. The full mapping procedure is outside the proof. §IV.A–C, Algorithms 3–4: The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.GraphCnot23.edge_cnot_elimination": {
+              "coverage": "full",
+              "note": "Both sides of the matrix update are proved for every square binary matrix and every legal oriented graph edge."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GraphCnot23.two_key_qubits": {
+              "coverage": "restricted",
+              "note": "A finite connected coupling graph with at least two vertices has two distinct deletion choices preserving connectivity, via leaves of a spanning tree. The full mapping procedure is outside the proof."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Correct key-qubit placement and synthesis by graph-edge CNOTs.",
+      "boundary": "§II.C; §IV.B, Definition 3: Both sides of the matrix update are proved for every square binary matrix and every legal oriented graph edge. §III.B, Lemma 1 and Definition 1; Algorithm 1: A finite connected coupling graph with at least two vertices has two distinct deletion choices preserving connectivity, via leaves of a spanning tree. The full mapping procedure is outside the proof. §IV.A–C, Algorithms 3–4: The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.GraphCnot23.edge_cnot_elimination": {
+              "coverage": "full",
+              "note": "Both sides of the matrix update are proved for every square binary matrix and every legal oriented graph edge."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GraphCnot23.two_key_qubits": {
+              "coverage": "restricted",
+              "note": "A finite connected coupling graph with at least two vertices has two distinct deletion choices preserving connectivity, via leaves of a spanning tree. The full mapping procedure is outside the proof."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Mapping and synthesis running times in the source's operation model.",
+      "boundary": "§III.B, Eq. (1); §IV.C, Eq. (5): The stated source obligation remains open.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "CNOT counts and device-noise measures from the source benchmarks.",
+      "boundary": "§V, Tables I–II and numerical comparisons: The stated source obligation remains open.",
+      "claims": {
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

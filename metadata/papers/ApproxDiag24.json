@@ -1,0 +1,103 @@
+{
+  "id": "ApproxDiag24",
+  "cite_key": "ApproxDiag24",
+  "title": "Approximate Quantum Circuit Synthesis for Diagonal Unitary",
+  "authors": [
+    "Wenqi Zhang",
+    "Jinyang Liu",
+    "Zixiang Zhou",
+    "Shuai Yang"
+  ],
+  "year": "2024",
+  "arxiv_id": "2412.01869",
+  "summary": "Selects approximate diagonal-unitary phase gadgets under CNOT budgets using an angle-based importance heuristic.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2412.01869v1",
+    "version": "v1",
+    "sha256": "f9b5cef82337dd810e933d338d370ddcfad602af99ccc92ae8d5510f01400553"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.2, Eq. (2); §3.3.1, single omitted phase",
+      "statement": "Diagonal approximation error is measured using the Euclidean difference of the phase entries divided by two. The paper studies the contribution of omitting a single gadget as a function of its rotation angle.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§3.3 and §4, Algorithms 1–6",
+      "statement": "Angle importance and budget-constrained path search choose a phase-gadget subset and synthesize the corresponding diagonal approximation under a CNOT budget.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§5, tables and comparison with exact synthesis",
+      "statement": "The numerical experiments measure the approximation error, CNOT savings and runtime as qubit count and gate budget vary.",
+      "aspects": [
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.omit_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The diagonal distance, omitted phase contribution and error estimates for a selected subset.",
+      "boundary": "§3.2, Eq. (2); §3.3.1, single omitted phase: Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real. §3.3 and §4, Algorithms 1–6: The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.omit_one",
+          "coverage": "restricted",
+          "note": "Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Scale of the exact-synthesis baseline and reported growth in synthesis work.",
+      "boundary": "§5, tables and comparison with exact synthesis: The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Phase-gadget path synthesis of approximate diagonal unitaries.",
+      "boundary": "§3.2, Eq. (2); §3.3.1, single omitted phase: Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real. §3.3 and §4, Algorithms 1–6: The stated source obligation remains open. §5, tables and comparison with exact synthesis: The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.omit_one",
+          "coverage": "restricted",
+          "note": "Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "CNOT budget, gate savings and runtime/error tradeoff.",
+      "boundary": "§3.3 and §4, Algorithms 1–6: The stated source obligation remains open. §5, tables and comparison with exact synthesis: The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f"
+  }
+}
