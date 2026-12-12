@@ -640,6 +640,25 @@
     "title": "Universality of universal single-qubit-gate decomposition with coherent errors",
     "year": "2022"
   },
+  "CoherentRb21": {
+    "arxiv_id": "2010.13810",
+    "authors": [
+      "Jorge Miguel-Ramiro",
+      "Alexander Pirker",
+      "Wolfgang Dür"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevresearch.3.033038",
+    "file": "metadata/papers/CoherentRb21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CoherentRb21.AverageBranch"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Coherent randomized benchmarking",
+    "year": "2021"
+  },
   "CoherentStart22": {
     "arxiv_id": "2205.01121",
     "authors": [
@@ -768,6 +787,32 @@
     "theorems": 2,
     "title": "Breaking the cubic barrier in the Solovay-Kitaev algorithm",
     "year": "2025"
+  },
+  "CycleBench19": {
+    "arxiv_id": "1902.08543",
+    "authors": [
+      "Alexander Erhard",
+      "Joel James Wallman",
+      "Lukas Postler",
+      "Michael Meth",
+      "Roman Stricker",
+      "Esteban Adrian Martinez",
+      "Philipp Schindler",
+      "Thomas Monz",
+      "Joseph Emerson",
+      "Rainer Blatt"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1038/s41467-019-13068-7",
+    "file": "metadata/papers/CycleBench19.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CycleBench19.TwoLengthRatio"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Characterizing large-scale quantum computers via cycle benchmarking",
+    "year": "2019"
   },
   "CyclotomicZx17": {
     "arxiv_id": "1702.01945",
@@ -2046,6 +2091,24 @@
     "title": "Randomized Benchmarking of Quantum Gates",
     "year": "2007"
   },
+  "LeakageModel25": {
+    "arxiv_id": "2502.00154",
+    "authors": [
+      "Yi-Hsiang Chen",
+      "Charles H. Baldwin"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/j8sz-6ws9",
+    "file": "metadata/papers/LeakageModel25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.LeakageModel25.RetainedPopulation"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized Benchmarking with Leakage Errors",
+    "year": "2025"
+  },
   "LeakageRb15": {
     "arxiv_id": "1505.00580",
     "authors": [
@@ -2801,6 +2864,24 @@
     "title": "Partial Equivalence Checking of Quantum Circuits",
     "year": "2022"
   },
+  "PartialRb22": {
+    "arxiv_id": "2111.04192",
+    "authors": [
+      "Kirill Dubovitskii",
+      "Yuriy Makhlin"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1038/s41598-022-13813-x",
+    "file": "metadata/papers/PartialRb22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.PartialRb22.ThreeDecayModes"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Partial randomized benchmarking",
+    "year": "2022"
+  },
   "PathEquiv24": {
     "arxiv_id": "2411.12297",
     "authors": [
@@ -3191,6 +3272,25 @@
     "title": "Quantum circuit synthesis with qudit phase gadget method",
     "year": "2025"
   },
+  "QuditInter24": {
+    "arxiv_id": "2407.14963",
+    "authors": [
+      "David Amaro-Alcalá",
+      "Barry C. Sanders",
+      "Hubert de Guise"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1109/ismvl60454.2024.00029",
+    "file": "metadata/papers/QuditInter24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QuditInter24.PermutedDiagonals"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Qudit non-Clifford interleaved benchmarking",
+    "year": "2024"
+  },
   "QueryBound25": {
     "arxiv_id": "2508.13215",
     "authors": [
@@ -3259,6 +3359,32 @@
     "theorems": 1,
     "title": "Normal form for single-qutrit Clifford+T operators and synthesis of single-qutrit gates",
     "year": "2018"
+  },
+  "QutritRb20": {
+    "arxiv_id": "2008.09134",
+    "authors": [
+      "A. Morvan",
+      "V. V. Ramasesh",
+      "M. S. Blok",
+      "J. M. Kreikebaum",
+      "K. O'Brien",
+      "L. Chen",
+      "B. K. Mitchell",
+      "R. K. Naik",
+      "D. I. Santiago",
+      "I. Siddiqi"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevlett.126.210504",
+    "file": "metadata/papers/QutritRb20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QutritRb20.PopulationContrast"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Qutrit randomized benchmarking",
+    "year": "2020"
   },
   "QutritStab18": {
     "arxiv_id": "1803.00696",
@@ -3450,6 +3576,26 @@
     "theorems": 1,
     "title": "Randomized compiling for subsystem measurements",
     "year": "2023"
+  },
+  "RealRb18": {
+    "arxiv_id": "1801.06121",
+    "authors": [
+      "A. K. Hashagen",
+      "S. T. Flammia",
+      "D. Gross",
+      "J. J. Wallman"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.22331/q-2018-08-22-85",
+    "file": "metadata/papers/RealRb18.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RealRb18.TransposeSectors"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Real Randomized Benchmarking",
+    "year": "2018"
   },
   "RedCard25": {
     "arxiv_id": "2512.06070",
@@ -4321,6 +4467,25 @@
     "theorems": 2,
     "title": "High-Performance Exact Synthesis of Two-Qubit Quantum Circuits",
     "year": "2026"
+  },
+  "UnitarityRb19": {
+    "arxiv_id": "1808.00850",
+    "authors": [
+      "Bas Dirkse",
+      "Jonas Helsen",
+      "Stephanie Wehner"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.99.012315",
+    "file": "metadata/papers/UnitarityRb19.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.UnitarityRb19.TraceSquareBound"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Efficient Unitarity Randomized Benchmarking of Few-qubit Clifford Gates",
+    "year": "2019"
   },
   "UnitaryCorr22": {
     "arxiv_id": "2104.04352",

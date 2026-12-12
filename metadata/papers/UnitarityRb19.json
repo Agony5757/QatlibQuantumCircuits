@@ -1,0 +1,94 @@
+{
+  "id": "UnitarityRb19",
+  "cite_key": "UnitarityRb19",
+  "title": "Efficient Unitarity Randomized Benchmarking of Few-qubit Clifford Gates",
+  "authors": [
+    "Bas Dirkse",
+    "Jonas Helsen",
+    "Stephanie Wehner"
+  ],
+  "year": "2019",
+  "arxiv_id": "1808.00850",
+  "doi": "10.1103/physreva.99.012315",
+  "summary": "Analyzes the statistics and overhead of unitarity randomized benchmarking.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1808.00850v2",
+    "version": "v2",
+    "sha256": "1a1ff8bc80456d09c3b4ded2ca87f56d106bfb43daacdbd715d4a03f4c04821f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (2)–(3), transfer-matrix trace and squared entries",
+      "statement": "The squared normalized fidelity contribution is at most the unitarity.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (18)–(19) and protocol variants",
+      "statement": "The source bounds sequence-purity variance and relates fitting and measurement choices to sample budgets.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.UnitarityRb19.normalized_trace_sq_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any nonempty finite real transfer matrix, the squared average diagonal is at most the sum of all entries squared divided by the dimension. Relating this transfer matrix to normalized Pauli operators remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The squared normalized fidelity contribution is at most the unitarity. The source bounds sequence-purity variance and relates fitting and measurement choices to sample budgets.",
+      "boundary": "Eqs. (2)–(3), transfer-matrix trace and squared entries. For any nonempty finite real transfer matrix, the squared average diagonal is at most the sum of all entries squared divided by the dimension. Relating this transfer matrix to normalized Pauli operators remains open. Eqs. (18)–(19) and protocol variants. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.UnitarityRb19.normalized_trace_sq_le",
+          "coverage": "restricted",
+          "note": "For any nonempty finite real transfer matrix, the squared average diagonal is at most the sum of all entries squared divided by the dimension. Relating this transfer matrix to normalized Pauli operators remains open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source bounds sequence-purity variance and relates fitting and measurement choices to sample budgets.",
+      "boundary": "Eqs. (18)–(19) and protocol variants. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The squared normalized fidelity contribution is at most the unitarity. The source bounds sequence-purity variance and relates fitting and measurement choices to sample budgets.",
+      "boundary": "Eqs. (2)–(3), transfer-matrix trace and squared entries. For any nonempty finite real transfer matrix, the squared average diagonal is at most the sum of all entries squared divided by the dimension. Relating this transfer matrix to normalized Pauli operators remains open. Eqs. (18)–(19) and protocol variants. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.UnitarityRb19.normalized_trace_sq_le",
+          "coverage": "restricted",
+          "note": "For any nonempty finite real transfer matrix, the squared average diagonal is at most the sum of all entries squared divided by the dimension. Relating this transfer matrix to normalized Pauli operators remains open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source bounds sequence-purity variance and relates fitting and measurement choices to sample budgets.",
+      "boundary": "Eqs. (18)–(19) and protocol variants. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a33411e41778a52d412837359504ef5c5f637e31"
+  }
+}

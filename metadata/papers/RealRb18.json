@@ -1,0 +1,129 @@
+{
+  "id": "RealRb18",
+  "cite_key": "RealRb18",
+  "title": "Real Randomized Benchmarking",
+  "authors": [
+    "A. K. Hashagen",
+    "S. T. Flammia",
+    "D. Gross",
+    "J. J. Wallman"
+  ],
+  "year": "2018",
+  "arxiv_id": "1801.06121",
+  "doi": "10.22331/q-2018-08-22-85",
+  "summary": "Develops randomized benchmarking based on orthogonal gate designs and their additional transpose sectors.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1801.06121v3",
+    "version": "v3",
+    "sha256": "de8784a0471eb0cf2c7a7c8515734cdba31eda92b5eb91f009410661b65d6e0a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.1, Eqs. (11a)–(11c), symmetric and antisymmetric sectors",
+      "statement": "The swap action separates symmetric and antisymmetric parts, with the latter traceless.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems and experimental protocol, orthogonal designs and decays",
+      "statement": "The source characterizes orthogonal twirls, gives multi-parameter decay laws and discusses implementing and interpreting the protocol.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RealRb18.transpose_sector_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "A complex matrix decomposes into its two half-sum and half-difference transpose parts."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RealRb18.transpose_sector_actions",
+      "claims": [
+        "c001"
+      ],
+      "note": "The transpose has respective eigenvalues one and minus one on the two resulting parts."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RealRb18.antisymmetric_trace_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "On every finite basis, the antisymmetric part has zero trace. The Choi representation and identity-versus-symmetric-traceless refinement remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The swap action separates symmetric and antisymmetric parts, with the latter traceless. The source characterizes orthogonal twirls, gives multi-parameter decay laws and discusses implementing and interpreting the protocol.",
+      "boundary": "§2.1, Eqs. (11a)–(11c), symmetric and antisymmetric sectors. A complex matrix decomposes into its two half-sum and half-difference transpose parts. The transpose has respective eigenvalues one and minus one on the two resulting parts. On every finite basis, the antisymmetric part has zero trace. The Choi representation and identity-versus-symmetric-traceless refinement remain open. Theorems and experimental protocol, orthogonal designs and decays. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RealRb18.antisymmetric_trace_zero",
+          "coverage": "restricted",
+          "note": "On every finite basis, the antisymmetric part has zero trace. The Choi representation and identity-versus-symmetric-traceless refinement remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RealRb18.transpose_sector_actions",
+          "coverage": "restricted",
+          "note": "The transpose has respective eigenvalues one and minus one on the two resulting parts."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RealRb18.transpose_sector_sum",
+          "coverage": "restricted",
+          "note": "A complex matrix decomposes into its two half-sum and half-difference transpose parts."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source characterizes orthogonal twirls, gives multi-parameter decay laws and discusses implementing and interpreting the protocol.",
+      "boundary": "Theorems and experimental protocol, orthogonal designs and decays. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The swap action separates symmetric and antisymmetric parts, with the latter traceless. The source characterizes orthogonal twirls, gives multi-parameter decay laws and discusses implementing and interpreting the protocol.",
+      "boundary": "§2.1, Eqs. (11a)–(11c), symmetric and antisymmetric sectors. A complex matrix decomposes into its two half-sum and half-difference transpose parts. The transpose has respective eigenvalues one and minus one on the two resulting parts. On every finite basis, the antisymmetric part has zero trace. The Choi representation and identity-versus-symmetric-traceless refinement remain open. Theorems and experimental protocol, orthogonal designs and decays. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RealRb18.antisymmetric_trace_zero",
+          "coverage": "restricted",
+          "note": "On every finite basis, the antisymmetric part has zero trace. The Choi representation and identity-versus-symmetric-traceless refinement remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RealRb18.transpose_sector_actions",
+          "coverage": "restricted",
+          "note": "The transpose has respective eigenvalues one and minus one on the two resulting parts."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RealRb18.transpose_sector_sum",
+          "coverage": "restricted",
+          "note": "A complex matrix decomposes into its two half-sum and half-difference transpose parts."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source characterizes orthogonal twirls, gives multi-parameter decay laws and discusses implementing and interpreting the protocol.",
+      "boundary": "Theorems and experimental protocol, orthogonal designs and decays. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a33411e41778a52d412837359504ef5c5f637e31"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "paper_id": "CoherentRb21",
+  "source_sha256": "e6bc3b3cacbddb3f3f86c86c51c7202aa3ee82c129ce62f3e4876441e67b3413",
+  "library_commit": "a33411e41778a52d412837359504ef5c5f637e31",
+  "consumer": "verification/Batch32Consumer.lean",
+  "source_version": "2010.13810v2",
+  "dimensions": {
+    "math": {
+      "target": "Uniform coherent preparation and projection combine branch amplitudes before computing survival probability. The source derives the coherent decay, characterizes its gate-set coverage and analyzes resources and noise assumptions for the controlled benchmark.",
+      "boundary": "§II A, steps (i)–(iv), Eq. (3), coherent readout. For arbitrary finite complex branch amplitudes, the projected coherent probability expands exactly into all ordered pairs with the inverse-square branch weight. The controlled quantum operations and noise model remain open. Eq. (4), appendices and quantum resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CoherentRb21.coherent_branch_pairs": {
+              "coverage": "restricted",
+              "note": "For arbitrary finite complex branch amplitudes, the projected coherent probability expands exactly into all ordered pairs with the inverse-square branch weight. The controlled quantum operations and noise model remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source derives the coherent decay, characterizes its gate-set coverage and analyzes resources and noise assumptions for the controlled benchmark.",
+      "boundary": "Eq. (4), appendices and quantum resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Uniform coherent preparation and projection combine branch amplitudes before computing survival probability. The source derives the coherent decay, characterizes its gate-set coverage and analyzes resources and noise assumptions for the controlled benchmark.",
+      "boundary": "§II A, steps (i)–(iv), Eq. (3), coherent readout. For arbitrary finite complex branch amplitudes, the projected coherent probability expands exactly into all ordered pairs with the inverse-square branch weight. The controlled quantum operations and noise model remain open. Eq. (4), appendices and quantum resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CoherentRb21.coherent_branch_pairs": {
+              "coverage": "restricted",
+              "note": "For arbitrary finite complex branch amplitudes, the projected coherent probability expands exactly into all ordered pairs with the inverse-square branch weight. The controlled quantum operations and noise model remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source derives the coherent decay, characterizes its gate-set coverage and analyzes resources and noise assumptions for the controlled benchmark.",
+      "boundary": "Eq. (4), appendices and quantum resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

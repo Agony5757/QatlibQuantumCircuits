@@ -1,0 +1,116 @@
+{
+  "id": "QutritRb20",
+  "cite_key": "QutritRb20",
+  "title": "Qutrit randomized benchmarking",
+  "authors": [
+    "A. Morvan",
+    "V. V. Ramasesh",
+    "M. S. Blok",
+    "J. M. Kreikebaum",
+    "K. O'Brien",
+    "L. Chen",
+    "B. K. Mitchell",
+    "R. K. Naik",
+    "D. I. Santiago",
+    "I. Siddiqi"
+  ],
+  "year": "2020",
+  "arxiv_id": "2008.09134",
+  "doi": "10.1103/physrevlett.126.210504",
+  "summary": "Implements three-level randomized benchmarking and readout for superconducting qutrits.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2008.09134v1",
+    "version": "v1",
+    "sha256": "dd0eb83e8d900c6362817beaa4dc2148daf0f156f9ceb1477b87e6a10e4f56d7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (2)–(3) and Figure 2, qutrit Pauli-Z signal",
+      "statement": "The population contrast weighted by cube-root phases vanishes at uniform occupation and retains the depolarizing scale.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Figures 1–4, native gates and qutrit interleaving",
+      "statement": "The source implements qutrit Clifford circuits, compares single- and three-level calibration and reports finite hardware fidelities and costs.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.QutritRb20.uniform_phase_contrast_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every nontrivial complex cube root gives zero contrast for equal populations."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.QutritRb20.depolarized_phase_contrast",
+      "claims": [
+        "c001"
+      ],
+      "note": "A common uniform additive component is absent from the result, and the original phase contrast receives precisely the population retention scalar."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The population contrast weighted by cube-root phases vanishes at uniform occupation and retains the depolarizing scale. The source implements qutrit Clifford circuits, compares single- and three-level calibration and reports finite hardware fidelities and costs.",
+      "boundary": "Eqs. (2)–(3) and Figure 2, qutrit Pauli-Z signal. Every nontrivial complex cube root gives zero contrast for equal populations. A common uniform additive component is absent from the result, and the original phase contrast receives precisely the population retention scalar. Figures 1–4, native gates and qutrit interleaving. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QutritRb20.depolarized_phase_contrast",
+          "coverage": "restricted",
+          "note": "A common uniform additive component is absent from the result, and the original phase contrast receives precisely the population retention scalar."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QutritRb20.uniform_phase_contrast_zero",
+          "coverage": "restricted",
+          "note": "Every nontrivial complex cube root gives zero contrast for equal populations."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper uses a fixed three-level processor and finite benchmark instances. The manuscript has no asymptotic resource or algorithmic result."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The population contrast weighted by cube-root phases vanishes at uniform occupation and retains the depolarizing scale. The source implements qutrit Clifford circuits, compares single- and three-level calibration and reports finite hardware fidelities and costs.",
+      "boundary": "Eqs. (2)–(3) and Figure 2, qutrit Pauli-Z signal. Every nontrivial complex cube root gives zero contrast for equal populations. A common uniform additive component is absent from the result, and the original phase contrast receives precisely the population retention scalar. Figures 1–4, native gates and qutrit interleaving. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QutritRb20.depolarized_phase_contrast",
+          "coverage": "restricted",
+          "note": "A common uniform additive component is absent from the result, and the original phase contrast receives precisely the population retention scalar."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QutritRb20.uniform_phase_contrast_zero",
+          "coverage": "restricted",
+          "note": "Every nontrivial complex cube root gives zero contrast for equal populations."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source implements qutrit Clifford circuits, compares single- and three-level calibration and reports finite hardware fidelities and costs.",
+      "boundary": "Figures 1–4, native gates and qutrit interleaving. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a33411e41778a52d412837359504ef5c5f637e31"
+  }
+}

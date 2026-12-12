@@ -1,0 +1,107 @@
+{
+  "paper_id": "PartialRb22",
+  "source_sha256": "6b2cee3c9cad553d9496e30ee499e35b6437b9d71660a50748f11b421762f6ad",
+  "library_commit": "a33411e41778a52d412837359504ef5c5f637e31",
+  "consumer": "verification/Batch32Consumer.lean",
+  "source_version": "2111.04192v2",
+  "dimensions": {
+    "math": {
+      "target": "The two-qubit partial-twirl iteration matrix has the three explicitly listed eigenvectors and eigenvalues. The source derives the iteration and its local invariants and assesses the effectiveness and overhead of local gate averages.",
+      "boundary": "Eqs. (23)–(24), eigenvectors of the error-free iteration. The vector of three ones is fixed by the displayed matrix. The vector with entries one, minus one and zero has the asserted difference eigenvalue. The vector with entries three, three and minus two has the asserted third eigenvalue. §§III–V, local invariants and gate-dependent crossover. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.PartialRb22.uniform_mode": {
+              "coverage": "full",
+              "note": "The vector of three ones is fixed by the displayed matrix."
+            },
+            "QatlibQuantumCircuits.PartialRb22.antisymmetric_mode": {
+              "coverage": "full",
+              "note": "The vector with entries one, minus one and zero has the asserted difference eigenvalue."
+            },
+            "QatlibQuantumCircuits.PartialRb22.symmetric_mode": {
+              "coverage": "full",
+              "note": "The vector with entries three, three and minus two has the asserted third eigenvalue."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The two-qubit partial-twirl iteration matrix has the three explicitly listed eigenvectors and eigenvalues. The source derives the iteration and its local invariants and assesses the effectiveness and overhead of local gate averages.",
+      "boundary": "Eqs. (23)–(24), eigenvectors of the error-free iteration. The vector of three ones is fixed by the displayed matrix. The vector with entries one, minus one and zero has the asserted difference eigenvalue. The vector with entries three, three and minus two has the asserted third eigenvalue. §§III–V, local invariants and gate-dependent crossover. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.PartialRb22.uniform_mode": {
+              "coverage": "full",
+              "note": "The vector of three ones is fixed by the displayed matrix."
+            },
+            "QatlibQuantumCircuits.PartialRb22.antisymmetric_mode": {
+              "coverage": "full",
+              "note": "The vector with entries one, minus one and zero has the asserted difference eigenvalue."
+            },
+            "QatlibQuantumCircuits.PartialRb22.symmetric_mode": {
+              "coverage": "full",
+              "note": "The vector with entries three, three and minus two has the asserted third eigenvalue."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The two-qubit partial-twirl iteration matrix has the three explicitly listed eigenvectors and eigenvalues. The source derives the iteration and its local invariants and assesses the effectiveness and overhead of local gate averages.",
+      "boundary": "Eqs. (23)–(24), eigenvectors of the error-free iteration. The vector of three ones is fixed by the displayed matrix. The vector with entries one, minus one and zero has the asserted difference eigenvalue. The vector with entries three, three and minus two has the asserted third eigenvalue. §§III–V, local invariants and gate-dependent crossover. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.PartialRb22.uniform_mode": {
+              "coverage": "full",
+              "note": "The vector of three ones is fixed by the displayed matrix."
+            },
+            "QatlibQuantumCircuits.PartialRb22.antisymmetric_mode": {
+              "coverage": "full",
+              "note": "The vector with entries one, minus one and zero has the asserted difference eigenvalue."
+            },
+            "QatlibQuantumCircuits.PartialRb22.symmetric_mode": {
+              "coverage": "full",
+              "note": "The vector with entries three, three and minus two has the asserted third eigenvalue."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source derives the iteration and its local invariants and assesses the effectiveness and overhead of local gate averages.",
+      "boundary": "§§III–V, local invariants and gate-dependent crossover. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

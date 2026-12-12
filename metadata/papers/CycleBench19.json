@@ -1,0 +1,118 @@
+{
+  "id": "CycleBench19",
+  "cite_key": "CycleBench19",
+  "title": "Characterizing large-scale quantum computers via cycle benchmarking",
+  "authors": [
+    "Alexander Erhard",
+    "Joel James Wallman",
+    "Lukas Postler",
+    "Michael Meth",
+    "Roman Stricker",
+    "Esteban Adrian Martinez",
+    "Philipp Schindler",
+    "Thomas Monz",
+    "Joseph Emerson",
+    "Rainer Blatt"
+  ],
+  "year": "2019",
+  "arxiv_id": "1902.08543",
+  "doi": "10.1038/s41467-019-13068-7",
+  "summary": "Uses cycle benchmarking to characterize individual cycles on larger quantum processors.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1902.08543v1",
+    "version": "v1",
+    "sha256": "17a5352a1f768c323443fe2874a55164efe54a793a436872487f218570a0ef12"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1 and Eq. (27), two-length ratio",
+      "statement": "The common preparation and measurement factor cancels from the ratio, isolating the additional cycle fidelities.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–2 and experimental demonstrations",
+      "statement": "The paper proves a scalable cycle estimator, characterizes different gate cycles and studies sample sizes and deployment across processors.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CycleBench19.survival_two_length_ratio",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact ratio of finite ordered real product signals with a nonzero common factor is precisely the product over additional cycle indices."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CycleBench19.constant_cycle_ratio",
+      "claims": [
+        "c001"
+      ],
+      "note": "Equal additional factors give the explicit depth power. The Pauli orbit and equivalence of prefactors for measured circuits remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The common preparation and measurement factor cancels from the ratio, isolating the additional cycle fidelities. The paper proves a scalable cycle estimator, characterizes different gate cycles and studies sample sizes and deployment across processors.",
+      "boundary": "Theorem 1 and Eq. (27), two-length ratio. The exact ratio of finite ordered real product signals with a nonzero common factor is precisely the product over additional cycle indices. Equal additional factors give the explicit depth power. The Pauli orbit and equivalence of prefactors for measured circuits remain open. Theorems 1–2 and experimental demonstrations. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CycleBench19.constant_cycle_ratio",
+          "coverage": "restricted",
+          "note": "Equal additional factors give the explicit depth power. The Pauli orbit and equivalence of prefactors for measured circuits remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CycleBench19.survival_two_length_ratio",
+          "coverage": "restricted",
+          "note": "The exact ratio of finite ordered real product signals with a nonzero common factor is precisely the product over additional cycle indices."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper proves a scalable cycle estimator, characterizes different gate cycles and studies sample sizes and deployment across processors.",
+      "boundary": "Theorems 1–2 and experimental demonstrations. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The common preparation and measurement factor cancels from the ratio, isolating the additional cycle fidelities. The paper proves a scalable cycle estimator, characterizes different gate cycles and studies sample sizes and deployment across processors.",
+      "boundary": "Theorem 1 and Eq. (27), two-length ratio. The exact ratio of finite ordered real product signals with a nonzero common factor is precisely the product over additional cycle indices. Equal additional factors give the explicit depth power. The Pauli orbit and equivalence of prefactors for measured circuits remain open. Theorems 1–2 and experimental demonstrations. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CycleBench19.constant_cycle_ratio",
+          "coverage": "restricted",
+          "note": "Equal additional factors give the explicit depth power. The Pauli orbit and equivalence of prefactors for measured circuits remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CycleBench19.survival_two_length_ratio",
+          "coverage": "restricted",
+          "note": "The exact ratio of finite ordered real product signals with a nonzero common factor is precisely the product over additional cycle indices."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper proves a scalable cycle estimator, characterizes different gate cycles and studies sample sizes and deployment across processors.",
+      "boundary": "Theorems 1–2 and experimental demonstrations. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a33411e41778a52d412837359504ef5c5f637e31"
+  }
+}

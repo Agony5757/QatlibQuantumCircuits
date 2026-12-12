@@ -1,0 +1,73 @@
+{
+  "paper_id": "UnitarityRb19",
+  "source_sha256": "1a1ff8bc80456d09c3b4ded2ca87f56d106bfb43daacdbd715d4a03f4c04821f",
+  "library_commit": "a33411e41778a52d412837359504ef5c5f637e31",
+  "consumer": "verification/Batch32Consumer.lean",
+  "source_version": "1808.00850v2",
+  "dimensions": {
+    "math": {
+      "target": "The squared normalized fidelity contribution is at most the unitarity. The source bounds sequence-purity variance and relates fitting and measurement choices to sample budgets.",
+      "boundary": "Eqs. (2)–(3), transfer-matrix trace and squared entries. For any nonempty finite real transfer matrix, the squared average diagonal is at most the sum of all entries squared divided by the dimension. Relating this transfer matrix to normalized Pauli operators remains open. Eqs. (18)–(19) and protocol variants. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.UnitarityRb19.normalized_trace_sq_le": {
+              "coverage": "restricted",
+              "note": "For any nonempty finite real transfer matrix, the squared average diagonal is at most the sum of all entries squared divided by the dimension. Relating this transfer matrix to normalized Pauli operators remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source bounds sequence-purity variance and relates fitting and measurement choices to sample budgets.",
+      "boundary": "Eqs. (18)–(19) and protocol variants. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The squared normalized fidelity contribution is at most the unitarity. The source bounds sequence-purity variance and relates fitting and measurement choices to sample budgets.",
+      "boundary": "Eqs. (2)–(3), transfer-matrix trace and squared entries. For any nonempty finite real transfer matrix, the squared average diagonal is at most the sum of all entries squared divided by the dimension. Relating this transfer matrix to normalized Pauli operators remains open. Eqs. (18)–(19) and protocol variants. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.UnitarityRb19.normalized_trace_sq_le": {
+              "coverage": "restricted",
+              "note": "For any nonempty finite real transfer matrix, the squared average diagonal is at most the sum of all entries squared divided by the dimension. Relating this transfer matrix to normalized Pauli operators remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source bounds sequence-purity variance and relates fitting and measurement choices to sample budgets.",
+      "boundary": "Eqs. (18)–(19) and protocol variants. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
