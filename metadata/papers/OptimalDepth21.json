@@ -1,0 +1,165 @@
+{
+  "id": "OptimalDepth21",
+  "cite_key": "OptimalDepth21",
+  "title": "Asymptotically Optimal Circuit Depth for Quantum State Preparation and General Unitary Synthesis",
+  "authors": [
+    "Xiaoming Sun",
+    "Guojing Tian",
+    "Shuai Yang",
+    "Pei Yuan",
+    "Shengyu Zhang"
+  ],
+  "year": "2023",
+  "arxiv_id": "2108.06150",
+  "summary": "Establishes depth bounds for state preparation and unitary synthesis with ancillary qubits.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2108.06150v3",
+    "version": "v3",
+    "sha256": "ce00e4623cabfd2cba3b55b4b6206feb29af3a9d8a36abdb74ef3eecdedd5328"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Appendix A, proof of Theorem 3, backward light cone",
+      "statement": "A two-input layer at most doubles the current backward light cone, so the total number of relevant nodes scales as the initial width times a power of two in the depth.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–3, circuit constructions and depth optimality",
+      "statement": "The paper proves upper depth and circuit-size estimates and the corresponding lower-bound regimes.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.OptimalDepth21.predecessorLayer_card",
+      "claims": [
+        "c001"
+      ],
+      "note": "The union of predecessor sets of size at most two has cardinality at most twice the current layer width."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.OptimalDepth21.lightCone_card",
+      "claims": [
+        "c001"
+      ],
+      "note": "The bound iterates to a factor of two to the depth under the layer recurrence."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.OptimalDepth21.lightCone_total_card",
+      "claims": [
+        "c001"
+      ],
+      "note": "Summing layer occurrences through the last depth gives a bound of two to the depth plus one times the initial width. The circuit and dimension-model bridges remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A two-input layer at most doubles the current backward light cone, so the total number of relevant nodes scales as the initial width times a power of two in the depth. The paper proves upper depth and circuit-size estimates and the corresponding lower-bound regimes.",
+      "boundary": "Appendix A, proof of Theorem 3, backward light cone. The union of predecessor sets of size at most two has cardinality at most twice the current layer width. The bound iterates to a factor of two to the depth under the layer recurrence. Summing layer occurrences through the last depth gives a bound of two to the depth plus one times the initial width. The circuit and dimension-model bridges remain open. Theorems 1–3, circuit constructions and depth optimality. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.OptimalDepth21.lightCone_card",
+          "coverage": "restricted",
+          "note": "The bound iterates to a factor of two to the depth under the layer recurrence."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.OptimalDepth21.lightCone_total_card",
+          "coverage": "restricted",
+          "note": "Summing layer occurrences through the last depth gives a bound of two to the depth plus one times the initial width. The circuit and dimension-model bridges remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.OptimalDepth21.predecessorLayer_card",
+          "coverage": "restricted",
+          "note": "The union of predecessor sets of size at most two has cardinality at most twice the current layer width."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "A two-input layer at most doubles the current backward light cone, so the total number of relevant nodes scales as the initial width times a power of two in the depth. The paper proves upper depth and circuit-size estimates and the corresponding lower-bound regimes.",
+      "boundary": "Appendix A, proof of Theorem 3, backward light cone. The union of predecessor sets of size at most two has cardinality at most twice the current layer width. The bound iterates to a factor of two to the depth under the layer recurrence. Summing layer occurrences through the last depth gives a bound of two to the depth plus one times the initial width. The circuit and dimension-model bridges remain open. Theorems 1–3, circuit constructions and depth optimality. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.OptimalDepth21.lightCone_card",
+          "coverage": "restricted",
+          "note": "The bound iterates to a factor of two to the depth under the layer recurrence."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.OptimalDepth21.lightCone_total_card",
+          "coverage": "restricted",
+          "note": "Summing layer occurrences through the last depth gives a bound of two to the depth plus one times the initial width. The circuit and dimension-model bridges remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.OptimalDepth21.predecessorLayer_card",
+          "coverage": "restricted",
+          "note": "The union of predecessor sets of size at most two has cardinality at most twice the current layer width."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A two-input layer at most doubles the current backward light cone, so the total number of relevant nodes scales as the initial width times a power of two in the depth. The paper proves upper depth and circuit-size estimates and the corresponding lower-bound regimes.",
+      "boundary": "Appendix A, proof of Theorem 3, backward light cone. The union of predecessor sets of size at most two has cardinality at most twice the current layer width. The bound iterates to a factor of two to the depth under the layer recurrence. Summing layer occurrences through the last depth gives a bound of two to the depth plus one times the initial width. The circuit and dimension-model bridges remain open. Theorems 1–3, circuit constructions and depth optimality. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.OptimalDepth21.lightCone_card",
+          "coverage": "restricted",
+          "note": "The bound iterates to a factor of two to the depth under the layer recurrence."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.OptimalDepth21.lightCone_total_card",
+          "coverage": "restricted",
+          "note": "Summing layer occurrences through the last depth gives a bound of two to the depth plus one times the initial width. The circuit and dimension-model bridges remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.OptimalDepth21.predecessorLayer_card",
+          "coverage": "restricted",
+          "note": "The union of predecessor sets of size at most two has cardinality at most twice the current layer width."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "A two-input layer at most doubles the current backward light cone, so the total number of relevant nodes scales as the initial width times a power of two in the depth. The paper proves upper depth and circuit-size estimates and the corresponding lower-bound regimes.",
+      "boundary": "Appendix A, proof of Theorem 3, backward light cone. The union of predecessor sets of size at most two has cardinality at most twice the current layer width. The bound iterates to a factor of two to the depth under the layer recurrence. Summing layer occurrences through the last depth gives a bound of two to the depth plus one times the initial width. The circuit and dimension-model bridges remain open. Theorems 1–3, circuit constructions and depth optimality. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.OptimalDepth21.lightCone_card",
+          "coverage": "restricted",
+          "note": "The bound iterates to a factor of two to the depth under the layer recurrence."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.OptimalDepth21.lightCone_total_card",
+          "coverage": "restricted",
+          "note": "Summing layer occurrences through the last depth gives a bound of two to the depth plus one times the initial width. The circuit and dimension-model bridges remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.OptimalDepth21.predecessorLayer_card",
+          "coverage": "restricted",
+          "note": "The union of predecessor sets of size at most two has cardinality at most twice the current layer width."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "84916c0525e55a403609aba5d5c2d1a31326e960"
+  }
+}

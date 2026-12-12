@@ -1,0 +1,134 @@
+{
+  "id": "DistribSynth25",
+  "cite_key": "DistribSynth25",
+  "title": "Communication Complexity of Distributed Unitary Synthesis",
+  "authors": [
+    "Longcheng Li",
+    "Xiaoming Sun",
+    "Jialin Zhang",
+    "Jiadong Zhu"
+  ],
+  "year": "2025",
+  "arxiv_id": "2511.04250",
+  "summary": "Studies communication and nonlocal gate requirements for unitary synthesis.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2511.04250v2",
+    "version": "v2",
+    "sha256": "ca0a30c9326e43cdb652df5260b6818395937571bf9ea392509dbd4401437381"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Appendix C, proof of Lemma 5.7, outcome probabilities",
+      "statement": "Expanding a joint outcome probability over pairs of Schmidt labels bounds the matrix rank by the square of the label count.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§5.2 and Lemma 5.7, communication lower bound",
+      "statement": "The source relates an adaptive communication protocol to a Schmidt bound and obtains a logarithmic lower bound on communication.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§3–5, distributed unitary synthesis",
+      "statement": "The source presents routing and distributed synthesis protocols and lower bounds under several resource models.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DistribSynth25.probability_rank_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pairing finite Schmidt labels gives a complex factorization of the squared amplitudes. Real column independence is preserved over the complex numbers, giving the same upper bound for real probability rank."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.DistribSynth25.probability_rank_le_of_schmidt_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Assuming a label bound of two to the number exchanged, the real probability rank is at most two to twice that count. Deriving the Schmidt label bound from the protocol remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Expanding a joint outcome probability over pairs of Schmidt labels bounds the matrix rank by the square of the label count. The source relates an adaptive communication protocol to a Schmidt bound and obtains a logarithmic lower bound on communication. The source presents routing and distributed synthesis protocols and lower bounds under several resource models.",
+      "boundary": "Appendix C, proof of Lemma 5.7, outcome probabilities. Pairing finite Schmidt labels gives a complex factorization of the squared amplitudes. Real column independence is preserved over the complex numbers, giving the same upper bound for real probability rank. Assuming a label bound of two to the number exchanged, the real probability rank is at most two to twice that count. Deriving the Schmidt label bound from the protocol remains open. §5.2 and Lemma 5.7, communication lower bound. The stated source obligation remains open. §§3–5, distributed unitary synthesis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DistribSynth25.probability_rank_le",
+          "coverage": "restricted",
+          "note": "Pairing finite Schmidt labels gives a complex factorization of the squared amplitudes. Real column independence is preserved over the complex numbers, giving the same upper bound for real probability rank."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DistribSynth25.probability_rank_le_of_schmidt_bound",
+          "coverage": "restricted",
+          "note": "Assuming a label bound of two to the number exchanged, the real probability rank is at most two to twice that count. Deriving the Schmidt label bound from the protocol remains open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Expanding a joint outcome probability over pairs of Schmidt labels bounds the matrix rank by the square of the label count. The source relates an adaptive communication protocol to a Schmidt bound and obtains a logarithmic lower bound on communication. The source presents routing and distributed synthesis protocols and lower bounds under several resource models.",
+      "boundary": "Appendix C, proof of Lemma 5.7, outcome probabilities. Pairing finite Schmidt labels gives a complex factorization of the squared amplitudes. Real column independence is preserved over the complex numbers, giving the same upper bound for real probability rank. Assuming a label bound of two to the number exchanged, the real probability rank is at most two to twice that count. Deriving the Schmidt label bound from the protocol remains open. §5.2 and Lemma 5.7, communication lower bound. The stated source obligation remains open. §§3–5, distributed unitary synthesis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DistribSynth25.probability_rank_le",
+          "coverage": "restricted",
+          "note": "Pairing finite Schmidt labels gives a complex factorization of the squared amplitudes. Real column independence is preserved over the complex numbers, giving the same upper bound for real probability rank."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DistribSynth25.probability_rank_le_of_schmidt_bound",
+          "coverage": "restricted",
+          "note": "Assuming a label bound of two to the number exchanged, the real probability rank is at most two to twice that count. Deriving the Schmidt label bound from the protocol remains open."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The source presents routing and distributed synthesis protocols and lower bounds under several resource models.",
+      "boundary": "§§3–5, distributed unitary synthesis. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Expanding a joint outcome probability over pairs of Schmidt labels bounds the matrix rank by the square of the label count. The source relates an adaptive communication protocol to a Schmidt bound and obtains a logarithmic lower bound on communication. The source presents routing and distributed synthesis protocols and lower bounds under several resource models.",
+      "boundary": "Appendix C, proof of Lemma 5.7, outcome probabilities. Pairing finite Schmidt labels gives a complex factorization of the squared amplitudes. Real column independence is preserved over the complex numbers, giving the same upper bound for real probability rank. Assuming a label bound of two to the number exchanged, the real probability rank is at most two to twice that count. Deriving the Schmidt label bound from the protocol remains open. §5.2 and Lemma 5.7, communication lower bound. The stated source obligation remains open. §§3–5, distributed unitary synthesis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DistribSynth25.probability_rank_le",
+          "coverage": "restricted",
+          "note": "Pairing finite Schmidt labels gives a complex factorization of the squared amplitudes. Real column independence is preserved over the complex numbers, giving the same upper bound for real probability rank."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DistribSynth25.probability_rank_le_of_schmidt_bound",
+          "coverage": "restricted",
+          "note": "Assuming a label bound of two to the number exchanged, the real probability rank is at most two to twice that count. Deriving the Schmidt label bound from the protocol remains open."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "84916c0525e55a403609aba5d5c2d1a31326e960"
+  }
+}

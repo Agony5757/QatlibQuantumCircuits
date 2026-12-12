@@ -1,0 +1,73 @@
+{
+  "paper_id": "RedCard25",
+  "source_sha256": "003efe3b86c816ae6e4d015711bdddf3f223306f539ac5800b06ab51a9a6b9a5",
+  "library_commit": "84916c0525e55a403609aba5d5c2d1a31326e960",
+  "consumer": "verification/Batch13Consumer.lean",
+  "source_version": "2512.06070v1",
+  "dimensions": {
+    "math": {
+      "target": "The spaces in the reductive sequence retain operators commuting with the operators that have already been fixed. The paper derives the decomposition algorithm and studies how classical costs and circuit resources depend on the decomposition.",
+      "boundary": "§II, Lemma 1 and Eqs. (6)–(7), commuting subspaces. In any ring the common centralizer of an arbitrary set of operators is closed under the commutator. This is the bracket closure step; the Cartan grading and reductive sequence are additional structure. §§II–IV, reductive decomposition and fixed-depth circuits. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RedCard25.commute_bracket": {
+              "coverage": "restricted",
+              "note": "In any ring the common centralizer of an arbitrary set of operators is closed under the commutator. This is the bracket closure step; the Cartan grading and reductive sequence are additional structure."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper derives the decomposition algorithm and studies how classical costs and circuit resources depend on the decomposition.",
+      "boundary": "§§II–IV, reductive decomposition and fixed-depth circuits. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The spaces in the reductive sequence retain operators commuting with the operators that have already been fixed. The paper derives the decomposition algorithm and studies how classical costs and circuit resources depend on the decomposition.",
+      "boundary": "§II, Lemma 1 and Eqs. (6)–(7), commuting subspaces. In any ring the common centralizer of an arbitrary set of operators is closed under the commutator. This is the bracket closure step; the Cartan grading and reductive sequence are additional structure. §§II–IV, reductive decomposition and fixed-depth circuits. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RedCard25.commute_bracket": {
+              "coverage": "restricted",
+              "note": "In any ring the common centralizer of an arbitrary set of operators is closed under the commutator. This is the bracket closure step; the Cartan grading and reductive sequence are additional structure."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper derives the decomposition algorithm and studies how classical costs and circuit resources depend on the decomposition.",
+      "boundary": "§§II–IV, reductive decomposition and fixed-depth circuits. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

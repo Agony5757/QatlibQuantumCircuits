@@ -1,0 +1,76 @@
+{
+  "paper_id": "CompileTrade25",
+  "source_sha256": "a90fcf6e555afbf86d736f41e552f73b62b768c5d40418f7231bfa89ff6a76e8",
+  "library_commit": "84916c0525e55a403609aba5d5c2d1a31326e960",
+  "consumer": "verification/Batch13Consumer.lean",
+  "source_version": "2504.20291v2",
+  "dimensions": {
+    "math": {
+      "target": "The trade-off favors paying a longer compilation cost when the saving in circuit execution offsets that cost. The source implements decomposition choices and compares compilation, depth, gate counts and runtime on selected inputs.",
+      "boundary": "§1, circuit depth as a proxy for execution time. In a uniform per-layer latency model with two depths in strict order, the end-to-end comparison is equivalent to an explicit inequality on the latency. The measured execution model is outside this theorem. §§3–5, decomposition methods and empirical metrics. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CompileTrade25.shallower_time_iff": {
+              "coverage": "restricted",
+              "note": "In a uniform per-layer latency model with two depths in strict order, the end-to-end comparison is equivalent to an explicit inequality on the latency. The measured execution model is outside this theorem."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The stated comparison evaluates compilation time and execution proxies on a finite benchmark suite without an asymptotic gate-synthesis guarantee.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The trade-off favors paying a longer compilation cost when the saving in circuit execution offsets that cost. The source implements decomposition choices and compares compilation, depth, gate counts and runtime on selected inputs.",
+      "boundary": "§1, circuit depth as a proxy for execution time. In a uniform per-layer latency model with two depths in strict order, the end-to-end comparison is equivalent to an explicit inequality on the latency. The measured execution model is outside this theorem. §§3–5, decomposition methods and empirical metrics. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CompileTrade25.shallower_time_iff": {
+              "coverage": "restricted",
+              "note": "In a uniform per-layer latency model with two depths in strict order, the end-to-end comparison is equivalent to an explicit inequality on the latency. The measured execution model is outside this theorem."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The trade-off favors paying a longer compilation cost when the saving in circuit execution offsets that cost. The source implements decomposition choices and compares compilation, depth, gate counts and runtime on selected inputs.",
+      "boundary": "§1, circuit depth as a proxy for execution time. In a uniform per-layer latency model with two depths in strict order, the end-to-end comparison is equivalent to an explicit inequality on the latency. The measured execution model is outside this theorem. §§3–5, decomposition methods and empirical metrics. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CompileTrade25.shallower_time_iff": {
+              "coverage": "restricted",
+              "note": "In a uniform per-layer latency model with two depths in strict order, the end-to-end comparison is equivalent to an explicit inequality on the latency. The measured execution model is outside this theorem."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

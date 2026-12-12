@@ -47,6 +47,38 @@
     "statement": "theorem frobeniusFidelity_le : ∀ (dimension : ℝ) (overlap : ℂ),\n  0 < dimension →\n    QatlibQuantumCircuits.AdaptiveComp22.frobeniusFidelity dimension overlap ≤\n      QatlibQuantumCircuits.AdaptiveComp22.averageFidelity dimension overlap",
     "statement_sha256": "5851d9b3cb6402e3e1162632380f06c95b0731ba40c3c69132f74abb62657283"
   },
+  "QatlibQuantumCircuits.AncillaBudget22.preparationBudget_antitone": {
+    "file": "QatlibQuantumCircuits/Papers/AncillaBudget22/AncillaBudget.lean",
+    "module": "QatlibQuantumCircuits.Papers.AncillaBudget22.AncillaBudget",
+    "note": "Increasing the workspace can only decrease the arithmetic depth budget.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AncillaBudget22"
+      }
+    ],
+    "statement": "theorem preparationBudget_antitone : ∀ (qubits : ℕ), 0 < qubits → Antitone (QatlibQuantumCircuits.AncillaBudget22.preparationBudget qubits)",
+    "statement_sha256": "1f74954570f4cc7c37caf942924865c39d5b25d1523cff876fd7b43619ba1893"
+  },
+  "QatlibQuantumCircuits.AncillaBudget22.preparationBudget_le_twice": {
+    "file": "QatlibQuantumCircuits/Papers/AncillaBudget22/AncillaBudget.lean",
+    "module": "QatlibQuantumCircuits.Papers.AncillaBudget22.AncillaBudget",
+    "note": "Once the workspace denominator covers 2^n/n, the preparation\nbudget is at most twice the qubit count.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AncillaBudget22"
+      }
+    ],
+    "statement": "theorem preparationBudget_le_twice : ∀ (qubits ancillas : ℕ),\n  0 < qubits →\n    2 ^ qubits ≤ ↑qubits * (↑qubits + ↑ancillas) →\n      QatlibQuantumCircuits.AncillaBudget22.preparationBudget qubits ancillas ≤ 2 * ↑qubits",
+    "statement_sha256": "30b55d376a611a1430b59e6a9365998856176a8d993bb374da3c82cea5af658c"
+  },
   "QatlibQuantumCircuits.AncillaCT12.controlled_error": {
     "file": "QatlibQuantumCircuits/Papers/AncillaCT12/ControlledError.lean",
     "module": "QatlibQuantumCircuits.Papers.AncillaCT12.ControlledError",
@@ -613,6 +645,22 @@
     "statement": "theorem expectation_overlap_bound : ∀ {ι : Type u_1} [inst : Fintype ι] (target candidate : ι → ℝ),\n  ∑ i, candidate i ^ 2 ≤ ∑ i, target i ^ 2 →\n    ∑ i, target i * candidate i ≤ ∑ i, target i ^ 2 ∧\n      (∑ i, target i * candidate i = ∑ i, target i ^ 2 → candidate = target)",
     "statement_sha256": "34e3bbf07e0d9ee5f61bcfa9b932e7a98ffbc111cba7f546bb431bfcb04e247e"
   },
+  "QatlibQuantumCircuits.CompileTrade25.shallower_time_iff": {
+    "file": "QatlibQuantumCircuits/Papers/CompileTrade25/LatencyThreshold.lean",
+    "module": "QatlibQuantumCircuits.Papers.CompileTrade25.LatencyThreshold",
+    "note": "A shallower compiled circuit becomes preferable exactly when the\nper-layer latency meets the threshold set by the compilation-time difference.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CompileTrade25"
+      }
+    ],
+    "statement": "theorem shallower_time_iff : ∀ (compileA compileB latency depthA depthB : ℝ),\n  depthA < depthB →\n    (QatlibQuantumCircuits.CompileTrade25.time compileA latency depthA ≤\n        QatlibQuantumCircuits.CompileTrade25.time compileB latency depthB ↔\n      (compileA - compileB) / (depthB - depthA) ≤ latency)",
+    "statement_sha256": "8be37058d31cd0f7a24be81b356755028530fecb3e0443416c0997f79107129a"
+  },
   "QatlibQuantumCircuits.Concepts.WirePermutation.wire_permutation_square_eq_one": {
     "file": "QatlibQuantumCircuits/Concepts/WirePermutation/Involutions.lean",
     "module": "QatlibQuantumCircuits.Concepts.WirePermutation.Involutions",
@@ -958,6 +1006,38 @@
     "statement": "theorem dirty_accumulate : ∀ {Input : Type u_1} {Output : Type u_2} (transform : (Input → ZMod 2) →ₗ[ZMod 2] Output → ZMod 2)\n  (input dirty : Input → ZMod 2) (output : Output → ZMod 2),\n  output + transform (input + dirty) + transform dirty = output + transform input",
     "statement_sha256": "3c4b533dfd2e81e28c3a6777fd32a490ee5a1c4baa48f57ddbd10c7fe666256e"
   },
+  "QatlibQuantumCircuits.DistribSynth25.probability_rank_le": {
+    "file": "QatlibQuantumCircuits/Papers/DistribSynth25/ProbabilityRank.lean",
+    "module": "QatlibQuantumCircuits.Papers.DistribSynth25.ProbabilityRank",
+    "note": "A factorization of the amplitudes through a finite set of Schmidt\nlabels gives a joint probability matrix of real rank at most the\nsquare of the number of those labels.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DistribSynth25"
+      }
+    ],
+    "statement": "theorem probability_rank_le : ∀ {X : Type u_1} {Y : Type u_2} {K : Type u_3} [Fintype X] [inst : Fintype Y] [inst_1 : Fintype K] (left : Matrix X K ℂ)\n  (right : Matrix K Y ℂ), (QatlibQuantumCircuits.DistribSynth25.probabilities left right).rank ≤ Fintype.card K ^ 2",
+    "statement_sha256": "2a3af74a35c914dc48db5ebc4db1c71765437180b3fcbd960dfe0f7ff5e10b89"
+  },
+  "QatlibQuantumCircuits.DistribSynth25.probability_rank_le_of_schmidt_bound": {
+    "file": "QatlibQuantumCircuits/Papers/DistribSynth25/ProbabilityRank.lean",
+    "module": "QatlibQuantumCircuits.Papers.DistribSynth25.ProbabilityRank",
+    "note": "If an independent Schmidt-rank argument bounds the label count by\n`2 ^ exchanged`, then the probability rank is at most `2 ^ (2 * exchanged)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DistribSynth25"
+      }
+    ],
+    "statement": "theorem probability_rank_le_of_schmidt_bound : ∀ {X : Type u_1} {Y : Type u_2} {K : Type u_3} [Fintype X] [inst : Fintype Y] [inst_1 : Fintype K] (left : Matrix X K ℂ)\n  (right : Matrix K Y ℂ) (exchanged : ℕ),\n  Fintype.card K ≤ 2 ^ exchanged →\n    (QatlibQuantumCircuits.DistribSynth25.probabilities left right).rank ≤ 2 ^ (2 * exchanged)",
+    "statement_sha256": "f7e54394b52b9027f7a3f3f5f2e39d43aa182e6a71cb57bd3ca79f39437d190b"
+  },
   "QatlibQuantumCircuits.DynamicAz25.after_branch": {
     "file": "QatlibQuantumCircuits/Papers/DynamicAz25/BranchCorrection.lean",
     "module": "QatlibQuantumCircuits.Papers.DynamicAz25.BranchCorrection",
@@ -1182,6 +1262,38 @@
     "statement": "theorem nonlinear_monomial_count : ∀ (qubits : ℕ), ∑ degree ∈ Finset.Ico 2 (qubits + 1), qubits.choose degree = 2 ^ qubits - qubits - 1",
     "statement_sha256": "14c5f0e9de0c84ff4c8b85905b6a83cdcb71bd86b775eb5d021a13840c700e43"
   },
+  "QatlibQuantumCircuits.FibBraidSk25.traceGap_attained": {
+    "file": "QatlibQuantumCircuits/Papers/FibBraidSk25/BraidTraceCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.FibBraidSk25.BraidTraceCost",
+    "note": "Choosing an appropriate unit phase realizes the absolute-trace gap\nand minimizes the real-trace gap over all unit phases.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FibBraidSk25"
+      }
+    ],
+    "statement": "theorem traceGap_attained : ∀ (overlap : ℂ),\n  ∃ phase,\n    ‖phase‖ = 1 ∧\n      QatlibQuantumCircuits.FibBraidSk25.phasedGap overlap phase = QatlibQuantumCircuits.FibBraidSk25.traceGap overlap ∧\n        ∀ (other : ℂ),\n          ‖other‖ = 1 →\n            QatlibQuantumCircuits.FibBraidSk25.phasedGap overlap phase ≤\n              QatlibQuantumCircuits.FibBraidSk25.phasedGap overlap other",
+    "statement_sha256": "ab7518fd6b69b3333b8900288373b3d594c5bd652a16d350cfca556849831a2c"
+  },
+  "QatlibQuantumCircuits.FibBraidSk25.traceGap_mul_unit": {
+    "file": "QatlibQuantumCircuits/Papers/FibBraidSk25/BraidTraceCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.FibBraidSk25.BraidTraceCost",
+    "note": "Multiplying the overlap by a unit phase leaves the trace gap unchanged.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FibBraidSk25"
+      }
+    ],
+    "statement": "theorem traceGap_mul_unit : ∀ (overlap phase : ℂ),\n  ‖phase‖ = 1 →\n    QatlibQuantumCircuits.FibBraidSk25.traceGap (overlap * phase) = QatlibQuantumCircuits.FibBraidSk25.traceGap overlap",
+    "statement_sha256": "0d17bad527387f9a3bbc67a6efb124d337c578eab64761b21cb53d052460070c"
+  },
   "QatlibQuantumCircuits.FlagSynth26.flag_stage_count": {
     "file": "QatlibQuantumCircuits/Papers/FlagSynth26/FlagParameters.lean",
     "module": "QatlibQuantumCircuits.Papers.FlagSynth26.FlagParameters",
@@ -1245,6 +1357,22 @@
     ],
     "statement": "theorem success_formula : ∀ (angle : ℝ), QatlibQuantumCircuits.FloatGear13.success angle = 1 - 2 * (Real.sin angle * Real.cos angle) ^ 2",
     "statement_sha256": "45dfd5a5aad1d78c46ef3edf7a9c50556f5b3e657ef7b8a73a498cafedbb3bbc"
+  },
+  "QatlibQuantumCircuits.GateLimit21.scalar_blocks_zero_defect": {
+    "file": "QatlibQuantumCircuits/Papers/GateLimit21/BlockDefect.lean",
+    "module": "QatlibQuantumCircuits.Papers.GateLimit21.BlockDefect",
+    "note": "Cross products between scalar multiples of a common unitary are scalar\nidentities, so the individual terms of the source defect vanish.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GateLimit21"
+      }
+    ],
+    "statement": "theorem scalar_blocks_zero_defect : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (unitary : Matrix ι ι ℂ),\n  unitary * unitary.conjTranspose = 1 →\n    ∀ (a b : ℂ) (first : ι),\n      have cross := a • unitary * (b • unitary).conjTranspose;\n      cross - cross first first • 1 = 0",
+    "statement_sha256": "b99664beccb714548934483a2f28eea35656e41e77a72139802874b12052f05d"
   },
   "QatlibQuantumCircuits.GeneticMut25.edit_lengths": {
     "file": "QatlibQuantumCircuits/Papers/GeneticMut25/WordEdits.lean",
@@ -1918,6 +2046,54 @@
     "statement": "theorem forced_diagonal : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (a : I → ℂ) (i : I) {c : ℂ},\n  c ≠ 0 → ((Matrix.diagonal a).mulVec fun x => c) = Pi.single i 1 → a i = c⁻¹",
     "statement_sha256": "3ea63d31d87807e981e26216a203d964b07ceb40a1b5f64d89e37e03c568123d"
   },
+  "QatlibQuantumCircuits.OptimalDepth21.lightCone_card": {
+    "file": "QatlibQuantumCircuits/Papers/OptimalDepth21/LightConeCount.lean",
+    "module": "QatlibQuantumCircuits.Papers.OptimalDepth21.LightConeCount",
+    "note": "A backward light cone grows by at most a factor `2 ^ depth` after\n`depth` two-predecessor layers.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OptimalDepth21"
+      }
+    ],
+    "statement": "theorem lightCone_card : ∀ {Wire : Type u_1} [inst : DecidableEq Wire] (cone : ℕ → Finset Wire) (preds : ℕ → Wire → Finset Wire),\n  (∀ (level : ℕ), cone (level + 1) = QatlibQuantumCircuits.OptimalDepth21.predecessorLayer (preds level) (cone level)) →\n    (∀ (level : ℕ) (wire : Wire), (preds level wire).card ≤ 2) →\n      ∀ (depth : ℕ), (cone depth).card ≤ 2 ^ depth * (cone 0).card",
+    "statement_sha256": "fc0bc147a12ff05aa9fd16572345947a3b0670d5ceb23ab3ee8d5066174c12a4"
+  },
+  "QatlibQuantumCircuits.OptimalDepth21.lightCone_total_card": {
+    "file": "QatlibQuantumCircuits/Papers/OptimalDepth21/LightConeCount.lean",
+    "module": "QatlibQuantumCircuits.Papers.OptimalDepth21.LightConeCount",
+    "note": "Counting wire occurrences by layer, from level zero through level\n`depth`, gives a total bounded by `2 ^ (depth + 1)` times the initial width.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OptimalDepth21"
+      }
+    ],
+    "statement": "theorem lightCone_total_card : ∀ {Wire : Type u_1} [inst : DecidableEq Wire] (cone : ℕ → Finset Wire) (preds : ℕ → Wire → Finset Wire),\n  (∀ (level : ℕ), cone (level + 1) = QatlibQuantumCircuits.OptimalDepth21.predecessorLayer (preds level) (cone level)) →\n    (∀ (level : ℕ) (wire : Wire), (preds level wire).card ≤ 2) →\n      ∀ (depth : ℕ), ∑ level ∈ Finset.range (depth + 1), (cone level).card ≤ 2 ^ (depth + 1) * (cone 0).card",
+    "statement_sha256": "162b688f3a7a7393bd72c9e91258414e808814c332d4efd34f10d3a8fdbd5093"
+  },
+  "QatlibQuantumCircuits.OptimalDepth21.predecessorLayer_card": {
+    "file": "QatlibQuantumCircuits/Papers/OptimalDepth21/LightConeCount.lean",
+    "module": "QatlibQuantumCircuits.Papers.OptimalDepth21.LightConeCount",
+    "note": "Passing through one two-predecessor layer at most doubles the number\nof selected wire labels.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OptimalDepth21"
+      }
+    ],
+    "statement": "theorem predecessorLayer_card : ∀ {Wire : Type u_1} [inst : DecidableEq Wire] (predecessors : Wire → Finset Wire) (layer : Finset Wire),\n  (∀ (wire : Wire), (predecessors wire).card ≤ 2) →\n    (QatlibQuantumCircuits.OptimalDepth21.predecessorLayer predecessors layer).card ≤ 2 * layer.card",
+    "statement_sha256": "5f14d528ba8367d54415c45a358d5d02b4b4591bcf7a164159193e5e9536c234"
+  },
   "QatlibQuantumCircuits.ParallelSynth16.claw_iff": {
     "file": "QatlibQuantumCircuits/Papers/ParallelSynth16/ExactClaw.lean",
     "module": "QatlibQuantumCircuits.Papers.ParallelSynth16.ExactClaw",
@@ -2350,6 +2526,22 @@
     "statement": "theorem parameter_thresholds : ∀ (qubits gates : ℕ),\n  (QatlibQuantumCircuits.RandomSynth23.stateRequirement qubits ≤ 2 * gates ↔\n      (QatlibQuantumCircuits.RandomSynth23.stateRequirement qubits + 1) / 2 ≤ gates) ∧\n    (QatlibQuantumCircuits.RandomSynth23.unitaryRequirement qubits ≤ 4 * gates ↔\n        (QatlibQuantumCircuits.RandomSynth23.unitaryRequirement qubits + 3) / 4 ≤ gates) ∧\n      (QatlibQuantumCircuits.RandomSynth23.stateRequirement qubits ≤ 3 * gates ↔\n          (QatlibQuantumCircuits.RandomSynth23.stateRequirement qubits + 2) / 3 ≤ gates) ∧\n        (QatlibQuantumCircuits.RandomSynth23.unitaryRequirement qubits ≤ 6 * gates ↔\n          (QatlibQuantumCircuits.RandomSynth23.unitaryRequirement qubits + 5) / 6 ≤ gates)",
     "statement_sha256": "d237888d8d4dfff0ba55ae5766d3f46dca9c91f97136ac9e062cbe34c389e856"
   },
+  "QatlibQuantumCircuits.RedCard25.commute_bracket": {
+    "file": "QatlibQuantumCircuits/Papers/RedCard25/BracketCentralizer.lean",
+    "module": "QatlibQuantumCircuits.Papers.RedCard25.BracketCentralizer",
+    "note": "Every constraint commuting with two operators also commutes with\ntheir commutator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RedCard25"
+      }
+    ],
+    "statement": "theorem commute_bracket : ∀ {A : Type u_1} [inst : Ring A] (constraints : Set A) (x y : A),\n  (∀ z ∈ constraints, Commute x z) → (∀ z ∈ constraints, Commute y z) → ∀ z ∈ constraints, Commute (x * y - y * x) z",
+    "statement_sha256": "6a83589f5d8cb659a4d7c330a55ff667fa4ff2f4a52ef87f51791bf7cd952895"
+  },
   "QatlibQuantumCircuits.RoutedPhase20.commute_gadget": {
     "file": "QatlibQuantumCircuits/Papers/RoutedPhase20/GadgetConjugation.lean",
     "module": "QatlibQuantumCircuits.Papers.RoutedPhase20.GadgetConjugation",
@@ -2781,6 +2973,22 @@
     ],
     "statement": "theorem correct_junction : ∀ (outcome : Bool) (a : Bool → Bool → ℂ) (control target : Bool),\n  QatlibQuantumCircuits.TopoJunction13.outcomeSign outcome control *\n      QatlibQuantumCircuits.TopoJunction13.measured outcome a control target =\n    a control (control ^^ target)",
     "statement_sha256": "ff0c8ae5b0feb07244c7d83fe1388a436c772750af61bcc7f02352d92d5f14bc"
+  },
+  "QatlibQuantumCircuits.Trasyn25.control_phase_commutes": {
+    "file": "QatlibQuantumCircuits/Papers/Trasyn25/ControlPhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.Trasyn25.ControlPhase",
+    "note": "In the computational-basis model, applying a control-dependent\nphase before or after CNOT gives the same label and coefficient.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Trasyn25"
+      }
+    ],
+    "statement": "theorem control_phase_commutes : ∀ {Wire : Type u_1} [inst : Fintype Wire] [inst_1 : DecidableEq Wire]\n  (gate : QatlibQuantumCircuits.BinaryCircuit.Cnot Wire) (labels : Wire → ZMod 2) (phase : ZMod 2 → ℂ) (amplitude : ℂ),\n  (gate.parity.mulVec labels, phase (gate.parity.mulVec labels gate.control) * amplitude) =\n    (gate.parity.mulVec labels, phase (labels gate.control) * amplitude)",
+    "statement_sha256": "025f29bad1992bcaaaaf598622bd0a661c6637c2abfc3460053e318ac06f93e1"
   },
   "QatlibQuantumCircuits.TwoQExact26.collision_parity": {
     "file": "QatlibQuantumCircuits/Papers/TwoQExact26/CountParity.lean",
