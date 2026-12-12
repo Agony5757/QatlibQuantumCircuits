@@ -1,0 +1,111 @@
+{
+  "id": "ZxDerivative24",
+  "cite_key": "ZxDerivative24",
+  "title": "Addition and Differentiation of ZX-diagrams",
+  "authors": [
+    "Emmanuel Jeandel",
+    "Simon Perdrix",
+    "Margarita Veshchezerova"
+  ],
+  "year": "2024",
+  "arxiv_id": "2202.11386",
+  "doi": "10.46298/lmcs-20(2:10)2024",
+  "summary": "Develops controlled addition and diagrammatic differentiation in the ZX calculus.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2202.11386v5",
+    "version": "v5",
+    "sha256": "ed6bff0b1d0036d78bf1277bab23c59711e2af1f01dab883417682e8e9d5dcab"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4, sequential and parallel product rules",
+      "statement": "Differentiation of composed matrices obeys the sum of the two products with one differentiated factor.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–5, controlizers and differentiation algorithms",
+      "statement": "The source constructs controlled sums and derivative diagrams and discusses their complexity and compact application-specific formulas.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ZxDerivative24.composition_hasDerivAt",
+      "claims": [
+        "c001"
+      ],
+      "note": "Matrix multiplication of real-parameter complex matrix functions satisfies the entrywise product rule after summing over the finite common index."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ZxDerivative24.tensor_hasDerivAt",
+      "claims": [
+        "c001"
+      ],
+      "note": "The corresponding Kronecker-product law holds on each pair of entries. The controlizer and diagram-level derivative synthesis remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Differentiation of composed matrices obeys the sum of the two products with one differentiated factor. The source constructs controlled sums and derivative diagrams and discusses their complexity and compact application-specific formulas.",
+      "boundary": "§4, sequential and parallel product rules. Matrix multiplication of real-parameter complex matrix functions satisfies the entrywise product rule after summing over the finite common index. The corresponding Kronecker-product law holds on each pair of entries. The controlizer and diagram-level derivative synthesis remain open. §§3–5, controlizers and differentiation algorithms. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxDerivative24.composition_hasDerivAt",
+          "coverage": "restricted",
+          "note": "Matrix multiplication of real-parameter complex matrix functions satisfies the entrywise product rule after summing over the finite common index."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxDerivative24.tensor_hasDerivAt",
+          "coverage": "restricted",
+          "note": "The corresponding Kronecker-product law holds on each pair of entries. The controlizer and diagram-level derivative synthesis remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source constructs controlled sums and derivative diagrams and discusses their complexity and compact application-specific formulas.",
+      "boundary": "§§3–5, controlizers and differentiation algorithms. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Differentiation of composed matrices obeys the sum of the two products with one differentiated factor. The source constructs controlled sums and derivative diagrams and discusses their complexity and compact application-specific formulas.",
+      "boundary": "§4, sequential and parallel product rules. Matrix multiplication of real-parameter complex matrix functions satisfies the entrywise product rule after summing over the finite common index. The corresponding Kronecker-product law holds on each pair of entries. The controlizer and diagram-level derivative synthesis remain open. §§3–5, controlizers and differentiation algorithms. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxDerivative24.composition_hasDerivAt",
+          "coverage": "restricted",
+          "note": "Matrix multiplication of real-parameter complex matrix functions satisfies the entrywise product rule after summing over the finite common index."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxDerivative24.tensor_hasDerivAt",
+          "coverage": "restricted",
+          "note": "The corresponding Kronecker-product law holds on each pair of entries. The controlizer and diagram-level derivative synthesis remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source constructs controlled sums and derivative diagrams and discusses their complexity and compact application-specific formulas.",
+      "boundary": "§§3–5, controlizers and differentiation algorithms. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "150819fb3be4773176a961438fcb05a1fc946cd0"
+  }
+}

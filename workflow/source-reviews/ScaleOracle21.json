@@ -1,0 +1,97 @@
+{
+  "paper_id": "ScaleOracle21",
+  "source_sha256": "72cd19a2c5db47084d8da36179eadcfca69404a54697f6ff8e2d8ed426d8bde4",
+  "library_commit": "150819fb3be4773176a961438fcb05a1fc946cd0",
+  "consumer": "verification/Batch19Consumer.lean",
+  "source_version": "2104.01043v2",
+  "dimensions": {
+    "math": {
+      "target": "Composition of a basis function arrow with its transpose distinguishes constant-size fibers and injective functions. The source presents scalable diagrammatic algorithms and their oracle and iteration structure.",
+      "boundary": "§2.1, Lemma 4, balanced and injective function arrows. The finite one-hot matrix product counts each output fiber on its diagonal. Equal output fiber sizes produce a scalar identity. The scalar identity equation in turn forces every output fiber to have that size. The transpose is a left inverse exactly when the underlying function is injective. Algorithmic examples and oracle constructions. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ScaleOracle21.arrow_fiber_gram": {
+              "coverage": "full",
+              "note": "The finite one-hot matrix product counts each output fiber on its diagonal."
+            },
+            "QatlibQuantumCircuits.ScaleOracle21.balanced_arrow": {
+              "coverage": "full",
+              "note": "Equal output fiber sizes produce a scalar identity."
+            },
+            "QatlibQuantumCircuits.ScaleOracle21.balanced_iff_arrow": {
+              "coverage": "full",
+              "note": "The scalar identity equation in turn forces every output fiber to have that size."
+            },
+            "QatlibQuantumCircuits.ScaleOracle21.injective_iff_arrow_left_inverse": {
+              "coverage": "full",
+              "note": "The transpose is a left inverse exactly when the underlying function is injective."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source presents scalable diagrammatic algorithms and their oracle and iteration structure.",
+      "boundary": "Algorithmic examples and oracle constructions. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Composition of a basis function arrow with its transpose distinguishes constant-size fibers and injective functions. The source presents scalable diagrammatic algorithms and their oracle and iteration structure.",
+      "boundary": "§2.1, Lemma 4, balanced and injective function arrows. The finite one-hot matrix product counts each output fiber on its diagonal. Equal output fiber sizes produce a scalar identity. The scalar identity equation in turn forces every output fiber to have that size. The transpose is a left inverse exactly when the underlying function is injective. Algorithmic examples and oracle constructions. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ScaleOracle21.arrow_fiber_gram": {
+              "coverage": "full",
+              "note": "The finite one-hot matrix product counts each output fiber on its diagonal."
+            },
+            "QatlibQuantumCircuits.ScaleOracle21.balanced_arrow": {
+              "coverage": "full",
+              "note": "Equal output fiber sizes produce a scalar identity."
+            },
+            "QatlibQuantumCircuits.ScaleOracle21.balanced_iff_arrow": {
+              "coverage": "full",
+              "note": "The scalar identity equation in turn forces every output fiber to have that size."
+            },
+            "QatlibQuantumCircuits.ScaleOracle21.injective_iff_arrow_left_inverse": {
+              "coverage": "full",
+              "note": "The transpose is a left inverse exactly when the underlying function is injective."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source presents scalable diagrammatic algorithms and their oracle and iteration structure.",
+      "boundary": "Algorithmic examples and oracle constructions. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

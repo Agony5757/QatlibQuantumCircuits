@@ -1,0 +1,59 @@
+{
+  "paper_id": "MixedZx25",
+  "source_sha256": "3fdacc392bcda525134d2dbddf981117725e348f7360442d2e53864c80d01086",
+  "library_commit": "150819fb3be4773176a961438fcb05a1fc946cd0",
+  "consumer": "verification/Batch19Consumer.lean",
+  "source_version": "2405.10896v2",
+  "dimensions": {
+    "math": {
+      "target": "A basis label can propagate through a mixed-dimensional spider only when all incident leg dimensions admit it. The source proves full finite-dimensional completeness using semantics-preserving translations with the ZW calculus.",
+      "boundary": "§2.2 and rule (S1), mixed-dimensional spider fusion. Composition along one shared finite basis multiplies both unary coefficient lists pointwise, and excludes indices outside the shared wire dimension. The general arity rule and diagram derivation remain open. Theorem 1 and translations in §4. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.MixedZx25.mixed_unary_fusion": {
+              "coverage": "restricted",
+              "note": "Composition along one shared finite basis multiplies both unary coefficient lists pointwise, and excludes indices outside the shared wire dimension. The general arity rule and diagram derivation remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The stated completeness result has no asymptotic algorithm target.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "A basis label can propagate through a mixed-dimensional spider only when all incident leg dimensions admit it. The source proves full finite-dimensional completeness using semantics-preserving translations with the ZW calculus.",
+      "boundary": "§2.2 and rule (S1), mixed-dimensional spider fusion. Composition along one shared finite basis multiplies both unary coefficient lists pointwise, and excludes indices outside the shared wire dimension. The general arity rule and diagram derivation remain open. Theorem 1 and translations in §4. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.MixedZx25.mixed_unary_fusion": {
+              "coverage": "restricted",
+              "note": "Composition along one shared finite basis multiplies both unary coefficient lists pointwise, and excludes indices outside the shared wire dimension. The general arity rule and diagram derivation remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The source characterizes semantic expressiveness and completeness without hardware or computational resource estimates.",
+      "claims": {}
+    }
+  }
+}

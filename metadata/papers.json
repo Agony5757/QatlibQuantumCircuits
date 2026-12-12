@@ -348,6 +348,23 @@
     "title": "Synthesis of unitaries with Clifford+T circuits",
     "year": "2013"
   },
+  "CliffordCoeff18": {
+    "arxiv_id": "1801.07993",
+    "authors": [
+      "Kang Feng Ng",
+      "Quanlong Wang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/CliffordCoeff18.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CliffordCoeff18.CliffordCoefficient"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Completeness of the ZX-calculus for Pure Qubit Clifford+T Quantum Mechanics",
+    "year": "2018"
+  },
   "CliffordZx18": {
     "arxiv_id": "1705.11151",
     "authors": [
@@ -1489,6 +1506,25 @@
     "title": "Towards a Minimal Stabilizer ZX-calculus",
     "year": "2020"
   },
+  "MixedZx25": {
+    "arxiv_id": "2405.10896",
+    "authors": [
+      "Boldizsár Poór",
+      "Razin A. Shaikh",
+      "Quanlong Wang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.4204/eptcs.426.5",
+    "file": "metadata/papers/MixedZx25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.MixedZx25.MixedDimensions"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "ZX-calculus is Complete for Finite-Dimensional Hilbert Spaces",
+    "year": "2025"
+  },
   "ModelCount24": {
     "arxiv_id": "2403.18813",
     "authors": [
@@ -2066,6 +2102,25 @@
     "title": "Solovay Kitaev Algorithm and Randomized Compilation",
     "year": "2026"
   },
+  "RandomStimuli20": {
+    "arxiv_id": "2011.07288",
+    "authors": [
+      "Lukas Burgholzer",
+      "Richard Kueng",
+      "Robert Wille"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1145/3394885.3431590",
+    "file": "metadata/papers/RandomStimuli20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RandomStimuli20.StimulusCount"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Random Stimuli Generation for the Verification of Quantum Circuits",
+    "year": "2020"
+  },
   "RandomSynth23": {
     "arxiv_id": "2311.17298",
     "authors": [
@@ -2162,6 +2217,25 @@
     "theorems": 2,
     "title": "Efficient quantum circuit synthesis for SAT-oracle with limited ancillary qubit",
     "year": "2022"
+  },
+  "ScaleOracle21": {
+    "arxiv_id": "2104.01043",
+    "authors": [
+      "Titouan Carette",
+      "Yohann D'Anello",
+      "Simon Perdrix"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.4204/eptcs.343.10",
+    "file": "metadata/papers/ScaleOracle21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ScaleOracle21.FunctionArrow"
+    ],
+    "supplemental_results": 0,
+    "theorems": 4,
+    "title": "Quantum Algorithms and Oracles with the Scalable ZX-calculus",
+    "year": "2021"
   },
   "SelingerApprox": {
     "arxiv_id": "1212.6253",
@@ -2400,6 +2474,24 @@
     "title": "The ZX-calculus is complete for stabilizer quantum mechanics",
     "year": "2014"
   },
+  "SurgeryZx20": {
+    "arxiv_id": "1704.08670",
+    "authors": [
+      "Niel de Beaudrap",
+      "Dominic Horsman"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.22331/q-2020-01-09-218",
+    "file": "metadata/papers/SurgeryZx20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SurgeryZx20.SmoothSurgery"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "The ZX calculus is a language for surface code lattice surgery",
+    "year": "2020"
+  },
   "SymTdd23": {
     "arxiv_id": "2308.00440",
     "authors": [
@@ -2446,6 +2538,24 @@
     "theorems": 1,
     "title": "Quantum Circuit Synthesis and Compilation Optimization: Overview and Prospects",
     "year": "2025"
+  },
+  "TCount20": {
+    "arxiv_id": "1903.10477",
+    "authors": [
+      "Aleks Kissinger",
+      "John van de Wetering"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.102.022406",
+    "file": "metadata/papers/TCount20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.TCount20.PhaseGadget"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Reducing T-count with the ZX-calculus",
+    "year": "2020"
   },
   "TensorEncode20": {
     "arxiv_id": "2007.01417",
@@ -2666,6 +2776,44 @@
     "theorems": 2,
     "title": "ZX-DB: A Graph Database for Quantum Circuit Simplification and Rewriting via the ZX-Calculus",
     "year": "2025"
+  },
+  "ZxDerivative24": {
+    "arxiv_id": "2202.11386",
+    "authors": [
+      "Emmanuel Jeandel",
+      "Simon Perdrix",
+      "Margarita Veshchezerova"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.46298/lmcs-20(2:10)2024",
+    "file": "metadata/papers/ZxDerivative24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ZxDerivative24.CompositionDerivative"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Addition and Differentiation of ZX-diagrams",
+    "year": "2024"
+  },
+  "ZxExtraction22": {
+    "arxiv_id": "2202.09194",
+    "authors": [
+      "Niel de Beaudrap",
+      "Aleks Kissinger",
+      "John van de Wetering"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.4230/lipics.icalp.2022.119",
+    "file": "metadata/papers/ZxExtraction22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ZxExtraction22.CountAmplitudes"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Circuit Extraction for ZX-diagrams can be #P-hard",
+    "year": "2022"
   },
   "ZxFlow26": {
     "arxiv_id": "2603.09580",

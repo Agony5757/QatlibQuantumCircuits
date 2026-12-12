@@ -1,0 +1,123 @@
+{
+  "id": "TCount20",
+  "cite_key": "TCount20",
+  "title": "Reducing T-count with the ZX-calculus",
+  "authors": [
+    "Aleks Kissinger",
+    "John van de Wetering"
+  ],
+  "year": "2020",
+  "arxiv_id": "1903.10477",
+  "doi": "10.1103/physreva.102.022406",
+  "summary": "Uses phase teleportation and graph-like ZX simplification to reduce T counts.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1903.10477v3",
+    "version": "v3",
+    "sha256": "c20d4d5a6d04b5cdf840310f23d18a76cef294c35705ee5c0715d1aae5245bb3"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4.3, Eq. (8) and phase-gadget fusion",
+      "statement": "A phase gadget attaches its angle to odd-parity basis inputs, and equal-support gadgets fuse by adding the angles.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§4–5, phase teleportation and evaluation",
+      "statement": "The source describes circuit simplification, phase transport and extraction, and measures T counts against alternative methods.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.TCount20.fuse_gadgets",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two diagonal gadgets with the same Boolean parity predicate compose exactly to the gadget with the summed angle."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.TCount20.fuse_odd_quarter_turns",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two odd quarter-turn coefficients fuse to an even coefficient. The T-count consequences for full circuit extraction remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A phase gadget attaches its angle to odd-parity basis inputs, and equal-support gadgets fuse by adding the angles. The source describes circuit simplification, phase transport and extraction, and measures T counts against alternative methods.",
+      "boundary": "§4.3, Eq. (8) and phase-gadget fusion. Two diagonal gadgets with the same Boolean parity predicate compose exactly to the gadget with the summed angle. Two odd quarter-turn coefficients fuse to an even coefficient. The T-count consequences for full circuit extraction remain open. §§4–5, phase teleportation and evaluation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TCount20.fuse_gadgets",
+          "coverage": "restricted",
+          "note": "Two diagonal gadgets with the same Boolean parity predicate compose exactly to the gadget with the summed angle."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TCount20.fuse_odd_quarter_turns",
+          "coverage": "restricted",
+          "note": "Two odd quarter-turn coefficients fuse to an even coefficient. The T-count consequences for full circuit extraction remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source describes circuit simplification, phase transport and extraction, and measures T counts against alternative methods.",
+      "boundary": "§§4–5, phase teleportation and evaluation. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A phase gadget attaches its angle to odd-parity basis inputs, and equal-support gadgets fuse by adding the angles. The source describes circuit simplification, phase transport and extraction, and measures T counts against alternative methods.",
+      "boundary": "§4.3, Eq. (8) and phase-gadget fusion. Two diagonal gadgets with the same Boolean parity predicate compose exactly to the gadget with the summed angle. Two odd quarter-turn coefficients fuse to an even coefficient. The T-count consequences for full circuit extraction remain open. §§4–5, phase teleportation and evaluation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TCount20.fuse_gadgets",
+          "coverage": "restricted",
+          "note": "Two diagonal gadgets with the same Boolean parity predicate compose exactly to the gadget with the summed angle."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TCount20.fuse_odd_quarter_turns",
+          "coverage": "restricted",
+          "note": "Two odd quarter-turn coefficients fuse to an even coefficient. The T-count consequences for full circuit extraction remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "A phase gadget attaches its angle to odd-parity basis inputs, and equal-support gadgets fuse by adding the angles. The source describes circuit simplification, phase transport and extraction, and measures T counts against alternative methods.",
+      "boundary": "§4.3, Eq. (8) and phase-gadget fusion. Two diagonal gadgets with the same Boolean parity predicate compose exactly to the gadget with the summed angle. Two odd quarter-turn coefficients fuse to an even coefficient. The T-count consequences for full circuit extraction remain open. §§4–5, phase teleportation and evaluation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TCount20.fuse_gadgets",
+          "coverage": "restricted",
+          "note": "Two diagonal gadgets with the same Boolean parity predicate compose exactly to the gadget with the summed angle."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TCount20.fuse_odd_quarter_turns",
+          "coverage": "restricted",
+          "note": "Two odd quarter-turn coefficients fuse to an even coefficient. The T-count consequences for full circuit extraction remain open."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "150819fb3be4773176a961438fcb05a1fc946cd0"
+  }
+}

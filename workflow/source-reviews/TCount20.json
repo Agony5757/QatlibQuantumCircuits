@@ -1,0 +1,95 @@
+{
+  "paper_id": "TCount20",
+  "source_sha256": "c20d4d5a6d04b5cdf840310f23d18a76cef294c35705ee5c0715d1aae5245bb3",
+  "library_commit": "150819fb3be4773176a961438fcb05a1fc946cd0",
+  "consumer": "verification/Batch19Consumer.lean",
+  "source_version": "1903.10477v3",
+  "dimensions": {
+    "math": {
+      "target": "A phase gadget attaches its angle to odd-parity basis inputs, and equal-support gadgets fuse by adding the angles. The source describes circuit simplification, phase transport and extraction, and measures T counts against alternative methods.",
+      "boundary": "§4.3, Eq. (8) and phase-gadget fusion. Two diagonal gadgets with the same Boolean parity predicate compose exactly to the gadget with the summed angle. Two odd quarter-turn coefficients fuse to an even coefficient. The T-count consequences for full circuit extraction remain open. §§4–5, phase teleportation and evaluation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TCount20.fuse_gadgets": {
+              "coverage": "restricted",
+              "note": "Two diagonal gadgets with the same Boolean parity predicate compose exactly to the gadget with the summed angle."
+            },
+            "QatlibQuantumCircuits.TCount20.fuse_odd_quarter_turns": {
+              "coverage": "restricted",
+              "note": "Two odd quarter-turn coefficients fuse to an even coefficient. The T-count consequences for full circuit extraction remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source describes circuit simplification, phase transport and extraction, and measures T counts against alternative methods.",
+      "boundary": "§§4–5, phase teleportation and evaluation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A phase gadget attaches its angle to odd-parity basis inputs, and equal-support gadgets fuse by adding the angles. The source describes circuit simplification, phase transport and extraction, and measures T counts against alternative methods.",
+      "boundary": "§4.3, Eq. (8) and phase-gadget fusion. Two diagonal gadgets with the same Boolean parity predicate compose exactly to the gadget with the summed angle. Two odd quarter-turn coefficients fuse to an even coefficient. The T-count consequences for full circuit extraction remain open. §§4–5, phase teleportation and evaluation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TCount20.fuse_gadgets": {
+              "coverage": "restricted",
+              "note": "Two diagonal gadgets with the same Boolean parity predicate compose exactly to the gadget with the summed angle."
+            },
+            "QatlibQuantumCircuits.TCount20.fuse_odd_quarter_turns": {
+              "coverage": "restricted",
+              "note": "Two odd quarter-turn coefficients fuse to an even coefficient. The T-count consequences for full circuit extraction remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "A phase gadget attaches its angle to odd-parity basis inputs, and equal-support gadgets fuse by adding the angles. The source describes circuit simplification, phase transport and extraction, and measures T counts against alternative methods.",
+      "boundary": "§4.3, Eq. (8) and phase-gadget fusion. Two diagonal gadgets with the same Boolean parity predicate compose exactly to the gadget with the summed angle. Two odd quarter-turn coefficients fuse to an even coefficient. The T-count consequences for full circuit extraction remain open. §§4–5, phase teleportation and evaluation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TCount20.fuse_gadgets": {
+              "coverage": "restricted",
+              "note": "Two diagonal gadgets with the same Boolean parity predicate compose exactly to the gadget with the summed angle."
+            },
+            "QatlibQuantumCircuits.TCount20.fuse_odd_quarter_turns": {
+              "coverage": "restricted",
+              "note": "Two odd quarter-turn coefficients fuse to an even coefficient. The T-count consequences for full circuit extraction remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

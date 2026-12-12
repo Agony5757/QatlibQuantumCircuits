@@ -1,0 +1,145 @@
+{
+  "id": "ScaleOracle21",
+  "cite_key": "ScaleOracle21",
+  "title": "Quantum Algorithms and Oracles with the Scalable ZX-calculus",
+  "authors": [
+    "Titouan Carette",
+    "Yohann D'Anello",
+    "Simon Perdrix"
+  ],
+  "year": "2021",
+  "arxiv_id": "2104.01043",
+  "doi": "10.4204/eptcs.343.10",
+  "summary": "Develops scalable ZX diagrams for function arrows, oracles and quantum algorithms.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2104.01043v2",
+    "version": "v2",
+    "sha256": "72cd19a2c5db47084d8da36179eadcfca69404a54697f6ff8e2d8ed426d8bde4"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.1, Lemma 4, balanced and injective function arrows",
+      "statement": "Composition of a basis function arrow with its transpose distinguishes constant-size fibers and injective functions.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Algorithmic examples and oracle constructions",
+      "statement": "The source presents scalable diagrammatic algorithms and their oracle and iteration structure.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ScaleOracle21.arrow_fiber_gram",
+      "claims": [
+        "c001"
+      ],
+      "note": "The finite one-hot matrix product counts each output fiber on its diagonal."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ScaleOracle21.balanced_arrow",
+      "claims": [
+        "c001"
+      ],
+      "note": "Equal output fiber sizes produce a scalar identity."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ScaleOracle21.balanced_iff_arrow",
+      "claims": [
+        "c001"
+      ],
+      "note": "The scalar identity equation in turn forces every output fiber to have that size."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ScaleOracle21.injective_iff_arrow_left_inverse",
+      "claims": [
+        "c001"
+      ],
+      "note": "The transpose is a left inverse exactly when the underlying function is injective."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Composition of a basis function arrow with its transpose distinguishes constant-size fibers and injective functions. The source presents scalable diagrammatic algorithms and their oracle and iteration structure.",
+      "boundary": "§2.1, Lemma 4, balanced and injective function arrows. The finite one-hot matrix product counts each output fiber on its diagonal. Equal output fiber sizes produce a scalar identity. The scalar identity equation in turn forces every output fiber to have that size. The transpose is a left inverse exactly when the underlying function is injective. Algorithmic examples and oracle constructions. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ScaleOracle21.arrow_fiber_gram",
+          "coverage": "full",
+          "note": "The finite one-hot matrix product counts each output fiber on its diagonal."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ScaleOracle21.balanced_arrow",
+          "coverage": "full",
+          "note": "Equal output fiber sizes produce a scalar identity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ScaleOracle21.balanced_iff_arrow",
+          "coverage": "full",
+          "note": "The scalar identity equation in turn forces every output fiber to have that size."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ScaleOracle21.injective_iff_arrow_left_inverse",
+          "coverage": "full",
+          "note": "The transpose is a left inverse exactly when the underlying function is injective."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source presents scalable diagrammatic algorithms and their oracle and iteration structure.",
+      "boundary": "Algorithmic examples and oracle constructions. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Composition of a basis function arrow with its transpose distinguishes constant-size fibers and injective functions. The source presents scalable diagrammatic algorithms and their oracle and iteration structure.",
+      "boundary": "§2.1, Lemma 4, balanced and injective function arrows. The finite one-hot matrix product counts each output fiber on its diagonal. Equal output fiber sizes produce a scalar identity. The scalar identity equation in turn forces every output fiber to have that size. The transpose is a left inverse exactly when the underlying function is injective. Algorithmic examples and oracle constructions. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ScaleOracle21.arrow_fiber_gram",
+          "coverage": "full",
+          "note": "The finite one-hot matrix product counts each output fiber on its diagonal."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ScaleOracle21.balanced_arrow",
+          "coverage": "full",
+          "note": "Equal output fiber sizes produce a scalar identity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ScaleOracle21.balanced_iff_arrow",
+          "coverage": "full",
+          "note": "The scalar identity equation in turn forces every output fiber to have that size."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ScaleOracle21.injective_iff_arrow_left_inverse",
+          "coverage": "full",
+          "note": "The transpose is a left inverse exactly when the underlying function is injective."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source presents scalable diagrammatic algorithms and their oracle and iteration structure.",
+      "boundary": "Algorithmic examples and oracle constructions. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "150819fb3be4773176a961438fcb05a1fc946cd0"
+  }
+}

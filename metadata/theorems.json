@@ -501,6 +501,38 @@
     "statement": "theorem dilation_sq : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (U : Matrix I I ℂ),\n  U * U.conjTranspose = 1 →\n    U.conjTranspose * U = 1 →\n      QatlibQuantumCircuits.CliffReflect13.dilation U * QatlibQuantumCircuits.CliffReflect13.dilation U = 1",
     "statement_sha256": "79ea8f188f9810ac98d6c71fd34b31b458df6ff2bff9c39111e534785256e068"
   },
+  "QatlibQuantumCircuits.CliffordCoeff18.coefficients_closed_under_mul": {
+    "file": "QatlibQuantumCircuits/Papers/CliffordCoeff18/CliffordCoefficient.lean",
+    "module": "QatlibQuantumCircuits.Papers.CliffordCoeff18.CliffordCoefficient",
+    "note": "Composition of rectangular matrices with coefficients in the\nsubring preserves the coefficient condition entrywise.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CliffordCoeff18"
+      }
+    ],
+    "statement": "theorem coefficients_closed_under_mul : ∀ {I : Type u_1} {J : Type u_2} {K : Type u_3} [inst : Fintype J] (first : Matrix I J ℂ) (second : Matrix J K ℂ),\n  (∀ (i : I) (j : J), first i j ∈ QatlibQuantumCircuits.CliffordCoeff18.coefficientRing) →\n    (∀ (j : J) (k : K), second j k ∈ QatlibQuantumCircuits.CliffordCoeff18.coefficientRing) →\n      ∀ (i : I) (k : K), (first * second) i k ∈ QatlibQuantumCircuits.CliffordCoeff18.coefficientRing",
+    "statement_sha256": "2ccc5af99e28e83d024b6d89cd61b7e1253bf9791b1a53e4eef6acb711568a83"
+  },
+  "QatlibQuantumCircuits.CliffordCoeff18.omega_mem_coefficients": {
+    "file": "QatlibQuantumCircuits/Papers/CliffordCoeff18/CliffordCoefficient.lean",
+    "module": "QatlibQuantumCircuits.Papers.CliffordCoeff18.CliffordCoefficient",
+    "note": "The T phase is a coefficient of the chosen subring.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CliffordCoeff18"
+      }
+    ],
+    "statement": "theorem omega_mem_coefficients : QatlibQuantumCircuits.CliffordZx18.omega ∈ QatlibQuantumCircuits.CliffordCoeff18.coefficientRing",
+    "statement_sha256": "b05b39b57826e4be44c7926d1d29cf8328e8f7af71e124b0e6e8b84e09e90c09"
+  },
   "QatlibQuantumCircuits.CliffordZx18.omega_pow_four": {
     "file": "QatlibQuantumCircuits/Papers/CliffordZx18/EighthRootReduction.lean",
     "module": "QatlibQuantumCircuits.Papers.CliffordZx18.EighthRootReduction",
@@ -2398,6 +2430,22 @@
     "statement": "theorem green_periodic : ∀ (n m : ℕ) (angle : ℝ),\n  QatlibQuantumCircuits.Zx.green n m (Complex.exp (↑(angle + 2 * Real.pi) * Complex.I)) =\n    QatlibQuantumCircuits.Zx.green n m (Complex.exp (↑angle * Complex.I))",
     "statement_sha256": "b439a4ff2100d85b14670ef69dadd7529988f496ca2409eed92cce7a6755925c"
   },
+  "QatlibQuantumCircuits.MixedZx25.mixed_unary_fusion": {
+    "file": "QatlibQuantumCircuits/Papers/MixedZx25/MixedDimensions.lean",
+    "module": "QatlibQuantumCircuits.Papers.MixedZx25.MixedDimensions",
+    "note": "The middle wire imposes its dimension cutoff and otherwise the two\nphase lists multiply pointwise.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MixedZx25"
+      }
+    ],
+    "statement": "theorem mixed_unary_fusion : ∀ {R : Type u_1} [inst : Semiring R] (inputs middle outputs : ℕ) (first second : ℕ → R),\n  QatlibQuantumCircuits.MixedZx25.unary middle outputs second *\n      QatlibQuantumCircuits.MixedZx25.unary inputs middle first =\n    QatlibQuantumCircuits.MixedZx25.unary inputs outputs fun k => if k < middle then second k * first k else 0",
+    "statement_sha256": "6a0acbf25fd56f2755599a36be4e86e34dfdf2c363b3d6e030b0252123c6187d"
+  },
   "QatlibQuantumCircuits.ModelCount24.phase_equiv_iff_pauli_conjugates": {
     "file": "QatlibQuantumCircuits/Papers/ModelCount24/PauliCentralizer.lean",
     "module": "QatlibQuantumCircuits.Papers.ModelCount24.PauliCentralizer",
@@ -3390,6 +3438,54 @@
     "statement": "theorem convex_average_error : ∀ {ι : Type u_1} {E : Type u_2} [inst : Fintype ι] [inst_1 : NormedAddCommGroup E] [inst_2 : NormedSpace ℝ E]\n  (weight : ι → ℝ) (members : ι → E) (target : E),\n  (∀ (i : ι), 0 ≤ weight i) →\n    ∑ i, weight i = 1 → ‖∑ i, weight i • members i - target‖ ≤ ∑ i, weight i * ‖members i - target‖",
     "statement_sha256": "5eeef63bc147bad95e7c694c4577cdec8a5b30c5f7d4f8d278396265681402bc"
   },
+  "QatlibQuantumCircuits.RandomStimuli20.detection_monotone": {
+    "file": "QatlibQuantumCircuits/Papers/RandomStimuli20/StimulusCount.lean",
+    "module": "QatlibQuantumCircuits.Papers.RandomStimuli20.StimulusCount",
+    "note": "Under independent draws at a fixed detection probability, at\nleast one detection becomes weakly more likely as the trial count grows.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RandomStimuli20"
+      }
+    ],
+    "statement": "theorem detection_monotone : ∀ (rate : ℝ), 0 ≤ rate → rate ≤ 1 → Monotone fun trials => 1 - (1 - rate) ^ trials",
+    "statement_sha256": "21bf34cff6ff57f1a99216b0ad727256f4c63bf09b5f63d8524b9c8017fb4225"
+  },
+  "QatlibQuantumCircuits.RandomStimuli20.miss_probability": {
+    "file": "QatlibQuantumCircuits/Papers/RandomStimuli20/StimulusCount.lean",
+    "module": "QatlibQuantumCircuits.Papers.RandomStimuli20.StimulusCount",
+    "note": "The all-miss probability for independent stimuli of identical\ndetection probability.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RandomStimuli20"
+      }
+    ],
+    "statement": "theorem miss_probability : ∀ {I : Type u_1} (trials : Finset I) (rate : ℝ), ∏ x ∈ trials, (1 - rate) = (1 - rate) ^ trials.card",
+    "statement_sha256": "2e7459854814b5db3067dc97e54068c659f30818493295fc6f7e72e9290a4607"
+  },
+  "QatlibQuantumCircuits.RandomStimuli20.uniform_detection_ratio": {
+    "file": "QatlibQuantumCircuits/Papers/RandomStimuli20/StimulusCount.lean",
+    "module": "QatlibQuantumCircuits.Papers.RandomStimuli20.StimulusCount",
+    "note": "In the uniform basis-sampling scheme, the detection probability\nis the number of detecting basis labels divided by the basis size.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RandomStimuli20"
+      }
+    ],
+    "statement": "theorem uniform_detection_ratio : ∀ {I : Type u_1} [inst : Fintype I] (detects : I → Prop) [inst_1 : DecidablePred detects],\n  ∑ i, (if detects i then 1 else 0) / ↑(Fintype.card I) = ↑(Finset.filter detects Finset.univ).card / ↑(Fintype.card I)",
+    "statement_sha256": "448489c52cbc98f8f8c0f2b76b9a8c9670205f2d7083fc6fff87ae411360afa6"
+  },
   "QatlibQuantumCircuits.RandomSynth23.parameter_thresholds": {
     "file": "QatlibQuantumCircuits/Papers/RandomSynth23/ParameterCounts.lean",
     "module": "QatlibQuantumCircuits.Papers.RandomSynth23.ParameterCounts",
@@ -3533,6 +3629,70 @@
     ],
     "statement": "theorem query_clean : ∀ {n : ℕ} (flags : Fin n → Bool) (target : Bool),\n  QatlibQuantumCircuits.SatOracle21.query flags (fun x => false) target =\n    (fun x => false, target ^^ decide (∀ (i : Fin n), flags i = true))",
     "statement_sha256": "ca8446c8554b9297b48714244427a03fef3439a9ba0728a9e8712c5d8890305d"
+  },
+  "QatlibQuantumCircuits.ScaleOracle21.arrow_fiber_gram": {
+    "file": "QatlibQuantumCircuits/Papers/ScaleOracle21/FunctionArrow.lean",
+    "module": "QatlibQuantumCircuits.Papers.ScaleOracle21.FunctionArrow",
+    "note": "Composing the arrow with its transpose counts the preimages of\neach output along the diagonal and gives zero off that diagonal.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ScaleOracle21"
+      }
+    ],
+    "statement": "theorem arrow_fiber_gram : ∀ {Input : Type u_1} {Output : Type u_2} [inst : Fintype Input] [inst_1 : DecidableEq Output] (f : Input → Output),\n  QatlibQuantumCircuits.ScaleOracle21.arrow f * (QatlibQuantumCircuits.ScaleOracle21.arrow f).transpose =\n    Matrix.diagonal fun output => {i | f i = output}.card",
+    "statement_sha256": "af5455af724ea352f49660a6ff45d11e05f9dc8e1d7500868f8cb47cdb9d7665"
+  },
+  "QatlibQuantumCircuits.ScaleOracle21.balanced_arrow": {
+    "file": "QatlibQuantumCircuits/Papers/ScaleOracle21/FunctionArrow.lean",
+    "module": "QatlibQuantumCircuits.Papers.ScaleOracle21.FunctionArrow",
+    "note": "A balanced function with common fiber size k gives k times the identity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ScaleOracle21"
+      }
+    ],
+    "statement": "theorem balanced_arrow : ∀ {Input : Type u_1} {Output : Type u_2} [inst : Fintype Input] [inst_1 : DecidableEq Output] (f : Input → Output)\n  (k : ℕ),\n  (∀ (y : Output), {i | f i = y}.card = k) →\n    QatlibQuantumCircuits.ScaleOracle21.arrow f * (QatlibQuantumCircuits.ScaleOracle21.arrow f).transpose = k • 1",
+    "statement_sha256": "a29dca975d4d9b703c9457e26ad84aeaca2835474d68c8fa6f884a06fce61242"
+  },
+  "QatlibQuantumCircuits.ScaleOracle21.balanced_iff_arrow": {
+    "file": "QatlibQuantumCircuits/Papers/ScaleOracle21/FunctionArrow.lean",
+    "module": "QatlibQuantumCircuits.Papers.ScaleOracle21.FunctionArrow",
+    "note": "The scalar identity equation also implies that all output fibers\nhave the asserted cardinality.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ScaleOracle21"
+      }
+    ],
+    "statement": "theorem balanced_iff_arrow : ∀ {Input : Type u_1} {Output : Type u_2} [inst : Fintype Input] [inst_1 : DecidableEq Output] (f : Input → Output)\n  (k : ℕ),\n  (∀ (y : Output), {i | f i = y}.card = k) ↔\n    QatlibQuantumCircuits.ScaleOracle21.arrow f * (QatlibQuantumCircuits.ScaleOracle21.arrow f).transpose = k • 1",
+    "statement_sha256": "666653f4c4e10d7e8d12069ee59b87ae36c23a56a342eeaea1b40d473ff4b2b6"
+  },
+  "QatlibQuantumCircuits.ScaleOracle21.injective_iff_arrow_left_inverse": {
+    "file": "QatlibQuantumCircuits/Papers/ScaleOracle21/FunctionArrow.lean",
+    "module": "QatlibQuantumCircuits.Papers.ScaleOracle21.FunctionArrow",
+    "note": "A left inverse given by transpose characterizes injectivity of the\nunderlying function.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ScaleOracle21"
+      }
+    ],
+    "statement": "theorem injective_iff_arrow_left_inverse : ∀ {Input : Type u_1} {Output : Type u_2} [inst : Fintype Output] [inst_1 : DecidableEq Output]\n  [inst_2 : DecidableEq Input] (f : Input → Output),\n  Function.Injective f ↔\n    (QatlibQuantumCircuits.ScaleOracle21.arrow f).transpose * QatlibQuantumCircuits.ScaleOracle21.arrow f = 1",
+    "statement_sha256": "396887db6593c9d12b4ea6a1dcf77541e2f5bfdbc3360eeac15f4ed7ef6ecbdf"
   },
   "QatlibQuantumCircuits.SelingerApprox.norm_remainder": {
     "file": "QatlibQuantumCircuits/Papers/SelingerApprox/TwistedNorm.lean",
@@ -3966,6 +4126,38 @@
     "statement": "theorem graph_actions_commute : ∀ {V : Type u_1} [inst : DecidableEq V] [inst_1 : Fintype V] (graph : SimpleGraph V) (u v : V) (state : (V → Bool) → ℂ),\n  QatlibQuantumCircuits.StabilizerZx14.graphAction graph u\n      (QatlibQuantumCircuits.StabilizerZx14.graphAction graph v state) =\n    QatlibQuantumCircuits.StabilizerZx14.graphAction graph v\n      (QatlibQuantumCircuits.StabilizerZx14.graphAction graph u state)",
     "statement_sha256": "4d712c0bfd73ab81eb29d3e98f379eeacffc3dbc1249a76659c9c7c2a2be2927"
   },
+  "QatlibQuantumCircuits.SurgeryZx20.merge_after_split": {
+    "file": "QatlibQuantumCircuits/Papers/SurgeryZx20/SmoothSurgery.lean",
+    "module": "QatlibQuantumCircuits.Papers.SurgeryZx20.SmoothSurgery",
+    "note": "Merging the output of the corresponding split recovers the input.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SurgeryZx20"
+      }
+    ],
+    "statement": "theorem merge_after_split : QatlibQuantumCircuits.SurgeryZx20.smoothSplit.conjTranspose * QatlibQuantumCircuits.SurgeryZx20.smoothSplit = 1",
+    "statement_sha256": "8aa23344882892c8b116ac7ccddb7721fe74b8fe058178f7ec70e256134b1077"
+  },
+  "QatlibQuantumCircuits.SurgeryZx20.split_after_merge": {
+    "file": "QatlibQuantumCircuits/Papers/SurgeryZx20/SmoothSurgery.lean",
+    "module": "QatlibQuantumCircuits.Papers.SurgeryZx20.SmoothSurgery",
+    "note": "Split after positive merge projects onto the equal-bit subspace.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SurgeryZx20"
+      }
+    ],
+    "statement": "theorem split_after_merge : QatlibQuantumCircuits.SurgeryZx20.smoothSplit * QatlibQuantumCircuits.SurgeryZx20.smoothSplit.conjTranspose =\n  Matrix.diagonal fun label => if label.1 = label.2 then 1 else 0",
+    "statement_sha256": "8be3250a519d494b35a3dc3995db8565918cfefbc6b7e89f1fbd083a27b1759d"
+  },
   "QatlibQuantumCircuits.SymTdd23.normalize_reconstruct": {
     "file": "QatlibQuantumCircuits/Papers/SymTdd23/LocalFactors.lean",
     "module": "QatlibQuantumCircuits.Papers.SymTdd23.LocalFactors",
@@ -4029,6 +4221,38 @@
     ],
     "statement": "theorem architecture_card : ∀ {Gate : Type u_1} [inst : Fintype Gate] (qubits layers : ℕ),\n  Fintype.card (Fin qubits → Fin layers → Gate) = Fintype.card Gate ^ (qubits * layers)",
     "statement_sha256": "59c067e6133cc9120898929cf99f310de6545a87257b2808f3bbf2077e1bc6fe"
+  },
+  "QatlibQuantumCircuits.TCount20.fuse_gadgets": {
+    "file": "QatlibQuantumCircuits/Papers/TCount20/PhaseGadget.lean",
+    "module": "QatlibQuantumCircuits.Papers.TCount20.PhaseGadget",
+    "note": "Two gadgets with the same parity fuse by adding their angles.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TCount20"
+      }
+    ],
+    "statement": "theorem fuse_gadgets : ∀ {Label : Type u_1} [inst : DecidableEq Label] [inst_1 : Fintype Label] (parity : Label → Bool) (first second : ℝ),\n  QatlibQuantumCircuits.TCount20.gadget parity first * QatlibQuantumCircuits.TCount20.gadget parity second =\n    QatlibQuantumCircuits.TCount20.gadget parity (first + second)",
+    "statement_sha256": "f37c2a4e418b073b372595823c3998a8cf45e6c8d0534bf109dbf32eadac7f33"
+  },
+  "QatlibQuantumCircuits.TCount20.fuse_odd_quarter_turns": {
+    "file": "QatlibQuantumCircuits/Papers/TCount20/PhaseGadget.lean",
+    "module": "QatlibQuantumCircuits.Papers.TCount20.PhaseGadget",
+    "note": "Two gadgets at odd multiples of π/4 fuse to a gadget at an even\nmultiple of π/4.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TCount20"
+      }
+    ],
+    "statement": "theorem fuse_odd_quarter_turns : ∀ {Label : Type u_1} [inst : DecidableEq Label] [inst_1 : Fintype Label] (parity : Label → Bool) (quarter : ℝ)\n  {a b : ℤ},\n  Odd a →\n    Odd b →\n      ∃ c,\n        Even c ∧\n          QatlibQuantumCircuits.TCount20.gadget parity (↑a * quarter) *\n              QatlibQuantumCircuits.TCount20.gadget parity (↑b * quarter) =\n            QatlibQuantumCircuits.TCount20.gadget parity (↑c * quarter)",
+    "statement_sha256": "c199182c9f3ebcd762f139af0bd519a56417dcadd5dcaef557ef47f7ecdf822f"
   },
   "QatlibQuantumCircuits.TensorEncode20.compress_tensor": {
     "file": "QatlibQuantumCircuits/Papers/TensorEncode20/Compression.lean",
@@ -4381,6 +4605,70 @@
     ],
     "statement": "theorem remove_identity : ∀ {Input : Type u_1} {Output : Type u_2} (before : Matrix Bool Input ℂ) (after : Matrix Output Bool ℂ),\n  after * QatlibQuantumCircuits.Zx.wire (Complex.exp 0) * before = after * before",
     "statement_sha256": "31fa294d37dc93aca385da1c5bc727590424b0514976b69eccc18515b87020be"
+  },
+  "QatlibQuantumCircuits.ZxDerivative24.composition_hasDerivAt": {
+    "file": "QatlibQuantumCircuits/Papers/ZxDerivative24/CompositionDerivative.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxDerivative24.CompositionDerivative",
+    "note": "Differentiating the product of two parameterized matrix factors\ngives the sum of the two one-factor derivatives at every entry.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxDerivative24"
+      }
+    ],
+    "statement": "theorem composition_hasDerivAt : ∀ {I : Type u_1} {J : Type u_2} {K : Type u_3} [inst : Fintype J] (first : ℝ → Matrix I J ℂ) (second : ℝ → Matrix J K ℂ)\n  (first' : Matrix I J ℂ) (second' : Matrix J K ℂ) (point : ℝ),\n  (∀ (i : I) (j : J), HasDerivAt (fun t => first t i j) (first' i j) point) →\n    (∀ (j : J) (k : K), HasDerivAt (fun t => second t j k) (second' j k) point) →\n      ∀ (i : I) (k : K),\n        HasDerivAt (fun t => (first t * second t) i k) ((first' * second point + first point * second') i k) point",
+    "statement_sha256": "aaf9f19b19646582b4734a59ae374f7eb947159e72f551feb4e6e814661725fa"
+  },
+  "QatlibQuantumCircuits.ZxDerivative24.tensor_hasDerivAt": {
+    "file": "QatlibQuantumCircuits/Papers/ZxDerivative24/CompositionDerivative.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxDerivative24.CompositionDerivative",
+    "note": "The entrywise product rule also holds for parallel composition\nrepresented by a Kronecker product.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxDerivative24"
+      }
+    ],
+    "statement": "theorem tensor_hasDerivAt : ∀ {I₁ : Type u_1} {I₂ : Type u_2} {J₁ : Type u_3} {J₂ : Type u_4} (first : ℝ → Matrix I₁ J₁ ℂ)\n  (second : ℝ → Matrix I₂ J₂ ℂ) (first' : Matrix I₁ J₁ ℂ) (second' : Matrix I₂ J₂ ℂ) (point : ℝ),\n  (∀ (i : I₁) (j : J₁), HasDerivAt (fun t => first t i j) (first' i j) point) →\n    (∀ (i : I₂) (j : J₂), HasDerivAt (fun t => second t i j) (second' i j) point) →\n      ∀ (i₁ : I₁) (i₂ : I₂) (j₁ : J₁) (j₂ : J₂),\n        HasDerivAt (fun t => Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (first t) (second t) (i₁, i₂) (j₁, j₂))\n          ((Matrix.kroneckerMap (fun x1 x2 => x1 * x2) first' (second point) +\n              Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (first point) second')\n            (i₁, i₂) (j₁, j₂))\n          point",
+    "statement_sha256": "dd7219472b1c8c192b6cfd0eb856211d553553998b7748f7676abe6259297a2d"
+  },
+  "QatlibQuantumCircuits.ZxExtraction22.normalizedCounts_injective": {
+    "file": "QatlibQuantumCircuits/Papers/ZxExtraction22/CountAmplitudes.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxExtraction22.CountAmplitudes",
+    "note": "Different fractions produce distinct normalized pairs.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxExtraction22"
+      }
+    ],
+    "statement": "theorem normalizedCounts_injective : Function.Injective QatlibQuantumCircuits.ZxExtraction22.normalizedCounts",
+    "statement_sha256": "488e26febb5e4789b801c98040302721c185d48ce184ee6ff65ffc390430eb8d"
+  },
+  "QatlibQuantumCircuits.ZxExtraction22.recover_fraction": {
+    "file": "QatlibQuantumCircuits/Papers/ZxExtraction22/CountAmplitudes.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxExtraction22.CountAmplitudes",
+    "note": "The normalized amplitude pair determines the original fraction by\ndividing the second amplitude by their sum.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxExtraction22"
+      }
+    ],
+    "statement": "theorem recover_fraction : ∀ (fraction : ℝ),\n  (QatlibQuantumCircuits.ZxExtraction22.normalizedCounts fraction).2 /\n      ((QatlibQuantumCircuits.ZxExtraction22.normalizedCounts fraction).1 +\n        (QatlibQuantumCircuits.ZxExtraction22.normalizedCounts fraction).2) =\n    fraction",
+    "statement_sha256": "e8f21520930152a7d54c0c15c06e66f7704847164abc411c3b45a05e96242317"
   },
   "QatlibQuantumCircuits.ZxFlow26.signed_web_comp": {
     "file": "QatlibQuantumCircuits/Papers/ZxFlow26/WebComposition.lean",

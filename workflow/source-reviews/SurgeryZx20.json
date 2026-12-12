@@ -1,0 +1,74 @@
+{
+  "paper_id": "SurgeryZx20",
+  "source_sha256": "12eff8827a4f8c55e7e679041f97671b1fb8bc9a89765c105f5ca0f53217419f",
+  "library_commit": "150819fb3be4773176a961438fcb05a1fc946cd0",
+  "consumer": "verification/Batch19Consumer.lean",
+  "source_version": "1704.08670v4",
+  "dimensions": {
+    "math": {
+      "target": "The smooth split copies the logical computational label and the positive smooth merge reverses it on that copied subspace. The source models logical operations and byproducts in the ZX calculus and uses these semantics to analyze implementations.",
+      "boundary": "Lemma 1 and Corollary 2, smooth split and positive merge. The exact logical copy matrix composed with its adjoint in merge-after-split order is identity. The opposite composition is the projector onto equal computational bits. The physical code protocol and rough and negative branches remain open. Theorem 5 and lattice-surgery constructions. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SurgeryZx20.merge_after_split": {
+              "coverage": "restricted",
+              "note": "The exact logical copy matrix composed with its adjoint in merge-after-split order is identity."
+            },
+            "QatlibQuantumCircuits.SurgeryZx20.split_after_merge": {
+              "coverage": "restricted",
+              "note": "The opposite composition is the projector onto equal computational bits. The physical code protocol and rough and negative branches remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source identifies an exact logical semantics and analyzes examples without asserting asymptotic circuit bounds.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The smooth split copies the logical computational label and the positive smooth merge reverses it on that copied subspace. The source models logical operations and byproducts in the ZX calculus and uses these semantics to analyze implementations.",
+      "boundary": "Lemma 1 and Corollary 2, smooth split and positive merge. The exact logical copy matrix composed with its adjoint in merge-after-split order is identity. The opposite composition is the projector onto equal computational bits. The physical code protocol and rough and negative branches remain open. Theorem 5 and lattice-surgery constructions. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SurgeryZx20.merge_after_split": {
+              "coverage": "restricted",
+              "note": "The exact logical copy matrix composed with its adjoint in merge-after-split order is identity."
+            },
+            "QatlibQuantumCircuits.SurgeryZx20.split_after_merge": {
+              "coverage": "restricted",
+              "note": "The opposite composition is the projector onto equal computational bits. The physical code protocol and rough and negative branches remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source models logical operations and byproducts in the ZX calculus and uses these semantics to analyze implementations.",
+      "boundary": "Theorem 5 and lattice-surgery constructions. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
