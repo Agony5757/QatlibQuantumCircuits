@@ -73,6 +73,27 @@
     "title": "A meet-in-the-middle algorithm for fast synthesis of depth-optimal quantum circuits",
     "year": "2013"
   },
+  "DiffuseSynth25": {
+    "arxiv_id": "2506.01666",
+    "authors": [
+      "Florian Fürrutter",
+      "Zohim Chandani",
+      "Ikko Hamamura",
+      "Hans J. Briegel",
+      "Gorka Muñoz-Gil"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1088/2632-2153/ae5b21",
+    "file": "metadata/papers/DiffuseSynth25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.DiffuseSynth25.Infidelity"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Synthesis of discrete-continuous quantum circuits with multimodal diffusion models",
+    "year": "2026"
+  },
   "ExactCT14": {
     "arxiv_id": "1408.6202",
     "authors": [
@@ -149,5 +170,131 @@
     "theorems": 2,
     "title": "HOPPS: Hardware-Aware Optimal Phase Polynomial Synthesis with Blockwise Optimization for Quantum Circuits",
     "year": "2025"
+  },
+  "LinearCnot03": {
+    "arxiv_id": "quant-ph/0302002",
+    "authors": [
+      "K. N. Patel",
+      "I. L. Markov",
+      "J. P. Hayes"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/LinearCnot03.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.LinearCnot03.Counting"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Efficient Synthesis of Linear Reversible Circuits",
+    "year": "2003"
+  },
+  "ModelCount25": {
+    "arxiv_id": "2508.00416",
+    "authors": [
+      "Dekel Zak",
+      "Jingyi Mei",
+      "Jean-Marie Lagniez",
+      "Alfons Laarman"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/ModelCount25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ModelCount25.CyclicTrace"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Reducing Quantum Circuit Synthesis to #SAT",
+    "year": "2025"
+  },
+  "ParityNet21": {
+    "arxiv_id": "2104.00934",
+    "authors": [
+      "Vivien Vandaele",
+      "Simon Martiel",
+      "Timothée Goubault de Brugière"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1088/2058-9565/ac5a0e",
+    "file": "metadata/papers/ParityNet21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ParityNet21.RowCost"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Phase polynomials synthesis algorithms for NISQ architectures and beyond",
+    "year": "2021"
+  },
+  "RoutedPhase20": {
+    "arxiv_id": "2004.06052",
+    "authors": [
+      "Arianne Meijer-van de Griend",
+      "Ross Duncan"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.4204/eptcs.394.8",
+    "file": "metadata/papers/RoutedPhase20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RoutedPhase20.GadgetConjugation"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Architecture-Aware Synthesis of Phase Polynomials for NISQ Devices",
+    "year": "2023"
+  },
+  "TokenCnot20": {
+    "arxiv_id": "2011.06760",
+    "authors": [
+      "Yao Tang"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/TokenCnot20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.TokenCnot20.OutputMapping"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Efficient CNOT Synthesis for NISQ Devices",
+    "year": "2020"
+  },
+  "WelchDiag14": {
+    "arxiv_id": "1412.5608",
+    "authors": [
+      "Jonathan Welch",
+      "Alex Bocharov",
+      "Krysta M. Svore"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/WelchDiag14.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.WelchDiag14.IntervalEntangler"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Efficient Approximation of Diagonal Unitaries over the Clifford+T Basis",
+    "year": "2015"
+  },
+  "XySynthesis23": {
+    "arxiv_id": "2309.11051",
+    "authors": [
+      "Ge Bai",
+      "Iman Marvian"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1088/2058-9565/ad53fa",
+    "file": "metadata/papers/XySynthesis23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.XySynthesis23.EnergyBlocks"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Synthesis of Energy-Conserving Quantum Circuits with XY interaction",
+    "year": "2024"
   }
 }

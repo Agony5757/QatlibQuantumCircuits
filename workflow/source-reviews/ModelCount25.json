@@ -1,0 +1,79 @@
+{
+  "paper_id": "ModelCount25",
+  "source_sha256": "675e0e9a65327a40298bc219dbf19de26a5b591157a6840db23fbe6967e97cc9",
+  "library_commit": "39bec6a54824b8cd1c4a164e68724aed4a3c3dc6",
+  "consumer": "verification/Batch02Consumer.lean",
+  "source_version": "2508.00416v2",
+  "dimensions": {
+    "math": {
+      "target": "Closing a circuit's weighted computational-basis encoding by identifying its boundary basis states with an identity gives its trace; the trace magnitude characterizes identity up to global phase for unitary circuits. The maximum weighted encoding solves depth-constrained exact synthesis and approximate synthesis with a fidelity threshold.",
+      "boundary": "§4, Theorem 5 Eq. (5) and Appendix A.1, computational-basis case. For two arbitrary finite complex transition matrices, summing over matching endpoint and intermediate labels computes the trace of their product. The clause-level encoding and unitary saturation argument remain open. Using the identity as the second transition specializes the closed sum to the trace of the first transition. §4, Proposition 8; §5, Theorem 10 and Proposition 11; Appendix A.2. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ModelCount25.closedWeight_eq_trace": {
+              "coverage": "restricted",
+              "note": "For two arbitrary finite complex transition matrices, summing over matching endpoint and intermediate labels computes the trace of their product. The clause-level encoding and unitary saturation argument remain open."
+            },
+            "QatlibQuantumCircuits.ModelCount25.identity_closure": {
+              "coverage": "restricted",
+              "note": "Using the identity as the second transition specializes the closed sum to the trace of the first transition."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The paper proves a reduction and evaluates solver scalability empirically. It gives no asymptotic bound for the exact or approximate synthesis procedure.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Closing a circuit's weighted computational-basis encoding by identifying its boundary basis states with an identity gives its trace; the trace magnitude characterizes identity up to global phase for unitary circuits. The maximum weighted encoding solves depth-constrained exact synthesis and approximate synthesis with a fidelity threshold.",
+      "boundary": "§4, Theorem 5 Eq. (5) and Appendix A.1, computational-basis case. For two arbitrary finite complex transition matrices, summing over matching endpoint and intermediate labels computes the trace of their product. The clause-level encoding and unitary saturation argument remain open. Using the identity as the second transition specializes the closed sum to the trace of the first transition. §4, Proposition 8; §5, Theorem 10 and Proposition 11; Appendix A.2. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ModelCount25.closedWeight_eq_trace": {
+              "coverage": "restricted",
+              "note": "For two arbitrary finite complex transition matrices, summing over matching endpoint and intermediate labels computes the trace of their product. The clause-level encoding and unitary saturation argument remain open."
+            },
+            "QatlibQuantumCircuits.ModelCount25.identity_closure": {
+              "coverage": "restricted",
+              "note": "Using the identity as the second transition specializes the closed sum to the trace of the first transition."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The maximum weighted encoding solves depth-constrained exact synthesis and approximate synthesis with a fidelity threshold. The benchmarks compare solver runtime, scalability and resulting synthesis depths for the tested encodings.",
+      "boundary": "§4, Proposition 8; §5, Theorem 10 and Proposition 11; Appendix A.2. The stated source obligation remains open. §7, experimental evaluation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "paper_id": "WelchDiag14",
+  "source_sha256": "169725ee5aca97af616c15fa8109227af8853014d0147d80cb7db197edba2e18",
+  "library_commit": "39bec6a54824b8cd1c4a164e68724aed4a3c3dc6",
+  "consumer": "verification/Batch02Consumer.lean",
+  "source_version": "1412.5608v4",
+  "dimensions": {
+    "math": {
+      "target": "A zero-width activation interval acts as the identity, and gates for adjacent half-open intervals compose to the gate for their union. Aligned intervals break into multiply controlled X gates and signed decompositions, yielding a bound on the entangler's non-Clifford implementation cost. For k distinct phases, the algorithm approximates the diagonal unitary at the desired precision with a T-count bound made of a k-logarithmic rotation term and an entanglement cost.",
+      "boundary": "§4.2, Eq. (18) and Propositions 2–3. A zero-width activation interval fixes every basis label and target bit for any finite control register. For all ordered endpoints, composition is the union interval on every control basis label and binary target bit, including degenerate intervals. §4.2, Lemmas 4 and 7; §4.3, CED2. The stated source obligation remains open. §§1, 4–5. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.WelchDiag14.entangle_empty": {
+              "coverage": "full",
+              "note": "A zero-width activation interval fixes every basis label and target bit for any finite control register."
+            },
+            "QatlibQuantumCircuits.WelchDiag14.entangle_adjacent": {
+              "coverage": "full",
+              "note": "For all ordered endpoints, composition is the union interval on every control basis label and binary target bit, including degenerate intervals."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "For k distinct phases, the algorithm approximates the diagonal unitary at the desired precision with a T-count bound made of a k-logarithmic rotation term and an entanglement cost.",
+      "boundary": "§§1, 4–5. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A zero-width activation interval acts as the identity, and gates for adjacent half-open intervals compose to the gate for their union. Aligned intervals break into multiply controlled X gates and signed decompositions, yielding a bound on the entangler's non-Clifford implementation cost. For k distinct phases, the algorithm approximates the diagonal unitary at the desired precision with a T-count bound made of a k-logarithmic rotation term and an entanglement cost.",
+      "boundary": "§4.2, Eq. (18) and Propositions 2–3. A zero-width activation interval fixes every basis label and target bit for any finite control register. For all ordered endpoints, composition is the union interval on every control basis label and binary target bit, including degenerate intervals. §4.2, Lemmas 4 and 7; §4.3, CED2. The stated source obligation remains open. §§1, 4–5. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.WelchDiag14.entangle_empty": {
+              "coverage": "full",
+              "note": "A zero-width activation interval fixes every basis label and target bit for any finite control register."
+            },
+            "QatlibQuantumCircuits.WelchDiag14.entangle_adjacent": {
+              "coverage": "full",
+              "note": "For all ordered endpoints, composition is the union interval on every control basis label and binary target bit, including degenerate intervals."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Aligned intervals break into multiply controlled X gates and signed decompositions, yielding a bound on the entangler's non-Clifford implementation cost. For k distinct phases, the algorithm approximates the diagonal unitary at the desired precision with a T-count bound made of a k-logarithmic rotation term and an entanglement cost.",
+      "boundary": "§4.2, Lemmas 4 and 7; §4.3, CED2. The stated source obligation remains open. §§1, 4–5. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

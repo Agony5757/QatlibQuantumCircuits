@@ -206,6 +206,38 @@
     "statement": "theorem split_iff : ∀ {G : Type u_1} [inst : Group G] (layers : Set G) (d e : ℕ) (U : G),\n  U ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers (d + e) ↔\n    ∃ V ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers d,\n      ∃ W ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers e, V⁻¹ * U = W",
     "statement_sha256": "87b668aff35edec97e3fd03d3619621654136e4ef11acd404efa4dc4d78b21c8"
   },
+  "QatlibQuantumCircuits.DiffuseSynth25.infidelity_one": {
+    "file": "QatlibQuantumCircuits/Papers/DiffuseSynth25/Infidelity.lean",
+    "module": "QatlibQuantumCircuits.Papers.DiffuseSynth25.Infidelity",
+    "note": "An identity relative transition on a nonempty basis has zero compilation infidelity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DiffuseSynth25"
+      }
+    ],
+    "statement": "theorem infidelity_one : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] [Nonempty ι],\n  QatlibQuantumCircuits.DiffuseSynth25.infidelity 1 = 0",
+    "statement_sha256": "76b6e43899701a591299a7a200845d8522cd5027e48f30e80ff1f1fd8f8e18d4"
+  },
+  "QatlibQuantumCircuits.DiffuseSynth25.infidelity_phase": {
+    "file": "QatlibQuantumCircuits/Papers/DiffuseSynth25/Infidelity.lean",
+    "module": "QatlibQuantumCircuits.Papers.DiffuseSynth25.Infidelity",
+    "note": "A scalar of unit squared norm leaves the trace infidelity unchanged.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DiffuseSynth25"
+      }
+    ],
+    "statement": "theorem infidelity_phase : ∀ {ι : Type u_1} [inst : Fintype ι] (relative : Matrix ι ι ℂ) (phase : ℂ),\n  Complex.normSq phase = 1 →\n    QatlibQuantumCircuits.DiffuseSynth25.infidelity (phase • relative) =\n      QatlibQuantumCircuits.DiffuseSynth25.infidelity relative",
+    "statement_sha256": "7c0cbb52f3055f94ddd1fa37c88c39199a4c54e631f57cf6f20ff9a5b72ef382"
+  },
   "QatlibQuantumCircuits.ExactCT14.hadamard_reduction": {
     "file": "QatlibQuantumCircuits/Papers/ExactCT14/HadamardReduction.lean",
     "module": "QatlibQuantumCircuits.Papers.ExactCT14.HadamardReduction",
@@ -333,5 +365,213 @@
     ],
     "statement": "theorem extract_correct : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.Hopps25.Gate V))\n  (A : Matrix V V (ZMod 2)) (x : V → ZMod 2) (a : ℝ),\n  QatlibQuantumCircuits.Hopps25.run gs (A.mulVec x, a) =\n    ((QatlibQuantumCircuits.Hopps25.extract gs A).1.mulVec x,\n      a + QatlibQuantumCircuits.Hopps25.evalTerms (QatlibQuantumCircuits.Hopps25.extract gs A).2 x)",
     "statement_sha256": "ef86ea295d7adbb70af2fa72f78c93604181196ef0827eacf17a2f39aa759d5a"
+  },
+  "QatlibQuantumCircuits.LinearCnot03.padded_count": {
+    "file": "QatlibQuantumCircuits/Papers/LinearCnot03/Counting.lean",
+    "module": "QatlibQuantumCircuits.Papers.LinearCnot03.Counting",
+    "note": "Any finite transformation set covered by these padded words has at most\n`(card G + 1)^d` elements, with the extra letter used for padding.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "LinearCnot03"
+      }
+    ],
+    "statement": "theorem padded_count : ∀ {G : Type u_2} {M : Type u_3} [inst : Fintype G] [inst_1 : Fintype M] [inst_2 : Monoid M] (gate : G → M) (d : ℕ),\n  Function.Surjective (QatlibQuantumCircuits.LinearCnot03.paddedRun gate) → Fintype.card M ≤ (Fintype.card G + 1) ^ d",
+    "statement_sha256": "941fec0f39ba3b7ea42b79f7a62858f04ad91ce3045394e030bf31135691c04c"
+  },
+  "QatlibQuantumCircuits.LinearCnot03.synthesize_reverse": {
+    "file": "QatlibQuantumCircuits/Papers/LinearCnot03/Counting.lean",
+    "module": "QatlibQuantumCircuits.Papers.LinearCnot03.Counting",
+    "note": "Reversing an elimination word that reduces a binary matrix to the identity synthesizes it.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LinearCnot03"
+      }
+    ],
+    "statement": "theorem synthesize_reverse : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V))\n  (A : Matrix V V (ZMod 2)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A = 1 →\n    QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse = A",
+    "statement_sha256": "7345663b4ab944fd7bef1f3fd0ac27f7aebe5dff8aaa4f0510c506fb3dadf3c0"
+  },
+  "QatlibQuantumCircuits.ModelCount25.closedWeight_eq_trace": {
+    "file": "QatlibQuantumCircuits/Papers/ModelCount25/CyclicTrace.lean",
+    "module": "QatlibQuantumCircuits.Papers.ModelCount25.CyclicTrace",
+    "note": "The weighted sum over closed paths agrees with the trace of the corresponding composition.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ModelCount25"
+      }
+    ],
+    "statement": "theorem closedWeight_eq_trace : ∀ {ι : Type u_1} [inst : Fintype ι] (A B : Matrix ι ι ℂ),\n  QatlibQuantumCircuits.ModelCount25.closedWeight A B = (A * B).trace",
+    "statement_sha256": "07c380e1157ceed093538af3450a5e45753c67fd7365ecbe564bcaa22d52eb29"
+  },
+  "QatlibQuantumCircuits.ModelCount25.identity_closure": {
+    "file": "QatlibQuantumCircuits/Papers/ModelCount25/CyclicTrace.lean",
+    "module": "QatlibQuantumCircuits.Papers.ModelCount25.CyclicTrace",
+    "note": "Choosing an identity closure yields the trace of the circuit transition matrix itself.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ModelCount25"
+      }
+    ],
+    "statement": "theorem identity_closure : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (A : Matrix ι ι ℂ),\n  QatlibQuantumCircuits.ModelCount25.closedWeight A 1 = A.trace",
+    "statement_sha256": "4af0f9084ac2a6f8bee7bbc2f688944f2abec431b7a74d9a15c020a521c26105"
+  },
+  "QatlibQuantumCircuits.ParityNet21.weight_delta": {
+    "file": "QatlibQuantumCircuits/Papers/ParityNet21/RowCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParityNet21.RowCost",
+    "note": "After one CNOT, the total of any integer-valued row weight changes by\nthe new target-row weight minus the previous target-row weight.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParityNet21"
+      }
+    ],
+    "statement": "theorem weight_delta : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {J : Type u_2} (weight : (J → ZMod 2) → ℤ)\n  (A : Matrix V J (ZMod 2)) (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  ∑ i, weight ((g.parity * A) i) = ∑ i, weight (A i) + (weight (A g.target + A g.control) - weight (A g.target))",
+    "statement_sha256": "fab65d9db310274c73b8ac61114267d12e0e02315b20291a87fc2563b9fa3eff"
+  },
+  "QatlibQuantumCircuits.RoutedPhase20.commute_gadget": {
+    "file": "QatlibQuantumCircuits/Papers/RoutedPhase20/GadgetConjugation.lean",
+    "module": "QatlibQuantumCircuits.Papers.RoutedPhase20.GadgetConjugation",
+    "note": "When a phase gadget moves before a CNOT, its control coefficient is toggled\nby its target coefficient. The parity, and hence the angle applied, is preserved.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RoutedPhase20"
+      }
+    ],
+    "statement": "theorem commute_gadget : ∀ {V : Type u_1} [inst : DecidableEq V] [inst_1 : Fintype V] (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V)\n  (r x : V → ZMod 2), r ⬝ᵥ g.parity.mulVec x = Function.update r g.control (r g.control + r g.target) ⬝ᵥ x",
+    "statement_sha256": "710b34c357be18a54894650cdb3b42c2766b14afd7647717ba703914a97e171a"
+  },
+  "QatlibQuantumCircuits.RoutedPhase20.transpose_parity": {
+    "file": "QatlibQuantumCircuits/Papers/RoutedPhase20/GadgetConjugation.lean",
+    "module": "QatlibQuantumCircuits.Papers.RoutedPhase20.GadgetConjugation",
+    "note": "The transpose of a CNOT parity matrix is the parity matrix with the two roles reversed.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RoutedPhase20"
+      }
+    ],
+    "statement": "theorem transpose_parity : ∀ {V : Type u_1} [inst : DecidableEq V] (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  g.parity.transpose = { control := g.target, target := g.control, distinct := ⋯ }.parity",
+    "statement_sha256": "7c70364ec9d5249562606d6132dbedb0245d42e4bd8ea7cc1de04b6f0b396d7b"
+  },
+  "QatlibQuantumCircuits.TokenCnot20.reverse_routing": {
+    "file": "QatlibQuantumCircuits/Papers/TokenCnot20/OutputMapping.lean",
+    "module": "QatlibQuantumCircuits.Papers.TokenCnot20.OutputMapping",
+    "note": "If elimination gates transform the target parity into identity rows in order `p`,\nthe reverse circuit maps the relabelled input to the original target output.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TokenCnot20"
+      }
+    ],
+    "statement": "theorem reverse_routing : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V))\n  (A : Matrix V V (ZMod 2)) (p : Equiv.Perm V),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A = Matrix.submatrix 1 (⇑p) id →\n    ∀ (x : V → ZMod 2), (QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse).mulVec (x ∘ ⇑p) = A.mulVec x",
+    "statement_sha256": "6fad9ff9fdf989bd8c6cf183d8ff0d70d1bee2b903394e1a1c08c1c752fde6ed"
+  },
+  "QatlibQuantumCircuits.TokenCnot20.row_relabel": {
+    "file": "QatlibQuantumCircuits/Papers/TokenCnot20/OutputMapping.lean",
+    "module": "QatlibQuantumCircuits.Papers.TokenCnot20.OutputMapping",
+    "note": "Relabelling rows of a binary parity matrix permutes the output coordinates.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TokenCnot20"
+      }
+    ],
+    "statement": "theorem row_relabel : ∀ {V : Type u_1} [inst : Fintype V] (A : Matrix V V (ZMod 2)) (p : Equiv.Perm V) (x : V → ZMod 2),\n  (A.submatrix (⇑p) id).mulVec x = A.mulVec x ∘ ⇑p",
+    "statement_sha256": "0b7d855338216c8f92f6fb73b89bdd075a39fe0e3b1f386db531d8f3c476e003"
+  },
+  "QatlibQuantumCircuits.TokenCnot20.transpose_reduction": {
+    "file": "QatlibQuantumCircuits/Papers/TokenCnot20/OutputMapping.lean",
+    "module": "QatlibQuantumCircuits.Papers.TokenCnot20.OutputMapping",
+    "note": "Reducing the transpose to a permutation gives the transposed reverse word\nfor the target with output rows permuted.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TokenCnot20"
+      }
+    ],
+    "statement": "theorem transpose_reduction : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V))\n  (A P : Matrix V V (ZMod 2)),\n  P.transpose * P = 1 →\n    QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A.transpose = P.transpose →\n      (QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse).transpose = P.transpose * A",
+    "statement_sha256": "c7442318506ddd112d2780823665909208b4bb09227c655da70180306c7a7f37"
+  },
+  "QatlibQuantumCircuits.WelchDiag14.entangle_adjacent": {
+    "file": "QatlibQuantumCircuits/Papers/WelchDiag14/IntervalEntangler.lean",
+    "module": "QatlibQuantumCircuits.Papers.WelchDiag14.IntervalEntangler",
+    "note": "Consecutive half-open activation intervals concatenate when their endpoints are ordered.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WelchDiag14"
+      }
+    ],
+    "statement": "theorem entangle_adjacent : ∀ {m p q r : ℕ},\n  p ≤ q →\n    q ≤ r →\n      ∀ (s : Fin m × ZMod 2),\n        QatlibQuantumCircuits.WelchDiag14.entangle p q (QatlibQuantumCircuits.WelchDiag14.entangle q r s) =\n          QatlibQuantumCircuits.WelchDiag14.entangle p r s",
+    "statement_sha256": "e08f41c40c719137a65fc2752abc6d30f15d81d9f79ef46421514294080b7ad9"
+  },
+  "QatlibQuantumCircuits.WelchDiag14.entangle_empty": {
+    "file": "QatlibQuantumCircuits/Papers/WelchDiag14/IntervalEntangler.lean",
+    "module": "QatlibQuantumCircuits.Papers.WelchDiag14.IntervalEntangler",
+    "note": "An empty activation interval gives the identity on all basis labels.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WelchDiag14"
+      }
+    ],
+    "statement": "theorem entangle_empty : ∀ {m : ℕ} (p : ℕ) (s : Fin m × ZMod 2), QatlibQuantumCircuits.WelchDiag14.entangle p p s = s",
+    "statement_sha256": "003fe1201e54f2f21029fa89c96994856d21986724532971486ed13ef28db0c7"
+  },
+  "QatlibQuantumCircuits.XySynthesis23.commute_iff_blocks": {
+    "file": "QatlibQuantumCircuits/Papers/XySynthesis23/EnergyBlocks.lean",
+    "module": "QatlibQuantumCircuits.Papers.XySynthesis23.EnergyBlocks",
+    "note": "Commuting with the diagonal weight operator is equivalent to having zero matrix entries\nbetween distinct weight sectors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "XySynthesis23"
+      }
+    ],
+    "statement": "theorem commute_iff_blocks : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (w : ι → ℕ) (U : Matrix ι ι ℂ),\n  QatlibQuantumCircuits.XySynthesis23.numberOp w * U = U * QatlibQuantumCircuits.XySynthesis23.numberOp w ↔\n    ∀ (i j : ι), w i ≠ w j → U i j = 0",
+    "statement_sha256": "9904fafc5a661b5e008c5e5525b1c9dffe774a29786d1c329113e5b775ed1174"
   }
 }

@@ -1,0 +1,74 @@
+{
+  "paper_id": "DiffuseSynth25",
+  "source_sha256": "66a1fbebb09c71c1a036fae9ae1272d31d9a46ba4a094c33d7b45e66e693e6fd",
+  "library_commit": "39bec6a54824b8cd1c4a164e68724aed4a3c3dc6",
+  "consumer": "verification/Batch02Consumer.lean",
+  "source_version": "2506.01666v3",
+  "dimensions": {
+    "math": {
+      "target": "Normalized squared trace overlap defines unitary compilation infidelity and yields zero for equality up to a global phase. The multimodal diffusion objective trains gate-type and continuous-parameter denoisers with separate noise schedules.",
+      "boundary": "§II.A, Eq. (1). The Eq. (1) objective is invariant when the relative transition matrix is scaled by a complex scalar of unit squared norm. A nonempty basis has zero normalized trace infidelity at the identity relative transition. The general unitary bound 0 ≤ I ≤ 1 remains open. §III and Appendix A. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DiffuseSynth25.infidelity_phase": {
+              "coverage": "restricted",
+              "note": "The Eq. (1) objective is invariant when the relative transition matrix is scaled by a complex scalar of unit squared norm."
+            },
+            "QatlibQuantumCircuits.DiffuseSynth25.infidelity_one": {
+              "coverage": "restricted",
+              "note": "A nonempty basis has zero normalized trace infidelity at the identity relative transition. The general unitary bound 0 ≤ I ≤ 1 remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The scaling analysis uses finite experimental sweeps. The paper gives no asymptotic bound for the learned compilation system.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Normalized squared trace overlap defines unitary compilation infidelity and yields zero for equality up to a global phase. The multimodal diffusion objective trains gate-type and continuous-parameter denoisers with separate noise schedules.",
+      "boundary": "§II.A, Eq. (1). The Eq. (1) objective is invariant when the relative transition matrix is scaled by a complex scalar of unit squared norm. A nonempty basis has zero normalized trace infidelity at the identity relative transition. The general unitary bound 0 ≤ I ≤ 1 remains open. §III and Appendix A. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DiffuseSynth25.infidelity_phase": {
+              "coverage": "restricted",
+              "note": "The Eq. (1) objective is invariant when the relative transition matrix is scaled by a complex scalar of unit squared norm."
+            },
+            "QatlibQuantumCircuits.DiffuseSynth25.infidelity_one": {
+              "coverage": "restricted",
+              "note": "A nonempty basis has zero normalized trace infidelity at the identity relative transition. The general unitary bound 0 ≤ I ≤ 1 remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The experiments compare gate counts, process infidelity, runtime and finite-size scaling under the specified training and noise conditions.",
+      "boundary": "§IV, including the scaling analysis. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

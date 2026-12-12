@@ -122,19 +122,24 @@ def main():
     mode.add_argument("--check", action="store_true")
     mode.add_argument("--list", action="store_true")
     mode.add_argument("--download", type=Path, metavar="DIRECTORY")
-    parser.add_argument("--batch", type=int, default=1)
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument("--batch", type=int, default=1)
+    selection.add_argument("--latest", action="store_true", help="select the latest frozen batch")
     args = parser.parse_args()
     try:
         intake, batches, locked = validate()
         if args.check:
             print(f"INTAKE_OK works={intake['works']} batches={len(batches)} frozen={sum(map(len, locked.values()))}")
             return
-        rows = locked.get(args.batch)
-        if args.batch not in batches:
-            parser.error(f"unknown paper batch {args.batch}")
+        if args.latest and not locked:
+            parser.error("there are no frozen batches")
+        batch = max(locked) if args.latest else args.batch
+        rows = locked.get(batch)
+        if batch not in batches:
+            parser.error(f"unknown paper batch {batch}")
         if args.list:
             if rows is None:
-                for r in batches[args.batch]:
+                for r in batches[batch]:
                     print(f'{r["assigned_field"]} #{r["field_ordinal"]}\t{r["arxiv_id"]}\t{r["title"]}\tversion pending')
             else:
                 for r in rows:
@@ -142,7 +147,7 @@ def main():
                           f'{r["qatlas_id"]}\t{r["source_pdf_sha256"]}\t{r["title"]}')
             return
         if rows is None:
-            parser.error(f"batch {args.batch} has no frozen source versions")
+            parser.error(f"batch {batch} has no frozen source versions")
         if subprocess.check_output([CLI, "--version"], text=True).strip() != f"{CLI} {CLI_VERSION}":
             parser.error(f"install qatlas-cli=={CLI_VERSION}")
         args.download.mkdir(parents=True, exist_ok=True)

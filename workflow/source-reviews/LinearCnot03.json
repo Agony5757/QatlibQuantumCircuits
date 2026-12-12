@@ -1,0 +1,103 @@
+{
+  "paper_id": "LinearCnot03",
+  "source_sha256": "1660849096940d516894e0038881cc1a793bb11c8be5957342e9d7946c969cb7",
+  "library_commit": "39bec6a54824b8cd1c4a164e68724aed4a3c3dc6",
+  "consumer": "verification/Batch02Consumer.lean",
+  "source_version": "quant-ph/0302002v1",
+  "dimensions": {
+    "math": {
+      "target": "An identity-reducing sequence of elementary binary row additions can be reversed to synthesize the original linear map. Counting CNOT words padded with the identity bounds the number of reachable transformations and gives a worst-case Ω(n²/log n) gate lower bound. Block elimination achieves an asymptotically matching gate upper bound of O(n²/log n) for arbitrary invertible binary matrices.",
+      "boundary": "§2, elimination decomposition. For every square binary matrix and every word reducing it to the identity, the reverse word has the original matrix as its parity. §2, Lemma 1 and Eqs. (1)–(2). Surjective evaluation of fixed-length padded words gives the finite alphabet-power inequality. The size of the reversible matrix group and the step to the logarithmic CNOT lower bound remain open. §§3–5, Theorem 1. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.LinearCnot03.synthesize_reverse": {
+              "coverage": "full",
+              "note": "For every square binary matrix and every word reducing it to the identity, the reverse word has the original matrix as its parity."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.LinearCnot03.padded_count": {
+              "coverage": "restricted",
+              "note": "Surjective evaluation of fixed-length padded words gives the finite alphabet-power inequality. The size of the reversible matrix group and the step to the logarithmic CNOT lower bound remain open."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Counting CNOT words padded with the identity bounds the number of reachable transformations and gives a worst-case Ω(n²/log n) gate lower bound. Block elimination achieves an asymptotically matching gate upper bound of O(n²/log n) for arbitrary invertible binary matrices.",
+      "boundary": "§2, Lemma 1 and Eqs. (1)–(2). Surjective evaluation of fixed-length padded words gives the finite alphabet-power inequality. The size of the reversible matrix group and the step to the logarithmic CNOT lower bound remain open. §§3–5, Theorem 1. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.LinearCnot03.padded_count": {
+              "coverage": "restricted",
+              "note": "Surjective evaluation of fixed-length padded words gives the finite alphabet-power inequality. The size of the reversible matrix group and the step to the logarithmic CNOT lower bound remain open."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "An identity-reducing sequence of elementary binary row additions can be reversed to synthesize the original linear map. Block elimination achieves an asymptotically matching gate upper bound of O(n²/log n) for arbitrary invertible binary matrices.",
+      "boundary": "§2, elimination decomposition. For every square binary matrix and every word reducing it to the identity, the reverse word has the original matrix as its parity. §§3–5, Theorem 1. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.LinearCnot03.synthesize_reverse": {
+              "coverage": "full",
+              "note": "For every square binary matrix and every word reducing it to the identity, the reverse word has the original matrix as its parity."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Counting CNOT words padded with the identity bounds the number of reachable transformations and gives a worst-case Ω(n²/log n) gate lower bound. Block elimination achieves an asymptotically matching gate upper bound of O(n²/log n) for arbitrary invertible binary matrices.",
+      "boundary": "§2, Lemma 1 and Eqs. (1)–(2). Surjective evaluation of fixed-length padded words gives the finite alphabet-power inequality. The size of the reversible matrix group and the step to the logarithmic CNOT lower bound remain open. §§3–5, Theorem 1. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.LinearCnot03.padded_count": {
+              "coverage": "restricted",
+              "note": "Surjective evaluation of fixed-length padded words gives the finite alphabet-power inequality. The size of the reversible matrix group and the step to the logarithmic CNOT lower bound remain open."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

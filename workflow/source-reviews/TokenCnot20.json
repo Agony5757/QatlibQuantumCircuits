@@ -1,0 +1,94 @@
+{
+  "paper_id": "TokenCnot20",
+  "source_sha256": "2702658fbd7c3f58f78c1e723f2c1000eb6a002fed0c30ca5b4f291c75bca082",
+  "library_commit": "39bec6a54824b8cd1c4a164e68724aed4a3c3dc6",
+  "consumer": "verification/Batch02Consumer.lean",
+  "source_version": "2011.06760v1",
+  "dimensions": {
+    "math": {
+      "target": "Reducing the transpose of the target parity matrix to the transpose of an output permutation yields a circuit for the left-permuted target. The token-reduction procedure uses graph-constrained row additions and swaps; its unconstrained row-graph decomposition has an O(n²) node-addition bound.",
+      "boundary": "§III.A, Theorems III.1–2. For an orthogonal permutation matrix and a supplied transposed elimination word, the transpose of its reverse parity equals the left-permuted target. Construction and scheduling of a legal word are separate. For a supplied elimination to permuted identity rows, the reverse circuit acts on a correspondingly relabelled binary input. §IV, Algorithm 3 and Theorems IV.1–2. The stated source obligation remains open. Permuting matrix rows permutes output coordinates for every binary basis label; this is the semantics of a changed output ordering.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TokenCnot20.transpose_reduction": {
+              "coverage": "restricted",
+              "note": "For an orthogonal permutation matrix and a supplied transposed elimination word, the transpose of its reverse parity equals the left-permuted target. Construction and scheduling of a legal word are separate."
+            },
+            "QatlibQuantumCircuits.TokenCnot20.reverse_routing": {
+              "coverage": "restricted",
+              "note": "For a supplied elimination to permuted identity rows, the reverse circuit acts on a correspondingly relabelled binary input."
+            },
+            "QatlibQuantumCircuits.TokenCnot20.row_relabel": {
+              "coverage": "restricted",
+              "note": "Permuting matrix rows permutes output coordinates for every binary basis label; this is the semantics of a changed output ordering."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The token-reduction procedure uses graph-constrained row additions and swaps; its unconstrained row-graph decomposition has an O(n²) node-addition bound.",
+      "boundary": "§IV, Algorithm 3 and Theorems IV.1–2. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Reducing the transpose of the target parity matrix to the transpose of an output permutation yields a circuit for the left-permuted target. The token-reduction procedure uses graph-constrained row additions and swaps; its unconstrained row-graph decomposition has an O(n²) node-addition bound.",
+      "boundary": "§III.A, Theorems III.1–2. For an orthogonal permutation matrix and a supplied transposed elimination word, the transpose of its reverse parity equals the left-permuted target. Construction and scheduling of a legal word are separate. For a supplied elimination to permuted identity rows, the reverse circuit acts on a correspondingly relabelled binary input. §IV, Algorithm 3 and Theorems IV.1–2. The stated source obligation remains open. Permuting matrix rows permutes output coordinates for every binary basis label; this is the semantics of a changed output ordering.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TokenCnot20.transpose_reduction": {
+              "coverage": "restricted",
+              "note": "For an orthogonal permutation matrix and a supplied transposed elimination word, the transpose of its reverse parity equals the left-permuted target. Construction and scheduling of a legal word are separate."
+            },
+            "QatlibQuantumCircuits.TokenCnot20.reverse_routing": {
+              "coverage": "restricted",
+              "note": "For a supplied elimination to permuted identity rows, the reverse circuit acts on a correspondingly relabelled binary input."
+            },
+            "QatlibQuantumCircuits.TokenCnot20.row_relabel": {
+              "coverage": "restricted",
+              "note": "Permuting matrix rows permutes output coordinates for every binary basis label; this is the semantics of a changed output ordering."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The token-reduction procedure uses graph-constrained row additions and swaps; its unconstrained row-graph decomposition has an O(n²) node-addition bound. CNOT counts are compared across selected hardware coupling graphs and routing baselines.",
+      "boundary": "§IV, Algorithm 3 and Theorems IV.1–2. The stated source obligation remains open. §V and Appendix C. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
