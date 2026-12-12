@@ -1,0 +1,89 @@
+{
+  "paper_id": "MpoEquiv25",
+  "source_sha256": "25c438c00e5f1e81aded98565b1bff9c834e25541fc77c030adebdd3a19bfd0c",
+  "library_commit": "efa3c980db046124c1838b7389e74f42bb981242",
+  "consumer": "verification/Batch18Consumer.lean",
+  "source_version": "2410.10946v2",
+  "dimensions": {
+    "math": {
+      "target": "For a unitary intermediary the phase-insensitive exact equivalence test is attainment of the maximal trace magnitude. The source implements MPO contraction strategies, approximate checking and resource benchmarks.",
+      "boundary": "§IV.C, Eqs. (14)–(16), normalized trace test. The trace of the squared identity residual equals twice the gap between the dimension and the real trace. Maximal real trace is equivalent to exact identity for any finite unitary. Maximal trace magnitude is equivalent to scalar identity with a unit-modulus scalar. This is the exact equality boundary of the numerical test. §§IV–VIII, intermediary contraction and evaluation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.MpoEquiv25.residual_trace": {
+              "coverage": "full",
+              "note": "The trace of the squared identity residual equals twice the gap between the dimension and the real trace."
+            },
+            "QatlibQuantumCircuits.MpoEquiv25.real_trace_eq_dim_iff": {
+              "coverage": "full",
+              "note": "Maximal real trace is equivalent to exact identity for any finite unitary."
+            },
+            "QatlibQuantumCircuits.MpoEquiv25.trace_norm_eq_dim_iff": {
+              "coverage": "full",
+              "note": "Maximal trace magnitude is equivalent to scalar identity with a unit-modulus scalar. This is the exact equality boundary of the numerical test."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source implements MPO contraction strategies, approximate checking and resource benchmarks.",
+      "boundary": "§§IV–VIII, intermediary contraction and evaluation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "For a unitary intermediary the phase-insensitive exact equivalence test is attainment of the maximal trace magnitude. The source implements MPO contraction strategies, approximate checking and resource benchmarks.",
+      "boundary": "§IV.C, Eqs. (14)–(16), normalized trace test. The trace of the squared identity residual equals twice the gap between the dimension and the real trace. Maximal real trace is equivalent to exact identity for any finite unitary. Maximal trace magnitude is equivalent to scalar identity with a unit-modulus scalar. This is the exact equality boundary of the numerical test. §§IV–VIII, intermediary contraction and evaluation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.MpoEquiv25.residual_trace": {
+              "coverage": "full",
+              "note": "The trace of the squared identity residual equals twice the gap between the dimension and the real trace."
+            },
+            "QatlibQuantumCircuits.MpoEquiv25.real_trace_eq_dim_iff": {
+              "coverage": "full",
+              "note": "Maximal real trace is equivalent to exact identity for any finite unitary."
+            },
+            "QatlibQuantumCircuits.MpoEquiv25.trace_norm_eq_dim_iff": {
+              "coverage": "full",
+              "note": "Maximal trace magnitude is equivalent to scalar identity with a unit-modulus scalar. This is the exact equality boundary of the numerical test."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source implements MPO contraction strategies, approximate checking and resource benchmarks.",
+      "boundary": "§§IV–VIII, intermediary contraction and evaluation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

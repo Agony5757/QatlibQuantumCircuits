@@ -1,0 +1,107 @@
+{
+  "id": "SimpleStabZx17",
+  "cite_key": "SimpleStabZx17",
+  "title": "A Simplified Stabilizer ZX-calculus",
+  "authors": [
+    "Miriam Backens",
+    "Simon Perdrix",
+    "Quanlong Wang"
+  ],
+  "year": "2017",
+  "arxiv_id": "1602.04744",
+  "doi": "10.4204/eptcs.236.1",
+  "summary": "Reduces the rule set of the stabilizer ZX calculus and derives scalar and symmetry rules.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1602.04744v2",
+    "version": "v2",
+    "sha256": "33467274c1d9bf87b967ed5f56161ffdd2c747b0e2d9b3eb6b75c4378f07697e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.4, Theorem 3.5, zero-scalar absorption",
+      "statement": "A scalar represented by the nullary π-spider absorbs the remaining disconnected factor.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 4.1–4.2 and derived symmetries",
+      "statement": "The paper proves that the reduced rule system remains sound and complete and derives former meta-rules.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SimpleStabZx17.nullary_pi_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "The explicit nullary green spider at phase π has the numerical value zero."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SimpleStabZx17.nullary_pi_absorbs",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multiplying the semantics of any disconnected matrix by that scalar gives the zero matrix. The derivation from the reduced rewrite set remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A scalar represented by the nullary π-spider absorbs the remaining disconnected factor. The paper proves that the reduced rule system remains sound and complete and derives former meta-rules.",
+      "boundary": "§3.4, Theorem 3.5, zero-scalar absorption. The explicit nullary green spider at phase π has the numerical value zero. Multiplying the semantics of any disconnected matrix by that scalar gives the zero matrix. The derivation from the reduced rewrite set remains open. Theorems 4.1–4.2 and derived symmetries. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SimpleStabZx17.nullary_pi_absorbs",
+          "coverage": "restricted",
+          "note": "Multiplying the semantics of any disconnected matrix by that scalar gives the zero matrix. The derivation from the reduced rewrite set remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SimpleStabZx17.nullary_pi_zero",
+          "coverage": "restricted",
+          "note": "The explicit nullary green spider at phase π has the numerical value zero."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The simplification is of the axiom system itself, without an asymptotic algorithm target."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A scalar represented by the nullary π-spider absorbs the remaining disconnected factor. The paper proves that the reduced rule system remains sound and complete and derives former meta-rules.",
+      "boundary": "§3.4, Theorem 3.5, zero-scalar absorption. The explicit nullary green spider at phase π has the numerical value zero. Multiplying the semantics of any disconnected matrix by that scalar gives the zero matrix. The derivation from the reduced rewrite set remains open. Theorems 4.1–4.2 and derived symmetries. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SimpleStabZx17.nullary_pi_absorbs",
+          "coverage": "restricted",
+          "note": "Multiplying the semantics of any disconnected matrix by that scalar gives the zero matrix. The derivation from the reduced rewrite set remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SimpleStabZx17.nullary_pi_zero",
+          "coverage": "restricted",
+          "note": "The explicit nullary green spider at phase π has the numerical value zero."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source treats rule sufficiency and derivation rather than gate, depth or workspace minimization."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "efa3c980db046124c1838b7389e74f42bb981242"
+  }
+}

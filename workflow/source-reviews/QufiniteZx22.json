@@ -1,0 +1,75 @@
+{
+  "paper_id": "QufiniteZx22",
+  "source_sha256": "133197df90986175850f0244987bc8d8b1ed20ea78c4ab1fe460c6fd127f935c",
+  "library_commit": "efa3c980db046124c1838b7389e74f42bb981242",
+  "consumer": "verification/Batch18Consumer.lean",
+  "source_version": "2104.06429v5",
+  "dimensions": {
+    "math": {
+      "target": "A wire of product dimension can be split into its two finite-coordinate wires and then rebound without semantic change. The paper supplies generators and graphical rules and derives universal normal forms for finite matrices.",
+      "boundary": "Table 2 and Remark 5.1, dimension splitter and binder. The exact splitter entry follows the lexicographic product index formula. The transpose of the splitter is a left inverse. The transpose also gives a right inverse on the product basis. §§4–5, qudit and qufinite normal forms. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.QufiniteZx22.split_entry": {
+              "coverage": "full",
+              "note": "The exact splitter entry follows the lexicographic product index formula."
+            },
+            "QatlibQuantumCircuits.QufiniteZx22.bind_split": {
+              "coverage": "full",
+              "note": "The transpose of the splitter is a left inverse."
+            },
+            "QatlibQuantumCircuits.QufiniteZx22.split_bind": {
+              "coverage": "full",
+              "note": "The transpose also gives a right inverse on the product basis."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source constructs dimensional diagrams and asserts universality without an asymptotic runtime claim.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "A wire of product dimension can be split into its two finite-coordinate wires and then rebound without semantic change. The paper supplies generators and graphical rules and derives universal normal forms for finite matrices.",
+      "boundary": "Table 2 and Remark 5.1, dimension splitter and binder. The exact splitter entry follows the lexicographic product index formula. The transpose of the splitter is a left inverse. The transpose also gives a right inverse on the product basis. §§4–5, qudit and qufinite normal forms. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.QufiniteZx22.split_entry": {
+              "coverage": "full",
+              "note": "The exact splitter entry follows the lexicographic product index formula."
+            },
+            "QatlibQuantumCircuits.QufiniteZx22.bind_split": {
+              "coverage": "full",
+              "note": "The transpose of the splitter is a left inverse."
+            },
+            "QatlibQuantumCircuits.QufiniteZx22.split_bind": {
+              "coverage": "full",
+              "note": "The transpose also gives a right inverse on the product basis."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The intended results are diagram expressiveness and matrix representation, without resource optimization.",
+      "claims": {}
+    }
+  }
+}

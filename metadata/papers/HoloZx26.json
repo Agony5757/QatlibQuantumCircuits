@@ -1,0 +1,110 @@
+{
+  "id": "HoloZx26",
+  "cite_key": "HoloZx26",
+  "title": "Holographic codes seen through ZX-calculus",
+  "authors": [
+    "Kwok Ho Wan",
+    "H. C. W. Price",
+    "Qing Yao"
+  ],
+  "year": "2026",
+  "arxiv_id": "2601.04467",
+  "summary": "Uses Pauli webs and ZX diagrams to study holographic encoding, stabilizers and fault-tolerant channels.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2601.04467v3",
+    "version": "v3",
+    "sha256": "46d26e848735021d9a2f677916fc03d95cd15882180a87ead6a1fbe480ac1a7e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (16)–(18), boundary stabilizers and operator pushing",
+      "statement": "Boundary stabilizers fix the encoding isometry and boundary representatives intertwine with their logical operators.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Code structure, asymptotics and decoding sections",
+      "statement": "The paper studies code embeddings, resources and logical error behaviour and proposes protected spacetime circuits.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.HoloZx26.compress_stabilizer",
+      "claims": [
+        "c001"
+      ],
+      "note": "Compressing a stabilizing boundary operator by the adjoint of an encoding isometry gives identity on the logical basis."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.HoloZx26.push_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Intertwining of boundary representatives is preserved under their composition. The code tensors and specific logical operators remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Boundary stabilizers fix the encoding isometry and boundary representatives intertwine with their logical operators. The paper studies code embeddings, resources and logical error behaviour and proposes protected spacetime circuits.",
+      "boundary": "Eqs. (16)–(18), boundary stabilizers and operator pushing. Compressing a stabilizing boundary operator by the adjoint of an encoding isometry gives identity on the logical basis. Intertwining of boundary representatives is preserved under their composition. The code tensors and specific logical operators remain open. Code structure, asymptotics and decoding sections. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.HoloZx26.compress_stabilizer",
+          "coverage": "restricted",
+          "note": "Compressing a stabilizing boundary operator by the adjoint of an encoding isometry gives identity on the logical basis."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.HoloZx26.push_mul",
+          "coverage": "restricted",
+          "note": "Intertwining of boundary representatives is preserved under their composition. The code tensors and specific logical operators remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper studies code embeddings, resources and logical error behaviour and proposes protected spacetime circuits.",
+      "boundary": "Code structure, asymptotics and decoding sections. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Boundary stabilizers fix the encoding isometry and boundary representatives intertwine with their logical operators. The paper studies code embeddings, resources and logical error behaviour and proposes protected spacetime circuits.",
+      "boundary": "Eqs. (16)–(18), boundary stabilizers and operator pushing. Compressing a stabilizing boundary operator by the adjoint of an encoding isometry gives identity on the logical basis. Intertwining of boundary representatives is preserved under their composition. The code tensors and specific logical operators remain open. Code structure, asymptotics and decoding sections. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.HoloZx26.compress_stabilizer",
+          "coverage": "restricted",
+          "note": "Compressing a stabilizing boundary operator by the adjoint of an encoding isometry gives identity on the logical basis."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.HoloZx26.push_mul",
+          "coverage": "restricted",
+          "note": "Intertwining of boundary representatives is preserved under their composition. The code tensors and specific logical operators remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper studies code embeddings, resources and logical error behaviour and proposes protected spacetime circuits.",
+      "boundary": "Code structure, asymptotics and decoding sections. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "efa3c980db046124c1838b7389e74f42bb981242"
+  }
+}

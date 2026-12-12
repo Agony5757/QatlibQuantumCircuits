@@ -1,0 +1,81 @@
+{
+  "paper_id": "HoloZx26",
+  "source_sha256": "46d26e848735021d9a2f677916fc03d95cd15882180a87ead6a1fbe480ac1a7e",
+  "library_commit": "efa3c980db046124c1838b7389e74f42bb981242",
+  "consumer": "verification/Batch18Consumer.lean",
+  "source_version": "2601.04467v3",
+  "dimensions": {
+    "math": {
+      "target": "Boundary stabilizers fix the encoding isometry and boundary representatives intertwine with their logical operators. The paper studies code embeddings, resources and logical error behaviour and proposes protected spacetime circuits.",
+      "boundary": "Eqs. (16)–(18), boundary stabilizers and operator pushing. Compressing a stabilizing boundary operator by the adjoint of an encoding isometry gives identity on the logical basis. Intertwining of boundary representatives is preserved under their composition. The code tensors and specific logical operators remain open. Code structure, asymptotics and decoding sections. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HoloZx26.compress_stabilizer": {
+              "coverage": "restricted",
+              "note": "Compressing a stabilizing boundary operator by the adjoint of an encoding isometry gives identity on the logical basis."
+            },
+            "QatlibQuantumCircuits.HoloZx26.push_mul": {
+              "coverage": "restricted",
+              "note": "Intertwining of boundary representatives is preserved under their composition. The code tensors and specific logical operators remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper studies code embeddings, resources and logical error behaviour and proposes protected spacetime circuits.",
+      "boundary": "Code structure, asymptotics and decoding sections. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Boundary stabilizers fix the encoding isometry and boundary representatives intertwine with their logical operators. The paper studies code embeddings, resources and logical error behaviour and proposes protected spacetime circuits.",
+      "boundary": "Eqs. (16)–(18), boundary stabilizers and operator pushing. Compressing a stabilizing boundary operator by the adjoint of an encoding isometry gives identity on the logical basis. Intertwining of boundary representatives is preserved under their composition. The code tensors and specific logical operators remain open. Code structure, asymptotics and decoding sections. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HoloZx26.compress_stabilizer": {
+              "coverage": "restricted",
+              "note": "Compressing a stabilizing boundary operator by the adjoint of an encoding isometry gives identity on the logical basis."
+            },
+            "QatlibQuantumCircuits.HoloZx26.push_mul": {
+              "coverage": "restricted",
+              "note": "Intertwining of boundary representatives is preserved under their composition. The code tensors and specific logical operators remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper studies code embeddings, resources and logical error behaviour and proposes protected spacetime circuits.",
+      "boundary": "Code structure, asymptotics and decoding sections. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

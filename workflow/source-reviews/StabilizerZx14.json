@@ -1,0 +1,67 @@
+{
+  "paper_id": "StabilizerZx14",
+  "source_sha256": "08b405f559a36e3b76a0935f8b0861f2f3208159a0c1b1f251c46899748e94d6",
+  "library_commit": "efa3c980db046124c1838b7389e74f42bb981242",
+  "consumer": "verification/Batch18Consumer.lean",
+  "source_version": "1307.7025v1",
+  "dimensions": {
+    "math": {
+      "target": "The graph-state stabilizer generators are a center bit flip and phase flips on all neighboring wires. The paper transforms stabilizer diagrams to graph-state forms and proves equality using graph transformations and local Clifford data.",
+      "boundary": "§2.2, Definition 8, graph-state stabilizer generators. Each generator is an involution because the center has no self-loop. All these concrete actions commute because adjacency induces the same sign in both orders. The graph-state existence and diagrammatic completeness arguments remain open. §§4–5, graph state normal forms and completeness. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.StabilizerZx14.graph_action_involutive": {
+              "coverage": "restricted",
+              "note": "Each generator is an involution because the center has no self-loop."
+            },
+            "QatlibQuantumCircuits.StabilizerZx14.graph_actions_commute": {
+              "coverage": "restricted",
+              "note": "All these concrete actions commute because adjacency induces the same sign in both orders. The graph-state existence and diagrammatic completeness arguments remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The stated graph-normal-form results concern completeness without an asymptotic cost guarantee.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The graph-state stabilizer generators are a center bit flip and phase flips on all neighboring wires. The paper transforms stabilizer diagrams to graph-state forms and proves equality using graph transformations and local Clifford data.",
+      "boundary": "§2.2, Definition 8, graph-state stabilizer generators. Each generator is an involution because the center has no self-loop. All these concrete actions commute because adjacency induces the same sign in both orders. The graph-state existence and diagrammatic completeness arguments remain open. §§4–5, graph state normal forms and completeness. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.StabilizerZx14.graph_action_involutive": {
+              "coverage": "restricted",
+              "note": "Each generator is an involution because the center has no self-loop."
+            },
+            "QatlibQuantumCircuits.StabilizerZx14.graph_actions_commute": {
+              "coverage": "restricted",
+              "note": "All these concrete actions commute because adjacency induces the same sign in both orders. The graph-state existence and diagrammatic completeness arguments remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The source proves structural expressibility and completeness without a quantitative device resource goal.",
+      "claims": {}
+    }
+  }
+}

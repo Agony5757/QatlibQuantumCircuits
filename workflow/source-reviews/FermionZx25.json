@@ -1,0 +1,81 @@
+{
+  "paper_id": "FermionZx25",
+  "source_sha256": "58473c030ec5251696bb85b71ac5c8e9b095ad04243e20e1a88c21d00f9186c8",
+  "library_commit": "efa3c980db046124c1838b7389e74f42bb981242",
+  "consumer": "verification/Batch18Consumer.lean",
+  "source_version": "2505.06212v1",
+  "dimensions": {
+    "math": {
+      "target": "The parity scheme accumulates occupation bits modulo two and recovers occupations from adjacent parities. The paper derives encoder and fermionic operator translations and compares structure and resource behavior across mappings.",
+      "boundary": "§4.2, Proposition 2, prefix parity recurrence. The next prefix equals the current prefix plus the occupation bit. The sum of consecutive prefixes in ZMod 2 recovers that input bit. The encoder circuitry and the fermionic operators are separate. Propositions 1–5 and Theorem 1. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FermionZx25.parity_step": {
+              "coverage": "restricted",
+              "note": "The next prefix equals the current prefix plus the occupation bit."
+            },
+            "QatlibQuantumCircuits.FermionZx25.parity_decodes": {
+              "coverage": "restricted",
+              "note": "The sum of consecutive prefixes in ZMod 2 recovers that input bit. The encoder circuitry and the fermionic operators are separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper derives encoder and fermionic operator translations and compares structure and resource behavior across mappings.",
+      "boundary": "Propositions 1–5 and Theorem 1. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The parity scheme accumulates occupation bits modulo two and recovers occupations from adjacent parities. The paper derives encoder and fermionic operator translations and compares structure and resource behavior across mappings.",
+      "boundary": "§4.2, Proposition 2, prefix parity recurrence. The next prefix equals the current prefix plus the occupation bit. The sum of consecutive prefixes in ZMod 2 recovers that input bit. The encoder circuitry and the fermionic operators are separate. Propositions 1–5 and Theorem 1. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FermionZx25.parity_step": {
+              "coverage": "restricted",
+              "note": "The next prefix equals the current prefix plus the occupation bit."
+            },
+            "QatlibQuantumCircuits.FermionZx25.parity_decodes": {
+              "coverage": "restricted",
+              "note": "The sum of consecutive prefixes in ZMod 2 recovers that input bit. The encoder circuitry and the fermionic operators are separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper derives encoder and fermionic operator translations and compares structure and resource behavior across mappings.",
+      "boundary": "Propositions 1–5 and Theorem 1. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
