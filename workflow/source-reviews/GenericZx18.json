@@ -1,0 +1,67 @@
+{
+  "paper_id": "GenericZx18",
+  "source_sha256": "13523007d47cd0816f5f1d8dd349dfe14de38d43ef260a520d1c018de494391d",
+  "library_commit": "13bd1dcbc7c294f6010e84a447beebf1f62960ab",
+  "consumer": "verification/Batch17Consumer.lean",
+  "source_version": "1805.05296v1",
+  "dimensions": {
+    "math": {
+      "target": "Controlled states have an all-ones zero branch and can be combined by addition and pointwise multiplication on the one branch. The paper derives normal forms and sufficient completeness criteria, including a rational-angle cancellation rule.",
+      "boundary": "§3.2, Lemma 2, sum and product of controlled states. For any finite or infinite coordinate family the pointwise product remains a controlled vector with the product of its payloads. Adding controlled vectors and subtracting the controlled zero payload preserves the common zero branch and adds the one branches. The diagram construction is separate. Theorems 1–2 and applications to dyadic and rational angles. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GenericZx18.controlled_product": {
+              "coverage": "restricted",
+              "note": "For any finite or infinite coordinate family the pointwise product remains a controlled vector with the product of its payloads."
+            },
+            "QatlibQuantumCircuits.GenericZx18.controlled_sum": {
+              "coverage": "restricted",
+              "note": "Adding controlled vectors and subtracting the controlled zero payload preserves the common zero branch and adds the one branches. The diagram construction is separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The presented normalization algorithm establishes a construction without an asymptotic bound.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Controlled states have an all-ones zero branch and can be combined by addition and pointwise multiplication on the one branch. The paper derives normal forms and sufficient completeness criteria, including a rational-angle cancellation rule.",
+      "boundary": "§3.2, Lemma 2, sum and product of controlled states. For any finite or infinite coordinate family the pointwise product remains a controlled vector with the product of its payloads. Adding controlled vectors and subtracting the controlled zero payload preserves the common zero branch and adds the one branches. The diagram construction is separate. Theorems 1–2 and applications to dyadic and rational angles. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GenericZx18.controlled_product": {
+              "coverage": "restricted",
+              "note": "For any finite or infinite coordinate family the pointwise product remains a controlled vector with the product of its payloads."
+            },
+            "QatlibQuantumCircuits.GenericZx18.controlled_sum": {
+              "coverage": "restricted",
+              "note": "Adding controlled vectors and subtracting the controlled zero payload preserves the common zero branch and adds the one branches. The diagram construction is separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The goals concern normal forms and completeness rather than optimizing a quantitative circuit resource.",
+      "claims": {}
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "ZxThesis23",
+  "cite_key": "ZxThesis23",
+  "title": "Completeness of the ZX-calculus",
+  "authors": [
+    "Quanlong Wang"
+  ],
+  "year": "2023",
+  "arxiv_id": "2209.14894",
+  "summary": "Develops multiple completeness results for ZX diagrams, including generalized spiders for qudits.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2209.14894v2",
+    "version": "v2",
+    "sha256": "7e3f53db38de969e95731d127153f8f2a2ba167ba802c9b75c519c6327151955"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Chapter 7, Eq. (7.4), generalized spider fusion",
+      "statement": "Successive same-color generalized spiders fuse with pointwise multiplication of their coefficients.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Chapters 3–7, axiom systems and completeness",
+      "statement": "The thesis establishes diagram completeness for several qubit fragments and generalized qudit constructions.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ZxThesis23.fuse_label",
+      "claims": [
+        "c001"
+      ],
+      "note": "At arbitrary external arities, composition along a single basis-indexed wire gives exactly the spider with the multiplied coefficient function. Higher-wire and diagrammatic rewrite syntax are outside the statement."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Successive same-color generalized spiders fuse with pointwise multiplication of their coefficients. The thesis establishes diagram completeness for several qubit fragments and generalized qudit constructions.",
+      "boundary": "Chapter 7, Eq. (7.4), generalized spider fusion. At arbitrary external arities, composition along a single basis-indexed wire gives exactly the spider with the multiplied coefficient function. Higher-wire and diagrammatic rewrite syntax are outside the statement. Chapters 3–7, axiom systems and completeness. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxThesis23.fuse_label",
+          "coverage": "restricted",
+          "note": "At arbitrary external arities, composition along a single basis-indexed wire gives exactly the spider with the multiplied coefficient function. Higher-wire and diagrammatic rewrite syntax are outside the statement."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The selected generalized matrix and completeness goals contain no asymptotic cost claim."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Successive same-color generalized spiders fuse with pointwise multiplication of their coefficients. The thesis establishes diagram completeness for several qubit fragments and generalized qudit constructions.",
+      "boundary": "Chapter 7, Eq. (7.4), generalized spider fusion. At arbitrary external arities, composition along a single basis-indexed wire gives exactly the spider with the multiplied coefficient function. Higher-wire and diagrammatic rewrite syntax are outside the statement. Chapters 3–7, axiom systems and completeness. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxThesis23.fuse_label",
+          "coverage": "restricted",
+          "note": "At arbitrary external arities, composition along a single basis-indexed wire gives exactly the spider with the multiplied coefficient function. Higher-wire and diagrammatic rewrite syntax are outside the statement."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The stated completeness results do not assign a gate, depth or workspace target."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "13bd1dcbc7c294f6010e84a447beebf1f62960ab"
+  }
+}

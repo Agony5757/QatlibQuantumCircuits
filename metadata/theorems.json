@@ -1262,6 +1262,38 @@
     "statement": "theorem logical_assignment_counts : ∀ (m n : ℕ), Fintype.card (Fin n → Fin m) = m ^ n ∧ Fintype.card ((Fin n → Fin m) → Fin m) = m ^ m ^ n",
     "statement_sha256": "ac3b09048a94a9a9492cbdec1327877ea87a1745a9fecf33dd1c6187d8662d6e"
   },
+  "QatlibQuantumCircuits.ElementaryZx22.inverse_row_add": {
+    "file": "QatlibQuantumCircuits/Papers/ElementaryZx22/ElementaryRows.lean",
+    "module": "QatlibQuantumCircuits.Papers.ElementaryZx22.ElementaryRows",
+    "note": "Adding a multiple of a distinct source row is reversed by adding\nthe opposite multiple.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ElementaryZx22"
+      }
+    ],
+    "statement": "theorem inverse_row_add : ∀ {I : Type u_1} {J : Type u_2} {R : Type u_3} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Ring R]\n  (target source : I),\n  target ≠ source →\n    ∀ (scalar : R) (matrix : Matrix I J R),\n      QatlibQuantumCircuits.ElementaryZx22.rowAdd target source (-scalar) *\n          (QatlibQuantumCircuits.ElementaryZx22.rowAdd target source scalar * matrix) =\n        matrix",
+    "statement_sha256": "75eecbe5278259e6c82046b2f65a1656c4f9487a90e7d8057a1a35869e47b895"
+  },
+  "QatlibQuantumCircuits.ElementaryZx22.row_add_apply": {
+    "file": "QatlibQuantumCircuits/Papers/ElementaryZx22/ElementaryRows.lean",
+    "module": "QatlibQuantumCircuits.Papers.ElementaryZx22.ElementaryRows",
+    "note": "Left multiplication by the elementary matrix changes exactly the\ntarget row, adding the scalar multiple of the source row.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ElementaryZx22"
+      }
+    ],
+    "statement": "theorem row_add_apply : ∀ {I : Type u_1} {J : Type u_2} {R : Type u_3} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Semiring R]\n  (target source : I) (scalar : R) (matrix : Matrix I J R) (i : I) (j : J),\n  (QatlibQuantumCircuits.ElementaryZx22.rowAdd target source scalar * matrix) i j =\n    if i = target then matrix i j + scalar * matrix source j else matrix i j",
+    "statement_sha256": "85be6bbc7a8dd85cbffa600217fcf47914a7722d5cfec3d1c7eb5082316e6298"
+  },
   "QatlibQuantumCircuits.EnergySk20.time_lower_bound": {
     "file": "QatlibQuantumCircuits/Papers/EnergySk20/TimeBound.lean",
     "module": "QatlibQuantumCircuits.Papers.EnergySk20.TimeBound",
@@ -1630,6 +1662,38 @@
     "statement": "theorem scalar_blocks_zero_defect : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (unitary : Matrix ι ι ℂ),\n  unitary * unitary.conjTranspose = 1 →\n    ∀ (a b : ℂ) (first : ι),\n      have cross := a • unitary * (b • unitary).conjTranspose;\n      cross - cross first first • 1 = 0",
     "statement_sha256": "b99664beccb714548934483a2f28eea35656e41e77a72139802874b12052f05d"
   },
+  "QatlibQuantumCircuits.GenericZx18.controlled_product": {
+    "file": "QatlibQuantumCircuits/Papers/GenericZx18/ControlledState.lean",
+    "module": "QatlibQuantumCircuits.Papers.GenericZx18.ControlledState",
+    "note": "Pointwise product of controlled vectors agrees with the controlled\nvector of their pointwise payload product.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GenericZx18"
+      }
+    ],
+    "statement": "theorem controlled_product : ∀ {R : Type u_1} {V : Type u_2} [inst : Monoid R] (first second : V → R) (bit : Bool) (i : V),\n  QatlibQuantumCircuits.GenericZx18.controlled (fun j => first j * second j) bit i =\n    QatlibQuantumCircuits.GenericZx18.controlled first bit i * QatlibQuantumCircuits.GenericZx18.controlled second bit i",
+    "statement_sha256": "68dad23d2f6d9187328b8789d88d924a328d02823fdf8b156c10f464edbceb8b"
+  },
+  "QatlibQuantumCircuits.GenericZx18.controlled_sum": {
+    "file": "QatlibQuantumCircuits/Papers/GenericZx18/ControlledState.lean",
+    "module": "QatlibQuantumCircuits.Papers.GenericZx18.ControlledState",
+    "note": "The normalized sum combines the one branches while preserving the\nall-ones zero branch.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GenericZx18"
+      }
+    ],
+    "statement": "theorem controlled_sum : ∀ {R : Type u_1} {V : Type u_2} [inst : Ring R] (first second : V → R) (bit : Bool) (i : V),\n  QatlibQuantumCircuits.GenericZx18.controlled (fun j => first j + second j) bit i =\n    QatlibQuantumCircuits.GenericZx18.controlled first bit i +\n        QatlibQuantumCircuits.GenericZx18.controlled second bit i -\n      QatlibQuantumCircuits.GenericZx18.controlled (fun x => 0) bit i",
+    "statement_sha256": "b5f636831cfd0c8646d42622aaf40d91c99b28624238df14855aa6ee806311a9"
+  },
   "QatlibQuantumCircuits.GeneticMut25.edit_lengths": {
     "file": "QatlibQuantumCircuits/Papers/GeneticMut25/WordEdits.lean",
     "module": "QatlibQuantumCircuits.Papers.GeneticMut25.WordEdits",
@@ -1661,6 +1725,38 @@
     ],
     "statement": "theorem swap_commuting : ∀ {G : Type u_1} [inst : Monoid G] (front back : List G) {a b : G},\n  a * b = b * a → (front ++ [a, b] ++ back).prod = (front ++ [b, a] ++ back).prod",
     "statement_sha256": "9312019ec7f1f7480c4c0f8b7f6c6ef23d1ce2e70bcc74f2a6e80e066078ab16"
+  },
+  "QatlibQuantumCircuits.GhzCoding12.ghz_inner_normalized": {
+    "file": "QatlibQuantumCircuits/Papers/GhzCoding12/GhzBasis.lean",
+    "module": "QatlibQuantumCircuits.Papers.GhzCoding12.GhzBasis",
+    "note": "The three-bit labels encode orthonormal GHZ states, so the states\nare distinguishable by the GHZ basis measurement.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GhzCoding12"
+      }
+    ],
+    "statement": "theorem ghz_inner_normalized : ∀ (s a b t c d : Bool),\n  ∑ label,\n      QatlibQuantumCircuits.GhzCoding12.normalizedGhz s a b label *\n        QatlibQuantumCircuits.GhzCoding12.normalizedGhz t c d label =\n    if (s, a, b) = (t, c, d) then 1 else 0",
+    "statement_sha256": "0f46bcf69c6e39792b04f639eb7a57b7f2ff7f04eb370d17acaeadc7f58fcbca"
+  },
+  "QatlibQuantumCircuits.GhzCoding12.ghz_inner_unnormalized": {
+    "file": "QatlibQuantumCircuits/Papers/GhzCoding12/GhzBasis.lean",
+    "module": "QatlibQuantumCircuits.Papers.GhzCoding12.GhzBasis",
+    "note": "The eight representatives have pairwise inner product zero and\nsquared norm two.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GhzCoding12"
+      }
+    ],
+    "statement": "theorem ghz_inner_unnormalized : ∀ (s a b t c d : Bool),\n  ∑ label, QatlibQuantumCircuits.GhzCoding12.ghz s a b label * QatlibQuantumCircuits.GhzCoding12.ghz t c d label =\n    if (s, a, b) = (t, c, d) then 2 else 0",
+    "statement_sha256": "12abdca013c979b430ef5cb63bcfd7fdea49a9187304b7686fbefbe68ee6fb29"
   },
   "QatlibQuantumCircuits.GlobalGate25.commute_disjoint_roles": {
     "file": "QatlibQuantumCircuits/Papers/GlobalGate25/CommutingCnot.lean",
@@ -2173,6 +2269,54 @@
     ],
     "statement": "theorem synthesize_reverse : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V))\n  (A : Matrix V V (ZMod 2)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A = 1 →\n    QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse = A",
     "statement_sha256": "7345663b4ab944fd7bef1f3fd0ac27f7aebe5dff8aaa4f0510c506fb3dadf3c0"
+  },
+  "QatlibQuantumCircuits.Manjushri26.fingerprint_idempotent": {
+    "file": "QatlibQuantumCircuits/Papers/Manjushri26/ProjectionFingerprint.lean",
+    "module": "QatlibQuantumCircuits.Papers.Manjushri26.ProjectionFingerprint",
+    "note": "If the circuit has an adjoint inverse then conjugating a projection\nproduces another idempotent projection matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Manjushri26"
+      }
+    ],
+    "statement": "theorem fingerprint_idempotent : ∀ {Q : Type u_1} [inst : Fintype Q] [inst_1 : DecidableEq Q] (circuit projection : Matrix Q Q ℂ),\n  circuit.conjTranspose * circuit = 1 →\n    projection * projection = projection →\n      QatlibQuantumCircuits.Manjushri26.fingerprint circuit projection *\n          QatlibQuantumCircuits.Manjushri26.fingerprint circuit projection =\n        QatlibQuantumCircuits.Manjushri26.fingerprint circuit projection",
+    "statement_sha256": "11b14dc5c9a88159fb13d428b941ac49a380a051c597cba6d23db69217d0dde5"
+  },
+  "QatlibQuantumCircuits.Manjushri26.fingerprint_mul_phase": {
+    "file": "QatlibQuantumCircuits/Papers/Manjushri26/ProjectionFingerprint.lean",
+    "module": "QatlibQuantumCircuits.Papers.Manjushri26.ProjectionFingerprint",
+    "note": "Multiplication of the entire circuit by a unit phase leaves every\nprojection fingerprint unchanged.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Manjushri26"
+      }
+    ],
+    "statement": "theorem fingerprint_mul_phase : ∀ {Q : Type u_1} [inst : Fintype Q] (circuit projection : Matrix Q Q ℂ) (phase : ℂ),\n  Complex.normSq phase = 1 →\n    QatlibQuantumCircuits.Manjushri26.fingerprint (phase • circuit) projection =\n      QatlibQuantumCircuits.Manjushri26.fingerprint circuit projection",
+    "statement_sha256": "08de9de873d1fa5885e11dd585a06f1ba7e65c1c7376ebe410514b88847170bc"
+  },
+  "QatlibQuantumCircuits.Manjushri26.fingerprint_self_adjoint": {
+    "file": "QatlibQuantumCircuits/Papers/Manjushri26/ProjectionFingerprint.lean",
+    "module": "QatlibQuantumCircuits.Papers.Manjushri26.ProjectionFingerprint",
+    "note": "Conjugating a self-adjoint projection has a self-adjoint fingerprint.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Manjushri26"
+      }
+    ],
+    "statement": "theorem fingerprint_self_adjoint : ∀ {Q : Type u_1} [inst : Fintype Q] (circuit projection : Matrix Q Q ℂ),\n  projection.conjTranspose = projection →\n    (QatlibQuantumCircuits.Manjushri26.fingerprint circuit projection).conjTranspose =\n      QatlibQuantumCircuits.Manjushri26.fingerprint circuit projection",
+    "statement_sha256": "31298be5b1520af2bac1fb9b019b749a3df8aeec9c3d7f4e4974fdffd8cfa065"
   },
   "QatlibQuantumCircuits.MinStabZx20.green_periodic": {
     "file": "QatlibQuantumCircuits/Papers/MinStabZx20/PhasePeriodicity.lean",
@@ -3758,6 +3902,38 @@
     "statement": "theorem entangle_empty : ∀ {m : ℕ} (p : ℕ) (s : Fin m × ZMod 2), QatlibQuantumCircuits.WelchDiag14.entangle p p s = s",
     "statement_sha256": "003fe1201e54f2f21029fa89c96994856d21986724532971486ed13ef28db0c7"
   },
+  "QatlibQuantumCircuits.WorkingZx20.hadamard_color_change": {
+    "file": "QatlibQuantumCircuits/Papers/WorkingZx20/HadamardColor.lean",
+    "module": "QatlibQuantumCircuits.Papers.WorkingZx20.HadamardColor",
+    "note": "Conjugation by Hadamard interchanges the phase flip with the bit flip.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WorkingZx20"
+      }
+    ],
+    "statement": "theorem hadamard_color_change : QatlibQuantumCircuits.WorkingZx20.hadamard * QatlibQuantumCircuits.WorkingZx20.phaseFlip *\n    QatlibQuantumCircuits.WorkingZx20.hadamard =\n  QatlibQuantumCircuits.WorkingZx20.bitFlip",
+    "statement_sha256": "2b02e272c58c650aec4575f76128c7e8ccdb16eb6ad09869d38d92469f64e5b0"
+  },
+  "QatlibQuantumCircuits.WorkingZx20.hadamard_squared": {
+    "file": "QatlibQuantumCircuits/Papers/WorkingZx20/HadamardColor.lean",
+    "module": "QatlibQuantumCircuits.Papers.WorkingZx20.HadamardColor",
+    "note": "Two consecutive normalized Hadamards are the identity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WorkingZx20"
+      }
+    ],
+    "statement": "theorem hadamard_squared : QatlibQuantumCircuits.WorkingZx20.hadamard * QatlibQuantumCircuits.WorkingZx20.hadamard = 1",
+    "statement_sha256": "65d7b98f1fc59b193863e54070e65e339b4e5c64b01094d09192ac746d36c940"
+  },
   "QatlibQuantumCircuits.XySynthesis23.commute_iff_blocks": {
     "file": "QatlibQuantumCircuits/Papers/XySynthesis23/EnergyBlocks.lean",
     "module": "QatlibQuantumCircuits.Papers.XySynthesis23.EnergyBlocks",
@@ -3773,6 +3949,102 @@
     ],
     "statement": "theorem commute_iff_blocks : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (w : ι → ℕ) (U : Matrix ι ι ℂ),\n  QatlibQuantumCircuits.XySynthesis23.numberOp w * U = U * QatlibQuantumCircuits.XySynthesis23.numberOp w ↔\n    ∀ (i j : ι), w i ≠ w j → U i j = 0",
     "statement_sha256": "9904fafc5a661b5e008c5e5525b1c9dffe774a29786d1c329113e5b775ed1174"
+  },
+  "QatlibQuantumCircuits.YCalc18.encode_mul": {
+    "file": "QatlibQuantumCircuits/Papers/YCalc18/RealEncoding.lean",
+    "module": "QatlibQuantumCircuits.Papers.YCalc18.RealEncoding",
+    "note": "Real encoding preserves composition of rectangular matrices.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "YCalc18"
+      }
+    ],
+    "statement": "theorem encode_mul : ∀ {M : Type u_1} {N : Type u_2} {O : Type u_3} [inst : Fintype N] (left : Matrix M N ℂ) (right : Matrix N O ℂ),\n  QatlibQuantumCircuits.YCalc18.encode (left * right) =\n    QatlibQuantumCircuits.YCalc18.encode left * QatlibQuantumCircuits.YCalc18.encode right",
+    "statement_sha256": "b9a0c231d647a8925b263988ed7ca6c28b2aa612bbe7c79cfcb8dd12fa6a9686"
+  },
+  "QatlibQuantumCircuits.YCalc18.imaginary_block": {
+    "file": "QatlibQuantumCircuits/Papers/YCalc18/RealEncoding.lean",
+    "module": "QatlibQuantumCircuits.Papers.YCalc18.RealEncoding",
+    "note": "The upper off-diagonal block is the imaginary part.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "YCalc18"
+      }
+    ],
+    "statement": "theorem imaginary_block : ∀ {M : Type u_1} {N : Type u_2} (matrix : Matrix M N ℂ) (i : M) (j : N),\n  QatlibQuantumCircuits.YCalc18.encode matrix (i, false) (j, true) = (matrix i j).im",
+    "statement_sha256": "ea77739e50d6d94e4a5b7f49ce10de11c90602c5c81dcee7b427fb1797a93426"
+  },
+  "QatlibQuantumCircuits.YCalc18.real_block": {
+    "file": "QatlibQuantumCircuits/Papers/YCalc18/RealEncoding.lean",
+    "module": "QatlibQuantumCircuits.Papers.YCalc18.RealEncoding",
+    "note": "The top diagonal block is the real part of the original matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "YCalc18"
+      }
+    ],
+    "statement": "theorem real_block : ∀ {M : Type u_1} {N : Type u_2} (matrix : Matrix M N ℂ) (i : M) (j : N),\n  QatlibQuantumCircuits.YCalc18.encode matrix (i, false) (j, false) = (matrix i j).re",
+    "statement_sha256": "a5af63e463195a485bfae27bc669d2c5710d91c174565181ecd91889e624cab8"
+  },
+  "QatlibQuantumCircuits.ZxCut25.expectation_eq_signed_sum": {
+    "file": "QatlibQuantumCircuits/Papers/ZxCut25/CutSampling.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxCut25.CutSampling",
+    "note": "The expectation of the reweighted sample equals the target signed\nlinear combination of conditional means.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxCut25"
+      }
+    ],
+    "statement": "theorem expectation_eq_signed_sum : ∀ {I : Type u_1} [inst : Fintype I] (weights observed : I → ℝ),\n  QatlibQuantumCircuits.ZxCut25.cutNorm weights ≠ 0 →\n    ∑ i,\n        |weights i| / QatlibQuantumCircuits.ZxCut25.cutNorm weights *\n          (QatlibQuantumCircuits.ZxCut25.cutNorm weights * ((weights i).sign * observed i)) =\n      ∑ i, weights i * observed i",
+    "statement_sha256": "5f60f824b04fe3651165ab1fdff6c8b7bf423e99b1c41b0e889fe6a61a946443"
+  },
+  "QatlibQuantumCircuits.ZxCut25.independent_cut_norm": {
+    "file": "QatlibQuantumCircuits/Papers/ZxCut25/CutSampling.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxCut25.CutSampling",
+    "note": "The one-norm of an independent pair of coefficient vectors is\nthe product of their individual one-norms.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxCut25"
+      }
+    ],
+    "statement": "theorem independent_cut_norm : ∀ {I : Type u_1} {J : Type u_2} [inst : Fintype I] [inst_1 : Fintype J] (left : I → ℝ) (right : J → ℝ),\n  (QatlibQuantumCircuits.ZxCut25.cutNorm fun p => left p.1 * right p.2) =\n    QatlibQuantumCircuits.ZxCut25.cutNorm left * QatlibQuantumCircuits.ZxCut25.cutNorm right",
+    "statement_sha256": "1b41363e465f03ec5c1bc573cfb3baeabdc169ef22ae296be483bdec291c5b65"
+  },
+  "QatlibQuantumCircuits.ZxCut25.probabilities_sum_to_one": {
+    "file": "QatlibQuantumCircuits/Papers/ZxCut25/CutSampling.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxCut25.CutSampling",
+    "note": "When the cut norm is nonzero, the absolute-weight sampling\nprobabilities sum to one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxCut25"
+      }
+    ],
+    "statement": "theorem probabilities_sum_to_one : ∀ {I : Type u_1} [inst : Fintype I] (weights : I → ℝ),\n  QatlibQuantumCircuits.ZxCut25.cutNorm weights ≠ 0 →\n    ∑ i, |weights i| / QatlibQuantumCircuits.ZxCut25.cutNorm weights = 1",
+    "statement_sha256": "caa187e41697dfdf438c1d42f5624973950753f775a7a78b3d49dd4394e6508d"
   },
   "QatlibQuantumCircuits.ZxDb25.fuse_phases": {
     "file": "QatlibQuantumCircuits/Papers/ZxDb25/ZRewrite.lean",
@@ -3837,5 +4109,21 @@
     ],
     "statement": "theorem transpose_y_sign : QatlibQuantumCircuits.ZxFlow26.pauliY.transpose = -QatlibQuantumCircuits.ZxFlow26.pauliY",
     "statement_sha256": "8cb77c109930e33c32ce98f1fe04bbe4d103aaddf0aeb21fc84928b4d8708d25"
+  },
+  "QatlibQuantumCircuits.ZxThesis23.fuse_label": {
+    "file": "QatlibQuantumCircuits/Papers/ZxThesis23/QuditFusion.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxThesis23.QuditFusion",
+    "note": "Contracting one wire fuses the spiders and multiplies their\ncoefficient functions pointwise.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxThesis23"
+      }
+    ],
+    "statement": "theorem fuse_label : ∀ {K : Type u_1} {R : Type u_2} [inst : Fintype K] [inst_1 : DecidableEq K] [inst_2 : Semiring R] (n m : ℕ)\n  (first second : K → R),\n  QatlibQuantumCircuits.ZxThesis23.fromLabel m second * QatlibQuantumCircuits.ZxThesis23.toLabel n first =\n    QatlibQuantumCircuits.ZxThesis23.spider n m fun k => second k * first k",
+    "statement_sha256": "155f899bc499c6283d8502bdffc260acda3ebf07e9b8ce0b91baedf718e4eebc"
   }
 }

@@ -45,6 +45,7 @@ public import QatlibQuantumCircuits.Papers.DirtyT18.DirtyLinear
 public import QatlibQuantumCircuits.Papers.DistribSynth25.ProbabilityRank
 public import QatlibQuantumCircuits.Papers.DynamicAz25.BranchCorrection
 public import QatlibQuantumCircuits.Papers.EigenLogic17.SpectralInterpolation
+public import QatlibQuantumCircuits.Papers.ElementaryZx22.ElementaryRows
 public import QatlibQuantumCircuits.Papers.EnergySk20.TimeBound
 public import QatlibQuantumCircuits.Papers.ErrorCraft24.SignedOuterPair
 public import QatlibQuantumCircuits.Papers.ExactCT14.HadamardReduction
@@ -60,7 +61,9 @@ public import QatlibQuantumCircuits.Papers.FibBraidSk25.BraidTraceCost
 public import QatlibQuantumCircuits.Papers.FlagSynth26.FlagParameters
 public import QatlibQuantumCircuits.Papers.FloatGear13.GearboxSuccess
 public import QatlibQuantumCircuits.Papers.GateLimit21.BlockDefect
+public import QatlibQuantumCircuits.Papers.GenericZx18.ControlledState
 public import QatlibQuantumCircuits.Papers.GeneticMut25.WordEdits
+public import QatlibQuantumCircuits.Papers.GhzCoding12.GhzBasis
 public import QatlibQuantumCircuits.Papers.GlobalGate25.CommutingCnot
 public import QatlibQuantumCircuits.Papers.GraphCnot23.KeyQubits
 public import QatlibQuantumCircuits.Papers.GraphZx20.LocalComplement
@@ -76,6 +79,7 @@ public import QatlibQuantumCircuits.Papers.Kindergarten21.BellYanking
 public import QatlibQuantumCircuits.Papers.LearnSynth23.PhaseAnchor
 public import QatlibQuantumCircuits.Papers.LevelCompact08.IdentityTemplate
 public import QatlibQuantumCircuits.Papers.LinearCnot03.Counting
+public import QatlibQuantumCircuits.Papers.Manjushri26.ProjectionFingerprint
 public import QatlibQuantumCircuits.Papers.MinStabZx20.PhasePeriodicity
 public import QatlibQuantumCircuits.Papers.ModelCount24.PauliCentralizer
 public import QatlibQuantumCircuits.Papers.ModelCount25.CyclicTrace
@@ -128,6 +132,10 @@ public import QatlibQuantumCircuits.Papers.TopoJunction13.PhaseCorrection
 public import QatlibQuantumCircuits.Papers.Trasyn25.ControlPhase
 public import QatlibQuantumCircuits.Papers.TwoQExact26.CountParity
 public import QatlibQuantumCircuits.Papers.WelchDiag14.IntervalEntangler
+public import QatlibQuantumCircuits.Papers.WorkingZx20.HadamardColor
 public import QatlibQuantumCircuits.Papers.XySynthesis23.EnergyBlocks
+public import QatlibQuantumCircuits.Papers.YCalc18.RealEncoding
+public import QatlibQuantumCircuits.Papers.ZxCut25.CutSampling
 public import QatlibQuantumCircuits.Papers.ZxDb25.ZRewrite
 public import QatlibQuantumCircuits.Papers.ZxFlow26.WebComposition
+public import QatlibQuantumCircuits.Papers.ZxThesis23.QuditFusion

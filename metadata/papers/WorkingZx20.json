@@ -1,0 +1,108 @@
+{
+  "id": "WorkingZx20",
+  "cite_key": "WorkingZx20",
+  "title": "ZX-calculus for the working quantum computer scientist",
+  "authors": [
+    "John van de Wetering"
+  ],
+  "year": "2020",
+  "arxiv_id": "2012.13966",
+  "summary": "Reviews circuit and matrix reasoning with ZX diagrams and gives examples from optimization and quantum computation.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2012.13966v1",
+    "version": "v1",
+    "sha256": "f593352d0407511b09fa657ab67c59a7f6083bc37d223e224666af4134639f01"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.3, Eqs. (14)–(16), Hadamard self-inversion and color change",
+      "statement": "Two Hadamards cancel and conjugation by Hadamard exchanges the single-qubit Z and X operations.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Clifford computation, optimization and universality chapters",
+      "statement": "The review derives graphical Clifford reasoning and discusses simulation, simplification and circuit extraction.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.WorkingZx20.hadamard_squared",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact normalized two-label Walsh matrix squares to the identity."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.WorkingZx20.hadamard_color_change",
+      "claims": [
+        "c001"
+      ],
+      "note": "The same matrix conjugates the computational phase flip to the bit flip. General arity color change remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Two Hadamards cancel and conjugation by Hadamard exchanges the single-qubit Z and X operations. The review derives graphical Clifford reasoning and discusses simulation, simplification and circuit extraction.",
+      "boundary": "§2.3, Eqs. (14)–(16), Hadamard self-inversion and color change. The exact normalized two-label Walsh matrix squares to the identity. The same matrix conjugates the computational phase flip to the bit flip. General arity color change remains open. Clifford computation, optimization and universality chapters. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.WorkingZx20.hadamard_color_change",
+          "coverage": "restricted",
+          "note": "The same matrix conjugates the computational phase flip to the bit flip. General arity color change remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.WorkingZx20.hadamard_squared",
+          "coverage": "restricted",
+          "note": "The exact normalized two-label Walsh matrix squares to the identity."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The review derives graphical Clifford reasoning and discusses simulation, simplification and circuit extraction.",
+      "boundary": "Clifford computation, optimization and universality chapters. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Two Hadamards cancel and conjugation by Hadamard exchanges the single-qubit Z and X operations. The review derives graphical Clifford reasoning and discusses simulation, simplification and circuit extraction.",
+      "boundary": "§2.3, Eqs. (14)–(16), Hadamard self-inversion and color change. The exact normalized two-label Walsh matrix squares to the identity. The same matrix conjugates the computational phase flip to the bit flip. General arity color change remains open. Clifford computation, optimization and universality chapters. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.WorkingZx20.hadamard_color_change",
+          "coverage": "restricted",
+          "note": "The same matrix conjugates the computational phase flip to the bit flip. General arity color change remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.WorkingZx20.hadamard_squared",
+          "coverage": "restricted",
+          "note": "The exact normalized two-label Walsh matrix squares to the identity."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The review derives graphical Clifford reasoning and discusses simulation, simplification and circuit extraction.",
+      "boundary": "Clifford computation, optimization and universality chapters. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "13bd1dcbc7c294f6010e84a447beebf1f62960ab"
+  }
+}

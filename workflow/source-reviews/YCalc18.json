@@ -1,0 +1,75 @@
+{
+  "paper_id": "YCalc18",
+  "source_sha256": "8b53b0b4e82ad99c9a8ad64c7dcbc4003f367013dc2c9f87718cf5100714cfaa",
+  "library_commit": "13bd1dcbc7c294f6010e84a447beebf1f62960ab",
+  "consumer": "verification/Batch17Consumer.lean",
+  "source_version": "1702.00934v2",
+  "dimensions": {
+    "math": {
+      "target": "One auxiliary two-dimensional factor encodes complex matrix entries as real blocks and permits the extraction of their real and imaginary parts. The paper relates soundness, universality and completeness of the Y and ZX rule systems.",
+      "boundary": "Corollary 14, real and imaginary part extraction. Each entry of the upper diagonal block is the original real part. Each entry of the upper off-diagonal block is the original imaginary part in the source sign convention. The real encoding preserves composition for every finite middle index type and rectangular external matrices. The graphical translation rules remain open. Propositions 7–16 and Theorem 13. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.YCalc18.real_block": {
+              "coverage": "restricted",
+              "note": "Each entry of the upper diagonal block is the original real part."
+            },
+            "QatlibQuantumCircuits.YCalc18.imaginary_block": {
+              "coverage": "restricted",
+              "note": "Each entry of the upper off-diagonal block is the original imaginary part in the source sign convention."
+            },
+            "QatlibQuantumCircuits.YCalc18.encode_mul": {
+              "coverage": "restricted",
+              "note": "The real encoding preserves composition for every finite middle index type and rectangular external matrices. The graphical translation rules remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The universality and completeness goals are structural and do not give an asymptotic algorithm bound.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "One auxiliary two-dimensional factor encodes complex matrix entries as real blocks and permits the extraction of their real and imaginary parts. The paper relates soundness, universality and completeness of the Y and ZX rule systems.",
+      "boundary": "Corollary 14, real and imaginary part extraction. Each entry of the upper diagonal block is the original real part. Each entry of the upper off-diagonal block is the original imaginary part in the source sign convention. The real encoding preserves composition for every finite middle index type and rectangular external matrices. The graphical translation rules remain open. Propositions 7–16 and Theorem 13. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.YCalc18.real_block": {
+              "coverage": "restricted",
+              "note": "Each entry of the upper diagonal block is the original real part."
+            },
+            "QatlibQuantumCircuits.YCalc18.imaginary_block": {
+              "coverage": "restricted",
+              "note": "Each entry of the upper off-diagonal block is the original imaginary part in the source sign convention."
+            },
+            "QatlibQuantumCircuits.YCalc18.encode_mul": {
+              "coverage": "restricted",
+              "note": "The real encoding preserves composition for every finite middle index type and rectangular external matrices. The graphical translation rules remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The additional wire is part of the matrix encoding. The source has no quantitative resource optimization target.",
+      "claims": {}
+    }
+  }
+}

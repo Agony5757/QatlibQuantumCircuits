@@ -1,0 +1,128 @@
+{
+  "id": "Manjushri26",
+  "cite_key": "Manjushri26",
+  "title": "Manjushri: A Tool for Equivalence Checking of Quantum Circuits",
+  "authors": [
+    "Xuan Du Trinh",
+    "Meghana Sistla",
+    "Nengkun Yu",
+    "Thomas Reps"
+  ],
+  "year": "2026",
+  "arxiv_id": "2601.22372",
+  "summary": "Uses weighted binary decision diagrams to compare local projection descriptions of quantum circuits.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2601.22372v1",
+    "version": "v1",
+    "sha256": "516b1ffc7bd8ec5d6a151fad875927b549fef9c0d475e5144e39400c9f744f43"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, circuit action on density matrices and projection checking",
+      "statement": "The method reasons about circuit fingerprints through conjugation, which is insensitive to a circuit's global phase.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§2–3, projection-based checking and experiments",
+      "statement": "The source compares local-projection equivalence checking and its complexity behavior with weighted model counting on benchmark circuits.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.Manjushri26.fingerprint_mul_phase",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multiplying the circuit by a unit-modulus scalar leaves every conjugated projection unchanged."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Manjushri26.fingerprint_idempotent",
+      "claims": [
+        "c001"
+      ],
+      "note": "Adjoint-invertible conjugation preserves projection idempotence."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Manjushri26.fingerprint_self_adjoint",
+      "claims": [
+        "c001"
+      ],
+      "note": "Conjugation preserves self-adjointness. The specific local witnesses, diagram representation and decision procedure remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The method reasons about circuit fingerprints through conjugation, which is insensitive to a circuit's global phase. The source compares local-projection equivalence checking and its complexity behavior with weighted model counting on benchmark circuits.",
+      "boundary": "§2, circuit action on density matrices and projection checking. Multiplying the circuit by a unit-modulus scalar leaves every conjugated projection unchanged. Adjoint-invertible conjugation preserves projection idempotence. Conjugation preserves self-adjointness. The specific local witnesses, diagram representation and decision procedure remain open. §§2–3, projection-based checking and experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Manjushri26.fingerprint_idempotent",
+          "coverage": "restricted",
+          "note": "Adjoint-invertible conjugation preserves projection idempotence."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Manjushri26.fingerprint_mul_phase",
+          "coverage": "restricted",
+          "note": "Multiplying the circuit by a unit-modulus scalar leaves every conjugated projection unchanged."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Manjushri26.fingerprint_self_adjoint",
+          "coverage": "restricted",
+          "note": "Conjugation preserves self-adjointness. The specific local witnesses, diagram representation and decision procedure remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source compares local-projection equivalence checking and its complexity behavior with weighted model counting on benchmark circuits.",
+      "boundary": "§§2–3, projection-based checking and experiments. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The method reasons about circuit fingerprints through conjugation, which is insensitive to a circuit's global phase. The source compares local-projection equivalence checking and its complexity behavior with weighted model counting on benchmark circuits.",
+      "boundary": "§2, circuit action on density matrices and projection checking. Multiplying the circuit by a unit-modulus scalar leaves every conjugated projection unchanged. Adjoint-invertible conjugation preserves projection idempotence. Conjugation preserves self-adjointness. The specific local witnesses, diagram representation and decision procedure remain open. §§2–3, projection-based checking and experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Manjushri26.fingerprint_idempotent",
+          "coverage": "restricted",
+          "note": "Adjoint-invertible conjugation preserves projection idempotence."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Manjushri26.fingerprint_mul_phase",
+          "coverage": "restricted",
+          "note": "Multiplying the circuit by a unit-modulus scalar leaves every conjugated projection unchanged."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Manjushri26.fingerprint_self_adjoint",
+          "coverage": "restricted",
+          "note": "Conjugation preserves self-adjointness. The specific local witnesses, diagram representation and decision procedure remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source compares local-projection equivalence checking and its complexity behavior with weighted model counting on benchmark circuits.",
+      "boundary": "§§2–3, projection-based checking and experiments. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "13bd1dcbc7c294f6010e84a447beebf1f62960ab"
+  }
+}

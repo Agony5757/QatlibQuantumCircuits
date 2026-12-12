@@ -1,0 +1,59 @@
+{
+  "paper_id": "ZxThesis23",
+  "source_sha256": "7e3f53db38de969e95731d127153f8f2a2ba167ba802c9b75c519c6327151955",
+  "library_commit": "13bd1dcbc7c294f6010e84a447beebf1f62960ab",
+  "consumer": "verification/Batch17Consumer.lean",
+  "source_version": "2209.14894v2",
+  "dimensions": {
+    "math": {
+      "target": "Successive same-color generalized spiders fuse with pointwise multiplication of their coefficients. The thesis establishes diagram completeness for several qubit fragments and generalized qudit constructions.",
+      "boundary": "Chapter 7, Eq. (7.4), generalized spider fusion. At arbitrary external arities, composition along a single basis-indexed wire gives exactly the spider with the multiplied coefficient function. Higher-wire and diagrammatic rewrite syntax are outside the statement. Chapters 3–7, axiom systems and completeness. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ZxThesis23.fuse_label": {
+              "coverage": "restricted",
+              "note": "At arbitrary external arities, composition along a single basis-indexed wire gives exactly the spider with the multiplied coefficient function. Higher-wire and diagrammatic rewrite syntax are outside the statement."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The selected generalized matrix and completeness goals contain no asymptotic cost claim.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Successive same-color generalized spiders fuse with pointwise multiplication of their coefficients. The thesis establishes diagram completeness for several qubit fragments and generalized qudit constructions.",
+      "boundary": "Chapter 7, Eq. (7.4), generalized spider fusion. At arbitrary external arities, composition along a single basis-indexed wire gives exactly the spider with the multiplied coefficient function. Higher-wire and diagrammatic rewrite syntax are outside the statement. Chapters 3–7, axiom systems and completeness. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ZxThesis23.fuse_label": {
+              "coverage": "restricted",
+              "note": "At arbitrary external arities, composition along a single basis-indexed wire gives exactly the spider with the multiplied coefficient function. Higher-wire and diagrammatic rewrite syntax are outside the statement."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The stated completeness results do not assign a gate, depth or workspace target.",
+      "claims": {}
+    }
+  }
+}
