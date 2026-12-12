@@ -1,0 +1,113 @@
+{
+  "id": "PathEquiv24",
+  "cite_key": "PathEquiv24",
+  "title": "Quantum Indistinguishable Obfuscation via Quantum Circuit Equivalence",
+  "authors": [
+    "Yuanjing Zhang",
+    "Tao Shang",
+    "Kun Zhang",
+    "Chenyi Zhang",
+    "Haohua Du",
+    "Xueyi Guo"
+  ],
+  "year": "2024",
+  "arxiv_id": "2411.12297",
+  "summary": "Uses subpath sums to reason about equivalent quantum circuit representations.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2411.12297v1",
+    "version": "v1",
+    "sha256": "963cdf887003c4defce94be71b08f2b3e559334d43cc3dcd2ceb015b35d55717"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definition 6 and Theorem 1, path grouping by boundary",
+      "statement": "A circuit coefficient is obtained by grouping path contributions with a common output basis label.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Circuit path transformations, efficiency and security arguments",
+      "statement": "The source gives path procedures and investigates their computational and indistinguishability properties.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.PathEquiv24.continue_subpaths",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact amplitude regrouping commutes with any linear continuation on the finite output labels."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.PathEquiv24.contextual_amplitudes_equal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Matching all grouped coefficients guarantees equal continuation sums. The path representation theorem for a circuit language and the security claims remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A circuit coefficient is obtained by grouping path contributions with a common output basis label. The source gives path procedures and investigates their computational and indistinguishability properties.",
+      "boundary": "Definition 6 and Theorem 1, path grouping by boundary. Exact amplitude regrouping commutes with any linear continuation on the finite output labels. Matching all grouped coefficients guarantees equal continuation sums. The path representation theorem for a circuit language and the security claims remain open. Circuit path transformations, efficiency and security arguments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PathEquiv24.contextual_amplitudes_equal",
+          "coverage": "restricted",
+          "note": "Matching all grouped coefficients guarantees equal continuation sums. The path representation theorem for a circuit language and the security claims remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PathEquiv24.continue_subpaths",
+          "coverage": "restricted",
+          "note": "Exact amplitude regrouping commutes with any linear continuation on the finite output labels."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source gives path procedures and investigates their computational and indistinguishability properties.",
+      "boundary": "Circuit path transformations, efficiency and security arguments. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A circuit coefficient is obtained by grouping path contributions with a common output basis label. The source gives path procedures and investigates their computational and indistinguishability properties.",
+      "boundary": "Definition 6 and Theorem 1, path grouping by boundary. Exact amplitude regrouping commutes with any linear continuation on the finite output labels. Matching all grouped coefficients guarantees equal continuation sums. The path representation theorem for a circuit language and the security claims remain open. Circuit path transformations, efficiency and security arguments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PathEquiv24.contextual_amplitudes_equal",
+          "coverage": "restricted",
+          "note": "Matching all grouped coefficients guarantees equal continuation sums. The path representation theorem for a circuit language and the security claims remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PathEquiv24.continue_subpaths",
+          "coverage": "restricted",
+          "note": "Exact amplitude regrouping commutes with any linear continuation on the finite output labels."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source gives path procedures and investigates their computational and indistinguishability properties.",
+      "boundary": "Circuit path transformations, efficiency and security arguments. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a8f4f799e771db20091c23f35326d2d40da98407"
+  }
+}

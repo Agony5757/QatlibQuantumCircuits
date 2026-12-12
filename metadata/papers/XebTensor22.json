@@ -1,0 +1,110 @@
+{
+  "id": "XebTensor22",
+  "cite_key": "XebTensor22",
+  "title": "Multi-Tensor Contraction for XEB Verification of Quantum Circuits",
+  "authors": [
+    "Gleb Kalachev",
+    "Pavel Panteleev",
+    "Man-Hong Yung"
+  ],
+  "year": "2022",
+  "arxiv_id": "2108.05665",
+  "summary": "Computes quantum circuit cross-entropy benchmarks using reusable tensor contractions.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2108.05665v2",
+    "version": "v2",
+    "sha256": "ceaab1025fa2284da7a6347bc27f5e510613235fe3f16824403b0ac864c33cbe"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (1), linear XEB estimator",
+      "statement": "Linear XEB averages ideal model probabilities on sampled outcomes, scales by dimension and subtracts one.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Multi-tensor contraction algorithm and experimental verification",
+      "statement": "The paper computes difficult circuit amplitudes by sharing contractions and evaluates the resource costs and benchmarks.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.XebTensor22.shifted_xeb_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "For a nonempty record, the sample count times the shifted estimator equals the raw dimension-weighted score sum."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.XebTensor22.append_shifted_xeb",
+      "claims": [
+        "c001"
+      ],
+      "note": "The shifted estimator for two accumulated records has the exact reformulation as the sum of their individually sample-count-weighted scores."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Linear XEB averages ideal model probabilities on sampled outcomes, scales by dimension and subtracts one. The paper computes difficult circuit amplitudes by sharing contractions and evaluates the resource costs and benchmarks.",
+      "boundary": "Eq. (1), linear XEB estimator. For a nonempty record, the sample count times the shifted estimator equals the raw dimension-weighted score sum. The shifted estimator for two accumulated records has the exact reformulation as the sum of their individually sample-count-weighted scores. Multi-tensor contraction algorithm and experimental verification. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.XebTensor22.append_shifted_xeb",
+          "coverage": "full",
+          "note": "The shifted estimator for two accumulated records has the exact reformulation as the sum of their individually sample-count-weighted scores."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.XebTensor22.shifted_xeb_sum",
+          "coverage": "full",
+          "note": "For a nonempty record, the sample count times the shifted estimator equals the raw dimension-weighted score sum."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper computes difficult circuit amplitudes by sharing contractions and evaluates the resource costs and benchmarks.",
+      "boundary": "Multi-tensor contraction algorithm and experimental verification. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Linear XEB averages ideal model probabilities on sampled outcomes, scales by dimension and subtracts one. The paper computes difficult circuit amplitudes by sharing contractions and evaluates the resource costs and benchmarks.",
+      "boundary": "Eq. (1), linear XEB estimator. For a nonempty record, the sample count times the shifted estimator equals the raw dimension-weighted score sum. The shifted estimator for two accumulated records has the exact reformulation as the sum of their individually sample-count-weighted scores. Multi-tensor contraction algorithm and experimental verification. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.XebTensor22.append_shifted_xeb",
+          "coverage": "full",
+          "note": "The shifted estimator for two accumulated records has the exact reformulation as the sum of their individually sample-count-weighted scores."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.XebTensor22.shifted_xeb_sum",
+          "coverage": "full",
+          "note": "For a nonempty record, the sample count times the shifted estimator equals the raw dimension-weighted score sum."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper computes difficult circuit amplitudes by sharing contractions and evaluates the resource costs and benchmarks.",
+      "boundary": "Multi-tensor contraction algorithm and experimental verification. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a8f4f799e771db20091c23f35326d2d40da98407"
+  }
+}

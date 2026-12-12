@@ -1550,6 +1550,38 @@
     "statement": "theorem replace_preserves_run : ∀ {Gate : Type u_1} {Sem : Type u_2} [inst : Monoid Sem] (gateMap : Gate → Sem) (before old new after : List Gate),\n  QatlibQuantumCircuits.DynamicGroup25.run gateMap new = QatlibQuantumCircuits.DynamicGroup25.run gateMap old →\n    QatlibQuantumCircuits.DynamicGroup25.run gateMap (before ++ new ++ after) =\n      QatlibQuantumCircuits.DynamicGroup25.run gateMap (before ++ old ++ after)",
     "statement_sha256": "06cfe1c8ff84dedaa2db3c483282e7cb8c00c6786bb2ddc8deb748ba84ffe1e7"
   },
+  "QatlibQuantumCircuits.DynamicalZx26.encoded_identity_idempotent": {
+    "file": "QatlibQuantumCircuits/Papers/DynamicalZx26/EncodedProducts.lean",
+    "module": "QatlibQuantumCircuits.Papers.DynamicalZx26.EncodedProducts",
+    "note": "The identity is represented by an idempotent projector onto the encoded subspace.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DynamicalZx26"
+      }
+    ],
+    "statement": "theorem encoded_identity_idempotent : ∀ {L : Type u_1} {P : Type u_2} [inst : Fintype L] [inst_1 : DecidableEq L] [inst_2 : Fintype P] (U : Matrix P L ℂ),\n  U.conjTranspose * U = 1 →\n    QatlibQuantumCircuits.DynamicalZx26.encoded U 1 * QatlibQuantumCircuits.DynamicalZx26.encoded U 1 =\n      QatlibQuantumCircuits.DynamicalZx26.encoded U 1",
+    "statement_sha256": "81e8e88931432b5a5ae3381c7363e5e1e36e25c907be9b7b90b6863871d51d61"
+  },
+  "QatlibQuantumCircuits.DynamicalZx26.encoded_mul": {
+    "file": "QatlibQuantumCircuits/Papers/DynamicalZx26/EncodedProducts.lean",
+    "module": "QatlibQuantumCircuits.Papers.DynamicalZx26.EncodedProducts",
+    "note": "Products of induced operators agree with the induced product.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DynamicalZx26"
+      }
+    ],
+    "statement": "theorem encoded_mul : ∀ {L : Type u_1} {P : Type u_2} [inst : Fintype L] [inst_1 : DecidableEq L] [inst_2 : Fintype P] (U : Matrix P L ℂ),\n  U.conjTranspose * U = 1 →\n    ∀ (A B : Matrix L L ℂ),\n      QatlibQuantumCircuits.DynamicalZx26.encoded U A * QatlibQuantumCircuits.DynamicalZx26.encoded U B =\n        QatlibQuantumCircuits.DynamicalZx26.encoded U (A * B)",
+    "statement_sha256": "770f3dab7cfc2940e124fb6bccd99790a308a672a41084946180f173b6606596"
+  },
   "QatlibQuantumCircuits.EigenLogic17.basis_projector": {
     "file": "QatlibQuantumCircuits/Papers/EigenLogic17/SpectralInterpolation.lean",
     "module": "QatlibQuantumCircuits.Papers.EigenLogic17.SpectralInterpolation",
@@ -1822,6 +1854,38 @@
     "statement": "theorem reversible_miters_iff : ∀ {G : Type u_1} [inst : Group G] (first second : G),\n  (first * second⁻¹ = 1 ↔ first = second) ∧\n    (second⁻¹ * first = 1 ↔ first = second) ∧\n      (second * first⁻¹ = 1 ↔ first = second) ∧ (first⁻¹ * second = 1 ↔ first = second)",
     "statement_sha256": "831fea8c15d554f139263f6cbeb082727bb387cc4175e97114391b7e2a8414df"
   },
+  "QatlibQuantumCircuits.FaultTolZx24.even_incidence_add": {
+    "file": "QatlibQuantumCircuits/Papers/FaultTolZx24/ParityWebs.lean",
+    "module": "QatlibQuantumCircuits.Papers.FaultTolZx24.ParityWebs",
+    "note": "The sum of two highlights satisfying the same local parity checks satisfies them too.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FaultTolZx24"
+      }
+    ],
+    "statement": "theorem even_incidence_add : ∀ {Node : Type u_1} {Wire : Type u_2} {incident : Node → Finset Wire} {a b : Wire → ZMod 2},\n  QatlibQuantumCircuits.FaultTolZx24.EvenIncidence incident a →\n    QatlibQuantumCircuits.FaultTolZx24.EvenIncidence incident b →\n      QatlibQuantumCircuits.FaultTolZx24.EvenIncidence incident (a + b)",
+    "statement_sha256": "e61cd580680167151289e659c9839143f9a1ab8218f2217d0d37ebfb9dada791"
+  },
+  "QatlibQuantumCircuits.FaultTolZx24.overlap_cancels": {
+    "file": "QatlibQuantumCircuits/Papers/FaultTolZx24/ParityWebs.lean",
+    "module": "QatlibQuantumCircuits.Papers.FaultTolZx24.ParityWebs",
+    "note": "At a wire highlighted by both inputs, the combined highlight cancels.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FaultTolZx24"
+      }
+    ],
+    "statement": "theorem overlap_cancels : ∀ {Wire : Type u_1} (a b : Wire → ZMod 2) (w : Wire), a w = 1 → b w = 1 → (a + b) w = 0",
+    "statement_sha256": "66c9a41f3c72bb0ab861a619e4d9ab952e8ffadde6638bce67a930ae2e1b4cf8"
+  },
   "QatlibQuantumCircuits.FaultZx26.boundedBy_trans": {
     "file": "QatlibQuantumCircuits/Papers/FaultZx26/WeightedFaults.lean",
     "module": "QatlibQuantumCircuits.Papers.FaultZx26.WeightedFaults",
@@ -2045,6 +2109,54 @@
     ],
     "statement": "theorem success_formula : ∀ (angle : ℝ), QatlibQuantumCircuits.FloatGear13.success angle = 1 - 2 * (Real.sin angle * Real.cos angle) ^ 2",
     "statement_sha256": "45dfd5a5aad1d78c46ef3edf7a9c50556f5b3e657ef7b8a73a498cafedbb3bbc"
+  },
+  "QatlibQuantumCircuits.FlowRewrite23.odd_bit_add": {
+    "file": "QatlibQuantumCircuits/Papers/FlowRewrite23/OddNeighborhood.lean",
+    "module": "QatlibQuantumCircuits.Papers.FlowRewrite23.OddNeighborhood",
+    "note": "Adding two support vectors adds their odd-neighborhood vectors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FlowRewrite23"
+      }
+    ],
+    "statement": "theorem odd_bit_add : ∀ {V : Type u_1} [inst : Fintype V] (G : SimpleGraph V) (a b : V → ZMod 2) (v : V),\n  QatlibQuantumCircuits.FlowRewrite23.oddBit G (a + b) v =\n    QatlibQuantumCircuits.FlowRewrite23.oddBit G a v + QatlibQuantumCircuits.FlowRewrite23.oddBit G b v",
+    "statement_sha256": "f392d2da4f570b08f8b59df131e41f3d90ae0acdde1a0d41fddd275ec292322f"
+  },
+  "QatlibQuantumCircuits.FlowRewrite23.odd_bit_double": {
+    "file": "QatlibQuantumCircuits/Papers/FlowRewrite23/OddNeighborhood.lean",
+    "module": "QatlibQuantumCircuits.Papers.FlowRewrite23.OddNeighborhood",
+    "note": "Repeated support cancels the corresponding odd-neighborhood bit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FlowRewrite23"
+      }
+    ],
+    "statement": "theorem odd_bit_double : ∀ {V : Type u_1} [inst : Fintype V] (G : SimpleGraph V) (a : V → ZMod 2) (v : V),\n  QatlibQuantumCircuits.FlowRewrite23.oddBit G (a + a) v = 0",
+    "statement_sha256": "c79c274eb05b33e1db6c865780adb339c4576629f931edd3cb4fc76e842ee11c"
+  },
+  "QatlibQuantumCircuits.FockZx24.ladder_commutator": {
+    "file": "QatlibQuantumCircuits/Papers/FockZx24/LadderCoefficients.lean",
+    "module": "QatlibQuantumCircuits.Papers.FockZx24.LadderCoefficients",
+    "note": "The coefficient-domain commutator is the identity, including at the vacuum.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FockZx24"
+      }
+    ],
+    "statement": "theorem ladder_commutator : ∀ (f : ℕ → ℝ) (n : ℕ),\n  QatlibQuantumCircuits.FockZx24.annihilate (QatlibQuantumCircuits.FockZx24.create f) n -\n      QatlibQuantumCircuits.FockZx24.create (QatlibQuantumCircuits.FockZx24.annihilate f) n =\n    f n",
+    "statement_sha256": "2cfdbf3cf0f64f3a5093dc01d9fedd38edf3cbba373564e342a9252a1727c8b7"
   },
   "QatlibQuantumCircuits.GateLimit21.scalar_blocks_zero_defect": {
     "file": "QatlibQuantumCircuits/Papers/GateLimit21/BlockDefect.lean",
@@ -3837,6 +3949,38 @@
     ],
     "statement": "theorem probability_eq_gram : ∀ {X : Type u_1} {Y : Type u_2} [inst : Fintype X] [inst_1 : Fintype Y] (block : Matrix Y X ℂ) (state : X → ℂ),\n  ↑(QatlibQuantumCircuits.PartialEquiv22.outcomeProbability block state) =\n    star state ⬝ᵥ (block.conjTranspose * block).mulVec state",
     "statement_sha256": "f41a734467daced9552143a0da8000d7f159581e937a095f45bd48e374a2b1d2"
+  },
+  "QatlibQuantumCircuits.PathEquiv24.contextual_amplitudes_equal": {
+    "file": "QatlibQuantumCircuits/Papers/PathEquiv24/SubpathRegroup.lean",
+    "module": "QatlibQuantumCircuits.Papers.PathEquiv24.SubpathRegroup",
+    "note": "Agreement of the grouped amplitudes implies agreement in every finite linear continuation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PathEquiv24"
+      }
+    ],
+    "statement": "theorem contextual_amplitudes_equal : ∀ {P : Type u_1} {Q : Type u_2} {Y : Type u_3} [inst : Fintype P] [inst_1 : Fintype Q] [Fintype Y]\n  [inst_3 : DecidableEq Y] (outputP : P → Y) (outputQ : Q → Y) (weightP : P → ℂ) (weightQ : Q → ℂ),\n  QatlibQuantumCircuits.PathEquiv24.subpathAmplitude outputP weightP =\n      QatlibQuantumCircuits.PathEquiv24.subpathAmplitude outputQ weightQ →\n    ∀ (continuation : Y → ℂ), ∑ p, continuation (outputP p) * weightP p = ∑ q, continuation (outputQ q) * weightQ q",
+    "statement_sha256": "c4198a65e6d3b5fad621f402f47e238ce24fcee697f383480d2618fdb9846353"
+  },
+  "QatlibQuantumCircuits.PathEquiv24.continue_subpaths": {
+    "file": "QatlibQuantumCircuits/Papers/PathEquiv24/SubpathRegroup.lean",
+    "module": "QatlibQuantumCircuits.Papers.PathEquiv24.SubpathRegroup",
+    "note": "A finite linear continuation can be evaluated either on grouped amplitudes or on\neach path separately.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PathEquiv24"
+      }
+    ],
+    "statement": "theorem continue_subpaths : ∀ {P : Type u_1} {Y : Type u_2} [inst : Fintype P] [inst_1 : Fintype Y] [inst_2 : DecidableEq Y] (output : P → Y)\n  (weight : P → ℂ) (continuation : Y → ℂ),\n  ∑ label, continuation label * QatlibQuantumCircuits.PathEquiv24.subpathAmplitude output weight label =\n    ∑ p, continuation (output p) * weight p",
+    "statement_sha256": "eabd5b43aabb596b9091d448b0075701331cbee3c9271dc69edee0a87760d5f1"
   },
   "QatlibQuantumCircuits.Perceptron22.oracle_clean": {
     "file": "QatlibQuantumCircuits/Papers/Perceptron22/ThresholdOracle.lean",
@@ -5966,6 +6110,38 @@
     "statement": "theorem hadamard_squared : QatlibQuantumCircuits.WorkingZx20.hadamard * QatlibQuantumCircuits.WorkingZx20.hadamard = 1",
     "statement_sha256": "65d7b98f1fc59b193863e54070e65e339b4e5c64b01094d09192ac746d36c940"
   },
+  "QatlibQuantumCircuits.XebTensor22.append_shifted_xeb": {
+    "file": "QatlibQuantumCircuits/Papers/XebTensor22/LinearBenchmark.lean",
+    "module": "QatlibQuantumCircuits.Papers.XebTensor22.LinearBenchmark",
+    "note": "Disjoint records can be scored separately and recombined with weights given by their\nnumbers of observations.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "XebTensor22"
+      }
+    ],
+    "statement": "theorem append_shifted_xeb : ∀ {Label : Type u_1} (dimension : ℝ) (probability : Label → ℝ) (left right : List Label),\n  left ≠ [] →\n    right ≠ [] →\n      ↑(left ++ right).length *\n          (QatlibQuantumCircuits.XebTensor22.linearXeb dimension probability (left ++ right) + 1) =\n        ↑left.length * (QatlibQuantumCircuits.XebTensor22.linearXeb dimension probability left + 1) +\n          ↑right.length * (QatlibQuantumCircuits.XebTensor22.linearXeb dimension probability right + 1)",
+    "statement_sha256": "08b3827a51ff20e6a05fc2b3724cf72577975ae1a1ee20a0d0ce96c91f13da1e"
+  },
+  "QatlibQuantumCircuits.XebTensor22.shifted_xeb_sum": {
+    "file": "QatlibQuantumCircuits/Papers/XebTensor22/LinearBenchmark.lean",
+    "module": "QatlibQuantumCircuits.Papers.XebTensor22.LinearBenchmark",
+    "note": "Multiplying the shifted benchmark by the number of observations gives the raw score sum.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "XebTensor22"
+      }
+    ],
+    "statement": "theorem shifted_xeb_sum : ∀ {Label : Type u_1} (dimension : ℝ) (probability : Label → ℝ) (samples : List Label),\n  samples ≠ [] →\n    ↑samples.length * (QatlibQuantumCircuits.XebTensor22.linearXeb dimension probability samples + 1) =\n      dimension * (List.map probability samples).sum",
+    "statement_sha256": "41e24ebb67bfbfefe5df9509666e5ba65e4f0387d6a68162ced6121c55e1cf79"
+  },
   "QatlibQuantumCircuits.XySynthesis23.commute_iff_blocks": {
     "file": "QatlibQuantumCircuits/Papers/XySynthesis23/EnergyBlocks.lean",
     "module": "QatlibQuantumCircuits.Papers.XySynthesis23.EnergyBlocks",
@@ -6206,6 +6382,54 @@
     "statement": "theorem transpose_y_sign : QatlibQuantumCircuits.ZxFlow26.pauliY.transpose = -QatlibQuantumCircuits.ZxFlow26.pauliY",
     "statement_sha256": "8cb77c109930e33c32ce98f1fe04bbe4d103aaddf0aeb21fc84928b4d8708d25"
   },
+  "QatlibQuantumCircuits.ZxPartition24.cached_pair_contraction": {
+    "file": "QatlibQuantumCircuits/Papers/ZxPartition24/BoundaryTable.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxPartition24.BoundaryTable",
+    "note": "A cached merge of the left pair gives the same result as the complete two-boundary\nreference sum with a third segment.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxPartition24"
+      }
+    ],
+    "statement": "theorem cached_pair_contraction : ∀ {R : Type u_1} {A : Type u_2} {B : Type u_3} {C : Type u_4} {D : Type u_5} [inst : Semiring R] [inst_1 : Fintype B]\n  [inst_2 : Fintype C] (L : Matrix A B R) (M : Matrix B C R) (N : Matrix C D R) (a : A) (d : D),\n  (L * M * N) a d = ∑ b, ∑ c, L a b * M b c * N c d",
+    "statement_sha256": "df4f3d0d7d49d62460af3c10affcaeee6ae122e3cf49e82eafa2781da1216be6"
+  },
+  "QatlibQuantumCircuits.ZxPartition24.merge_segment_table": {
+    "file": "QatlibQuantumCircuits/Papers/ZxPartition24/BoundaryTable.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxPartition24.BoundaryTable",
+    "note": "The merged table stores a single summed scalar for each pair of external labels.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxPartition24"
+      }
+    ],
+    "statement": "theorem merge_segment_table : ∀ {R : Type u_1} {A : Type u_2} {B : Type u_3} {C : Type u_4} [inst : Semiring R] [inst_1 : Fintype B]\n  (L : Matrix A B R) (M : Matrix B C R) (a : A) (c : C), (L * M) a c = ∑ b, L a b * M b c",
+    "statement_sha256": "2260dbab0624c77846aed4aa1d672c0cf8224e016e44808b35271ee9bdc0b49d"
+  },
+  "QatlibQuantumCircuits.ZxPartition24.segment_table_index_counts": {
+    "file": "QatlibQuantumCircuits/Papers/ZxPartition24/BoundaryTable.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxPartition24.BoundaryTable",
+    "note": "The expanded lookup table and the merged table have exactly the expected index counts.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxPartition24"
+      }
+    ],
+    "statement": "theorem segment_table_index_counts : ∀ {A : Type u_1} {B : Type u_2} {C : Type u_3} [inst : Fintype A] [inst_1 : Fintype B] [inst_2 : Fintype C],\n  Fintype.card (A × B × C) = Fintype.card (A × C) * Fintype.card B",
+    "statement_sha256": "05b6b2625f3d198c87e58046553ca5145f7af3cde07bac73deeb141e6c255ce3"
+  },
   "QatlibQuantumCircuits.ZxPrecontract23.absorb_two_leaves": {
     "file": "QatlibQuantumCircuits/Papers/ZxPrecontract23/LeafAbsorption.lean",
     "module": "QatlibQuantumCircuits.Papers.ZxPrecontract23.LeafAbsorption",
@@ -6221,6 +6445,38 @@
     ],
     "statement": "theorem absorb_two_leaves : ∀ {R : Type u_1} {A : Type u_2} {B : Type u_3} {W : Type u_4} [inst : CommSemiring R] [inst_1 : Fintype A]\n  [inst_2 : Fintype B] (core : A → B → W → R) (left : A → R) (right : B → R) (w : W),\n  ∑ a, (∑ b, core a b w * right b) * left a = ∑ b, (∑ a, core a b w * left a) * right b",
     "statement_sha256": "cff65fef1d3deba9663ca5402094fe5098017706909c5261ad0072b7d0714726"
+  },
+  "QatlibQuantumCircuits.ZxReview26.weighted_cost_monotone": {
+    "file": "QatlibQuantumCircuits/Papers/ZxReview26/MetricDominance.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxReview26.MetricDominance",
+    "note": "A nonnegative linear weighting respects improvement in every selected resource metric.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxReview26"
+      }
+    ],
+    "statement": "theorem weighted_cost_monotone : ∀ {I : Type u_1} [inst : Fintype I] (weight old new : I → ℝ),\n  (∀ (i : I), 0 ≤ weight i) → (∀ (i : I), new i ≤ old i) → ∑ i, weight i * new i ≤ ∑ i, weight i * old i",
+    "statement_sha256": "d1b7746d5130b5971e01f27e68d781b57998b1bab68e04e27c5cdbb0fcd8240c"
+  },
+  "QatlibQuantumCircuits.ZxReview26.weighted_cost_strict": {
+    "file": "QatlibQuantumCircuits/Papers/ZxReview26/MetricDominance.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxReview26.MetricDominance",
+    "note": "Strict improvement in a positively weighted metric gives a strictly lower score\nwhen all other metrics also weakly improve.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxReview26"
+      }
+    ],
+    "statement": "theorem weighted_cost_strict : ∀ {I : Type u_1} [inst : Fintype I] (weight old new : I → ℝ),\n  (∀ (i : I), 0 ≤ weight i) →\n    (∀ (i : I), new i ≤ old i) → ∀ (i : I), 0 < weight i → new i < old i → ∑ j, weight j * new j < ∑ j, weight j * old j",
+    "statement_sha256": "4a424b78dee8d097508e0d54e2936d5197afff27029796c8e2a07549cec51faa"
   },
   "QatlibQuantumCircuits.ZxScalars15.cancel_scalar_powers": {
     "file": "QatlibQuantumCircuits/Papers/ZxScalars15/StarScalar.lean",

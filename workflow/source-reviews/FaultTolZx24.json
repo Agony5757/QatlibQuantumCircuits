@@ -1,0 +1,74 @@
+{
+  "paper_id": "FaultTolZx24",
+  "source_sha256": "a8a619b29a74fcc7c52df1b6e88765cd393e4a29be0b4933e24ec5374fc6767d",
+  "library_commit": "a8f4f799e771db20091c23f35326d2d40da98407",
+  "consumer": "verification/Batch26Consumer.lean",
+  "source_version": "2303.08829v3",
+  "dimensions": {
+    "math": {
+      "target": "Compatible Pauli web highlights combine by binary addition with overlap cancellation. The source relates fault-tolerant circuit, measurement and fusion settings and describes their protective and resource structures.",
+      "boundary": "§3, even local parity and overlap in Pauli webs. Adding two assignments satisfying the same family of even-incidence checks preserves each check. A wire highlighted in both vectors cancels in the sum. This verifies the even-check component of the web rule without color-specific or instrument constraints. Surface codes, time dynamics and fault-tolerance cases. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FaultTolZx24.even_incidence_add": {
+              "coverage": "restricted",
+              "note": "Adding two assignments satisfying the same family of even-incidence checks preserves each check."
+            },
+            "QatlibQuantumCircuits.FaultTolZx24.overlap_cancels": {
+              "coverage": "restricted",
+              "note": "A wire highlighted in both vectors cancels in the sum. This verifies the even-check component of the web rule without color-specific or instrument constraints."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The presentation identifies exact structures in fault-tolerant models and specifies no asymptotic algorithmic bound.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Compatible Pauli web highlights combine by binary addition with overlap cancellation. The source relates fault-tolerant circuit, measurement and fusion settings and describes their protective and resource structures.",
+      "boundary": "§3, even local parity and overlap in Pauli webs. Adding two assignments satisfying the same family of even-incidence checks preserves each check. A wire highlighted in both vectors cancels in the sum. This verifies the even-check component of the web rule without color-specific or instrument constraints. Surface codes, time dynamics and fault-tolerance cases. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FaultTolZx24.even_incidence_add": {
+              "coverage": "restricted",
+              "note": "Adding two assignments satisfying the same family of even-incidence checks preserves each check."
+            },
+            "QatlibQuantumCircuits.FaultTolZx24.overlap_cancels": {
+              "coverage": "restricted",
+              "note": "A wire highlighted in both vectors cancels in the sum. This verifies the even-check component of the web rule without color-specific or instrument constraints."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source relates fault-tolerant circuit, measurement and fusion settings and describes their protective and resource structures.",
+      "boundary": "Surface codes, time dynamics and fault-tolerance cases. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

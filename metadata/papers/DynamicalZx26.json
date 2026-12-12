@@ -1,0 +1,112 @@
+{
+  "id": "DynamicalZx26",
+  "cite_key": "DynamicalZx26",
+  "title": "Chutes and Ladders: Dynamical Automorphisms via the ZX-Calculus",
+  "authors": [
+    "A. Frei",
+    "Sascha Zakaib-Bernier",
+    "Z. Mann",
+    "M. Vasmer",
+    "Victor V. Albert"
+  ],
+  "year": "2026",
+  "arxiv_id": "2606.02542",
+  "summary": "Uses subsystem encoding graphs and code switching to describe dynamical logical gates.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2606.02542v1",
+    "version": "v1",
+    "sha256": "4101a0730dfccafb024abb908bb30150c094ca62e0c3b564583827217e50c8cf"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Appendix C, Eqs. (C1) and (C3), compressed subsystem encoding",
+      "statement": "The encoding isometry maps the unit to a codespace projector and acts on the corresponding operator algebra compatibly with multiplication.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Gauge fixing, dynamical automorphisms and examples",
+      "statement": "The source constructs gauge-fixing circuits and explores searches for logical gate implementations and their costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DynamicalZx26.encoded_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Conjugation by an arbitrary finite rectangular encoding with left adjoint inverse preserves the product."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.DynamicalZx26.encoded_identity_idempotent",
+      "claims": [
+        "c001"
+      ],
+      "note": "The image of the identity is idempotent, as required of the codespace projector."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The encoding isometry maps the unit to a codespace projector and acts on the corresponding operator algebra compatibly with multiplication. The source constructs gauge-fixing circuits and explores searches for logical gate implementations and their costs.",
+      "boundary": "Appendix C, Eqs. (C1) and (C3), compressed subsystem encoding. Conjugation by an arbitrary finite rectangular encoding with left adjoint inverse preserves the product. The image of the identity is idempotent, as required of the codespace projector. Gauge fixing, dynamical automorphisms and examples. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DynamicalZx26.encoded_identity_idempotent",
+          "coverage": "full",
+          "note": "The image of the identity is idempotent, as required of the codespace projector."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DynamicalZx26.encoded_mul",
+          "coverage": "full",
+          "note": "Conjugation by an arbitrary finite rectangular encoding with left adjoint inverse preserves the product."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source constructs gauge-fixing circuits and explores searches for logical gate implementations and their costs.",
+      "boundary": "Gauge fixing, dynamical automorphisms and examples. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The encoding isometry maps the unit to a codespace projector and acts on the corresponding operator algebra compatibly with multiplication. The source constructs gauge-fixing circuits and explores searches for logical gate implementations and their costs.",
+      "boundary": "Appendix C, Eqs. (C1) and (C3), compressed subsystem encoding. Conjugation by an arbitrary finite rectangular encoding with left adjoint inverse preserves the product. The image of the identity is idempotent, as required of the codespace projector. Gauge fixing, dynamical automorphisms and examples. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DynamicalZx26.encoded_identity_idempotent",
+          "coverage": "full",
+          "note": "The image of the identity is idempotent, as required of the codespace projector."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DynamicalZx26.encoded_mul",
+          "coverage": "full",
+          "note": "Conjugation by an arbitrary finite rectangular encoding with left adjoint inverse preserves the product."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source constructs gauge-fixing circuits and explores searches for logical gate implementations and their costs.",
+      "boundary": "Gauge fixing, dynamical automorphisms and examples. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a8f4f799e771db20091c23f35326d2d40da98407"
+  }
+}
