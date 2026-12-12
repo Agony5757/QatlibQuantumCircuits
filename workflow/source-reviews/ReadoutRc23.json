@@ -1,0 +1,73 @@
+{
+  "paper_id": "ReadoutRc23",
+  "source_sha256": "2f47904e9cec91eef2633f8b98cabeb69c54ed494ab349fc169c4d9be4bb1d96",
+  "library_commit": "f87b553c3babacb7b8971efa3469d2d5b987072e",
+  "consumer": "verification/Batch28Consumer.lean",
+  "source_version": "2304.06599v1",
+  "dimensions": {
+    "math": {
+      "target": "A uniform average of diagonal Weyl conjugations projects onto the computational diagonal. The source proves the confusion-channel structure for randomized subsystem instruments and analyzes sampling and computational costs.",
+      "boundary": "Lemma 1 and Eqs. (35)–(36), computational dephasing. The finite matrix identity holds for an arbitrary complex two-by-two matrix and the two conjugations I and Z. General qudits and nonterminal instrument composition remain open. Theorems 1–2 and experimental performance discussion. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ReadoutRc23.average_z_conjugation": {
+              "coverage": "restricted",
+              "note": "The finite matrix identity holds for an arbitrary complex two-by-two matrix and the two conjugations I and Z. General qudits and nonterminal instrument composition remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source proves the confusion-channel structure for randomized subsystem instruments and analyzes sampling and computational costs.",
+      "boundary": "Theorems 1–2 and experimental performance discussion. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A uniform average of diagonal Weyl conjugations projects onto the computational diagonal. The source proves the confusion-channel structure for randomized subsystem instruments and analyzes sampling and computational costs.",
+      "boundary": "Lemma 1 and Eqs. (35)–(36), computational dephasing. The finite matrix identity holds for an arbitrary complex two-by-two matrix and the two conjugations I and Z. General qudits and nonterminal instrument composition remain open. Theorems 1–2 and experimental performance discussion. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ReadoutRc23.average_z_conjugation": {
+              "coverage": "restricted",
+              "note": "The finite matrix identity holds for an arbitrary complex two-by-two matrix and the two conjugations I and Z. General qudits and nonterminal instrument composition remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source proves the confusion-channel structure for randomized subsystem instruments and analyzes sampling and computational costs.",
+      "boundary": "Theorems 1–2 and experimental performance discussion. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

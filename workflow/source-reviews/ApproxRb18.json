@@ -1,0 +1,81 @@
+{
+  "paper_id": "ApproxRb18",
+  "source_sha256": "9f9c58fb448e00b5966bf7497a58046cbe8ab2869fcf688664c183e608532c79",
+  "library_commit": "f87b553c3babacb7b8971efa3469d2d5b987072e",
+  "consumer": "verification/Batch28Consumer.lean",
+  "source_version": "1803.03621v2",
+  "dimensions": {
+    "math": {
+      "target": "The product law of independent increments can be reindexed by cumulative products without changing total variation from the uniform law. The source bounds channel error for sequences of arbitrary length, studies approximate Haar sampling and gives mixing-time and practical resource results.",
+      "boundary": "Eq. (16), Theorem 17 and Appendix C, prefix law. For any finite group and two arbitrary sampling tables, the bijection from increment pairs to cumulative product pairs preserves the sum of absolute differences from a constant mass. For two finite independent sampling tables, the summed absolute deviation of the pair is bounded by the summed marginal deviations under the specified nonnegativity and normalization. Theorems 17–19, random walks and protocol guarantees. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxRb18.two_prefixes_variation": {
+              "coverage": "restricted",
+              "note": "For any finite group and two arbitrary sampling tables, the bijection from increment pairs to cumulative product pairs preserves the sum of absolute differences from a constant mass."
+            },
+            "QatlibQuantumCircuits.ApproxRb18.independent_variation_le": {
+              "coverage": "restricted",
+              "note": "For two finite independent sampling tables, the summed absolute deviation of the pair is bounded by the summed marginal deviations under the specified nonnegativity and normalization."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source bounds channel error for sequences of arbitrary length, studies approximate Haar sampling and gives mixing-time and practical resource results.",
+      "boundary": "Theorems 17–19, random walks and protocol guarantees. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The product law of independent increments can be reindexed by cumulative products without changing total variation from the uniform law. The source bounds channel error for sequences of arbitrary length, studies approximate Haar sampling and gives mixing-time and practical resource results.",
+      "boundary": "Eq. (16), Theorem 17 and Appendix C, prefix law. For any finite group and two arbitrary sampling tables, the bijection from increment pairs to cumulative product pairs preserves the sum of absolute differences from a constant mass. For two finite independent sampling tables, the summed absolute deviation of the pair is bounded by the summed marginal deviations under the specified nonnegativity and normalization. Theorems 17–19, random walks and protocol guarantees. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxRb18.two_prefixes_variation": {
+              "coverage": "restricted",
+              "note": "For any finite group and two arbitrary sampling tables, the bijection from increment pairs to cumulative product pairs preserves the sum of absolute differences from a constant mass."
+            },
+            "QatlibQuantumCircuits.ApproxRb18.independent_variation_le": {
+              "coverage": "restricted",
+              "note": "For two finite independent sampling tables, the summed absolute deviation of the pair is bounded by the summed marginal deviations under the specified nonnegativity and normalization."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source bounds channel error for sequences of arbitrary length, studies approximate Haar sampling and gives mixing-time and practical resource results.",
+      "boundary": "Theorems 17–19, random walks and protocol guarantees. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
