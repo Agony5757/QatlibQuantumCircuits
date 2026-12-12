@@ -1,0 +1,102 @@
+{
+  "id": "RandomSk25",
+  "cite_key": "RandomSk25",
+  "title": "Solovay Kitaev Algorithm and Randomized Compilation",
+  "authors": [
+    "Oliver Maupin",
+    "Ashlyn D. Burch",
+    "Christopher G. Yale",
+    "Matthew N. H. Chow",
+    "Terra Colvin, Jr.",
+    "Brandon Ruzic",
+    "Melissa C. Revelle",
+    "Brian K. McFarland",
+    "Eduardo Ibarra-García-Padilla",
+    "Alejandro Rascon",
+    "Andrew J. Landahl",
+    "Susan M. Clark",
+    "Peter J. Love"
+  ],
+  "year": "2026",
+  "arxiv_id": "2503.14788",
+  "doi": "10.1103/ll6m-dbl7",
+  "summary": "Averages outputs of multiple Solovay–Kitaev approximations to reduce coherent synthesis error.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2503.14788v2",
+    "version": "v2",
+    "sha256": "8759693a690bf31c71004a22589a9f241dc470bd75845db2a9499dae45aa3298"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III.A, ensemble Bloch vector and distance definition",
+      "statement": "The effective Bloch vector is the average of constituent vectors, and the corresponding distance is bounded by the average individual distances.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, averaged error and gate measurements",
+      "statement": "The source constructs ensembles, evaluates T counts and reports error reduction on simulations and hardware.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RandomSk25.convex_average_error",
+      "claims": [
+        "c001"
+      ],
+      "note": "In any real normed space a normalized nonnegative weighted mean has error at most the weighted errors. The physical derivation of the trace-distance formula from Bloch vectors is separate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The effective Bloch vector is the average of constituent vectors, and the corresponding distance is bounded by the average individual distances. The source constructs ensembles, evaluates T counts and reports error reduction on simulations and hardware.",
+      "boundary": "§III.A, ensemble Bloch vector and distance definition. In any real normed space a normalized nonnegative weighted mean has error at most the weighted errors. The physical derivation of the trace-distance formula from Bloch vectors is separate. §§III–IV, averaged error and gate measurements. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RandomSk25.convex_average_error",
+          "coverage": "restricted",
+          "note": "In any real normed space a normalized nonnegative weighted mean has error at most the weighted errors. The physical derivation of the trace-distance formula from Bloch vectors is separate."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper measures finite ensemble and precision behavior. The theoretical asymptotic bounds cited from earlier synthesis methods are separate."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The effective Bloch vector is the average of constituent vectors, and the corresponding distance is bounded by the average individual distances. The source constructs ensembles, evaluates T counts and reports error reduction on simulations and hardware.",
+      "boundary": "§III.A, ensemble Bloch vector and distance definition. In any real normed space a normalized nonnegative weighted mean has error at most the weighted errors. The physical derivation of the trace-distance formula from Bloch vectors is separate. §§III–IV, averaged error and gate measurements. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RandomSk25.convex_average_error",
+          "coverage": "restricted",
+          "note": "In any real normed space a normalized nonnegative weighted mean has error at most the weighted errors. The physical derivation of the trace-distance formula from Bloch vectors is separate."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source constructs ensembles, evaluates T counts and reports error reduction on simulations and hardware.",
+      "boundary": "§§III–IV, averaged error and gate measurements. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9ecc3aed0a03b64a1e8497ad803318eba13e68f8"
+  }
+}

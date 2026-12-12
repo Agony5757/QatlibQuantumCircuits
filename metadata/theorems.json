@@ -517,6 +517,38 @@
     "statement": "theorem controlledPhase_zero : QatlibQuantumCircuits.CoherentStart22.controlledPhase 0 = 1",
     "statement_sha256": "f68769e07778740f38e0fa3baff0357d3bd62945988a9f8e88d1be9cf69fea16"
   },
+  "QatlibQuantumCircuits.CoherentState18.absolute_overlap_bound": {
+    "file": "QatlibQuantumCircuits/Papers/CoherentState18/PurityCertificate.lean",
+    "module": "QatlibQuantumCircuits.Papers.CoherentState18.PurityCertificate",
+    "note": "The same purity budget also bounds the absolute expectation overlap.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CoherentState18"
+      }
+    ],
+    "statement": "theorem absolute_overlap_bound : ∀ {ι : Type u_1} [inst : Fintype ι] (target candidate : ι → ℝ),\n  ∑ i, candidate i ^ 2 ≤ ∑ i, target i ^ 2 → |∑ i, target i * candidate i| ≤ ∑ i, target i ^ 2",
+    "statement_sha256": "1147c40594dfcc861760d9913c65ebc2adf6a2d8593cec5fe90866c75370f57c"
+  },
+  "QatlibQuantumCircuits.CoherentState18.expectation_overlap_bound": {
+    "file": "QatlibQuantumCircuits/Papers/CoherentState18/PurityCertificate.lean",
+    "module": "QatlibQuantumCircuits.Papers.CoherentState18.PurityCertificate",
+    "note": "The expectation overlap is bounded by the target's purity when the other\nstate has at most that purity. Equality forces agreement of every expectation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CoherentState18"
+      }
+    ],
+    "statement": "theorem expectation_overlap_bound : ∀ {ι : Type u_1} [inst : Fintype ι] (target candidate : ι → ℝ),\n  ∑ i, candidate i ^ 2 ≤ ∑ i, target i ^ 2 →\n    ∑ i, target i * candidate i ≤ ∑ i, target i ^ 2 ∧\n      (∑ i, target i * candidate i = ∑ i, target i ^ 2 → candidate = target)",
+    "statement_sha256": "34e3bbf07e0d9ee5f61bcfa9b932e7a98ffbc111cba7f546bb431bfcb04e247e"
+  },
   "QatlibQuantumCircuits.Concepts.WirePermutation.wire_permutation_square_eq_one": {
     "file": "QatlibQuantumCircuits/Concepts/WirePermutation/Involutions.lean",
     "module": "QatlibQuantumCircuits.Concepts.WirePermutation.Involutions",
@@ -669,6 +701,38 @@
     ],
     "statement": "theorem split_iff : ∀ {G : Type u_1} [inst : Group G] (layers : Set G) (d e : ℕ) (U : G),\n  U ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers (d + e) ↔\n    ∃ V ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers d,\n      ∃ W ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers e, V⁻¹ * U = W",
     "statement_sha256": "87b668aff35edec97e3fd03d3619621654136e4ef11acd404efa4dc4d78b21c8"
+  },
+  "QatlibQuantumCircuits.DiagDepth22.cnot_stages": {
+    "file": "QatlibQuantumCircuits/Papers/DiagDepth22/StageCounts.lean",
+    "module": "QatlibQuantumCircuits.Papers.DiagDepth22.StageCounts",
+    "note": "The CNOT stages, starting at the first nontrivial Gray cycle, sum to\nthe stated CNOT count for a positive number of qubits.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DiagDepth22"
+      }
+    ],
+    "statement": "theorem cnot_stages : ∀ (otherQubits : ℕ), ∑ i ∈ Finset.range otherQubits, 2 ^ (i + 1) = 2 ^ (otherQubits + 1) - 2",
+    "statement_sha256": "25e443f19a636800a3fd446912384e64ba2ceea3afc3470da6e0654e916dfc20"
+  },
+  "QatlibQuantumCircuits.DiagDepth22.rotation_stages": {
+    "file": "QatlibQuantumCircuits/Papers/DiagDepth22/StageCounts.lean",
+    "module": "QatlibQuantumCircuits.Papers.DiagDepth22.StageCounts",
+    "note": "The rotation stages sum to the stated number of single-qubit rotations.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DiagDepth22"
+      }
+    ],
+    "statement": "theorem rotation_stages : ∀ (qubits : ℕ), ∑ i ∈ Finset.range qubits, 2 ^ i = 2 ^ qubits - 1",
+    "statement_sha256": "e96955bd37ff80447f5ea0d85c5c650c898fa691a559f84f7e16fd46f71f968e"
   },
   "QatlibQuantumCircuits.DiagPrecision24.diag_ge": {
     "file": "QatlibQuantumCircuits/Papers/DiagPrecision24/RowBound.lean",
@@ -862,6 +926,38 @@
     "statement": "theorem logical_assignment_counts : ∀ (m n : ℕ), Fintype.card (Fin n → Fin m) = m ^ n ∧ Fintype.card ((Fin n → Fin m) → Fin m) = m ^ m ^ n",
     "statement_sha256": "ac3b09048a94a9a9492cbdec1327877ea87a1745a9fecf33dd1c6187d8662d6e"
   },
+  "QatlibQuantumCircuits.ErrorCraft24.axis_pair_offDiagonal": {
+    "file": "QatlibQuantumCircuits/Papers/ErrorCraft24/SignedOuterPair.lean",
+    "module": "QatlibQuantumCircuits.Papers.ErrorCraft24.SignedOuterPair",
+    "note": "For base and shift supported on individual coordinates, the symmetric\npair has zero off-diagonal entries in the source's mixture.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ErrorCraft24"
+      }
+    ],
+    "statement": "theorem axis_pair_offDiagonal : ∀ {ι : Type u_1} [inst : DecidableEq ι] (a b i j : ι) (base shift : ℝ),\n  i ≠ j →\n    have u := fun k => if k = a then base else 0;\n    have v := fun k => if k = b then shift else 0;\n    ((1 / 2) • (QatlibQuantumCircuits.ErrorCraft24.outer (u + v) + QatlibQuantumCircuits.ErrorCraft24.outer (u - v))) i\n        j =\n      0",
+    "statement_sha256": "08f8135ada59cdc47b671ece98acb4515b3bcebbd95cffa493e1f2dbf4300c45"
+  },
+  "QatlibQuantumCircuits.ErrorCraft24.signed_pair_average": {
+    "file": "QatlibQuantumCircuits/Papers/ErrorCraft24/SignedOuterPair.lean",
+    "module": "QatlibQuantumCircuits.Papers.ErrorCraft24.SignedOuterPair",
+    "note": "Averaging the plus and minus shifts removes every cross term.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ErrorCraft24"
+      }
+    ],
+    "statement": "theorem signed_pair_average : ∀ {ι : Type u_1} (base shift : ι → ℝ),\n  (1 / 2) •\n      (QatlibQuantumCircuits.ErrorCraft24.outer (base + shift) +\n        QatlibQuantumCircuits.ErrorCraft24.outer (base - shift)) =\n    QatlibQuantumCircuits.ErrorCraft24.outer base + QatlibQuantumCircuits.ErrorCraft24.outer shift",
+    "statement_sha256": "daa1f292e73793dd13041b55a5f3696cda2ba5bd6ee8fc5d611453be4b394574"
+  },
   "QatlibQuantumCircuits.ExactCT14.hadamard_reduction": {
     "file": "QatlibQuantumCircuits/Papers/ExactCT14/HadamardReduction.lean",
     "module": "QatlibQuantumCircuits.Papers.ExactCT14.HadamardReduction",
@@ -925,6 +1021,54 @@
     ],
     "statement": "theorem expectedCost_closed : ∀ (q c f : ℝ),\n  q ≠ 1 → ∀ (n : ℕ), QatlibQuantumCircuits.Fallback14.expectedCost q c f n = c / (1 - q) + q ^ n * (f - c / (1 - q))",
     "statement_sha256": "3df2b58db6521a4598ffd1a2af74ffc80891217cc6f0f74a08814717ada56c9b"
+  },
+  "QatlibQuantumCircuits.FewerT25.nonlinear_monomial_count": {
+    "file": "QatlibQuantumCircuits/Papers/FewerT25/MonomialCount.lean",
+    "module": "QatlibQuantumCircuits.Papers.FewerT25.MonomialCount",
+    "note": "In the source's monomial schedule, the number of degree-at-least-two\nsupports is exactly the total subset count minus the constant and singletons.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FewerT25"
+      }
+    ],
+    "statement": "theorem nonlinear_monomial_count : ∀ (qubits : ℕ), ∑ degree ∈ Finset.Ico 2 (qubits + 1), qubits.choose degree = 2 ^ qubits - qubits - 1",
+    "statement_sha256": "14c5f0e9de0c84ff4c8b85905b6a83cdcb71bd86b775eb5d021a13840c700e43"
+  },
+  "QatlibQuantumCircuits.FloatGear13.success_bounds": {
+    "file": "QatlibQuantumCircuits/Papers/FloatGear13/GearboxSuccess.lean",
+    "module": "QatlibQuantumCircuits.Papers.FloatGear13.GearboxSuccess",
+    "note": "For any effective angle, the success rate lies between one half and one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FloatGear13"
+      }
+    ],
+    "statement": "theorem success_bounds : ∀ (angle : ℝ),\n  1 / 2 ≤ QatlibQuantumCircuits.FloatGear13.success angle ∧ QatlibQuantumCircuits.FloatGear13.success angle ≤ 1",
+    "statement_sha256": "114cf20b45a84450bf79b30a4fd6aa2aa3589801c9d4a97d91cb1ef5533db9e2"
+  },
+  "QatlibQuantumCircuits.FloatGear13.success_formula": {
+    "file": "QatlibQuantumCircuits/Papers/FloatGear13/GearboxSuccess.lean",
+    "module": "QatlibQuantumCircuits.Papers.FloatGear13.GearboxSuccess",
+    "note": "The all-zero success probability is one minus twice the squared\nproduct of sine and cosine.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FloatGear13"
+      }
+    ],
+    "statement": "theorem success_formula : ∀ (angle : ℝ), QatlibQuantumCircuits.FloatGear13.success angle = 1 - 2 * (Real.sin angle * Real.cos angle) ^ 2",
+    "statement_sha256": "45dfd5a5aad1d78c46ef3edf7a9c50556f5b3e657ef7b8a73a498cafedbb3bbc"
   },
   "QatlibQuantumCircuits.GeneticMut25.edit_lengths": {
     "file": "QatlibQuantumCircuits/Papers/GeneticMut25/WordEdits.lean",
@@ -1630,6 +1774,22 @@
     "statement": "theorem oracle_clean : ∀ {R : Type u_1} [inst : Ring R] [inst_1 : LE R] [inst_2 : DecidableLE R] (i : Fin 4 → R) (w : Fin 6 → R)\n  (threshold : R) (phase : ZMod 2),\n  QatlibQuantumCircuits.Perceptron22.thresholdOracle i w threshold (0, phase) =\n    (0, phase + if threshold ≤ QatlibQuantumCircuits.Perceptron22.output i w then 1 else 0)",
     "statement_sha256": "d52b80411506389d415e6e07fe1cbf5304f5d53005f54b6b8273e8576fa7d1b0"
   },
+  "QatlibQuantumCircuits.PracticalRL24.bounded_reduction": {
+    "file": "QatlibQuantumCircuits/Papers/PracticalRL24/CurriculumWitness.lean",
+    "module": "QatlibQuantumCircuits.Papers.PracticalRL24.CurriculumWitness",
+    "note": "In an inverse-closed gate library, a target generated by at most\n`difficulty` gates can be reduced to identity within that budget.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PracticalRL24"
+      }
+    ],
+    "statement": "theorem bounded_reduction : ∀ {G : Type u_1} [inst : Group G] {allowed : Set G},\n  (∀ gate ∈ allowed, gate⁻¹ ∈ allowed) →\n    ∀ (seed : List G),\n      (∀ gate ∈ seed, gate ∈ allowed) →\n        ∀ (difficulty : ℕ),\n          seed.length ≤ difficulty →\n            ∃ actions, actions.length ≤ difficulty ∧ (∀ gate ∈ actions, gate ∈ allowed) ∧ (seed ++ actions).prod = 1",
+    "statement_sha256": "476b7aa5cac8d0460a454f1a5e95b21100e61159774d99626eb3364435695e39"
+  },
   "QatlibQuantumCircuits.PrimeAffine26.binomTwo_add": {
     "file": "QatlibQuantumCircuits/Papers/PrimeAffine26/AffineSemantics.lean",
     "module": "QatlibQuantumCircuits.Papers.PrimeAffine26.AffineSemantics",
@@ -1821,6 +1981,22 @@
     ],
     "statement": "theorem clock_shift : ∀ {R : Type u_1} [inst : CommSemiring R] (ω : R),\n  ω ^ 3 = 1 →\n    QatlibQuantumCircuits.QutritNormal18.clock ω * QatlibQuantumCircuits.QutritNormal18.shift =\n      ω • (QatlibQuantumCircuits.QutritNormal18.shift * QatlibQuantumCircuits.QutritNormal18.clock ω)",
     "statement_sha256": "f1c34a2cde3289126966cd74488b333a3955c0d67f00190a2ff1b943029f9428"
+  },
+  "QatlibQuantumCircuits.RandomSk25.convex_average_error": {
+    "file": "QatlibQuantumCircuits/Papers/RandomSk25/EnsembleDistance.lean",
+    "module": "QatlibQuantumCircuits.Papers.RandomSk25.EnsembleDistance",
+    "note": "The norm error of a convex average is at most the corresponding mean of\nthe errors. The Bloch-vector case uses the Euclidean norm.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RandomSk25"
+      }
+    ],
+    "statement": "theorem convex_average_error : ∀ {ι : Type u_1} {E : Type u_2} [inst : Fintype ι] [inst_1 : NormedAddCommGroup E] [inst_2 : NormedSpace ℝ E]\n  (weight : ι → ℝ) (members : ι → E) (target : E),\n  (∀ (i : ι), 0 ≤ weight i) →\n    ∑ i, weight i = 1 → ‖∑ i, weight i • members i - target‖ ≤ ∑ i, weight i * ‖members i - target‖",
+    "statement_sha256": "5eeef63bc147bad95e7c694c4577cdec8a5b30c5f7d4f8d278396265681402bc"
   },
   "QatlibQuantumCircuits.RandomSynth23.parameter_thresholds": {
     "file": "QatlibQuantumCircuits/Papers/RandomSynth23/ParameterCounts.lean",
@@ -2061,6 +2237,54 @@
     ],
     "statement": "theorem pulseTime_zero : QatlibQuantumCircuits.SpinCoupling13.pulseTime 0 = 0",
     "statement_sha256": "eb570c502262d43347622a015a7671cecac5ce28758b151d2c9e37413c3d1c24"
+  },
+  "QatlibQuantumCircuits.SpinOrbit20.bitFlip_apply": {
+    "file": "QatlibQuantumCircuits/Papers/SpinOrbit20/BitFlipChannel.lean",
+    "module": "QatlibQuantumCircuits.Papers.SpinOrbit20.BitFlipChannel",
+    "note": "Conjugation exchanges both indices, so the output populations are the\nprobability-weighted mixtures of the two input populations.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SpinOrbit20"
+      }
+    ],
+    "statement": "theorem bitFlip_apply : ∀ (probability : ℝ) (state : Matrix (Fin 2) (Fin 2) ℂ) (i j : Fin 2),\n  QatlibQuantumCircuits.SpinOrbit20.bitFlip probability state i j =\n    (1 - ↑probability) * state i j + ↑probability * state (1 - i) (1 - j)",
+    "statement_sha256": "a468d1c1b06519b3f9582321979876268d597f0c8da84a0ce4fe99f17614e20b"
+  },
+  "QatlibQuantumCircuits.SpinOrbit20.bitFlip_basis_zero": {
+    "file": "QatlibQuantumCircuits/Papers/SpinOrbit20/BitFlipChannel.lean",
+    "module": "QatlibQuantumCircuits.Papers.SpinOrbit20.BitFlipChannel",
+    "note": "A computational-basis input remains diagonal, with populations\nequal to the no-flip and flip probabilities.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SpinOrbit20"
+      }
+    ],
+    "statement": "theorem bitFlip_basis_zero : ∀ (probability : ℝ),\n  QatlibQuantumCircuits.SpinOrbit20.bitFlip probability (Matrix.diagonal ![1, 0]) =\n    Matrix.diagonal ![1 - ↑probability, ↑probability]",
+    "statement_sha256": "bf910c8de5f200ebc046d6547a572b20ce6cd864389313f2c5bcffea9e77f4d7"
+  },
+  "QatlibQuantumCircuits.SpinOrbit20.bitFlip_trace": {
+    "file": "QatlibQuantumCircuits/Papers/SpinOrbit20/BitFlipChannel.lean",
+    "module": "QatlibQuantumCircuits.Papers.SpinOrbit20.BitFlipChannel",
+    "note": "The bit-flip mixture preserves the trace.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SpinOrbit20"
+      }
+    ],
+    "statement": "theorem bitFlip_trace : ∀ (probability : ℝ) (state : Matrix (Fin 2) (Fin 2) ℂ),\n  (QatlibQuantumCircuits.SpinOrbit20.bitFlip probability state).trace = state.trace",
+    "statement_sha256": "f4920a458cd5e4992ebbd6dfcd32cb91c28dde7bbafa2e3db26f3b48e5114e4d"
   },
   "QatlibQuantumCircuits.TensorEncode20.compress_tensor": {
     "file": "QatlibQuantumCircuits/Papers/TensorEncode20/Compression.lean",

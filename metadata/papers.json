@@ -296,6 +296,23 @@
     "title": "Efficient variational synthesis of quantum circuits with coherent multi-start optimization",
     "year": "2023"
   },
+  "CoherentState18": {
+    "arxiv_id": "1811.08479",
+    "authors": [
+      "Rolando D. Somma"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1063/1.5121549",
+    "file": "metadata/papers/CoherentState18.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CoherentState18.PurityCertificate"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Quantum circuit synthesis for generalized coherent states",
+    "year": "2019"
+  },
   "ControlledU03": {
     "arxiv_id": "quant-ph/0308167",
     "authors": [
@@ -373,6 +390,25 @@
     "theorems": 3,
     "title": "A meet-in-the-middle algorithm for fast synthesis of depth-optimal quantum circuits",
     "year": "2013"
+  },
+  "DiagDepth22": {
+    "arxiv_id": "2212.01002",
+    "authors": [
+      "Shihao Zhang",
+      "Kai Huang",
+      "Lvzhou Li"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.109.042601",
+    "file": "metadata/papers/DiagDepth22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.DiagDepth22.StageCounts"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Automatic Depth-Optimized Quantum Circuit Synthesis for Diagonal Unitary Matrices with Asymptotically Optimal Gate Count",
+    "year": "2024"
   },
   "DiagPrecision24": {
     "arxiv_id": "2409.00433",
@@ -489,6 +525,27 @@
     "title": "Interpolation Methods for Binary and Multivalued Logical Quantum Gate Synthesis",
     "year": "2018"
   },
+  "ErrorCraft24": {
+    "arxiv_id": "2405.15565",
+    "authors": [
+      "Nobuyuki Yoshioka",
+      "Seiseki Akibue",
+      "Hayata Morisaki",
+      "Kento Tsubouchi",
+      "Yasunari Suzuki"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1038/s41534-025-01032-x",
+    "file": "metadata/papers/ErrorCraft24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ErrorCraft24.SignedOuterPair"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Error Crafting in Mixed Quantum Gate Synthesis",
+    "year": "2025"
+  },
   "ExactCT14": {
     "arxiv_id": "1408.6202",
     "authors": [
@@ -559,6 +616,40 @@
     "theorems": 1,
     "title": "Efficient synthesis of probabilistic quantum circuits with fallback",
     "year": "2015"
+  },
+  "FewerT25": {
+    "arxiv_id": "2509.25702",
+    "authors": [
+      "Xinyu Tan"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/FewerT25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.FewerT25.MonomialCount"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Unitary synthesis with fewer T gates",
+    "year": "2025"
+  },
+  "FloatGear13": {
+    "arxiv_id": "1305.5528",
+    "authors": [
+      "Nathan Wiebe",
+      "Vadym Kliuchnikov"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1088/1367-2630/15/9/093041",
+    "file": "metadata/papers/FloatGear13.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.FloatGear13.GearboxSuccess"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Floating Point Representations in Quantum Circuit Synthesis",
+    "year": "2013"
   },
   "GeneticMut25": {
     "arxiv_id": "2504.06413",
@@ -977,6 +1068,27 @@
     "title": "Parametric Synthesis of Quantum Circuits for Training Perceptron Neural Networks",
     "year": "2022"
   },
+  "PracticalRL24": {
+    "arxiv_id": "2405.13196",
+    "authors": [
+      "David Kremer",
+      "Victor Villar",
+      "Hanhee Paik",
+      "Ivan Duran",
+      "Ismael Faro",
+      "Juan Cruz-Benito"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/PracticalRL24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.PracticalRL24.CurriculumWitness"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Practical and efficient quantum circuit synthesis and transpiling with Reinforcement Learning",
+    "year": "2025"
+  },
   "PrimeAffine26": {
     "arxiv_id": "2603.06466",
     "authors": [
@@ -1100,6 +1212,35 @@
     "theorems": 1,
     "title": "Normal form for single-qutrit Clifford+T operators and synthesis of single-qutrit gates",
     "year": "2018"
+  },
+  "RandomSk25": {
+    "arxiv_id": "2503.14788",
+    "authors": [
+      "Oliver Maupin",
+      "Ashlyn D. Burch",
+      "Christopher G. Yale",
+      "Matthew N. H. Chow",
+      "Terra Colvin, Jr.",
+      "Brandon Ruzic",
+      "Melissa C. Revelle",
+      "Brian K. McFarland",
+      "Eduardo Ibarra-García-Padilla",
+      "Alejandro Rascon",
+      "Andrew J. Landahl",
+      "Susan M. Clark",
+      "Peter J. Love"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/ll6m-dbl7",
+    "file": "metadata/papers/RandomSk25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RandomSk25.EnsembleDistance"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Solovay Kitaev Algorithm and Randomized Compilation",
+    "year": "2026"
   },
   "RandomSynth23": {
     "arxiv_id": "2311.17298",
@@ -1229,6 +1370,27 @@
     "theorems": 3,
     "title": "Efficient synthesis of quantum gates on indirectly coupled spins",
     "year": "2013"
+  },
+  "SpinOrbit20": {
+    "arxiv_id": "2008.02631",
+    "authors": [
+      "M. H. M. Passos",
+      "A. de Oliveira Junior",
+      "M. C. de Oliveira",
+      "A. Z. Khoury",
+      "J. A. O Huguenin"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.102.062601",
+    "file": "metadata/papers/SpinOrbit20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SpinOrbit20.BitFlipChannel"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Spin-orbit implementation of Solovay-Kitaev decomposition of single-qubit channels",
+    "year": "2020"
   },
   "TensorEncode20": {
     "arxiv_id": "2007.01417",

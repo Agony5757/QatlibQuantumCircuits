@@ -1,0 +1,95 @@
+{
+  "paper_id": "DiagDepth22",
+  "source_sha256": "357db17c550f335e6e90855c6f7c0b2cfde237a32c124c29862fd4d5480a7ce0",
+  "library_commit": "9ecc3aed0a03b64a1e8497ad803318eba13e68f8",
+  "consumer": "verification/Batch10Consumer.lean",
+  "source_version": "2212.01002v1",
+  "dimensions": {
+    "math": {
+      "target": "The rotation stages and Gray-code cycles give the stated exact counts of RZ and CNOT gates. The source derives a diagonal-phase synthesis, gate-count asymptotics, rewriting rules and depth benchmarks.",
+      "boundary": "§3.2, Theorem 1 and Figure 3. Summing the prescribed stage sizes gives 2^n minus one rotations. For n at least one, summing the nontrivial Gray-cycle sizes gives 2^n minus two CNOT gates. Gate-level construction and cancellations are separate. §§3.2–4, Theorems 1–2. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DiagDepth22.rotation_stages": {
+              "coverage": "restricted",
+              "note": "Summing the prescribed stage sizes gives 2^n minus one rotations."
+            },
+            "QatlibQuantumCircuits.DiagDepth22.cnot_stages": {
+              "coverage": "restricted",
+              "note": "For n at least one, summing the nontrivial Gray-cycle sizes gives 2^n minus two CNOT gates. Gate-level construction and cancellations are separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source derives a diagonal-phase synthesis, gate-count asymptotics, rewriting rules and depth benchmarks.",
+      "boundary": "§§3.2–4, Theorems 1–2. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The rotation stages and Gray-code cycles give the stated exact counts of RZ and CNOT gates. The source derives a diagonal-phase synthesis, gate-count asymptotics, rewriting rules and depth benchmarks.",
+      "boundary": "§3.2, Theorem 1 and Figure 3. Summing the prescribed stage sizes gives 2^n minus one rotations. For n at least one, summing the nontrivial Gray-cycle sizes gives 2^n minus two CNOT gates. Gate-level construction and cancellations are separate. §§3.2–4, Theorems 1–2. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DiagDepth22.rotation_stages": {
+              "coverage": "restricted",
+              "note": "Summing the prescribed stage sizes gives 2^n minus one rotations."
+            },
+            "QatlibQuantumCircuits.DiagDepth22.cnot_stages": {
+              "coverage": "restricted",
+              "note": "For n at least one, summing the nontrivial Gray-cycle sizes gives 2^n minus two CNOT gates. Gate-level construction and cancellations are separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The rotation stages and Gray-code cycles give the stated exact counts of RZ and CNOT gates. The source derives a diagonal-phase synthesis, gate-count asymptotics, rewriting rules and depth benchmarks.",
+      "boundary": "§3.2, Theorem 1 and Figure 3. Summing the prescribed stage sizes gives 2^n minus one rotations. For n at least one, summing the nontrivial Gray-cycle sizes gives 2^n minus two CNOT gates. Gate-level construction and cancellations are separate. §§3.2–4, Theorems 1–2. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DiagDepth22.rotation_stages": {
+              "coverage": "restricted",
+              "note": "Summing the prescribed stage sizes gives 2^n minus one rotations."
+            },
+            "QatlibQuantumCircuits.DiagDepth22.cnot_stages": {
+              "coverage": "restricted",
+              "note": "For n at least one, summing the nontrivial Gray-cycle sizes gives 2^n minus two CNOT gates. Gate-level construction and cancellations are separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "paper_id": "FloatGear13",
+  "source_sha256": "404a80b00dc003cfe9a8d1d480414607930f6d2410f8c88635dffb57a5d64864",
+  "library_commit": "9ecc3aed0a03b64a1e8497ad803318eba13e68f8",
+  "consumer": "verification/Batch10Consumer.lean",
+  "source_version": "1305.5528v3",
+  "dimensions": {
+    "math": {
+      "target": "The success probability of the gearbox is the fourth-power sum of the sine and cosine of the effective angle. The source implements the successful rotation, characterizes the failure correction and derives resources for nested synthesis.",
+      "boundary": "Theorem 1, all-zero success probability. For every real effective angle, the stated probability equals one minus twice the squared sine–cosine product. The stated probability lies between one half and one. The circuit calculation yielding this probability is separate. Theorem 1, Corollary 1, Lemma 1 and Theorems 2–3. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FloatGear13.success_formula": {
+              "coverage": "restricted",
+              "note": "For every real effective angle, the stated probability equals one minus twice the squared sine–cosine product."
+            },
+            "QatlibQuantumCircuits.FloatGear13.success_bounds": {
+              "coverage": "restricted",
+              "note": "The stated probability lies between one half and one. The circuit calculation yielding this probability is separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source implements the successful rotation, characterizes the failure correction and derives resources for nested synthesis.",
+      "boundary": "Theorem 1, Corollary 1, Lemma 1 and Theorems 2–3. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The success probability of the gearbox is the fourth-power sum of the sine and cosine of the effective angle. The source implements the successful rotation, characterizes the failure correction and derives resources for nested synthesis.",
+      "boundary": "Theorem 1, all-zero success probability. For every real effective angle, the stated probability equals one minus twice the squared sine–cosine product. The stated probability lies between one half and one. The circuit calculation yielding this probability is separate. Theorem 1, Corollary 1, Lemma 1 and Theorems 2–3. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FloatGear13.success_formula": {
+              "coverage": "restricted",
+              "note": "For every real effective angle, the stated probability equals one minus twice the squared sine–cosine product."
+            },
+            "QatlibQuantumCircuits.FloatGear13.success_bounds": {
+              "coverage": "restricted",
+              "note": "The stated probability lies between one half and one. The circuit calculation yielding this probability is separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The success probability of the gearbox is the fourth-power sum of the sine and cosine of the effective angle. The source implements the successful rotation, characterizes the failure correction and derives resources for nested synthesis.",
+      "boundary": "Theorem 1, all-zero success probability. For every real effective angle, the stated probability equals one minus twice the squared sine–cosine product. The stated probability lies between one half and one. The circuit calculation yielding this probability is separate. Theorem 1, Corollary 1, Lemma 1 and Theorems 2–3. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FloatGear13.success_formula": {
+              "coverage": "restricted",
+              "note": "For every real effective angle, the stated probability equals one minus twice the squared sine–cosine product."
+            },
+            "QatlibQuantumCircuits.FloatGear13.success_bounds": {
+              "coverage": "restricted",
+              "note": "The stated probability lies between one half and one. The circuit calculation yielding this probability is separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "PracticalRL24",
+  "cite_key": "PracticalRL24",
+  "title": "Practical and efficient quantum circuit synthesis and transpiling with Reinforcement Learning",
+  "authors": [
+    "David Kremer",
+    "Victor Villar",
+    "Hanhee Paik",
+    "Ivan Duran",
+    "Ismael Faro",
+    "Juan Cruz-Benito"
+  ],
+  "year": "2025",
+  "arxiv_id": "2405.13196",
+  "summary": "Uses a reinforcement-learning curriculum for synthesis and topology-aware transpilation.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2405.13196v2",
+    "version": "v2",
+    "sha256": "a5ce9a90975fe0550b94afbc7a6e495fc6bf0f3499dfd97a54a6b777750de0f0"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II.A, Figure 1 and difficulty generation",
+      "statement": "Generating a target from a word of bounded length guarantees a bounded solution for the reduction-to-identity model.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II.B–III",
+      "statement": "The methods learn policies for native gates and routing constraints and compare circuit and runtime resources on experiments.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.PracticalRL24.bounded_reduction",
+      "claims": [
+        "c001"
+      ],
+      "note": "An inverse-closed eligible gate set gives a reverse-inverse witness of the same length, verified by exact group-word evaluation. Training and finding this witness are separate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Generating a target from a word of bounded length guarantees a bounded solution for the reduction-to-identity model. The methods learn policies for native gates and routing constraints and compare circuit and runtime resources on experiments.",
+      "boundary": "§II.A, Figure 1 and difficulty generation. An inverse-closed eligible gate set gives a reverse-inverse witness of the same length, verified by exact group-word evaluation. Training and finding this witness are separate. §§II.B–III. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PracticalRL24.bounded_reduction",
+          "coverage": "restricted",
+          "note": "An inverse-closed eligible gate set gives a reverse-inverse witness of the same length, verified by exact group-word evaluation. Training and finding this witness are separate."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The proposed policy is evaluated by finite synthesis and routing benchmarks without an asymptotic guarantee."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Generating a target from a word of bounded length guarantees a bounded solution for the reduction-to-identity model. The methods learn policies for native gates and routing constraints and compare circuit and runtime resources on experiments.",
+      "boundary": "§II.A, Figure 1 and difficulty generation. An inverse-closed eligible gate set gives a reverse-inverse witness of the same length, verified by exact group-word evaluation. Training and finding this witness are separate. §§II.B–III. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PracticalRL24.bounded_reduction",
+          "coverage": "restricted",
+          "note": "An inverse-closed eligible gate set gives a reverse-inverse witness of the same length, verified by exact group-word evaluation. Training and finding this witness are separate."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Generating a target from a word of bounded length guarantees a bounded solution for the reduction-to-identity model. The methods learn policies for native gates and routing constraints and compare circuit and runtime resources on experiments.",
+      "boundary": "§II.A, Figure 1 and difficulty generation. An inverse-closed eligible gate set gives a reverse-inverse witness of the same length, verified by exact group-word evaluation. Training and finding this witness are separate. §§II.B–III. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PracticalRL24.bounded_reduction",
+          "coverage": "restricted",
+          "note": "An inverse-closed eligible gate set gives a reverse-inverse witness of the same length, verified by exact group-word evaluation. Training and finding this witness are separate."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9ecc3aed0a03b64a1e8497ad803318eba13e68f8"
+  }
+}

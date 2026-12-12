@@ -1,0 +1,123 @@
+{
+  "id": "FloatGear13",
+  "cite_key": "FloatGear13",
+  "title": "Floating Point Representations in Quantum Circuit Synthesis",
+  "authors": [
+    "Nathan Wiebe",
+    "Vadym Kliuchnikov"
+  ],
+  "year": "2013",
+  "arxiv_id": "1305.5528",
+  "doi": "10.1088/1367-2630/15/9/093041",
+  "summary": "Synthesizes very small rotations using a probabilistic gearbox circuit and recursive resource analysis.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1305.5528v3",
+    "version": "v3",
+    "sha256": "404a80b00dc003cfe9a8d1d480414607930f6d2410f8c88635dffb57a5d64864"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1, all-zero success probability",
+      "statement": "The success probability of the gearbox is the fourth-power sum of the sine and cosine of the effective angle.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1, Corollary 1, Lemma 1 and Theorems 2–3",
+      "statement": "The source implements the successful rotation, characterizes the failure correction and derives resources for nested synthesis.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.FloatGear13.success_formula",
+      "claims": [
+        "c001"
+      ],
+      "note": "For every real effective angle, the stated probability equals one minus twice the squared sine–cosine product."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.FloatGear13.success_bounds",
+      "claims": [
+        "c001"
+      ],
+      "note": "The stated probability lies between one half and one. The circuit calculation yielding this probability is separate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The success probability of the gearbox is the fourth-power sum of the sine and cosine of the effective angle. The source implements the successful rotation, characterizes the failure correction and derives resources for nested synthesis.",
+      "boundary": "Theorem 1, all-zero success probability. For every real effective angle, the stated probability equals one minus twice the squared sine–cosine product. The stated probability lies between one half and one. The circuit calculation yielding this probability is separate. Theorem 1, Corollary 1, Lemma 1 and Theorems 2–3. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FloatGear13.success_bounds",
+          "coverage": "restricted",
+          "note": "The stated probability lies between one half and one. The circuit calculation yielding this probability is separate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FloatGear13.success_formula",
+          "coverage": "restricted",
+          "note": "For every real effective angle, the stated probability equals one minus twice the squared sine–cosine product."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source implements the successful rotation, characterizes the failure correction and derives resources for nested synthesis.",
+      "boundary": "Theorem 1, Corollary 1, Lemma 1 and Theorems 2–3. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The success probability of the gearbox is the fourth-power sum of the sine and cosine of the effective angle. The source implements the successful rotation, characterizes the failure correction and derives resources for nested synthesis.",
+      "boundary": "Theorem 1, all-zero success probability. For every real effective angle, the stated probability equals one minus twice the squared sine–cosine product. The stated probability lies between one half and one. The circuit calculation yielding this probability is separate. Theorem 1, Corollary 1, Lemma 1 and Theorems 2–3. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FloatGear13.success_bounds",
+          "coverage": "restricted",
+          "note": "The stated probability lies between one half and one. The circuit calculation yielding this probability is separate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FloatGear13.success_formula",
+          "coverage": "restricted",
+          "note": "For every real effective angle, the stated probability equals one minus twice the squared sine–cosine product."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The success probability of the gearbox is the fourth-power sum of the sine and cosine of the effective angle. The source implements the successful rotation, characterizes the failure correction and derives resources for nested synthesis.",
+      "boundary": "Theorem 1, all-zero success probability. For every real effective angle, the stated probability equals one minus twice the squared sine–cosine product. The stated probability lies between one half and one. The circuit calculation yielding this probability is separate. Theorem 1, Corollary 1, Lemma 1 and Theorems 2–3. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FloatGear13.success_bounds",
+          "coverage": "restricted",
+          "note": "The stated probability lies between one half and one. The circuit calculation yielding this probability is separate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FloatGear13.success_formula",
+          "coverage": "restricted",
+          "note": "For every real effective angle, the stated probability equals one minus twice the squared sine–cosine product."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9ecc3aed0a03b64a1e8497ad803318eba13e68f8"
+  }
+}

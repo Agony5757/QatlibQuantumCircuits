@@ -1,0 +1,113 @@
+{
+  "id": "ErrorCraft24",
+  "cite_key": "ErrorCraft24",
+  "title": "Error Crafting in Mixed Quantum Gate Synthesis",
+  "authors": [
+    "Nobuyuki Yoshioka",
+    "Seiseki Akibue",
+    "Hayata Morisaki",
+    "Kento Tsubouchi",
+    "Yasunari Suzuki"
+  ],
+  "year": "2025",
+  "arxiv_id": "2405.15565",
+  "doi": "10.1038/s41534-025-01032-x",
+  "summary": "Mixes approximate unitary syntheses to tailor the resulting synthesis-error channel.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2405.15565v2",
+    "version": "v2",
+    "sha256": "8a282231198428fe495f8b6144e379d7787b0a305d975e44bca7c9b41a92c51a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Supplement §S7.A, Eqs. (S43)–(S44)",
+      "statement": "The off-diagonal magic-basis coordinates of the mixture are linear combinations of the component outer-product coordinates.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–2 and Supplement §§S7–S8",
+      "statement": "The paper proves robust constrained mixing results and analyzes quadratic synthesis error, circuit resources, and error mitigation.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ErrorCraft24.signed_pair_average",
+      "claims": [
+        "c001"
+      ],
+      "note": "A symmetric pair of real coordinate vectors cancels the two cross outer products exactly."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ErrorCraft24.axis_pair_offDiagonal",
+      "claims": [
+        "c001"
+      ],
+      "note": "If each of the two underlying vectors has support on only one coordinate, this ideal pair has zero off-diagonal entries. Robust existence under unitary approximation is separate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The off-diagonal magic-basis coordinates of the mixture are linear combinations of the component outer-product coordinates. The paper proves robust constrained mixing results and analyzes quadratic synthesis error, circuit resources, and error mitigation.",
+      "boundary": "Supplement §S7.A, Eqs. (S43)–(S44). A symmetric pair of real coordinate vectors cancels the two cross outer products exactly. If each of the two underlying vectors has support on only one coordinate, this ideal pair has zero off-diagonal entries. Robust existence under unitary approximation is separate. Theorems 1–2 and Supplement §§S7–S8. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ErrorCraft24.axis_pair_offDiagonal",
+          "coverage": "restricted",
+          "note": "If each of the two underlying vectors has support on only one coordinate, this ideal pair has zero off-diagonal entries. Robust existence under unitary approximation is separate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ErrorCraft24.signed_pair_average",
+          "coverage": "restricted",
+          "note": "A symmetric pair of real coordinate vectors cancels the two cross outer products exactly."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper proves robust constrained mixing results and analyzes quadratic synthesis error, circuit resources, and error mitigation.",
+      "boundary": "Theorems 1–2 and Supplement §§S7–S8. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The off-diagonal magic-basis coordinates of the mixture are linear combinations of the component outer-product coordinates. The paper proves robust constrained mixing results and analyzes quadratic synthesis error, circuit resources, and error mitigation.",
+      "boundary": "Supplement §S7.A, Eqs. (S43)–(S44). A symmetric pair of real coordinate vectors cancels the two cross outer products exactly. If each of the two underlying vectors has support on only one coordinate, this ideal pair has zero off-diagonal entries. Robust existence under unitary approximation is separate. Theorems 1–2 and Supplement §§S7–S8. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ErrorCraft24.axis_pair_offDiagonal",
+          "coverage": "restricted",
+          "note": "If each of the two underlying vectors has support on only one coordinate, this ideal pair has zero off-diagonal entries. Robust existence under unitary approximation is separate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ErrorCraft24.signed_pair_average",
+          "coverage": "restricted",
+          "note": "A symmetric pair of real coordinate vectors cancels the two cross outer products exactly."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper proves robust constrained mixing results and analyzes quadratic synthesis error, circuit resources, and error mitigation.",
+      "boundary": "Theorems 1–2 and Supplement §§S7–S8. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9ecc3aed0a03b64a1e8497ad803318eba13e68f8"
+  }
+}

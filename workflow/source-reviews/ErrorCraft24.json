@@ -1,0 +1,81 @@
+{
+  "paper_id": "ErrorCraft24",
+  "source_sha256": "8a282231198428fe495f8b6144e379d7787b0a305d975e44bca7c9b41a92c51a",
+  "library_commit": "9ecc3aed0a03b64a1e8497ad803318eba13e68f8",
+  "consumer": "verification/Batch10Consumer.lean",
+  "source_version": "2405.15565v2",
+  "dimensions": {
+    "math": {
+      "target": "The off-diagonal magic-basis coordinates of the mixture are linear combinations of the component outer-product coordinates. The paper proves robust constrained mixing results and analyzes quadratic synthesis error, circuit resources, and error mitigation.",
+      "boundary": "Supplement §S7.A, Eqs. (S43)–(S44). A symmetric pair of real coordinate vectors cancels the two cross outer products exactly. If each of the two underlying vectors has support on only one coordinate, this ideal pair has zero off-diagonal entries. Robust existence under unitary approximation is separate. Theorems 1–2 and Supplement §§S7–S8. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ErrorCraft24.signed_pair_average": {
+              "coverage": "restricted",
+              "note": "A symmetric pair of real coordinate vectors cancels the two cross outer products exactly."
+            },
+            "QatlibQuantumCircuits.ErrorCraft24.axis_pair_offDiagonal": {
+              "coverage": "restricted",
+              "note": "If each of the two underlying vectors has support on only one coordinate, this ideal pair has zero off-diagonal entries. Robust existence under unitary approximation is separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper proves robust constrained mixing results and analyzes quadratic synthesis error, circuit resources, and error mitigation.",
+      "boundary": "Theorems 1–2 and Supplement §§S7–S8. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The off-diagonal magic-basis coordinates of the mixture are linear combinations of the component outer-product coordinates. The paper proves robust constrained mixing results and analyzes quadratic synthesis error, circuit resources, and error mitigation.",
+      "boundary": "Supplement §S7.A, Eqs. (S43)–(S44). A symmetric pair of real coordinate vectors cancels the two cross outer products exactly. If each of the two underlying vectors has support on only one coordinate, this ideal pair has zero off-diagonal entries. Robust existence under unitary approximation is separate. Theorems 1–2 and Supplement §§S7–S8. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ErrorCraft24.signed_pair_average": {
+              "coverage": "restricted",
+              "note": "A symmetric pair of real coordinate vectors cancels the two cross outer products exactly."
+            },
+            "QatlibQuantumCircuits.ErrorCraft24.axis_pair_offDiagonal": {
+              "coverage": "restricted",
+              "note": "If each of the two underlying vectors has support on only one coordinate, this ideal pair has zero off-diagonal entries. Robust existence under unitary approximation is separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper proves robust constrained mixing results and analyzes quadratic synthesis error, circuit resources, and error mitigation.",
+      "boundary": "Theorems 1–2 and Supplement §§S7–S8. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
