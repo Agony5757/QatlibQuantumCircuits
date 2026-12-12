@@ -12,7 +12,7 @@ involution. The product considered here isolates the squared abelian factor.
 
 @[expose] public section
 
-namespace QatlibQuantumCircuits.RecursiveCartan25
+namespace QatlibQuantumCircuits.CartanRec25
 
 /-- Applying the involution to the inverse cancels the right fixed factor
 and reveals the square of the abelian factor up to conjugation. -/
@@ -25,4 +25,4 @@ theorem cartan_square {G : Type*} [Group G] (theta : G ≃* G) (left middle righ
     inv_inv, pow_two]
   group
 
-end QatlibQuantumCircuits.RecursiveCartan25
+end QatlibQuantumCircuits.CartanRec25

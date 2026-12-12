@@ -2,11 +2,11 @@ module
 
 import QatlibQuantumCircuits.Papers.AbInitio22.HillClimb
 import QatlibQuantumCircuits.Papers.BoxGate23.SineReflection
+import QatlibQuantumCircuits.Papers.CartanRec25.CartanSquare
 import QatlibQuantumCircuits.Papers.DickeSplit25.DivideWeights
-import QatlibQuantumCircuits.Papers.MultiCtrlDepth24.DyadicDepth
+import QatlibQuantumCircuits.Papers.MultiCtrl24.DyadicDepth
 import QatlibQuantumCircuits.Papers.ProbSynth23.PhaseMixture
 import QatlibQuantumCircuits.Papers.QueryBound25.SubsetDeviation
-import QatlibQuantumCircuits.Papers.RecursiveCartan25.CartanSquare
 import QatlibQuantumCircuits.Papers.SparseMixed24.GlobalPhaseObstruction
 
 open QatlibQuantumCircuits
@@ -30,7 +30,7 @@ example (m n k : ℕ) (feasible : k ≤ m + n) :
 
 example (depth : ℕ → ℕ) (h : ∀ k, depth (k + 1) ≤ 8 * depth k + 4) (k : ℕ) :
     7 * depth k + 4 ≤ 8 ^ k * (7 * depth 0 + 4) :=
-  MultiCtrlDepth24.dyadic_depth_bound depth h k
+  MultiCtrl24.dyadic_depth_bound depth h k
 
 example (angle : ℝ) :
     ‖1 - ProbSynth23.meanPhase angle‖ = ‖(1 : ℂ) - Complex.exp ((angle : ℂ) * Complex.I)‖ ^ 2 / 2 :=
@@ -43,7 +43,7 @@ example {ι V : Type*} [Fintype ι] [NormedAddCommGroup V] (blocks : ι → V) (
 example {G : Type*} [Group G] (theta : G ≃* G) (l a r : G)
     (leftFixed : theta l = l) (middleInverted : theta a = a⁻¹) (rightFixed : theta r = r) :
     (l * a * r) * theta ((l * a * r)⁻¹) = l * a ^ 2 * l⁻¹ :=
-  RecursiveCartan25.cartan_square theta l a r leftFixed middleInverted rightFixed
+  CartanRec25.cartan_square theta l a r leftFixed middleInverted rightFixed
 
 example (a b : ℂ) (ha : a ≠ 0) (hb : b ≠ 0) :
     ¬∃ phase : ℂ, a = phase * (-a) ∧ b = phase * b :=

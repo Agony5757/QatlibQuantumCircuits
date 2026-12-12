@@ -14,7 +14,7 @@ recursion in Eq. (3). The bounds here index the recurrences by dyadic levels.
 
 @[expose] public section
 
-namespace QatlibQuantumCircuits.MultiCtrlDepth24
+namespace QatlibQuantumCircuits.MultiCtrl24
 
 /-- The original recurrence gives a shifted geometric bound at every
 dyadic level. -/
@@ -59,4 +59,4 @@ theorem optimized_dyadic_depth_bound (depth : ℕ → ℝ) (budget overhead : �
         rw [pow_succ optimizedGrowth i, pow_add optimizedGrowth i 2, optimizedGrowth_sq]
         ring
 
-end QatlibQuantumCircuits.MultiCtrlDepth24
+end QatlibQuantumCircuits.MultiCtrl24
