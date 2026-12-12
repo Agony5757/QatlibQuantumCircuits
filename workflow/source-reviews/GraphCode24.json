@@ -1,0 +1,74 @@
+{
+  "paper_id": "GraphCode24",
+  "source_sha256": "647aa33c3a3b617fd12ce26c407bff36a8dddc14383baa1b4c62759463c4b4fe",
+  "library_commit": "b6bb4d1e534fc2306f32b5691dfbe9971f13be5b",
+  "consumer": "verification/Batch24Consumer.lean",
+  "source_version": "2304.08363v3",
+  "dimensions": {
+    "math": {
+      "target": "The codewords are the common graph state multiplied by the binary phases of distinct classical masks. The source develops graph encoders and their use in constructing codes with specified parameters.",
+      "boundary": "§II, Eqs. (3)–(5), graph-code word orthogonality. A nonzero mask defines a nontrivial additive sign character and has zero sum over all finite basis labels. Distinct masks on a common graph sign give unnormalized codewords with exactly zero overlap. Construction of the encoder and code parameters remain open. Graph encoder construction, composition, and code parameters. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GraphCode24.character_sum_zero": {
+              "coverage": "restricted",
+              "note": "A nonzero mask defines a nontrivial additive sign character and has zero sum over all finite basis labels."
+            },
+            "QatlibQuantumCircuits.GraphCode24.codewords_orthogonal": {
+              "coverage": "restricted",
+              "note": "Distinct masks on a common graph sign give unnormalized codewords with exactly zero overlap. Construction of the encoder and code parameters remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The selected source constructs codes and studies their parameters without asserting an asymptotic runtime bound.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The codewords are the common graph state multiplied by the binary phases of distinct classical masks. The source develops graph encoders and their use in constructing codes with specified parameters.",
+      "boundary": "§II, Eqs. (3)–(5), graph-code word orthogonality. A nonzero mask defines a nontrivial additive sign character and has zero sum over all finite basis labels. Distinct masks on a common graph sign give unnormalized codewords with exactly zero overlap. Construction of the encoder and code parameters remain open. Graph encoder construction, composition, and code parameters. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GraphCode24.character_sum_zero": {
+              "coverage": "restricted",
+              "note": "A nonzero mask defines a nontrivial additive sign character and has zero sum over all finite basis labels."
+            },
+            "QatlibQuantumCircuits.GraphCode24.codewords_orthogonal": {
+              "coverage": "restricted",
+              "note": "Distinct masks on a common graph sign give unnormalized codewords with exactly zero overlap. Construction of the encoder and code parameters remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source develops graph encoders and their use in constructing codes with specified parameters.",
+      "boundary": "Graph encoder construction, composition, and code parameters. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

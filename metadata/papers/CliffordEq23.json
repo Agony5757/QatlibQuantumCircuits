@@ -1,0 +1,111 @@
+{
+  "id": "CliffordEq23",
+  "cite_key": "CliffordEq23",
+  "title": "Fast equivalence checking of quantum circuits of Clifford gates",
+  "authors": [
+    "Dimitrios Thanos",
+    "Tim Coopmans",
+    "Alfons Laarman"
+  ],
+  "year": "2023",
+  "arxiv_id": "2308.01206",
+  "doi": "10.1007/978-3-031-45332-8_10",
+  "summary": "Checks Clifford circuit equivalence by comparing the effect on Pauli generators.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2308.01206v1",
+    "version": "v1",
+    "sha256": "2674f29688c4932817f1b0d9496d8e2ee3f78aa1e2ca66770289f6ef53941e66"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Table 1 and §3, CNOT propagation of Pauli generators",
+      "statement": "Conjugation by a CNOT gives specific binary updates for the X and Z Pauli supports.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1, complete checking algorithm, complexity and experiment",
+      "statement": "The source proves the generator criterion, presents the Clifford algorithm and tests it at scale.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CliffordEq23.propagate_z",
+      "claims": [
+        "c001"
+      ],
+      "note": "The CNOT pullback propagates a Z support by its transposed binary parity matrix on every amplitude function."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CliffordEq23.propagate_x",
+      "claims": [
+        "c001"
+      ],
+      "note": "The same pullback propagates an X support by its binary matrix, using the exact CNOT square identity."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Conjugation by a CNOT gives specific binary updates for the X and Z Pauli supports. The source proves the generator criterion, presents the Clifford algorithm and tests it at scale.",
+      "boundary": "Table 1 and §3, CNOT propagation of Pauli generators. The CNOT pullback propagates a Z support by its transposed binary parity matrix on every amplitude function. The same pullback propagates an X support by its binary matrix, using the exact CNOT square identity. Theorem 1, complete checking algorithm, complexity and experiment. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CliffordEq23.propagate_x",
+          "coverage": "restricted",
+          "note": "The same pullback propagates an X support by its binary matrix, using the exact CNOT square identity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CliffordEq23.propagate_z",
+          "coverage": "restricted",
+          "note": "The CNOT pullback propagates a Z support by its transposed binary parity matrix on every amplitude function."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source proves the generator criterion, presents the Clifford algorithm and tests it at scale.",
+      "boundary": "Theorem 1, complete checking algorithm, complexity and experiment. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Conjugation by a CNOT gives specific binary updates for the X and Z Pauli supports. The source proves the generator criterion, presents the Clifford algorithm and tests it at scale.",
+      "boundary": "Table 1 and §3, CNOT propagation of Pauli generators. The CNOT pullback propagates a Z support by its transposed binary parity matrix on every amplitude function. The same pullback propagates an X support by its binary matrix, using the exact CNOT square identity. Theorem 1, complete checking algorithm, complexity and experiment. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CliffordEq23.propagate_x",
+          "coverage": "restricted",
+          "note": "The same pullback propagates an X support by its binary matrix, using the exact CNOT square identity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CliffordEq23.propagate_z",
+          "coverage": "restricted",
+          "note": "The CNOT pullback propagates a Z support by its transposed binary parity matrix on every amplitude function."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source proves the generator criterion, presents the Clifford algorithm and tests it at scale.",
+      "boundary": "Theorem 1, complete checking algorithm, complexity and experiment. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b6bb4d1e534fc2306f32b5691dfbe9971f13be5b"
+  }
+}

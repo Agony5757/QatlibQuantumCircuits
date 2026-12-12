@@ -1,0 +1,73 @@
+{
+  "paper_id": "NonUnitary21",
+  "source_sha256": "bec9897929aaef55097456502e8150ffe8dc26d83da0f3f892a4d4157939d8c0",
+  "library_commit": "b6bb4d1e534fc2306f32b5691dfbe9971f13be5b",
+  "consumer": "verification/Batch24Consumer.lean",
+  "source_version": "2106.01099v2",
+  "dimensions": {
+    "math": {
+      "target": "A classically conditional operation can be made coherent before the measurement is deferred. The source gives transformation and simulation schemes for full circuits and evaluates costs.",
+      "boundary": "§4 and Figure 3, delayed measurement of a controlled branch. Coherent block control followed by discarding the control has the exact density-matrix sum of independent measured blocks. Full circuit transformation and preserved classical output distributions remain open. Unitary reconstruction, reset treatment and benchmark results. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NonUnitary21.deferred_control_eq_branches": {
+              "coverage": "restricted",
+              "note": "Coherent block control followed by discarding the control has the exact density-matrix sum of independent measured blocks. Full circuit transformation and preserved classical output distributions remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source gives transformation and simulation schemes for full circuits and evaluates costs.",
+      "boundary": "Unitary reconstruction, reset treatment and benchmark results. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A classically conditional operation can be made coherent before the measurement is deferred. The source gives transformation and simulation schemes for full circuits and evaluates costs.",
+      "boundary": "§4 and Figure 3, delayed measurement of a controlled branch. Coherent block control followed by discarding the control has the exact density-matrix sum of independent measured blocks. Full circuit transformation and preserved classical output distributions remain open. Unitary reconstruction, reset treatment and benchmark results. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NonUnitary21.deferred_control_eq_branches": {
+              "coverage": "restricted",
+              "note": "Coherent block control followed by discarding the control has the exact density-matrix sum of independent measured blocks. Full circuit transformation and preserved classical output distributions remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source gives transformation and simulation schemes for full circuits and evaluates costs.",
+      "boundary": "Unitary reconstruction, reset treatment and benchmark results. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

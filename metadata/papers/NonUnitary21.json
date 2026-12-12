@@ -1,0 +1,93 @@
+{
+  "id": "NonUnitary21",
+  "cite_key": "NonUnitary21",
+  "title": "Handling Non-Unitaries in Quantum Circuit Equivalence Checking",
+  "authors": [
+    "Lukas Burgholzer",
+    "Robert Wille"
+  ],
+  "year": "2021",
+  "arxiv_id": "2106.01099",
+  "doi": "10.1145/3489517.3530482",
+  "summary": "Adapts circuit equivalence checking to mid-circuit measurements, resets and classical controls.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2106.01099v2",
+    "version": "v2",
+    "sha256": "bec9897929aaef55097456502e8150ffe8dc26d83da0f3f892a4d4157939d8c0"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4 and Figure 3, delayed measurement of a controlled branch",
+      "statement": "A classically conditional operation can be made coherent before the measurement is deferred.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Unitary reconstruction, reset treatment and benchmark results",
+      "statement": "The source gives transformation and simulation schemes for full circuits and evaluates costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.NonUnitary21.deferred_control_eq_branches",
+      "claims": [
+        "c001"
+      ],
+      "note": "Coherent block control followed by discarding the control has the exact density-matrix sum of independent measured blocks. Full circuit transformation and preserved classical output distributions remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A classically conditional operation can be made coherent before the measurement is deferred. The source gives transformation and simulation schemes for full circuits and evaluates costs.",
+      "boundary": "§4 and Figure 3, delayed measurement of a controlled branch. Coherent block control followed by discarding the control has the exact density-matrix sum of independent measured blocks. Full circuit transformation and preserved classical output distributions remain open. Unitary reconstruction, reset treatment and benchmark results. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NonUnitary21.deferred_control_eq_branches",
+          "coverage": "restricted",
+          "note": "Coherent block control followed by discarding the control has the exact density-matrix sum of independent measured blocks. Full circuit transformation and preserved classical output distributions remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source gives transformation and simulation schemes for full circuits and evaluates costs.",
+      "boundary": "Unitary reconstruction, reset treatment and benchmark results. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A classically conditional operation can be made coherent before the measurement is deferred. The source gives transformation and simulation schemes for full circuits and evaluates costs.",
+      "boundary": "§4 and Figure 3, delayed measurement of a controlled branch. Coherent block control followed by discarding the control has the exact density-matrix sum of independent measured blocks. Full circuit transformation and preserved classical output distributions remain open. Unitary reconstruction, reset treatment and benchmark results. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NonUnitary21.deferred_control_eq_branches",
+          "coverage": "restricted",
+          "note": "Coherent block control followed by discarding the control has the exact density-matrix sum of independent measured blocks. Full circuit transformation and preserved classical output distributions remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source gives transformation and simulation schemes for full circuits and evaluates costs.",
+      "boundary": "Unitary reconstruction, reset treatment and benchmark results. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b6bb4d1e534fc2306f32b5691dfbe9971f13be5b"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "MultiPhase24",
+  "cite_key": "MultiPhase24",
+  "title": "Multi-controlled Phase Gate Synthesis with ZX-calculus applied to Neutral Atom Hardware",
+  "authors": [
+    "Korbinian Staudacher",
+    "Ludwig Schmid",
+    "Johannes Zeiher",
+    "Robert Wille",
+    "Dieter Kranzlmüller"
+  ],
+  "year": "2024",
+  "arxiv_id": "2403.10864",
+  "doi": "10.4204/eptcs.406.5",
+  "summary": "Synthesizes multi-controlled phase gates with ZX and analyzes use on neutral atom devices.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2403.10864v2",
+    "version": "v2",
+    "sha256": "65079de5a21b35d4a74cb9dbb856d3591681af0202c64e8a2948acd479ae67f1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1 and Appendix B, alternating parity exponents",
+      "statement": "The signed parity of each support contributes to the controlled phase and the sum vanishes away from an all-one basis input.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Synthesis, extraction and experimental resource assessment",
+      "statement": "The source gives full graph and hardware syntheses and evaluates gate costs under device constraints.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.MultiPhase24.alternating_parity_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "The integer sum of doubled parity indicators equals two to the arity times the product of the bit indicators for every nonempty support. Circuit extraction and physical hardware resources remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The signed parity of each support contributes to the controlled phase and the sum vanishes away from an all-one basis input. The source gives full graph and hardware syntheses and evaluates gate costs under device constraints.",
+      "boundary": "Theorem 1 and Appendix B, alternating parity exponents. The integer sum of doubled parity indicators equals two to the arity times the product of the bit indicators for every nonempty support. Circuit extraction and physical hardware resources remain open. Synthesis, extraction and experimental resource assessment. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MultiPhase24.alternating_parity_sum",
+          "coverage": "restricted",
+          "note": "The integer sum of doubled parity indicators equals two to the arity times the product of the bit indicators for every nonempty support. Circuit extraction and physical hardware resources remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source gives full graph and hardware syntheses and evaluates gate costs under device constraints.",
+      "boundary": "Synthesis, extraction and experimental resource assessment. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The signed parity of each support contributes to the controlled phase and the sum vanishes away from an all-one basis input. The source gives full graph and hardware syntheses and evaluates gate costs under device constraints.",
+      "boundary": "Theorem 1 and Appendix B, alternating parity exponents. The integer sum of doubled parity indicators equals two to the arity times the product of the bit indicators for every nonempty support. Circuit extraction and physical hardware resources remain open. Synthesis, extraction and experimental resource assessment. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MultiPhase24.alternating_parity_sum",
+          "coverage": "restricted",
+          "note": "The integer sum of doubled parity indicators equals two to the arity times the product of the bit indicators for every nonempty support. Circuit extraction and physical hardware resources remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source gives full graph and hardware syntheses and evaluates gate costs under device constraints.",
+      "boundary": "Synthesis, extraction and experimental resource assessment. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b6bb4d1e534fc2306f32b5691dfbe9971f13be5b"
+  }
+}

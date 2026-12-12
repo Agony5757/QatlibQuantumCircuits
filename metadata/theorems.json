@@ -79,6 +79,38 @@
     "statement": "theorem algebraic_fusion : ∀ {R : Type u_1} [inst : CommSemiring R] (n m : ℕ) (a b : R),\n  QatlibQuantumCircuits.Zx.fromWire m b * QatlibQuantumCircuits.Zx.toWire n a =\n    QatlibQuantumCircuits.Zx.green n m (a * b)",
     "statement_sha256": "a887aeaa1700ca4f96c84f07e3d8f6bf8737d4ffaf329cd3aff057782dcdbe74"
   },
+  "QatlibQuantumCircuits.AnalyticZx24.green_spider_entry_hasDerivAt": {
+    "file": "QatlibQuantumCircuits/Papers/AnalyticZx24/SpiderDerivative.lean",
+    "module": "QatlibQuantumCircuits.Papers.AnalyticZx24.SpiderDerivative",
+    "note": "In the one-wire green spider, all derivative entries vanish except the all-one\ndiagonal coefficient.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AnalyticZx24"
+      }
+    ],
+    "statement": "theorem green_spider_entry_hasDerivAt : ∀ {f : ℝ → ℝ} {df point : ℝ},\n  HasDerivAt f df point →\n    ∀ (i j : Bool),\n      HasDerivAt (fun t => QatlibQuantumCircuits.Zx.wire (Complex.exp (Complex.I * ↑(f t))) i j)\n        (if (i && j) = true then ↑df * (Complex.I * Complex.exp (Complex.I * ↑(f point))) else 0) point",
+    "statement_sha256": "af1fd1922438f3f817801bf59598daa061451287dd68b9432b2b7d56365e646f"
+  },
+  "QatlibQuantumCircuits.AnalyticZx24.phase_hasDerivAt": {
+    "file": "QatlibQuantumCircuits/Papers/AnalyticZx24/SpiderDerivative.lean",
+    "module": "QatlibQuantumCircuits.Papers.AnalyticZx24.SpiderDerivative",
+    "note": "The exponential of a real differentiable phase obeys the complex chain rule.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AnalyticZx24"
+      }
+    ],
+    "statement": "theorem phase_hasDerivAt : ∀ {f : ℝ → ℝ} {df point : ℝ},\n  HasDerivAt f df point →\n    HasDerivAt (fun t => Complex.exp (Complex.I * ↑(f t))) (↑df * (Complex.I * Complex.exp (Complex.I * ↑(f point))))\n      point",
+    "statement_sha256": "fd33cf06d64d6a7d29507ce4e79cb16f07ec4f2d7cdfbb454bcf4bdcf1e930f6"
+  },
   "QatlibQuantumCircuits.AncillaBudget22.preparationBudget_antitone": {
     "file": "QatlibQuantumCircuits/Papers/AncillaBudget22/AncillaBudget.lean",
     "module": "QatlibQuantumCircuits.Papers.AncillaBudget22.AncillaBudget",
@@ -190,6 +222,38 @@
     ],
     "statement": "theorem removeBath_idempotent : ∀ {E : Type u_1} {B : Type u_2} [inst : AddCommGroup E] [inst_1 : AddCommGroup B] (reduce : E →+ B) (embed : B →+ E),\n  Function.LeftInverse ⇑reduce ⇑embed →\n    ∀ (err : E),\n      QatlibQuantumCircuits.AutoCorrect12.removeBath reduce embed\n          (QatlibQuantumCircuits.AutoCorrect12.removeBath reduce embed err) =\n        QatlibQuantumCircuits.AutoCorrect12.removeBath reduce embed err",
     "statement_sha256": "f3f9cd387411317dd8af614905cd4af36c72f30ccb2b7958b38667d0bcce3853"
+  },
+  "QatlibQuantumCircuits.Barrier24.bounded_barrier_excursion": {
+    "file": "QatlibQuantumCircuits/Papers/Barrier24/HybridInduction.lean",
+    "module": "QatlibQuantumCircuits.Papers.Barrier24.HybridInduction",
+    "note": "With nonincrease at block boundaries, the one-step drift bounds the excursion inside\neach block.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Barrier24"
+      }
+    ],
+    "statement": "theorem bounded_barrier_excursion : ∀ (values : ℕ → ℝ) (k : ℕ),\n  0 < k →\n    ∀ (drift : ℝ),\n      0 ≤ drift →\n        values 0 ≤ 0 →\n          (∀ (t : ℕ), values (t + 1) ≤ values t + drift) →\n            (∀ (q : ℕ), values (k * (q + 1)) ≤ values (k * q)) → ∀ (t : ℕ), values t ≤ ↑k * drift",
+    "statement_sha256": "343d6fb3463ca0d04f62b819e0fd8433c5be4cafe8cbbe39ac6a92ceb67717cb"
+  },
+  "QatlibQuantumCircuits.Barrier24.hybrid_barrier_safe": {
+    "file": "QatlibQuantumCircuits/Papers/Barrier24/HybridInduction.lean",
+    "module": "QatlibQuantumCircuits.Papers.Barrier24.HybridInduction",
+    "note": "A k-step hybrid certificate excludes unsafe states on any trace from an initial state.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Barrier24"
+      }
+    ],
+    "statement": "theorem hybrid_barrier_safe : ∀ {State : Type u_1} (step : ℕ → State → State) (trace : ℕ → State),\n  (∀ (t : ℕ), trace (t + 1) = step t (trace t)) →\n    ∀ (isUnsafe : State → Prop) (barrier : ℕ → State → ℝ) (k : ℕ),\n      0 < k →\n        ∀ (ε γ d : ℝ),\n          0 ≤ ε →\n            0 ≤ γ →\n              ↑k * (ε + γ) < d →\n                barrier 0 (trace 0) ≤ 0 →\n                  (∀ (t : ℕ) (z : State), isUnsafe z → d ≤ barrier t z) →\n                    (∀ (t : ℕ) (z : State), barrier t (step t z) - barrier t z ≤ ε) →\n                      (∀ (t : ℕ) (z : State), barrier (t + 1) z - barrier t z ≤ γ) →\n                        (∀ (q : ℕ), barrier (k * (q + 1)) (trace (k * (q + 1))) ≤ barrier (k * q) (trace (k * q))) →\n                          ∀ (t : ℕ), ¬isUnsafe (trace t)",
+    "statement_sha256": "f533b35475aaeac69a23da7237b19424c228b2506271987d9237c61605232db5"
   },
   "QatlibQuantumCircuits.BeamSynth26.completes_iff": {
     "file": "QatlibQuantumCircuits/Papers/BeamSynth26/SuffixLength.lean",
@@ -564,6 +628,70 @@
     ],
     "statement": "theorem omega_mem_coefficients : QatlibQuantumCircuits.CliffordZx18.omega ∈ QatlibQuantumCircuits.CliffordCoeff18.coefficientRing",
     "statement_sha256": "b05b39b57826e4be44c7926d1d29cf8328e8f7af71e124b0e6e8b84e09e90c09"
+  },
+  "QatlibQuantumCircuits.CliffordEq23.propagate_x": {
+    "file": "QatlibQuantumCircuits/Papers/CliffordEq23/CnotPauliPropagation.lean",
+    "module": "QatlibQuantumCircuits.Papers.CliffordEq23.CnotPauliPropagation",
+    "note": "An X support propagates through CNOT by its binary matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CliffordEq23"
+      }
+    ],
+    "statement": "theorem propagate_x : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V)\n  (a : V → ZMod 2) (f : (V → ZMod 2) → ℂ),\n  QatlibQuantumCircuits.CliffordEq23.cnotAction g (QatlibQuantumCircuits.GraphicalCss23.xAction a f) =\n    QatlibQuantumCircuits.GraphicalCss23.xAction (g.parity.mulVec a) (QatlibQuantumCircuits.CliffordEq23.cnotAction g f)",
+    "statement_sha256": "b250d60ca06c67d31d894d4a680c7b18706a6c9ae44352550b8430e4427e450c"
+  },
+  "QatlibQuantumCircuits.CliffordEq23.propagate_z": {
+    "file": "QatlibQuantumCircuits/Papers/CliffordEq23/CnotPauliPropagation.lean",
+    "module": "QatlibQuantumCircuits.Papers.CliffordEq23.CnotPauliPropagation",
+    "note": "A Z support propagates through CNOT by the transposed binary matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CliffordEq23"
+      }
+    ],
+    "statement": "theorem propagate_z : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V)\n  (b : V → ZMod 2) (f : (V → ZMod 2) → ℂ),\n  QatlibQuantumCircuits.CliffordEq23.cnotAction g (QatlibQuantumCircuits.GraphicalCss23.zAction b f) =\n    QatlibQuantumCircuits.GraphicalCss23.zAction (g.parity.transpose.mulVec b)\n      (QatlibQuantumCircuits.CliffordEq23.cnotAction g f)",
+    "statement_sha256": "13754bff049f374d3ca94126b1697d858f6795437c02cef5861a76b6d38ccb5a"
+  },
+  "QatlibQuantumCircuits.CliffordSplit25.green_phase_fuse": {
+    "file": "QatlibQuantumCircuits/Papers/CliffordSplit25/GreenPhasePartition.lean",
+    "module": "QatlibQuantumCircuits.Papers.CliffordSplit25.GreenPhasePartition",
+    "note": "Adjacent green phases on one wire compose by multiplying their phase factors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CliffordSplit25"
+      }
+    ],
+    "statement": "theorem green_phase_fuse : ∀ (a b : ℂ), QatlibQuantumCircuits.Zx.wire a * QatlibQuantumCircuits.Zx.wire b = QatlibQuantumCircuits.Zx.wire (a * b)",
+    "statement_sha256": "11aafa2ae31eb29d90639e3f5e2a5d3e23cb2574515abd36f33589fce20dd1d3"
+  },
+  "QatlibQuantumCircuits.CliffordSplit25.partition_green_word": {
+    "file": "QatlibQuantumCircuits/Papers/CliffordSplit25/GreenPhasePartition.lean",
+    "module": "QatlibQuantumCircuits.Papers.CliffordSplit25.GreenPhasePartition",
+    "note": "On an all-green wire, a finite list of phases can be partitioned by any Boolean\nClifford classifier without changing the represented matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CliffordSplit25"
+      }
+    ],
+    "statement": "theorem partition_green_word : ∀ (isClifford : ℂ → Bool) (word : List ℂ),\n  (List.map QatlibQuantumCircuits.Zx.wire word).prod =\n    (List.map QatlibQuantumCircuits.Zx.wire (List.filter isClifford word)).prod *\n      (List.map QatlibQuantumCircuits.Zx.wire (List.filter (fun a => !isClifford a) word)).prod",
+    "statement_sha256": "3d3679971896ef553662a85efe54f9b8ce3d2b0e39a1a15d08805f088ae3076f"
   },
   "QatlibQuantumCircuits.CliffordZx18.omega_pow_four": {
     "file": "QatlibQuantumCircuits/Papers/CliffordZx18/EighthRootReduction.lean",
@@ -1982,6 +2110,38 @@
     "statement": "theorem two_key_qubits : ∀ {V : Type u_1} [Finite V] [Nontrivial V] {G : SimpleGraph V},\n  G.Connected → ∃ u v, u ≠ v ∧ (SimpleGraph.induce {u}ᶜ G).Connected ∧ (SimpleGraph.induce {v}ᶜ G).Connected",
     "statement_sha256": "9b062ced71e4d8aa54827108f6c6716f12a9cb55add7295307cb00085999d14f"
   },
+  "QatlibQuantumCircuits.GraphCode24.character_sum_zero": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCode24/CodewordOrthogonality.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCode24.CodewordOrthogonality",
+    "note": "Every nonzero mask has a zero total character sum over all computational labels.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GraphCode24"
+      }
+    ],
+    "statement": "theorem character_sum_zero : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (a : V → ZMod 2),\n  a ≠ 0 → ∑ x, QatlibQuantumCircuits.GraphicalCss23.paritySign (a ⬝ᵥ x) = 0",
+    "statement_sha256": "a3d449a8f2e7f3bfca038bee17ccc492bf2edff011a82009ac1a578fb8848217"
+  },
+  "QatlibQuantumCircuits.GraphCode24.codewords_orthogonal": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCode24/CodewordOrthogonality.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCode24.CodewordOrthogonality",
+    "note": "Distinct classical masks yield orthogonal graph-code words for every common graph sign.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GraphCode24"
+      }
+    ],
+    "statement": "theorem codewords_orthogonal : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (graphPhase : (V → ZMod 2) → ZMod 2) {a b : V → ZMod 2},\n  a ≠ b →\n    ∑ x,\n        (starRingEnd ℂ) (QatlibQuantumCircuits.GraphCode24.codeword graphPhase a x) *\n          QatlibQuantumCircuits.GraphCode24.codeword graphPhase b x =\n      0",
+    "statement_sha256": "ee2ca5b50df3b6305d646ebf703d53876140cf1a1b5a8a8679eb40a1685eec1a"
+  },
   "QatlibQuantumCircuits.GraphZx20.adj_center": {
     "file": "QatlibQuantumCircuits/Papers/GraphZx20/LocalComplement.lean",
     "module": "QatlibQuantumCircuits.Papers.GraphZx20.LocalComplement",
@@ -2878,6 +3038,22 @@
     "statement": "theorem split_cost_lower : ∀ {ι : Type u_1} [inst : Fintype ι] (positive negative : ι → ℝ),\n  (∀ (i : ι), 0 ≤ positive i) →\n    (∀ (i : ι), 0 ≤ negative i) → ∑ i, |positive i - negative i| ≤ ∑ i, (positive i + negative i)",
     "statement_sha256": "c7f546b39665c6f74824bbe7239ba6baec08f21694a5c93470097840b51aaf95"
   },
+  "QatlibQuantumCircuits.MultiPhase24.alternating_parity_sum": {
+    "file": "QatlibQuantumCircuits/Papers/MultiPhase24/SubsetParities.lean",
+    "module": "QatlibQuantumCircuits.Papers.MultiPhase24.SubsetParities",
+    "note": "The doubled parity sign difference, with alternating sign by support size, sums to\ntwo to the arity on the all-one input and zero otherwise.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiPhase24"
+      }
+    ],
+    "statement": "theorem alternating_parity_sum : ∀ {V : Type u_1} (S : Finset V),\n  S.Nonempty →\n    ∀ (bits : V → Bool),\n      ∑ t ∈ S.powerset, (-1) ^ t.card * ((-1) ^ {i ∈ t | bits i = true}.card - 1) =\n        2 ^ S.card * ∏ i ∈ S, QatlibQuantumCircuits.SpiderNest21.bitValue (bits i)",
+    "statement_sha256": "1b33e31098095eca537c2635db941080cdcf12df02b2ae0d769ad12611bc8140"
+  },
   "QatlibQuantumCircuits.MultiQudit15.controlledZ_swap": {
     "file": "QatlibQuantumCircuits/Papers/MultiQudit15/ControlledZ.lean",
     "module": "QatlibQuantumCircuits.Papers.MultiQudit15.ControlledZ",
@@ -3133,6 +3309,22 @@
     ],
     "statement": "theorem success_outscores_failure : ∀ (cap won lost : ℕ),\n  won < cap →\n    lost < cap →\n      QatlibQuantumCircuits.NonCliffRL25.episodeReturn cap lost false <\n        QatlibQuantumCircuits.NonCliffRL25.episodeReturn cap won true",
     "statement_sha256": "c9834523db96df130e7fe60130e1b1b03dd9a1d04302eed82f27d99196002092"
+  },
+  "QatlibQuantumCircuits.NonUnitary21.deferred_control_eq_branches": {
+    "file": "QatlibQuantumCircuits/Papers/NonUnitary21/DeferredMeasurement.lean",
+    "module": "QatlibQuantumCircuits.Papers.NonUnitary21.DeferredMeasurement",
+    "note": "Evolving coherently and then discarding the control equals summing the branches of\nthe measured classical control.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonUnitary21"
+      }
+    ],
+    "statement": "theorem deferred_control_eq_branches : ∀ {C : Type u_1} {X : Type u_2} [inst : Fintype C] [inst_1 : DecidableEq C] [inst_2 : Fintype X] (U : C → Matrix X X ℂ)\n  (ρ : Matrix (C × X) (C × X) ℂ),\n  QatlibQuantumCircuits.NonUnitary21.discardControl\n      (QatlibQuantumCircuits.NonUnitary21.controlled U * ρ *\n        (QatlibQuantumCircuits.NonUnitary21.controlled U).conjTranspose) =\n    ∑ c, U c * QatlibQuantumCircuits.NonUnitary21.branch ρ c * (U c).conjTranspose",
+    "statement_sha256": "5319ac03d22220ff712cbd03a3bd3349c7e9e3da455ba81ae6a2c32bbae3c366"
   },
   "QatlibQuantumCircuits.NonlocalEq22.act_on_entangled_ket": {
     "file": "QatlibQuantumCircuits/Papers/NonlocalEq22/EntangledTransfer.lean",
@@ -4973,6 +5165,22 @@
     ],
     "statement": "theorem symmetrizer_idempotent : ∀ {R : Type u_1} {G : Type u_2} {V : Type u_3} [inst : CommRing R] [inst_1 : Group G] [inst_2 : Fintype G]\n  [inst_3 : AddCommGroup V] [inst_4 : Module R V] [inst_5 : Invertible ↑(Fintype.card G)]\n  (action : Representation R G V), action.averageMap ∘ₗ action.averageMap = action.averageMap",
     "statement_sha256": "1d22d24bb7ec02602a45f85cb82a83e866eb1f96f730ffd130656ff1573f9644"
+  },
+  "QatlibQuantumCircuits.StabDecomp21.paired_magic_decomposition": {
+    "file": "QatlibQuantumCircuits/Papers/StabDecomp21/PairedMagic.lean",
+    "module": "QatlibQuantumCircuits.Papers.StabDecomp21.PairedMagic",
+    "note": "The pair of T states is exactly the two displayed parity branches with their source\nnormalization and phases.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabDecomp21"
+      }
+    ],
+    "statement": "theorem paired_magic_decomposition : ∀ (a b : Bool),\n  QatlibQuantumCircuits.StabDecomp21.magic a * QatlibQuantumCircuits.StabDecomp21.magic b =\n    1 / 2 * QatlibQuantumCircuits.StabDecomp21.evenBranch a b +\n      QatlibQuantumCircuits.CliffordZx18.omega / 2 * QatlibQuantumCircuits.StabDecomp21.oddBranch a b",
+    "statement_sha256": "09f8b6767debcdc358beeca81005daca270135ad6e0d68c9f361eac87c6cc85a"
   },
   "QatlibQuantumCircuits.StabThesis16.scalarForm_injective": {
     "file": "QatlibQuantumCircuits/Papers/StabThesis16/ScalarNormalForm.lean",

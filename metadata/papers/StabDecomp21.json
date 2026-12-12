@@ -1,0 +1,93 @@
+{
+  "id": "StabDecomp21",
+  "cite_key": "StabDecomp21",
+  "title": "Simulating quantum circuits with ZX-calculus reduced stabiliser decompositions",
+  "authors": [
+    "Aleks Kissinger",
+    "John van de Wetering"
+  ],
+  "year": "2021",
+  "arxiv_id": "2109.01076",
+  "doi": "10.1088/2058-9565/ac5d20",
+  "summary": "Reduces stabilizer decompositions of T magic states for classical ZX simulation.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2109.01076v1",
+    "version": "v1",
+    "sha256": "75f3fa33bca84cfdd6fbb3c1cdc9da151e567d8889abc757f530b6b477c80235"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.1, decomposition of two T states",
+      "statement": "The two-copy T amplitude vector is the normalized sum of the stated even and odd Boolean branches.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Larger decompositions, stabilizer rank and benchmark costs",
+      "statement": "The source builds larger stabilizer decompositions and studies their simulation complexity and costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.StabDecomp21.paired_magic_decomposition",
+      "claims": [
+        "c001"
+      ],
+      "note": "The four computational amplitudes verify the exact two-term formula including the eighth-root phase and the factors of one half."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The two-copy T amplitude vector is the normalized sum of the stated even and odd Boolean branches. The source builds larger stabilizer decompositions and studies their simulation complexity and costs.",
+      "boundary": "§2.1, decomposition of two T states. The four computational amplitudes verify the exact two-term formula including the eighth-root phase and the factors of one half. Larger decompositions, stabilizer rank and benchmark costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.StabDecomp21.paired_magic_decomposition",
+          "coverage": "full",
+          "note": "The four computational amplitudes verify the exact two-term formula including the eighth-root phase and the factors of one half."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source builds larger stabilizer decompositions and studies their simulation complexity and costs.",
+      "boundary": "Larger decompositions, stabilizer rank and benchmark costs. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The two-copy T amplitude vector is the normalized sum of the stated even and odd Boolean branches. The source builds larger stabilizer decompositions and studies their simulation complexity and costs.",
+      "boundary": "§2.1, decomposition of two T states. The four computational amplitudes verify the exact two-term formula including the eighth-root phase and the factors of one half. Larger decompositions, stabilizer rank and benchmark costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.StabDecomp21.paired_magic_decomposition",
+          "coverage": "full",
+          "note": "The four computational amplitudes verify the exact two-term formula including the eighth-root phase and the factors of one half."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source builds larger stabilizer decompositions and studies their simulation complexity and costs.",
+      "boundary": "Larger decompositions, stabilizer rank and benchmark costs. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b6bb4d1e534fc2306f32b5691dfbe9971f13be5b"
+  }
+}

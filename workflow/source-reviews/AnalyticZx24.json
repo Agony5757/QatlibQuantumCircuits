@@ -1,0 +1,81 @@
+{
+  "paper_id": "AnalyticZx24",
+  "source_sha256": "61300a724dec91614c8c92e420657745baa9e946349d3a11733cee1d09cfcb0e",
+  "library_commit": "b6bb4d1e534fc2306f32b5691dfbe9971f13be5b",
+  "consumer": "verification/Batch24Consumer.lean",
+  "source_version": "2201.13250v7",
+  "dimensions": {
+    "math": {
+      "target": "The derivative of a parameterized green spider affects only its phase coefficient and obeys the complex chain rule. The paper synthesizes derivatives and integrals of diagrams and analyzes applications with resource and scaling aspects.",
+      "boundary": "Lemma 11, derivative of a one-legged spider. The exponential of a real differentiable parameter has the exact real-parameter complex derivative. The phase derivative is the all-one diagonal entry, and all other entries have derivative zero. Theorems 14, 16, 33 and 34, diagram derivatives and integrals. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.AnalyticZx24.phase_hasDerivAt": {
+              "coverage": "full",
+              "note": "The exponential of a real differentiable parameter has the exact real-parameter complex derivative."
+            },
+            "QatlibQuantumCircuits.AnalyticZx24.green_spider_entry_hasDerivAt": {
+              "coverage": "full",
+              "note": "The phase derivative is the all-one diagonal entry, and all other entries have derivative zero."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper synthesizes derivatives and integrals of diagrams and analyzes applications with resource and scaling aspects.",
+      "boundary": "Theorems 14, 16, 33 and 34, diagram derivatives and integrals. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The derivative of a parameterized green spider affects only its phase coefficient and obeys the complex chain rule. The paper synthesizes derivatives and integrals of diagrams and analyzes applications with resource and scaling aspects.",
+      "boundary": "Lemma 11, derivative of a one-legged spider. The exponential of a real differentiable parameter has the exact real-parameter complex derivative. The phase derivative is the all-one diagonal entry, and all other entries have derivative zero. Theorems 14, 16, 33 and 34, diagram derivatives and integrals. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.AnalyticZx24.phase_hasDerivAt": {
+              "coverage": "full",
+              "note": "The exponential of a real differentiable parameter has the exact real-parameter complex derivative."
+            },
+            "QatlibQuantumCircuits.AnalyticZx24.green_spider_entry_hasDerivAt": {
+              "coverage": "full",
+              "note": "The phase derivative is the all-one diagonal entry, and all other entries have derivative zero."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper synthesizes derivatives and integrals of diagrams and analyzes applications with resource and scaling aspects.",
+      "boundary": "Theorems 14, 16, 33 and 34, diagram derivatives and integrals. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
