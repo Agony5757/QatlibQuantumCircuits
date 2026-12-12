@@ -1,0 +1,89 @@
+{
+  "paper_id": "Manjushri26",
+  "source_sha256": "516b1ffc7bd8ec5d6a151fad875927b549fef9c0d475e5144e39400c9f744f43",
+  "library_commit": "13bd1dcbc7c294f6010e84a447beebf1f62960ab",
+  "consumer": "verification/Batch17Consumer.lean",
+  "source_version": "2601.22372v1",
+  "dimensions": {
+    "math": {
+      "target": "The method reasons about circuit fingerprints through conjugation, which is insensitive to a circuit's global phase. The source compares local-projection equivalence checking and its complexity behavior with weighted model counting on benchmark circuits.",
+      "boundary": "§2, circuit action on density matrices and projection checking. Multiplying the circuit by a unit-modulus scalar leaves every conjugated projection unchanged. Adjoint-invertible conjugation preserves projection idempotence. Conjugation preserves self-adjointness. The specific local witnesses, diagram representation and decision procedure remain open. §§2–3, projection-based checking and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.Manjushri26.fingerprint_mul_phase": {
+              "coverage": "restricted",
+              "note": "Multiplying the circuit by a unit-modulus scalar leaves every conjugated projection unchanged."
+            },
+            "QatlibQuantumCircuits.Manjushri26.fingerprint_idempotent": {
+              "coverage": "restricted",
+              "note": "Adjoint-invertible conjugation preserves projection idempotence."
+            },
+            "QatlibQuantumCircuits.Manjushri26.fingerprint_self_adjoint": {
+              "coverage": "restricted",
+              "note": "Conjugation preserves self-adjointness. The specific local witnesses, diagram representation and decision procedure remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source compares local-projection equivalence checking and its complexity behavior with weighted model counting on benchmark circuits.",
+      "boundary": "§§2–3, projection-based checking and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The method reasons about circuit fingerprints through conjugation, which is insensitive to a circuit's global phase. The source compares local-projection equivalence checking and its complexity behavior with weighted model counting on benchmark circuits.",
+      "boundary": "§2, circuit action on density matrices and projection checking. Multiplying the circuit by a unit-modulus scalar leaves every conjugated projection unchanged. Adjoint-invertible conjugation preserves projection idempotence. Conjugation preserves self-adjointness. The specific local witnesses, diagram representation and decision procedure remain open. §§2–3, projection-based checking and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.Manjushri26.fingerprint_mul_phase": {
+              "coverage": "restricted",
+              "note": "Multiplying the circuit by a unit-modulus scalar leaves every conjugated projection unchanged."
+            },
+            "QatlibQuantumCircuits.Manjushri26.fingerprint_idempotent": {
+              "coverage": "restricted",
+              "note": "Adjoint-invertible conjugation preserves projection idempotence."
+            },
+            "QatlibQuantumCircuits.Manjushri26.fingerprint_self_adjoint": {
+              "coverage": "restricted",
+              "note": "Conjugation preserves self-adjointness. The specific local witnesses, diagram representation and decision procedure remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source compares local-projection equivalence checking and its complexity behavior with weighted model counting on benchmark circuits.",
+      "boundary": "§§2–3, projection-based checking and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

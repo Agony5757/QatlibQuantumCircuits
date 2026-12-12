@@ -1,0 +1,124 @@
+{
+  "id": "YCalc18",
+  "cite_key": "YCalc18",
+  "title": "Y-Calculus: A Language for Real Matrices Derived from the ZX-Calculus",
+  "authors": [
+    "Emmanuel Jeandel",
+    "Simon Perdrix",
+    "Renaud Vilmart"
+  ],
+  "year": "2018",
+  "arxiv_id": "1702.00934",
+  "doi": "10.4204/eptcs.266.2",
+  "summary": "Develops graphical calculus for real matrices and translations to and from complex-valued ZX diagrams.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1702.00934v2",
+    "version": "v2",
+    "sha256": "8b53b0b4e82ad99c9a8ad64c7dcbc4003f367013dc2c9f87718cf5100714cfaa"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Corollary 14, real and imaginary part extraction",
+      "statement": "One auxiliary two-dimensional factor encodes complex matrix entries as real blocks and permits the extraction of their real and imaginary parts.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Propositions 7–16 and Theorem 13",
+      "statement": "The paper relates soundness, universality and completeness of the Y and ZX rule systems.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.YCalc18.real_block",
+      "claims": [
+        "c001"
+      ],
+      "note": "Each entry of the upper diagonal block is the original real part."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.YCalc18.imaginary_block",
+      "claims": [
+        "c001"
+      ],
+      "note": "Each entry of the upper off-diagonal block is the original imaginary part in the source sign convention."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.YCalc18.encode_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "The real encoding preserves composition for every finite middle index type and rectangular external matrices. The graphical translation rules remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "One auxiliary two-dimensional factor encodes complex matrix entries as real blocks and permits the extraction of their real and imaginary parts. The paper relates soundness, universality and completeness of the Y and ZX rule systems.",
+      "boundary": "Corollary 14, real and imaginary part extraction. Each entry of the upper diagonal block is the original real part. Each entry of the upper off-diagonal block is the original imaginary part in the source sign convention. The real encoding preserves composition for every finite middle index type and rectangular external matrices. The graphical translation rules remain open. Propositions 7–16 and Theorem 13. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.YCalc18.encode_mul",
+          "coverage": "restricted",
+          "note": "The real encoding preserves composition for every finite middle index type and rectangular external matrices. The graphical translation rules remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.YCalc18.imaginary_block",
+          "coverage": "restricted",
+          "note": "Each entry of the upper off-diagonal block is the original imaginary part in the source sign convention."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.YCalc18.real_block",
+          "coverage": "restricted",
+          "note": "Each entry of the upper diagonal block is the original real part."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The universality and completeness goals are structural and do not give an asymptotic algorithm bound."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "One auxiliary two-dimensional factor encodes complex matrix entries as real blocks and permits the extraction of their real and imaginary parts. The paper relates soundness, universality and completeness of the Y and ZX rule systems.",
+      "boundary": "Corollary 14, real and imaginary part extraction. Each entry of the upper diagonal block is the original real part. Each entry of the upper off-diagonal block is the original imaginary part in the source sign convention. The real encoding preserves composition for every finite middle index type and rectangular external matrices. The graphical translation rules remain open. Propositions 7–16 and Theorem 13. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.YCalc18.encode_mul",
+          "coverage": "restricted",
+          "note": "The real encoding preserves composition for every finite middle index type and rectangular external matrices. The graphical translation rules remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.YCalc18.imaginary_block",
+          "coverage": "restricted",
+          "note": "Each entry of the upper off-diagonal block is the original imaginary part in the source sign convention."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.YCalc18.real_block",
+          "coverage": "restricted",
+          "note": "Each entry of the upper diagonal block is the original real part."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The additional wire is part of the matrix encoding. The source has no quantitative resource optimization target."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "13bd1dcbc7c294f6010e84a447beebf1f62960ab"
+  }
+}

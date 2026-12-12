@@ -1,0 +1,145 @@
+{
+  "id": "ZxCut25",
+  "cite_key": "ZxCut25",
+  "title": "Bridging wire and gate cutting with ZX-calculus",
+  "authors": [
+    "Marco Schumann",
+    "Tobias Stollenwerk",
+    "Alessandro Ciani"
+  ],
+  "year": "2025",
+  "arxiv_id": "2503.11494",
+  "summary": "Uses ZX diagrams to design quasiprobability decompositions for gate and wire cutting.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2503.11494v4",
+    "version": "v4",
+    "sha256": "0d0ccfa2df1dc260e083f743efa8018d623776382686142e62c18b385aa0b1de"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eqs. (2)–(4), and the product-cost discussion in §I",
+      "statement": "The coefficient one-norm determines the sampling probabilities and multiplies when independent decompositions are combined.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, gate and wire decompositions and optimality",
+      "statement": "The paper constructs ZX circuit cuts and analyzes their sampling and communication trade-offs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ZxCut25.probabilities_sum_to_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "The absolute coefficients divided by a nonzero one-norm form a normalized finite probability vector."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ZxCut25.expectation_eq_signed_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "The corresponding sign- and norm-weighted estimate has the target signed expectation for arbitrary conditional means."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ZxCut25.independent_cut_norm",
+      "claims": [
+        "c001"
+      ],
+      "note": "The one-norm of the product coefficient vector equals the product of the two one-norms. Hardware realizability and optimal cutting overhead remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The coefficient one-norm determines the sampling probabilities and multiplies when independent decompositions are combined. The paper constructs ZX circuit cuts and analyzes their sampling and communication trade-offs.",
+      "boundary": "§II, Eqs. (2)–(4), and the product-cost discussion in §I. The absolute coefficients divided by a nonzero one-norm form a normalized finite probability vector. The corresponding sign- and norm-weighted estimate has the target signed expectation for arbitrary conditional means. The one-norm of the product coefficient vector equals the product of the two one-norms. Hardware realizability and optimal cutting overhead remain open. §§III–V, gate and wire decompositions and optimality. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxCut25.expectation_eq_signed_sum",
+          "coverage": "restricted",
+          "note": "The corresponding sign- and norm-weighted estimate has the target signed expectation for arbitrary conditional means."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxCut25.independent_cut_norm",
+          "coverage": "restricted",
+          "note": "The one-norm of the product coefficient vector equals the product of the two one-norms. Hardware realizability and optimal cutting overhead remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxCut25.probabilities_sum_to_one",
+          "coverage": "restricted",
+          "note": "The absolute coefficients divided by a nonzero one-norm form a normalized finite probability vector."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper constructs ZX circuit cuts and analyzes their sampling and communication trade-offs.",
+      "boundary": "§§III–V, gate and wire decompositions and optimality. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The coefficient one-norm determines the sampling probabilities and multiplies when independent decompositions are combined. The paper constructs ZX circuit cuts and analyzes their sampling and communication trade-offs.",
+      "boundary": "§II, Eqs. (2)–(4), and the product-cost discussion in §I. The absolute coefficients divided by a nonzero one-norm form a normalized finite probability vector. The corresponding sign- and norm-weighted estimate has the target signed expectation for arbitrary conditional means. The one-norm of the product coefficient vector equals the product of the two one-norms. Hardware realizability and optimal cutting overhead remain open. §§III–V, gate and wire decompositions and optimality. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxCut25.expectation_eq_signed_sum",
+          "coverage": "restricted",
+          "note": "The corresponding sign- and norm-weighted estimate has the target signed expectation for arbitrary conditional means."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxCut25.independent_cut_norm",
+          "coverage": "restricted",
+          "note": "The one-norm of the product coefficient vector equals the product of the two one-norms. Hardware realizability and optimal cutting overhead remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxCut25.probabilities_sum_to_one",
+          "coverage": "restricted",
+          "note": "The absolute coefficients divided by a nonzero one-norm form a normalized finite probability vector."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The coefficient one-norm determines the sampling probabilities and multiplies when independent decompositions are combined. The paper constructs ZX circuit cuts and analyzes their sampling and communication trade-offs.",
+      "boundary": "§II, Eqs. (2)–(4), and the product-cost discussion in §I. The absolute coefficients divided by a nonzero one-norm form a normalized finite probability vector. The corresponding sign- and norm-weighted estimate has the target signed expectation for arbitrary conditional means. The one-norm of the product coefficient vector equals the product of the two one-norms. Hardware realizability and optimal cutting overhead remain open. §§III–V, gate and wire decompositions and optimality. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxCut25.expectation_eq_signed_sum",
+          "coverage": "restricted",
+          "note": "The corresponding sign- and norm-weighted estimate has the target signed expectation for arbitrary conditional means."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxCut25.independent_cut_norm",
+          "coverage": "restricted",
+          "note": "The one-norm of the product coefficient vector equals the product of the two one-norms. Hardware realizability and optimal cutting overhead remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxCut25.probabilities_sum_to_one",
+          "coverage": "restricted",
+          "note": "The absolute coefficients divided by a nonzero one-norm form a normalized finite probability vector."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "13bd1dcbc7c294f6010e84a447beebf1f62960ab"
+  }
+}

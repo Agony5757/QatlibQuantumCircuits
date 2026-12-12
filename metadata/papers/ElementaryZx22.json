@@ -1,0 +1,104 @@
+{
+  "id": "ElementaryZx22",
+  "cite_key": "ElementaryZx22",
+  "title": "Algebraic complete axiomatisation of ZX-calculus with a normal form via elementary matrix operations",
+  "authors": [
+    "Quanlong Wang"
+  ],
+  "year": "2022",
+  "arxiv_id": "2007.13739",
+  "summary": "Uses elementary matrix operations to give algebraic ZX normal forms and a completeness proof.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2007.13739v3",
+    "version": "v3",
+    "sha256": "646596ec29fa6e5dd5d024377be1d11b4ab6e621015cc68cf6a18a89d3adca50"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§5.1, Eqs. (22)–(23), elementary row addition",
+      "statement": "The selected elementary operation adds a scalar multiple of one row to a target row in the matrix or vector representation.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 5.1 and §5.1, algebraic normal form",
+      "statement": "The paper implements elementary operations diagrammatically, constructs the normal form and proves completeness.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ElementaryZx22.row_add_apply",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multiplication by the identity plus a single-entry matrix gives the exact rowwise update for arbitrary finite matrices."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ElementaryZx22.inverse_row_add",
+      "claims": [
+        "c001"
+      ],
+      "note": "For distinct source and target rows the opposite coefficient exactly undoes the operation. The specific ZX diagrams and completeness proof remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The selected elementary operation adds a scalar multiple of one row to a target row in the matrix or vector representation. The paper implements elementary operations diagrammatically, constructs the normal form and proves completeness.",
+      "boundary": "§5.1, Eqs. (22)–(23), elementary row addition. Multiplication by the identity plus a single-entry matrix gives the exact rowwise update for arbitrary finite matrices. For distinct source and target rows the opposite coefficient exactly undoes the operation. The specific ZX diagrams and completeness proof remain open. Theorem 5.1 and §5.1, algebraic normal form. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ElementaryZx22.inverse_row_add",
+          "coverage": "restricted",
+          "note": "For distinct source and target rows the opposite coefficient exactly undoes the operation. The specific ZX diagrams and completeness proof remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ElementaryZx22.row_add_apply",
+          "coverage": "restricted",
+          "note": "Multiplication by the identity plus a single-entry matrix gives the exact rowwise update for arbitrary finite matrices."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The result establishes an algebraic normal form rather than an asymptotic complexity claim."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The selected elementary operation adds a scalar multiple of one row to a target row in the matrix or vector representation. The paper implements elementary operations diagrammatically, constructs the normal form and proves completeness.",
+      "boundary": "§5.1, Eqs. (22)–(23), elementary row addition. Multiplication by the identity plus a single-entry matrix gives the exact rowwise update for arbitrary finite matrices. For distinct source and target rows the opposite coefficient exactly undoes the operation. The specific ZX diagrams and completeness proof remain open. Theorem 5.1 and §5.1, algebraic normal form. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ElementaryZx22.inverse_row_add",
+          "coverage": "restricted",
+          "note": "For distinct source and target rows the opposite coefficient exactly undoes the operation. The specific ZX diagrams and completeness proof remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ElementaryZx22.row_add_apply",
+          "coverage": "restricted",
+          "note": "Multiplication by the identity plus a single-entry matrix gives the exact rowwise update for arbitrary finite matrices."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source seeks completeness and representation of transformations without a resource target."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "13bd1dcbc7c294f6010e84a447beebf1f62960ab"
+  }
+}

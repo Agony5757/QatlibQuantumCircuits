@@ -1,0 +1,74 @@
+{
+  "paper_id": "GhzCoding12",
+  "source_sha256": "01a663667a2c323adee32e4068609adbfa1e738c13bbecd55d999753e684422f",
+  "library_commit": "13bd1dcbc7c294f6010e84a447beebf1f62960ab",
+  "consumer": "verification/Batch17Consumer.lean",
+  "source_version": "1210.0650v1",
+  "dimensions": {
+    "math": {
+      "target": "The GHZ dense-coding basis uses two complemented strings and opposite relative signs, producing eight distinguishable choices. The paper verifies dense-coding and W-state protocol diagrams and treats their communication and entanglement resources.",
+      "boundary": "§§3.1–3.4 and Eq. (11), GHZ basis. The explicit signed representatives have squared norm two and distinct representatives have zero pairwise inner product. After the common normalization the three-bit indexed representatives are exactly orthonormal. The source measurement circuit and protocol construction remain open. §§3–4, protocol semantics and required resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GhzCoding12.ghz_inner_unnormalized": {
+              "coverage": "restricted",
+              "note": "The explicit signed representatives have squared norm two and distinct representatives have zero pairwise inner product."
+            },
+            "QatlibQuantumCircuits.GhzCoding12.ghz_inner_normalized": {
+              "coverage": "restricted",
+              "note": "After the common normalization the three-bit indexed representatives are exactly orthonormal. The source measurement circuit and protocol construction remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The specified protocols concern particular encoded systems and diagrammatic validation without an asymptotic complexity guarantee.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The GHZ dense-coding basis uses two complemented strings and opposite relative signs, producing eight distinguishable choices. The paper verifies dense-coding and W-state protocol diagrams and treats their communication and entanglement resources.",
+      "boundary": "§§3.1–3.4 and Eq. (11), GHZ basis. The explicit signed representatives have squared norm two and distinct representatives have zero pairwise inner product. After the common normalization the three-bit indexed representatives are exactly orthonormal. The source measurement circuit and protocol construction remain open. §§3–4, protocol semantics and required resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GhzCoding12.ghz_inner_unnormalized": {
+              "coverage": "restricted",
+              "note": "The explicit signed representatives have squared norm two and distinct representatives have zero pairwise inner product."
+            },
+            "QatlibQuantumCircuits.GhzCoding12.ghz_inner_normalized": {
+              "coverage": "restricted",
+              "note": "After the common normalization the three-bit indexed representatives are exactly orthonormal. The source measurement circuit and protocol construction remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper verifies dense-coding and W-state protocol diagrams and treats their communication and entanglement resources.",
+      "boundary": "§§3–4, protocol semantics and required resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
