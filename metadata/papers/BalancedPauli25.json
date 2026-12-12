@@ -1,0 +1,110 @@
+{
+  "id": "BalancedPauli25",
+  "cite_key": "BalancedPauli25",
+  "title": "Efficient Measurement Error Mitigation with Subsystem-Balanced Pauli Twirling",
+  "authors": [
+    "Xiao-Yue Xu",
+    "Chen Ding",
+    "Wan-Su Bao"
+  ],
+  "year": "2025",
+  "arxiv_id": "2509.17298",
+  "summary": "Uses subsystem-balanced Pauli twirling to suppress selected errors in measurement outputs.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2509.17298v1",
+    "version": "v1",
+    "sha256": "2d70cc7f61c1851800674bbec1c944bae33c8f4058df8c347f513019111a0573"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 2, Appendix A.2, Eqs. (A11)–(A12)",
+      "statement": "Full balanced sampling on the measured support cancels the transfer coefficient of a nonidentity restricted Pauli-Z product.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1 and 3, residual error and sampling overhead",
+      "statement": "The paper bounds residual mitigation error and sampling overhead and validates the protocol numerically and experimentally.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.BalancedPauli25.balanced_sign_sum_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "The commutation-mask marginal is modeled by a finite bijection to all binary masks with equal multiplicity, and every nonzero restricted character sums to zero."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.BalancedPauli25.balanced_transfer_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multiplying that character by the original transfer entry and averaging still yields zero. Formalizing support extraction and the Pauli transfer operators remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Full balanced sampling on the measured support cancels the transfer coefficient of a nonidentity restricted Pauli-Z product. The paper bounds residual mitigation error and sampling overhead and validates the protocol numerically and experimentally.",
+      "boundary": "Theorem 2, Appendix A.2, Eqs. (A11)–(A12). The commutation-mask marginal is modeled by a finite bijection to all binary masks with equal multiplicity, and every nonzero restricted character sums to zero. Multiplying that character by the original transfer entry and averaging still yields zero. Formalizing support extraction and the Pauli transfer operators remains open. Theorems 1 and 3, residual error and sampling overhead. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BalancedPauli25.balanced_sign_sum_zero",
+          "coverage": "restricted",
+          "note": "The commutation-mask marginal is modeled by a finite bijection to all binary masks with equal multiplicity, and every nonzero restricted character sums to zero."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.BalancedPauli25.balanced_transfer_zero",
+          "coverage": "restricted",
+          "note": "Multiplying that character by the original transfer entry and averaging still yields zero. Formalizing support extraction and the Pauli transfer operators remains open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper bounds residual mitigation error and sampling overhead and validates the protocol numerically and experimentally.",
+      "boundary": "Theorems 1 and 3, residual error and sampling overhead. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Full balanced sampling on the measured support cancels the transfer coefficient of a nonidentity restricted Pauli-Z product. The paper bounds residual mitigation error and sampling overhead and validates the protocol numerically and experimentally.",
+      "boundary": "Theorem 2, Appendix A.2, Eqs. (A11)–(A12). The commutation-mask marginal is modeled by a finite bijection to all binary masks with equal multiplicity, and every nonzero restricted character sums to zero. Multiplying that character by the original transfer entry and averaging still yields zero. Formalizing support extraction and the Pauli transfer operators remains open. Theorems 1 and 3, residual error and sampling overhead. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BalancedPauli25.balanced_sign_sum_zero",
+          "coverage": "restricted",
+          "note": "The commutation-mask marginal is modeled by a finite bijection to all binary masks with equal multiplicity, and every nonzero restricted character sums to zero."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.BalancedPauli25.balanced_transfer_zero",
+          "coverage": "restricted",
+          "note": "Multiplying that character by the original transfer entry and averaging still yields zero. Formalizing support extraction and the Pauli transfer operators remains open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper bounds residual mitigation error and sampling overhead and validates the protocol numerically and experimentally.",
+      "boundary": "Theorems 1 and 3, residual error and sampling overhead. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f87b553c3babacb7b8971efa3469d2d5b987072e"
+  }
+}

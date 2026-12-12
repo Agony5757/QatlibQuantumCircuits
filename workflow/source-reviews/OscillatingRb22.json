@@ -1,0 +1,81 @@
+{
+  "paper_id": "OscillatingRb22",
+  "source_sha256": "af690596be26abbda581df98148a75254b472a88c10f432a1b7183fb5777061f",
+  "library_commit": "f87b553c3babacb7b8971efa3469d2d5b987072e",
+  "consumer": "verification/Batch28Consumer.lean",
+  "source_version": "2212.05488v1",
+  "dimensions": {
+    "math": {
+      "target": "Carried Pauli errors undo each other on alternate steps, giving period-two survival and obstructing ordinary exponential decay. The source derives the spectrum-dependent behavior and constructs the explicit logical Clifford action and noise model with additional register qubits for delayed error patterns.",
+      "boundary": "§III and Figures 1–2, alternating survival. In the fixed-error frame, any involution gives the exact two-step identity for its powers. An offset and any nonnegative per-step factor that fit survival one and zero at the first two positions cannot fit survival one at the third. The full Clifford-memory representation remains open. §II–IV and Appendix B, full representations and memory overhead. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.OscillatingRb22.carried_error_two_steps": {
+              "coverage": "restricted",
+              "note": "In the fixed-error frame, any involution gives the exact two-step identity for its powers."
+            },
+            "QatlibQuantumCircuits.OscillatingRb22.alternating_not_nonnegative_decay": {
+              "coverage": "restricted",
+              "note": "An offset and any nonnegative per-step factor that fit survival one and zero at the first two positions cannot fit survival one at the third. The full Clifford-memory representation remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source derives the spectrum-dependent behavior and constructs the explicit logical Clifford action and noise model with additional register qubits for delayed error patterns.",
+      "boundary": "§II–IV and Appendix B, full representations and memory overhead. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Carried Pauli errors undo each other on alternate steps, giving period-two survival and obstructing ordinary exponential decay. The source derives the spectrum-dependent behavior and constructs the explicit logical Clifford action and noise model with additional register qubits for delayed error patterns.",
+      "boundary": "§III and Figures 1–2, alternating survival. In the fixed-error frame, any involution gives the exact two-step identity for its powers. An offset and any nonnegative per-step factor that fit survival one and zero at the first two positions cannot fit survival one at the third. The full Clifford-memory representation remains open. §II–IV and Appendix B, full representations and memory overhead. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.OscillatingRb22.carried_error_two_steps": {
+              "coverage": "restricted",
+              "note": "In the fixed-error frame, any involution gives the exact two-step identity for its powers."
+            },
+            "QatlibQuantumCircuits.OscillatingRb22.alternating_not_nonnegative_decay": {
+              "coverage": "restricted",
+              "note": "An offset and any nonnegative per-step factor that fit survival one and zero at the first two positions cannot fit survival one at the third. The full Clifford-memory representation remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source derives the spectrum-dependent behavior and constructs the explicit logical Clifford action and noise model with additional register qubits for delayed error patterns.",
+      "boundary": "§II–IV and Appendix B, full representations and memory overhead. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

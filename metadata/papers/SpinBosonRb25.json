@@ -1,0 +1,144 @@
+{
+  "id": "SpinBosonRb25",
+  "cite_key": "SpinBosonRb25",
+  "title": "Quantum non-Markovian noise in randomized benchmarking of spin-boson models",
+  "authors": [
+    "Srilekha Gandhari",
+    "Michael J. Gullans"
+  ],
+  "year": "2025",
+  "arxiv_id": "2502.14702",
+  "summary": "Compares randomized benchmarking decay in refreshed and persistent spin-boson environments.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2502.14702v1",
+    "version": "v1",
+    "sha256": "bb8a59d1734b29528ceed1a7172bad5e05b04655b722025ffa018ff53823b697"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Appendix A, Eqs. (12)–(13), refreshed-bath Markovian model",
+      "statement": "The four one-step histories sum to one plus twice the bath overlap, which determines the depth-power factor of the refreshed reference signal.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Persistent bath, Figure 2 and comparative dynamics",
+      "statement": "The paper derives and compares spin-boson dynamics under persistent bath correlations, including slow decay and trajectory costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SpinBosonRb25.history_weight_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two equal history labels contribute one half each and two different labels contribute the common real overlap. Their finite sum gives the stated numerator."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SpinBosonRb25.refreshed_survival_step",
+      "claims": [
+        "c001"
+      ],
+      "note": "The portion of the Eq. (13) survival above one half multiplies by the stated factor at each additional depth."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SpinBosonRb25.refreshed_factor_abs_lt_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "For a real overlap at least minus one and strictly below one, the per-step factor is a strict absolute contraction. Deriving the bath overlap from Hamiltonian and trace assumptions remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The four one-step histories sum to one plus twice the bath overlap, which determines the depth-power factor of the refreshed reference signal. The paper derives and compares spin-boson dynamics under persistent bath correlations, including slow decay and trajectory costs.",
+      "boundary": "Appendix A, Eqs. (12)–(13), refreshed-bath Markovian model. Two equal history labels contribute one half each and two different labels contribute the common real overlap. Their finite sum gives the stated numerator. The portion of the Eq. (13) survival above one half multiplies by the stated factor at each additional depth. For a real overlap at least minus one and strictly below one, the per-step factor is a strict absolute contraction. Deriving the bath overlap from Hamiltonian and trace assumptions remains open. Persistent bath, Figure 2 and comparative dynamics. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SpinBosonRb25.history_weight_sum",
+          "coverage": "restricted",
+          "note": "Two equal history labels contribute one half each and two different labels contribute the common real overlap. Their finite sum gives the stated numerator."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SpinBosonRb25.refreshed_factor_abs_lt_one",
+          "coverage": "restricted",
+          "note": "For a real overlap at least minus one and strictly below one, the per-step factor is a strict absolute contraction. Deriving the bath overlap from Hamiltonian and trace assumptions remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SpinBosonRb25.refreshed_survival_step",
+          "coverage": "restricted",
+          "note": "The portion of the Eq. (13) survival above one half multiplies by the stated factor at each additional depth."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "The four one-step histories sum to one plus twice the bath overlap, which determines the depth-power factor of the refreshed reference signal. The paper derives and compares spin-boson dynamics under persistent bath correlations, including slow decay and trajectory costs.",
+      "boundary": "Appendix A, Eqs. (12)–(13), refreshed-bath Markovian model. Two equal history labels contribute one half each and two different labels contribute the common real overlap. Their finite sum gives the stated numerator. The portion of the Eq. (13) survival above one half multiplies by the stated factor at each additional depth. For a real overlap at least minus one and strictly below one, the per-step factor is a strict absolute contraction. Deriving the bath overlap from Hamiltonian and trace assumptions remains open. Persistent bath, Figure 2 and comparative dynamics. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SpinBosonRb25.history_weight_sum",
+          "coverage": "restricted",
+          "note": "Two equal history labels contribute one half each and two different labels contribute the common real overlap. Their finite sum gives the stated numerator."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SpinBosonRb25.refreshed_factor_abs_lt_one",
+          "coverage": "restricted",
+          "note": "For a real overlap at least minus one and strictly below one, the per-step factor is a strict absolute contraction. Deriving the bath overlap from Hamiltonian and trace assumptions remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SpinBosonRb25.refreshed_survival_step",
+          "coverage": "restricted",
+          "note": "The portion of the Eq. (13) survival above one half multiplies by the stated factor at each additional depth."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The four one-step histories sum to one plus twice the bath overlap, which determines the depth-power factor of the refreshed reference signal. The paper derives and compares spin-boson dynamics under persistent bath correlations, including slow decay and trajectory costs.",
+      "boundary": "Appendix A, Eqs. (12)–(13), refreshed-bath Markovian model. Two equal history labels contribute one half each and two different labels contribute the common real overlap. Their finite sum gives the stated numerator. The portion of the Eq. (13) survival above one half multiplies by the stated factor at each additional depth. For a real overlap at least minus one and strictly below one, the per-step factor is a strict absolute contraction. Deriving the bath overlap from Hamiltonian and trace assumptions remains open. Persistent bath, Figure 2 and comparative dynamics. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SpinBosonRb25.history_weight_sum",
+          "coverage": "restricted",
+          "note": "Two equal history labels contribute one half each and two different labels contribute the common real overlap. Their finite sum gives the stated numerator."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SpinBosonRb25.refreshed_factor_abs_lt_one",
+          "coverage": "restricted",
+          "note": "For a real overlap at least minus one and strictly below one, the per-step factor is a strict absolute contraction. Deriving the bath overlap from Hamiltonian and trace assumptions remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SpinBosonRb25.refreshed_survival_step",
+          "coverage": "restricted",
+          "note": "The portion of the Eq. (13) survival above one half multiplies by the stated factor at each additional depth."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper derives and compares spin-boson dynamics under persistent bath correlations, including slow decay and trajectory costs.",
+      "boundary": "Persistent bath, Figure 2 and comparative dynamics. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f87b553c3babacb7b8971efa3469d2d5b987072e"
+  }
+}

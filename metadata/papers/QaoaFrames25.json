@@ -1,0 +1,108 @@
+{
+  "id": "QaoaFrames25",
+  "cite_key": "QaoaFrames25",
+  "title": "Using Universal Frame Randomization and Randomized Compilation to Mitigate Errors in Quantum Optimization",
+  "authors": [
+    "Rachel E. Johnson",
+    "Joshua A. Job",
+    "Steve Adachi"
+  ],
+  "year": "2025",
+  "arxiv_id": "2508.14142",
+  "summary": "Studies the energy landscape of Ising QAOA circuits with two randomized compilation techniques.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2508.14142v2",
+    "version": "v2",
+    "sha256": "b498ff228d40c4af118edc1443818501d0c190852640348e4597514413b6813f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (1), energy expectation in Figs. 5–9",
+      "statement": "The experiment uses the expected value of the Ising energy on sampled output assignments.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Figs. 5–9 and Table I, experimental comparisons",
+      "statement": "The authors compare noisy, mitigated and ideal energy landscapes and report finite shot and compilation settings.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.QaoaFrames25.expected_ising_energy",
+      "claims": [
+        "c001"
+      ],
+      "note": "For an arbitrary finite outcome table and graph with real spins, expected energy decomposes exactly into weighted one-spin and two-spin moments."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.QaoaFrames25.expectation_error_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "A finite bounded energy table changes its expectation by at most its absolute bound times the sum of probability differences."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The experiment uses the expected value of the Ising energy on sampled output assignments. The authors compare noisy, mitigated and ideal energy landscapes and report finite shot and compilation settings.",
+      "boundary": "Eq. (1), energy expectation in Figs. 5–9. For an arbitrary finite outcome table and graph with real spins, expected energy decomposes exactly into weighted one-spin and two-spin moments. A finite bounded energy table changes its expectation by at most its absolute bound times the sum of probability differences. Figs. 5–9 and Table I, experimental comparisons. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QaoaFrames25.expectation_error_le",
+          "coverage": "restricted",
+          "note": "A finite bounded energy table changes its expectation by at most its absolute bound times the sum of probability differences."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QaoaFrames25.expected_ising_energy",
+          "coverage": "restricted",
+          "note": "For an arbitrary finite outcome table and graph with real spins, expected energy decomposes exactly into weighted one-spin and two-spin moments."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The manuscript compares finite hardware and simulation experiments without an asymptotic scaling theorem."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The experiment uses the expected value of the Ising energy on sampled output assignments. The authors compare noisy, mitigated and ideal energy landscapes and report finite shot and compilation settings.",
+      "boundary": "Eq. (1), energy expectation in Figs. 5–9. For an arbitrary finite outcome table and graph with real spins, expected energy decomposes exactly into weighted one-spin and two-spin moments. A finite bounded energy table changes its expectation by at most its absolute bound times the sum of probability differences. Figs. 5–9 and Table I, experimental comparisons. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QaoaFrames25.expectation_error_le",
+          "coverage": "restricted",
+          "note": "A finite bounded energy table changes its expectation by at most its absolute bound times the sum of probability differences."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QaoaFrames25.expected_ising_energy",
+          "coverage": "restricted",
+          "note": "For an arbitrary finite outcome table and graph with real spins, expected energy decomposes exactly into weighted one-spin and two-spin moments."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The authors compare noisy, mitigated and ideal energy landscapes and report finite shot and compilation settings.",
+      "boundary": "Figs. 5–9 and Table I, experimental comparisons. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f87b553c3babacb7b8971efa3469d2d5b987072e"
+  }
+}

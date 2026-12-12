@@ -1,0 +1,81 @@
+{
+  "paper_id": "SymmTwirl24",
+  "source_sha256": "faf27615daecab921f6f5cb6f956fb8aa356cd5d930ccea13ae8b693b186c70c",
+  "library_commit": "f87b553c3babacb7b8971efa3469d2d5b987072e",
+  "consumer": "verification/Batch28Consumer.lean",
+  "source_version": "2405.07720v4",
+  "dimensions": {
+    "math": {
+      "target": "A Pauli channel commuting with every symmetric Clifford operation contributes its original weight after the symmetric twirl. The source computes scrambled Pauli orbits, the scaling of distance to white noise and the mitigation and sampling costs.",
+      "boundary": "Theorem 1, Eqs. (9) and (12), fixed component. A component commuting with the representation in any semiring of operators has a conjugation sum equal to group cardinality times itself. A finite group normalized weighted average recovers the original weighted component. Proving the physical Clifford commutation and transverse orbit from the concrete representation remains open. Eq. (8), Eq. (12) and Supplementary Note 3, orbit and cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SymmTwirl24.commuting_conjugate_sum": {
+              "coverage": "restricted",
+              "note": "A component commuting with the representation in any semiring of operators has a conjugation sum equal to group cardinality times itself."
+            },
+            "QatlibQuantumCircuits.SymmTwirl24.commuting_component_average": {
+              "coverage": "restricted",
+              "note": "A finite group normalized weighted average recovers the original weighted component. Proving the physical Clifford commutation and transverse orbit from the concrete representation remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source computes scrambled Pauli orbits, the scaling of distance to white noise and the mitigation and sampling costs.",
+      "boundary": "Eq. (8), Eq. (12) and Supplementary Note 3, orbit and cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A Pauli channel commuting with every symmetric Clifford operation contributes its original weight after the symmetric twirl. The source computes scrambled Pauli orbits, the scaling of distance to white noise and the mitigation and sampling costs.",
+      "boundary": "Theorem 1, Eqs. (9) and (12), fixed component. A component commuting with the representation in any semiring of operators has a conjugation sum equal to group cardinality times itself. A finite group normalized weighted average recovers the original weighted component. Proving the physical Clifford commutation and transverse orbit from the concrete representation remains open. Eq. (8), Eq. (12) and Supplementary Note 3, orbit and cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SymmTwirl24.commuting_conjugate_sum": {
+              "coverage": "restricted",
+              "note": "A component commuting with the representation in any semiring of operators has a conjugation sum equal to group cardinality times itself."
+            },
+            "QatlibQuantumCircuits.SymmTwirl24.commuting_component_average": {
+              "coverage": "restricted",
+              "note": "A finite group normalized weighted average recovers the original weighted component. Proving the physical Clifford commutation and transverse orbit from the concrete representation remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source computes scrambled Pauli orbits, the scaling of distance to white noise and the mitigation and sampling costs.",
+      "boundary": "Eq. (8), Eq. (12) and Supplementary Note 3, orbit and cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

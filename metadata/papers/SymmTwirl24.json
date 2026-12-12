@@ -1,0 +1,112 @@
+{
+  "id": "SymmTwirl24",
+  "cite_key": "SymmTwirl24",
+  "title": "Symmetric Clifford twirling for cost-optimal quantum error mitigation in early FTQC regime",
+  "authors": [
+    "Kento Tsubouchi",
+    "Yosuke Mitsuhashi",
+    "Kunal Sharma",
+    "Nobuyuki Yoshioka"
+  ],
+  "year": "2024",
+  "arxiv_id": "2405.07720",
+  "doi": "10.1038/s41534-025-01050-9",
+  "summary": "Uses Clifford twirls constrained by the implemented gate's symmetries to reshape structured Pauli noise.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2405.07720v4",
+    "version": "v4",
+    "sha256": "faf27615daecab921f6f5cb6f956fb8aa356cd5d930ccea13ae8b693b186c70c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1, Eqs. (9) and (12), fixed component",
+      "statement": "A Pauli channel commuting with every symmetric Clifford operation contributes its original weight after the symmetric twirl.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eq. (8), Eq. (12) and Supplementary Note 3, orbit and cost",
+      "statement": "The source computes scrambled Pauli orbits, the scaling of distance to white noise and the mitigation and sampling costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SymmTwirl24.commuting_conjugate_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "A component commuting with the representation in any semiring of operators has a conjugation sum equal to group cardinality times itself."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SymmTwirl24.commuting_component_average",
+      "claims": [
+        "c001"
+      ],
+      "note": "A finite group normalized weighted average recovers the original weighted component. Proving the physical Clifford commutation and transverse orbit from the concrete representation remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A Pauli channel commuting with every symmetric Clifford operation contributes its original weight after the symmetric twirl. The source computes scrambled Pauli orbits, the scaling of distance to white noise and the mitigation and sampling costs.",
+      "boundary": "Theorem 1, Eqs. (9) and (12), fixed component. A component commuting with the representation in any semiring of operators has a conjugation sum equal to group cardinality times itself. A finite group normalized weighted average recovers the original weighted component. Proving the physical Clifford commutation and transverse orbit from the concrete representation remains open. Eq. (8), Eq. (12) and Supplementary Note 3, orbit and cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SymmTwirl24.commuting_component_average",
+          "coverage": "restricted",
+          "note": "A finite group normalized weighted average recovers the original weighted component. Proving the physical Clifford commutation and transverse orbit from the concrete representation remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SymmTwirl24.commuting_conjugate_sum",
+          "coverage": "restricted",
+          "note": "A component commuting with the representation in any semiring of operators has a conjugation sum equal to group cardinality times itself."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source computes scrambled Pauli orbits, the scaling of distance to white noise and the mitigation and sampling costs.",
+      "boundary": "Eq. (8), Eq. (12) and Supplementary Note 3, orbit and cost. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A Pauli channel commuting with every symmetric Clifford operation contributes its original weight after the symmetric twirl. The source computes scrambled Pauli orbits, the scaling of distance to white noise and the mitigation and sampling costs.",
+      "boundary": "Theorem 1, Eqs. (9) and (12), fixed component. A component commuting with the representation in any semiring of operators has a conjugation sum equal to group cardinality times itself. A finite group normalized weighted average recovers the original weighted component. Proving the physical Clifford commutation and transverse orbit from the concrete representation remains open. Eq. (8), Eq. (12) and Supplementary Note 3, orbit and cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SymmTwirl24.commuting_component_average",
+          "coverage": "restricted",
+          "note": "A finite group normalized weighted average recovers the original weighted component. Proving the physical Clifford commutation and transverse orbit from the concrete representation remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SymmTwirl24.commuting_conjugate_sum",
+          "coverage": "restricted",
+          "note": "A component commuting with the representation in any semiring of operators has a conjugation sum equal to group cardinality times itself."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source computes scrambled Pauli orbits, the scaling of distance to white noise and the mitigation and sampling costs.",
+      "boundary": "Eq. (8), Eq. (12) and Supplementary Note 3, orbit and cost. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f87b553c3babacb7b8971efa3469d2d5b987072e"
+  }
+}

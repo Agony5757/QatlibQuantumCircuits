@@ -1,0 +1,111 @@
+{
+  "id": "OscillatingRb22",
+  "cite_key": "OscillatingRb22",
+  "title": "Non-Exponential Behaviour in Logical Randomized Benchmarking",
+  "authors": [
+    "Athena Ceasura",
+    "Pavithran Iyer",
+    "Joel J. Wallman",
+    "Hakop Pashayan"
+  ],
+  "year": "2022",
+  "arxiv_id": "2212.05488",
+  "summary": "Constructs a logical randomized benchmarking process with repeated upticks in survival probability.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2212.05488v1",
+    "version": "v1",
+    "sha256": "af690596be26abbda581df98148a75254b472a88c10f432a1b7183fb5777061f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III and Figures 1–2, alternating survival",
+      "statement": "Carried Pauli errors undo each other on alternate steps, giving period-two survival and obstructing ordinary exponential decay.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II–IV and Appendix B, full representations and memory overhead",
+      "statement": "The source derives the spectrum-dependent behavior and constructs the explicit logical Clifford action and noise model with additional register qubits for delayed error patterns.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.OscillatingRb22.carried_error_two_steps",
+      "claims": [
+        "c001"
+      ],
+      "note": "In the fixed-error frame, any involution gives the exact two-step identity for its powers."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.OscillatingRb22.alternating_not_nonnegative_decay",
+      "claims": [
+        "c001"
+      ],
+      "note": "An offset and any nonnegative per-step factor that fit survival one and zero at the first two positions cannot fit survival one at the third. The full Clifford-memory representation remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Carried Pauli errors undo each other on alternate steps, giving period-two survival and obstructing ordinary exponential decay. The source derives the spectrum-dependent behavior and constructs the explicit logical Clifford action and noise model with additional register qubits for delayed error patterns.",
+      "boundary": "§III and Figures 1–2, alternating survival. In the fixed-error frame, any involution gives the exact two-step identity for its powers. An offset and any nonnegative per-step factor that fit survival one and zero at the first two positions cannot fit survival one at the third. The full Clifford-memory representation remains open. §II–IV and Appendix B, full representations and memory overhead. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.OscillatingRb22.alternating_not_nonnegative_decay",
+          "coverage": "restricted",
+          "note": "An offset and any nonnegative per-step factor that fit survival one and zero at the first two positions cannot fit survival one at the third. The full Clifford-memory representation remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.OscillatingRb22.carried_error_two_steps",
+          "coverage": "restricted",
+          "note": "In the fixed-error frame, any involution gives the exact two-step identity for its powers."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source derives the spectrum-dependent behavior and constructs the explicit logical Clifford action and noise model with additional register qubits for delayed error patterns.",
+      "boundary": "§II–IV and Appendix B, full representations and memory overhead. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Carried Pauli errors undo each other on alternate steps, giving period-two survival and obstructing ordinary exponential decay. The source derives the spectrum-dependent behavior and constructs the explicit logical Clifford action and noise model with additional register qubits for delayed error patterns.",
+      "boundary": "§III and Figures 1–2, alternating survival. In the fixed-error frame, any involution gives the exact two-step identity for its powers. An offset and any nonnegative per-step factor that fit survival one and zero at the first two positions cannot fit survival one at the third. The full Clifford-memory representation remains open. §II–IV and Appendix B, full representations and memory overhead. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.OscillatingRb22.alternating_not_nonnegative_decay",
+          "coverage": "restricted",
+          "note": "An offset and any nonnegative per-step factor that fit survival one and zero at the first two positions cannot fit survival one at the third. The full Clifford-memory representation remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.OscillatingRb22.carried_error_two_steps",
+          "coverage": "restricted",
+          "note": "In the fixed-error frame, any involution gives the exact two-step identity for its powers."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source derives the spectrum-dependent behavior and constructs the explicit logical Clifford action and noise model with additional register qubits for delayed error patterns.",
+      "boundary": "§II–IV and Appendix B, full representations and memory overhead. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f87b553c3babacb7b8971efa3469d2d5b987072e"
+  }
+}

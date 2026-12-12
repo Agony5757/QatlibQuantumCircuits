@@ -223,6 +223,38 @@
     "statement": "theorem omit_one : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (active : Finset I) (base : I → ℂ),\n  (∀ (i : I), ‖base i‖ = 1) →\n    ∀ (z : ℂ),\n      (QatlibQuantumCircuits.ApproxDiag24.diagonalErrorSq base fun i => base i * if i ∈ active then z else 1) =\n        ↑active.card * (‖1 - z‖ / 2) ^ 2",
     "statement_sha256": "1382d9f2f838151aff849235d90d59f00f2ebf11226ffed649db78f1f6f0b9c1"
   },
+  "QatlibQuantumCircuits.ApproxRb18.independent_variation_le": {
+    "file": "QatlibQuantumCircuits/Papers/ApproxRb18/PrefixVariation.lean",
+    "module": "QatlibQuantumCircuits.Papers.ApproxRb18.PrefixVariation",
+    "note": "The variation of two independently sampled increments is bounded by the sum of\nthe marginal variations, in the unnormalized form of Eq. (16).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ApproxRb18"
+      }
+    ],
+    "statement": "theorem independent_variation_le : ∀ {X : Type u_1} {Y : Type u_2} [inst : Fintype X] [inst_1 : Fintype Y] (p p₀ : X → ℝ) (q q₀ : Y → ℝ),\n  (∀ (y : Y), 0 ≤ q y) →\n    (∀ (x : X), 0 ≤ p₀ x) →\n      ∑ y, q y = 1 →\n        ∑ x, p₀ x = 1 → ∑ word, |p word.1 * q word.2 - p₀ word.1 * q₀ word.2| ≤ ∑ x, |p x - p₀ x| + ∑ y, |q y - q₀ y|",
+    "statement_sha256": "fe7f9aee79fa4780d6064771842afdf2973f24e23cf8f73969d2d91f0de3a3c6"
+  },
+  "QatlibQuantumCircuits.ApproxRb18.two_prefixes_variation": {
+    "file": "QatlibQuantumCircuits/Papers/ApproxRb18/PrefixVariation.lean",
+    "module": "QatlibQuantumCircuits.Papers.ApproxRb18.PrefixVariation",
+    "note": "The exact change of coordinates from two increments to their cumulative products\npreserves the total variation from a uniform law, written without the common factor one half.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ApproxRb18"
+      }
+    ],
+    "statement": "theorem two_prefixes_variation : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G] (p q : G → ℝ) (uniformMass : ℝ),\n  ∑ word, |p word.1 * q word.2 - uniformMass| = ∑ path, |p path.1 * q (path.2 * path.1⁻¹) - uniformMass|",
+    "statement_sha256": "40a25c196cd0a468f34cee507fd5531a4f1dee1e9b38e0bae3fec3f68314cfec"
+  },
   "QatlibQuantumCircuits.AutoCorrect12.reduced_residual": {
     "file": "QatlibQuantumCircuits/Papers/AutoCorrect12/BathProjection.lean",
     "module": "QatlibQuantumCircuits.Papers.AutoCorrect12.BathProjection",
@@ -254,6 +286,38 @@
     ],
     "statement": "theorem removeBath_idempotent : ∀ {E : Type u_1} {B : Type u_2} [inst : AddCommGroup E] [inst_1 : AddCommGroup B] (reduce : E →+ B) (embed : B →+ E),\n  Function.LeftInverse ⇑reduce ⇑embed →\n    ∀ (err : E),\n      QatlibQuantumCircuits.AutoCorrect12.removeBath reduce embed\n          (QatlibQuantumCircuits.AutoCorrect12.removeBath reduce embed err) =\n        QatlibQuantumCircuits.AutoCorrect12.removeBath reduce embed err",
     "statement_sha256": "f3f9cd387411317dd8af614905cd4af36c72f30ccb2b7958b38667d0bcce3853"
+  },
+  "QatlibQuantumCircuits.BalancedPauli25.balanced_sign_sum_zero": {
+    "file": "QatlibQuantumCircuits/Papers/BalancedPauli25/RestrictedSigns.lean",
+    "module": "QatlibQuantumCircuits.Papers.BalancedPauli25.RestrictedSigns",
+    "note": "A complete balanced sample of commutation masks on the measured subsystem,\nwith any number of equally repeated copies, annihilates a nontrivial restricted phase.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BalancedPauli25"
+      }
+    ],
+    "statement": "theorem balanced_sign_sum_zero : ∀ {I : Type u_1} {V : Type u_2} [inst : Fintype I] [inst_1 : Fintype V] [DecidableEq V] {copies : ℕ}\n  (sample : I ≃ (V → ZMod 2) × Fin copies) {mask : V → ZMod 2},\n  mask ≠ 0 → ∑ i, QatlibQuantumCircuits.GraphicalCss23.paritySign (mask ⬝ᵥ (sample i).1) = 0",
+    "statement_sha256": "35e847c315d0c5fc909fc010fecc3fcc6b8c9463c7325c0067ab19eba5ac18fb"
+  },
+  "QatlibQuantumCircuits.BalancedPauli25.balanced_transfer_zero": {
+    "file": "QatlibQuantumCircuits/Papers/BalancedPauli25/RestrictedSigns.lean",
+    "module": "QatlibQuantumCircuits.Papers.BalancedPauli25.RestrictedSigns",
+    "note": "Any transfer coefficient whose balanced sign sum vanishes is removed by the twirl.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BalancedPauli25"
+      }
+    ],
+    "statement": "theorem balanced_transfer_zero : ∀ {I : Type u_1} {V : Type u_2} [inst : Fintype I] [inst_1 : Fintype V] [DecidableEq V] {copies : ℕ}\n  (sample : I ≃ (V → ZMod 2) × Fin copies) {mask : V → ZMod 2},\n  mask ≠ 0 →\n    ∀ (entry : ℂ),\n      (∑ i, QatlibQuantumCircuits.GraphicalCss23.paritySign (mask ⬝ᵥ (sample i).1) * entry) / ↑(Fintype.card I) = 0",
+    "statement_sha256": "e5fafb78f1c3e16b7bcf900147b25584ab1741a0c02b42d804b4d9cb369a0380"
   },
   "QatlibQuantumCircuits.Barrier24.bounded_barrier_excursion": {
     "file": "QatlibQuantumCircuits/Papers/Barrier24/HybridInduction.lean",
@@ -3086,6 +3150,70 @@
     "statement": "theorem fingerprint_self_adjoint : ∀ {Q : Type u_1} [inst : Fintype Q] (circuit projection : Matrix Q Q ℂ),\n  projection.conjTranspose = projection →\n    (QatlibQuantumCircuits.Manjushri26.fingerprint circuit projection).conjTranspose =\n      QatlibQuantumCircuits.Manjushri26.fingerprint circuit projection",
     "statement_sha256": "31298be5b1520af2bac1fb9b019b749a3df8aeec9c3d7f4e4974fdffd8cfa065"
   },
+  "QatlibQuantumCircuits.MeierRb18.after_error_same_frame_iff": {
+    "file": "QatlibQuantumCircuits/Papers/MeierRb18/ClosedWords.lean",
+    "module": "QatlibQuantumCircuits.Papers.MeierRb18.ClosedWords",
+    "note": "Dropping the selected gate from the prefix while keeping the original\nafter-gate error is valid exactly when the selected gate commutes with the error.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "MeierRb18"
+      }
+    ],
+    "statement": "theorem after_error_same_frame_iff : ∀ {G : Type u_1} [inst : Group G] (before : List G) (selected err : G),\n  (QatlibQuantumCircuits.MeierRb18.execute before)⁻¹ * (selected⁻¹ * err * selected) *\n        QatlibQuantumCircuits.MeierRb18.execute before =\n      (QatlibQuantumCircuits.MeierRb18.execute before)⁻¹ * err * QatlibQuantumCircuits.MeierRb18.execute before ↔\n    err * selected = selected * err",
+    "statement_sha256": "3064d470a11a14b0b0fda118e08fdefd7e1efb5438b92c0bb47032bd01544b62"
+  },
+  "QatlibQuantumCircuits.MeierRb18.inverse_closes": {
+    "file": "QatlibQuantumCircuits/Papers/MeierRb18/ClosedWords.lean",
+    "module": "QatlibQuantumCircuits.Papers.MeierRb18.ClosedWords",
+    "note": "The ideal inverting gate closes any ideal word.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MeierRb18"
+      }
+    ],
+    "statement": "theorem inverse_closes : ∀ {G : Type u_1} [inst : Group G] (word : List G),\n  (QatlibQuantumCircuits.MeierRb18.execute word)⁻¹ * QatlibQuantumCircuits.MeierRb18.execute word = 1",
+    "statement_sha256": "5ada4a78be3a07cd005971f3325ef72b37b5fe95bcda3a6c80e62d6bcf0a90af"
+  },
+  "QatlibQuantumCircuits.MeierRb18.single_fault_conjugate": {
+    "file": "QatlibQuantumCircuits/Papers/MeierRb18/ClosedWords.lean",
+    "module": "QatlibQuantumCircuits.Papers.MeierRb18.ClosedWords",
+    "note": "In a closed sequence with a single error after the selected gate, the effective\nerror is the conjugate by the ideal prefix through that gate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "MeierRb18"
+      }
+    ],
+    "statement": "theorem single_fault_conjugate : ∀ {G : Type u_1} [inst : Group G] (before after : List G) (err : G),\n  (QatlibQuantumCircuits.MeierRb18.execute after * QatlibQuantumCircuits.MeierRb18.execute before)⁻¹ *\n      (QatlibQuantumCircuits.MeierRb18.execute after * err * QatlibQuantumCircuits.MeierRb18.execute before) =\n    (QatlibQuantumCircuits.MeierRb18.execute before)⁻¹ * err * QatlibQuantumCircuits.MeierRb18.execute before",
+    "statement_sha256": "caffccdbfe87a7700cfbb159c00113d0f9567658573070f1d53891b28562878e"
+  },
+  "QatlibQuantumCircuits.MeierRb18.single_fault_input_frame": {
+    "file": "QatlibQuantumCircuits/Papers/MeierRb18/ClosedWords.lean",
+    "module": "QatlibQuantumCircuits.Papers.MeierRb18.ClosedWords",
+    "note": "Expressing an error after the selected gate in its input frame conjugates it\nby that gate. Removing the selected gate from the prefix uses this input-frame error.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "MeierRb18"
+      }
+    ],
+    "statement": "theorem single_fault_input_frame : ∀ {G : Type u_1} [inst : Group G] (before after : List G) (selected err : G),\n  (QatlibQuantumCircuits.MeierRb18.execute after * selected * QatlibQuantumCircuits.MeierRb18.execute before)⁻¹ *\n      (QatlibQuantumCircuits.MeierRb18.execute after * err * selected *\n        QatlibQuantumCircuits.MeierRb18.execute before) =\n    (QatlibQuantumCircuits.MeierRb18.execute before)⁻¹ * (selected⁻¹ * err * selected) *\n      QatlibQuantumCircuits.MeierRb18.execute before",
+    "statement_sha256": "a96d415ccb2cc98992d8e716a0d54e36bdf5478027e0696c6690d8433d9d8a7a"
+  },
   "QatlibQuantumCircuits.MinStabZx20.green_periodic": {
     "file": "QatlibQuantumCircuits/Papers/MinStabZx20/PhasePeriodicity.lean",
     "module": "QatlibQuantumCircuits.Papers.MinStabZx20.PhasePeriodicity",
@@ -3838,6 +3966,38 @@
     "statement": "theorem predecessorLayer_card : ∀ {Wire : Type u_1} [inst : DecidableEq Wire] (predecessors : Wire → Finset Wire) (layer : Finset Wire),\n  (∀ (wire : Wire), (predecessors wire).card ≤ 2) →\n    (QatlibQuantumCircuits.OptimalDepth21.predecessorLayer predecessors layer).card ≤ 2 * layer.card",
     "statement_sha256": "5f14d528ba8367d54415c45a358d5d02b4b4591bcf7a164159193e5e9536c234"
   },
+  "QatlibQuantumCircuits.OscillatingRb22.alternating_not_nonnegative_decay": {
+    "file": "QatlibQuantumCircuits/Papers/OscillatingRb22/ParitySurvival.lean",
+    "module": "QatlibQuantumCircuits.Papers.OscillatingRb22.ParitySurvival",
+    "note": "Three alternating survival values rule out a single exponential with an offset\nand a nonnegative per-step decay factor.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OscillatingRb22"
+      }
+    ],
+    "statement": "theorem alternating_not_nonnegative_decay : ∀ (offset amplitude rate : ℝ),\n  0 ≤ rate → offset + amplitude = 1 → offset + amplitude * rate = 0 → offset + amplitude * rate ^ 2 ≠ 1",
+    "statement_sha256": "d9c49de717d1004e7e900209ca9c6b53fed11895fefa450a36243debc68c4508"
+  },
+  "QatlibQuantumCircuits.OscillatingRb22.carried_error_two_steps": {
+    "file": "QatlibQuantumCircuits/Papers/OscillatingRb22/ParitySurvival.lean",
+    "module": "QatlibQuantumCircuits.Papers.OscillatingRb22.ParitySurvival",
+    "note": "Two successive applications of an involutory carried error are undone.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OscillatingRb22"
+      }
+    ],
+    "statement": "theorem carried_error_two_steps : ∀ {G : Type u_1} [inst : Monoid G] (error : G), error * error = 1 → ∀ (m : ℕ), error ^ (m + 2) = error ^ m",
+    "statement_sha256": "eb0e7584f992566c20042b3da7d39b6232ae53cfcdfab705a083136805788163"
+  },
   "QatlibQuantumCircuits.ParallelSynth16.claw_iff": {
     "file": "QatlibQuantumCircuits/Papers/ParallelSynth16/ExactClaw.lean",
     "module": "QatlibQuantumCircuits.Papers.ParallelSynth16.ExactClaw",
@@ -4446,6 +4606,38 @@
     "statement": "theorem residual_step : ∀ {G : Type u_1} [inst : Group G] (target candidate gate : G),\n  QatlibQuantumCircuits.QFlowNet26.residual target (gate * candidate) =\n    QatlibQuantumCircuits.QFlowNet26.residual target candidate * gate⁻¹",
     "statement_sha256": "d373e66f92db5c20a843ae1d779de73ce63b2f2b613bdec4322a18db332195f5"
   },
+  "QatlibQuantumCircuits.QaoaFrames25.expectation_error_le": {
+    "file": "QatlibQuantumCircuits/Papers/QaoaFrames25/IsingExpectation.lean",
+    "module": "QatlibQuantumCircuits.Papers.QaoaFrames25.IsingExpectation",
+    "note": "For a uniformly bounded energy table, variation in observed probabilities gives\nan explicit bound on the change of the sampled expected energy.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QaoaFrames25"
+      }
+    ],
+    "statement": "theorem expectation_error_le : ∀ {X : Type u_1} [inst : Fintype X] (p q energy : X → ℝ) {energyBound : ℝ},\n  (∀ (x : X), |energy x| ≤ energyBound) → |∑ x, p x * energy x - ∑ x, q x * energy x| ≤ energyBound * ∑ x, |p x - q x|",
+    "statement_sha256": "01032848b6cdbf0ebfb4e37b14495e2ef61580f3c9accf02fa8002d2a087be64"
+  },
+  "QatlibQuantumCircuits.QaoaFrames25.expected_ising_energy": {
+    "file": "QatlibQuantumCircuits/Papers/QaoaFrames25/IsingExpectation.lean",
+    "module": "QatlibQuantumCircuits.Papers.QaoaFrames25.IsingExpectation",
+    "note": "Expected Ising energy decomposes into weighted one- and two-spin moments.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QaoaFrames25"
+      }
+    ],
+    "statement": "theorem expected_ising_energy : ∀ {X : Type u_1} {V : Type u_2} {E : Type u_3} [inst : Fintype X] [inst_1 : Fintype V] [inst_2 : Fintype E] (p : X → ℝ)\n  (spin : X → V → ℝ) (source target : E → V) (coupling : E → ℝ) (field : V → ℝ),\n  ∑ x, p x * (-∑ e, coupling e * (spin x (source e) * spin x (target e)) - ∑ v, field v * spin x v) =\n    -∑ e, coupling e * ∑ x, p x * (spin x (source e) * spin x (target e)) - ∑ v, field v * ∑ x, p x * spin x v",
+    "statement_sha256": "a458f6a0f2bf16ecb90bf7065bf67de29d93b166608fab35ad3870e8c87c5054"
+  },
   "QatlibQuantumCircuits.Qfast21.exists_aligning_phase": {
     "file": "QatlibQuantumCircuits/Papers/Qfast21/PhaseAlignment.lean",
     "module": "QatlibQuantumCircuits.Papers.Qfast21.PhaseAlignment",
@@ -4941,6 +5133,22 @@
     ],
     "statement": "theorem odd_cyclotomic_phase_product : ∀ (n : ℕ), Odd n → ∀ (phase : ℂ), ∏ w ∈ Polynomial.nthRootsFinset n 1, (1 + w * phase) = 1 + phase ^ n",
     "statement_sha256": "84b8f8cd92d0cc977a705a38a1311de823cad1c76216cc9346d5f02dc791eada"
+  },
+  "QatlibQuantumCircuits.ReadoutRc23.average_z_conjugation": {
+    "file": "QatlibQuantumCircuits/Papers/ReadoutRc23/DiagonalAverage.lean",
+    "module": "QatlibQuantumCircuits.Papers.ReadoutRc23.DiagonalAverage",
+    "note": "Averaging identity and Pauli-Z conjugation dephases precisely the off-diagonal terms.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ReadoutRc23"
+      }
+    ],
+    "statement": "theorem average_z_conjugation : ∀ (A : Matrix (Fin 2) (Fin 2) ℂ),\n  2⁻¹ •\n      (A +\n        Matrix.diagonal QatlibQuantumCircuits.ReadoutRc23.zPhase * A *\n          Matrix.diagonal QatlibQuantumCircuits.ReadoutRc23.zPhase) =\n    Matrix.diagonal fun i => A i i",
+    "statement_sha256": "e6e54ea6aefc1bfb6a9e0daf584128bd62c948021e3a649908b92b16cc39d528"
   },
   "QatlibQuantumCircuits.RedCard25.commute_bracket": {
     "file": "QatlibQuantumCircuits/Papers/RedCard25/BracketCentralizer.lean",
@@ -5518,6 +5726,54 @@
     "statement": "theorem parity_subset_expansion : ∀ {V : Type u_1} (labels : Finset V) (bits : V → Bool),\n  (-1) ^ {i ∈ labels | bits i = true}.card =\n    ∑ s ∈ labels.powerset, ∏ i ∈ s, -2 * QatlibQuantumCircuits.SpiderNest21.bitValue (bits i)",
     "statement_sha256": "41530b4ee3968b9fadfcfe8c8cc8f37e9539258014aec2e8634288eb426f31bb"
   },
+  "QatlibQuantumCircuits.SpinBosonRb25.history_weight_sum": {
+    "file": "QatlibQuantumCircuits/Papers/SpinBosonRb25/RefreshedBath.lean",
+    "module": "QatlibQuantumCircuits.Papers.SpinBosonRb25.RefreshedBath",
+    "note": "The first-step reduction of the history sum in Eq. (12).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SpinBosonRb25"
+      }
+    ],
+    "statement": "theorem history_weight_sum : ∀ (overlap : ℝ), ∑ p, ∑ q, QatlibQuantumCircuits.SpinBosonRb25.historyWeight overlap p q = 1 + 2 * overlap",
+    "statement_sha256": "787c61141c47caf7242c4804c7632104cf3d1b817fe14196e9113aeca4133e02"
+  },
+  "QatlibQuantumCircuits.SpinBosonRb25.refreshed_factor_abs_lt_one": {
+    "file": "QatlibQuantumCircuits/Papers/SpinBosonRb25/RefreshedBath.lean",
+    "module": "QatlibQuantumCircuits.Papers.SpinBosonRb25.RefreshedBath",
+    "note": "A real overlap at least minus one and strictly below one gives a\nper-step contraction in absolute value.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SpinBosonRb25"
+      }
+    ],
+    "statement": "theorem refreshed_factor_abs_lt_one : ∀ {overlap : ℝ}, -1 ≤ overlap → overlap < 1 → |(1 + 2 * overlap) / 3| < 1",
+    "statement_sha256": "7ae1ce2e58c58bb1450c266fa489be8cdbd0c7563733711ff0b97792ad10d98a"
+  },
+  "QatlibQuantumCircuits.SpinBosonRb25.refreshed_survival_step": {
+    "file": "QatlibQuantumCircuits/Papers/SpinBosonRb25/RefreshedBath.lean",
+    "module": "QatlibQuantumCircuits.Papers.SpinBosonRb25.RefreshedBath",
+    "note": "Eq. (13)'s one-step factor controls the refreshed-bath survival at consecutive depths.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SpinBosonRb25"
+      }
+    ],
+    "statement": "theorem refreshed_survival_step : ∀ (overlap : ℝ) (depth : ℕ),\n  1 / 2 + 1 / 2 * ((1 + 2 * overlap) / 3) ^ (depth + 1) - 1 / 2 =\n    (1 + 2 * overlap) / 3 * (1 / 2 + 1 / 2 * ((1 + 2 * overlap) / 3) ^ depth - 1 / 2)",
+    "statement_sha256": "25ef701addcab9e0f25b46811aa27c1cbbdb6a71e4c454ca290ec571749ced18"
+  },
   "QatlibQuantumCircuits.SpinCoupling13.pulseTime_neg": {
     "file": "QatlibQuantumCircuits/Papers/SpinCoupling13/PulseDuration.lean",
     "module": "QatlibQuantumCircuits.Papers.SpinCoupling13.PulseDuration",
@@ -5885,6 +6141,38 @@
     ],
     "statement": "theorem shannon_matrix : ∀ {X : Type u_1} {Y : Type u_2} (F : Bool → Matrix X Y ℂ) (b : Bool),\n  F b =\n    QatlibQuantumCircuits.SymbolicVer20.select (!b) (F false) + QatlibQuantumCircuits.SymbolicVer20.select b (F true)",
     "statement_sha256": "c788a70dac791d832b34e96b01d93ce7fde874227b8f61905c16e9333965484e"
+  },
+  "QatlibQuantumCircuits.SymmTwirl24.commuting_component_average": {
+    "file": "QatlibQuantumCircuits/Papers/SymmTwirl24/InvariantComponent.lean",
+    "module": "QatlibQuantumCircuits.Papers.SymmTwirl24.InvariantComponent",
+    "note": "The unscrambled component contributes its original weight to a normalized mixture.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SymmTwirl24"
+      }
+    ],
+    "statement": "theorem commuting_component_average : ∀ {G : Type u_1} {A : Type u_2} [inst : Group G] [inst_1 : Fintype G] [inst_2 : Semiring A] [inst_3 : Module ℝ A]\n  (rep : G →* Aˣ) (z : A) (w : ℝ),\n  (∀ (g : G), ↑(rep g) * z = z * ↑(rep g)) →\n    (w / ↑(Fintype.card G)) • QatlibQuantumCircuits.SkIrrep17.conjugateSum rep z = w • z",
+    "statement_sha256": "f3c2c4d938dfb604d5b309831d2f4ebf5ef430d6bff6864021f473d8a40e926b"
+  },
+  "QatlibQuantumCircuits.SymmTwirl24.commuting_conjugate_sum": {
+    "file": "QatlibQuantumCircuits/Papers/SymmTwirl24/InvariantComponent.lean",
+    "module": "QatlibQuantumCircuits.Papers.SymmTwirl24.InvariantComponent",
+    "note": "A component commuting with every representative survives the finite twirl.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SymmTwirl24"
+      }
+    ],
+    "statement": "theorem commuting_conjugate_sum : ∀ {G : Type u_1} {A : Type u_2} [inst : Group G] [inst_1 : Fintype G] [inst_2 : Semiring A] (rep : G →* Aˣ) (z : A),\n  (∀ (g : G), ↑(rep g) * z = z * ↑(rep g)) → QatlibQuantumCircuits.SkIrrep17.conjugateSum rep z = Fintype.card G • z",
+    "statement_sha256": "34cd9530c2154722f4771e6ef91b1d9b6486e61bed523f328b0bcf8d4926547c"
   },
   "QatlibQuantumCircuits.SynthSurvey24.architecture_card": {
     "file": "QatlibQuantumCircuits/Papers/SynthSurvey24/ArchitectureCount.lean",

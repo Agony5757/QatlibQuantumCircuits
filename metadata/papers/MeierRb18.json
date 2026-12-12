@@ -1,0 +1,171 @@
+{
+  "id": "MeierRb18",
+  "cite_key": "MeierRb18",
+  "title": "Randomized Benchmarking of Clifford Operators",
+  "authors": [
+    "Adam M. Meier"
+  ],
+  "year": "2018",
+  "arxiv_id": "1811.10040",
+  "summary": "Develops Clifford randomized benchmarking, including exact ideal closure and single-gate noise models.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1811.10040v1",
+    "version": "v1",
+    "sha256": "e1d7f160b480fd1da54c16f4c8b2ad2519acdc615d81a01d6a0a12f7ae8d68bd"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.1.4 before Eq. (2.18), closed sequence",
+      "statement": "Appending the inverse of the ideal product closes each ordered word of ideal unitaries.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§2.1.4, Eqs. (2.18)–(2.19), single-fault frame",
+      "statement": "The closed sequence expresses the inserted single-gate error by conjugation with an earlier ideal prefix.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§2.1.4 Eq. (2.20), later protocols and experiments",
+      "statement": "The source integrates over random sequences, obtains effective depolarizing channels and studies protocol implementation and resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.MeierRb18.inverse_closes",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any group and any finite ideal gate word, multiplying by the ordered product's inverse gives the identity."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.MeierRb18.single_fault_conjugate",
+      "claims": [
+        "c002"
+      ],
+      "note": "For an invertible error inserted at a split of any ordered word, the exact closed composition conjugates the error by the full ideal prefix at insertion."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.MeierRb18.single_fault_input_frame",
+      "claims": [
+        "c002"
+      ],
+      "note": "When insertion follows the distinguished gate, the shorter prefix uses the error transported across that gate to its input frame."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.MeierRb18.after_error_same_frame_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "The shorter prefix with the original output-frame error gives equality precisely when the selected gate and error commute."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "boundary",
+      "summary": "Eq. (2.18) inserts the output-frame error after the distinguished gate. Using the shorter prefix of Eq. (2.19) requires transporting that error to the gate input. Keeping the same operator is valid exactly when it commutes with the distinguished gate.",
+      "source": {
+        "locator": "§2.1.4, Eqs. (2.18)–(2.19)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/1811.10040v1",
+          "https://github.com/Agony5757/QatlibQuantumCircuits/blob/f87b553c3babacb7b8971efa3469d2d5b987072e/QatlibQuantumCircuits/Papers/MeierRb18/ClosedWords.lean"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "single_fault_input_frame proves the conversion and after_error_same_frame_iff gives the exact commutation criterion."
+      }
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Appending the inverse of the ideal product closes each ordered word of ideal unitaries. The closed sequence expresses the inserted single-gate error by conjugation with an earlier ideal prefix. The source integrates over random sequences, obtains effective depolarizing channels and studies protocol implementation and resources.",
+      "boundary": "§2.1.4 before Eq. (2.18), closed sequence. For any group and any finite ideal gate word, multiplying by the ordered product's inverse gives the identity. §2.1.4, Eqs. (2.18)–(2.19), single-fault frame. For an invertible error inserted at a split of any ordered word, the exact closed composition conjugates the error by the full ideal prefix at insertion. When insertion follows the distinguished gate, the shorter prefix uses the error transported across that gate to its input frame. The shorter prefix with the original output-frame error gives equality precisely when the selected gate and error commute. §2.1.4 Eq. (2.20), later protocols and experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MeierRb18.after_error_same_frame_iff",
+          "coverage": "restricted",
+          "note": "The shorter prefix with the original output-frame error gives equality precisely when the selected gate and error commute."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MeierRb18.inverse_closes",
+          "coverage": "full",
+          "note": "For any group and any finite ideal gate word, multiplying by the ordered product's inverse gives the identity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MeierRb18.single_fault_conjugate",
+          "coverage": "restricted",
+          "note": "For an invertible error inserted at a split of any ordered word, the exact closed composition conjugates the error by the full ideal prefix at insertion."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MeierRb18.single_fault_input_frame",
+          "coverage": "restricted",
+          "note": "When insertion follows the distinguished gate, the shorter prefix uses the error transported across that gate to its input frame."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source integrates over random sequences, obtains effective depolarizing channels and studies protocol implementation and resources.",
+      "boundary": "§2.1.4 Eq. (2.20), later protocols and experiments. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Appending the inverse of the ideal product closes each ordered word of ideal unitaries. The closed sequence expresses the inserted single-gate error by conjugation with an earlier ideal prefix. The source integrates over random sequences, obtains effective depolarizing channels and studies protocol implementation and resources.",
+      "boundary": "§2.1.4 before Eq. (2.18), closed sequence. For any group and any finite ideal gate word, multiplying by the ordered product's inverse gives the identity. §2.1.4, Eqs. (2.18)–(2.19), single-fault frame. For an invertible error inserted at a split of any ordered word, the exact closed composition conjugates the error by the full ideal prefix at insertion. When insertion follows the distinguished gate, the shorter prefix uses the error transported across that gate to its input frame. The shorter prefix with the original output-frame error gives equality precisely when the selected gate and error commute. §2.1.4 Eq. (2.20), later protocols and experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MeierRb18.after_error_same_frame_iff",
+          "coverage": "restricted",
+          "note": "The shorter prefix with the original output-frame error gives equality precisely when the selected gate and error commute."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MeierRb18.inverse_closes",
+          "coverage": "full",
+          "note": "For any group and any finite ideal gate word, multiplying by the ordered product's inverse gives the identity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MeierRb18.single_fault_conjugate",
+          "coverage": "restricted",
+          "note": "For an invertible error inserted at a split of any ordered word, the exact closed composition conjugates the error by the full ideal prefix at insertion."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MeierRb18.single_fault_input_frame",
+          "coverage": "restricted",
+          "note": "When insertion follows the distinguished gate, the shorter prefix uses the error transported across that gate to its input frame."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source integrates over random sequences, obtains effective depolarizing channels and studies protocol implementation and resources.",
+      "boundary": "§2.1.4 Eq. (2.20), later protocols and experiments. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f87b553c3babacb7b8971efa3469d2d5b987072e"
+  }
+}
