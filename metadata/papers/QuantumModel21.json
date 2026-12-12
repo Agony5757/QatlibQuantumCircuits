@@ -1,0 +1,91 @@
+{
+  "id": "QuantumModel21",
+  "cite_key": "QuantumModel21",
+  "title": "Model Checking for Verification of Quantum Circuits",
+  "authors": [
+    "Mingsheng Ying"
+  ],
+  "year": "2021",
+  "arxiv_id": "2104.11359",
+  "summary": "Describes assertion-based circuit verification using tensor networks and quantum model checking.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2104.11359v1",
+    "version": "v1",
+    "sha256": "f2384d1afd7cfa90cfe73980b33517fdc1013a049b6ae26bb20cd221440da862"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4.1, Theorem 1, Eq. (9), support of a positive sum",
+      "statement": "The finite join of supports of positive operators equals the support of their sum.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§4–5, reachability and temporal assertion checking",
+      "statement": "The source relates channels and path reachability and develops tensor methods for deciding quantum assertions.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.QuantumModel21.positive_sum_kernel",
+      "claims": [
+        "c001"
+      ],
+      "note": "The complementary kernel equality follows from quadratic-form nonnegativity and the zero condition for each positive operator. The reachability horizon and the support-to-kernel identification are outside the statement."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The finite join of supports of positive operators equals the support of their sum. The source relates channels and path reachability and develops tensor methods for deciding quantum assertions.",
+      "boundary": "§4.1, Theorem 1, Eq. (9), support of a positive sum. The complementary kernel equality follows from quadratic-form nonnegativity and the zero condition for each positive operator. The reachability horizon and the support-to-kernel identification are outside the statement. §§4–5, reachability and temporal assertion checking. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QuantumModel21.positive_sum_kernel",
+          "coverage": "restricted",
+          "note": "The complementary kernel equality follows from quadratic-form nonnegativity and the zero condition for each positive operator. The reachability horizon and the support-to-kernel identification are outside the statement."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source relates channels and path reachability and develops tensor methods for deciding quantum assertions.",
+      "boundary": "§§4–5, reachability and temporal assertion checking. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The finite join of supports of positive operators equals the support of their sum. The source relates channels and path reachability and develops tensor methods for deciding quantum assertions.",
+      "boundary": "§4.1, Theorem 1, Eq. (9), support of a positive sum. The complementary kernel equality follows from quadratic-form nonnegativity and the zero condition for each positive operator. The reachability horizon and the support-to-kernel identification are outside the statement. §§4–5, reachability and temporal assertion checking. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QuantumModel21.positive_sum_kernel",
+          "coverage": "restricted",
+          "note": "The complementary kernel equality follows from quadratic-form nonnegativity and the zero condition for each positive operator. The reachability horizon and the support-to-kernel identification are outside the statement."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source relates channels and path reachability and develops tensor methods for deciding quantum assertions.",
+      "boundary": "§§4–5, reachability and temporal assertion checking. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d2fd17a8e479097c630d40db561ba199493150b5"
+  }
+}

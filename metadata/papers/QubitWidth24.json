@@ -1,0 +1,99 @@
+{
+  "id": "QubitWidth24",
+  "cite_key": "QubitWidth24",
+  "title": "Qubit-count optimization using ZX-calculus",
+  "authors": [
+    "Vivien Vandaele"
+  ],
+  "year": "2024",
+  "arxiv_id": "2407.10171",
+  "summary": "Relates the number of circuit qubits to graph width and studies reducing it.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2407.10171v1",
+    "version": "v1",
+    "sha256": "166efbb5aa2cc34762ff06ac731860e6339559a9c8c5d4d6a8eab7f5144b2851"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definition 3 and Eqs. (10)–(12), the cut boundary",
+      "statement": "A cut in a ZX signature graph counts edges crossing an ordered prefix boundary.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1, graph width construction and qubit reductions",
+      "statement": "The paper analyzes complexity and relates a graph decomposition to qubit use, with algorithms for reducing it.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.QubitWidth24.cut_size_swap_sides",
+      "claims": [
+        "c001"
+      ],
+      "note": "An arbitrary Boolean vertex partition is counted by oriented representatives, and swapping sides preserves the count by an explicit endpoint bijection."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A cut in a ZX signature graph counts edges crossing an ordered prefix boundary. The paper analyzes complexity and relates a graph decomposition to qubit use, with algorithms for reducing it.",
+      "boundary": "Definition 3 and Eqs. (10)–(12), the cut boundary. An arbitrary Boolean vertex partition is counted by oriented representatives, and swapping sides preserves the count by an explicit endpoint bijection. Theorem 1, graph width construction and qubit reductions. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QubitWidth24.cut_size_swap_sides",
+          "coverage": "restricted",
+          "note": "An arbitrary Boolean vertex partition is counted by oriented representatives, and swapping sides preserves the count by an explicit endpoint bijection."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper analyzes complexity and relates a graph decomposition to qubit use, with algorithms for reducing it.",
+      "boundary": "Theorem 1, graph width construction and qubit reductions. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A cut in a ZX signature graph counts edges crossing an ordered prefix boundary. The paper analyzes complexity and relates a graph decomposition to qubit use, with algorithms for reducing it.",
+      "boundary": "Definition 3 and Eqs. (10)–(12), the cut boundary. An arbitrary Boolean vertex partition is counted by oriented representatives, and swapping sides preserves the count by an explicit endpoint bijection. Theorem 1, graph width construction and qubit reductions. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QubitWidth24.cut_size_swap_sides",
+          "coverage": "restricted",
+          "note": "An arbitrary Boolean vertex partition is counted by oriented representatives, and swapping sides preserves the count by an explicit endpoint bijection."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "A cut in a ZX signature graph counts edges crossing an ordered prefix boundary. The paper analyzes complexity and relates a graph decomposition to qubit use, with algorithms for reducing it.",
+      "boundary": "Definition 3 and Eqs. (10)–(12), the cut boundary. An arbitrary Boolean vertex partition is counted by oriented representatives, and swapping sides preserves the count by an explicit endpoint bijection. Theorem 1, graph width construction and qubit reductions. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QubitWidth24.cut_size_swap_sides",
+          "coverage": "restricted",
+          "note": "An arbitrary Boolean vertex partition is counted by oriented representatives, and swapping sides preserves the count by an explicit endpoint bijection."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d2fd17a8e479097c630d40db561ba199493150b5"
+  }
+}

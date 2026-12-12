@@ -1,0 +1,83 @@
+{
+  "paper_id": "QubitWidth24",
+  "source_sha256": "166efbb5aa2cc34762ff06ac731860e6339559a9c8c5d4d6a8eab7f5144b2851",
+  "library_commit": "d2fd17a8e479097c630d40db561ba199493150b5",
+  "consumer": "verification/Batch21Consumer.lean",
+  "source_version": "2407.10171v1",
+  "dimensions": {
+    "math": {
+      "target": "A cut in a ZX signature graph counts edges crossing an ordered prefix boundary. The paper analyzes complexity and relates a graph decomposition to qubit use, with algorithms for reducing it.",
+      "boundary": "Definition 3 and Eqs. (10)–(12), the cut boundary. An arbitrary Boolean vertex partition is counted by oriented representatives, and swapping sides preserves the count by an explicit endpoint bijection. Theorem 1, graph width construction and qubit reductions. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QubitWidth24.cut_size_swap_sides": {
+              "coverage": "restricted",
+              "note": "An arbitrary Boolean vertex partition is counted by oriented representatives, and swapping sides preserves the count by an explicit endpoint bijection."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper analyzes complexity and relates a graph decomposition to qubit use, with algorithms for reducing it.",
+      "boundary": "Theorem 1, graph width construction and qubit reductions. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A cut in a ZX signature graph counts edges crossing an ordered prefix boundary. The paper analyzes complexity and relates a graph decomposition to qubit use, with algorithms for reducing it.",
+      "boundary": "Definition 3 and Eqs. (10)–(12), the cut boundary. An arbitrary Boolean vertex partition is counted by oriented representatives, and swapping sides preserves the count by an explicit endpoint bijection. Theorem 1, graph width construction and qubit reductions. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QubitWidth24.cut_size_swap_sides": {
+              "coverage": "restricted",
+              "note": "An arbitrary Boolean vertex partition is counted by oriented representatives, and swapping sides preserves the count by an explicit endpoint bijection."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "A cut in a ZX signature graph counts edges crossing an ordered prefix boundary. The paper analyzes complexity and relates a graph decomposition to qubit use, with algorithms for reducing it.",
+      "boundary": "Definition 3 and Eqs. (10)–(12), the cut boundary. An arbitrary Boolean vertex partition is counted by oriented representatives, and swapping sides preserves the count by an explicit endpoint bijection. Theorem 1, graph width construction and qubit reductions. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QubitWidth24.cut_size_swap_sides": {
+              "coverage": "restricted",
+              "note": "An arbitrary Boolean vertex partition is counted by oriented representatives, and swapping sides preserves the count by an explicit endpoint bijection."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

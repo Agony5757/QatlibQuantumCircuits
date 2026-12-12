@@ -1,0 +1,95 @@
+{
+  "paper_id": "DynamicGroup25",
+  "source_sha256": "0d0a085f31066aa1a35faf9069098413c84eb9bef3c1fa0df73b278b30cc148d",
+  "library_commit": "d2fd17a8e479097c630d40db561ba199493150b5",
+  "consumer": "verification/Batch21Consumer.lean",
+  "source_version": "2507.14434v1",
+  "dimensions": {
+    "math": {
+      "target": "An equivalent local circuit with fewer counted gates is a sound local replacement when its surrounding circuit is fixed. The source gives a candidate search and placement method and analyzes reported count reductions and computation times.",
+      "boundary": "§§3.3.1–3.3.2, subcircuit replacement and count. Multiplicative gate semantics yields equality in an arbitrary fixed prefix and suffix. Because the fixed-block count is additive, the local count inequality gives the whole-word inequality. Search, extraction and placement remain open. Grouped lookahead, placement, annealing and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DynamicGroup25.replace_preserves_run": {
+              "coverage": "restricted",
+              "note": "Multiplicative gate semantics yields equality in an arbitrary fixed prefix and suffix."
+            },
+            "QatlibQuantumCircuits.DynamicGroup25.replace_count_nonincreasing": {
+              "coverage": "restricted",
+              "note": "Because the fixed-block count is additive, the local count inequality gives the whole-word inequality. Search, extraction and placement remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source gives a candidate search and placement method and analyzes reported count reductions and computation times.",
+      "boundary": "Grouped lookahead, placement, annealing and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "An equivalent local circuit with fewer counted gates is a sound local replacement when its surrounding circuit is fixed. The source gives a candidate search and placement method and analyzes reported count reductions and computation times.",
+      "boundary": "§§3.3.1–3.3.2, subcircuit replacement and count. Multiplicative gate semantics yields equality in an arbitrary fixed prefix and suffix. Because the fixed-block count is additive, the local count inequality gives the whole-word inequality. Search, extraction and placement remain open. Grouped lookahead, placement, annealing and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DynamicGroup25.replace_preserves_run": {
+              "coverage": "restricted",
+              "note": "Multiplicative gate semantics yields equality in an arbitrary fixed prefix and suffix."
+            },
+            "QatlibQuantumCircuits.DynamicGroup25.replace_count_nonincreasing": {
+              "coverage": "restricted",
+              "note": "Because the fixed-block count is additive, the local count inequality gives the whole-word inequality. Search, extraction and placement remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "An equivalent local circuit with fewer counted gates is a sound local replacement when its surrounding circuit is fixed. The source gives a candidate search and placement method and analyzes reported count reductions and computation times.",
+      "boundary": "§§3.3.1–3.3.2, subcircuit replacement and count. Multiplicative gate semantics yields equality in an arbitrary fixed prefix and suffix. Because the fixed-block count is additive, the local count inequality gives the whole-word inequality. Search, extraction and placement remain open. Grouped lookahead, placement, annealing and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DynamicGroup25.replace_preserves_run": {
+              "coverage": "restricted",
+              "note": "Multiplicative gate semantics yields equality in an arbitrary fixed prefix and suffix."
+            },
+            "QatlibQuantumCircuits.DynamicGroup25.replace_count_nonincreasing": {
+              "coverage": "restricted",
+              "note": "Because the fixed-block count is additive, the local count inequality gives the whole-word inequality. Search, extraction and placement remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

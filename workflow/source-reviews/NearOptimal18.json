@@ -1,0 +1,67 @@
+{
+  "paper_id": "NearOptimal18",
+  "source_sha256": "daef72a3cc1d0faaad12871d03b94d7773b60a6e5efe31fd4ddb219b944af36e",
+  "library_commit": "d2fd17a8e479097c630d40db561ba199493150b5",
+  "consumer": "verification/Batch21Consumer.lean",
+  "source_version": "1812.09114v1",
+  "dimensions": {
+    "math": {
+      "target": "Three alternating quarter turns, with the prescribed global phase, realize the Hadamard. The source studies the general parameterized Euler conversion and completeness and necessity of the axioms.",
+      "boundary": "Figure 1, rule (HD), Euler form of a Hadamard. The product of the three exact qubit matrices has the calculated scalar relative to the unnormalized Hadamard. The negative pi-over-four phase yields the standard normalized Hadamard entrywise. Full Euler rule, completeness and independence of the axioms. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.NearOptimal18.hadamard_euler_scalar": {
+              "coverage": "full",
+              "note": "The product of the three exact qubit matrices has the calculated scalar relative to the unnormalized Hadamard."
+            },
+            "QatlibQuantumCircuits.NearOptimal18.hadamard_euler": {
+              "coverage": "full",
+              "note": "The negative pi-over-four phase yields the standard normalized Hadamard entrywise."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The axiomatisation concerns derivability and independence rather than complexity growth.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Three alternating quarter turns, with the prescribed global phase, realize the Hadamard. The source studies the general parameterized Euler conversion and completeness and necessity of the axioms.",
+      "boundary": "Figure 1, rule (HD), Euler form of a Hadamard. The product of the three exact qubit matrices has the calculated scalar relative to the unnormalized Hadamard. The negative pi-over-four phase yields the standard normalized Hadamard entrywise. Full Euler rule, completeness and independence of the axioms. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.NearOptimal18.hadamard_euler_scalar": {
+              "coverage": "full",
+              "note": "The product of the three exact qubit matrices has the calculated scalar relative to the unnormalized Hadamard."
+            },
+            "QatlibQuantumCircuits.NearOptimal18.hadamard_euler": {
+              "coverage": "full",
+              "note": "The negative pi-over-four phase yields the standard normalized Hadamard entrywise."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The stated optimization is the choice of axioms, with no circuit resource metric.",
+      "claims": {}
+    }
+  }
+}
