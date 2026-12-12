@@ -1,0 +1,100 @@
+{
+  "paper_id": "SpinCoupling13",
+  "source_sha256": "d8b293a08f23b4aef1b3212cadccf2096b620dd4872cb32add772439090c800d",
+  "library_commit": "a15a572570a3f1a668ca003994d00785e774bd81",
+  "consumer": "verification/Batch07Consumer.lean",
+  "source_version": "1309.3837v1",
+  "dimensions": {
+    "math": {
+      "target": "The four-pulse construction has the stated symmetric arccos time formula as a function of the target trilinear angle. The time-optimal spin sequence construction implements indirect entangling operations and is compared with alternative decompositions.",
+      "boundary": "§III.A, Eqs. (7)–(8), symmetric duration model. The source's absolute-angle duration expression is even. The formula vanishes at the identity angle. Both arccos terms are nonnegative, hence the formula is a nonnegative normalized time. Physical realizability and timing optimality are outside the proof. §III.A–B and Appendix A; conclusion and experimental comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SpinCoupling13.pulseTime_neg": {
+              "coverage": "restricted",
+              "note": "The source's absolute-angle duration expression is even."
+            },
+            "QatlibQuantumCircuits.SpinCoupling13.pulseTime_zero": {
+              "coverage": "restricted",
+              "note": "The formula vanishes at the identity angle."
+            },
+            "QatlibQuantumCircuits.SpinCoupling13.pulseTime_nonneg": {
+              "coverage": "restricted",
+              "note": "Both arccos terms are nonnegative, hence the formula is a nonnegative normalized time. Physical realizability and timing optimality are outside the proof."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The time analysis is for specified spin couplings and fixed-dimensional operations, without an asymptotic scaling target.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The four-pulse construction has the stated symmetric arccos time formula as a function of the target trilinear angle. The time-optimal spin sequence construction implements indirect entangling operations and is compared with alternative decompositions.",
+      "boundary": "§III.A, Eqs. (7)–(8), symmetric duration model. The source's absolute-angle duration expression is even. The formula vanishes at the identity angle. Both arccos terms are nonnegative, hence the formula is a nonnegative normalized time. Physical realizability and timing optimality are outside the proof. §III.A–B and Appendix A; conclusion and experimental comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SpinCoupling13.pulseTime_neg": {
+              "coverage": "restricted",
+              "note": "The source's absolute-angle duration expression is even."
+            },
+            "QatlibQuantumCircuits.SpinCoupling13.pulseTime_zero": {
+              "coverage": "restricted",
+              "note": "The formula vanishes at the identity angle."
+            },
+            "QatlibQuantumCircuits.SpinCoupling13.pulseTime_nonneg": {
+              "coverage": "restricted",
+              "note": "Both arccos terms are nonnegative, hence the formula is a nonnegative normalized time. Physical realizability and timing optimality are outside the proof."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The four-pulse construction has the stated symmetric arccos time formula as a function of the target trilinear angle. The time-optimal spin sequence construction implements indirect entangling operations and is compared with alternative decompositions.",
+      "boundary": "§III.A, Eqs. (7)–(8), symmetric duration model. The source's absolute-angle duration expression is even. The formula vanishes at the identity angle. Both arccos terms are nonnegative, hence the formula is a nonnegative normalized time. Physical realizability and timing optimality are outside the proof. §III.A–B and Appendix A; conclusion and experimental comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SpinCoupling13.pulseTime_neg": {
+              "coverage": "restricted",
+              "note": "The source's absolute-angle duration expression is even."
+            },
+            "QatlibQuantumCircuits.SpinCoupling13.pulseTime_zero": {
+              "coverage": "restricted",
+              "note": "The formula vanishes at the identity angle."
+            },
+            "QatlibQuantumCircuits.SpinCoupling13.pulseTime_nonneg": {
+              "coverage": "restricted",
+              "note": "Both arccos terms are nonnegative, hence the formula is a nonnegative normalized time. Physical realizability and timing optimality are outside the proof."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

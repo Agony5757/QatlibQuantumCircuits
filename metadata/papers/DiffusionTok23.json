@@ -1,0 +1,91 @@
+{
+  "id": "DiffusionTok23",
+  "cite_key": "DiffusionTok23",
+  "title": "Quantum circuit synthesis with diffusion models",
+  "authors": [
+    "Florian Fürrutter",
+    "Gorka Muñoz-Gil",
+    "Hans J. Briegel"
+  ],
+  "year": "2024",
+  "arxiv_id": "2311.02041",
+  "doi": "10.1038/s42256-024-00831-9",
+  "summary": "Generates quantum circuits via a diffusion model over continuous embeddings of gate tokens.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2311.02041v2",
+    "version": "v2",
+    "sha256": "978b1c5148ce8638582a9b572cc79acd35538924632f4528cc27d77db7b46df3"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Appendix A, Eqs. (A1)–(A2)",
+      "statement": "Control and target nodes use opposite embeddings, so the absolute similarity selects a common token and the sign identifies its role.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Main results and Appendices B–E",
+      "statement": "The data pipeline and trained generator produce circuits in tested synthesis settings and report performance and decoding validity.",
+      "aspects": [
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DiffusionTok23.opposite_scores",
+      "claims": [
+        "c001"
+      ],
+      "note": "For finite real embeddings, opposite input tokens have negated dot products and equal absolute dot products with every generated vector. Cosine normalization and the argmax decoder are separate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Control and target nodes use opposite embeddings, so the absolute similarity selects a common token and the sign identifies its role.",
+      "boundary": "Appendix A, Eqs. (A1)–(A2). For finite real embeddings, opposite input tokens have negated dot products and equal absolute dot products with every generated vector. Cosine normalization and the argmax decoder are separate.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DiffusionTok23.opposite_scores",
+          "coverage": "restricted",
+          "note": "For finite real embeddings, opposite input tokens have negated dot products and equal absolute dot products with every generated vector. Cosine normalization and the argmax decoder are separate."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The diffusion approach is evaluated at bounded circuit sizes without a formal scaling bound for the model."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Control and target nodes use opposite embeddings, so the absolute similarity selects a common token and the sign identifies its role. The data pipeline and trained generator produce circuits in tested synthesis settings and report performance and decoding validity.",
+      "boundary": "Appendix A, Eqs. (A1)–(A2). For finite real embeddings, opposite input tokens have negated dot products and equal absolute dot products with every generated vector. Cosine normalization and the argmax decoder are separate. Main results and Appendices B–E. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DiffusionTok23.opposite_scores",
+          "coverage": "restricted",
+          "note": "For finite real embeddings, opposite input tokens have negated dot products and equal absolute dot products with every generated vector. Cosine normalization and the argmax decoder are separate."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The data pipeline and trained generator produce circuits in tested synthesis settings and report performance and decoding validity.",
+      "boundary": "Main results and Appendices B–E. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a15a572570a3f1a668ca003994d00785e774bd81"
+  }
+}

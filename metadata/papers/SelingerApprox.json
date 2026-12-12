@@ -1,0 +1,115 @@
+{
+  "id": "SelingerApprox",
+  "cite_key": "SelingerApprox",
+  "title": "Efficient Clifford+T approximation of single-qubit operators",
+  "authors": [
+    "Peter Selinger"
+  ],
+  "year": "2015",
+  "arxiv_id": "1212.6253",
+  "summary": "Develops an arithmetic approach to efficient approximation of single-qubit Clifford+T operators.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1212.6253v2",
+    "version": "v2",
+    "sha256": "4327e5e1b0241cc60d0506218bea3f283a04b22bbf62b0223add23d15e06d3b7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§6.2, Lemma 21 and Eq. (28)",
+      "statement": "Expanding the candidate norm remainder gives integer coefficients, including an automatically even quadratic component and the rational parity test involving a+c.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§4–6, Theorems 12 and 22 and Algorithm 23",
+      "statement": "The arithmetic candidate search and norm-equation solver yield Clifford+T approximations under their stated assumptions.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§7–8, including Theorem 30",
+      "statement": "The source analyzes expected arithmetic work and upper and lower T-count bounds as a function of approximation error.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SelingerApprox.norm_remainder",
+      "claims": [
+        "c001"
+      ],
+      "note": "The real quadratic coefficient identity expands the remainder for any square root of two exactly as in Eq. (28)."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SelingerApprox.rational_parity",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any even integer budget the rational coefficient reduces modulo two to a+c. The geometric region and conjugate disk assumptions of Lemma 21 remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Expanding the candidate norm remainder gives integer coefficients, including an automatically even quadratic component and the rational parity test involving a+c. The arithmetic candidate search and norm-equation solver yield Clifford+T approximations under their stated assumptions.",
+      "boundary": "§6.2, Lemma 21 and Eq. (28). The real quadratic coefficient identity expands the remainder for any square root of two exactly as in Eq. (28). For any even integer budget the rational coefficient reduces modulo two to a+c. The geometric region and conjugate disk assumptions of Lemma 21 remain open. §§4–6, Theorems 12 and 22 and Algorithm 23. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SelingerApprox.norm_remainder",
+          "coverage": "restricted",
+          "note": "The real quadratic coefficient identity expands the remainder for any square root of two exactly as in Eq. (28)."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SelingerApprox.rational_parity",
+          "coverage": "restricted",
+          "note": "For any even integer budget the rational coefficient reduces modulo two to a+c. The geometric region and conjugate disk assumptions of Lemma 21 remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source analyzes expected arithmetic work and upper and lower T-count bounds as a function of approximation error.",
+      "boundary": "§§7–8, including Theorem 30. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Expanding the candidate norm remainder gives integer coefficients, including an automatically even quadratic component and the rational parity test involving a+c. The arithmetic candidate search and norm-equation solver yield Clifford+T approximations under their stated assumptions.",
+      "boundary": "§6.2, Lemma 21 and Eq. (28). The real quadratic coefficient identity expands the remainder for any square root of two exactly as in Eq. (28). For any even integer budget the rational coefficient reduces modulo two to a+c. The geometric region and conjugate disk assumptions of Lemma 21 remain open. §§4–6, Theorems 12 and 22 and Algorithm 23. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SelingerApprox.norm_remainder",
+          "coverage": "restricted",
+          "note": "The real quadratic coefficient identity expands the remainder for any square root of two exactly as in Eq. (28)."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SelingerApprox.rational_parity",
+          "coverage": "restricted",
+          "note": "For any even integer budget the rational coefficient reduces modulo two to a+c. The geometric region and conjugate disk assumptions of Lemma 21 remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source analyzes expected arithmetic work and upper and lower T-count bounds as a function of approximation error.",
+      "boundary": "§§7–8, including Theorem 30. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a15a572570a3f1a668ca003994d00785e774bd81"
+  }
+}

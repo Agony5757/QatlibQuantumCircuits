@@ -1,0 +1,61 @@
+{
+  "paper_id": "DiffusionTok23",
+  "source_sha256": "978b1c5148ce8638582a9b572cc79acd35538924632f4528cc27d77db7b46df3",
+  "library_commit": "a15a572570a3f1a668ca003994d00785e774bd81",
+  "consumer": "verification/Batch07Consumer.lean",
+  "source_version": "2311.02041v2",
+  "dimensions": {
+    "math": {
+      "target": "Control and target nodes use opposite embeddings, so the absolute similarity selects a common token and the sign identifies its role.",
+      "boundary": "Appendix A, Eqs. (A1)–(A2). For finite real embeddings, opposite input tokens have negated dot products and equal absolute dot products with every generated vector. Cosine normalization and the argmax decoder are separate.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DiffusionTok23.opposite_scores": {
+              "coverage": "restricted",
+              "note": "For finite real embeddings, opposite input tokens have negated dot products and equal absolute dot products with every generated vector. Cosine normalization and the argmax decoder are separate."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The diffusion approach is evaluated at bounded circuit sizes without a formal scaling bound for the model.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Control and target nodes use opposite embeddings, so the absolute similarity selects a common token and the sign identifies its role. The data pipeline and trained generator produce circuits in tested synthesis settings and report performance and decoding validity.",
+      "boundary": "Appendix A, Eqs. (A1)–(A2). For finite real embeddings, opposite input tokens have negated dot products and equal absolute dot products with every generated vector. Cosine normalization and the argmax decoder are separate. Main results and Appendices B–E. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DiffusionTok23.opposite_scores": {
+              "coverage": "restricted",
+              "note": "For finite real embeddings, opposite input tokens have negated dot products and equal absolute dot products with every generated vector. Cosine normalization and the argmax decoder are separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The data pipeline and trained generator produce circuits in tested synthesis settings and report performance and decoding validity.",
+      "boundary": "Main results and Appendices B–E. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

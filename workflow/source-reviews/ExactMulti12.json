@@ -1,0 +1,78 @@
+{
+  "paper_id": "ExactMulti12",
+  "source_sha256": "14ef7a276792a66504ec1a0637ac5b5c494791a308840be10db134499f2a65ca",
+  "library_commit": "a15a572570a3f1a668ca003994d00785e774bd81",
+  "consumer": "verification/Batch07Consumer.lean",
+  "source_version": "1212.0506v3",
+  "dimensions": {
+    "math": {
+      "target": "When the first column of the reduced unitary is the first basis vector, orthogonality leaves the first row equal to its transpose and separates the remaining block for induction. The paper reduces least denominator exponents and decomposes any representable unitary into Clifford and T gates, with the stated clean ancilla guarantee.",
+      "boundary": "§4, Lemma 6, block reduction in the proof. For a complex matrix with orthonormal columns and the first column fixed to the first basis vector, the other first-row entries are zero. Finding the required row-operation word and recursing remain separate. §4, Lemmas 4–6 and §5, Theorem 1. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactMulti12.first_row_zero": {
+              "coverage": "restricted",
+              "note": "For a complex matrix with orthonormal columns and the first column fixed to the first basis vector, the other first-row entries are zero. Finding the required row-operation word and recursing remain separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source bounds the growth in least denominator exponent during the reduction and derives a worst-case elementary Clifford+T gate count in terms of qubit count and the initial exponent.",
+      "boundary": "§7, matrix reduction and circuit size. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "When the first column of the reduced unitary is the first basis vector, orthogonality leaves the first row equal to its transpose and separates the remaining block for induction. The paper reduces least denominator exponents and decomposes any representable unitary into Clifford and T gates, with the stated clean ancilla guarantee.",
+      "boundary": "§4, Lemma 6, block reduction in the proof. For a complex matrix with orthonormal columns and the first column fixed to the first basis vector, the other first-row entries are zero. Finding the required row-operation word and recursing remain separate. §4, Lemmas 4–6 and §5, Theorem 1. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactMulti12.first_row_zero": {
+              "coverage": "restricted",
+              "note": "For a complex matrix with orthonormal columns and the first column fixed to the first basis vector, the other first-row entries are zero. Finding the required row-operation word and recursing remain separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper reduces least denominator exponents and decomposes any representable unitary into Clifford and T gates, with the stated clean ancilla guarantee. The source bounds the growth in least denominator exponent during the reduction and derives a worst-case elementary Clifford+T gate count in terms of qubit count and the initial exponent.",
+      "boundary": "§4, Lemmas 4–6 and §5, Theorem 1. The stated source obligation remains open. §7, matrix reduction and circuit size. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

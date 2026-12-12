@@ -1,0 +1,90 @@
+{
+  "paper_id": "CliffCost20",
+  "source_sha256": "326fec3c9674b899baea915fe1d9ad36121f8e553f0e1035c2050c1d501b1a54",
+  "library_commit": "a15a572570a3f1a668ca003994d00785e774bd81",
+  "consumer": "verification/Batch07Consumer.lean",
+  "source_version": "2005.05581v3",
+  "dimensions": {
+    "math": {
+      "target": "For each hierarchy level, the direct-use catalyst recurrence gives average count 4−3·2^(3−l), while the intermediate-state recurrence gives 1+2(l−3). A weighted shortest-path circuit database and the reported evaluations compare the use of additional base gates under different cost models.",
+      "boundary": "Z-rotation catalyst costs, Eqs. (4)–(7), Table 1. The direct-use recurrence has the exact geometric correction, with n equal to the hierarchy level minus three. Each additional level increases the intermediate-state average T count by two from base cost one. Sequence Generation Algorithm and Appendix A. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CliffCost20.directCost_formula": {
+              "coverage": "full",
+              "note": "The direct-use recurrence has the exact geometric correction, with n equal to the hierarchy level minus three."
+            },
+            "QatlibQuantumCircuits.CliffCost20.stateCost_formula": {
+              "coverage": "full",
+              "note": "Each additional level increases the intermediate-state average T count by two from base cost one."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "For each hierarchy level, the direct-use catalyst recurrence gives average count 4−3·2^(3−l), while the intermediate-state recurrence gives 1+2(l−3).",
+      "boundary": "Z-rotation catalyst costs, Eqs. (4)–(7), Table 1. The direct-use recurrence has the exact geometric correction, with n equal to the hierarchy level minus three. Each additional level increases the intermediate-state average T count by two from base cost one.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CliffCost20.directCost_formula": {
+              "coverage": "full",
+              "note": "The direct-use recurrence has the exact geometric correction, with n equal to the hierarchy level minus three."
+            },
+            "QatlibQuantumCircuits.CliffCost20.stateCost_formula": {
+              "coverage": "full",
+              "note": "Each additional level increases the intermediate-state average T count by two from base cost one."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "target": "A weighted shortest-path circuit database and the reported evaluations compare the use of additional base gates under different cost models.",
+      "boundary": "Sequence Generation Algorithm and Appendix A. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "For each hierarchy level, the direct-use catalyst recurrence gives average count 4−3·2^(3−l), while the intermediate-state recurrence gives 1+2(l−3). A weighted shortest-path circuit database and the reported evaluations compare the use of additional base gates under different cost models.",
+      "boundary": "Z-rotation catalyst costs, Eqs. (4)–(7), Table 1. The direct-use recurrence has the exact geometric correction, with n equal to the hierarchy level minus three. Each additional level increases the intermediate-state average T count by two from base cost one. Sequence Generation Algorithm and Appendix A. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CliffCost20.directCost_formula": {
+              "coverage": "full",
+              "note": "The direct-use recurrence has the exact geometric correction, with n equal to the hierarchy level minus three."
+            },
+            "QatlibQuantumCircuits.CliffCost20.stateCost_formula": {
+              "coverage": "full",
+              "note": "Each additional level increases the intermediate-state average T count by two from base cost one."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

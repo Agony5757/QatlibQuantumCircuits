@@ -1,0 +1,91 @@
+{
+  "id": "GlobalGate25",
+  "cite_key": "GlobalGate25",
+  "title": "Optimization and Synthesis of Quantum Circuits with Global Gates",
+  "authors": [
+    "Alejandro Villoria",
+    "Henning Basold",
+    "Alfons Laarman"
+  ],
+  "year": "2025",
+  "arxiv_id": "2507.20694",
+  "summary": "Compiles circuits into globally addressed entangling gates using ZX simplification and layer extraction.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2507.20694v2",
+    "version": "v2",
+    "sha256": "a39c638794a144613dccbc01d6bdb75907df0a0cc64bc3882e8e9b8e504de0bd"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4.2, Proposition 1, disjoint control and target roles",
+      "statement": "A layer with disjoint control and target roles consists of commuting CNOT operations and can be compiled through a single global gate with local gates.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§4.2, Proposition 2 and extraction algorithms; §5",
+      "statement": "Layer extraction updates the binary frontier and produces and benchmarks global entangling circuits in the stated hardware models.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.GlobalGate25.commute_disjoint_roles",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two CNOT parity matrices commute when neither control is the other's target. This gives pairwise commutation for the source's disjoint-role layers. Hardware conjugation and the one-GMS compilation remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A layer with disjoint control and target roles consists of commuting CNOT operations and can be compiled through a single global gate with local gates. Layer extraction updates the binary frontier and produces and benchmarks global entangling circuits in the stated hardware models.",
+      "boundary": "§4.2, Proposition 1, disjoint control and target roles. Two CNOT parity matrices commute when neither control is the other's target. This gives pairwise commutation for the source's disjoint-role layers. Hardware conjugation and the one-GMS compilation remain open. §4.2, Proposition 2 and extraction algorithms; §5. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GlobalGate25.commute_disjoint_roles",
+          "coverage": "restricted",
+          "note": "Two CNOT parity matrices commute when neither control is the other's target. This gives pairwise commutation for the source's disjoint-role layers. Hardware conjugation and the one-GMS compilation remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper evaluates finite hardware-aware compilers and layer counts and gives no asymptotic performance target for its proposed compilation algorithms."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A layer with disjoint control and target roles consists of commuting CNOT operations and can be compiled through a single global gate with local gates. Layer extraction updates the binary frontier and produces and benchmarks global entangling circuits in the stated hardware models.",
+      "boundary": "§4.2, Proposition 1, disjoint control and target roles. Two CNOT parity matrices commute when neither control is the other's target. This gives pairwise commutation for the source's disjoint-role layers. Hardware conjugation and the one-GMS compilation remain open. §4.2, Proposition 2 and extraction algorithms; §5. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GlobalGate25.commute_disjoint_roles",
+          "coverage": "restricted",
+          "note": "Two CNOT parity matrices commute when neither control is the other's target. This gives pairwise commutation for the source's disjoint-role layers. Hardware conjugation and the one-GMS compilation remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Layer extraction updates the binary frontier and produces and benchmarks global entangling circuits in the stated hardware models.",
+      "boundary": "§4.2, Proposition 2 and extraction algorithms; §5. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a15a572570a3f1a668ca003994d00785e774bd81"
+  }
+}
