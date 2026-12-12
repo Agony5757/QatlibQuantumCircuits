@@ -17,6 +17,10 @@ def main():
     manifest = read(Path("metadata/manifest.json"))
     domain = manifest["libraries"][0]
     works = read(Path("workflow/work-identities.json"))["works"]
+    roster = {
+        row["paper_id"]: row
+        for row in read(Path("workflow/batch-roster.json"))["papers"]
+    }
     paper_paths = {p.as_posix() for p in Path("metadata/papers").glob("*.json")}
     central_index = read(args.reference / "metadata/papers.json")
     seen = set()
@@ -64,6 +68,14 @@ def main():
         identity = "arxiv:" + b["arxiv_id"]
         aliases = ["doi:" + b["doi"].casefold()] if b.get("doi") else []
         edition = b["arxiv_id"] + b["source"]["version"]
+        source = roster.get(b["id"])
+        if source is None or (
+            source["arxiv_id"], source["title"], source["source_version"],
+            source["source_url"], source["source_pdf_sha256"],
+        ) != (
+            b["arxiv_id"], b["title"], edition, b["source"]["url"], b["source"]["sha256"],
+        ):
+            raise SystemExit(f"Paper record does not match its source roster entry: {path}")
         if (
             work["id"] != identity
             or work["aliases"] != aliases

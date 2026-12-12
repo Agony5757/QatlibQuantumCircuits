@@ -10,8 +10,8 @@ claims, verified declarations, and remaining proof obligations.
 
 The [intake](workflow/intake.json) assigns 830 works to 104 paper batches.
 Batch 105 checks the completed inventory. Field and paper ordinals follow
-the original corpus. The first batch selects 酉门综合、线性可逆及相位电路优化 (A21), entries 1–8.
-Its [source roster](workflow/batch-roster.json) records the reading order,
+the original corpus. The first two batches cover 酉门综合、线性可逆及相位电路优化 (A21), entries 1–16.
+The [source roster](workflow/batch-roster.json) records the reading order,
 versioned originals, SHA-256 digests, and initial proof targets.
 
 Use the [repository issues](https://github.com/Agony5757/QatlibQuantumCircuits/issues) for the full plan,
@@ -19,14 +19,14 @@ active batch, and verification receipts.
 
 ```bash
 python3 -B scripts/fetch_papers.py --check
-python3 -B scripts/fetch_papers.py --list --batch 1
+python3 -B scripts/fetch_papers.py --list --latest
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install 'qatlas-cli==0.34.0'
-python -B scripts/fetch_papers.py --download paper-cache --batch 1
+python -B scripts/fetch_papers.py --download paper-cache --latest
 ```
 
-The downloader tries QAtlas first and can read the same version from its fixed
+Use `--batch N` to select a particular batch. The downloader tries QAtlas first and can read the same version from its fixed
 arXiv PDF URL. Each successful download must match the recorded SHA-256. Raw PDFs
 belong in the local cache. The source receipts are kept in
 [`workflow/source-receipts/`](workflow/source-receipts/).

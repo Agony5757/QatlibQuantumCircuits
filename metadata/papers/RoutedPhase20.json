@@ -1,0 +1,115 @@
+{
+  "id": "RoutedPhase20",
+  "cite_key": "RoutedPhase20",
+  "title": "Architecture-Aware Synthesis of Phase Polynomials for NISQ Devices",
+  "authors": [
+    "Arianne Meijer-van de Griend",
+    "Ross Duncan"
+  ],
+  "year": "2023",
+  "arxiv_id": "2004.06052",
+  "doi": "10.4204/eptcs.394.8",
+  "summary": "Combines phase-gadget transformations with constrained CNOT synthesis on a target connectivity graph.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2004.06052v2",
+    "version": "v2",
+    "sha256": "d371d0ddcb92ff1546e4a8166bc4ae45986d5b38aeb1317b761ec5f64944fee2"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Lemma 2.3 and the commutation rule following Eq. (4)",
+      "statement": "Moving a phase gadget through a CNOT replaces its control-wire parity coefficient by the XOR of its old control and target coefficients.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§3, Figure 1 and Appendices A–B",
+      "statement": "The routed heuristic reduces the parity columns, inserts the corresponding rotations and restores the requested final basis transformation.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§4 and Appendix C",
+      "statement": "The benchmarks compare runtime, CNOT depth and CNOT count across phase-polynomial sizes and hardware graphs.",
+      "aspects": [
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RoutedPhase20.commute_gadget",
+      "claims": [
+        "c001"
+      ],
+      "note": "For all binary basis inputs and every CNOT, the updated gadget's parity equals the original parity evaluated after that CNOT. This is the basis-parity rule in the relative-phase convention."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RoutedPhase20.transpose_parity",
+      "claims": [
+        "c001"
+      ],
+      "note": "Transposing an individual CNOT's binary parity matrix exchanges its control and target; this computes the coefficient update of the gadget commutation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Moving a phase gadget through a CNOT replaces its control-wire parity coefficient by the XOR of its old control and target coefficients. The routed heuristic reduces the parity columns, inserts the corresponding rotations and restores the requested final basis transformation.",
+      "boundary": "§2, Lemma 2.3 and the commutation rule following Eq. (4). For all binary basis inputs and every CNOT, the updated gadget's parity equals the original parity evaluated after that CNOT. This is the basis-parity rule in the relative-phase convention. §3, Figure 1 and Appendices A–B. The stated source obligation remains open. Transposing an individual CNOT's binary parity matrix exchanges its control and target; this computes the coefficient update of the gadget commutation.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RoutedPhase20.commute_gadget",
+          "coverage": "full",
+          "note": "For all binary basis inputs and every CNOT, the updated gadget's parity equals the original parity evaluated after that CNOT. This is the basis-parity rule in the relative-phase convention."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RoutedPhase20.transpose_parity",
+          "coverage": "full",
+          "note": "Transposing an individual CNOT's binary parity matrix exchanges its control and target; this computes the coefficient update of the gadget commutation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The proposed heuristic is evaluated with finite runtime and CNOT measurements. The paper gives no asymptotic bound for that heuristic."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Moving a phase gadget through a CNOT replaces its control-wire parity coefficient by the XOR of its old control and target coefficients. The routed heuristic reduces the parity columns, inserts the corresponding rotations and restores the requested final basis transformation.",
+      "boundary": "§2, Lemma 2.3 and the commutation rule following Eq. (4). For all binary basis inputs and every CNOT, the updated gadget's parity equals the original parity evaluated after that CNOT. This is the basis-parity rule in the relative-phase convention. §3, Figure 1 and Appendices A–B. The stated source obligation remains open. Transposing an individual CNOT's binary parity matrix exchanges its control and target; this computes the coefficient update of the gadget commutation.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RoutedPhase20.commute_gadget",
+          "coverage": "full",
+          "note": "For all binary basis inputs and every CNOT, the updated gadget's parity equals the original parity evaluated after that CNOT. This is the basis-parity rule in the relative-phase convention."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RoutedPhase20.transpose_parity",
+          "coverage": "full",
+          "note": "Transposing an individual CNOT's binary parity matrix exchanges its control and target; this computes the coefficient update of the gadget commutation."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The benchmarks compare runtime, CNOT depth and CNOT count across phase-polynomial sizes and hardware graphs.",
+      "boundary": "§4 and Appendix C. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "39bec6a54824b8cd1c4a164e68724aed4a3c3dc6"
+  }
+}

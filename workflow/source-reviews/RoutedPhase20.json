@@ -1,0 +1,74 @@
+{
+  "paper_id": "RoutedPhase20",
+  "source_sha256": "d371d0ddcb92ff1546e4a8166bc4ae45986d5b38aeb1317b761ec5f64944fee2",
+  "library_commit": "39bec6a54824b8cd1c4a164e68724aed4a3c3dc6",
+  "consumer": "verification/Batch02Consumer.lean",
+  "source_version": "2004.06052v2",
+  "dimensions": {
+    "math": {
+      "target": "Moving a phase gadget through a CNOT replaces its control-wire parity coefficient by the XOR of its old control and target coefficients. The routed heuristic reduces the parity columns, inserts the corresponding rotations and restores the requested final basis transformation.",
+      "boundary": "§2, Lemma 2.3 and the commutation rule following Eq. (4). For all binary basis inputs and every CNOT, the updated gadget's parity equals the original parity evaluated after that CNOT. This is the basis-parity rule in the relative-phase convention. §3, Figure 1 and Appendices A–B. The stated source obligation remains open. Transposing an individual CNOT's binary parity matrix exchanges its control and target; this computes the coefficient update of the gadget commutation.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.RoutedPhase20.commute_gadget": {
+              "coverage": "full",
+              "note": "For all binary basis inputs and every CNOT, the updated gadget's parity equals the original parity evaluated after that CNOT. This is the basis-parity rule in the relative-phase convention."
+            },
+            "QatlibQuantumCircuits.RoutedPhase20.transpose_parity": {
+              "coverage": "full",
+              "note": "Transposing an individual CNOT's binary parity matrix exchanges its control and target; this computes the coefficient update of the gadget commutation."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The proposed heuristic is evaluated with finite runtime and CNOT measurements. The paper gives no asymptotic bound for that heuristic.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Moving a phase gadget through a CNOT replaces its control-wire parity coefficient by the XOR of its old control and target coefficients. The routed heuristic reduces the parity columns, inserts the corresponding rotations and restores the requested final basis transformation.",
+      "boundary": "§2, Lemma 2.3 and the commutation rule following Eq. (4). For all binary basis inputs and every CNOT, the updated gadget's parity equals the original parity evaluated after that CNOT. This is the basis-parity rule in the relative-phase convention. §3, Figure 1 and Appendices A–B. The stated source obligation remains open. Transposing an individual CNOT's binary parity matrix exchanges its control and target; this computes the coefficient update of the gadget commutation.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.RoutedPhase20.commute_gadget": {
+              "coverage": "full",
+              "note": "For all binary basis inputs and every CNOT, the updated gadget's parity equals the original parity evaluated after that CNOT. This is the basis-parity rule in the relative-phase convention."
+            },
+            "QatlibQuantumCircuits.RoutedPhase20.transpose_parity": {
+              "coverage": "full",
+              "note": "Transposing an individual CNOT's binary parity matrix exchanges its control and target; this computes the coefficient update of the gadget commutation."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The benchmarks compare runtime, CNOT depth and CNOT count across phase-polynomial sizes and hardware graphs.",
+      "boundary": "§4 and Appendix C. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

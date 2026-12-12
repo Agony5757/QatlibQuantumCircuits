@@ -1,0 +1,117 @@
+{
+  "id": "ModelCount25",
+  "cite_key": "ModelCount25",
+  "title": "Reducing Quantum Circuit Synthesis to #SAT",
+  "authors": [
+    "Dekel Zak",
+    "Jingyi Mei",
+    "Jean-Marie Lagniez",
+    "Alfons Laarman"
+  ],
+  "year": "2025",
+  "arxiv_id": "2508.00416",
+  "summary": "Reduces exact and approximate Clifford+T synthesis to maximum weighted model counting.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2508.00416v2",
+    "version": "v2",
+    "sha256": "675e0e9a65327a40298bc219dbf19de26a5b591157a6840db23fbe6967e97cc9"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4, Theorem 5 Eq. (5) and Appendix A.1, computational-basis case",
+      "statement": "Closing a circuit's weighted computational-basis encoding by identifying its boundary basis states with an identity gives its trace; the trace magnitude characterizes identity up to global phase for unitary circuits.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§4, Proposition 8; §5, Theorem 10 and Proposition 11; Appendix A.2",
+      "statement": "The maximum weighted encoding solves depth-constrained exact synthesis and approximate synthesis with a fidelity threshold.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§7, experimental evaluation",
+      "statement": "The benchmarks compare solver runtime, scalability and resulting synthesis depths for the tested encodings.",
+      "aspects": [
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ModelCount25.closedWeight_eq_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "For two arbitrary finite complex transition matrices, summing over matching endpoint and intermediate labels computes the trace of their product. The clause-level encoding and unitary saturation argument remain open."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ModelCount25.identity_closure",
+      "claims": [
+        "c001"
+      ],
+      "note": "Using the identity as the second transition specializes the closed sum to the trace of the first transition."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Closing a circuit's weighted computational-basis encoding by identifying its boundary basis states with an identity gives its trace; the trace magnitude characterizes identity up to global phase for unitary circuits. The maximum weighted encoding solves depth-constrained exact synthesis and approximate synthesis with a fidelity threshold.",
+      "boundary": "§4, Theorem 5 Eq. (5) and Appendix A.1, computational-basis case. For two arbitrary finite complex transition matrices, summing over matching endpoint and intermediate labels computes the trace of their product. The clause-level encoding and unitary saturation argument remain open. Using the identity as the second transition specializes the closed sum to the trace of the first transition. §4, Proposition 8; §5, Theorem 10 and Proposition 11; Appendix A.2. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ModelCount25.closedWeight_eq_trace",
+          "coverage": "restricted",
+          "note": "For two arbitrary finite complex transition matrices, summing over matching endpoint and intermediate labels computes the trace of their product. The clause-level encoding and unitary saturation argument remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ModelCount25.identity_closure",
+          "coverage": "restricted",
+          "note": "Using the identity as the second transition specializes the closed sum to the trace of the first transition."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper proves a reduction and evaluates solver scalability empirically. It gives no asymptotic bound for the exact or approximate synthesis procedure."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Closing a circuit's weighted computational-basis encoding by identifying its boundary basis states with an identity gives its trace; the trace magnitude characterizes identity up to global phase for unitary circuits. The maximum weighted encoding solves depth-constrained exact synthesis and approximate synthesis with a fidelity threshold.",
+      "boundary": "§4, Theorem 5 Eq. (5) and Appendix A.1, computational-basis case. For two arbitrary finite complex transition matrices, summing over matching endpoint and intermediate labels computes the trace of their product. The clause-level encoding and unitary saturation argument remain open. Using the identity as the second transition specializes the closed sum to the trace of the first transition. §4, Proposition 8; §5, Theorem 10 and Proposition 11; Appendix A.2. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ModelCount25.closedWeight_eq_trace",
+          "coverage": "restricted",
+          "note": "For two arbitrary finite complex transition matrices, summing over matching endpoint and intermediate labels computes the trace of their product. The clause-level encoding and unitary saturation argument remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ModelCount25.identity_closure",
+          "coverage": "restricted",
+          "note": "Using the identity as the second transition specializes the closed sum to the trace of the first transition."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The maximum weighted encoding solves depth-constrained exact synthesis and approximate synthesis with a fidelity threshold. The benchmarks compare solver runtime, scalability and resulting synthesis depths for the tested encodings.",
+      "boundary": "§4, Proposition 8; §5, Theorem 10 and Proposition 11; Appendix A.2. The stated source obligation remains open. §7, experimental evaluation. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "39bec6a54824b8cd1c4a164e68724aed4a3c3dc6"
+  }
+}

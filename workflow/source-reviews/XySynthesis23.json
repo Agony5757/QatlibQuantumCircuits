@@ -1,0 +1,88 @@
+{
+  "paper_id": "XySynthesis23",
+  "source_sha256": "add4e97c6c0a1939d159924088c45481d54c2c54646d5cfebbbc7faa471154e8",
+  "library_commit": "39bec6a54824b8cd1c4a164e68724aed4a3c3dc6",
+  "consumer": "verification/Batch02Consumer.lean",
+  "source_version": "2309.11051v3",
+  "dimensions": {
+    "math": {
+      "target": "The excitation-energy observable is diagonal in computational-basis labels and energy-preserving unitaries act within each Hamming-weight sector. Exact universality uses one ancilla with XY and one-qubit Z rotations and two ancillas with only XY interactions; the realizable groups and restrictions are characterized. With two ancillas, square-root iSWAP alone approximates energy-conserving unitaries to arbitrary precision, with an error-dependent synthesis bound.",
+      "boundary": "§II.A, Eqs. (7)–(10). Commuting with the diagonal number operator is equivalent to vanishing entries between distinct sectors, for any finite basis with natural weight labels. This includes the Hamming-weight labels of the computational basis. §I, Theorem 1; §§III–V and Appendices A–F. The stated source obligation remains open. §I, Theorem 2 and the accompanying Solovay–Kitaev discussion. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.XySynthesis23.commute_iff_blocks": {
+              "coverage": "full",
+              "note": "Commuting with the diagonal number operator is equivalent to vanishing entries between distinct sectors, for any finite basis with natural weight labels. This includes the Hamming-weight labels of the computational basis."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "With two ancillas, square-root iSWAP alone approximates energy-conserving unitaries to arbitrary precision, with an error-dependent synthesis bound.",
+      "boundary": "§I, Theorem 2 and the accompanying Solovay–Kitaev discussion. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The excitation-energy observable is diagonal in computational-basis labels and energy-preserving unitaries act within each Hamming-weight sector. Exact universality uses one ancilla with XY and one-qubit Z rotations and two ancillas with only XY interactions; the realizable groups and restrictions are characterized. With two ancillas, square-root iSWAP alone approximates energy-conserving unitaries to arbitrary precision, with an error-dependent synthesis bound.",
+      "boundary": "§II.A, Eqs. (7)–(10). Commuting with the diagonal number operator is equivalent to vanishing entries between distinct sectors, for any finite basis with natural weight labels. This includes the Hamming-weight labels of the computational basis. §I, Theorem 1; §§III–V and Appendices A–F. The stated source obligation remains open. §I, Theorem 2 and the accompanying Solovay–Kitaev discussion. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.XySynthesis23.commute_iff_blocks": {
+              "coverage": "full",
+              "note": "Commuting with the diagonal number operator is equivalent to vanishing entries between distinct sectors, for any finite basis with natural weight labels. This includes the Hamming-weight labels of the computational basis."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Exact universality uses one ancilla with XY and one-qubit Z rotations and two ancillas with only XY interactions; the realizable groups and restrictions are characterized. With two ancillas, square-root iSWAP alone approximates energy-conserving unitaries to arbitrary precision, with an error-dependent synthesis bound.",
+      "boundary": "§I, Theorem 1; §§III–V and Appendices A–F. The stated source obligation remains open. §I, Theorem 2 and the accompanying Solovay–Kitaev discussion. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

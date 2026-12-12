@@ -1,0 +1,101 @@
+{
+  "id": "ParityNet21",
+  "cite_key": "ParityNet21",
+  "title": "Phase polynomials synthesis algorithms for NISQ architectures and beyond",
+  "authors": [
+    "Vivien Vandaele",
+    "Simon Martiel",
+    "Timothée Goubault de Brugière"
+  ],
+  "year": "2021",
+  "arxiv_id": "2104.00934",
+  "doi": "10.1088/2058-9565/ac5a0e",
+  "summary": "Synthesizes parity networks in full and partial connectivity with weighted arborescence and tree heuristics.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2104.00934v1",
+    "version": "v1",
+    "sha256": "85e69ad371730e81d4c05d39654d84efaf79c44909cd73cf725be4010a9aaf12"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.1, Definition 3 and weight identity",
+      "statement": "The total parity-table weight after a successors-first tree traversal is its initial weight plus the sum of the selected arc weights.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3.1 and 4.1–4.3, Algorithms 1–5",
+      "statement": "The heuristic uses minimum-weight arborescences without connectivity restrictions, and Steiner-tree heuristics with partial connectivity, with running-time bounds in the wire and parity counts.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§3.2 and 4.4",
+      "statement": "The implementation compares CNOT count, depth and running time with other synthesis methods.",
+      "aspects": [
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ParityNet21.weight_delta",
+      "claims": [
+        "c001"
+      ],
+      "note": "For one CNOT at any parity table, the total of any integer-valued row weight changes by the target row's weight difference, including Hamming weight. The traversal argument relating later step weights to their initial arc values remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The total parity-table weight after a successors-first tree traversal is its initial weight plus the sum of the selected arc weights. The heuristic uses minimum-weight arborescences without connectivity restrictions, and Steiner-tree heuristics with partial connectivity, with running-time bounds in the wire and parity counts.",
+      "boundary": "§3.1, Definition 3 and weight identity. For one CNOT at any parity table, the total of any integer-valued row weight changes by the target row's weight difference, including Hamming weight. The traversal argument relating later step weights to their initial arc values remains open. §§3.1 and 4.1–4.3, Algorithms 1–5. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParityNet21.weight_delta",
+          "coverage": "restricted",
+          "note": "For one CNOT at any parity table, the total of any integer-valued row weight changes by the target row's weight difference, including Hamming weight. The traversal argument relating later step weights to their initial arc values remains open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The heuristic uses minimum-weight arborescences without connectivity restrictions, and Steiner-tree heuristics with partial connectivity, with running-time bounds in the wire and parity counts.",
+      "boundary": "§§3.1 and 4.1–4.3, Algorithms 1–5. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The total parity-table weight after a successors-first tree traversal is its initial weight plus the sum of the selected arc weights. The heuristic uses minimum-weight arborescences without connectivity restrictions, and Steiner-tree heuristics with partial connectivity, with running-time bounds in the wire and parity counts.",
+      "boundary": "§3.1, Definition 3 and weight identity. For one CNOT at any parity table, the total of any integer-valued row weight changes by the target row's weight difference, including Hamming weight. The traversal argument relating later step weights to their initial arc values remains open. §§3.1 and 4.1–4.3, Algorithms 1–5. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParityNet21.weight_delta",
+          "coverage": "restricted",
+          "note": "For one CNOT at any parity table, the total of any integer-valued row weight changes by the target row's weight difference, including Hamming weight. The traversal argument relating later step weights to their initial arc values remains open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The implementation compares CNOT count, depth and running time with other synthesis methods.",
+      "boundary": "§§3.2 and 4.4. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "39bec6a54824b8cd1c4a164e68724aed4a3c3dc6"
+  }
+}
