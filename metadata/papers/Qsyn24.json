@@ -1,0 +1,120 @@
+{
+  "id": "Qsyn24",
+  "cite_key": "Qsyn24",
+  "title": "Qsyn: A Developer-Friendly Quantum Circuit Synthesis Framework for NISQ Era and Beyond",
+  "authors": [
+    "Mu-Te Lau",
+    "Chin-Yi Cheng",
+    "Cheng-Hua Lu",
+    "Chia-Hsu Chuang",
+    "Yi-Hsiang Kuo",
+    "Hsiang-Chun Yang",
+    "Chien-Tung Kuo",
+    "Hsin-Yu Chen",
+    "Chen-Ying Tung",
+    "Cheng-En Tsai",
+    "Guan-Hao Chen",
+    "Leng-Kai Lin",
+    "Ching-Huan Wang",
+    "Tzu-Hsu Wang",
+    "Chung-Yang Ric Huang"
+  ],
+  "year": "2024",
+  "arxiv_id": "2405.07197",
+  "doi": "10.1109/qce60285.2024.10392",
+  "summary": "Presents a circuit synthesis tool supporting multiple representations and symbolic and numerical verification.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2405.07197v3",
+    "version": "v3",
+    "sha256": "47313beab9b965a50a858292e54e7481f414996b0b566af52643cc9b4b25da70"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV, Verification and testing",
+      "statement": "Exact equivalence of two unitary circuits reduces to checking whether composing one circuit with the inverse of the other equals identity.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§IV–VI, rewriting, TODD examples and evaluation",
+      "statement": "The tool uses optimization and conversion routines with a reported Clifford+T reduction and measured resource comparisons.",
+      "aspects": [
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.Qsyn24.inverseWord_prod",
+      "claims": [
+        "c001"
+      ],
+      "note": "For a gate word in any group, reversing and inverting all gates yields the inverse product."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Qsyn24.equivalence_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "The product of a circuit word and the inverse of a second is identity exactly when the source products agree."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Exact equivalence of two unitary circuits reduces to checking whether composing one circuit with the inverse of the other equals identity.",
+      "boundary": "§IV, Verification and testing. For a gate word in any group, reversing and inverting all gates yields the inverse product. The product of a circuit word and the inverse of a second is identity exactly when the source products agree.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Qsyn24.equivalence_iff",
+          "coverage": "full",
+          "note": "The product of a circuit word and the inverse of a second is identity exactly when the source products agree."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Qsyn24.inverseWord_prod",
+          "coverage": "full",
+          "note": "For a gate word in any group, reversing and inverting all gates yields the inverse product."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The tool paper reports concrete operations and finite experimental performance without an asymptotic guarantee for the system."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Exact equivalence of two unitary circuits reduces to checking whether composing one circuit with the inverse of the other equals identity. The tool uses optimization and conversion routines with a reported Clifford+T reduction and measured resource comparisons.",
+      "boundary": "§IV, Verification and testing. For a gate word in any group, reversing and inverting all gates yields the inverse product. The product of a circuit word and the inverse of a second is identity exactly when the source products agree. §§IV–VI, rewriting, TODD examples and evaluation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Qsyn24.equivalence_iff",
+          "coverage": "full",
+          "note": "The product of a circuit word and the inverse of a second is identity exactly when the source products agree."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Qsyn24.inverseWord_prod",
+          "coverage": "full",
+          "note": "For a gate word in any group, reversing and inverting all gates yields the inverse product."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The tool uses optimization and conversion routines with a reported Clifford+T reduction and measured resource comparisons.",
+      "boundary": "§§IV–VI, rewriting, TODD examples and evaluation. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5e0802cb3656c557f0447e1e46d9eb2a09e249c2"
+  }
+}

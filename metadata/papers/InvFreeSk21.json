@@ -1,0 +1,116 @@
+{
+  "id": "InvFreeSk21",
+  "cite_key": "InvFreeSk21",
+  "title": "Efficient Universal Quantum Compilation: An Inverse-free Solovay-Kitaev Algorithm",
+  "authors": [
+    "Adam Bouland",
+    "Tudor Giurgica-Tiron"
+  ],
+  "year": "2021",
+  "arxiv_id": "2112.02040",
+  "summary": "Constructs a Solovay–Kitaev compiler without assuming inverse gates are available.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2112.02040v1",
+    "version": "v1",
+    "sha256": "ef385bc596946e8715f7a969b98c32e88719c6460830fe6ab87dcd526886609a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.3, Lemma 2.4 and Eq. (34); §3, qubit Pauli conjugations",
+      "statement": "In the two-dimensional Pauli case, twirling a matrix projects onto its trace contribution and cancels its traceless part.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–4, inverse factory and higher-dimensional extension",
+      "statement": "The self-correcting sequences implement inverse approximations from forward gates and combine into the inverse-free recursion.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§1.1 and §§3–4",
+      "statement": "Circuit length is polylogarithmic in precision for fixed dimension and the paper derives recursion-dependent costs.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.InvFreeSk21.pauli_twirl",
+      "claims": [
+        "c001"
+      ],
+      "note": "The four explicit unnormalized Pauli conjugation terms sum to twice the trace times identity for all complex two-by-two matrices."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.InvFreeSk21.twirl_traceless",
+      "claims": [
+        "c001"
+      ],
+      "note": "The same Pauli sum vanishes for a traceless matrix. The theorem does not yet supply the approximate gates or bound a product's remainder."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "In the two-dimensional Pauli case, twirling a matrix projects onto its trace contribution and cancels its traceless part. The self-correcting sequences implement inverse approximations from forward gates and combine into the inverse-free recursion.",
+      "boundary": "§2.3, Lemma 2.4 and Eq. (34); §3, qubit Pauli conjugations. The four explicit unnormalized Pauli conjugation terms sum to twice the trace times identity for all complex two-by-two matrices. The same Pauli sum vanishes for a traceless matrix. The theorem does not yet supply the approximate gates or bound a product's remainder. §§3–4, inverse factory and higher-dimensional extension. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.InvFreeSk21.pauli_twirl",
+          "coverage": "restricted",
+          "note": "The four explicit unnormalized Pauli conjugation terms sum to twice the trace times identity for all complex two-by-two matrices."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.InvFreeSk21.twirl_traceless",
+          "coverage": "restricted",
+          "note": "The same Pauli sum vanishes for a traceless matrix. The theorem does not yet supply the approximate gates or bound a product's remainder."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Circuit length is polylogarithmic in precision for fixed dimension and the paper derives recursion-dependent costs.",
+      "boundary": "§1.1 and §§3–4. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "In the two-dimensional Pauli case, twirling a matrix projects onto its trace contribution and cancels its traceless part. The self-correcting sequences implement inverse approximations from forward gates and combine into the inverse-free recursion.",
+      "boundary": "§2.3, Lemma 2.4 and Eq. (34); §3, qubit Pauli conjugations. The four explicit unnormalized Pauli conjugation terms sum to twice the trace times identity for all complex two-by-two matrices. The same Pauli sum vanishes for a traceless matrix. The theorem does not yet supply the approximate gates or bound a product's remainder. §§3–4, inverse factory and higher-dimensional extension. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.InvFreeSk21.pauli_twirl",
+          "coverage": "restricted",
+          "note": "The four explicit unnormalized Pauli conjugation terms sum to twice the trace times identity for all complex two-by-two matrices."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.InvFreeSk21.twirl_traceless",
+          "coverage": "restricted",
+          "note": "The same Pauli sum vanishes for a traceless matrix. The theorem does not yet supply the approximate gates or bound a product's remainder."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Circuit length is polylogarithmic in precision for fixed dimension and the paper derives recursion-dependent costs.",
+      "boundary": "§1.1 and §§3–4. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5e0802cb3656c557f0447e1e46d9eb2a09e249c2"
+  }
+}

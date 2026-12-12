@@ -1,0 +1,86 @@
+{
+  "paper_id": "QFlowNet26",
+  "source_sha256": "01fc83795ffe24867f751eab937d8adefa0e64a8e23d5f2f39588222187a99a6",
+  "library_commit": "5e0802cb3656c557f0447e1e46d9eb2a09e249c2",
+  "consumer": "verification/Batch06Consumer.lean",
+  "source_version": "2603.03045v2",
+  "dimensions": {
+    "math": {
+      "target": "The residual target times candidate adjoint equals identity precisely when the synthesized circuit matches the target and can be updated by each new gate. Trajectory-balance training generates candidate circuits and the experiments measure fidelity, runtime and diversity under the specified restrictions.",
+      "boundary": "§III.A–C, Figures 1–2. For group semantics, the residual is identity exactly at equality of target and synthesized circuit. Appending a gate acting after the previous word multiplies the residual on the right by that gate's inverse. §III.B–D, Eq. (1), Algorithm 1; §IV. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.QFlowNet26.residual_one_iff": {
+              "coverage": "full",
+              "note": "For group semantics, the residual is identity exactly at equality of target and synthesized circuit."
+            },
+            "QatlibQuantumCircuits.QFlowNet26.residual_step": {
+              "coverage": "full",
+              "note": "Appending a gate acting after the previous word multiplies the residual on the right by that gate's inverse."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The input contains the real and imaginary components of a full n-qubit matrix, which scales as O(4^n) scalar entries and limits the reported implementation.",
+      "boundary": "§§IV–V, scalability discussion. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The residual target times candidate adjoint equals identity precisely when the synthesized circuit matches the target and can be updated by each new gate. Trajectory-balance training generates candidate circuits and the experiments measure fidelity, runtime and diversity under the specified restrictions.",
+      "boundary": "§III.A–C, Figures 1–2. For group semantics, the residual is identity exactly at equality of target and synthesized circuit. Appending a gate acting after the previous word multiplies the residual on the right by that gate's inverse. §III.B–D, Eq. (1), Algorithm 1; §IV. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.QFlowNet26.residual_one_iff": {
+              "coverage": "full",
+              "note": "For group semantics, the residual is identity exactly at equality of target and synthesized circuit."
+            },
+            "QatlibQuantumCircuits.QFlowNet26.residual_step": {
+              "coverage": "full",
+              "note": "Appending a gate acting after the previous word multiplies the residual on the right by that gate's inverse."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Trajectory-balance training generates candidate circuits and the experiments measure fidelity, runtime and diversity under the specified restrictions. The input contains the real and imaginary components of a full n-qubit matrix, which scales as O(4^n) scalar entries and limits the reported implementation.",
+      "boundary": "§III.B–D, Eq. (1), Algorithm 1; §IV. The stated source obligation remains open. §§IV–V, scalability discussion. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

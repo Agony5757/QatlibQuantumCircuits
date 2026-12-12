@@ -1,0 +1,76 @@
+{
+  "paper_id": "LearnSynth23",
+  "source_sha256": "1146c9fff88a63c81251eb1e1eae67ef214b5bb9cac2714547456f43d8093dce",
+  "library_commit": "5e0802cb3656c557f0447e1e46d9eb2a09e249c2",
+  "consumer": "verification/Batch06Consumer.lean",
+  "source_version": "2306.05622v1",
+  "dimensions": {
+    "math": {
+      "target": "A common global phase does not change the support of a matrix and can be removed by rotating an agreed nonzero entry to the positive real direction.",
+      "boundary": "§III.A, canonical representation, step 2. Multiplication by any nonzero scalar preserves which entries are nonzero. For two phase-related finite matrices with a common nonzero anchor, moving the anchor to its magnitude produces the same entire matrix. The determinant normalization and deterministic pivot choice remain separate.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.LearnSynth23.same_support": {
+              "coverage": "restricted",
+              "note": "Multiplication by any nonzero scalar preserves which entries are nonzero."
+            },
+            "QatlibQuantumCircuits.LearnSynth23.anchor_invariant": {
+              "coverage": "restricted",
+              "note": "For two phase-related finite matrices with a common nonzero anchor, moving the anchor to its magnitude produces the same entire matrix. The determinant normalization and deterministic pivot choice remain separate."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The learned seed partitions and/or candidates reduce search and instantiation effort on the reported datasets; the source discusses their growth with depth and width.",
+      "boundary": "§II.C and §§IV–VI. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A common global phase does not change the support of a matrix and can be removed by rotating an agreed nonzero entry to the positive real direction. The learned seed partitions and/or candidates reduce search and instantiation effort on the reported datasets; the source discusses their growth with depth and width.",
+      "boundary": "§III.A, canonical representation, step 2. Multiplication by any nonzero scalar preserves which entries are nonzero. For two phase-related finite matrices with a common nonzero anchor, moving the anchor to its magnitude produces the same entire matrix. The determinant normalization and deterministic pivot choice remain separate. §II.C and §§IV–VI. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.LearnSynth23.same_support": {
+              "coverage": "restricted",
+              "note": "Multiplication by any nonzero scalar preserves which entries are nonzero."
+            },
+            "QatlibQuantumCircuits.LearnSynth23.anchor_invariant": {
+              "coverage": "restricted",
+              "note": "For two phase-related finite matrices with a common nonzero anchor, moving the anchor to its magnitude produces the same entire matrix. The determinant normalization and deterministic pivot choice remain separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The learned seed partitions and/or candidates reduce search and instantiation effort on the reported datasets; the source discusses their growth with depth and width.",
+      "boundary": "§II.C and §§IV–VI. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

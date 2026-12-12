@@ -1,0 +1,68 @@
+{
+  "paper_id": "TopoJunction13",
+  "source_sha256": "45eb30f0cfa973f9bd8d35e04d8167363123a92dcd284db0d274867136751fb9",
+  "library_commit": "5e0802cb3656c557f0447e1e46d9eb2a09e249c2",
+  "consumer": "verification/Batch06Consumer.lean",
+  "source_version": "1302.5182v1",
+  "dimensions": {
+    "math": {
+      "target": "The logical junction has a CNOT amplitude permutation and a conditional sign from the X measurement that can be corrected.",
+      "boundary": "§III.A, Eq. (3) and Figures 4–5. For any two-bit complex amplitudes, correcting the X outcome sign in the source's selected branch leaves exactly the CNOT permutation. The defect mapping and measurement normalization are separate.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TopoJunction13.correct_junction": {
+              "coverage": "restricted",
+              "note": "For any two-bit complex amplitudes, correcting the X outcome sign in the source's selected branch leaves exactly the CNOT permutation. The defect mapping and measurement normalization are separate."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The construction arranges defect interactions, claims linear synthesis time in the number of input gates and analyzes the resulting layout volumes for tested circuits.",
+      "boundary": "§IV.C and §V, synthesis algorithms and simulation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The logical junction has a CNOT amplitude permutation and a conditional sign from the X measurement that can be corrected. The construction arranges defect interactions, claims linear synthesis time in the number of input gates and analyzes the resulting layout volumes for tested circuits.",
+      "boundary": "§III.A, Eq. (3) and Figures 4–5. For any two-bit complex amplitudes, correcting the X outcome sign in the source's selected branch leaves exactly the CNOT permutation. The defect mapping and measurement normalization are separate. §IV.C and §V, synthesis algorithms and simulation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TopoJunction13.correct_junction": {
+              "coverage": "restricted",
+              "note": "For any two-bit complex amplitudes, correcting the X outcome sign in the source's selected branch leaves exactly the CNOT permutation. The defect mapping and measurement normalization are separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The construction arranges defect interactions, claims linear synthesis time in the number of input gates and analyzes the resulting layout volumes for tested circuits.",
+      "boundary": "§IV.C and §V, synthesis algorithms and simulation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

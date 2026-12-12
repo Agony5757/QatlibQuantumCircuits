@@ -1,0 +1,66 @@
+{
+  "paper_id": "TopoAssem16",
+  "source_sha256": "e3972cc6230aafb1a970954881ef38d17586c9e687213433dba76c147c2efe4c",
+  "library_commit": "5e0802cb3656c557f0447e1e46d9eb2a09e249c2",
+  "consumer": "verification/Batch06Consumer.lean",
+  "source_version": "1604.08621v1",
+  "dimensions": {
+    "math": {
+      "target": "A matching j coordinate allows a connection using one i-axis segment and one time-axis segment. The compilation generates a geometric circuit, schedules distillation and connects appropriate live outputs to injection pins.",
+      "boundary": "Distillation Scheduler; Connecting Pins, associated with Fig. 12. For all integer-coordinate pins sharing j, the intermediate pin takes the second i coordinate and the first time. The two stated axis-alignment equalities follow. Methods, layout generation and geometry appendices; Algorithms 1–3. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.TopoAssem16.aligned_two_segments": {
+              "coverage": "full",
+              "note": "For all integer-coordinate pins sharing j, the intermediate pin takes the second i coordinate and the first time. The two stated axis-alignment equalities follow."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The paper describes a compilation algorithm and selected schedules without a general asymptotic scheduler or geometric bound.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "A matching j coordinate allows a connection using one i-axis segment and one time-axis segment. The compilation generates a geometric circuit, schedules distillation and connects appropriate live outputs to injection pins.",
+      "boundary": "Distillation Scheduler; Connecting Pins, associated with Fig. 12. For all integer-coordinate pins sharing j, the intermediate pin takes the second i coordinate and the first time. The two stated axis-alignment equalities follow. Methods, layout generation and geometry appendices; Algorithms 1–3. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.TopoAssem16.aligned_two_segments": {
+              "coverage": "full",
+              "note": "For all integer-coordinate pins sharing j, the intermediate pin takes the second i coordinate and the first time. The two stated axis-alignment equalities follow."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The schedules are evaluated through compiled geometric footprints and distillation capacity.",
+      "boundary": "Examples and results, resource estimation. The stated source obligation remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
