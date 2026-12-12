@@ -1,0 +1,74 @@
+{
+  "paper_id": "AdaptiveComp22",
+  "source_sha256": "e5afb0970eceed2ffb25111b37ff8642b515b1f185a24c970afab2248bd8961d",
+  "library_commit": "32a41381af91406692d5d275b5312c1598ce9d44",
+  "consumer": "verification/Batch09Consumer.lean",
+  "source_version": "2203.04426v2",
+  "dimensions": {
+    "math": {
+      "target": "The Frobenius-based fidelity expression is at most the Haar-average expression for the same trace overlap. The source adaptively prunes and reoptimizes the circuit and compares fixed benchmark instances.",
+      "boundary": "§2, Eqs. (1)–(4). The complex norm-square identity gives the exact gap as a squared imaginary component over the normalization denominator. For a positive dimension that gap is nonnegative. §§3–6, adaptive compression and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.AdaptiveComp22.fidelity_gap": {
+              "coverage": "full",
+              "note": "The complex norm-square identity gives the exact gap as a squared imaginary component over the normalization denominator."
+            },
+            "QatlibQuantumCircuits.AdaptiveComp22.frobeniusFidelity_le": {
+              "coverage": "full",
+              "note": "For a positive dimension that gap is nonnegative."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The proposed procedure is evaluated on finite instances without a proved asymptotic cost bound.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The Frobenius-based fidelity expression is at most the Haar-average expression for the same trace overlap. The source adaptively prunes and reoptimizes the circuit and compares fixed benchmark instances.",
+      "boundary": "§2, Eqs. (1)–(4). The complex norm-square identity gives the exact gap as a squared imaginary component over the normalization denominator. For a positive dimension that gap is nonnegative. §§3–6, adaptive compression and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.AdaptiveComp22.fidelity_gap": {
+              "coverage": "full",
+              "note": "The complex norm-square identity gives the exact gap as a squared imaginary component over the normalization denominator."
+            },
+            "QatlibQuantumCircuits.AdaptiveComp22.frobeniusFidelity_le": {
+              "coverage": "full",
+              "note": "For a positive dimension that gap is nonnegative."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source adaptively prunes and reoptimizes the circuit and compares fixed benchmark instances.",
+      "boundary": "§§3–6, adaptive compression and experiments. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

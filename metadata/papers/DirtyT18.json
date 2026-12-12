@@ -1,0 +1,111 @@
+{
+  "id": "DirtyT18",
+  "cite_key": "DirtyT18",
+  "title": "Trading T gates for dirty qubits in state preparation and unitary synthesis",
+  "authors": [
+    "Guang Hao Low",
+    "Vadym Kliuchnikov",
+    "Luke Schaeffer"
+  ],
+  "year": "2024",
+  "arxiv_id": "1812.00954",
+  "doi": "10.22331/q-2024-06-17-1375",
+  "summary": "Trades dirty ancillary qubits for T complexity in data lookup and state preparation.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1812.00954v2",
+    "version": "v2",
+    "sha256": "87edb5262b6c779329ad2b49d465f765a14b37efe99b0042f7e93bdeb26989fb"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Appendix C, Theorem 2 proof after Eq. (32)",
+      "statement": "Two evaluations of a binary linear map, with the same unknown dirty contribution, cancel the dirty contribution from the output.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–5 and Appendix C",
+      "statement": "The source constructs lookup and preparation networks and bounds depth, T count and dirty workspace, with complementary lower bounds.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DirtyT18.cancel_dirty",
+      "claims": [
+        "c001"
+      ],
+      "note": "The cancellation holds for any linear map between binary function spaces, with arbitrary dirty input."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.DirtyT18.dirty_accumulate",
+      "claims": [
+        "c001"
+      ],
+      "note": "A pre-existing output keeps its initial value plus the clean transform."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Two evaluations of a binary linear map, with the same unknown dirty contribution, cancel the dirty contribution from the output. The source constructs lookup and preparation networks and bounds depth, T count and dirty workspace, with complementary lower bounds.",
+      "boundary": "Appendix C, Theorem 2 proof after Eq. (32). The cancellation holds for any linear map between binary function spaces, with arbitrary dirty input. A pre-existing output keeps its initial value plus the clean transform. §§3–5 and Appendix C. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DirtyT18.cancel_dirty",
+          "coverage": "full",
+          "note": "The cancellation holds for any linear map between binary function spaces, with arbitrary dirty input."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DirtyT18.dirty_accumulate",
+          "coverage": "full",
+          "note": "A pre-existing output keeps its initial value plus the clean transform."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source constructs lookup and preparation networks and bounds depth, T count and dirty workspace, with complementary lower bounds.",
+      "boundary": "§§3–5 and Appendix C. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Two evaluations of a binary linear map, with the same unknown dirty contribution, cancel the dirty contribution from the output. The source constructs lookup and preparation networks and bounds depth, T count and dirty workspace, with complementary lower bounds.",
+      "boundary": "Appendix C, Theorem 2 proof after Eq. (32). The cancellation holds for any linear map between binary function spaces, with arbitrary dirty input. A pre-existing output keeps its initial value plus the clean transform. §§3–5 and Appendix C. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DirtyT18.cancel_dirty",
+          "coverage": "full",
+          "note": "The cancellation holds for any linear map between binary function spaces, with arbitrary dirty input."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DirtyT18.dirty_accumulate",
+          "coverage": "full",
+          "note": "A pre-existing output keeps its initial value plus the clean transform."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source constructs lookup and preparation networks and bounds depth, T count and dirty workspace, with complementary lower bounds.",
+      "boundary": "§§3–5 and Appendix C. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "32a41381af91406692d5d275b5312c1598ce9d44"
+  }
+}

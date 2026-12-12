@@ -1,0 +1,95 @@
+{
+  "paper_id": "HOpt23",
+  "source_sha256": "09194305a3b4f1ee7612a88554f921833171964dbe8d0e124937ba8ab5ff0e2a",
+  "library_commit": "32a41381af91406692d5d275b5312c1598ce9d44",
+  "consumer": "verification/Batch09Consumer.lean",
+  "source_version": "2302.07040v3",
+  "dimensions": {
+    "math": {
+      "target": "A rank drop of one at every charged Hadamard step, with rank unchanged on the other steps and zero at termination, makes the total charged count equal the initial rank. The paper proves rank-drop conditions, global and internal Hadamard optimality and gives faster algorithms.",
+      "boundary": "§3.1, proof of Theorem 1. The relation between per-step rank and charge telescopes at any prefix. With a Boolean Hadamard charge and terminal rank zero, the exact charged count is the initial rank. The matrix-specific rank transitions are separate. §§3.1–5, Algorithms 1–4. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HOpt23.rank_certificate": {
+              "coverage": "restricted",
+              "note": "The relation between per-step rank and charge telescopes at any prefix."
+            },
+            "QatlibQuantumCircuits.HOpt23.count_eq_initial_rank": {
+              "coverage": "restricted",
+              "note": "With a Boolean Hadamard charge and terminal rank zero, the exact charged count is the initial rank. The matrix-specific rank transitions are separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper proves rank-drop conditions, global and internal Hadamard optimality and gives faster algorithms.",
+      "boundary": "§§3.1–5, Algorithms 1–4. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A rank drop of one at every charged Hadamard step, with rank unchanged on the other steps and zero at termination, makes the total charged count equal the initial rank. The paper proves rank-drop conditions, global and internal Hadamard optimality and gives faster algorithms.",
+      "boundary": "§3.1, proof of Theorem 1. The relation between per-step rank and charge telescopes at any prefix. With a Boolean Hadamard charge and terminal rank zero, the exact charged count is the initial rank. The matrix-specific rank transitions are separate. §§3.1–5, Algorithms 1–4. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HOpt23.rank_certificate": {
+              "coverage": "restricted",
+              "note": "The relation between per-step rank and charge telescopes at any prefix."
+            },
+            "QatlibQuantumCircuits.HOpt23.count_eq_initial_rank": {
+              "coverage": "restricted",
+              "note": "With a Boolean Hadamard charge and terminal rank zero, the exact charged count is the initial rank. The matrix-specific rank transitions are separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "A rank drop of one at every charged Hadamard step, with rank unchanged on the other steps and zero at termination, makes the total charged count equal the initial rank. The paper proves rank-drop conditions, global and internal Hadamard optimality and gives faster algorithms.",
+      "boundary": "§3.1, proof of Theorem 1. The relation between per-step rank and charge telescopes at any prefix. With a Boolean Hadamard charge and terminal rank zero, the exact charged count is the initial rank. The matrix-specific rank transitions are separate. §§3.1–5, Algorithms 1–4. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HOpt23.rank_certificate": {
+              "coverage": "restricted",
+              "note": "The relation between per-step rank and charge telescopes at any prefix."
+            },
+            "QatlibQuantumCircuits.HOpt23.count_eq_initial_rank": {
+              "coverage": "restricted",
+              "note": "With a Boolean Hadamard charge and terminal rank zero, the exact charged count is the initial rank. The matrix-specific rank transitions are separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

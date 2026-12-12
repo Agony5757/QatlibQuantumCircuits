@@ -1,0 +1,107 @@
+{
+  "id": "AdaptiveComp22",
+  "cite_key": "AdaptiveComp22",
+  "title": "Efficient quantum gate decomposition via adaptive circuit compression",
+  "authors": [
+    "Péter Rakyta",
+    "Zoltán Zimborás"
+  ],
+  "year": "2022",
+  "arxiv_id": "2203.04426",
+  "summary": "Uses variational compression to synthesize prescribed unitary circuits.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2203.04426v2",
+    "version": "v2",
+    "sha256": "e5afb0970eceed2ffb25111b37ff8642b515b1f185a24c970afab2248bd8961d"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Eqs. (1)–(4)",
+      "statement": "The Frobenius-based fidelity expression is at most the Haar-average expression for the same trace overlap.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–6, adaptive compression and experiments",
+      "statement": "The source adaptively prunes and reoptimizes the circuit and compares fixed benchmark instances.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.AdaptiveComp22.fidelity_gap",
+      "claims": [
+        "c001"
+      ],
+      "note": "The complex norm-square identity gives the exact gap as a squared imaginary component over the normalization denominator."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.AdaptiveComp22.frobeniusFidelity_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "For a positive dimension that gap is nonnegative."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The Frobenius-based fidelity expression is at most the Haar-average expression for the same trace overlap. The source adaptively prunes and reoptimizes the circuit and compares fixed benchmark instances.",
+      "boundary": "§2, Eqs. (1)–(4). The complex norm-square identity gives the exact gap as a squared imaginary component over the normalization denominator. For a positive dimension that gap is nonnegative. §§3–6, adaptive compression and experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AdaptiveComp22.fidelity_gap",
+          "coverage": "full",
+          "note": "The complex norm-square identity gives the exact gap as a squared imaginary component over the normalization denominator."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AdaptiveComp22.frobeniusFidelity_le",
+          "coverage": "full",
+          "note": "For a positive dimension that gap is nonnegative."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The proposed procedure is evaluated on finite instances without a proved asymptotic cost bound."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The Frobenius-based fidelity expression is at most the Haar-average expression for the same trace overlap. The source adaptively prunes and reoptimizes the circuit and compares fixed benchmark instances.",
+      "boundary": "§2, Eqs. (1)–(4). The complex norm-square identity gives the exact gap as a squared imaginary component over the normalization denominator. For a positive dimension that gap is nonnegative. §§3–6, adaptive compression and experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AdaptiveComp22.fidelity_gap",
+          "coverage": "full",
+          "note": "The complex norm-square identity gives the exact gap as a squared imaginary component over the normalization denominator."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AdaptiveComp22.frobeniusFidelity_le",
+          "coverage": "full",
+          "note": "For a positive dimension that gap is nonnegative."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source adaptively prunes and reoptimizes the circuit and compares fixed benchmark instances.",
+      "boundary": "§§3–6, adaptive compression and experiments. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "32a41381af91406692d5d275b5312c1598ce9d44"
+  }
+}
