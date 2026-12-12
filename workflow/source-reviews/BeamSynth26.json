@@ -1,0 +1,88 @@
+{
+  "paper_id": "BeamSynth26",
+  "source_sha256": "e608097878b90198779b69c9374a7424713481df709fc41ec0965a7138333dc0",
+  "library_commit": "16bcc2d6319a409d075b5b00a041a631753b6f8e",
+  "consumer": "verification/Batch08Consumer.lean",
+  "source_version": "2602.15146v2",
+  "dimensions": {
+    "math": {
+      "target": "Completing an exact fixed prefix is equivalent to realizing the residual, and the minimum remaining gate count is the residual's minimum description length. The learned predictor and stochastic beam search are evaluated at finite qubit counts for quality, time and training cost.",
+      "boundary": "§4, Eq. (2) and exact completion interpretation. For a gate word evaluated in the source's multiplication order, exact completion is equivalent to realizing the left-inverse residual. The feasible gate counts in the two exact problems coincide, including the case in which no exact completion exists. §§4.1–5 and Algorithm 1. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.BeamSynth26.completes_iff": {
+              "coverage": "full",
+              "note": "For a gate word evaluated in the source's multiplication order, exact completion is equivalent to realizing the left-inverse residual."
+            },
+            "QatlibQuantumCircuits.BeamSynth26.leastSuffix_iff": {
+              "coverage": "full",
+              "note": "The feasible gate counts in the two exact problems coincide, including the case in which no exact completion exists."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The reported scalability is empirical, without a proved asymptotic target for the proposed predictor and beam search.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Completing an exact fixed prefix is equivalent to realizing the residual, and the minimum remaining gate count is the residual's minimum description length. The learned predictor and stochastic beam search are evaluated at finite qubit counts for quality, time and training cost.",
+      "boundary": "§4, Eq. (2) and exact completion interpretation. For a gate word evaluated in the source's multiplication order, exact completion is equivalent to realizing the left-inverse residual. The feasible gate counts in the two exact problems coincide, including the case in which no exact completion exists. §§4.1–5 and Algorithm 1. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.BeamSynth26.completes_iff": {
+              "coverage": "full",
+              "note": "For a gate word evaluated in the source's multiplication order, exact completion is equivalent to realizing the left-inverse residual."
+            },
+            "QatlibQuantumCircuits.BeamSynth26.leastSuffix_iff": {
+              "coverage": "full",
+              "note": "The feasible gate counts in the two exact problems coincide, including the case in which no exact completion exists."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Completing an exact fixed prefix is equivalent to realizing the residual, and the minimum remaining gate count is the residual's minimum description length. The learned predictor and stochastic beam search are evaluated at finite qubit counts for quality, time and training cost.",
+      "boundary": "§4, Eq. (2) and exact completion interpretation. For a gate word evaluated in the source's multiplication order, exact completion is equivalent to realizing the left-inverse residual. The feasible gate counts in the two exact problems coincide, including the case in which no exact completion exists. §§4.1–5 and Algorithm 1. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.BeamSynth26.completes_iff": {
+              "coverage": "full",
+              "note": "For a gate word evaluated in the source's multiplication order, exact completion is equivalent to realizing the left-inverse residual."
+            },
+            "QatlibQuantumCircuits.BeamSynth26.leastSuffix_iff": {
+              "coverage": "full",
+              "note": "The feasible gate counts in the two exact problems coincide, including the case in which no exact completion exists."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

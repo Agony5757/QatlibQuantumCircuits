@@ -1,0 +1,89 @@
+{
+  "paper_id": "HybridReward25",
+  "source_sha256": "ad07b3c9c26409fb6779fae42d2cac24b67bb40d15afe5ac2c012cd8d089ad08",
+  "library_commit": "16bcc2d6319a409d075b5b00a041a631753b6f8e",
+  "consumer": "verification/Batch08Consumer.lean",
+  "source_version": "2507.16641v3",
+  "dimensions": {
+    "math": {
+      "target": "With the stated numeric terminal reward and discount, future reward decays geometrically and crosses the sample penalties after about ten to thirteen steps. The source gives estimates for dimensional growth and action-space scaling and benchmarks graph-state synthesis against depth and count bounds.",
+      "boundary": "§3.3, Eqs. (9)–(10). The exact displayed terminal term decreases strictly with an integer step count. For the exact displayed parameters, ten is the first step below a penalty of ten. For the exact displayed parameters, fourteen is the first step below a penalty of one. The approximate crossover and trajectory training are separate. §§3–4 and Appendix A. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HybridReward25.futureReward_strictAnti": {
+              "coverage": "restricted",
+              "note": "The exact displayed terminal term decreases strictly with an integer step count."
+            },
+            "QatlibQuantumCircuits.HybridReward25.futureReward_lt_ten_iff": {
+              "coverage": "restricted",
+              "note": "For the exact displayed parameters, ten is the first step below a penalty of ten."
+            },
+            "QatlibQuantumCircuits.HybridReward25.futureReward_lt_one_iff": {
+              "coverage": "restricted",
+              "note": "For the exact displayed parameters, fourteen is the first step below a penalty of one. The approximate crossover and trajectory training are separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source gives estimates for dimensional growth and action-space scaling and benchmarks graph-state synthesis against depth and count bounds.",
+      "boundary": "§§3–4 and Appendix A. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source gives estimates for dimensional growth and action-space scaling and benchmarks graph-state synthesis against depth and count bounds.",
+      "boundary": "§§3–4 and Appendix A. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "With the stated numeric terminal reward and discount, future reward decays geometrically and crosses the sample penalties after about ten to thirteen steps. The source gives estimates for dimensional growth and action-space scaling and benchmarks graph-state synthesis against depth and count bounds.",
+      "boundary": "§3.3, Eqs. (9)–(10). The exact displayed terminal term decreases strictly with an integer step count. For the exact displayed parameters, ten is the first step below a penalty of ten. For the exact displayed parameters, fourteen is the first step below a penalty of one. The approximate crossover and trajectory training are separate. §§3–4 and Appendix A. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HybridReward25.futureReward_strictAnti": {
+              "coverage": "restricted",
+              "note": "The exact displayed terminal term decreases strictly with an integer step count."
+            },
+            "QatlibQuantumCircuits.HybridReward25.futureReward_lt_ten_iff": {
+              "coverage": "restricted",
+              "note": "For the exact displayed parameters, ten is the first step below a penalty of ten."
+            },
+            "QatlibQuantumCircuits.HybridReward25.futureReward_lt_one_iff": {
+              "coverage": "restricted",
+              "note": "For the exact displayed parameters, fourteen is the first step below a penalty of one. The approximate crossover and trajectory training are separate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

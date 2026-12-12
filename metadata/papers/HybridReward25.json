@@ -1,0 +1,128 @@
+{
+  "id": "HybridReward25",
+  "cite_key": "HybridReward25",
+  "title": "Hybrid Reward-Driven Reinforcement Learning for Efficient Quantum Circuit Synthesis",
+  "authors": [
+    "Sara Giordano",
+    "Kornikar Sen",
+    "Miguel A. Martin-Delgado"
+  ],
+  "year": "2026",
+  "arxiv_id": "2507.16641",
+  "doi": "10.1007/s42484-026-00359-8",
+  "summary": "Combines state-based rewards with circuit-dependent penalties in tabular learning for state synthesis.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2507.16641v3",
+    "version": "v3",
+    "sha256": "ad07b3c9c26409fb6779fae42d2cac24b67bb40d15afe5ac2c012cd8d089ad08"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.3, Eqs. (9)–(10)",
+      "statement": "With the stated numeric terminal reward and discount, future reward decays geometrically and crosses the sample penalties after about ten to thirteen steps.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–4 and Appendix A",
+      "statement": "The source gives estimates for dimensional growth and action-space scaling and benchmarks graph-state synthesis against depth and count bounds.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.HybridReward25.futureReward_strictAnti",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact displayed terminal term decreases strictly with an integer step count."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.HybridReward25.futureReward_lt_ten_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "For the exact displayed parameters, ten is the first step below a penalty of ten."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.HybridReward25.futureReward_lt_one_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "For the exact displayed parameters, fourteen is the first step below a penalty of one. The approximate crossover and trajectory training are separate."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "With the stated numeric terminal reward and discount, future reward decays geometrically and crosses the sample penalties after about ten to thirteen steps. The source gives estimates for dimensional growth and action-space scaling and benchmarks graph-state synthesis against depth and count bounds.",
+      "boundary": "§3.3, Eqs. (9)–(10). The exact displayed terminal term decreases strictly with an integer step count. For the exact displayed parameters, ten is the first step below a penalty of ten. For the exact displayed parameters, fourteen is the first step below a penalty of one. The approximate crossover and trajectory training are separate. §§3–4 and Appendix A. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.HybridReward25.futureReward_lt_one_iff",
+          "coverage": "restricted",
+          "note": "For the exact displayed parameters, fourteen is the first step below a penalty of one. The approximate crossover and trajectory training are separate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.HybridReward25.futureReward_lt_ten_iff",
+          "coverage": "restricted",
+          "note": "For the exact displayed parameters, ten is the first step below a penalty of ten."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.HybridReward25.futureReward_strictAnti",
+          "coverage": "restricted",
+          "note": "The exact displayed terminal term decreases strictly with an integer step count."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source gives estimates for dimensional growth and action-space scaling and benchmarks graph-state synthesis against depth and count bounds.",
+      "boundary": "§§3–4 and Appendix A. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The source gives estimates for dimensional growth and action-space scaling and benchmarks graph-state synthesis against depth and count bounds.",
+      "boundary": "§§3–4 and Appendix A. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "With the stated numeric terminal reward and discount, future reward decays geometrically and crosses the sample penalties after about ten to thirteen steps. The source gives estimates for dimensional growth and action-space scaling and benchmarks graph-state synthesis against depth and count bounds.",
+      "boundary": "§3.3, Eqs. (9)–(10). The exact displayed terminal term decreases strictly with an integer step count. For the exact displayed parameters, ten is the first step below a penalty of ten. For the exact displayed parameters, fourteen is the first step below a penalty of one. The approximate crossover and trajectory training are separate. §§3–4 and Appendix A. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.HybridReward25.futureReward_lt_one_iff",
+          "coverage": "restricted",
+          "note": "For the exact displayed parameters, fourteen is the first step below a penalty of one. The approximate crossover and trajectory training are separate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.HybridReward25.futureReward_lt_ten_iff",
+          "coverage": "restricted",
+          "note": "For the exact displayed parameters, ten is the first step below a penalty of ten."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.HybridReward25.futureReward_strictAnti",
+          "coverage": "restricted",
+          "note": "The exact displayed terminal term decreases strictly with an integer step count."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "16bcc2d6319a409d075b5b00a041a631753b6f8e"
+  }
+}

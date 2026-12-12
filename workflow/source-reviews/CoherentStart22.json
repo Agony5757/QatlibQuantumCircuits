@@ -1,0 +1,89 @@
+{
+  "paper_id": "CoherentStart22",
+  "source_sha256": "6093b603cd93e013305ecbee7b32fb66d3d6cbff80e5695a51292db68e070389",
+  "library_commit": "16bcc2d6319a409d075b5b00a041a631753b6f8e",
+  "consumer": "verification/Batch08Consumer.lean",
+  "source_version": "2205.01121v3",
+  "dimensions": {
+    "math": {
+      "target": "The controlled-phase block CP(a) has the specified matrix with phase exp(i π a). Its identity and CZ values permit an architecture to be relaxed continuously. The source applies a generic CNOT or CZ lower bound, jointly optimizes architecture and single-qubit angles, and verifies circuit examples and resource counts.",
+      "boundary": "Figures 1–2, §2.2. At source parameter zero the block is the identity. At source parameter one the block equals diagonal CZ. Multiplication of the source matrices adds normalized phase parameters. §2.3, Eq. (2); §§3–5. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CoherentStart22.controlledPhase_zero": {
+              "coverage": "full",
+              "note": "At source parameter zero the block is the identity."
+            },
+            "QatlibQuantumCircuits.CoherentStart22.controlledPhase_one": {
+              "coverage": "full",
+              "note": "At source parameter one the block equals diagonal CZ."
+            },
+            "QatlibQuantumCircuits.CoherentStart22.controlledPhase_add": {
+              "coverage": "full",
+              "note": "Multiplication of the source matrices adds normalized phase parameters."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source applies a generic CNOT or CZ lower bound, jointly optimizes architecture and single-qubit angles, and verifies circuit examples and resource counts.",
+      "boundary": "§2.3, Eq. (2); §§3–5. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The controlled-phase block CP(a) has the specified matrix with phase exp(i π a). Its identity and CZ values permit an architecture to be relaxed continuously. The source applies a generic CNOT or CZ lower bound, jointly optimizes architecture and single-qubit angles, and verifies circuit examples and resource counts.",
+      "boundary": "Figures 1–2, §2.2. At source parameter zero the block is the identity. At source parameter one the block equals diagonal CZ. Multiplication of the source matrices adds normalized phase parameters. §2.3, Eq. (2); §§3–5. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CoherentStart22.controlledPhase_zero": {
+              "coverage": "full",
+              "note": "At source parameter zero the block is the identity."
+            },
+            "QatlibQuantumCircuits.CoherentStart22.controlledPhase_one": {
+              "coverage": "full",
+              "note": "At source parameter one the block equals diagonal CZ."
+            },
+            "QatlibQuantumCircuits.CoherentStart22.controlledPhase_add": {
+              "coverage": "full",
+              "note": "Multiplication of the source matrices adds normalized phase parameters."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source applies a generic CNOT or CZ lower bound, jointly optimizes architecture and single-qubit angles, and verifies circuit examples and resource counts.",
+      "boundary": "§2.3, Eq. (2); §§3–5. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

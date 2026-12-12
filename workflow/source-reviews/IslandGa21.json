@@ -1,0 +1,88 @@
+{
+  "paper_id": "IslandGa21",
+  "source_sha256": "7370c47585e29f28b946b7035cca3ee9392c75f184bae15529e08957dbbcc9cb",
+  "library_commit": "16bcc2d6319a409d075b5b00a041a631753b6f8e",
+  "consumer": "verification/Batch08Consumer.lean",
+  "source_version": "2106.03115v2",
+  "dimensions": {
+    "math": {
+      "target": "Normalized absolute trace fidelity is one at an exact match, and the fitness comparison prefers smaller depth when fidelity is tied. The chromosome representation, island dynamics and synthesis experiments give concrete output circuits and search results.",
+      "boundary": "§III, Eq. (1) and depth tie rule. At exact match the trace of the adjoint product is the dimension, hence the normalized value is one even at zero qubits. At equal fidelity, the specified strict order compares only circuit depth. §§IV–VI. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.IslandGa21.traceFidelity_exact": {
+              "coverage": "full",
+              "note": "At exact match the trace of the adjoint product is the dimension, hence the normalized value is one even at zero qubits."
+            },
+            "QatlibQuantumCircuits.IslandGa21.preferred_tie_iff": {
+              "coverage": "full",
+              "note": "At equal fidelity, the specified strict order compares only circuit depth."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source reports a fixed collection of synthesis experiments without an asymptotic guarantee for its genetic search.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Normalized absolute trace fidelity is one at an exact match, and the fitness comparison prefers smaller depth when fidelity is tied. The chromosome representation, island dynamics and synthesis experiments give concrete output circuits and search results.",
+      "boundary": "§III, Eq. (1) and depth tie rule. At exact match the trace of the adjoint product is the dimension, hence the normalized value is one even at zero qubits. At equal fidelity, the specified strict order compares only circuit depth. §§IV–VI. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.IslandGa21.traceFidelity_exact": {
+              "coverage": "full",
+              "note": "At exact match the trace of the adjoint product is the dimension, hence the normalized value is one even at zero qubits."
+            },
+            "QatlibQuantumCircuits.IslandGa21.preferred_tie_iff": {
+              "coverage": "full",
+              "note": "At equal fidelity, the specified strict order compares only circuit depth."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Normalized absolute trace fidelity is one at an exact match, and the fitness comparison prefers smaller depth when fidelity is tied. The chromosome representation, island dynamics and synthesis experiments give concrete output circuits and search results.",
+      "boundary": "§III, Eq. (1) and depth tie rule. At exact match the trace of the adjoint product is the dimension, hence the normalized value is one even at zero qubits. At equal fidelity, the specified strict order compares only circuit depth. §§IV–VI. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.IslandGa21.traceFidelity_exact": {
+              "coverage": "full",
+              "note": "At exact match the trace of the adjoint product is the dimension, hence the normalized value is one even at zero qubits."
+            },
+            "QatlibQuantumCircuits.IslandGa21.preferred_tie_iff": {
+              "coverage": "full",
+              "note": "At equal fidelity, the specified strict order compares only circuit depth."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

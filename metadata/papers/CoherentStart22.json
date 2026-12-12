@@ -1,0 +1,129 @@
+{
+  "id": "CoherentStart22",
+  "cite_key": "CoherentStart22",
+  "title": "Efficient variational synthesis of quantum circuits with coherent multi-start optimization",
+  "authors": [
+    "Nikita A. Nemkov",
+    "Evgeniy O. Kiktenko",
+    "Ilia A. Luchnikov",
+    "Aleksey K. Fedorov"
+  ],
+  "year": "2023",
+  "arxiv_id": "2205.01121",
+  "doi": "10.22331/q-2023-05-04-993",
+  "summary": "Uses continuously variable two-qubit gates and coherent multi-start optimization to synthesize circuits.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2205.01121v3",
+    "version": "v3",
+    "sha256": "6093b603cd93e013305ecbee7b32fb66d3d6cbff80e5695a51292db68e070389"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Figures 1–2, §2.2",
+      "statement": "The controlled-phase block CP(a) has the specified matrix with phase exp(i π a). Its identity and CZ values permit an architecture to be relaxed continuously.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§2.3, Eq. (2); §§3–5",
+      "statement": "The source applies a generic CNOT or CZ lower bound, jointly optimizes architecture and single-qubit angles, and verifies circuit examples and resource counts.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CoherentStart22.controlledPhase_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "At source parameter zero the block is the identity."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CoherentStart22.controlledPhase_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "At source parameter one the block equals diagonal CZ."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CoherentStart22.controlledPhase_add",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multiplication of the source matrices adds normalized phase parameters."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The controlled-phase block CP(a) has the specified matrix with phase exp(i π a). Its identity and CZ values permit an architecture to be relaxed continuously. The source applies a generic CNOT or CZ lower bound, jointly optimizes architecture and single-qubit angles, and verifies circuit examples and resource counts.",
+      "boundary": "Figures 1–2, §2.2. At source parameter zero the block is the identity. At source parameter one the block equals diagonal CZ. Multiplication of the source matrices adds normalized phase parameters. §2.3, Eq. (2); §§3–5. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CoherentStart22.controlledPhase_add",
+          "coverage": "full",
+          "note": "Multiplication of the source matrices adds normalized phase parameters."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CoherentStart22.controlledPhase_one",
+          "coverage": "full",
+          "note": "At source parameter one the block equals diagonal CZ."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CoherentStart22.controlledPhase_zero",
+          "coverage": "full",
+          "note": "At source parameter zero the block is the identity."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source applies a generic CNOT or CZ lower bound, jointly optimizes architecture and single-qubit angles, and verifies circuit examples and resource counts.",
+      "boundary": "§2.3, Eq. (2); §§3–5. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The controlled-phase block CP(a) has the specified matrix with phase exp(i π a). Its identity and CZ values permit an architecture to be relaxed continuously. The source applies a generic CNOT or CZ lower bound, jointly optimizes architecture and single-qubit angles, and verifies circuit examples and resource counts.",
+      "boundary": "Figures 1–2, §2.2. At source parameter zero the block is the identity. At source parameter one the block equals diagonal CZ. Multiplication of the source matrices adds normalized phase parameters. §2.3, Eq. (2); §§3–5. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CoherentStart22.controlledPhase_add",
+          "coverage": "full",
+          "note": "Multiplication of the source matrices adds normalized phase parameters."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CoherentStart22.controlledPhase_one",
+          "coverage": "full",
+          "note": "At source parameter one the block equals diagonal CZ."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CoherentStart22.controlledPhase_zero",
+          "coverage": "full",
+          "note": "At source parameter zero the block is the identity."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source applies a generic CNOT or CZ lower bound, jointly optimizes architecture and single-qubit angles, and verifies circuit examples and resource counts.",
+      "boundary": "§2.3, Eq. (2); §§3–5. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "16bcc2d6319a409d075b5b00a041a631753b6f8e"
+  }
+}
