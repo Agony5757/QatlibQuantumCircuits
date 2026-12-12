@@ -1,0 +1,74 @@
+{
+  "paper_id": "DiagPrecision24",
+  "source_sha256": "756c018545b3b9c7eac270c15efc15e4d2cb6e4e403f1444a9b7de8b6e2a2317",
+  "library_commit": "de046df23855720f238a874e6e947603b4aeadd4",
+  "consumer": "verification/Batch04Consumer.lean",
+  "source_version": "2409.00433v6",
+  "dimensions": {
+    "math": {
+      "target": "A unitary with sufficiently little off-diagonal row mass can be phase-aligned by a diagonal unitary to meet the normalized Hilbert–Schmidt distance tolerance. The search and approximate diagonal synthesis are used to construct an inverse circuit and evaluated at reported precision and resource budgets.",
+      "boundary": "§4.1, Theorem 1 and proof. The exact squared-modulus identity follows from every unitary row having squared norm one. The paper's off-diagonal mass hypothesis forces the diagonal squared modulus in every row to be at least one minus the squared tolerance. Constructing the correcting diagonal and proving the final trace-distance claim remain open. §§4.2–5. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DiagPrecision24.diagonal_mass": {
+              "coverage": "restricted",
+              "note": "The exact squared-modulus identity follows from every unitary row having squared norm one."
+            },
+            "QatlibQuantumCircuits.DiagPrecision24.diag_ge": {
+              "coverage": "restricted",
+              "note": "The paper's off-diagonal mass hypothesis forces the diagonal squared modulus in every row to be at least one minus the squared tolerance. Constructing the correcting diagonal and proving the final trace-distance claim remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The resource and precision comparisons are empirical finite-size evaluations without an asymptotic bound for the proposed search.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "A unitary with sufficiently little off-diagonal row mass can be phase-aligned by a diagonal unitary to meet the normalized Hilbert–Schmidt distance tolerance. The search and approximate diagonal synthesis are used to construct an inverse circuit and evaluated at reported precision and resource budgets.",
+      "boundary": "§4.1, Theorem 1 and proof. The exact squared-modulus identity follows from every unitary row having squared norm one. The paper's off-diagonal mass hypothesis forces the diagonal squared modulus in every row to be at least one minus the squared tolerance. Constructing the correcting diagonal and proving the final trace-distance claim remain open. §§4.2–5. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DiagPrecision24.diagonal_mass": {
+              "coverage": "restricted",
+              "note": "The exact squared-modulus identity follows from every unitary row having squared norm one."
+            },
+            "QatlibQuantumCircuits.DiagPrecision24.diag_ge": {
+              "coverage": "restricted",
+              "note": "The paper's off-diagonal mass hypothesis forces the diagonal squared modulus in every row to be at least one minus the squared tolerance. Constructing the correcting diagonal and proving the final trace-distance claim remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The search and approximate diagonal synthesis are used to construct an inverse circuit and evaluated at reported precision and resource budgets.",
+      "boundary": "§§4.2–5. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

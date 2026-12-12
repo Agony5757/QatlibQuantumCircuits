@@ -1,0 +1,117 @@
+{
+  "id": "MultiQudit15",
+  "cite_key": "MultiQudit15",
+  "title": "Optimal synthesis of multivalued quantum circuit",
+  "authors": [
+    "Yao-Min Di",
+    "Hai-Rui Wei"
+  ],
+  "year": "2015",
+  "arxiv_id": "1506.04394",
+  "doi": "10.1103/physreva.92.062317",
+  "summary": "Improves multivalued quantum Shannon decompositions and studies generalized controlled-X gate counts.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1506.04394v1",
+    "version": "v1",
+    "sha256": "88b8f6a0417fd1459335adc391c29d5e47d329e4ebbc31fa3b6a566e2d7d3841"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III.B, Figure 1 and generalized controlled-Z definition",
+      "statement": "A selected pair of qudit labels gets the negative phase independent of which register is designated control, and local sign conjugation reverses the two-level rotation parameter.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II–III, multivalued QSD and rotation circuit constructions",
+      "statement": "The optimized decomposition assembles controlled rotations and recursively synthesizes generic multi-qudit unitary matrices.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§II–IV, Tables I–IV",
+      "statement": "The paper treats the generic GCX lower bound and an asymptotically optimal upper count, and compares finite counts and the efficiency index.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.MultiQudit15.controlledZ_swap",
+      "claims": [
+        "c001"
+      ],
+      "note": "Basis reindexing by swapping the two components sends the selected sign matrix to the one with swapped labels, with independently sized registers."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.MultiQudit15.rotation_sign",
+      "claims": [
+        "c001"
+      ],
+      "note": "Conjugating a rotation block by the sign on its second basis label negates precisely its sine terms. This is the two-level subspace calculation used in the gate identities."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A selected pair of qudit labels gets the negative phase independent of which register is designated control, and local sign conjugation reverses the two-level rotation parameter. The optimized decomposition assembles controlled rotations and recursively synthesizes generic multi-qudit unitary matrices.",
+      "boundary": "§III.B, Figure 1 and generalized controlled-Z definition. Basis reindexing by swapping the two components sends the selected sign matrix to the one with swapped labels, with independently sized registers. Conjugating a rotation block by the sign on its second basis label negates precisely its sine terms. This is the two-level subspace calculation used in the gate identities. §§II–III, multivalued QSD and rotation circuit constructions. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MultiQudit15.controlledZ_swap",
+          "coverage": "full",
+          "note": "Basis reindexing by swapping the two components sends the selected sign matrix to the one with swapped labels, with independently sized registers."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MultiQudit15.rotation_sign",
+          "coverage": "full",
+          "note": "Conjugating a rotation block by the sign on its second basis label negates precisely its sine terms. This is the two-level subspace calculation used in the gate identities."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper treats the generic GCX lower bound and an asymptotically optimal upper count, and compares finite counts and the efficiency index.",
+      "boundary": "§§II–IV, Tables I–IV. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A selected pair of qudit labels gets the negative phase independent of which register is designated control, and local sign conjugation reverses the two-level rotation parameter. The optimized decomposition assembles controlled rotations and recursively synthesizes generic multi-qudit unitary matrices.",
+      "boundary": "§III.B, Figure 1 and generalized controlled-Z definition. Basis reindexing by swapping the two components sends the selected sign matrix to the one with swapped labels, with independently sized registers. Conjugating a rotation block by the sign on its second basis label negates precisely its sine terms. This is the two-level subspace calculation used in the gate identities. §§II–III, multivalued QSD and rotation circuit constructions. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MultiQudit15.controlledZ_swap",
+          "coverage": "full",
+          "note": "Basis reindexing by swapping the two components sends the selected sign matrix to the one with swapped labels, with independently sized registers."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MultiQudit15.rotation_sign",
+          "coverage": "full",
+          "note": "Conjugating a rotation block by the sign on its second basis label negates precisely its sine terms. This is the two-level subspace calculation used in the gate identities."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper treats the generic GCX lower bound and an asymptotically optimal upper count, and compares finite counts and the efficiency index.",
+      "boundary": "§§II–IV, Tables I–IV. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "de046df23855720f238a874e6e947603b4aeadd4"
+  }
+}

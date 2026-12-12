@@ -1,0 +1,119 @@
+{
+  "id": "OneQuery23",
+  "cite_key": "OneQuery23",
+  "title": "A one-query lower bound for unitary synthesis and breaking quantum cryptography",
+  "authors": [
+    "Alex Lombardi",
+    "Fermi Ma",
+    "John Wright"
+  ],
+  "year": "2023",
+  "arxiv_id": "2310.08870",
+  "summary": "Proves a one-query lower bound for unitary synthesis and gives security consequences in a random-oracle model.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2310.08870v1",
+    "version": "v1",
+    "sha256": "2b9e221a8df2038dee0c0e9192ecd0c12f6845bef3ddf22a5b08ace5b80f3eea"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§2.3–2.4, Eq. (5) and Example 2.4",
+      "statement": "In the identity-isometry special case diagonal phase multipliers commute. The basis-state example forces an inverse uniform-amplitude entry in any diagonal decomposition.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–4, Theorems 4.10 and 4.18",
+      "statement": "The spectral relaxation and concentration estimates yield a one-query lower bound in the stated oracle synthesis model.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§5, Theorem 5.2",
+      "statement": "The paper uses the lower-bound analysis to derive security of specified primitives against its abstract one-query random-oracle adversary model.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.OneQuery23.diagonal_commute",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two arbitrary finite diagonal complex multipliers commute in their action on basis-indexed vectors, giving the algebra of the identity-isometry case."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.OneQuery23.forced_diagonal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Any diagonal multiplier mapping a nonzero uniform vector to a basis label must have the reciprocal uniform amplitude on the selected entry. Norm growth and the Hadamard part of the example are outside this result."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "In the identity-isometry special case diagonal phase multipliers commute. The basis-state example forces an inverse uniform-amplitude entry in any diagonal decomposition. The spectral relaxation and concentration estimates yield a one-query lower bound in the stated oracle synthesis model. The paper uses the lower-bound analysis to derive security of specified primitives against its abstract one-query random-oracle adversary model.",
+      "boundary": "§§2.3–2.4, Eq. (5) and Example 2.4. Two arbitrary finite diagonal complex multipliers commute in their action on basis-indexed vectors, giving the algebra of the identity-isometry case. Any diagonal multiplier mapping a nonzero uniform vector to a basis label must have the reciprocal uniform amplitude on the selected entry. Norm growth and the Hadamard part of the example are outside this result. §§3–4, Theorems 4.10 and 4.18. The stated source obligation remains open. §5, Theorem 5.2. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.OneQuery23.diagonal_commute",
+          "coverage": "restricted",
+          "note": "Two arbitrary finite diagonal complex multipliers commute in their action on basis-indexed vectors, giving the algebra of the identity-isometry case."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.OneQuery23.forced_diagonal",
+          "coverage": "restricted",
+          "note": "Any diagonal multiplier mapping a nonzero uniform vector to a basis label must have the reciprocal uniform amplitude on the selected entry. Norm growth and the Hadamard part of the example are outside this result."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The spectral relaxation and concentration estimates yield a one-query lower bound in the stated oracle synthesis model. The paper uses the lower-bound analysis to derive security of specified primitives against its abstract one-query random-oracle adversary model.",
+      "boundary": "§§3–4, Theorems 4.10 and 4.18. The stated source obligation remains open. §5, Theorem 5.2. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "In the identity-isometry special case diagonal phase multipliers commute. The basis-state example forces an inverse uniform-amplitude entry in any diagonal decomposition. The spectral relaxation and concentration estimates yield a one-query lower bound in the stated oracle synthesis model.",
+      "boundary": "§§2.3–2.4, Eq. (5) and Example 2.4. Two arbitrary finite diagonal complex multipliers commute in their action on basis-indexed vectors, giving the algebra of the identity-isometry case. Any diagonal multiplier mapping a nonzero uniform vector to a basis label must have the reciprocal uniform amplitude on the selected entry. Norm growth and the Hadamard part of the example are outside this result. §§3–4, Theorems 4.10 and 4.18. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.OneQuery23.diagonal_commute",
+          "coverage": "restricted",
+          "note": "Two arbitrary finite diagonal complex multipliers commute in their action on basis-indexed vectors, giving the algebra of the identity-isometry case."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.OneQuery23.forced_diagonal",
+          "coverage": "restricted",
+          "note": "Any diagonal multiplier mapping a nonzero uniform vector to a basis label must have the reciprocal uniform amplitude on the selected entry. Norm growth and the Hadamard part of the example are outside this result."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The spectral relaxation and concentration estimates yield a one-query lower bound in the stated oracle synthesis model.",
+      "boundary": "§§3–4, Theorems 4.10 and 4.18. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "de046df23855720f238a874e6e947603b4aeadd4"
+  }
+}

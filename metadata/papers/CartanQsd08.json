@@ -1,0 +1,117 @@
+{
+  "id": "CartanQsd08",
+  "cite_key": "CartanQsd08",
+  "title": "Constructive Quantum Shannon Decomposition from Cartan Involutions",
+  "authors": [
+    "Byron Drury",
+    "Peter J. Love"
+  ],
+  "year": "2008",
+  "arxiv_id": "0806.4015",
+  "doi": "10.1088/1751-8113/41/39/395305",
+  "summary": "Gives a constructive quantum Shannon decomposition through Cartan involutions.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0806.4015v1",
+    "version": "v1",
+    "sha256": "964d3fb332ed2192fecdbe0858e6ecb123ff3af9d4e8ea69f45ad6f2e4554533"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Eq. (7) and Theorem 2",
+      "statement": "For a Cartan factorization G = KM, the square M² is determined by the product of the involuted inverse of G with G.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§3–5, Cartan factor extraction and recursive decomposition",
+      "statement": "The constructive route recovers suitable block factor matrices and iterates the decomposition to one-qubit operations.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§4–5, circuit construction and comparison",
+      "statement": "The decomposition is analyzed in terms of CNOT and local gate counts as the number of qubits grows.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CartanQsd08.factor_square",
+      "claims": [
+        "c001"
+      ],
+      "note": "A group homomorphism fixing K and inverting M gives the source's square identity. In a unitary group the group inverse is the matrix adjoint."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CartanQsd08.squares_agree",
+      "claims": [
+        "c001"
+      ],
+      "note": "If two decompositions represent the same operator, the square recovered from either decomposition agrees under the same action hypotheses."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "For a Cartan factorization G = KM, the square M² is determined by the product of the involuted inverse of G with G. The constructive route recovers suitable block factor matrices and iterates the decomposition to one-qubit operations.",
+      "boundary": "§2, Eq. (7) and Theorem 2. A group homomorphism fixing K and inverting M gives the source's square identity. In a unitary group the group inverse is the matrix adjoint. If two decompositions represent the same operator, the square recovered from either decomposition agrees under the same action hypotheses. §§3–5, Cartan factor extraction and recursive decomposition. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CartanQsd08.factor_square",
+          "coverage": "full",
+          "note": "A group homomorphism fixing K and inverting M gives the source's square identity. In a unitary group the group inverse is the matrix adjoint."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CartanQsd08.squares_agree",
+          "coverage": "full",
+          "note": "If two decompositions represent the same operator, the square recovered from either decomposition agrees under the same action hypotheses."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The decomposition is analyzed in terms of CNOT and local gate counts as the number of qubits grows.",
+      "boundary": "§§4–5, circuit construction and comparison. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "For a Cartan factorization G = KM, the square M² is determined by the product of the involuted inverse of G with G. The constructive route recovers suitable block factor matrices and iterates the decomposition to one-qubit operations.",
+      "boundary": "§2, Eq. (7) and Theorem 2. A group homomorphism fixing K and inverting M gives the source's square identity. In a unitary group the group inverse is the matrix adjoint. If two decompositions represent the same operator, the square recovered from either decomposition agrees under the same action hypotheses. §§3–5, Cartan factor extraction and recursive decomposition. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CartanQsd08.factor_square",
+          "coverage": "full",
+          "note": "A group homomorphism fixing K and inverting M gives the source's square identity. In a unitary group the group inverse is the matrix adjoint."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CartanQsd08.squares_agree",
+          "coverage": "full",
+          "note": "If two decompositions represent the same operator, the square recovered from either decomposition agrees under the same action hypotheses."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The decomposition is analyzed in terms of CNOT and local gate counts as the number of qubits grows.",
+      "boundary": "§§4–5, circuit construction and comparison. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "de046df23855720f238a874e6e947603b4aeadd4"
+  }
+}
