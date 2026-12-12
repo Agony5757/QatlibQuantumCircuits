@@ -1277,6 +1277,28 @@
     "title": "Graph-theoretic Simplification of Quantum Circuits with the ZX-calculus",
     "year": "2020"
   },
+  "GraphicalCss23": {
+    "arxiv_id": "2307.02437",
+    "authors": [
+      "Jiaxin Huang",
+      "Sarah Meng Li",
+      "Lia Yeh",
+      "Aleks Kissinger",
+      "Michele Mosca",
+      "Michael Vasmer"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.4204/eptcs.384.1",
+    "file": "metadata/papers/GraphicalCss23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.GraphicalCss23.CssOrthogonality"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Graphical CSS Code Transformation Using ZX Calculus",
+    "year": "2023"
+  },
   "GreedyCnot22": {
     "arxiv_id": "2201.06508",
     "authors": [
@@ -2207,6 +2229,43 @@
     "title": "Qsyn: A Developer-Friendly Quantum Circuit Synthesis Framework for NISQ Era and Beyond",
     "year": "2024"
   },
+  "Quantify20": {
+    "arxiv_id": "2007.10893",
+    "authors": [
+      "Oumarou Oumarou",
+      "Alexandru Paler",
+      "Robert Basmadjian"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/Quantify20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.Quantify20.CancelAdjacentCnot"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "QUANTIFY: A framework for resource analysis and design verification of quantum circuits",
+    "year": "2020"
+  },
+  "QuantumChip25": {
+    "arxiv_id": "2503.10054",
+    "authors": [
+      "Yu-Ting Kao",
+      "Hao-Yu Lu",
+      "Yeong-Jar Chang",
+      "Darsen Lu"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/QuantumChip25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QuantumChip25.HadamardSubstitution"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Quantum-Chiplet: A Novel Python-Based Efficient and Scalable Design Methodology for Quantum Circuit Verification and Implementation",
+    "year": "2025"
+  },
   "QuantumModel21": {
     "arxiv_id": "2104.11359",
     "authors": [
@@ -2289,6 +2348,23 @@
     "theorems": 3,
     "title": "Qufinite ZX-calculus: a unified framework of qudit ZX-calculi",
     "year": "2022"
+  },
+  "QutritEuler17": {
+    "arxiv_id": "1704.05955",
+    "authors": [
+      "Xiaoyan Gong",
+      "Quanlong Wang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/QutritEuler17.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QutritEuler17.ProjectiveEuler"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Equivalence of Local Complementation and Euler Decomposition in the Qutrit ZX-calculus",
+    "year": "2017"
   },
   "QutritNormal18": {
     "arxiv_id": "1803.03228",
@@ -2395,6 +2471,23 @@
     "theorems": 1,
     "title": "Quantum circuit synthesis via a random combinatorial search",
     "year": "2024"
+  },
+  "RankWidth26": {
+    "arxiv_id": "2603.06764",
+    "authors": [
+      "Fedor Kuyanov",
+      "Aleks Kissinger"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/RankWidth26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RankWidth26.CutContractionBound"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Efficient Classical Simulation of Low-Rank-Width Quantum Circuits Using ZX-Calculus",
+    "year": "2026"
   },
   "RedCard25": {
     "arxiv_id": "2512.06070",
@@ -2541,6 +2634,24 @@
     "theorems": 1,
     "title": "Equivalence Checking of Sequential Quantum Circuits",
     "year": "2022"
+  },
+  "ShadedTangle19": {
+    "arxiv_id": "1805.01540",
+    "authors": [
+      "David J. Reutter",
+      "Jamie Vicary"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1098/rspa.2018.0338",
+    "file": "metadata/papers/ShadedTangle19.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ShadedTangle19.TwoStateCrossing"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Shaded tangles for the design and verification of quantum circuits",
+    "year": "2019"
   },
   "SimpleStabZx17": {
     "arxiv_id": "1602.04744",
@@ -2940,6 +3051,41 @@
     "theorems": 2,
     "title": "High-Performance Exact Synthesis of Two-Qubit Quantum Circuits",
     "year": "2026"
+  },
+  "UniversalZx17": {
+    "arxiv_id": "1706.09877",
+    "authors": [
+      "Kang Feng Ng",
+      "Quanlong Wang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/UniversalZx17.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.UniversalZx17.LambdaComposition"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "A universal completion of the ZX-calculus",
+    "year": "2017"
+  },
+  "VyZx22": {
+    "arxiv_id": "2205.05781",
+    "authors": [
+      "Adrian Lehmann",
+      "Ben Caldwell",
+      "Robert Rand"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/VyZx22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.VyZx22.ProportionalSemantics"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "VyZX : A Vision for Verifying the ZX Calculus",
+    "year": "2022"
   },
   "WelchDiag14": {
     "arxiv_id": "1412.5608",

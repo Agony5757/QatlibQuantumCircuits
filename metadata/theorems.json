@@ -1998,6 +1998,54 @@
     "statement": "theorem pivot_involutive : ∀ {V : Type u_1} (graph : SimpleGraph V) (u v : V),\n  QatlibQuantumCircuits.GraphZx20.pivot (QatlibQuantumCircuits.GraphZx20.pivot graph u v) u v = graph",
     "statement_sha256": "b3a19c341eceb59c75b20a580558786e2ab0550d613e68a8e2779b8b3702ba8b"
   },
+  "QatlibQuantumCircuits.GraphicalCss23.css_orthogonality_iff": {
+    "file": "QatlibQuantumCircuits/Papers/GraphicalCss23/CssOrthogonality.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphicalCss23.CssOrthogonality",
+    "note": "The CSS matrix condition says exactly that all cross-type generator pairs commute.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GraphicalCss23"
+      }
+    ],
+    "statement": "theorem css_orthogonality_iff : ∀ {V : Type u_1} {I : Type u_2} {J : Type u_3} [inst : Fintype V] (G : Matrix I V (ZMod 2)) (H : Matrix J V (ZMod 2)),\n  G * H.transpose = 0 ↔\n    ∀ (i : I) (j : J) (f : (V → ZMod 2) → ℂ),\n      QatlibQuantumCircuits.GraphicalCss23.xAction (G i) (QatlibQuantumCircuits.GraphicalCss23.zAction (H j) f) =\n        QatlibQuantumCircuits.GraphicalCss23.zAction (H j) (QatlibQuantumCircuits.GraphicalCss23.xAction (G i) f)",
+    "statement_sha256": "4f7611a7c796ab99a19f882b8e33a4533725133171fbb76a7953ce965cccce4b"
+  },
+  "QatlibQuantumCircuits.GraphicalCss23.xz_commutation_phase": {
+    "file": "QatlibQuantumCircuits/Papers/GraphicalCss23/CssOrthogonality.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphicalCss23.CssOrthogonality",
+    "note": "Exchanging the order of the two generator actions produces the parity sign of\ntheir support overlap.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GraphicalCss23"
+      }
+    ],
+    "statement": "theorem xz_commutation_phase : ∀ {V : Type u_1} [inst : Fintype V] (a b : V → ZMod 2) (f : (V → ZMod 2) → ℂ) (label : V → ZMod 2),\n  QatlibQuantumCircuits.GraphicalCss23.xAction a (QatlibQuantumCircuits.GraphicalCss23.zAction b f) label =\n    QatlibQuantumCircuits.GraphicalCss23.paritySign (b ⬝ᵥ a) *\n      QatlibQuantumCircuits.GraphicalCss23.zAction b (QatlibQuantumCircuits.GraphicalCss23.xAction a f) label",
+    "statement_sha256": "8c122141cd23a336483976e1581cb9cfb7758ae85b5dbf06ae6c4b712d3b49b3"
+  },
+  "QatlibQuantumCircuits.GraphicalCss23.xz_commute_iff": {
+    "file": "QatlibQuantumCircuits/Papers/GraphicalCss23/CssOrthogonality.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphicalCss23.CssOrthogonality",
+    "note": "A pair of X and Z generators commute on every state exactly when the two supports are\northogonal over the binary field.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GraphicalCss23"
+      }
+    ],
+    "statement": "theorem xz_commute_iff : ∀ {V : Type u_1} [inst : Fintype V] (a b : V → ZMod 2),\n  (∀ (f : (V → ZMod 2) → ℂ),\n      QatlibQuantumCircuits.GraphicalCss23.xAction a (QatlibQuantumCircuits.GraphicalCss23.zAction b f) =\n        QatlibQuantumCircuits.GraphicalCss23.zAction b (QatlibQuantumCircuits.GraphicalCss23.xAction a f)) ↔\n    b ⬝ᵥ a = 0",
+    "statement_sha256": "6f1af37c24fb9dbe1e07ec904d865f11281cee4e2df2099611cf773b66747c49"
+  },
   "QatlibQuantumCircuits.GreedyCnot22.distinct_prefix_bound": {
     "file": "QatlibQuantumCircuits/Papers/GreedyCnot22/RowElimination.lean",
     "module": "QatlibQuantumCircuits.Papers.GreedyCnot22.RowElimination",
@@ -3694,6 +3742,70 @@
     "statement": "theorem inverseWord_prod : ∀ {G : Type u_1} [inst : Group G] (word : List G), (QatlibQuantumCircuits.Qsyn24.inverseWord word).prod = word.prod⁻¹",
     "statement_sha256": "02aed1ac5d2bdde9c0a20fc32a450010ce2f14f6483cbe742e9ebfe12da1ac16"
   },
+  "QatlibQuantumCircuits.Quantify20.cancel_adjacent_cnot": {
+    "file": "QatlibQuantumCircuits/Papers/Quantify20/CancelAdjacentCnot.lean",
+    "module": "QatlibQuantumCircuits.Papers.Quantify20.CancelAdjacentCnot",
+    "note": "Removing a selected adjacent CNOT pair preserves the Boolean label transformation\nthrough any prefix and suffix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Quantify20"
+      }
+    ],
+    "statement": "theorem cancel_adjacent_cnot : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V)\n  (before after : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity (before ++ [g, g] ++ after) =\n    QatlibQuantumCircuits.BinaryCircuit.circuitParity (before ++ after)",
+    "statement_sha256": "88e51d4c28dd7efa028fa84739c315099136e2e099afcbd8c354b2e62d0141c5"
+  },
+  "QatlibQuantumCircuits.Quantify20.cancel_adjacent_cnot_count": {
+    "file": "QatlibQuantumCircuits/Papers/Quantify20/CancelAdjacentCnot.lean",
+    "module": "QatlibQuantumCircuits.Papers.Quantify20.CancelAdjacentCnot",
+    "note": "Removing this selected pair lowers the CNOT count by two.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Quantify20"
+      }
+    ],
+    "statement": "theorem cancel_adjacent_cnot_count : ∀ {V : Type u_1} (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V)\n  (before after : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)),\n  (before ++ [g, g] ++ after).length = (before ++ after).length + 2",
+    "statement_sha256": "fe6f273cc70293225be7c77352467baf9e712d4d4ffa62a2c7b1e3cee069cc59"
+  },
+  "QatlibQuantumCircuits.QuantumChip25.hadamard_sub_qubit": {
+    "file": "QatlibQuantumCircuits/Papers/QuantumChip25/HadamardSubstitution.lean",
+    "module": "QatlibQuantumCircuits.Papers.QuantumChip25.HadamardSubstitution",
+    "note": "The substitution produces the coefficient pair obtained by an unnormalized Hadamard.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuantumChip25"
+      }
+    ],
+    "statement": "theorem hadamard_sub_qubit : ∀ (a b : ℂ),\n  QatlibQuantumCircuits.QuantumChip25.hadamardSub (QatlibQuantumCircuits.QuantumChip25.qubit a b) =\n    QatlibQuantumCircuits.QuantumChip25.qubit (a + b) (a - b)",
+    "statement_sha256": "53e64b8cd60bf66cbf54f303495ec8fce1d1a94c2f9c2cc543af6c7af608fca5"
+  },
+  "QatlibQuantumCircuits.QuantumChip25.hadamard_sub_twice": {
+    "file": "QatlibQuantumCircuits/Papers/QuantumChip25/HadamardSubstitution.lean",
+    "module": "QatlibQuantumCircuits.Papers.QuantumChip25.HadamardSubstitution",
+    "note": "Repeating the unnormalized substitution twice restores both amplitudes with scale two.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuantumChip25"
+      }
+    ],
+    "statement": "theorem hadamard_sub_twice : ∀ (a b : ℂ),\n  QatlibQuantumCircuits.QuantumChip25.hadamardSub\n      (QatlibQuantumCircuits.QuantumChip25.hadamardSub (QatlibQuantumCircuits.QuantumChip25.qubit a b)) =\n    QatlibQuantumCircuits.QuantumChip25.qubit (2 * a) (2 * b)",
+    "statement_sha256": "39f3764465376c5bc75225d0d6eb41fbe37e4e35a3503f27002e53b62a93279e"
+  },
   "QatlibQuantumCircuits.QuantumModel21.positive_sum_kernel": {
     "file": "QatlibQuantumCircuits/Papers/QuantumModel21/PositiveSupport.lean",
     "module": "QatlibQuantumCircuits.Papers.QuantumModel21.PositiveSupport",
@@ -3822,6 +3934,54 @@
     "statement": "theorem split_entry : ∀ (m n : ℕ) {R : Type u_1} [inst : Zero R] [inst_1 : One R] (i : Fin m) (j : Fin n) (k : Fin (m * n)),\n  QatlibQuantumCircuits.QufiniteZx22.splitDim m n (i, j) k = if ↑k = ↑j + n * ↑i then 1 else 0",
     "statement_sha256": "c749de6acc313476a486b216c74b4abf8ddd7a6a51bd539941ab10ae07e44a56"
   },
+  "QatlibQuantumCircuits.QutritEuler17.euler_matrix": {
+    "file": "QatlibQuantumCircuits/Papers/QutritEuler17/ProjectiveEuler.lean",
+    "module": "QatlibQuantumCircuits.Papers.QutritEuler17.ProjectiveEuler",
+    "note": "Green, red and green produce a scalar multiple of the qutrit Fourier matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QutritEuler17"
+      }
+    ],
+    "statement": "theorem euler_matrix : QatlibQuantumCircuits.QutritEuler17.green * QatlibQuantumCircuits.QutritEuler17.red *\n    QatlibQuantumCircuits.QutritEuler17.green =\n  (1 + 2 * QatlibQuantumCircuits.QutritStab18.omega ^ 2) • QatlibQuantumCircuits.QutritStab18.hadamard",
+    "statement_sha256": "bcedafe643015cb4950f792d58c506498c05fd5af13bb86627239a4bf00d0209"
+  },
+  "QatlibQuantumCircuits.QutritEuler17.euler_scalar_ne_zero": {
+    "file": "QatlibQuantumCircuits/Papers/QutritEuler17/ProjectiveEuler.lean",
+    "module": "QatlibQuantumCircuits.Papers.QutritEuler17.ProjectiveEuler",
+    "note": "The scalar of the Euler decomposition is nonzero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QutritEuler17"
+      }
+    ],
+    "statement": "theorem euler_scalar_ne_zero : 1 + 2 * QatlibQuantumCircuits.QutritStab18.omega ^ 2 ≠ 0",
+    "statement_sha256": "8fe3ba3557e3323900bb4b4ae697d5e1a852322b3b8f29421012d600ab750879"
+  },
+  "QatlibQuantumCircuits.QutritEuler17.red_entries": {
+    "file": "QatlibQuantumCircuits/Papers/QutritEuler17/ProjectiveEuler.lean",
+    "module": "QatlibQuantumCircuits.Papers.QutritEuler17.ProjectiveEuler",
+    "note": "The red phase matrix has one diagonal and one off-diagonal coefficient.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QutritEuler17"
+      }
+    ],
+    "statement": "theorem red_entries : ∀ (i j : Fin 3),\n  QatlibQuantumCircuits.QutritEuler17.red i j =\n    if i = j then 1 + 2 * QatlibQuantumCircuits.QutritStab18.omega ^ 2\n    else 1 - QatlibQuantumCircuits.QutritStab18.omega ^ 2",
+    "statement_sha256": "8ff11e8fca97f49ad46fd13ccd199c3687c375ff0eddd583814665ad2a05613e"
+  },
   "QatlibQuantumCircuits.QutritNormal18.clock_shift": {
     "file": "QatlibQuantumCircuits/Papers/QutritNormal18/WeylPair.lean",
     "module": "QatlibQuantumCircuits.Papers.QutritNormal18.WeylPair",
@@ -3933,6 +4093,54 @@
     ],
     "statement": "theorem parameter_thresholds : ∀ (qubits gates : ℕ),\n  (QatlibQuantumCircuits.RandomSynth23.stateRequirement qubits ≤ 2 * gates ↔\n      (QatlibQuantumCircuits.RandomSynth23.stateRequirement qubits + 1) / 2 ≤ gates) ∧\n    (QatlibQuantumCircuits.RandomSynth23.unitaryRequirement qubits ≤ 4 * gates ↔\n        (QatlibQuantumCircuits.RandomSynth23.unitaryRequirement qubits + 3) / 4 ≤ gates) ∧\n      (QatlibQuantumCircuits.RandomSynth23.stateRequirement qubits ≤ 3 * gates ↔\n          (QatlibQuantumCircuits.RandomSynth23.stateRequirement qubits + 2) / 3 ≤ gates) ∧\n        (QatlibQuantumCircuits.RandomSynth23.unitaryRequirement qubits ≤ 6 * gates ↔\n          (QatlibQuantumCircuits.RandomSynth23.unitaryRequirement qubits + 5) / 6 ≤ gates)",
     "statement_sha256": "d237888d8d4dfff0ba55ae5766d3f46dca9c91f97136ac9e062cbe34c389e856"
+  },
+  "QatlibQuantumCircuits.RankWidth26.contraction_work_bound": {
+    "file": "QatlibQuantumCircuits/Papers/RankWidth26/CutContractionBound.lean",
+    "module": "QatlibQuantumCircuits.Papers.RankWidth26.CutContractionBound",
+    "note": "If all local widths are at most twice the rank bound, the total work sum is bounded by\nthe vertex count times four to that bound.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RankWidth26"
+      }
+    ],
+    "statement": "theorem contraction_work_bound : ∀ {V : Type u_1} [inst : Fintype V] (width : V → ℕ) (R : ℕ),\n  (∀ (v : V), width v ≤ 2 * R) → ∑ v, 2 ^ width v ≤ Fintype.card V * 4 ^ R",
+    "statement_sha256": "fc8f4a3a49678aaec61744578b25519139d5f7752ff6483590cc9628930d8397"
+  },
+  "QatlibQuantumCircuits.RankWidth26.cut_rank_transpose": {
+    "file": "QatlibQuantumCircuits/Papers/RankWidth26/CutContractionBound.lean",
+    "module": "QatlibQuantumCircuits.Papers.RankWidth26.CutContractionBound",
+    "note": "Changing which side of a cut indexes rows transposes its binary adjacency matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RankWidth26"
+      }
+    ],
+    "statement": "theorem cut_rank_transpose : ∀ {X : Type u_1} {Y : Type u_2} [inst : Fintype X] [inst_1 : Fintype Y] (A : Matrix X Y (ZMod 2)),\n  A.transpose.rank = A.rank",
+    "statement_sha256": "66926ab97e863a3051fc13e7594362865e9960bb7059d818f6ed2d717a39360b"
+  },
+  "QatlibQuantumCircuits.RankWidth26.trivalent_bound": {
+    "file": "QatlibQuantumCircuits/Papers/RankWidth26/CutContractionBound.lean",
+    "module": "QatlibQuantumCircuits.Papers.RankWidth26.CutContractionBound",
+    "note": "The trivalent width contribution is at most twice the cut-rank bound.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RankWidth26"
+      }
+    ],
+    "statement": "theorem trivalent_bound : ∀ {a b c R : ℕ}, a ≤ R → b ≤ R → min (a + b) (min (a + c) (b + c)) ≤ 2 * R",
+    "statement_sha256": "f4f1d69cece23e2f1e16df6546ae668f69fe1942fecd06e415ef77add0463216"
   },
   "QatlibQuantumCircuits.RedCard25.commute_bracket": {
     "file": "QatlibQuantumCircuits/Papers/RedCard25/BracketCentralizer.lean",
@@ -4205,6 +4413,54 @@
     ],
     "statement": "theorem responses_eq_iff_basis_words : ∀ {R : Type u_1} {I : Type u_2} [inst : CommSemiring R] [Finite I] {M : I → Type u_3}\n  [inst_2 : (i : I) → AddCommMonoid (M i)] [inst_3 : (i : I) → Module R (M i)] {O : Type u_4} [inst_4 : AddCommMonoid O]\n  [inst_5 : Module R O] {J : I → Type u_5} (basis : (i : I) → Module.Basis (J i) R (M i))\n  (left right : MultilinearMap R M O),\n  left = right ↔ ∀ (word : (i : I) → J i), (left fun i => (basis i) (word i)) = right fun i => (basis i) (word i)",
     "statement_sha256": "73cf6251d2f99dbf22e303f10e0afb91da4e7f05cd97c80459879ff4c2972488"
+  },
+  "QatlibQuantumCircuits.ShadedTangle19.crossing_flat": {
+    "file": "QatlibQuantumCircuits/Papers/ShadedTangle19/TwoStateCrossing.lean",
+    "module": "QatlibQuantumCircuits.Papers.ShadedTangle19.TwoStateCrossing",
+    "note": "Every entry of this crossing has the same modulus.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ShadedTangle19"
+      }
+    ],
+    "statement": "theorem crossing_flat : ∀ (scale : ℂ) (i j : Fin 2), ‖QatlibQuantumCircuits.ShadedTangle19.crossing scale i j‖ = ‖scale‖",
+    "statement_sha256": "f09944027aba0764bf31c5d838180f1bc40d8acd39b4222b0ff29b9aeb576305"
+  },
+  "QatlibQuantumCircuits.ShadedTangle19.crossing_gram": {
+    "file": "QatlibQuantumCircuits/Papers/ShadedTangle19/TwoStateCrossing.lean",
+    "module": "QatlibQuantumCircuits.Papers.ShadedTangle19.TwoStateCrossing",
+    "note": "With the Appendix A modulus, the two-state crossing is unitary in the sense required\nby the basic calculus.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ShadedTangle19"
+      }
+    ],
+    "statement": "theorem crossing_gram : ∀ (scale : ℂ),\n  ‖scale‖ = (√2)⁻¹ →\n    (QatlibQuantumCircuits.ShadedTangle19.crossing scale).conjTranspose *\n        QatlibQuantumCircuits.ShadedTangle19.crossing scale =\n      1",
+    "statement_sha256": "4ae9cf8b7c725b0a625693710ecb679f10d63533e99f68c5e4fabaf294be559d"
+  },
+  "QatlibQuantumCircuits.ShadedTangle19.crossing_transpose": {
+    "file": "QatlibQuantumCircuits/Papers/ShadedTangle19/TwoStateCrossing.lean",
+    "module": "QatlibQuantumCircuits.Papers.ShadedTangle19.TwoStateCrossing",
+    "note": "The crossing is self-transpose for any scalar.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ShadedTangle19"
+      }
+    ],
+    "statement": "theorem crossing_transpose : ∀ (scale : ℂ),\n  (QatlibQuantumCircuits.ShadedTangle19.crossing scale).transpose = QatlibQuantumCircuits.ShadedTangle19.crossing scale",
+    "statement_sha256": "d768484d5547e40c36d76491e240840548986dfdd4dcfcccd17d6eed9359f5e2"
   },
   "QatlibQuantumCircuits.SimpleStabZx17.nullary_pi_absorbs": {
     "file": "QatlibQuantumCircuits/Papers/SimpleStabZx17/ZeroScalar.lean",
@@ -4861,6 +5117,102 @@
     ],
     "statement": "theorem word_parity : ∀ {G : Type u_1} {S : Type u_2} [inst : Monoid G] (eval : S → G) (count : S → ℕ)\n  (parity : G →* Multiplicative (ZMod 2)),\n  (∀ (s : S), parity (eval s) = Multiplicative.ofAdd ↑(count s)) →\n    ∀ (word : List S), parity (List.map eval word).prod = Multiplicative.ofAdd ↑(List.map count word).sum",
     "statement_sha256": "bce9895d0cd9fdfd9d0c99e70cb8f933ac8689a6a5e95e29ae998a28a42d39ae"
+  },
+  "QatlibQuantumCircuits.UniversalZx17.lambda_commutes_with_phase": {
+    "file": "QatlibQuantumCircuits/Papers/UniversalZx17/LambdaComposition.lean",
+    "module": "QatlibQuantumCircuits.Papers.UniversalZx17.LambdaComposition",
+    "note": "The scalar box commutes with every one-input, one-output Z-phase, as in (L5).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "UniversalZx17"
+      }
+    ],
+    "statement": "theorem lambda_commutes_with_phase : ∀ (a z : ℂ),\n  QatlibQuantumCircuits.UniversalZx17.lambdaBox a * QatlibQuantumCircuits.UniversalZx17.lambdaBox z =\n    QatlibQuantumCircuits.UniversalZx17.lambdaBox z * QatlibQuantumCircuits.UniversalZx17.lambdaBox a",
+    "statement_sha256": "7792afdf7572016b52256c7d08395ae616961338a580d94c8a02bd481d03a394"
+  },
+  "QatlibQuantumCircuits.UniversalZx17.lambda_mul": {
+    "file": "QatlibQuantumCircuits/Papers/UniversalZx17/LambdaComposition.lean",
+    "module": "QatlibQuantumCircuits.Papers.UniversalZx17.LambdaComposition",
+    "note": "Sequential lambda boxes multiply their labels, as in (L4).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "UniversalZx17"
+      }
+    ],
+    "statement": "theorem lambda_mul : ∀ (a b : ℂ),\n  QatlibQuantumCircuits.UniversalZx17.lambdaBox a * QatlibQuantumCircuits.UniversalZx17.lambdaBox b =\n    QatlibQuantumCircuits.UniversalZx17.lambdaBox (a * b)",
+    "statement_sha256": "d19757110ab37106f6b2cf48dc8fc5ab09e818de05e78028f29b7f69713513d4"
+  },
+  "QatlibQuantumCircuits.UniversalZx17.lambda_one": {
+    "file": "QatlibQuantumCircuits/Papers/UniversalZx17/LambdaComposition.lean",
+    "module": "QatlibQuantumCircuits.Papers.UniversalZx17.LambdaComposition",
+    "note": "A box labelled one has identity semantics, as in (L3).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "UniversalZx17"
+      }
+    ],
+    "statement": "theorem lambda_one : QatlibQuantumCircuits.UniversalZx17.lambdaBox 1 = 1",
+    "statement_sha256": "3de695226f7d3caed8c5a921735c2d5f6ba79484e0e9f29c1ba588d68d78787d"
+  },
+  "QatlibQuantumCircuits.VyZx22.proportional_compose": {
+    "file": "QatlibQuantumCircuits/Papers/VyZx22/ProportionalSemantics.lean",
+    "module": "QatlibQuantumCircuits.Papers.VyZx22.ProportionalSemantics",
+    "note": "Vertical composition of blocks respects proportionality.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "VyZx22"
+      }
+    ],
+    "statement": "theorem proportional_compose : ∀ {X : Type u_1} {Y : Type u_2} {Z : Type u_3} [inst : Fintype Y] {A A' : Matrix Y X ℂ} {B B' : Matrix Z Y ℂ},\n  QatlibQuantumCircuits.VyZx22.Proportional A A' →\n    QatlibQuantumCircuits.VyZx22.Proportional B B' → QatlibQuantumCircuits.VyZx22.Proportional (B * A) (B' * A')",
+    "statement_sha256": "b38018ae1488b8916e1ba290b2116cc7fbb3659bfe337d1ea9c069f4c850fc85"
+  },
+  "QatlibQuantumCircuits.VyZx22.proportional_equivalence": {
+    "file": "QatlibQuantumCircuits/Papers/VyZx22/ProportionalSemantics.lean",
+    "module": "QatlibQuantumCircuits.Papers.VyZx22.ProportionalSemantics",
+    "note": "Proportional matrix semantics is an equivalence relation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "VyZx22"
+      }
+    ],
+    "statement": "theorem proportional_equivalence : ∀ {X : Type u_1} {Y : Type u_2}, Equivalence QatlibQuantumCircuits.VyZx22.Proportional",
+    "statement_sha256": "d95719dc61747800755dc88323c261f079424eee6ce7444423174d48192b211d"
+  },
+  "QatlibQuantumCircuits.VyZx22.proportional_stack": {
+    "file": "QatlibQuantumCircuits/Papers/VyZx22/ProportionalSemantics.lean",
+    "module": "QatlibQuantumCircuits.Papers.VyZx22.ProportionalSemantics",
+    "note": "Tensor stacking of blocks respects proportionality.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "VyZx22"
+      }
+    ],
+    "statement": "theorem proportional_stack : ∀ {X : Type u_1} {Y : Type u_2} {U : Type u_3} {V : Type u_4} {A A' : Matrix Y X ℂ} {B B' : Matrix V U ℂ},\n  QatlibQuantumCircuits.VyZx22.Proportional A A' →\n    QatlibQuantumCircuits.VyZx22.Proportional B B' →\n      QatlibQuantumCircuits.VyZx22.Proportional (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A B)\n        (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A' B')",
+    "statement_sha256": "d11012585a8b792bb9be690a8a4eef7fe14d4d9814a38272d6052c588b5badef"
   },
   "QatlibQuantumCircuits.WelchDiag14.entangle_adjacent": {
     "file": "QatlibQuantumCircuits/Papers/WelchDiag14/IntervalEntangler.lean",

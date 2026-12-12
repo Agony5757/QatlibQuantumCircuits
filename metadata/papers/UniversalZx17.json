@@ -1,0 +1,122 @@
+{
+  "id": "UniversalZx17",
+  "cite_key": "UniversalZx17",
+  "title": "A universal completion of the ZX-calculus",
+  "authors": [
+    "Kang Feng Ng",
+    "Quanlong Wang"
+  ],
+  "year": "2017",
+  "arxiv_id": "1706.09877",
+  "summary": "Completes the pure qubit ZX calculus using translations to and from ZW.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1706.09877v1",
+    "version": "v1",
+    "sha256": "d4a281b067f6fc39a08593b401a80dd1c4c322d7513a61471150c177c70acb7a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Figure 2, lambda box rules (L3)–(L5)",
+      "statement": "The unit lambda box is neutral, sequential lambda boxes multiply, and a green phase commutes with the box.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Lemmas 4.1–4.3 and the universal completeness theorem",
+      "statement": "The source gives mutually sound translations and the deduction of all valid graphical equalities.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.UniversalZx17.lambda_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "The unit label gives identity in the finite computational basis."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.UniversalZx17.lambda_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Composition is the box with the product label."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.UniversalZx17.lambda_commutes_with_phase",
+      "claims": [
+        "c001"
+      ],
+      "note": "The diagonal composition law extends to any complex phase label and shows commutation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The unit lambda box is neutral, sequential lambda boxes multiply, and a green phase commutes with the box. The source gives mutually sound translations and the deduction of all valid graphical equalities.",
+      "boundary": "§2, Figure 2, lambda box rules (L3)–(L5). The unit label gives identity in the finite computational basis. Composition is the box with the product label. The diagonal composition law extends to any complex phase label and shows commutation. Lemmas 4.1–4.3 and the universal completeness theorem. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalZx17.lambda_commutes_with_phase",
+          "coverage": "full",
+          "note": "The diagonal composition law extends to any complex phase label and shows commutation."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalZx17.lambda_mul",
+          "coverage": "full",
+          "note": "Composition is the box with the product label."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalZx17.lambda_one",
+          "coverage": "full",
+          "note": "The unit label gives identity in the finite computational basis."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The selected source concerns completeness and rule derivation, without an asymptotic performance bound."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The unit lambda box is neutral, sequential lambda boxes multiply, and a green phase commutes with the box. The source gives mutually sound translations and the deduction of all valid graphical equalities.",
+      "boundary": "§2, Figure 2, lambda box rules (L3)–(L5). The unit label gives identity in the finite computational basis. Composition is the box with the product label. The diagonal composition law extends to any complex phase label and shows commutation. Lemmas 4.1–4.3 and the universal completeness theorem. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalZx17.lambda_commutes_with_phase",
+          "coverage": "full",
+          "note": "The diagonal composition law extends to any complex phase label and shows commutation."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalZx17.lambda_mul",
+          "coverage": "full",
+          "note": "Composition is the box with the product label."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalZx17.lambda_one",
+          "coverage": "full",
+          "note": "The unit label gives identity in the finite computational basis."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The completeness result does not prescribe gate or hardware costs."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "604a8d1aa52c992cc13aacf7b40a0564cfa01d1b"
+  }
+}

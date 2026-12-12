@@ -1,0 +1,95 @@
+{
+  "paper_id": "Quantify20",
+  "source_sha256": "212253d3101e91c3b6906f89444afc7a49d17a2713baab4abd8bb626f93991e7",
+  "library_commit": "604a8d1aa52c992cc13aacf7b40a0564cfa01d1b",
+  "consumer": "verification/Batch22Consumer.lean",
+  "source_version": "2007.10893v1",
+  "dimensions": {
+    "math": {
+      "target": "Two identical adjacent CNOT gates cancel and removing the pair reduces the CNOT count. The paper gives example data for transpilation, optimized metrics and verification of quantum circuit designs.",
+      "boundary": "§III.C, CancelCNOT and count. The ordered CNOT circuit parity is unchanged by deleting two adjacent copies in a word with arbitrary fixed context. The count decreases by exactly two in that CNOT word. The flag optimizer and scheduling context remain open. §§III–IV, wider circuit verification and resource analysis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.Quantify20.cancel_adjacent_cnot": {
+              "coverage": "restricted",
+              "note": "The ordered CNOT circuit parity is unchanged by deleting two adjacent copies in a word with arbitrary fixed context."
+            },
+            "QatlibQuantumCircuits.Quantify20.cancel_adjacent_cnot_count": {
+              "coverage": "restricted",
+              "note": "The count decreases by exactly two in that CNOT word. The flag optimizer and scheduling context remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper gives example data for transpilation, optimized metrics and verification of quantum circuit designs.",
+      "boundary": "§§III–IV, wider circuit verification and resource analysis. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Two identical adjacent CNOT gates cancel and removing the pair reduces the CNOT count. The paper gives example data for transpilation, optimized metrics and verification of quantum circuit designs.",
+      "boundary": "§III.C, CancelCNOT and count. The ordered CNOT circuit parity is unchanged by deleting two adjacent copies in a word with arbitrary fixed context. The count decreases by exactly two in that CNOT word. The flag optimizer and scheduling context remain open. §§III–IV, wider circuit verification and resource analysis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.Quantify20.cancel_adjacent_cnot": {
+              "coverage": "restricted",
+              "note": "The ordered CNOT circuit parity is unchanged by deleting two adjacent copies in a word with arbitrary fixed context."
+            },
+            "QatlibQuantumCircuits.Quantify20.cancel_adjacent_cnot_count": {
+              "coverage": "restricted",
+              "note": "The count decreases by exactly two in that CNOT word. The flag optimizer and scheduling context remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Two identical adjacent CNOT gates cancel and removing the pair reduces the CNOT count. The paper gives example data for transpilation, optimized metrics and verification of quantum circuit designs.",
+      "boundary": "§III.C, CancelCNOT and count. The ordered CNOT circuit parity is unchanged by deleting two adjacent copies in a word with arbitrary fixed context. The count decreases by exactly two in that CNOT word. The flag optimizer and scheduling context remain open. §§III–IV, wider circuit verification and resource analysis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.Quantify20.cancel_adjacent_cnot": {
+              "coverage": "restricted",
+              "note": "The ordered CNOT circuit parity is unchanged by deleting two adjacent copies in a word with arbitrary fixed context."
+            },
+            "QatlibQuantumCircuits.Quantify20.cancel_adjacent_cnot_count": {
+              "coverage": "restricted",
+              "note": "The count decreases by exactly two in that CNOT word. The flag optimizer and scheduling context remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

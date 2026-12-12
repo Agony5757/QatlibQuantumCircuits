@@ -1,0 +1,75 @@
+{
+  "paper_id": "ShadedTangle19",
+  "source_sha256": "30a7d36d2b533d457bee8a6a611e5880a1a00fd8f7644bb7f89d494a3e31e083",
+  "library_commit": "604a8d1aa52c992cc13aacf7b40a0564cfa01d1b",
+  "consumer": "verification/Batch22Consumer.lean",
+  "source_version": "1805.01540v2",
+  "dimensions": {
+    "math": {
+      "target": "The basic crossing condition is a self-transpose Hadamard matrix, with a two-state family displayed in the appendix. The source relates isotopy to equivalence of quantum procedures and classifies algebraic conditions for crossings.",
+      "boundary": "Theorem 2.2 and Appendix A, a two-state symmetric crossing. The explicit two-state Potts matrix family is self-transpose. Its entries have uniform modulus. The specified modulus makes the columns orthonormal. The classification and extended Reidemeister identities remain open. Theorems 2.1–2.3 and circuit examples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ShadedTangle19.crossing_transpose": {
+              "coverage": "restricted",
+              "note": "The explicit two-state Potts matrix family is self-transpose."
+            },
+            "QatlibQuantumCircuits.ShadedTangle19.crossing_flat": {
+              "coverage": "restricted",
+              "note": "Its entries have uniform modulus."
+            },
+            "QatlibQuantumCircuits.ShadedTangle19.crossing_gram": {
+              "coverage": "restricted",
+              "note": "The specified modulus makes the columns orthonormal. The classification and extended Reidemeister identities remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The criteria and examples concern exact semantics without asymptotic complexity.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The basic crossing condition is a self-transpose Hadamard matrix, with a two-state family displayed in the appendix. The source relates isotopy to equivalence of quantum procedures and classifies algebraic conditions for crossings.",
+      "boundary": "Theorem 2.2 and Appendix A, a two-state symmetric crossing. The explicit two-state Potts matrix family is self-transpose. Its entries have uniform modulus. The specified modulus makes the columns orthonormal. The classification and extended Reidemeister identities remain open. Theorems 2.1–2.3 and circuit examples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ShadedTangle19.crossing_transpose": {
+              "coverage": "restricted",
+              "note": "The explicit two-state Potts matrix family is self-transpose."
+            },
+            "QatlibQuantumCircuits.ShadedTangle19.crossing_flat": {
+              "coverage": "restricted",
+              "note": "Its entries have uniform modulus."
+            },
+            "QatlibQuantumCircuits.ShadedTangle19.crossing_gram": {
+              "coverage": "restricted",
+              "note": "The specified modulus makes the columns orthonormal. The classification and extended Reidemeister identities remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The crossing criterion and procedure equalities do not specify resource estimates.",
+      "claims": {}
+    }
+  }
+}

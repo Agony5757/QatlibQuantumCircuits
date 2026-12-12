@@ -1,0 +1,162 @@
+{
+  "id": "RankWidth26",
+  "cite_key": "RankWidth26",
+  "title": "Efficient Classical Simulation of Low-Rank-Width Quantum Circuits Using ZX-Calculus",
+  "authors": [
+    "Fedor Kuyanov",
+    "Aleks Kissinger"
+  ],
+  "year": "2026",
+  "arxiv_id": "2603.06764",
+  "summary": "Uses rank-width to control classical contraction of graph-like ZX diagrams.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2603.06764v2",
+    "version": "v2",
+    "sha256": "4a7f2605f2de3f8f438165aa23725508146bc69156141272e4dd3f1dc54b7c2b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definition 2.4, Proposition 4.1 and Corollary 4.1",
+      "statement": "Binary cut rank is symmetric in the sides, and the flops sum is bounded by the number of tree vertices times four to the width.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Actual contraction, simulation via rank decomposition, and benchmarks",
+      "statement": "The paper constructs contractions and analyzes their running time and performance on circuits.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RankWidth26.cut_rank_transpose",
+      "claims": [
+        "c001"
+      ],
+      "note": "Transposing the finite binary adjacency submatrix preserves the cut rank."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RankWidth26.trivalent_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "The local minimum of the pairwise cut-rank sums is at most twice the common cut-rank bound."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RankWidth26.contraction_work_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact finite workload model is bounded by the vertex count times four to the rank bound. The graph contraction algorithm and asymptotic comparison of classical simulators remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Binary cut rank is symmetric in the sides, and the flops sum is bounded by the number of tree vertices times four to the width. The paper constructs contractions and analyzes their running time and performance on circuits.",
+      "boundary": "Definition 2.4, Proposition 4.1 and Corollary 4.1. Transposing the finite binary adjacency submatrix preserves the cut rank. The local minimum of the pairwise cut-rank sums is at most twice the common cut-rank bound. The exact finite workload model is bounded by the vertex count times four to the rank bound. The graph contraction algorithm and asymptotic comparison of classical simulators remain open. Actual contraction, simulation via rank decomposition, and benchmarks. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RankWidth26.contraction_work_bound",
+          "coverage": "restricted",
+          "note": "The exact finite workload model is bounded by the vertex count times four to the rank bound. The graph contraction algorithm and asymptotic comparison of classical simulators remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RankWidth26.cut_rank_transpose",
+          "coverage": "restricted",
+          "note": "Transposing the finite binary adjacency submatrix preserves the cut rank."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RankWidth26.trivalent_bound",
+          "coverage": "restricted",
+          "note": "The local minimum of the pairwise cut-rank sums is at most twice the common cut-rank bound."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Binary cut rank is symmetric in the sides, and the flops sum is bounded by the number of tree vertices times four to the width. The paper constructs contractions and analyzes their running time and performance on circuits.",
+      "boundary": "Definition 2.4, Proposition 4.1 and Corollary 4.1. Transposing the finite binary adjacency submatrix preserves the cut rank. The local minimum of the pairwise cut-rank sums is at most twice the common cut-rank bound. The exact finite workload model is bounded by the vertex count times four to the rank bound. The graph contraction algorithm and asymptotic comparison of classical simulators remain open. Actual contraction, simulation via rank decomposition, and benchmarks. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RankWidth26.contraction_work_bound",
+          "coverage": "restricted",
+          "note": "The exact finite workload model is bounded by the vertex count times four to the rank bound. The graph contraction algorithm and asymptotic comparison of classical simulators remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RankWidth26.cut_rank_transpose",
+          "coverage": "restricted",
+          "note": "Transposing the finite binary adjacency submatrix preserves the cut rank."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RankWidth26.trivalent_bound",
+          "coverage": "restricted",
+          "note": "The local minimum of the pairwise cut-rank sums is at most twice the common cut-rank bound."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Binary cut rank is symmetric in the sides, and the flops sum is bounded by the number of tree vertices times four to the width. The paper constructs contractions and analyzes their running time and performance on circuits.",
+      "boundary": "Definition 2.4, Proposition 4.1 and Corollary 4.1. Transposing the finite binary adjacency submatrix preserves the cut rank. The local minimum of the pairwise cut-rank sums is at most twice the common cut-rank bound. The exact finite workload model is bounded by the vertex count times four to the rank bound. The graph contraction algorithm and asymptotic comparison of classical simulators remain open. Actual contraction, simulation via rank decomposition, and benchmarks. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RankWidth26.contraction_work_bound",
+          "coverage": "restricted",
+          "note": "The exact finite workload model is bounded by the vertex count times four to the rank bound. The graph contraction algorithm and asymptotic comparison of classical simulators remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RankWidth26.cut_rank_transpose",
+          "coverage": "restricted",
+          "note": "Transposing the finite binary adjacency submatrix preserves the cut rank."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RankWidth26.trivalent_bound",
+          "coverage": "restricted",
+          "note": "The local minimum of the pairwise cut-rank sums is at most twice the common cut-rank bound."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Binary cut rank is symmetric in the sides, and the flops sum is bounded by the number of tree vertices times four to the width. The paper constructs contractions and analyzes their running time and performance on circuits.",
+      "boundary": "Definition 2.4, Proposition 4.1 and Corollary 4.1. Transposing the finite binary adjacency submatrix preserves the cut rank. The local minimum of the pairwise cut-rank sums is at most twice the common cut-rank bound. The exact finite workload model is bounded by the vertex count times four to the rank bound. The graph contraction algorithm and asymptotic comparison of classical simulators remain open. Actual contraction, simulation via rank decomposition, and benchmarks. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RankWidth26.contraction_work_bound",
+          "coverage": "restricted",
+          "note": "The exact finite workload model is bounded by the vertex count times four to the rank bound. The graph contraction algorithm and asymptotic comparison of classical simulators remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RankWidth26.cut_rank_transpose",
+          "coverage": "restricted",
+          "note": "Transposing the finite binary adjacency submatrix preserves the cut rank."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RankWidth26.trivalent_bound",
+          "coverage": "restricted",
+          "note": "The local minimum of the pairwise cut-rank sums is at most twice the common cut-rank bound."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "604a8d1aa52c992cc13aacf7b40a0564cfa01d1b"
+  }
+}

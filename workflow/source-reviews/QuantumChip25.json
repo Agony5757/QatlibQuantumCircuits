@@ -1,0 +1,81 @@
+{
+  "paper_id": "QuantumChip25",
+  "source_sha256": "741b0bdb94979b36ae46f5e2d4903c471ec9e2dcea048cc78f45b372d95b10d2",
+  "library_commit": "604a8d1aa52c992cc13aacf7b40a0564cfa01d1b",
+  "consumer": "verification/Batch22Consumer.lean",
+  "source_version": "2503.10054v1",
+  "dimensions": {
+    "math": {
+      "target": "The computational-variable substitution for the Hadamard produces the unnormalized coefficient transform. The paper describes validation workflows and studies their design and computational costs.",
+      "boundary": "§II.A and Figure 1, Hadamard substitutions. A genuine multivariate-polynomial homomorphism realizes the two formal basis substitutions and transforms the two amplitudes by their sum and difference. The same substitution twice gives both original amplitudes with factor two, the expected unnormalized scale. Hierarchical circuit modeling, implementation and complexity analysis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.QuantumChip25.hadamard_sub_qubit": {
+              "coverage": "full",
+              "note": "A genuine multivariate-polynomial homomorphism realizes the two formal basis substitutions and transforms the two amplitudes by their sum and difference."
+            },
+            "QatlibQuantumCircuits.QuantumChip25.hadamard_sub_twice": {
+              "coverage": "full",
+              "note": "The same substitution twice gives both original amplitudes with factor two, the expected unnormalized scale."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper describes validation workflows and studies their design and computational costs.",
+      "boundary": "Hierarchical circuit modeling, implementation and complexity analysis. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The computational-variable substitution for the Hadamard produces the unnormalized coefficient transform. The paper describes validation workflows and studies their design and computational costs.",
+      "boundary": "§II.A and Figure 1, Hadamard substitutions. A genuine multivariate-polynomial homomorphism realizes the two formal basis substitutions and transforms the two amplitudes by their sum and difference. The same substitution twice gives both original amplitudes with factor two, the expected unnormalized scale. Hierarchical circuit modeling, implementation and complexity analysis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.QuantumChip25.hadamard_sub_qubit": {
+              "coverage": "full",
+              "note": "A genuine multivariate-polynomial homomorphism realizes the two formal basis substitutions and transforms the two amplitudes by their sum and difference."
+            },
+            "QatlibQuantumCircuits.QuantumChip25.hadamard_sub_twice": {
+              "coverage": "full",
+              "note": "The same substitution twice gives both original amplitudes with factor two, the expected unnormalized scale."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper describes validation workflows and studies their design and computational costs.",
+      "boundary": "Hierarchical circuit modeling, implementation and complexity analysis. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
