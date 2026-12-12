@@ -797,6 +797,27 @@
     "title": "Equivalence Checking of Dynamic Quantum Circuits",
     "year": "2021"
   },
+  "DynamicGroup25": {
+    "arxiv_id": "2507.14434",
+    "authors": [
+      "Kai Chen",
+      "Wen Liu",
+      "GuoSheng Xu",
+      "Yangzhi Li",
+      "Maoduo Li",
+      "Shouli He"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/DynamicGroup25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.DynamicGroup25.SubcircuitReplacement"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Quantum Circuit Optimization Based on Dynamic Grouping and ZX-Calculus for Reducing 2-Qubit Gate Count",
+    "year": "2025"
+  },
   "EigenLogic17": {
     "arxiv_id": "1703.10788",
     "authors": [
@@ -1690,6 +1711,22 @@
     "title": "Optimal synthesis of multivalued quantum circuit",
     "year": "2015"
   },
+  "NearOptimal18": {
+    "arxiv_id": "1812.09114",
+    "authors": [
+      "Renaud Vilmart"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/NearOptimal18.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.NearOptimal18.HadamardEuler"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A Near-Optimal Axiomatisation of ZX-Calculus for Pure Qubit Quantum Mechanics",
+    "year": "2018"
+  },
   "NeuralPhase25": {
     "arxiv_id": "2504.15990",
     "authors": [
@@ -1707,6 +1744,25 @@
     "supplemental_results": 0,
     "theorems": 2,
     "title": "Making Neural Networks More Suitable for Approximate Clifford+T Circuit Synthesis",
+    "year": "2025"
+  },
+  "NoisyApprox25": {
+    "arxiv_id": "2503.10340",
+    "authors": [
+      "Mingyu Huang",
+      "Ji Guan",
+      "Wang Fang",
+      "Mingsheng Ying"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/NoisyApprox25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.NoisyApprox25.TensorRealignment"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Approximation Methods for Simulation and Equivalence Checking of Noisy Quantum Circuits",
     "year": "2025"
   },
   "NoisyCnot24": {
@@ -1765,6 +1821,23 @@
     "theorems": 3,
     "title": "Optimizing the non-Clifford-count in unitary synthesis using Reinforcement Learning",
     "year": "2025"
+  },
+  "NonlocalEq22": {
+    "arxiv_id": "2105.02634",
+    "authors": [
+      "Weixiao Sun",
+      "Zhaohui Wei"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/NonlocalEq22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.NonlocalEq22.EntangledTransfer"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Equivalence checking of quantum circuits by nonlocality",
+    "year": "2022"
   },
   "OneQubitZx15": {
     "arxiv_id": "1412.8553",
@@ -2132,6 +2205,38 @@
     "supplemental_results": 0,
     "theorems": 2,
     "title": "Qsyn: A Developer-Friendly Quantum Circuit Synthesis Framework for NISQ Era and Beyond",
+    "year": "2024"
+  },
+  "QuantumModel21": {
+    "arxiv_id": "2104.11359",
+    "authors": [
+      "Mingsheng Ying"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/QuantumModel21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QuantumModel21.PositiveSupport"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Model Checking for Verification of Quantum Circuits",
+    "year": "2021"
+  },
+  "QubitWidth24": {
+    "arxiv_id": "2407.10171",
+    "authors": [
+      "Vivien Vandaele"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/QubitWidth24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QubitWidth24.CutBoundary"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Qubit-count optimization using ZX-calculus",
     "year": "2024"
   },
   "QuditGadget25": {
@@ -2798,6 +2903,23 @@
     "title": "Reducing T Gates with Unitary Synthesis",
     "year": "2026"
   },
+  "TriangleZx19": {
+    "arxiv_id": "1804.03084",
+    "authors": [
+      "Renaud Vilmart"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.4204/eptcs.287.18",
+    "file": "metadata/papers/TriangleZx19.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.TriangleZx19.TriangleComposition"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A ZX-Calculus with Triangles for Toffoli-Hadamard, Clifford+T, and Beyond",
+    "year": "2019"
+  },
   "TwoQExact26": {
     "arxiv_id": "2601.19166",
     "authors": [
@@ -2980,6 +3102,23 @@
     "theorems": 2,
     "title": "ZX-Flow: A Flexible Criterion for Deterministic Computation with ZX-Diagrams",
     "year": "2026"
+  },
+  "ZxScalars15": {
+    "arxiv_id": "1507.03854",
+    "authors": [
+      "Miriam Backens"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.4204/eptcs.195.2",
+    "file": "metadata/papers/ZxScalars15.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ZxScalars15.StarScalar"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Making the stabilizer ZX-calculus complete for scalars",
+    "year": "2015"
   },
   "ZxThesis23": {
     "arxiv_id": "2209.14894",

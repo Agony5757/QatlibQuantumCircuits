@@ -1,0 +1,89 @@
+{
+  "paper_id": "NonlocalEq22",
+  "source_sha256": "5382d7723b190a5d62b8b171e5f1c9c87d647f6c76e1aaa8a2f30f06dfc2e8a7",
+  "library_commit": "d2fd17a8e479097c630d40db561ba199493150b5",
+  "consumer": "verification/Batch21Consumer.lean",
+  "source_version": "2105.02634v2",
+  "dimensions": {
+    "math": {
+      "target": "Moving a local operator across the maximally entangled state transposes it and explains how a conjugate unitary pair fixes that state. The source derives the nonlocality witness and distance bounds and analyzes protocol cost.",
+      "boundary": "Theorem 1 and preceding correlator computation. The tensor action equals vectorization of the product with a transpose for any two complex matrices on an equal finite basis. The conjugate tensor partner and a right adjoint inverse make the unnormalized entangled ket invariant. Ket equality is equivalent to an exact identity for the transferred matrix product. Bell operator and statistical protocol bounds remain open. Theorems 1–3, nonlocality, approximation and resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NonlocalEq22.act_on_entangled_ket": {
+              "coverage": "restricted",
+              "note": "The tensor action equals vectorization of the product with a transpose for any two complex matrices on an equal finite basis."
+            },
+            "QatlibQuantumCircuits.NonlocalEq22.conjugate_action_fixes_ket": {
+              "coverage": "restricted",
+              "note": "The conjugate tensor partner and a right adjoint inverse make the unnormalized entangled ket invariant."
+            },
+            "QatlibQuantumCircuits.NonlocalEq22.entangled_ket_fixed_iff": {
+              "coverage": "restricted",
+              "note": "Ket equality is equivalent to an exact identity for the transferred matrix product. Bell operator and statistical protocol bounds remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source derives the nonlocality witness and distance bounds and analyzes protocol cost.",
+      "boundary": "Theorems 1–3, nonlocality, approximation and resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Moving a local operator across the maximally entangled state transposes it and explains how a conjugate unitary pair fixes that state. The source derives the nonlocality witness and distance bounds and analyzes protocol cost.",
+      "boundary": "Theorem 1 and preceding correlator computation. The tensor action equals vectorization of the product with a transpose for any two complex matrices on an equal finite basis. The conjugate tensor partner and a right adjoint inverse make the unnormalized entangled ket invariant. Ket equality is equivalent to an exact identity for the transferred matrix product. Bell operator and statistical protocol bounds remain open. Theorems 1–3, nonlocality, approximation and resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NonlocalEq22.act_on_entangled_ket": {
+              "coverage": "restricted",
+              "note": "The tensor action equals vectorization of the product with a transpose for any two complex matrices on an equal finite basis."
+            },
+            "QatlibQuantumCircuits.NonlocalEq22.conjugate_action_fixes_ket": {
+              "coverage": "restricted",
+              "note": "The conjugate tensor partner and a right adjoint inverse make the unnormalized entangled ket invariant."
+            },
+            "QatlibQuantumCircuits.NonlocalEq22.entangled_ket_fixed_iff": {
+              "coverage": "restricted",
+              "note": "Ket equality is equivalent to an exact identity for the transferred matrix product. Bell operator and statistical protocol bounds remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source derives the nonlocality witness and distance bounds and analyzes protocol cost.",
+      "boundary": "Theorems 1–3, nonlocality, approximation and resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

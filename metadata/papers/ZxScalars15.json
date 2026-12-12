@@ -1,0 +1,105 @@
+{
+  "id": "ZxScalars15",
+  "cite_key": "ZxScalars15",
+  "title": "Making the stabilizer ZX-calculus complete for scalars",
+  "authors": [
+    "Miriam Backens"
+  ],
+  "year": "2015",
+  "arxiv_id": "1507.03854",
+  "doi": "10.4204/eptcs.195.2",
+  "summary": "Makes the stabilizer ZX calculus complete with exact scalar factors.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1507.03854v2",
+    "version": "v2",
+    "sha256": "b39bbbf2fc59daba1d476fb519a2578d25ebfd2a518d20c5824cc539835c44e8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definition 2, Lemma 3 and Eq. (11), the scalar star",
+      "statement": "The star node has scalar one half and cancels the closed zero-phase green spider.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 8, 14 and 16, scalar normal forms and completeness",
+      "statement": "The paper derives the scalar normal forms and completeness of the scaled stabilizer calculus including zero diagrams.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ZxScalars15.star_cancels_closed_spider",
+      "claims": [
+        "c001"
+      ],
+      "note": "The given value of the star times the interpreted closed spider equals one."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ZxScalars15.cancel_scalar_powers",
+      "claims": [
+        "c001"
+      ],
+      "note": "The same cancellation law holds for any equal number of copies."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The star node has scalar one half and cancels the closed zero-phase green spider. The paper derives the scalar normal forms and completeness of the scaled stabilizer calculus including zero diagrams.",
+      "boundary": "Definition 2, Lemma 3 and Eq. (11), the scalar star. The given value of the star times the interpreted closed spider equals one. The same cancellation law holds for any equal number of copies. Theorems 8, 14 and 16, scalar normal forms and completeness. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxScalars15.cancel_scalar_powers",
+          "coverage": "full",
+          "note": "The same cancellation law holds for any equal number of copies."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxScalars15.star_cancels_closed_spider",
+          "coverage": "full",
+          "note": "The given value of the star times the interpreted closed spider equals one."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source proves scalar completeness without an asymptotic performance bound."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The star node has scalar one half and cancels the closed zero-phase green spider. The paper derives the scalar normal forms and completeness of the scaled stabilizer calculus including zero diagrams.",
+      "boundary": "Definition 2, Lemma 3 and Eq. (11), the scalar star. The given value of the star times the interpreted closed spider equals one. The same cancellation law holds for any equal number of copies. Theorems 8, 14 and 16, scalar normal forms and completeness. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ZxScalars15.cancel_scalar_powers",
+          "coverage": "full",
+          "note": "The same cancellation law holds for any equal number of copies."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ZxScalars15.star_cancels_closed_spider",
+          "coverage": "full",
+          "note": "The given value of the star times the interpreted closed spider equals one."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The scalar rewrite and completeness results give no resource measure."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d2fd17a8e479097c630d40db561ba199493150b5"
+  }
+}

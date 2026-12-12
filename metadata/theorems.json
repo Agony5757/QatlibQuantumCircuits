@@ -1262,6 +1262,38 @@
     "statement": "theorem ensembleMap_comp : ∀ {I : Type u_1} {J : Type u_2} {X : Type u_3} {Y : Type u_4} {Z : Type u_5} [inst : Fintype I] [inst_1 : Fintype J]\n  [inst_2 : Fintype X] [inst_3 : Fintype Y] [inst_4 : Fintype Z] (A : I → Matrix Y X ℂ) (B : J → Matrix Z Y ℂ)\n  (ρ : Matrix X X ℂ),\n  QatlibQuantumCircuits.DynamicEquiv21.ensembleMap B (QatlibQuantumCircuits.DynamicEquiv21.ensembleMap A ρ) =\n    QatlibQuantumCircuits.DynamicEquiv21.ensembleMap (fun ji => B ji.1 * A ji.2) ρ",
     "statement_sha256": "9391ac4e11e72de39f1ae1efd618af365171526cbae77d36c97af23afe2d0b46"
   },
+  "QatlibQuantumCircuits.DynamicGroup25.replace_count_nonincreasing": {
+    "file": "QatlibQuantumCircuits/Papers/DynamicGroup25/SubcircuitReplacement.lean",
+    "module": "QatlibQuantumCircuits.Papers.DynamicGroup25.SubcircuitReplacement",
+    "note": "If the substitute has no more counted gates, neither does the surrounding concatenation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DynamicGroup25"
+      }
+    ],
+    "statement": "theorem replace_count_nonincreasing : ∀ {Gate : Type u_1} (twoQubit : Gate → Bool) (before old new after : List Gate),\n  List.countP twoQubit new ≤ List.countP twoQubit old →\n    List.countP twoQubit (before ++ new ++ after) ≤ List.countP twoQubit (before ++ old ++ after)",
+    "statement_sha256": "ed042035b0496f648220129cff1a2cbb1d33a4f503ff582e1c940210b524191a"
+  },
+  "QatlibQuantumCircuits.DynamicGroup25.replace_preserves_run": {
+    "file": "QatlibQuantumCircuits/Papers/DynamicGroup25/SubcircuitReplacement.lean",
+    "module": "QatlibQuantumCircuits.Papers.DynamicGroup25.SubcircuitReplacement",
+    "note": "Substituting an equivalent subcircuit preserves the interpretation with any fixed\nprefix and suffix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DynamicGroup25"
+      }
+    ],
+    "statement": "theorem replace_preserves_run : ∀ {Gate : Type u_1} {Sem : Type u_2} [inst : Monoid Sem] (gateMap : Gate → Sem) (before old new after : List Gate),\n  QatlibQuantumCircuits.DynamicGroup25.run gateMap new = QatlibQuantumCircuits.DynamicGroup25.run gateMap old →\n    QatlibQuantumCircuits.DynamicGroup25.run gateMap (before ++ new ++ after) =\n      QatlibQuantumCircuits.DynamicGroup25.run gateMap (before ++ old ++ after)",
+    "statement_sha256": "06cfe1c8ff84dedaa2db3c483282e7cb8c00c6786bb2ddc8deb748ba84ffe1e7"
+  },
   "QatlibQuantumCircuits.EigenLogic17.basis_projector": {
     "file": "QatlibQuantumCircuits/Papers/EigenLogic17/SpectralInterpolation.lean",
     "module": "QatlibQuantumCircuits.Papers.EigenLogic17.SpectralInterpolation",
@@ -2766,6 +2798,38 @@
     "statement": "theorem rotation_sign : ∀ (c s : ℂ), Matrix.diagonal ![1, -1] * !![c, -s; s, c] * Matrix.diagonal ![1, -1] = !![c, s; -s, c]",
     "statement_sha256": "7dae5a61fdb8cab161cb2dd36f0fce598b8c8a9d4b404b23d83b1c137205f742"
   },
+  "QatlibQuantumCircuits.NearOptimal18.hadamard_euler": {
+    "file": "QatlibQuantumCircuits/Papers/NearOptimal18/HadamardEuler.lean",
+    "module": "QatlibQuantumCircuits.Papers.NearOptimal18.HadamardEuler",
+    "note": "The phase correction of (HD) produces the normalized Hadamard exactly.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NearOptimal18"
+      }
+    ],
+    "statement": "theorem hadamard_euler : Complex.exp (-(↑Real.pi / 4) * Complex.I) •\n    (QatlibQuantumCircuits.NearOptimal18.phaseZ * QatlibQuantumCircuits.NearOptimal18.phaseX *\n      QatlibQuantumCircuits.NearOptimal18.phaseZ) =\n  QatlibQuantumCircuits.NearOptimal18.hadamard",
+    "statement_sha256": "ea03475ff31271e64840924459c109e338a77180a78105a7ba1b90f9a77852d3"
+  },
+  "QatlibQuantumCircuits.NearOptimal18.hadamard_euler_scalar": {
+    "file": "QatlibQuantumCircuits/Papers/NearOptimal18/HadamardEuler.lean",
+    "module": "QatlibQuantumCircuits.Papers.NearOptimal18.HadamardEuler",
+    "note": "The three Euler factors give the Hadamard with its exact complex scalar.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NearOptimal18"
+      }
+    ],
+    "statement": "theorem hadamard_euler_scalar : QatlibQuantumCircuits.NearOptimal18.phaseZ * QatlibQuantumCircuits.NearOptimal18.phaseX *\n    QatlibQuantumCircuits.NearOptimal18.phaseZ =\n  ((1 + Complex.I) / 2) • QatlibQuantumCircuits.NearOptimal18.walsh",
+    "statement_sha256": "c21661377164f6c478585ab7463a617f3693f7a8fcc7873ffc14710eca7feeb7"
+  },
   "QatlibQuantumCircuits.NeuralPhase25.normalized_square": {
     "file": "QatlibQuantumCircuits/Papers/NeuralPhase25/SquaredMean.lean",
     "module": "QatlibQuantumCircuits.Papers.NeuralPhase25.SquaredMean",
@@ -2797,6 +2861,54 @@
     ],
     "statement": "theorem squaredMean_smul : ∀ {I : Type u_1} [inst : Fintype I] (z : ℂ) (U : Matrix I I ℂ),\n  QatlibQuantumCircuits.NeuralPhase25.squaredMean (z • U) = z ^ 2 * QatlibQuantumCircuits.NeuralPhase25.squaredMean U",
     "statement_sha256": "b3ad4ecf34790c3cf7a80f5578c78ae84d889bcc9f536b94da5d2527c142db99"
+  },
+  "QatlibQuantumCircuits.NoisyApprox25.realign_frobenius": {
+    "file": "QatlibQuantumCircuits/Papers/NoisyApprox25/TensorRealignment.lean",
+    "module": "QatlibQuantumCircuits.Papers.NoisyApprox25.TensorRealignment",
+    "note": "Realignment preserves the Frobenius norm, before any singular values are truncated.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NoisyApprox25"
+      }
+    ],
+    "statement": "theorem realign_frobenius : ∀ {A : Type u_1} {B : Type u_2} {C : Type u_3} {D : Type u_4} [inst : Fintype A] [inst_1 : Fintype B]\n  [inst_2 : Fintype C] [inst_3 : Fintype D] (M : Matrix (A × B) (C × D) ℂ),\n  ‖QatlibQuantumCircuits.NoisyApprox25.realign M‖ = ‖M‖",
+    "statement_sha256": "238da66971e2ff5f2de850a087f592e8dd21827ab29a4b62a9099a7b024723eb"
+  },
+  "QatlibQuantumCircuits.NoisyApprox25.realign_identity": {
+    "file": "QatlibQuantumCircuits/Papers/NoisyApprox25/TensorRealignment.lean",
+    "module": "QatlibQuantumCircuits.Papers.NoisyApprox25.TensorRealignment",
+    "note": "In the rearranged layout, the identity is the outer product of two equality vectors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NoisyApprox25"
+      }
+    ],
+    "statement": "theorem realign_identity : ∀ {A : Type u_1} {B : Type u_2} [inst : DecidableEq A] [inst_1 : DecidableEq B],\n  QatlibQuantumCircuits.NoisyApprox25.realign 1 =\n    Matrix.vecMulVec (fun p => if p.1 = p.2 then 1 else 0) fun p => if p.1 = p.2 then 1 else 0",
+    "statement_sha256": "85e04040be7e2dff79b2e4814d8d429d0d0f24e2f514404adf3ee7f1b94ccccf"
+  },
+  "QatlibQuantumCircuits.NoisyApprox25.realign_preserves_error": {
+    "file": "QatlibQuantumCircuits/Papers/NoisyApprox25/TensorRealignment.lean",
+    "module": "QatlibQuantumCircuits.Papers.NoisyApprox25.TensorRealignment",
+    "note": "Realigning an approximation and its target preserves the Frobenius error.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NoisyApprox25"
+      }
+    ],
+    "statement": "theorem realign_preserves_error : ∀ {A : Type u_1} {B : Type u_2} {C : Type u_3} {D : Type u_4} [inst : Fintype A] [inst_1 : Fintype B]\n  [inst_2 : Fintype C] [inst_3 : Fintype D] (M N : Matrix (A × B) (C × D) ℂ),\n  ‖QatlibQuantumCircuits.NoisyApprox25.realign M - QatlibQuantumCircuits.NoisyApprox25.realign N‖ = ‖M - N‖",
+    "statement_sha256": "558a815a08ee555ba665df66b8db1f10bc7acef08cdd0d90ab757ec4be018dae"
   },
   "QatlibQuantumCircuits.NoisyCnot24.extend_cost_le": {
     "file": "QatlibQuantumCircuits/Papers/NoisyCnot24/PathCost.lean",
@@ -2909,6 +3021,54 @@
     ],
     "statement": "theorem success_outscores_failure : ∀ (cap won lost : ℕ),\n  won < cap →\n    lost < cap →\n      QatlibQuantumCircuits.NonCliffRL25.episodeReturn cap lost false <\n        QatlibQuantumCircuits.NonCliffRL25.episodeReturn cap won true",
     "statement_sha256": "c9834523db96df130e7fe60130e1b1b03dd9a1d04302eed82f27d99196002092"
+  },
+  "QatlibQuantumCircuits.NonlocalEq22.act_on_entangled_ket": {
+    "file": "QatlibQuantumCircuits/Papers/NonlocalEq22/EntangledTransfer.lean",
+    "module": "QatlibQuantumCircuits.Papers.NonlocalEq22.EntangledTransfer",
+    "note": "Operators on both halves of the unnormalized maximally entangled ket transfer to a\nmatrix product with a transpose. A common normalization scalar can be applied to both sides.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonlocalEq22"
+      }
+    ],
+    "statement": "theorem act_on_entangled_ket : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (A B : Matrix V V ℂ),\n  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) B A).mulVec (Matrix.vec 1) = (A * B.transpose).vec",
+    "statement_sha256": "6bf8371539e57b3fd24bab6b538645d1870d3204c30697d414bcae43bc9a8f29"
+  },
+  "QatlibQuantumCircuits.NonlocalEq22.conjugate_action_fixes_ket": {
+    "file": "QatlibQuantumCircuits/Papers/NonlocalEq22/EntangledTransfer.lean",
+    "module": "QatlibQuantumCircuits.Papers.NonlocalEq22.EntangledTransfer",
+    "note": "A conjugate pair of local matrices preserves the ket when the first matrix has a right\ninverse given by its adjoint.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonlocalEq22"
+      }
+    ],
+    "statement": "theorem conjugate_action_fixes_ket : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (U : Matrix V V ℂ),\n  U * U.conjTranspose = 1 →\n    (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (U.map ⇑(starRingEnd ℂ)) U).mulVec (Matrix.vec 1) = Matrix.vec 1",
+    "statement_sha256": "9c5a0b38208366bb5d3c10d7769794d92c94646b46938fd94550967a880a6251"
+  },
+  "QatlibQuantumCircuits.NonlocalEq22.entangled_ket_fixed_iff": {
+    "file": "QatlibQuantumCircuits/Papers/NonlocalEq22/EntangledTransfer.lean",
+    "module": "QatlibQuantumCircuits.Papers.NonlocalEq22.EntangledTransfer",
+    "note": "The entangled ket is fixed exactly when the transferred matrix product is the identity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonlocalEq22"
+      }
+    ],
+    "statement": "theorem entangled_ket_fixed_iff : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (A B : Matrix V V ℂ),\n  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) B A).mulVec (Matrix.vec 1) = Matrix.vec 1 ↔ A * B.transpose = 1",
+    "statement_sha256": "505e05a186d195e82c567ad871d8b8857659d03758f545a042d9abca80e72ac6"
   },
   "QatlibQuantumCircuits.OneQubitZx15.move_correction_through_word": {
     "file": "QatlibQuantumCircuits/Papers/OneQubitZx15/PauliThroughWord.lean",
@@ -3533,6 +3693,38 @@
     ],
     "statement": "theorem inverseWord_prod : ∀ {G : Type u_1} [inst : Group G] (word : List G), (QatlibQuantumCircuits.Qsyn24.inverseWord word).prod = word.prod⁻¹",
     "statement_sha256": "02aed1ac5d2bdde9c0a20fc32a450010ce2f14f6483cbe742e9ebfe12da1ac16"
+  },
+  "QatlibQuantumCircuits.QuantumModel21.positive_sum_kernel": {
+    "file": "QatlibQuantumCircuits/Papers/QuantumModel21/PositiveSupport.lean",
+    "module": "QatlibQuantumCircuits.Papers.QuantumModel21.PositiveSupport",
+    "note": "A vector lies in the kernel of a finite positive sum exactly when it lies in every\nsummand's kernel. The empty sum includes all vectors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuantumModel21"
+      }
+    ],
+    "statement": "theorem positive_sum_kernel : ∀ {I : Type u_1} {V : Type u_2} [inst : Fintype V] (s : Finset I) (A : I → Matrix V V ℂ) (x : V → ℂ),\n  (∀ i ∈ s, (A i).PosSemidef) → ((∑ i ∈ s, A i).mulVec x = 0 ↔ ∀ i ∈ s, (A i).mulVec x = 0)",
+    "statement_sha256": "7d99948fd87f3e66d7e71e132720eda09e69e2d84a728253add14ce49fb7edec"
+  },
+  "QatlibQuantumCircuits.QubitWidth24.cut_size_swap_sides": {
+    "file": "QatlibQuantumCircuits/Papers/QubitWidth24/CutBoundary.lean",
+    "module": "QatlibQuantumCircuits.Papers.QubitWidth24.CutBoundary",
+    "note": "Swapping the two sides of an undirected cut preserves the boundary edge count.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QubitWidth24"
+      }
+    ],
+    "statement": "theorem cut_size_swap_sides : ∀ {V : Type u_1} [inst : Fintype V] (G : SimpleGraph V) (left : V → Bool),\n  (QatlibQuantumCircuits.QubitWidth24.cutEdges G fun v => !left v).card =\n    (QatlibQuantumCircuits.QubitWidth24.cutEdges G left).card",
+    "statement_sha256": "220fb2d3e036b8de57ec702b5d110bf8a17ca0d7685e3a0c68d47f6869e8ad96"
   },
   "QatlibQuantumCircuits.QuditGadget25.sum_transport": {
     "file": "QatlibQuantumCircuits/Papers/QuditGadget25/ModularParity.lean",
@@ -4606,6 +4798,38 @@
     "statement": "theorem control_phase_commutes : ∀ {Wire : Type u_1} [inst : Fintype Wire] [inst_1 : DecidableEq Wire]\n  (gate : QatlibQuantumCircuits.BinaryCircuit.Cnot Wire) (labels : Wire → ZMod 2) (phase : ZMod 2 → ℂ) (amplitude : ℂ),\n  (gate.parity.mulVec labels, phase (gate.parity.mulVec labels gate.control) * amplitude) =\n    (gate.parity.mulVec labels, phase (labels gate.control) * amplitude)",
     "statement_sha256": "025f29bad1992bcaaaaf598622bd0a661c6637c2abfc3460053e318ac06f93e1"
   },
+  "QatlibQuantumCircuits.TriangleZx19.triangle_inverse": {
+    "file": "QatlibQuantumCircuits/Papers/TriangleZx19/TriangleComposition.lean",
+    "module": "QatlibQuantumCircuits.Papers.TriangleZx19.TriangleComposition",
+    "note": "A triangle with a negated off-diagonal entry is the inverse of the original triangle.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TriangleZx19"
+      }
+    ],
+    "statement": "theorem triangle_inverse : ∀ {R : Type u_1} [inst : Ring R] (a : R),\n  QatlibQuantumCircuits.TriangleZx19.triangle a * QatlibQuantumCircuits.TriangleZx19.triangle (-a) = 1",
+    "statement_sha256": "eed918c1b8e03b06575bd5573c9f1228c7ebd52dac5633d8580a0fef9d2abfb5"
+  },
+  "QatlibQuantumCircuits.TriangleZx19.triangle_mul": {
+    "file": "QatlibQuantumCircuits/Papers/TriangleZx19/TriangleComposition.lean",
+    "module": "QatlibQuantumCircuits.Papers.TriangleZx19.TriangleComposition",
+    "note": "Two triangle matrices compose by adding their off-diagonal entries.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TriangleZx19"
+      }
+    ],
+    "statement": "theorem triangle_mul : ∀ {R : Type u_1} [inst : Semiring R] (a b : R),\n  QatlibQuantumCircuits.TriangleZx19.triangle a * QatlibQuantumCircuits.TriangleZx19.triangle b =\n    QatlibQuantumCircuits.TriangleZx19.triangle (a + b)",
+    "statement_sha256": "33f72a5f09bf00ab403dddb5230c42345670fdee7819be3292247c3d28de9a0b"
+  },
   "QatlibQuantumCircuits.TwoQExact26.collision_parity": {
     "file": "QatlibQuantumCircuits/Papers/TwoQExact26/CountParity.lean",
     "module": "QatlibQuantumCircuits.Papers.TwoQExact26.CountParity",
@@ -4941,6 +5165,38 @@
     ],
     "statement": "theorem transpose_y_sign : QatlibQuantumCircuits.ZxFlow26.pauliY.transpose = -QatlibQuantumCircuits.ZxFlow26.pauliY",
     "statement_sha256": "8cb77c109930e33c32ce98f1fe04bbe4d103aaddf0aeb21fc84928b4d8708d25"
+  },
+  "QatlibQuantumCircuits.ZxScalars15.cancel_scalar_powers": {
+    "file": "QatlibQuantumCircuits/Papers/ZxScalars15/StarScalar.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxScalars15.StarScalar",
+    "note": "Equal numbers of cancellation pairs still give the scalar identity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxScalars15"
+      }
+    ],
+    "statement": "theorem cancel_scalar_powers : ∀ (n : ℕ), QatlibQuantumCircuits.ZxScalars15.starScalar ^ n * QatlibQuantumCircuits.ZxScalars15.closedSpider 0 ^ n = 1",
+    "statement_sha256": "a63ba4bb2790f09f2428c96d007f2301278c6e9fb95bf9453c8cb1ee1bc8315e"
+  },
+  "QatlibQuantumCircuits.ZxScalars15.star_cancels_closed_spider": {
+    "file": "QatlibQuantumCircuits/Papers/ZxScalars15/StarScalar.lean",
+    "module": "QatlibQuantumCircuits.Papers.ZxScalars15.StarScalar",
+    "note": "The star node cancels the closed zero-phase spider exactly.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ZxScalars15"
+      }
+    ],
+    "statement": "theorem star_cancels_closed_spider : QatlibQuantumCircuits.ZxScalars15.starScalar * QatlibQuantumCircuits.ZxScalars15.closedSpider 0 = 1",
+    "statement_sha256": "6537ca7755c0e62adc1cc68e99c3bd6f90e55050dc571e40c5947ba330d4e8c3"
   },
   "QatlibQuantumCircuits.ZxThesis23.fuse_label": {
     "file": "QatlibQuantumCircuits/Papers/ZxThesis23/QuditFusion.lean",

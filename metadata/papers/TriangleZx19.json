@@ -1,0 +1,105 @@
+{
+  "id": "TriangleZx19",
+  "cite_key": "TriangleZx19",
+  "title": "A ZX-Calculus with Triangles for Toffoli-Hadamard, Clifford+T, and Beyond",
+  "authors": [
+    "Renaud Vilmart"
+  ],
+  "year": "2019",
+  "arxiv_id": "1804.03084",
+  "doi": "10.4204/eptcs.287.18",
+  "summary": "Develops a triangle-based ZX calculus for Toffoli-Hadamard and larger fragments.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1804.03084v3",
+    "version": "v3",
+    "sha256": "c96651b3ebb5c5c87e2615de99b3c7ab798cbaf574dc2912b4299ace7012eedb"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.1, triangle generator and standard interpretation",
+      "statement": "The triangle denotes the upper triangular shear with unit off-diagonal entry.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Completeness of the Toffoli-Hadamard and extended fragments",
+      "statement": "The source characterizes the represented matrices and provides complete graphical rewrite axiomatizations.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.TriangleZx19.triangle_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "For the matrix family specializing to the interpretation, sequential shear composition adds the coefficients."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.TriangleZx19.triangle_inverse",
+      "claims": [
+        "c001"
+      ],
+      "note": "Negating the off-diagonal entry gives a right inverse. Diagram derivation and completeness remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The triangle denotes the upper triangular shear with unit off-diagonal entry. The source characterizes the represented matrices and provides complete graphical rewrite axiomatizations.",
+      "boundary": "§2.1, triangle generator and standard interpretation. For the matrix family specializing to the interpretation, sequential shear composition adds the coefficients. Negating the off-diagonal entry gives a right inverse. Diagram derivation and completeness remain open. Completeness of the Toffoli-Hadamard and extended fragments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TriangleZx19.triangle_inverse",
+          "coverage": "restricted",
+          "note": "Negating the off-diagonal entry gives a right inverse. Diagram derivation and completeness remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TriangleZx19.triangle_mul",
+          "coverage": "restricted",
+          "note": "For the matrix family specializing to the interpretation, sequential shear composition adds the coefficients."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The proved completeness and expressiveness results give no asymptotic performance bound."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The triangle denotes the upper triangular shear with unit off-diagonal entry. The source characterizes the represented matrices and provides complete graphical rewrite axiomatizations.",
+      "boundary": "§2.1, triangle generator and standard interpretation. For the matrix family specializing to the interpretation, sequential shear composition adds the coefficients. Negating the off-diagonal entry gives a right inverse. Diagram derivation and completeness remain open. Completeness of the Toffoli-Hadamard and extended fragments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TriangleZx19.triangle_inverse",
+          "coverage": "restricted",
+          "note": "Negating the off-diagonal entry gives a right inverse. Diagram derivation and completeness remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TriangleZx19.triangle_mul",
+          "coverage": "restricted",
+          "note": "For the matrix family specializing to the interpretation, sequential shear composition adds the coefficients."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source does not give a circuit resource estimate for the claimed fragments."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d2fd17a8e479097c630d40db561ba199493150b5"
+  }
+}

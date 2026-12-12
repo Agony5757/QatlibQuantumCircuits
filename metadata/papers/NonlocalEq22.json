@@ -1,0 +1,126 @@
+{
+  "id": "NonlocalEq22",
+  "cite_key": "NonlocalEq22",
+  "title": "Equivalence checking of quantum circuits by nonlocality",
+  "authors": [
+    "Weixiao Sun",
+    "Zhaohui Wei"
+  ],
+  "year": "2022",
+  "arxiv_id": "2105.02634",
+  "summary": "Checks equivalence of quantum circuits through a nonlocal measurement protocol.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2105.02634v2",
+    "version": "v2",
+    "sha256": "5382d7723b190a5d62b8b171e5f1c9c87d647f6c76e1aaa8a2f30f06dfc2e8a7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1 and preceding correlator computation",
+      "statement": "Moving a local operator across the maximally entangled state transposes it and explains how a conjugate unitary pair fixes that state.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–3, nonlocality, approximation and resources",
+      "statement": "The source derives the nonlocality witness and distance bounds and analyzes protocol cost.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.NonlocalEq22.act_on_entangled_ket",
+      "claims": [
+        "c001"
+      ],
+      "note": "The tensor action equals vectorization of the product with a transpose for any two complex matrices on an equal finite basis."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.NonlocalEq22.conjugate_action_fixes_ket",
+      "claims": [
+        "c001"
+      ],
+      "note": "The conjugate tensor partner and a right adjoint inverse make the unnormalized entangled ket invariant."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.NonlocalEq22.entangled_ket_fixed_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Ket equality is equivalent to an exact identity for the transferred matrix product. Bell operator and statistical protocol bounds remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Moving a local operator across the maximally entangled state transposes it and explains how a conjugate unitary pair fixes that state. The source derives the nonlocality witness and distance bounds and analyzes protocol cost.",
+      "boundary": "Theorem 1 and preceding correlator computation. The tensor action equals vectorization of the product with a transpose for any two complex matrices on an equal finite basis. The conjugate tensor partner and a right adjoint inverse make the unnormalized entangled ket invariant. Ket equality is equivalent to an exact identity for the transferred matrix product. Bell operator and statistical protocol bounds remain open. Theorems 1–3, nonlocality, approximation and resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NonlocalEq22.act_on_entangled_ket",
+          "coverage": "restricted",
+          "note": "The tensor action equals vectorization of the product with a transpose for any two complex matrices on an equal finite basis."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NonlocalEq22.conjugate_action_fixes_ket",
+          "coverage": "restricted",
+          "note": "The conjugate tensor partner and a right adjoint inverse make the unnormalized entangled ket invariant."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NonlocalEq22.entangled_ket_fixed_iff",
+          "coverage": "restricted",
+          "note": "Ket equality is equivalent to an exact identity for the transferred matrix product. Bell operator and statistical protocol bounds remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source derives the nonlocality witness and distance bounds and analyzes protocol cost.",
+      "boundary": "Theorems 1–3, nonlocality, approximation and resources. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Moving a local operator across the maximally entangled state transposes it and explains how a conjugate unitary pair fixes that state. The source derives the nonlocality witness and distance bounds and analyzes protocol cost.",
+      "boundary": "Theorem 1 and preceding correlator computation. The tensor action equals vectorization of the product with a transpose for any two complex matrices on an equal finite basis. The conjugate tensor partner and a right adjoint inverse make the unnormalized entangled ket invariant. Ket equality is equivalent to an exact identity for the transferred matrix product. Bell operator and statistical protocol bounds remain open. Theorems 1–3, nonlocality, approximation and resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NonlocalEq22.act_on_entangled_ket",
+          "coverage": "restricted",
+          "note": "The tensor action equals vectorization of the product with a transpose for any two complex matrices on an equal finite basis."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NonlocalEq22.conjugate_action_fixes_ket",
+          "coverage": "restricted",
+          "note": "The conjugate tensor partner and a right adjoint inverse make the unnormalized entangled ket invariant."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NonlocalEq22.entangled_ket_fixed_iff",
+          "coverage": "restricted",
+          "note": "Ket equality is equivalent to an exact identity for the transferred matrix product. Bell operator and statistical protocol bounds remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source derives the nonlocality witness and distance bounds and analyzes protocol cost.",
+      "boundary": "Theorems 1–3, nonlocality, approximation and resources. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d2fd17a8e479097c630d40db561ba199493150b5"
+  }
+}

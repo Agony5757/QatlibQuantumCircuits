@@ -1,0 +1,67 @@
+{
+  "paper_id": "ZxScalars15",
+  "source_sha256": "b39bbbf2fc59daba1d476fb519a2578d25ebfd2a518d20c5824cc539835c44e8",
+  "library_commit": "d2fd17a8e479097c630d40db561ba199493150b5",
+  "consumer": "verification/Batch21Consumer.lean",
+  "source_version": "1507.03854v2",
+  "dimensions": {
+    "math": {
+      "target": "The star node has scalar one half and cancels the closed zero-phase green spider. The paper derives the scalar normal forms and completeness of the scaled stabilizer calculus including zero diagrams.",
+      "boundary": "Definition 2, Lemma 3 and Eq. (11), the scalar star. The given value of the star times the interpreted closed spider equals one. The same cancellation law holds for any equal number of copies. Theorems 8, 14 and 16, scalar normal forms and completeness. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ZxScalars15.star_cancels_closed_spider": {
+              "coverage": "full",
+              "note": "The given value of the star times the interpreted closed spider equals one."
+            },
+            "QatlibQuantumCircuits.ZxScalars15.cancel_scalar_powers": {
+              "coverage": "full",
+              "note": "The same cancellation law holds for any equal number of copies."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source proves scalar completeness without an asymptotic performance bound.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The star node has scalar one half and cancels the closed zero-phase green spider. The paper derives the scalar normal forms and completeness of the scaled stabilizer calculus including zero diagrams.",
+      "boundary": "Definition 2, Lemma 3 and Eq. (11), the scalar star. The given value of the star times the interpreted closed spider equals one. The same cancellation law holds for any equal number of copies. Theorems 8, 14 and 16, scalar normal forms and completeness. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ZxScalars15.star_cancels_closed_spider": {
+              "coverage": "full",
+              "note": "The given value of the star times the interpreted closed spider equals one."
+            },
+            "QatlibQuantumCircuits.ZxScalars15.cancel_scalar_powers": {
+              "coverage": "full",
+              "note": "The same cancellation law holds for any equal number of copies."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The scalar rewrite and completeness results give no resource measure.",
+      "claims": {}
+    }
+  }
+}

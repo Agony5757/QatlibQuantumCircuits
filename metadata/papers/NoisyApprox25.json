@@ -1,0 +1,128 @@
+{
+  "id": "NoisyApprox25",
+  "cite_key": "NoisyApprox25",
+  "title": "Approximation Methods for Simulation and Equivalence Checking of Noisy Quantum Circuits",
+  "authors": [
+    "Mingyu Huang",
+    "Ji Guan",
+    "Wang Fang",
+    "Mingsheng Ying"
+  ],
+  "year": "2025",
+  "arxiv_id": "2503.10340",
+  "summary": "Uses a tensor realignment and SVD to approximate noisy circuits and compare them.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2503.10340v2",
+    "version": "v2",
+    "sha256": "cda9371adea74b0a9fa29b1bfb032966f4cc2c96d2808a93d942f08e06c27a87"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV, Figure 5 and Lemmas 1 and 2, realignment",
+      "statement": "The four-index noise reshaping preserves Frobenius differences and makes the identity a rank-one reference.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§IV–VI, truncated noise and scalability",
+      "statement": "The source gives spectral norm guarantees, noisy circuit simulation and numerical scaling results.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.NoisyApprox25.realign_frobenius",
+      "claims": [
+        "c001"
+      ],
+      "note": "The reshaping swaps the middle indices, an equivalence of the summation indices for the Frobenius norm."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.NoisyApprox25.realign_preserves_error",
+      "claims": [
+        "c001"
+      ],
+      "note": "The same equality holds for a difference between a target and an approximation."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.NoisyApprox25.realign_identity",
+      "claims": [
+        "c001"
+      ],
+      "note": "The realigned identity is the exact outer product of the equality vectors. Spectral norm and singular value truncation bounds remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The four-index noise reshaping preserves Frobenius differences and makes the identity a rank-one reference. The source gives spectral norm guarantees, noisy circuit simulation and numerical scaling results.",
+      "boundary": "§IV, Figure 5 and Lemmas 1 and 2, realignment. The reshaping swaps the middle indices, an equivalence of the summation indices for the Frobenius norm. The same equality holds for a difference between a target and an approximation. The realigned identity is the exact outer product of the equality vectors. Spectral norm and singular value truncation bounds remain open. §§IV–VI, truncated noise and scalability. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NoisyApprox25.realign_frobenius",
+          "coverage": "restricted",
+          "note": "The reshaping swaps the middle indices, an equivalence of the summation indices for the Frobenius norm."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NoisyApprox25.realign_identity",
+          "coverage": "restricted",
+          "note": "The realigned identity is the exact outer product of the equality vectors. Spectral norm and singular value truncation bounds remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NoisyApprox25.realign_preserves_error",
+          "coverage": "restricted",
+          "note": "The same equality holds for a difference between a target and an approximation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source gives spectral norm guarantees, noisy circuit simulation and numerical scaling results.",
+      "boundary": "§§IV–VI, truncated noise and scalability. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The four-index noise reshaping preserves Frobenius differences and makes the identity a rank-one reference. The source gives spectral norm guarantees, noisy circuit simulation and numerical scaling results.",
+      "boundary": "§IV, Figure 5 and Lemmas 1 and 2, realignment. The reshaping swaps the middle indices, an equivalence of the summation indices for the Frobenius norm. The same equality holds for a difference between a target and an approximation. The realigned identity is the exact outer product of the equality vectors. Spectral norm and singular value truncation bounds remain open. §§IV–VI, truncated noise and scalability. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NoisyApprox25.realign_frobenius",
+          "coverage": "restricted",
+          "note": "The reshaping swaps the middle indices, an equivalence of the summation indices for the Frobenius norm."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NoisyApprox25.realign_identity",
+          "coverage": "restricted",
+          "note": "The realigned identity is the exact outer product of the equality vectors. Spectral norm and singular value truncation bounds remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NoisyApprox25.realign_preserves_error",
+          "coverage": "restricted",
+          "note": "The same equality holds for a difference between a target and an approximation."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source gives spectral norm guarantees, noisy circuit simulation and numerical scaling results.",
+      "boundary": "§§IV–VI, truncated noise and scalability. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d2fd17a8e479097c630d40db561ba199493150b5"
+  }
+}

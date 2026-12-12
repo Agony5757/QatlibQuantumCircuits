@@ -1,0 +1,73 @@
+{
+  "paper_id": "QuantumModel21",
+  "source_sha256": "f2384d1afd7cfa90cfe73980b33517fdc1013a049b6ae26bb20cd221440da862",
+  "library_commit": "d2fd17a8e479097c630d40db561ba199493150b5",
+  "consumer": "verification/Batch21Consumer.lean",
+  "source_version": "2104.11359v1",
+  "dimensions": {
+    "math": {
+      "target": "The finite join of supports of positive operators equals the support of their sum. The source relates channels and path reachability and develops tensor methods for deciding quantum assertions.",
+      "boundary": "§4.1, Theorem 1, Eq. (9), support of a positive sum. The complementary kernel equality follows from quadratic-form nonnegativity and the zero condition for each positive operator. The reachability horizon and the support-to-kernel identification are outside the statement. §§4–5, reachability and temporal assertion checking. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QuantumModel21.positive_sum_kernel": {
+              "coverage": "restricted",
+              "note": "The complementary kernel equality follows from quadratic-form nonnegativity and the zero condition for each positive operator. The reachability horizon and the support-to-kernel identification are outside the statement."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source relates channels and path reachability and develops tensor methods for deciding quantum assertions.",
+      "boundary": "§§4–5, reachability and temporal assertion checking. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The finite join of supports of positive operators equals the support of their sum. The source relates channels and path reachability and develops tensor methods for deciding quantum assertions.",
+      "boundary": "§4.1, Theorem 1, Eq. (9), support of a positive sum. The complementary kernel equality follows from quadratic-form nonnegativity and the zero condition for each positive operator. The reachability horizon and the support-to-kernel identification are outside the statement. §§4–5, reachability and temporal assertion checking. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QuantumModel21.positive_sum_kernel": {
+              "coverage": "restricted",
+              "note": "The complementary kernel equality follows from quadratic-form nonnegativity and the zero condition for each positive operator. The reachability horizon and the support-to-kernel identification are outside the statement."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source relates channels and path reachability and develops tensor methods for deciding quantum assertions.",
+      "boundary": "§§4–5, reachability and temporal assertion checking. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
