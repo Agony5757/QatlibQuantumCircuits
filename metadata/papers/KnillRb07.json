@@ -1,0 +1,131 @@
+{
+  "id": "KnillRb07",
+  "cite_key": "KnillRb07",
+  "title": "Randomized Benchmarking of Quantum Gates",
+  "authors": [
+    "E. Knill",
+    "D. Leibfried",
+    "R. Reichle",
+    "J. Britton",
+    "R. B. Blakestad",
+    "J. D. Jost",
+    "C. Langer",
+    "R. Ozeri",
+    "S. Seidelin",
+    "D. J. Wineland"
+  ],
+  "year": "2007",
+  "arxiv_id": "0707.0963",
+  "doi": "10.1103/physreva.77.012307",
+  "summary": "Introduces randomized benchmarking of single-qubit gates with interspersed Pauli operations.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0707.0963v1",
+    "version": "v1",
+    "sha256": "0164991150c7d4e657ccac9f3c79db4875826d418e9c12a2d6a64f951b99fc40"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, depolarizing expression for p_l",
+      "statement": "The measured error under the depolarizing model has a geometric depth factor and half-error from a fully randomized state.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§II–IV, randomized sampling and ion experiments",
+      "statement": "The paper discusses conditions for independent depolarization and measures randomized computational gate performance in finite experiments.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.KnillRb07.centered_noise_step",
+      "claims": [
+        "c001"
+      ],
+      "note": "A one-step update multiplies the centered binary readout by the retention coefficient."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.KnillRb07.repeated_pulse_error",
+      "claims": [
+        "c001"
+      ],
+      "note": "At arbitrary depth, the effective readout error for a fixed initial probability and constant pulse depolarization matches the closed form in the source."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The measured error under the depolarizing model has a geometric depth factor and half-error from a fully randomized state. The paper discusses conditions for independent depolarization and measures randomized computational gate performance in finite experiments.",
+      "boundary": "§II, depolarizing expression for p_l. A one-step update multiplies the centered binary readout by the retention coefficient. At arbitrary depth, the effective readout error for a fixed initial probability and constant pulse depolarization matches the closed form in the source. §§II–IV, randomized sampling and ion experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.KnillRb07.centered_noise_step",
+          "coverage": "restricted",
+          "note": "A one-step update multiplies the centered binary readout by the retention coefficient."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.KnillRb07.repeated_pulse_error",
+          "coverage": "restricted",
+          "note": "At arbitrary depth, the effective readout error for a fixed initial probability and constant pulse depolarization matches the closed form in the source."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "The measured error under the depolarizing model has a geometric depth factor and half-error from a fully randomized state. The paper discusses conditions for independent depolarization and measures randomized computational gate performance in finite experiments.",
+      "boundary": "§II, depolarizing expression for p_l. A one-step update multiplies the centered binary readout by the retention coefficient. At arbitrary depth, the effective readout error for a fixed initial probability and constant pulse depolarization matches the closed form in the source. §§II–IV, randomized sampling and ion experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.KnillRb07.centered_noise_step",
+          "coverage": "restricted",
+          "note": "A one-step update multiplies the centered binary readout by the retention coefficient."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.KnillRb07.repeated_pulse_error",
+          "coverage": "restricted",
+          "note": "At arbitrary depth, the effective readout error for a fixed initial probability and constant pulse depolarization matches the closed form in the source."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The measured error under the depolarizing model has a geometric depth factor and half-error from a fully randomized state. The paper discusses conditions for independent depolarization and measures randomized computational gate performance in finite experiments.",
+      "boundary": "§II, depolarizing expression for p_l. A one-step update multiplies the centered binary readout by the retention coefficient. At arbitrary depth, the effective readout error for a fixed initial probability and constant pulse depolarization matches the closed form in the source. §§II–IV, randomized sampling and ion experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.KnillRb07.centered_noise_step",
+          "coverage": "restricted",
+          "note": "A one-step update multiplies the centered binary readout by the retention coefficient."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.KnillRb07.repeated_pulse_error",
+          "coverage": "restricted",
+          "note": "At arbitrary depth, the effective readout error for a fixed initial probability and constant pulse depolarization matches the closed form in the source."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper discusses conditions for independent depolarization and measures randomized computational gate performance in finite experiments.",
+      "boundary": "§§II–IV, randomized sampling and ion experiments. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5ef2d760ef77ececb475e136c6d1c46bc921a6a1"
+  }
+}

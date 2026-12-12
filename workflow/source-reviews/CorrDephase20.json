@@ -1,0 +1,74 @@
+{
+  "paper_id": "CorrDephase20",
+  "source_sha256": "2c3dc14390a6d4b6b7b62950dd5938c22981342e6456eefc08bebf42f73452a7",
+  "library_commit": "5ef2d760ef77ececb475e136c6d1c46bc921a6a1",
+  "consumer": "verification/Batch30Consumer.lean",
+  "source_version": "2010.11498v1",
+  "dimensions": {
+    "math": {
+      "target": "The decay parameter is the average over Pauli sign tuples of the exponential of a quadratic decoherence form. The paper studies higher-depth correlated averages, time scales, Gaussian noise assumptions and quantum bath models.",
+      "boundary": "Table I and Eqs. (19)–(24), two-step Pauli sign average. The exact average over the four sign tuples at depth two is the time-local exponential multiplied by the hyperbolic cosine of twice the correlation between adjacent steps. The same fixed local term gives a two-step time-local baseline bounded above by the correlated expression. §§IV–VI and Appendix B, general correlated processes and depths. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CorrDephase20.two_step_pauli_cosh": {
+              "coverage": "restricted",
+              "note": "The exact average over the four sign tuples at depth two is the time-local exponential multiplied by the hyperbolic cosine of twice the correlation between adjacent steps."
+            },
+            "QatlibQuantumCircuits.CorrDephase20.uncorrelated_two_step_le": {
+              "coverage": "restricted",
+              "note": "The same fixed local term gives a two-step time-local baseline bounded above by the correlated expression."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper studies higher-depth correlated averages, time scales, Gaussian noise assumptions and quantum bath models.",
+      "boundary": "§§IV–VI and Appendix B, general correlated processes and depths. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The decay parameter is the average over Pauli sign tuples of the exponential of a quadratic decoherence form. The paper studies higher-depth correlated averages, time scales, Gaussian noise assumptions and quantum bath models.",
+      "boundary": "Table I and Eqs. (19)–(24), two-step Pauli sign average. The exact average over the four sign tuples at depth two is the time-local exponential multiplied by the hyperbolic cosine of twice the correlation between adjacent steps. The same fixed local term gives a two-step time-local baseline bounded above by the correlated expression. §§IV–VI and Appendix B, general correlated processes and depths. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CorrDephase20.two_step_pauli_cosh": {
+              "coverage": "restricted",
+              "note": "The exact average over the four sign tuples at depth two is the time-local exponential multiplied by the hyperbolic cosine of twice the correlation between adjacent steps."
+            },
+            "QatlibQuantumCircuits.CorrDephase20.uncorrelated_two_step_le": {
+              "coverage": "restricted",
+              "note": "The same fixed local term gives a two-step time-local baseline bounded above by the correlated expression."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The source analyzes decoherence and decay as a function of depth and noise correlation. It has no resource-cost target.",
+      "claims": {}
+    }
+  }
+}

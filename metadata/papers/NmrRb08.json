@@ -1,0 +1,111 @@
+{
+  "id": "NmrRb08",
+  "cite_key": "NmrRb08",
+  "title": "Randomized benchmarking of single and multi-qubit control in liquid-state NMR quantum information processing",
+  "authors": [
+    "C. A. Ryan",
+    "M. Laforest",
+    "R. Laflamme"
+  ],
+  "year": "2008",
+  "arxiv_id": "0808.3973",
+  "doi": "10.1088/1367-2630/11/1/013034",
+  "summary": "Implements randomized benchmarking of one- and two-qubit gates in liquid-state nuclear magnetic resonance.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0808.3973v1",
+    "version": "v1",
+    "sha256": "883bf578f8baa4d62a32615c89d6d67d8d3941ef1fae95fee376448d36cdc505"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (8) and Figure 1, positive quarter turns",
+      "statement": "Single-qubit computational quarter turns and Pauli pulses can be tracked as rotations and frame updates on the Bloch coordinates.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV, approximate designs and experimental runs",
+      "statement": "The source analyzes circuits, pulse choices and computational and empirical resources for single- and multi-qubit control.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.NmrRb08.quarter_twice",
+      "claims": [
+        "c001"
+      ],
+      "note": "For each of the three Cartesian axes, two exact positive quarter turns give the displayed Pauli coordinate sign change."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.NmrRb08.quarter_four_times",
+      "claims": [
+        "c001"
+      ],
+      "note": "Four such turns restore any real Bloch column. Negative pulses and the multi-qubit benchmark protocol remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Single-qubit computational quarter turns and Pauli pulses can be tracked as rotations and frame updates on the Bloch coordinates. The source analyzes circuits, pulse choices and computational and empirical resources for single- and multi-qubit control.",
+      "boundary": "Eq. (8) and Figure 1, positive quarter turns. For each of the three Cartesian axes, two exact positive quarter turns give the displayed Pauli coordinate sign change. Four such turns restore any real Bloch column. Negative pulses and the multi-qubit benchmark protocol remain open. §§III–IV, approximate designs and experimental runs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NmrRb08.quarter_four_times",
+          "coverage": "restricted",
+          "note": "Four such turns restore any real Bloch column. Negative pulses and the multi-qubit benchmark protocol remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NmrRb08.quarter_twice",
+          "coverage": "restricted",
+          "note": "For each of the three Cartesian axes, two exact positive quarter turns give the displayed Pauli coordinate sign change."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source analyzes circuits, pulse choices and computational and empirical resources for single- and multi-qubit control.",
+      "boundary": "§§III–IV, approximate designs and experimental runs. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Single-qubit computational quarter turns and Pauli pulses can be tracked as rotations and frame updates on the Bloch coordinates. The source analyzes circuits, pulse choices and computational and empirical resources for single- and multi-qubit control.",
+      "boundary": "Eq. (8) and Figure 1, positive quarter turns. For each of the three Cartesian axes, two exact positive quarter turns give the displayed Pauli coordinate sign change. Four such turns restore any real Bloch column. Negative pulses and the multi-qubit benchmark protocol remain open. §§III–IV, approximate designs and experimental runs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NmrRb08.quarter_four_times",
+          "coverage": "restricted",
+          "note": "Four such turns restore any real Bloch column. Negative pulses and the multi-qubit benchmark protocol remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NmrRb08.quarter_twice",
+          "coverage": "restricted",
+          "note": "For each of the three Cartesian axes, two exact positive quarter turns give the displayed Pauli coordinate sign change."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source analyzes circuits, pulse choices and computational and empirical resources for single- and multi-qubit control.",
+      "boundary": "§§III–IV, approximate designs and experimental runs. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5ef2d760ef77ececb475e136c6d1c46bc921a6a1"
+  }
+}

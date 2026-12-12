@@ -629,6 +629,54 @@
     "statement": "theorem conjugation_error_le : ∀ {A : Type u_1} [inst : NormedRing A] [inst_1 : StarRing A] [NormedStarGroup A] (u v state : A),\n  ‖u‖ ≤ 1 → ‖v‖ ≤ 1 → ‖state‖ ≤ 1 → ‖u * state * star u - v * state * star v‖ ≤ 2 * ‖u - v‖",
     "statement_sha256": "d19f658ac24e8279e34ae45f61bc1a7fa195dd4afa5ade460078d35986fd68f1"
   },
+  "QatlibQuantumCircuits.CharacterRb21.order_two_complement": {
+    "file": "QatlibQuantumCircuits/Papers/CharacterRb21/OrderTwoProjectors.lean",
+    "module": "QatlibQuantumCircuits.Papers.CharacterRb21.OrderTwoProjectors",
+    "note": "With the order-two representation relation, the two character averages\nare complementary and have zero cross product.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CharacterRb21"
+      }
+    ],
+    "statement": "theorem order_two_complement : ∀ {A : Type u_1} [inst : Ring A] [inst_1 : Algebra ℂ A] (u : A),\n  u * u = 1 →\n    QatlibQuantumCircuits.CharacterRb21.trivialProjector u + QatlibQuantumCircuits.CharacterRb21.signProjector u = 1 ∧\n      QatlibQuantumCircuits.CharacterRb21.trivialProjector u * QatlibQuantumCircuits.CharacterRb21.signProjector u = 0",
+    "statement_sha256": "de520b0c0f058416854c4b7eb3cdd2fe763fd29634e847c071d2adc5424e74eb"
+  },
+  "QatlibQuantumCircuits.CharacterRb21.order_two_idempotent": {
+    "file": "QatlibQuantumCircuits/Papers/CharacterRb21/OrderTwoProjectors.lean",
+    "module": "QatlibQuantumCircuits.Papers.CharacterRb21.OrderTwoProjectors",
+    "note": "Both order-two character averages are projectors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CharacterRb21"
+      }
+    ],
+    "statement": "theorem order_two_idempotent : ∀ {A : Type u_1} [inst : Ring A] [inst_1 : Algebra ℂ A] (u : A),\n  u * u = 1 →\n    QatlibQuantumCircuits.CharacterRb21.trivialProjector u * QatlibQuantumCircuits.CharacterRb21.trivialProjector u =\n        QatlibQuantumCircuits.CharacterRb21.trivialProjector u ∧\n      QatlibQuantumCircuits.CharacterRb21.signProjector u * QatlibQuantumCircuits.CharacterRb21.signProjector u =\n        QatlibQuantumCircuits.CharacterRb21.signProjector u",
+    "statement_sha256": "474d24381c16c4e93eec678e5c39b196fd8373b58b25bc3d4698788900a6ef82"
+  },
+  "QatlibQuantumCircuits.CircuitRb18.average_centered_overlap": {
+    "file": "QatlibQuantumCircuits/Papers/CircuitRb18/CenteredFidelity.lean",
+    "module": "QatlibQuantumCircuits.Papers.CircuitRb18.CenteredFidelity",
+    "note": "A common fixed reference direction contributes its squared length to the\naverage overlap. Centering cancels both mixed terms under weighted averaging.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CircuitRb18"
+      }
+    ],
+    "statement": "theorem average_centered_overlap : ∀ {I : Type u_1} {V : Type u_2} [inst : Fintype I] [inst_1 : NormedAddCommGroup V] [inst_2 : InnerProductSpace ℝ V]\n  (weight : I → ℝ) (deviation : I → V) (center : V) (ideal actual : V →ₗ[ℝ] V),\n  ∑ i, weight i = 1 →\n    ∑ i, weight i • deviation i = 0 →\n      ideal center = center →\n        actual center = center →\n          ∑ i, weight i * inner ℝ (ideal (center + deviation i)) (actual (center + deviation i)) =\n            inner ℝ center center + ∑ i, weight i * inner ℝ (ideal (deviation i)) (actual (deviation i))",
+    "statement_sha256": "f35507536961334bc8d70e422412648ddac5be6cc2ddaad7ae932ee8ba66b438"
+  },
   "QatlibQuantumCircuits.CliffAgent24.gateReturn_eq": {
     "file": "QatlibQuantumCircuits/Papers/CliffAgent24/GateCharge.lean",
     "module": "QatlibQuantumCircuits.Papers.CliffAgent24.GateCharge",
@@ -1085,6 +1133,38 @@
     ],
     "statement": "theorem threshold_iff : ∀ {γ : ℝ}, 0 < γ → ∀ (n : ℕ), ⌈3 * Real.pi / 2 / γ⌉₊ ≤ n ↔ 3 * Real.pi / 2 ≤ ↑n * γ",
     "statement_sha256": "841c087bbbe23dd0f4ff8c954002f25e101e23219760fec0bcabd3f8505a9fcd"
+  },
+  "QatlibQuantumCircuits.CorrDephase20.two_step_pauli_cosh": {
+    "file": "QatlibQuantumCircuits/Papers/CorrDephase20/TwoStepSigns.lean",
+    "module": "QatlibQuantumCircuits.Papers.CorrDephase20.TwoStepSigns",
+    "note": "The two-step Pauli decay equals the uncorrelated factor times a hyperbolic\ncosine of twice the next-step decoherence coefficient.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CorrDephase20"
+      }
+    ],
+    "statement": "theorem two_step_pauli_cosh : ∀ (localTerm nextTerm : ℝ),\n  QatlibQuantumCircuits.CorrDephase20.twoStepPauli localTerm nextTerm =\n    Real.exp (-2 * localTerm) * Real.cosh (2 * nextTerm)",
+    "statement_sha256": "29b9e9281abcba6c792cdc612a1ba71a89a235616875fffaa0f5181507477ac9"
+  },
+  "QatlibQuantumCircuits.CorrDephase20.uncorrelated_two_step_le": {
+    "file": "QatlibQuantumCircuits/Papers/CorrDephase20/TwoStepSigns.lean",
+    "module": "QatlibQuantumCircuits.Papers.CorrDephase20.TwoStepSigns",
+    "note": "Correlation cannot decrease this two-step decay parameter below the\ntime-local value at the same one-step coefficient.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CorrDephase20"
+      }
+    ],
+    "statement": "theorem uncorrelated_two_step_le : ∀ (localTerm nextTerm : ℝ),\n  Real.exp (-2 * localTerm) ≤ QatlibQuantumCircuits.CorrDephase20.twoStepPauli localTerm nextTerm",
+    "statement_sha256": "4e90bc2566205e67f79d5dac4d9692aeb498233a2fef9a0207635b32b2650483"
   },
   "QatlibQuantumCircuits.CubicSk23.higherCommutatorWord_length": {
     "file": "QatlibQuantumCircuits/Papers/CubicSk23/ShortCommutator.lean",
@@ -3054,6 +3134,38 @@
     "statement": "theorem cap_cup_id : ∀ {A : Type u_1} {R : Type u_2} [inst : Fintype A] [inst_1 : DecidableEq A] [inst_2 : Semiring R],\n  QatlibQuantumCircuits.Kindergarten21.capWire * QatlibQuantumCircuits.Kindergarten21.wireCup = 1",
     "statement_sha256": "8d7300f517faf7038a83cba6c59fcc42d4b5bfbc47ef9f5bcb86101604c9244a"
   },
+  "QatlibQuantumCircuits.KnillRb07.centered_noise_step": {
+    "file": "QatlibQuantumCircuits/Papers/KnillRb07/RandomPauliReadout.lean",
+    "module": "QatlibQuantumCircuits.Papers.KnillRb07.RandomPauliReadout",
+    "note": "Each depolarizing pulse multiplies the centered readout contrast by\nits probability of retaining the prior state.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "KnillRb07"
+      }
+    ],
+    "statement": "theorem centered_noise_step : ∀ (depolarized errorProbability : ℝ),\n  1 - 2 * QatlibQuantumCircuits.KnillRb07.noiseStep depolarized errorProbability =\n    (1 - depolarized) * (1 - 2 * errorProbability)",
+    "statement_sha256": "61daf1889bc6dcdafac8147ba6aaf53ff7e4dbd60a460eaac1f98a66251c5c83"
+  },
+  "QatlibQuantumCircuits.KnillRb07.repeated_pulse_error": {
+    "file": "QatlibQuantumCircuits/Papers/KnillRb07/RandomPauliReadout.lean",
+    "module": "QatlibQuantumCircuits.Papers.KnillRb07.RandomPauliReadout",
+    "note": "A fixed preparation and readout error followed by depth many identical pulse\nsteps gives the form for the randomized error probability in the source.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "KnillRb07"
+      }
+    ],
+    "statement": "theorem repeated_pulse_error : ∀ (fixed pulse : ℝ) (depth : ℕ),\n  (QatlibQuantumCircuits.KnillRb07.noiseStep pulse)^[depth] (fixed / 2) = (1 - (1 - fixed) * (1 - pulse) ^ depth) / 2",
+    "statement_sha256": "24bd6932742de098bbc377ffab64dc2b693587a472c26b5978751cd55bb319b2"
+  },
   "QatlibQuantumCircuits.LeakageRb15.one_cycle_probability": {
     "file": "QatlibQuantumCircuits/Papers/LeakageRb15/TwoPopulations.lean",
     "module": "QatlibQuantumCircuits.Papers.LeakageRb15.TwoPopulations",
@@ -3709,6 +3821,38 @@
     ],
     "statement": "theorem squaredMean_smul : ∀ {I : Type u_1} [inst : Fintype I] (z : ℂ) (U : Matrix I I ℂ),\n  QatlibQuantumCircuits.NeuralPhase25.squaredMean (z • U) = z ^ 2 * QatlibQuantumCircuits.NeuralPhase25.squaredMean U",
     "statement_sha256": "b3ad4ecf34790c3cf7a80f5578c78ae84d889bcc9f536b94da5d2527c142db99"
+  },
+  "QatlibQuantumCircuits.NmrRb08.quarter_four_times": {
+    "file": "QatlibQuantumCircuits/Papers/NmrRb08/QuarterTurns.lean",
+    "module": "QatlibQuantumCircuits.Papers.NmrRb08.QuarterTurns",
+    "note": "The update is an involution, hence the four same quarter-turns restore every vector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NmrRb08"
+      }
+    ],
+    "statement": "theorem quarter_four_times : ∀ (axis : Fin 3) (v : Fin 3 → ℝ),\n  QatlibQuantumCircuits.NmrRb08.quarter axis\n      (QatlibQuantumCircuits.NmrRb08.quarter axis\n        (QatlibQuantumCircuits.NmrRb08.quarter axis (QatlibQuantumCircuits.NmrRb08.quarter axis v))) =\n    v",
+    "statement_sha256": "adef305b83eac4583a2c23866a6b96af358356632b50a2ee12c1b9bef77cff85"
+  },
+  "QatlibQuantumCircuits.NmrRb08.quarter_twice": {
+    "file": "QatlibQuantumCircuits/Papers/NmrRb08/QuarterTurns.lean",
+    "module": "QatlibQuantumCircuits.Papers.NmrRb08.QuarterTurns",
+    "note": "Doubling a quarter-turn produces the corresponding Pauli frame update.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NmrRb08"
+      }
+    ],
+    "statement": "theorem quarter_twice : ∀ (axis : Fin 3) (v : Fin 3 → ℝ),\n  QatlibQuantumCircuits.NmrRb08.quarter axis (QatlibQuantumCircuits.NmrRb08.quarter axis v) =\n    QatlibQuantumCircuits.NmrRb08.pauliFrame axis v",
+    "statement_sha256": "9f07543a87830bb18efa24da4f5b9be482c7a66433580a3a0876de304a629d1c"
   },
   "QatlibQuantumCircuits.NoiseSupp22.average_independent_cycles": {
     "file": "QatlibQuantumCircuits/Papers/NoiseSupp22/IndependentAverage.lean",
@@ -5310,6 +5454,38 @@
     "statement": "theorem odd_cyclotomic_phase_product : ∀ (n : ℕ), Odd n → ∀ (phase : ℂ), ∏ w ∈ Polynomial.nthRootsFinset n 1, (1 + w * phase) = 1 + phase ^ n",
     "statement_sha256": "84b8f8cd92d0cc977a705a38a1311de823cad1c76216cc9346d5f02dc791eada"
   },
+  "QatlibQuantumCircuits.RbConfidence15.concentration_budget_iff": {
+    "file": "QatlibQuantumCircuits/Papers/RbConfidence15/LogBudget.lean",
+    "module": "QatlibQuantumCircuits.Papers.RbConfidence15.LogBudget",
+    "note": "For a positive concentration factor below one, the exact sample condition\nfor the bound in Eq. (8) is the logarithmic budget in Eq. (10).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RbConfidence15"
+      }
+    ],
+    "statement": "theorem concentration_budget_iff : ∀ {factor risk : ℝ},\n  0 < factor →\n    factor < 1 →\n      0 < risk → ∀ (samples : ℕ), 2 * factor ^ samples ≤ risk ↔ Real.log (2 / risk) / -Real.log factor ≤ ↑samples",
+    "statement_sha256": "90b3ed36198952a3eaab7f63ce9963637a8fd08ac27543073e4c91a2b1ec9e52"
+  },
+  "QatlibQuantumCircuits.RbTutorial25.depolarizing_projector_overlap": {
+    "file": "QatlibQuantumCircuits/Papers/RbTutorial25/PureDepolarizing.lean",
+    "module": "QatlibQuantumCircuits.Papers.RbTutorial25.PureDepolarizing",
+    "note": "The trace overlap is independent of the chosen trace-one idempotent in the\ndepolarizing model, with dimension equal to the cardinality of the finite basis.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RbTutorial25"
+      }
+    ],
+    "statement": "theorem depolarizing_projector_overlap : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (P : Matrix V V ℂ),\n  P * P = P →\n    P.trace = 1 → ∀ (p : ℂ), ((p • P + ((1 - p) / ↑(Fintype.card V)) • 1) * P).trace = p + (1 - p) / ↑(Fintype.card V)",
+    "statement_sha256": "ff249ab609c524a9c7c557cb67a76c3362fe9fe47ed01c43cd6f0e87a60647a9"
+  },
   "QatlibQuantumCircuits.ReadoutRc23.average_z_conjugation": {
     "file": "QatlibQuantumCircuits/Papers/ReadoutRc23/DiagonalAverage.lean",
     "module": "QatlibQuantumCircuits.Papers.ReadoutRc23.DiagonalAverage",
@@ -5341,6 +5517,38 @@
     ],
     "statement": "theorem commute_bracket : ∀ {A : Type u_1} [inst : Ring A] (constraints : Set A) (x y : A),\n  (∀ z ∈ constraints, Commute x z) → (∀ z ∈ constraints, Commute y z) → ∀ z ∈ constraints, Commute (x * y - y * x) z",
     "statement_sha256": "6a83589f5d8cb659a4d7c330a55ff667fa4ff2f4a52ef87f51791bf7cd952895"
+  },
+  "QatlibQuantumCircuits.RemoteCnot25.dark_state_endpoints": {
+    "file": "QatlibQuantumCircuits/Papers/RemoteCnot25/DarkState.lean",
+    "module": "QatlibQuantumCircuits.Papers.RemoteCnot25.DarkState",
+    "note": "Rotating the mixing angle from zero to pi over two moves the occupied\nendpoint from left to right and gives the exact final sign.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RemoteCnot25"
+      }
+    ],
+    "statement": "theorem dark_state_endpoints : QatlibQuantumCircuits.RemoteCnot25.darkState 0 = ![1, 0, 0] ∧\n  QatlibQuantumCircuits.RemoteCnot25.darkState (Real.pi / 2) = ![0, 0, -1]",
+    "statement_sha256": "e78e8a12867eae0de87b189e3231e33c6dafd39b3bc5716a1d3c58a8dbfbb81f"
+  },
+  "QatlibQuantumCircuits.RemoteCnot25.dark_state_unit_weight": {
+    "file": "QatlibQuantumCircuits/Papers/RemoteCnot25/DarkState.lean",
+    "module": "QatlibQuantumCircuits.Papers.RemoteCnot25.DarkState",
+    "note": "The dark state has no intermediate component and unit total weight.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RemoteCnot25"
+      }
+    ],
+    "statement": "theorem dark_state_unit_weight : ∀ (angle : ℝ),\n  QatlibQuantumCircuits.RemoteCnot25.darkState angle 1 = 0 ∧\n    ∑ i, QatlibQuantumCircuits.RemoteCnot25.darkState angle i ^ 2 = 1",
+    "statement_sha256": "a86c3ec25447835b08518abd758d6896b63986992586de9cabe79a2b8489eb36"
   },
   "QatlibQuantumCircuits.RestrictedRb18.iterate_eigenvector": {
     "file": "QatlibQuantumCircuits/Papers/RestrictedRb18/OrbitDecay.lean",

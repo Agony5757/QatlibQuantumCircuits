@@ -1,0 +1,108 @@
+{
+  "id": "CorrDephase20",
+  "cite_key": "CorrDephase20",
+  "title": "Randomized benchmarking in the presence of time-correlated dephasing noise",
+  "authors": [
+    "Jiaan Qi",
+    "Hui Khoon Ng"
+  ],
+  "year": "2020",
+  "arxiv_id": "2010.11498",
+  "doi": "10.1103/physreva.103.022607",
+  "summary": "Studies departure from simple randomized benchmarking decay under time-correlated noise.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2010.11498v1",
+    "version": "v1",
+    "sha256": "2c3dc14390a6d4b6b7b62950dd5938c22981342e6456eefc08bebf42f73452a7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Table I and Eqs. (19)–(24), two-step Pauli sign average",
+      "statement": "The decay parameter is the average over Pauli sign tuples of the exponential of a quadratic decoherence form.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§IV–VI and Appendix B, general correlated processes and depths",
+      "statement": "The paper studies higher-depth correlated averages, time scales, Gaussian noise assumptions and quantum bath models.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CorrDephase20.two_step_pauli_cosh",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact average over the four sign tuples at depth two is the time-local exponential multiplied by the hyperbolic cosine of twice the correlation between adjacent steps."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CorrDephase20.uncorrelated_two_step_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "The same fixed local term gives a two-step time-local baseline bounded above by the correlated expression."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The decay parameter is the average over Pauli sign tuples of the exponential of a quadratic decoherence form. The paper studies higher-depth correlated averages, time scales, Gaussian noise assumptions and quantum bath models.",
+      "boundary": "Table I and Eqs. (19)–(24), two-step Pauli sign average. The exact average over the four sign tuples at depth two is the time-local exponential multiplied by the hyperbolic cosine of twice the correlation between adjacent steps. The same fixed local term gives a two-step time-local baseline bounded above by the correlated expression. §§IV–VI and Appendix B, general correlated processes and depths. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CorrDephase20.two_step_pauli_cosh",
+          "coverage": "restricted",
+          "note": "The exact average over the four sign tuples at depth two is the time-local exponential multiplied by the hyperbolic cosine of twice the correlation between adjacent steps."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CorrDephase20.uncorrelated_two_step_le",
+          "coverage": "restricted",
+          "note": "The same fixed local term gives a two-step time-local baseline bounded above by the correlated expression."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper studies higher-depth correlated averages, time scales, Gaussian noise assumptions and quantum bath models.",
+      "boundary": "§§IV–VI and Appendix B, general correlated processes and depths. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The decay parameter is the average over Pauli sign tuples of the exponential of a quadratic decoherence form. The paper studies higher-depth correlated averages, time scales, Gaussian noise assumptions and quantum bath models.",
+      "boundary": "Table I and Eqs. (19)–(24), two-step Pauli sign average. The exact average over the four sign tuples at depth two is the time-local exponential multiplied by the hyperbolic cosine of twice the correlation between adjacent steps. The same fixed local term gives a two-step time-local baseline bounded above by the correlated expression. §§IV–VI and Appendix B, general correlated processes and depths. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CorrDephase20.two_step_pauli_cosh",
+          "coverage": "restricted",
+          "note": "The exact average over the four sign tuples at depth two is the time-local exponential multiplied by the hyperbolic cosine of twice the correlation between adjacent steps."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CorrDephase20.uncorrelated_two_step_le",
+          "coverage": "restricted",
+          "note": "The same fixed local term gives a two-step time-local baseline bounded above by the correlated expression."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source analyzes decoherence and decay as a function of depth and noise correlation. It has no resource-cost target."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5ef2d760ef77ececb475e136c6d1c46bc921a6a1"
+  }
+}

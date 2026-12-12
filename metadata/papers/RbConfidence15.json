@@ -1,0 +1,101 @@
+{
+  "id": "RbConfidence15",
+  "cite_key": "RbConfidence15",
+  "title": "Randomized Benchmarking with Confidence",
+  "authors": [
+    "Joel J. Wallman",
+    "Steven T. Flammia"
+  ],
+  "year": "2015",
+  "arxiv_id": "1404.6025",
+  "doi": "10.1088/1367-2630/16/10/103032",
+  "summary": "Analyzes how many random gate sequences are needed for confidence guarantees in benchmarking.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1404.6025v4",
+    "version": "v4",
+    "sha256": "b0ad9546131099192ef0b436494d1860fcd8a12df8599fd7c28d93339890a752"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (8)–(10), logarithmic sample requirement",
+      "statement": "A geometric concentration tail with positive factor below one is at most the chosen risk once the sample size reaches its logarithmic threshold.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 10, 13 and related bounds",
+      "statement": "The source establishes the sampling distribution variance, confidence guarantees and robustness to several noise mechanisms.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RbConfidence15.concentration_budget_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "The finite natural sample condition is exactly equivalent to the asserted real logarithmic threshold. Deriving the concentration function and benchmarking-specific variance remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A geometric concentration tail with positive factor below one is at most the chosen risk once the sample size reaches its logarithmic threshold. The source establishes the sampling distribution variance, confidence guarantees and robustness to several noise mechanisms.",
+      "boundary": "Eqs. (8)–(10), logarithmic sample requirement. The finite natural sample condition is exactly equivalent to the asserted real logarithmic threshold. Deriving the concentration function and benchmarking-specific variance remains open. Theorems 10, 13 and related bounds. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RbConfidence15.concentration_budget_iff",
+          "coverage": "restricted",
+          "note": "The finite natural sample condition is exactly equivalent to the asserted real logarithmic threshold. Deriving the concentration function and benchmarking-specific variance remains open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "A geometric concentration tail with positive factor below one is at most the chosen risk once the sample size reaches its logarithmic threshold. The source establishes the sampling distribution variance, confidence guarantees and robustness to several noise mechanisms.",
+      "boundary": "Eqs. (8)–(10), logarithmic sample requirement. The finite natural sample condition is exactly equivalent to the asserted real logarithmic threshold. Deriving the concentration function and benchmarking-specific variance remains open. Theorems 10, 13 and related bounds. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RbConfidence15.concentration_budget_iff",
+          "coverage": "restricted",
+          "note": "The finite natural sample condition is exactly equivalent to the asserted real logarithmic threshold. Deriving the concentration function and benchmarking-specific variance remains open."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The source establishes the sampling distribution variance, confidence guarantees and robustness to several noise mechanisms.",
+      "boundary": "Theorems 10, 13 and related bounds. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "A geometric concentration tail with positive factor below one is at most the chosen risk once the sample size reaches its logarithmic threshold. The source establishes the sampling distribution variance, confidence guarantees and robustness to several noise mechanisms.",
+      "boundary": "Eqs. (8)–(10), logarithmic sample requirement. The finite natural sample condition is exactly equivalent to the asserted real logarithmic threshold. Deriving the concentration function and benchmarking-specific variance remains open. Theorems 10, 13 and related bounds. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RbConfidence15.concentration_budget_iff",
+          "coverage": "restricted",
+          "note": "The finite natural sample condition is exactly equivalent to the asserted real logarithmic threshold. Deriving the concentration function and benchmarking-specific variance remains open."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5ef2d760ef77ececb475e136c6d1c46bc921a6a1"
+  }
+}

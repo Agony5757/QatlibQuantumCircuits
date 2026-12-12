@@ -1,0 +1,111 @@
+{
+  "id": "CharacterRb21",
+  "cite_key": "CharacterRb21",
+  "title": "Character randomized benchmarking for non-multiplicity-free groups with applications to subspace, leakage, and matchgate randomized benchmarking",
+  "authors": [
+    "Jahan Claes",
+    "Eleanor Rieffel",
+    "Zhihui Wang"
+  ],
+  "year": "2021",
+  "arxiv_id": "2011.00007",
+  "doi": "10.1103/prxquantum.2.010351",
+  "summary": "Develops character randomized benchmarking when irreducible components can occur with multiplicity.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2011.00007v2",
+    "version": "v2",
+    "sha256": "c157b732ebd1e55e99d88bbe5b29180cf62e91e9ea0d99f323dd87cbe76e8aba"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Fact 2, Eq. (7), character projection",
+      "statement": "Character-weighted averages project the representation onto its corresponding isotypic components.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–3 and benchmarking applications",
+      "statement": "The paper proves the group twirl decomposition, builds estimators for nontrivial multiplicities and analyzes matched circuits, subspaces and leakage.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CharacterRb21.order_two_complement",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any involution in a complex algebra, the two order-two character averages sum to identity and have zero cross product."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CharacterRb21.order_two_idempotent",
+      "claims": [
+        "c001"
+      ],
+      "note": "The trivial and sign character averages are each idempotent, allowing any multiplicities in the two components."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Character-weighted averages project the representation onto its corresponding isotypic components. The paper proves the group twirl decomposition, builds estimators for nontrivial multiplicities and analyzes matched circuits, subspaces and leakage.",
+      "boundary": "Fact 2, Eq. (7), character projection. For any involution in a complex algebra, the two order-two character averages sum to identity and have zero cross product. The trivial and sign character averages are each idempotent, allowing any multiplicities in the two components. Theorems 1–3 and benchmarking applications. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CharacterRb21.order_two_complement",
+          "coverage": "restricted",
+          "note": "For any involution in a complex algebra, the two order-two character averages sum to identity and have zero cross product."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CharacterRb21.order_two_idempotent",
+          "coverage": "restricted",
+          "note": "The trivial and sign character averages are each idempotent, allowing any multiplicities in the two components."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper proves the group twirl decomposition, builds estimators for nontrivial multiplicities and analyzes matched circuits, subspaces and leakage.",
+      "boundary": "Theorems 1–3 and benchmarking applications. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Character-weighted averages project the representation onto its corresponding isotypic components. The paper proves the group twirl decomposition, builds estimators for nontrivial multiplicities and analyzes matched circuits, subspaces and leakage.",
+      "boundary": "Fact 2, Eq. (7), character projection. For any involution in a complex algebra, the two order-two character averages sum to identity and have zero cross product. The trivial and sign character averages are each idempotent, allowing any multiplicities in the two components. Theorems 1–3 and benchmarking applications. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CharacterRb21.order_two_complement",
+          "coverage": "restricted",
+          "note": "For any involution in a complex algebra, the two order-two character averages sum to identity and have zero cross product."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CharacterRb21.order_two_idempotent",
+          "coverage": "restricted",
+          "note": "The trivial and sign character averages are each idempotent, allowing any multiplicities in the two components."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper proves the group twirl decomposition, builds estimators for nontrivial multiplicities and analyzes matched circuits, subspaces and leakage.",
+      "boundary": "Theorems 1–3 and benchmarking applications. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "5ef2d760ef77ececb475e136c6d1c46bc921a6a1"
+  }
+}

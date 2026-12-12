@@ -1,0 +1,66 @@
+{
+  "paper_id": "CircuitRb18",
+  "source_sha256": "6d7c62c8e105a13fa85c7e5436122db6a1109305be1e02fc790d20881fbb356d",
+  "library_commit": "5ef2d760ef77ececb475e136c6d1c46bc921a6a1",
+  "consumer": "verification/Batch30Consumer.lean",
+  "source_version": "1804.01122v2",
+  "dimensions": {
+    "math": {
+      "target": "The identity part contributes a constant term and the remaining circuit fidelity comes from traceless centered inputs. The source derives optimal-target results for single-qubit gate-dependent noise and analyzes how circuit infidelity compares to the fitted decay at different depths.",
+      "boundary": "§I, Eqs. (6)–(7), centering. For arbitrary finite weights of total one, zero mean centered input and a reference direction fixed by both linear maps, the mean overlap splits into its constant part and the centered overlap. Continuous Haar integration and channel trace formulas remain open. Theorems and numerics, reference choice and depth scaling. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CircuitRb18.average_centered_overlap": {
+              "coverage": "restricted",
+              "note": "For arbitrary finite weights of total one, zero mean centered input and a reference direction fixed by both linear maps, the mean overlap splits into its constant part and the centered overlap. Continuous Haar integration and channel trace formulas remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source derives optimal-target results for single-qubit gate-dependent noise and analyzes how circuit infidelity compares to the fitted decay at different depths.",
+      "boundary": "Theorems and numerics, reference choice and depth scaling. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The identity part contributes a constant term and the remaining circuit fidelity comes from traceless centered inputs. The source derives optimal-target results for single-qubit gate-dependent noise and analyzes how circuit infidelity compares to the fitted decay at different depths.",
+      "boundary": "§I, Eqs. (6)–(7), centering. For arbitrary finite weights of total one, zero mean centered input and a reference direction fixed by both linear maps, the mean overlap splits into its constant part and the centered overlap. Continuous Haar integration and channel trace formulas remain open. Theorems and numerics, reference choice and depth scaling. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CircuitRb18.average_centered_overlap": {
+              "coverage": "restricted",
+              "note": "For arbitrary finite weights of total one, zero mean centered input and a reference direction fixed by both linear maps, the mean overlap splits into its constant part and the centered overlap. Continuous Haar integration and channel trace formulas remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The central objective is the interpretation of fidelity decay with depth. The work does not establish a synthesis, sampling or hardware resource bound.",
+      "claims": {}
+    }
+  }
+}

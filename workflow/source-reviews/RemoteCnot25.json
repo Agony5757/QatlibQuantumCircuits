@@ -1,0 +1,74 @@
+{
+  "paper_id": "RemoteCnot25",
+  "source_sha256": "6efc7211523a967fad8f3ac890a19b631c99334d60cb99056a940d469514a096",
+  "library_commit": "5ef2d760ef77ececb475e136c6d1c46bc921a6a1",
+  "consumer": "verification/Batch30Consumer.lean",
+  "source_version": "2502.15034v2",
+  "dimensions": {
+    "math": {
+      "target": "The instantaneous dark state occupies the two endpoint excitations and has zero component in the intermediate waveguide mode. The source studies pulse dynamics, physically implements the remote CNOT, and reports transfer timing, gate error and leakage.",
+      "boundary": "Eq. (4), dark-state vector and transfer endpoints. The explicit real three-component vector has total squared magnitude one and zero middle amplitude for every angle. The exact vectors at zero and pi over two have full weight at the left and right endpoints respectively, including the right endpoint phase sign. Figure 3, Supplemental Material and remote gate performance. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RemoteCnot25.dark_state_unit_weight": {
+              "coverage": "restricted",
+              "note": "The explicit real three-component vector has total squared magnitude one and zero middle amplitude for every angle."
+            },
+            "QatlibQuantumCircuits.RemoteCnot25.dark_state_endpoints": {
+              "coverage": "restricted",
+              "note": "The exact vectors at zero and pi over two have full weight at the left and right endpoints respectively, including the right endpoint phase sign."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source reports a finite device, transfer pulse and benchmarking experiment without an asymptotic analysis.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The instantaneous dark state occupies the two endpoint excitations and has zero component in the intermediate waveguide mode. The source studies pulse dynamics, physically implements the remote CNOT, and reports transfer timing, gate error and leakage.",
+      "boundary": "Eq. (4), dark-state vector and transfer endpoints. The explicit real three-component vector has total squared magnitude one and zero middle amplitude for every angle. The exact vectors at zero and pi over two have full weight at the left and right endpoints respectively, including the right endpoint phase sign. Figure 3, Supplemental Material and remote gate performance. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RemoteCnot25.dark_state_unit_weight": {
+              "coverage": "restricted",
+              "note": "The explicit real three-component vector has total squared magnitude one and zero middle amplitude for every angle."
+            },
+            "QatlibQuantumCircuits.RemoteCnot25.dark_state_endpoints": {
+              "coverage": "restricted",
+              "note": "The exact vectors at zero and pi over two have full weight at the left and right endpoints respectively, including the right endpoint phase sign."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source studies pulse dynamics, physically implements the remote CNOT, and reports transfer timing, gate error and leakage.",
+      "boundary": "Figure 3, Supplemental Material and remote gate performance. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
