@@ -1,3 +1,12 @@
 module
 
+public import QatlibQuantumCircuits.Concepts.BinaryCircuit.Cnot
 public import QatlibQuantumCircuits.Concepts.WirePermutation.Involutions
+public import QatlibQuantumCircuits.Papers.AncillaCT12.ControlledError
+public import QatlibQuantumCircuits.Papers.ApproxDiag24.PhaseOmission
+public import QatlibQuantumCircuits.Papers.CnotHoles23.OrderedPlugging
+public import QatlibQuantumCircuits.Papers.DepthOpt12.MeetInMiddle
+public import QatlibQuantumCircuits.Papers.ExactCT14.HadamardReduction
+public import QatlibQuantumCircuits.Papers.GraphCnot23.KeyQubits
+public import QatlibQuantumCircuits.Papers.GreedyCnot22.RowElimination
+public import QatlibQuantumCircuits.Papers.Hopps25.PhaseExtraction
