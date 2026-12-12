@@ -1,0 +1,111 @@
+{
+  "id": "CrossEcho20",
+  "cite_key": "CrossEcho20",
+  "title": "Simulated Randomized Benchmarking of a Dynamically Corrected Cross-Resonance Gate",
+  "authors": [
+    "R. K. L. Colmenar",
+    "Utkan Güngördü",
+    "J. P. Kestner"
+  ],
+  "year": "2020",
+  "arxiv_id": "2002.11802",
+  "doi": "10.1103/physreva.102.032626",
+  "summary": "Simulates benchmarking of dynamically corrected cross-resonance gates and analyzes echo error channels.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2002.11802v2",
+    "version": "v2",
+    "sha256": "dd5fbfc0d6c23419a52f576e6271aedad349f801dc2eaf39a667f6a22460539f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (4)–(8), sign of an echo-odd error",
+      "statement": "An echo that reverses a commuting error component while preserving the ideal action cancels the leading error in the paired sequence.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–IV and simulations, higher-order corrections and resources",
+      "statement": "The paper analyzes symbolic error cancellation, pulse simulation, gate infidelity and resource tradeoffs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CrossEcho20.echo_flips_error",
+      "claims": [
+        "c001"
+      ],
+      "note": "Conjugation by an arbitrary involution in a ring preserves the ideal term and reverses the specified echo-odd error exactly."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CrossEcho20.commuting_error_pair",
+      "claims": [
+        "c001"
+      ],
+      "note": "For an error commuting with the ideal term, the two opposite-sign factors cancel all linear mixed terms, leaving an exact quadratic residual. Hamiltonian evolution and finite-pulse hardware remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "An echo that reverses a commuting error component while preserving the ideal action cancels the leading error in the paired sequence. The paper analyzes symbolic error cancellation, pulse simulation, gate infidelity and resource tradeoffs.",
+      "boundary": "Eqs. (4)–(8), sign of an echo-odd error. Conjugation by an arbitrary involution in a ring preserves the ideal term and reverses the specified echo-odd error exactly. For an error commuting with the ideal term, the two opposite-sign factors cancel all linear mixed terms, leaving an exact quadratic residual. Hamiltonian evolution and finite-pulse hardware remain open. §§III–IV and simulations, higher-order corrections and resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CrossEcho20.commuting_error_pair",
+          "coverage": "restricted",
+          "note": "For an error commuting with the ideal term, the two opposite-sign factors cancel all linear mixed terms, leaving an exact quadratic residual. Hamiltonian evolution and finite-pulse hardware remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CrossEcho20.echo_flips_error",
+          "coverage": "restricted",
+          "note": "Conjugation by an arbitrary involution in a ring preserves the ideal term and reverses the specified echo-odd error exactly."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper analyzes symbolic error cancellation, pulse simulation, gate infidelity and resource tradeoffs.",
+      "boundary": "§§III–IV and simulations, higher-order corrections and resources. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "An echo that reverses a commuting error component while preserving the ideal action cancels the leading error in the paired sequence. The paper analyzes symbolic error cancellation, pulse simulation, gate infidelity and resource tradeoffs.",
+      "boundary": "Eqs. (4)–(8), sign of an echo-odd error. Conjugation by an arbitrary involution in a ring preserves the ideal term and reverses the specified echo-odd error exactly. For an error commuting with the ideal term, the two opposite-sign factors cancel all linear mixed terms, leaving an exact quadratic residual. Hamiltonian evolution and finite-pulse hardware remain open. §§III–IV and simulations, higher-order corrections and resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CrossEcho20.commuting_error_pair",
+          "coverage": "restricted",
+          "note": "For an error commuting with the ideal term, the two opposite-sign factors cancel all linear mixed terms, leaving an exact quadratic residual. Hamiltonian evolution and finite-pulse hardware remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CrossEcho20.echo_flips_error",
+          "coverage": "restricted",
+          "note": "Conjugation by an arbitrary involution in a ring preserves the ideal term and reverses the specified echo-odd error exactly."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper analyzes symbolic error cancellation, pulse simulation, gate infidelity and resource tradeoffs.",
+      "boundary": "§§III–IV and simulations, higher-order corrections and resources. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "150c7a78d7415a74bfe5c9e7c2c16583e93666ef"
+  }
+}

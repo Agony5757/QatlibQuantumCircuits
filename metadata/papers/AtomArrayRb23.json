@@ -1,0 +1,111 @@
+{
+  "id": "AtomArrayRb23",
+  "cite_key": "AtomArrayRb23",
+  "title": "Randomized Benchmarking using Non-Destructive Readout in a 2D Atom Array",
+  "authors": [
+    "B. Nikolov",
+    "E. Diamond-Hitchcock",
+    "J. Bass",
+    "N. L. R. Spong",
+    "J. D. Pritchard"
+  ],
+  "year": "2023",
+  "arxiv_id": "2301.10510",
+  "doi": "10.1103/physrevlett.131.030602",
+  "summary": "Benchmarks neutral-atom arrays using non-destructive, state-selective readout.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2301.10510v3",
+    "version": "v3",
+    "sha256": "cec02421babde27390e308fc633fa3e26ad6f00f200e10c69a39398ecfdb6be8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Figure 3 and the conditional readout discussion",
+      "statement": "The loss-corrected bright-state detection is conditioned on survival and is affected by different false-positive and false-negative rates.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Figures 3–5 and supplemental optical readout experiments",
+      "statement": "The paper measures array-wide readout, atom survival and gate fidelity and discusses detector timing and array size.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.AtomArrayRb23.conditional_bright",
+      "claims": [
+        "c001"
+      ],
+      "note": "Dividing the retained bright mass by a nonzero survival mass recovers the stated conditional fraction."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.AtomArrayRb23.correct_conditional_binary",
+      "claims": [
+        "c001"
+      ],
+      "note": "The binary readout confusion model with nonzero effective contrast can be inverted exactly. Fitting of thresholds and physical finite-array leakage remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The loss-corrected bright-state detection is conditioned on survival and is affected by different false-positive and false-negative rates. The paper measures array-wide readout, atom survival and gate fidelity and discusses detector timing and array size.",
+      "boundary": "Figure 3 and the conditional readout discussion. Dividing the retained bright mass by a nonzero survival mass recovers the stated conditional fraction. The binary readout confusion model with nonzero effective contrast can be inverted exactly. Fitting of thresholds and physical finite-array leakage remains open. Figures 3–5 and supplemental optical readout experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AtomArrayRb23.conditional_bright",
+          "coverage": "restricted",
+          "note": "Dividing the retained bright mass by a nonzero survival mass recovers the stated conditional fraction."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AtomArrayRb23.correct_conditional_binary",
+          "coverage": "restricted",
+          "note": "The binary readout confusion model with nonzero effective contrast can be inverted exactly. Fitting of thresholds and physical finite-array leakage remains open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The work studies finite hardware instances and measured trends. It does not assert an asymptotic error or time bound."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The loss-corrected bright-state detection is conditioned on survival and is affected by different false-positive and false-negative rates. The paper measures array-wide readout, atom survival and gate fidelity and discusses detector timing and array size.",
+      "boundary": "Figure 3 and the conditional readout discussion. Dividing the retained bright mass by a nonzero survival mass recovers the stated conditional fraction. The binary readout confusion model with nonzero effective contrast can be inverted exactly. Fitting of thresholds and physical finite-array leakage remains open. Figures 3–5 and supplemental optical readout experiments. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AtomArrayRb23.conditional_bright",
+          "coverage": "restricted",
+          "note": "Dividing the retained bright mass by a nonzero survival mass recovers the stated conditional fraction."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AtomArrayRb23.correct_conditional_binary",
+          "coverage": "restricted",
+          "note": "The binary readout confusion model with nonzero effective contrast can be inverted exactly. Fitting of thresholds and physical finite-array leakage remains open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper measures array-wide readout, atom survival and gate fidelity and discusses detector timing and array size.",
+      "boundary": "Figures 3–5 and supplemental optical readout experiments. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "150c7a78d7415a74bfe5c9e7c2c16583e93666ef"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "paper_id": "AcceleratedRb14",
+  "source_sha256": "0a3a15290a35ab6a4822e06e6f64da07f8a3ab735aeba62f218ae7ffec50f703",
+  "library_commit": "150c7a78d7415a74bfe5c9e7c2c16583e93666ef",
+  "consumer": "verification/Batch33Consumer.lean",
+  "source_version": "1404.5275v2",
+  "dimensions": {
+    "math": {
+      "target": "The marginal single-shot probability averages the conditional probabilities, and the resulting variance splits into two contributions. The source implements posterior estimation for randomized experiments and analyzes acquisition time, uncertainty and sample requirements.",
+      "boundary": "§I and Appendix A, Eqs. (A3)–(A7), single-shot likelihood. With normalized finite weights the failure probability is the complement of the mean success probability. The finite Bernoulli mixture gives the exact between-sequence and averaged within-sequence decomposition. Sequential normalization after two likelihood updates cancels the first evidence denominator whenever both evidence denominators are nonzero. Sequential Monte Carlo, design and confidence costs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AcceleratedRb14.failure_marginal": {
+              "coverage": "restricted",
+              "note": "With normalized finite weights the failure probability is the complement of the mean success probability."
+            },
+            "QatlibQuantumCircuits.AcceleratedRb14.single_shot_total_variance": {
+              "coverage": "restricted",
+              "note": "The finite Bernoulli mixture gives the exact between-sequence and averaged within-sequence decomposition."
+            },
+            "QatlibQuantumCircuits.AcceleratedRb14.two_observations_posterior": {
+              "coverage": "restricted",
+              "note": "Sequential normalization after two likelihood updates cancels the first evidence denominator whenever both evidence denominators are nonzero."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source implements posterior estimation for randomized experiments and analyzes acquisition time, uncertainty and sample requirements.",
+      "boundary": "Sequential Monte Carlo, design and confidence costs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The marginal single-shot probability averages the conditional probabilities, and the resulting variance splits into two contributions. The source implements posterior estimation for randomized experiments and analyzes acquisition time, uncertainty and sample requirements.",
+      "boundary": "§I and Appendix A, Eqs. (A3)–(A7), single-shot likelihood. With normalized finite weights the failure probability is the complement of the mean success probability. The finite Bernoulli mixture gives the exact between-sequence and averaged within-sequence decomposition. Sequential normalization after two likelihood updates cancels the first evidence denominator whenever both evidence denominators are nonzero. Sequential Monte Carlo, design and confidence costs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AcceleratedRb14.failure_marginal": {
+              "coverage": "restricted",
+              "note": "With normalized finite weights the failure probability is the complement of the mean success probability."
+            },
+            "QatlibQuantumCircuits.AcceleratedRb14.single_shot_total_variance": {
+              "coverage": "restricted",
+              "note": "The finite Bernoulli mixture gives the exact between-sequence and averaged within-sequence decomposition."
+            },
+            "QatlibQuantumCircuits.AcceleratedRb14.two_observations_posterior": {
+              "coverage": "restricted",
+              "note": "Sequential normalization after two likelihood updates cancels the first evidence denominator whenever both evidence denominators are nonzero."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source implements posterior estimation for randomized experiments and analyzes acquisition time, uncertainty and sample requirements.",
+      "boundary": "Sequential Monte Carlo, design and confidence costs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

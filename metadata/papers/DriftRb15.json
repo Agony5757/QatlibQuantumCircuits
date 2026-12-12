@@ -1,0 +1,115 @@
+{
+  "id": "DriftRb15",
+  "cite_key": "DriftRb15",
+  "title": "Non-exponential Fidelity Decay in Randomized Benchmarking with Low-Frequency Noise",
+  "authors": [
+    "M. A. Fogarty",
+    "M. Veldhorst",
+    "R. Harper",
+    "C. H. Yang",
+    "S. D. Bartlett",
+    "S. T. Flammia",
+    "A. S. Dzurak"
+  ],
+  "year": "2015",
+  "arxiv_id": "1502.05119",
+  "doi": "10.1103/physreva.92.022326",
+  "summary": "Studies departures from a single benchmark decay rate in ensembles of low-frequency detunings.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1502.05119v2",
+    "version": "v2",
+    "sha256": "22844fb11b62b8d726f8fcc288a6238a61b87d6b894a54d78246bf3fdcb4ae19"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (2) and Figure 2, finite detuning mixture",
+      "statement": "An ensemble of distinct detunings can exhibit a mean decay that differs from every single-rate fit with the normalized initial amplitude.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Figures 1–3, device model and simulations",
+      "statement": "The source develops dephasing models, compares ensemble decays across sequence length and studies finite experimental resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DriftRb15.mixture_quadratic_gap",
+      "claims": [
+        "c001"
+      ],
+      "note": "The gap between the averaged squared factors and the squared average is exactly the finite weighted variance."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.DriftRb15.mixture_exceeds_single_rate",
+      "claims": [
+        "c001"
+      ],
+      "note": "A positively weighted rate that differs from the common mean forces a strict two-step gap. The physical detuning distributions and their continuous averages remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "An ensemble of distinct detunings can exhibit a mean decay that differs from every single-rate fit with the normalized initial amplitude. The source develops dephasing models, compares ensemble decays across sequence length and studies finite experimental resources.",
+      "boundary": "Eq. (2) and Figure 2, finite detuning mixture. The gap between the averaged squared factors and the squared average is exactly the finite weighted variance. A positively weighted rate that differs from the common mean forces a strict two-step gap. The physical detuning distributions and their continuous averages remain open. Figures 1–3, device model and simulations. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DriftRb15.mixture_exceeds_single_rate",
+          "coverage": "restricted",
+          "note": "A positively weighted rate that differs from the common mean forces a strict two-step gap. The physical detuning distributions and their continuous averages remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DriftRb15.mixture_quadratic_gap",
+          "coverage": "restricted",
+          "note": "The gap between the averaged squared factors and the squared average is exactly the finite weighted variance."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source develops dephasing models, compares ensemble decays across sequence length and studies finite experimental resources.",
+      "boundary": "Figures 1–3, device model and simulations. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "An ensemble of distinct detunings can exhibit a mean decay that differs from every single-rate fit with the normalized initial amplitude. The source develops dephasing models, compares ensemble decays across sequence length and studies finite experimental resources.",
+      "boundary": "Eq. (2) and Figure 2, finite detuning mixture. The gap between the averaged squared factors and the squared average is exactly the finite weighted variance. A positively weighted rate that differs from the common mean forces a strict two-step gap. The physical detuning distributions and their continuous averages remain open. Figures 1–3, device model and simulations. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DriftRb15.mixture_exceeds_single_rate",
+          "coverage": "restricted",
+          "note": "A positively weighted rate that differs from the common mean forces a strict two-step gap. The physical detuning distributions and their continuous averages remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DriftRb15.mixture_quadratic_gap",
+          "coverage": "restricted",
+          "note": "The gap between the averaged squared factors and the squared average is exactly the finite weighted variance."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source develops dephasing models, compares ensemble decays across sequence length and studies finite experimental resources.",
+      "boundary": "Figures 1–3, device model and simulations. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "150c7a78d7415a74bfe5c9e7c2c16583e93666ef"
+  }
+}
