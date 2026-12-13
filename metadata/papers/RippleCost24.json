@@ -1,0 +1,109 @@
+{
+  "id": "RippleCost24",
+  "cite_key": "RippleCost24",
+  "title": "Optimizing T and CNOT Gates in Quantum Ripple-Carry Adders and Comparators",
+  "authors": [
+    "Maxime Remaud"
+  ],
+  "year": "2024",
+  "arxiv_id": "2401.17921",
+  "doi": "10.1145/3665870.3665875",
+  "summary": "Compares Toffoli and CNOT resource optimizations for ripple addition and comparison.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2401.17921v3",
+    "version": "v3",
+    "sha256": "8feff06f0a0663903b3ed8a768fac6e44aa81beedda59ef1f780b4010b8896d5"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Table 1, §§3.1–3.2, two resource formulas",
+      "statement": "The compared ripple-carry designs have different T-count and CNOT-depth tradeoffs.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Gate decompositions, ripple adders and comparator circuits",
+      "statement": "The source implements the circuit families and establishes gate counts, depth and workspace characteristics.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RippleCost24.t_count_crossover",
+      "claims": [
+        "c001"
+      ],
+      "note": "The integer T-count formulas are strictly ordered in favor of the §3.1 model exactly from width four onwards."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RippleCost24.gate_depth_tradeoff",
+      "claims": [
+        "c001"
+      ],
+      "note": "At those widths the §3.1 model has strictly smaller T count and strictly larger CNOT depth."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The compared ripple-carry designs have different T-count and CNOT-depth tradeoffs. The source implements the circuit families and establishes gate counts, depth and workspace characteristics.",
+      "boundary": "Table 1, §§3.1–3.2, two resource formulas. The integer T-count formulas are strictly ordered in favor of the §3.1 model exactly from width four onwards. At those widths the §3.1 model has strictly smaller T count and strictly larger CNOT depth. Gate decompositions, ripple adders and comparator circuits. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RippleCost24.gate_depth_tradeoff",
+          "coverage": "restricted",
+          "note": "At those widths the §3.1 model has strictly smaller T count and strictly larger CNOT depth."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RippleCost24.t_count_crossover",
+          "coverage": "restricted",
+          "note": "The integer T-count formulas are strictly ordered in favor of the §3.1 model exactly from width four onwards."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source implements the circuit families and establishes gate counts, depth and workspace characteristics.",
+      "boundary": "Gate decompositions, ripple adders and comparator circuits. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The source implements the circuit families and establishes gate counts, depth and workspace characteristics.",
+      "boundary": "Gate decompositions, ripple adders and comparator circuits. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The compared ripple-carry designs have different T-count and CNOT-depth tradeoffs. The source implements the circuit families and establishes gate counts, depth and workspace characteristics.",
+      "boundary": "Table 1, §§3.1–3.2, two resource formulas. The integer T-count formulas are strictly ordered in favor of the §3.1 model exactly from width four onwards. At those widths the §3.1 model has strictly smaller T count and strictly larger CNOT depth. Gate decompositions, ripple adders and comparator circuits. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RippleCost24.gate_depth_tradeoff",
+          "coverage": "restricted",
+          "note": "At those widths the §3.1 model has strictly smaller T count and strictly larger CNOT depth."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RippleCost24.t_count_crossover",
+          "coverage": "restricted",
+          "note": "The integer T-count formulas are strictly ordered in favor of the §3.1 model exactly from width four onwards."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ea6f16b8bdb25722f2f266d3317fc67f860a9886"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "VentAdder25",
+  "source_sha256": "216c90d65e7280cc1a598e95ac7542ef05599a0cfc7544f24a0235acd2c0de6e",
+  "library_commit": "ea6f16b8bdb25722f2f266d3317fc67f860a9886",
+  "consumer": "verification/Batch48Consumer.lean",
+  "source_version": "2507.23079v1",
+  "dimensions": {
+    "math": {
+      "target": "Measuring a carry in the X basis gives a phase record that is corrected by an operation controlled by that carry. The source combines measured carries, delayed phase correction and borrowed workspace into larger circuits and estimates their cost.",
+      "boundary": "§§2.2–2.3, X-basis record and carry phase. The basis phase applied for the negative outcome is its own inverse for both carry labels. Two Z signs interleaved with two controlled bit toggles give exactly the carry phase and preserve an arbitrary target bit. Full adder, controlled form, workspace and gate costs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.VentAdder25.vent_correction": {
+              "coverage": "restricted",
+              "note": "The basis phase applied for the negative outcome is its own inverse for both carry labels."
+            },
+            "QatlibQuantumCircuits.VentAdder25.carry_phase_kickback": {
+              "coverage": "restricted",
+              "note": "Two Z signs interleaved with two controlled bit toggles give exactly the carry phase and preserve an arbitrary target bit."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source combines measured carries, delayed phase correction and borrowed workspace into larger circuits and estimates their cost.",
+      "boundary": "Full adder, controlled form, workspace and gate costs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Measuring a carry in the X basis gives a phase record that is corrected by an operation controlled by that carry. The source combines measured carries, delayed phase correction and borrowed workspace into larger circuits and estimates their cost.",
+      "boundary": "§§2.2–2.3, X-basis record and carry phase. The basis phase applied for the negative outcome is its own inverse for both carry labels. Two Z signs interleaved with two controlled bit toggles give exactly the carry phase and preserve an arbitrary target bit. Full adder, controlled form, workspace and gate costs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.VentAdder25.vent_correction": {
+              "coverage": "restricted",
+              "note": "The basis phase applied for the negative outcome is its own inverse for both carry labels."
+            },
+            "QatlibQuantumCircuits.VentAdder25.carry_phase_kickback": {
+              "coverage": "restricted",
+              "note": "Two Z signs interleaved with two controlled bit toggles give exactly the carry phase and preserve an arbitrary target bit."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source combines measured carries, delayed phase correction and borrowed workspace into larger circuits and estimates their cost.",
+      "boundary": "Full adder, controlled form, workspace and gate costs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

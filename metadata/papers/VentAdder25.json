@@ -1,0 +1,108 @@
+{
+  "id": "VentAdder25",
+  "cite_key": "VentAdder25",
+  "title": "A Classical-Quantum Adder with Constant Workspace and Linear Gates",
+  "authors": [
+    "Craig Gidney"
+  ],
+  "year": "2025",
+  "arxiv_id": "2507.23079",
+  "summary": "Uses measurement-based uncomputation and carry phase correction for classical-quantum addition.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2507.23079v1",
+    "version": "v1",
+    "sha256": "216c90d65e7280cc1a598e95ac7542ef05599a0cfc7544f24a0235acd2c0de6e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§2.2–2.3, X-basis record and carry phase",
+      "statement": "Measuring a carry in the X basis gives a phase record that is corrected by an operation controlled by that carry.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Full adder, controlled form, workspace and gate costs",
+      "statement": "The source combines measured carries, delayed phase correction and borrowed workspace into larger circuits and estimates their cost.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.VentAdder25.vent_correction",
+      "claims": [
+        "c001"
+      ],
+      "note": "The basis phase applied for the negative outcome is its own inverse for both carry labels."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.VentAdder25.carry_phase_kickback",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two Z signs interleaved with two controlled bit toggles give exactly the carry phase and preserve an arbitrary target bit."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Measuring a carry in the X basis gives a phase record that is corrected by an operation controlled by that carry. The source combines measured carries, delayed phase correction and borrowed workspace into larger circuits and estimates their cost.",
+      "boundary": "§§2.2–2.3, X-basis record and carry phase. The basis phase applied for the negative outcome is its own inverse for both carry labels. Two Z signs interleaved with two controlled bit toggles give exactly the carry phase and preserve an arbitrary target bit. Full adder, controlled form, workspace and gate costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.VentAdder25.carry_phase_kickback",
+          "coverage": "restricted",
+          "note": "Two Z signs interleaved with two controlled bit toggles give exactly the carry phase and preserve an arbitrary target bit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.VentAdder25.vent_correction",
+          "coverage": "restricted",
+          "note": "The basis phase applied for the negative outcome is its own inverse for both carry labels."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source combines measured carries, delayed phase correction and borrowed workspace into larger circuits and estimates their cost.",
+      "boundary": "Full adder, controlled form, workspace and gate costs. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Measuring a carry in the X basis gives a phase record that is corrected by an operation controlled by that carry. The source combines measured carries, delayed phase correction and borrowed workspace into larger circuits and estimates their cost.",
+      "boundary": "§§2.2–2.3, X-basis record and carry phase. The basis phase applied for the negative outcome is its own inverse for both carry labels. Two Z signs interleaved with two controlled bit toggles give exactly the carry phase and preserve an arbitrary target bit. Full adder, controlled form, workspace and gate costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.VentAdder25.carry_phase_kickback",
+          "coverage": "restricted",
+          "note": "Two Z signs interleaved with two controlled bit toggles give exactly the carry phase and preserve an arbitrary target bit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.VentAdder25.vent_correction",
+          "coverage": "restricted",
+          "note": "The basis phase applied for the negative outcome is its own inverse for both carry labels."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source combines measured carries, delayed phase correction and borrowed workspace into larger circuits and estimates their cost.",
+      "boundary": "Full adder, controlled form, workspace and gate costs. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ea6f16b8bdb25722f2f266d3317fc67f860a9886"
+  }
+}

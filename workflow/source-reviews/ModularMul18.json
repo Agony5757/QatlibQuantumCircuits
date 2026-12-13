@@ -1,0 +1,81 @@
+{
+  "paper_id": "ModularMul18",
+  "source_sha256": "05fa96bd5e65b590761d182bceb8be5526f3c95b86d90eb122ad39ce3b6303ea",
+  "library_commit": "ea6f16b8bdb25722f2f266d3317fc67f860a9886",
+  "consumer": "verification/Batch48Consumer.lean",
+  "source_version": "1801.01081v1",
+  "dimensions": {
+    "math": {
+      "target": "A bounded approximate residue can be made exact by subtracting the modulus at most once. The source designs complete multipliers, bounds approximation and analyzes circuit depth, gate count and work registers.",
+      "boundary": "§5.1, Eqs. (38)–(39), remainder correction. An integer candidate between zero and twice the positive modulus is returned to the exact Euclidean representative by the one-subtraction rule. When the candidate is produced by subtracting an approximate integral multiple, correcting it also gives the original product's remainder. Approximate quotient derivation and reversible multiplier resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ModularMul18.correct_candidate": {
+              "coverage": "restricted",
+              "note": "An integer candidate between zero and twice the positive modulus is returned to the exact Euclidean representative by the one-subtraction rule."
+            },
+            "QatlibQuantumCircuits.ModularMul18.corrected_product": {
+              "coverage": "restricted",
+              "note": "When the candidate is produced by subtracting an approximate integral multiple, correcting it also gives the original product's remainder."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source designs complete multipliers, bounds approximation and analyzes circuit depth, gate count and work registers.",
+      "boundary": "Approximate quotient derivation and reversible multiplier resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A bounded approximate residue can be made exact by subtracting the modulus at most once. The source designs complete multipliers, bounds approximation and analyzes circuit depth, gate count and work registers.",
+      "boundary": "§5.1, Eqs. (38)–(39), remainder correction. An integer candidate between zero and twice the positive modulus is returned to the exact Euclidean representative by the one-subtraction rule. When the candidate is produced by subtracting an approximate integral multiple, correcting it also gives the original product's remainder. Approximate quotient derivation and reversible multiplier resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ModularMul18.correct_candidate": {
+              "coverage": "restricted",
+              "note": "An integer candidate between zero and twice the positive modulus is returned to the exact Euclidean representative by the one-subtraction rule."
+            },
+            "QatlibQuantumCircuits.ModularMul18.corrected_product": {
+              "coverage": "restricted",
+              "note": "When the candidate is produced by subtracting an approximate integral multiple, correcting it also gives the original product's remainder."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source designs complete multipliers, bounds approximation and analyzes circuit depth, gate count and work registers.",
+      "boundary": "Approximate quotient derivation and reversible multiplier resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

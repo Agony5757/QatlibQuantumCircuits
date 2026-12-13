@@ -1,0 +1,125 @@
+{
+  "id": "AdaptiveQrom20",
+  "cite_key": "AdaptiveQrom20",
+  "title": "Tight adaptive reprogramming in the QROM",
+  "authors": [
+    "Alex B. Grilo",
+    "Kathrin Hövelmanns",
+    "Andreas Hülsing",
+    "Christian Majenz"
+  ],
+  "year": "2020",
+  "arxiv_id": "2010.15103",
+  "doi": "10.1007/978-3-030-92062-3_22",
+  "summary": "Proves an adaptive quantum random oracle continuity bound.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2010.15103v2",
+    "version": "v2",
+    "sha256": "9a5ea6adeba5dcdf6c80035057aaccdc704aa6ea2940af0320bcfd7eca0abc8d"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (2) and Proposition 2, scalar uniform upper bound",
+      "statement": "A square-root plus linear term accumulates over a sequence of bounded nonnegative arguments and admits the source's simpler bound.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Quantum interaction estimates and applications",
+      "statement": "The source proves information-theoretic bounds on quantum query interactions with several schedules and applications.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.AdaptiveQrom20.sqrt_dominates",
+      "claims": [
+        "c001"
+      ],
+      "note": "For every real argument from zero to one, the scalar term is at most three halves its square root."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.AdaptiveQrom20.aggregate_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any finite round set with a uniform cap at most one the entire numeric sum is bounded by the round count times the capped scalar expression."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A square-root plus linear term accumulates over a sequence of bounded nonnegative arguments and admits the source's simpler bound. The source proves information-theoretic bounds on quantum query interactions with several schedules and applications.",
+      "boundary": "Eq. (2) and Proposition 2, scalar uniform upper bound. For every real argument from zero to one, the scalar term is at most three halves its square root. For any finite round set with a uniform cap at most one the entire numeric sum is bounded by the round count times the capped scalar expression. Quantum interaction estimates and applications. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AdaptiveQrom20.aggregate_bound",
+          "coverage": "restricted",
+          "note": "For any finite round set with a uniform cap at most one the entire numeric sum is bounded by the round count times the capped scalar expression."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AdaptiveQrom20.sqrt_dominates",
+          "coverage": "restricted",
+          "note": "For every real argument from zero to one, the scalar term is at most three halves its square root."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "A square-root plus linear term accumulates over a sequence of bounded nonnegative arguments and admits the source's simpler bound. The source proves information-theoretic bounds on quantum query interactions with several schedules and applications.",
+      "boundary": "Eq. (2) and Proposition 2, scalar uniform upper bound. For every real argument from zero to one, the scalar term is at most three halves its square root. For any finite round set with a uniform cap at most one the entire numeric sum is bounded by the round count times the capped scalar expression. Quantum interaction estimates and applications. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AdaptiveQrom20.aggregate_bound",
+          "coverage": "restricted",
+          "note": "For any finite round set with a uniform cap at most one the entire numeric sum is bounded by the round count times the capped scalar expression."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AdaptiveQrom20.sqrt_dominates",
+          "coverage": "restricted",
+          "note": "For every real argument from zero to one, the scalar term is at most three halves its square root."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The source proves information-theoretic bounds on quantum query interactions with several schedules and applications.",
+      "boundary": "Quantum interaction estimates and applications. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "A square-root plus linear term accumulates over a sequence of bounded nonnegative arguments and admits the source's simpler bound. The source proves information-theoretic bounds on quantum query interactions with several schedules and applications.",
+      "boundary": "Eq. (2) and Proposition 2, scalar uniform upper bound. For every real argument from zero to one, the scalar term is at most three halves its square root. For any finite round set with a uniform cap at most one the entire numeric sum is bounded by the round count times the capped scalar expression. Quantum interaction estimates and applications. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AdaptiveQrom20.aggregate_bound",
+          "coverage": "restricted",
+          "note": "For any finite round set with a uniform cap at most one the entire numeric sum is bounded by the round count times the capped scalar expression."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AdaptiveQrom20.sqrt_dominates",
+          "coverage": "restricted",
+          "note": "For every real argument from zero to one, the scalar term is at most three halves its square root."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ea6f16b8bdb25722f2f266d3317fc67f860a9886"
+  }
+}

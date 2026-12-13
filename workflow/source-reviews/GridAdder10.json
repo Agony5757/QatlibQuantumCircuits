@@ -1,0 +1,95 @@
+{
+  "paper_id": "GridAdder10",
+  "source_sha256": "68f7b26efb0751b82b6d08ea7b298d3f6d061b3540504195956a8607c247db69",
+  "library_commit": "ea6f16b8bdb25722f2f266d3317fc67f860a9886",
+  "consumer": "verification/Batch48Consumer.lean",
+  "source_version": "1008.5093v1",
+  "dimensions": {
+    "math": {
+      "target": "The two input bits at each significance occupy consecutive rows in a common layout slot. The source maps complete addition to the grid and analyzes width, depth, gate decomposition and nearest-neighbor routing.",
+      "boundary": "§2.1 and Fig. 1, interleaved operand layout. The physical row for the second operand is exactly one beyond the first for any slot. The modeled zero-based column and interleaved row coordinates recover both the original bit index and its operand selector. Nearest-neighbor circuit, depth and workspace. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GridAdder10.paired_rows": {
+              "coverage": "restricted",
+              "note": "The physical row for the second operand is exactly one beyond the first for any slot."
+            },
+            "QatlibQuantumCircuits.GridAdder10.decode_row": {
+              "coverage": "restricted",
+              "note": "The modeled zero-based column and interleaved row coordinates recover both the original bit index and its operand selector."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source maps complete addition to the grid and analyzes width, depth, gate decomposition and nearest-neighbor routing.",
+      "boundary": "Nearest-neighbor circuit, depth and workspace. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The two input bits at each significance occupy consecutive rows in a common layout slot. The source maps complete addition to the grid and analyzes width, depth, gate decomposition and nearest-neighbor routing.",
+      "boundary": "§2.1 and Fig. 1, interleaved operand layout. The physical row for the second operand is exactly one beyond the first for any slot. The modeled zero-based column and interleaved row coordinates recover both the original bit index and its operand selector. Nearest-neighbor circuit, depth and workspace. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GridAdder10.paired_rows": {
+              "coverage": "restricted",
+              "note": "The physical row for the second operand is exactly one beyond the first for any slot."
+            },
+            "QatlibQuantumCircuits.GridAdder10.decode_row": {
+              "coverage": "restricted",
+              "note": "The modeled zero-based column and interleaved row coordinates recover both the original bit index and its operand selector."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The two input bits at each significance occupy consecutive rows in a common layout slot. The source maps complete addition to the grid and analyzes width, depth, gate decomposition and nearest-neighbor routing.",
+      "boundary": "§2.1 and Fig. 1, interleaved operand layout. The physical row for the second operand is exactly one beyond the first for any slot. The modeled zero-based column and interleaved row coordinates recover both the original bit index and its operand selector. Nearest-neighbor circuit, depth and workspace. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GridAdder10.paired_rows": {
+              "coverage": "restricted",
+              "note": "The physical row for the second operand is exactly one beyond the first for any slot."
+            },
+            "QatlibQuantumCircuits.GridAdder10.decode_row": {
+              "coverage": "restricted",
+              "note": "The modeled zero-based column and interleaved row coordinates recover both the original bit index and its operand selector."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

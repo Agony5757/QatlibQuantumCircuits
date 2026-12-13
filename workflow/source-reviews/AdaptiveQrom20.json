@@ -1,0 +1,95 @@
+{
+  "paper_id": "AdaptiveQrom20",
+  "source_sha256": "9a5ea6adeba5dcdf6c80035057aaccdc704aa6ea2940af0320bcfd7eca0abc8d",
+  "library_commit": "ea6f16b8bdb25722f2f266d3317fc67f860a9886",
+  "consumer": "verification/Batch48Consumer.lean",
+  "source_version": "2010.15103v2",
+  "dimensions": {
+    "math": {
+      "target": "A square-root plus linear term accumulates over a sequence of bounded nonnegative arguments and admits the source's simpler bound. The source proves information-theoretic bounds on quantum query interactions with several schedules and applications.",
+      "boundary": "Eq. (2) and Proposition 2, scalar uniform upper bound. For every real argument from zero to one, the scalar term is at most three halves its square root. For any finite round set with a uniform cap at most one the entire numeric sum is bounded by the round count times the capped scalar expression. Quantum interaction estimates and applications. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AdaptiveQrom20.sqrt_dominates": {
+              "coverage": "restricted",
+              "note": "For every real argument from zero to one, the scalar term is at most three halves its square root."
+            },
+            "QatlibQuantumCircuits.AdaptiveQrom20.aggregate_bound": {
+              "coverage": "restricted",
+              "note": "For any finite round set with a uniform cap at most one the entire numeric sum is bounded by the round count times the capped scalar expression."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "A square-root plus linear term accumulates over a sequence of bounded nonnegative arguments and admits the source's simpler bound. The source proves information-theoretic bounds on quantum query interactions with several schedules and applications.",
+      "boundary": "Eq. (2) and Proposition 2, scalar uniform upper bound. For every real argument from zero to one, the scalar term is at most three halves its square root. For any finite round set with a uniform cap at most one the entire numeric sum is bounded by the round count times the capped scalar expression. Quantum interaction estimates and applications. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AdaptiveQrom20.sqrt_dominates": {
+              "coverage": "restricted",
+              "note": "For every real argument from zero to one, the scalar term is at most three halves its square root."
+            },
+            "QatlibQuantumCircuits.AdaptiveQrom20.aggregate_bound": {
+              "coverage": "restricted",
+              "note": "For any finite round set with a uniform cap at most one the entire numeric sum is bounded by the round count times the capped scalar expression."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source proves information-theoretic bounds on quantum query interactions with several schedules and applications.",
+      "boundary": "Quantum interaction estimates and applications. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "A square-root plus linear term accumulates over a sequence of bounded nonnegative arguments and admits the source's simpler bound. The source proves information-theoretic bounds on quantum query interactions with several schedules and applications.",
+      "boundary": "Eq. (2) and Proposition 2, scalar uniform upper bound. For every real argument from zero to one, the scalar term is at most three halves its square root. For any finite round set with a uniform cap at most one the entire numeric sum is bounded by the round count times the capped scalar expression. Quantum interaction estimates and applications. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AdaptiveQrom20.sqrt_dominates": {
+              "coverage": "restricted",
+              "note": "For every real argument from zero to one, the scalar term is at most three halves its square root."
+            },
+            "QatlibQuantumCircuits.AdaptiveQrom20.aggregate_bound": {
+              "coverage": "restricted",
+              "note": "For any finite round set with a uniform cap at most one the entire numeric sum is bounded by the round count times the capped scalar expression."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "paper_id": "BandedAdder23",
+  "source_sha256": "9768f21028dcb359abfacd9f4de92a1438b9be5fcf8c4337cf1135faaba332f3",
+  "library_commit": "ea6f16b8bdb25722f2f266d3317fc67f860a9886",
+  "consumer": "verification/Batch48Consumer.lean",
+  "source_version": "2310.11514v3",
+  "dimensions": {
+    "math": {
+      "target": "Omitting small controlled rotations yields a phase tail bounded by a geometric series. The source compares noisy and banded addition, derives fidelity bounds with gate structure and quantifies resource improvements.",
+      "boundary": "Banded SUM circuit and Eq. (10), geometric estimate. The finite unweighted geometric tail beyond any retained band factors exactly with no exceptional argument. For any ratio between zero and one, the finite tail is below the corresponding infinite-series envelope. Full qudit circuit, channel models and fidelity optimization. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.BandedAdder23.tail_identity": {
+              "coverage": "restricted",
+              "note": "The finite unweighted geometric tail beyond any retained band factors exactly with no exceptional argument."
+            },
+            "QatlibQuantumCircuits.BandedAdder23.tail_le": {
+              "coverage": "restricted",
+              "note": "For any ratio between zero and one, the finite tail is below the corresponding infinite-series envelope."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Omitting small controlled rotations yields a phase tail bounded by a geometric series. The source compares noisy and banded addition, derives fidelity bounds with gate structure and quantifies resource improvements.",
+      "boundary": "Banded SUM circuit and Eq. (10), geometric estimate. The finite unweighted geometric tail beyond any retained band factors exactly with no exceptional argument. For any ratio between zero and one, the finite tail is below the corresponding infinite-series envelope. Full qudit circuit, channel models and fidelity optimization. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.BandedAdder23.tail_identity": {
+              "coverage": "restricted",
+              "note": "The finite unweighted geometric tail beyond any retained band factors exactly with no exceptional argument."
+            },
+            "QatlibQuantumCircuits.BandedAdder23.tail_le": {
+              "coverage": "restricted",
+              "note": "For any ratio between zero and one, the finite tail is below the corresponding infinite-series envelope."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Omitting small controlled rotations yields a phase tail bounded by a geometric series. The source compares noisy and banded addition, derives fidelity bounds with gate structure and quantifies resource improvements.",
+      "boundary": "Banded SUM circuit and Eq. (10), geometric estimate. The finite unweighted geometric tail beyond any retained band factors exactly with no exceptional argument. For any ratio between zero and one, the finite tail is below the corresponding infinite-series envelope. Full qudit circuit, channel models and fidelity optimization. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.BandedAdder23.tail_identity": {
+              "coverage": "restricted",
+              "note": "The finite unweighted geometric tail beyond any retained band factors exactly with no exceptional argument."
+            },
+            "QatlibQuantumCircuits.BandedAdder23.tail_le": {
+              "coverage": "restricted",
+              "note": "For any ratio between zero and one, the finite tail is below the corresponding infinite-series envelope."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source compares noisy and banded addition, derives fidelity bounds with gate structure and quantifies resource improvements.",
+      "boundary": "Full qudit circuit, channel models and fidelity optimization. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
