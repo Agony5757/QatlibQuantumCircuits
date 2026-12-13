@@ -1,0 +1,111 @@
+{
+  "id": "AdderAutoenc18",
+  "cite_key": "AdderAutoenc18",
+  "title": "Experimental Implementation of a Quantum Autoencoder via Quantum Adders",
+  "authors": [
+    "Yongcheng Ding",
+    "Lucas Lamata",
+    "Mikel Sanz",
+    "Xi Chen",
+    "Enrique Solano"
+  ],
+  "year": "2018",
+  "arxiv_id": "1807.10643",
+  "doi": "10.1002/qute.201800065",
+  "summary": "Implements a quantum autoencoder using approximate quantum addition and discusses reversible decoding.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1807.10643v2",
+    "version": "v2",
+    "sha256": "8d87cca8b31744207a7e329f49a4d5bf58cf8d98a1b63b2ffb447255f180d295"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Fig. 2, reversible decoder with the jointly retained outputs",
+      "statement": "Keeping the full output of a reversible addition-based encoding permits decoding by the inverse after optional encoded operations.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Specific circuits, approximate fidelity and experimental costs",
+      "statement": "The source implements a basis-state basis adder on hardware and evaluates encoding, decoding, final-state fidelity and experimental requirements.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.AdderAutoenc18.decode_identity",
+      "claims": [
+        "c001"
+      ],
+      "note": "An arbitrary invertible linear encoding and its inverse recover every input if the intervening operation is the identity."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.AdderAutoenc18.retained_state_fixed_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "More generally, decoded recovery holds on an input exactly when its full retained encoded state is fixed by the intervening linear operation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Keeping the full output of a reversible addition-based encoding permits decoding by the inverse after optional encoded operations. The source implements a basis-state basis adder on hardware and evaluates encoding, decoding, final-state fidelity and experimental requirements.",
+      "boundary": "Fig. 2, reversible decoder with the jointly retained outputs. An arbitrary invertible linear encoding and its inverse recover every input if the intervening operation is the identity. More generally, decoded recovery holds on an input exactly when its full retained encoded state is fixed by the intervening linear operation. Specific circuits, approximate fidelity and experimental costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AdderAutoenc18.decode_identity",
+          "coverage": "restricted",
+          "note": "An arbitrary invertible linear encoding and its inverse recover every input if the intervening operation is the identity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AdderAutoenc18.retained_state_fixed_iff",
+          "coverage": "restricted",
+          "note": "More generally, decoded recovery holds on an input exactly when its full retained encoded state is fixed by the intervening linear operation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source reports fixed small autoencoder circuits and experiments without an asymptotic correctness or complexity target."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Keeping the full output of a reversible addition-based encoding permits decoding by the inverse after optional encoded operations. The source implements a basis-state basis adder on hardware and evaluates encoding, decoding, final-state fidelity and experimental requirements.",
+      "boundary": "Fig. 2, reversible decoder with the jointly retained outputs. An arbitrary invertible linear encoding and its inverse recover every input if the intervening operation is the identity. More generally, decoded recovery holds on an input exactly when its full retained encoded state is fixed by the intervening linear operation. Specific circuits, approximate fidelity and experimental costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AdderAutoenc18.decode_identity",
+          "coverage": "restricted",
+          "note": "An arbitrary invertible linear encoding and its inverse recover every input if the intervening operation is the identity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AdderAutoenc18.retained_state_fixed_iff",
+          "coverage": "restricted",
+          "note": "More generally, decoded recovery holds on an input exactly when its full retained encoded state is fixed by the intervening linear operation."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source implements a basis-state basis adder on hardware and evaluates encoding, decoding, final-state fidelity and experimental requirements.",
+      "boundary": "Specific circuits, approximate fidelity and experimental costs. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e88e683ac1c19e880f9f7cb78b089c916a6274be"
+  }
+}

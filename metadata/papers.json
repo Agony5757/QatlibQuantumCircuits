@@ -102,6 +102,27 @@
     "title": "Quasi-Probabilistic Readout Correction of Mid-Circuit Measurements for Adaptive Feedback via Measurement Randomized Compiling",
     "year": "2023"
   },
+  "AdderAutoenc18": {
+    "arxiv_id": "1807.10643",
+    "authors": [
+      "Yongcheng Ding",
+      "Lucas Lamata",
+      "Mikel Sanz",
+      "Xi Chen",
+      "Enrique Solano"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1002/qute.201800065",
+    "file": "metadata/papers/AdderAutoenc18.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.AdderAutoenc18.RetainedDecode"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Experimental Implementation of a Quantum Autoencoder via Quantum Adders",
+    "year": "2018"
+  },
   "AdvEquiv21": {
     "arxiv_id": "2004.08420",
     "authors": [
@@ -597,6 +618,23 @@
     "title": "On the robustness of bucket brigade quantum RAM",
     "year": "2015"
   },
+  "BucketPrepare20": {
+    "arxiv_id": "2006.11761",
+    "authors": [
+      "Pablo Antonio Moreno Casares"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.48550/arxiv.2006.11761",
+    "file": "metadata/papers/BucketPrepare20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.BucketPrepare20.ProbabilitySplit"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Circuit implementation of bucket brigade qRAM for quantum state preparation",
+    "year": "2020"
+  },
   "BucketQram25": {
     "arxiv_id": "2506.16682",
     "authors": [
@@ -688,6 +726,27 @@
     "theorems": 2,
     "title": "Causal flow preserving optimisation of quantum circuits in the ZX-calculus",
     "year": "2024"
+  },
+  "CausalQram23": {
+    "arxiv_id": "2307.13460",
+    "authors": [
+      "Yunfei Wang",
+      "Yuri Alexeev",
+      "Liang Jiang",
+      "Frederic T. Chong",
+      "Junyu Liu"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1038/s41534-024-00848-3",
+    "file": "metadata/papers/CausalQram23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CausalQram23.OutsideCone"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Fundamental causal bounds of quantum random access memories",
+    "year": "2023"
   },
   "CavityQram23": {
     "arxiv_id": "2310.08288",
@@ -1156,6 +1215,26 @@
     "theorems": 1,
     "title": "Quantum Gate Decomposition: A Study of Compilation Time vs. Execution Time Trade-offs",
     "year": "2025"
+  },
+  "ContQram20": {
+    "arxiv_id": "2011.07977",
+    "authors": [
+      "Tiago M. L. de Veras",
+      "Ismael C. S. de Araujo",
+      "Daniel K. Park",
+      "Adenilton J. da Silva"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1109/tc.2020.3037932",
+    "file": "metadata/papers/ContQram20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ContQram20.LoadingRotation"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Circuit-based quantum random access memory for classical data with continuous amplitudes",
+    "year": "2020"
   },
   "ControlledS21": {
     "arxiv_id": "2007.08532",
@@ -4091,6 +4170,25 @@
     "title": "A Measurement-Based Form of the Out-of-Place Quantum Carry-Lookahead Adder",
     "year": "2009"
   },
+  "ParallelQuery20": {
+    "arxiv_id": "2002.09340",
+    "authors": [
+      "Alexandru Paler",
+      "Oumarou Oumarou",
+      "Robert Basmadjian"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.102.032608",
+    "file": "metadata/papers/ParallelQuery20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ParallelQuery20.DepthComparison"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Parallelising the Queries in Bucket Brigade Quantum RAM",
+    "year": "2020"
+  },
   "ParallelSynth16": {
     "arxiv_id": "1606.07413",
     "authors": [
@@ -4750,6 +4848,27 @@
     "title": "Enhancing the Yield of Bucket Brigade Quantum Random Access Memory using Redundancy Repair",
     "year": "2023"
   },
+  "QromPredecode22": {
+    "arxiv_id": "2204.03097",
+    "authors": [
+      "Koustubh Phalak",
+      "Mahabubul Alam",
+      "Abdullah Ash-Saki",
+      "Rasit Onur Topaloglu",
+      "Swaroop Ghosh"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1109/iccd56317.2022.00027",
+    "file": "metadata/papers/QromPredecode22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QromPredecode22.AddressGroups"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Optimization of Quantum Read-Only Memory Circuits",
+    "year": "2022"
+  },
   "Qsyn24": {
     "arxiv_id": "2405.07197",
     "authors": [
@@ -5396,6 +5515,27 @@
     "title": "Optimizing ZX-Diagrams with Deep Reinforcement Learning",
     "year": "2024"
   },
+  "RobustMemory12": {
+    "arxiv_id": "1201.2250",
+    "authors": [
+      "Fang-Yu Hong",
+      "Yang Xiang",
+      "Zhi-Yan Zhu",
+      "Li-zhen Jiang",
+      "Liang-neng Wu"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.86.010306",
+    "file": "metadata/papers/RobustMemory12.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RobustMemory12.UniformFlips"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A Robust Quantum Random Access Memory",
+    "year": "2012"
+  },
   "RobustQram20": {
     "arxiv_id": "2012.05340",
     "authors": [
@@ -5474,6 +5614,24 @@
     "theorems": 2,
     "title": "Architecture-Aware Synthesis of Phase Polynomials for NISQ Devices",
     "year": "2023"
+  },
+  "RydbergMemory13": {
+    "arxiv_id": "1307.0963",
+    "authors": [
+      "Kelly R. Patton",
+      "Uwe R. Fischer"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevlett.111.240504",
+    "file": "metadata/papers/RydbergMemory13.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RydbergMemory13.PopulationBalance"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Ultrafast quantum random access memory utilizing single Rydberg atoms in a Bose-Einstein condensate",
+    "year": "2013"
   },
   "SatOracle21": {
     "arxiv_id": "2101.05430",

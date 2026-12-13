@@ -1,0 +1,81 @@
+{
+  "paper_id": "RydbergMemory13",
+  "source_sha256": "f45b7b54e1ffba7ff8be599b7e2ecd929ef35939190755abff07ad1d6aa1cb13",
+  "library_commit": "e88e683ac1c19e880f9f7cb78b089c916a6274be",
+  "consumer": "verification/Batch45Consumer.lean",
+  "source_version": "1307.0963v2",
+  "dimensions": {
+    "math": {
+      "target": "The collective coupling factor is the square root of the product of the two populations and equals half the total when balanced. The paper models effective couplings, identifies physical state-transfer limitations and estimates times and fidelity in an implementation.",
+      "boundary": "Introduction, two-population collective Rabi enhancement. For every two nonnegative populations, the geometric mean factor is at most one half their total. Equal populations attain the exact algebraic bound used for the source's comparison. Effective transitions, transfer fidelity and resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RydbergMemory13.coupling_le_half_total": {
+              "coverage": "restricted",
+              "note": "For every two nonnegative populations, the geometric mean factor is at most one half their total."
+            },
+            "QatlibQuantumCircuits.RydbergMemory13.balanced_coupling": {
+              "coverage": "restricted",
+              "note": "Equal populations attain the exact algebraic bound used for the source's comparison."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper models effective couplings, identifies physical state-transfer limitations and estimates times and fidelity in an implementation.",
+      "boundary": "Effective transitions, transfer fidelity and resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The paper models effective couplings, identifies physical state-transfer limitations and estimates times and fidelity in an implementation.",
+      "boundary": "Effective transitions, transfer fidelity and resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The collective coupling factor is the square root of the product of the two populations and equals half the total when balanced. The paper models effective couplings, identifies physical state-transfer limitations and estimates times and fidelity in an implementation.",
+      "boundary": "Introduction, two-population collective Rabi enhancement. For every two nonnegative populations, the geometric mean factor is at most one half their total. Equal populations attain the exact algebraic bound used for the source's comparison. Effective transitions, transfer fidelity and resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RydbergMemory13.coupling_le_half_total": {
+              "coverage": "restricted",
+              "note": "For every two nonnegative populations, the geometric mean factor is at most one half their total."
+            },
+            "QatlibQuantumCircuits.RydbergMemory13.balanced_coupling": {
+              "coverage": "restricted",
+              "note": "Equal populations attain the exact algebraic bound used for the source's comparison."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

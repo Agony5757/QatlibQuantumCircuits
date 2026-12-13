@@ -1,0 +1,73 @@
+{
+  "paper_id": "BucketPrepare20",
+  "source_sha256": "688ae2011c4406b8480469f4f1487c568a76d3db816a4dcf7212f517143cd2a9",
+  "library_commit": "e88e683ac1c19e880f9f7cb78b089c916a6274be",
+  "consumer": "verification/Batch45Consumer.lean",
+  "source_version": "2006.11761v1",
+  "dimensions": {
+    "math": {
+      "target": "A parent amplitude is distributed to its children using amplitudes defined by ratios of their stored weights. The source constructs full conditioned loading and uncomputation for a state-preparation procedure and compares the setup and per-query costs.",
+      "boundary": "Probability data structure and controlled amplitude splitting. For two arbitrary nonnegative real child weights with positive total, multiplying the parent amplitude by each square-root ratio recovers each exact child probability. Full router structure, uncomputation and preparation costs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.BucketPrepare20.child_probability_split": {
+              "coverage": "restricted",
+              "note": "For two arbitrary nonnegative real child weights with positive total, multiplying the parent amplitude by each square-root ratio recovers each exact child probability."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source constructs full conditioned loading and uncomputation for a state-preparation procedure and compares the setup and per-query costs.",
+      "boundary": "Full router structure, uncomputation and preparation costs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A parent amplitude is distributed to its children using amplitudes defined by ratios of their stored weights. The source constructs full conditioned loading and uncomputation for a state-preparation procedure and compares the setup and per-query costs.",
+      "boundary": "Probability data structure and controlled amplitude splitting. For two arbitrary nonnegative real child weights with positive total, multiplying the parent amplitude by each square-root ratio recovers each exact child probability. Full router structure, uncomputation and preparation costs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.BucketPrepare20.child_probability_split": {
+              "coverage": "restricted",
+              "note": "For two arbitrary nonnegative real child weights with positive total, multiplying the parent amplitude by each square-root ratio recovers each exact child probability."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source constructs full conditioned loading and uncomputation for a state-preparation procedure and compares the setup and per-query costs.",
+      "boundary": "Full router structure, uncomputation and preparation costs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

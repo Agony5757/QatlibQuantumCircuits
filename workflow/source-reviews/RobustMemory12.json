@@ -1,0 +1,95 @@
+{
+  "paper_id": "RobustMemory12",
+  "source_sha256": "aafd807241f41c042bfef8235e010695e53e0139be7a3ac7db1905443c96050e",
+  "library_commit": "e88e683ac1c19e880f9f7cb78b089c916a6274be",
+  "consumer": "verification/Batch45Consumer.lean",
+  "source_version": "1201.2250v1",
+  "dimensions": {
+    "math": {
+      "target": "For uniformly selected binary addresses, the average number of flipped nodes is one half of the address width. The paper designs a controlled atomic routing mechanism and compares assumed error and implementation costs.",
+      "boundary": "Fig. 1 and average node manipulations. An arbitrary finite address and its complement together have exactly one flip per address index. The exact doubled total over all Boolean address words equals their count times the address width, giving the stated mean under uniform weighting. Physical architecture, robustness and resource estimate. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RobustMemory12.complementary_flips": {
+              "coverage": "restricted",
+              "note": "An arbitrary finite address and its complement together have exactly one flip per address index."
+            },
+            "QatlibQuantumCircuits.RobustMemory12.doubled_uniform_total": {
+              "coverage": "restricted",
+              "note": "The exact doubled total over all Boolean address words equals their count times the address width, giving the stated mean under uniform weighting."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper designs a controlled atomic routing mechanism and compares assumed error and implementation costs.",
+      "boundary": "Physical architecture, robustness and resource estimate. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "For uniformly selected binary addresses, the average number of flipped nodes is one half of the address width. The paper designs a controlled atomic routing mechanism and compares assumed error and implementation costs.",
+      "boundary": "Fig. 1 and average node manipulations. An arbitrary finite address and its complement together have exactly one flip per address index. The exact doubled total over all Boolean address words equals their count times the address width, giving the stated mean under uniform weighting. Physical architecture, robustness and resource estimate. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RobustMemory12.complementary_flips": {
+              "coverage": "restricted",
+              "note": "An arbitrary finite address and its complement together have exactly one flip per address index."
+            },
+            "QatlibQuantumCircuits.RobustMemory12.doubled_uniform_total": {
+              "coverage": "restricted",
+              "note": "The exact doubled total over all Boolean address words equals their count times the address width, giving the stated mean under uniform weighting."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "For uniformly selected binary addresses, the average number of flipped nodes is one half of the address width. The paper designs a controlled atomic routing mechanism and compares assumed error and implementation costs.",
+      "boundary": "Fig. 1 and average node manipulations. An arbitrary finite address and its complement together have exactly one flip per address index. The exact doubled total over all Boolean address words equals their count times the address width, giving the stated mean under uniform weighting. Physical architecture, robustness and resource estimate. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RobustMemory12.complementary_flips": {
+              "coverage": "restricted",
+              "note": "An arbitrary finite address and its complement together have exactly one flip per address index."
+            },
+            "QatlibQuantumCircuits.RobustMemory12.doubled_uniform_total": {
+              "coverage": "restricted",
+              "note": "The exact doubled total over all Boolean address words equals their count times the address width, giving the stated mean under uniform weighting."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

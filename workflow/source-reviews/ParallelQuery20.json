@@ -1,0 +1,109 @@
+{
+  "paper_id": "ParallelQuery20",
+  "source_sha256": "34d16d7fce0df1426ae7a3de486d0b135a94cd0d5074ee58fe52f63c44b6875e",
+  "library_commit": "e88e683ac1c19e880f9f7cb78b089c916a6274be",
+  "consumer": "verification/Batch45Consumer.lean",
+  "source_version": "2002.09340v2",
+  "dimensions": {
+    "math": {
+      "target": "Reorganizing the circuit into parallel layers yields the displayed linear depth formula against an exponential sequential formula. The source compiles parallel Clifford+T schedules, compares width and T counts and discusses error-corrected resources.",
+      "boundary": "Fig. 3 and Eq. (3), comparison of depth formulas. Adding the displayed fanout, retrieval and fanin depth terms yields fourteen times width plus ten exactly. The two displayed numeric expressions are strictly ordered for every address width at least two. Full parallel gate scheduling and physical resource tradeoffs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_linear": {
+              "coverage": "restricted",
+              "note": "Adding the displayed fanout, retrieval and fanin depth terms yields fourteen times width plus ten exactly."
+            },
+            "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_lt": {
+              "coverage": "restricted",
+              "note": "The two displayed numeric expressions are strictly ordered for every address width at least two."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Reorganizing the circuit into parallel layers yields the displayed linear depth formula against an exponential sequential formula. The source compiles parallel Clifford+T schedules, compares width and T counts and discusses error-corrected resources.",
+      "boundary": "Fig. 3 and Eq. (3), comparison of depth formulas. Adding the displayed fanout, retrieval and fanin depth terms yields fourteen times width plus ten exactly. The two displayed numeric expressions are strictly ordered for every address width at least two. Full parallel gate scheduling and physical resource tradeoffs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_linear": {
+              "coverage": "restricted",
+              "note": "Adding the displayed fanout, retrieval and fanin depth terms yields fourteen times width plus ten exactly."
+            },
+            "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_lt": {
+              "coverage": "restricted",
+              "note": "The two displayed numeric expressions are strictly ordered for every address width at least two."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Reorganizing the circuit into parallel layers yields the displayed linear depth formula against an exponential sequential formula. The source compiles parallel Clifford+T schedules, compares width and T counts and discusses error-corrected resources.",
+      "boundary": "Fig. 3 and Eq. (3), comparison of depth formulas. Adding the displayed fanout, retrieval and fanin depth terms yields fourteen times width plus ten exactly. The two displayed numeric expressions are strictly ordered for every address width at least two. Full parallel gate scheduling and physical resource tradeoffs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_linear": {
+              "coverage": "restricted",
+              "note": "Adding the displayed fanout, retrieval and fanin depth terms yields fourteen times width plus ten exactly."
+            },
+            "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_lt": {
+              "coverage": "restricted",
+              "note": "The two displayed numeric expressions are strictly ordered for every address width at least two."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Reorganizing the circuit into parallel layers yields the displayed linear depth formula against an exponential sequential formula. The source compiles parallel Clifford+T schedules, compares width and T counts and discusses error-corrected resources.",
+      "boundary": "Fig. 3 and Eq. (3), comparison of depth formulas. Adding the displayed fanout, retrieval and fanin depth terms yields fourteen times width plus ten exactly. The two displayed numeric expressions are strictly ordered for every address width at least two. Full parallel gate scheduling and physical resource tradeoffs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_linear": {
+              "coverage": "restricted",
+              "note": "Adding the displayed fanout, retrieval and fanin depth terms yields fourteen times width plus ten exactly."
+            },
+            "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_lt": {
+              "coverage": "restricted",
+              "note": "The two displayed numeric expressions are strictly ordered for every address width at least two."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

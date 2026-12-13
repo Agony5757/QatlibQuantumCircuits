@@ -1,0 +1,112 @@
+{
+  "id": "ContQram20",
+  "cite_key": "ContQram20",
+  "title": "Circuit-based quantum random access memory for classical data with continuous amplitudes",
+  "authors": [
+    "Tiago M. L. de Veras",
+    "Ismael C. S. de Araujo",
+    "Daniel K. Park",
+    "Adenilton J. da Silva"
+  ],
+  "year": "2020",
+  "arxiv_id": "2011.07977",
+  "doi": "10.1109/tc.2020.3037932",
+  "summary": "Develops circuit-based QRAM for data with continuously varying amplitudes.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2011.07977v1",
+    "version": "v1",
+    "sha256": "0f3b9df12c72f9a129269f7637b7e3c3a649d11491aaca56dde9a3ad5b273233"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Eq. (8), real form of the controlled local loading gate",
+      "statement": "The controlled loading operation uses a real rotation with coefficients derived from the current parameter.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Amplitude preparation, full query and resources",
+      "statement": "The source builds deterministic and probabilistic preparation, analyzes postselection and operation counts, and presents experimental tests.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ContQram20.rotation_preserves_mass",
+      "claims": [
+        "c001"
+      ],
+      "note": "For arbitrary real input amplitudes and every real gate parameter at least one, the modeled real rotation preserves their squared norm."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ContQram20.second_branch_weight",
+      "claims": [
+        "c001"
+      ],
+      "note": "One clean input produces squared weight one over the positive parameter in the target branch."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The controlled loading operation uses a real rotation with coefficients derived from the current parameter. The source builds deterministic and probabilistic preparation, analyzes postselection and operation counts, and presents experimental tests.",
+      "boundary": "§2, Eq. (8), real form of the controlled local loading gate. For arbitrary real input amplitudes and every real gate parameter at least one, the modeled real rotation preserves their squared norm. One clean input produces squared weight one over the positive parameter in the target branch. Amplitude preparation, full query and resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ContQram20.rotation_preserves_mass",
+          "coverage": "restricted",
+          "note": "For arbitrary real input amplitudes and every real gate parameter at least one, the modeled real rotation preserves their squared norm."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ContQram20.second_branch_weight",
+          "coverage": "restricted",
+          "note": "One clean input produces squared weight one over the positive parameter in the target branch."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source builds deterministic and probabilistic preparation, analyzes postselection and operation counts, and presents experimental tests.",
+      "boundary": "Amplitude preparation, full query and resources. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The controlled loading operation uses a real rotation with coefficients derived from the current parameter. The source builds deterministic and probabilistic preparation, analyzes postselection and operation counts, and presents experimental tests.",
+      "boundary": "§2, Eq. (8), real form of the controlled local loading gate. For arbitrary real input amplitudes and every real gate parameter at least one, the modeled real rotation preserves their squared norm. One clean input produces squared weight one over the positive parameter in the target branch. Amplitude preparation, full query and resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ContQram20.rotation_preserves_mass",
+          "coverage": "restricted",
+          "note": "For arbitrary real input amplitudes and every real gate parameter at least one, the modeled real rotation preserves their squared norm."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ContQram20.second_branch_weight",
+          "coverage": "restricted",
+          "note": "One clean input produces squared weight one over the positive parameter in the target branch."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source builds deterministic and probabilistic preparation, analyzes postselection and operation counts, and presents experimental tests.",
+      "boundary": "Amplitude preparation, full query and resources. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e88e683ac1c19e880f9f7cb78b089c916a6274be"
+  }
+}

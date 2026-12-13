@@ -1,0 +1,81 @@
+{
+  "paper_id": "ContQram20",
+  "source_sha256": "0f3b9df12c72f9a129269f7637b7e3c3a649d11491aaca56dde9a3ad5b273233",
+  "library_commit": "e88e683ac1c19e880f9f7cb78b089c916a6274be",
+  "consumer": "verification/Batch45Consumer.lean",
+  "source_version": "2011.07977v1",
+  "dimensions": {
+    "math": {
+      "target": "The controlled loading operation uses a real rotation with coefficients derived from the current parameter. The source builds deterministic and probabilistic preparation, analyzes postselection and operation counts, and presents experimental tests.",
+      "boundary": "§2, Eq. (8), real form of the controlled local loading gate. For arbitrary real input amplitudes and every real gate parameter at least one, the modeled real rotation preserves their squared norm. One clean input produces squared weight one over the positive parameter in the target branch. Amplitude preparation, full query and resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ContQram20.rotation_preserves_mass": {
+              "coverage": "restricted",
+              "note": "For arbitrary real input amplitudes and every real gate parameter at least one, the modeled real rotation preserves their squared norm."
+            },
+            "QatlibQuantumCircuits.ContQram20.second_branch_weight": {
+              "coverage": "restricted",
+              "note": "One clean input produces squared weight one over the positive parameter in the target branch."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source builds deterministic and probabilistic preparation, analyzes postselection and operation counts, and presents experimental tests.",
+      "boundary": "Amplitude preparation, full query and resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The controlled loading operation uses a real rotation with coefficients derived from the current parameter. The source builds deterministic and probabilistic preparation, analyzes postselection and operation counts, and presents experimental tests.",
+      "boundary": "§2, Eq. (8), real form of the controlled local loading gate. For arbitrary real input amplitudes and every real gate parameter at least one, the modeled real rotation preserves their squared norm. One clean input produces squared weight one over the positive parameter in the target branch. Amplitude preparation, full query and resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ContQram20.rotation_preserves_mass": {
+              "coverage": "restricted",
+              "note": "For arbitrary real input amplitudes and every real gate parameter at least one, the modeled real rotation preserves their squared norm."
+            },
+            "QatlibQuantumCircuits.ContQram20.second_branch_weight": {
+              "coverage": "restricted",
+              "note": "One clean input produces squared weight one over the positive parameter in the target branch."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source builds deterministic and probabilistic preparation, analyzes postselection and operation counts, and presents experimental tests.",
+      "boundary": "Amplitude preparation, full query and resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
