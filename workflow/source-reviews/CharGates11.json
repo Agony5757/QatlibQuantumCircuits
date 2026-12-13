@@ -1,0 +1,81 @@
+{
+  "paper_id": "CharGates11",
+  "source_sha256": "44314b1615f5b1865f92c2cd9cd7864dd2e2df97b1067fa43520653243cc58d1",
+  "library_commit": "daa18679101ecfb0467707a17bad1e3c29688d05",
+  "consumer": "verification/Batch39Consumer.lean",
+  "source_version": "1109.6887v2",
+  "dimensions": {
+    "math": {
+      "target": "Finite Clifford words have equivalent prefix coordinates that can be used in the sequence average. The source analyzes first and higher order noise, builds fitting models and investigates the resources needed to test decay and error.",
+      "boundary": "Eqs. (3.13)–(3.15), Clifford prefix reindexing. For every finite list in any group the adjacent quotient map inverts left prefix multiplication. Every finite prefix list is attained by its recovered increments, giving the reverse reindexing. §III, full perturbative twirl and sampled benchmarking. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CharGates11.increments_prefixes": {
+              "coverage": "restricted",
+              "note": "For every finite list in any group the adjacent quotient map inverts left prefix multiplication."
+            },
+            "QatlibQuantumCircuits.CharGates11.prefixes_increments": {
+              "coverage": "restricted",
+              "note": "Every finite prefix list is attained by its recovered increments, giving the reverse reindexing."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source analyzes first and higher order noise, builds fitting models and investigates the resources needed to test decay and error.",
+      "boundary": "§III, full perturbative twirl and sampled benchmarking. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Finite Clifford words have equivalent prefix coordinates that can be used in the sequence average. The source analyzes first and higher order noise, builds fitting models and investigates the resources needed to test decay and error.",
+      "boundary": "Eqs. (3.13)–(3.15), Clifford prefix reindexing. For every finite list in any group the adjacent quotient map inverts left prefix multiplication. Every finite prefix list is attained by its recovered increments, giving the reverse reindexing. §III, full perturbative twirl and sampled benchmarking. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CharGates11.increments_prefixes": {
+              "coverage": "restricted",
+              "note": "For every finite list in any group the adjacent quotient map inverts left prefix multiplication."
+            },
+            "QatlibQuantumCircuits.CharGates11.prefixes_increments": {
+              "coverage": "restricted",
+              "note": "Every finite prefix list is attained by its recovered increments, giving the reverse reindexing."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source analyzes first and higher order noise, builds fitting models and investigates the resources needed to test decay and error.",
+      "boundary": "§III, full perturbative twirl and sampled benchmarking. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

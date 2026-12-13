@@ -1,0 +1,113 @@
+{
+  "id": "PauliCorr26",
+  "cite_key": "PauliCorr26",
+  "title": "Noise Correlations as a Resource in Pauli-Twirled Circuits",
+  "authors": [
+    "Antoine Brillant",
+    "Rohan N Rajmohan",
+    "Peter Groszkowski",
+    "Alireza Seif",
+    "Jens Koch",
+    "Aashish Clerk"
+  ],
+  "year": "2026",
+  "arxiv_id": "2603.12054",
+  "summary": "Studies how Pauli twirling changes the impact of spatially and temporally correlated noise.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2603.12054v2",
+    "version": "v2",
+    "sha256": "5f09c74850d12248bcd6085c8d75903d66095549cca5b1482d2c7ea5d694b707"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II B, Eqs. (9) and (15), Pauli eigenvalue products",
+      "statement": "After twirling, any anticommuting Pauli component contributes a cosine eigenvalue factor and a commuting component contributes one.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Gaussian correlations, quantum bath, circuits and cost",
+      "statement": "The source analyzes general Gaussian covariance effects, perturbative bath dynamics and the circuit overhead and performance of the method.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.PauliCorr26.factor_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact eigenvalue branching follows from the probability-weighted signs and the double-angle identity."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.PauliCorr26.shared_angle_gap",
+      "claims": [
+        "c001"
+      ],
+      "note": "With two anticommuting layers and a uniformly sampled common two-point angle, the difference from independent angle samples is the explicit squared cosine contrast."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "After twirling, any anticommuting Pauli component contributes a cosine eigenvalue factor and a commuting component contributes one. The source analyzes general Gaussian covariance effects, perturbative bath dynamics and the circuit overhead and performance of the method.",
+      "boundary": "§II B, Eqs. (9) and (15), Pauli eigenvalue products. The exact eigenvalue branching follows from the probability-weighted signs and the double-angle identity. With two anticommuting layers and a uniformly sampled common two-point angle, the difference from independent angle samples is the explicit squared cosine contrast. Gaussian correlations, quantum bath, circuits and cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PauliCorr26.factor_eq",
+          "coverage": "restricted",
+          "note": "The exact eigenvalue branching follows from the probability-weighted signs and the double-angle identity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PauliCorr26.shared_angle_gap",
+          "coverage": "restricted",
+          "note": "With two anticommuting layers and a uniformly sampled common two-point angle, the difference from independent angle samples is the explicit squared cosine contrast."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source analyzes general Gaussian covariance effects, perturbative bath dynamics and the circuit overhead and performance of the method.",
+      "boundary": "Gaussian correlations, quantum bath, circuits and cost. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "After twirling, any anticommuting Pauli component contributes a cosine eigenvalue factor and a commuting component contributes one. The source analyzes general Gaussian covariance effects, perturbative bath dynamics and the circuit overhead and performance of the method.",
+      "boundary": "§II B, Eqs. (9) and (15), Pauli eigenvalue products. The exact eigenvalue branching follows from the probability-weighted signs and the double-angle identity. With two anticommuting layers and a uniformly sampled common two-point angle, the difference from independent angle samples is the explicit squared cosine contrast. Gaussian correlations, quantum bath, circuits and cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PauliCorr26.factor_eq",
+          "coverage": "restricted",
+          "note": "The exact eigenvalue branching follows from the probability-weighted signs and the double-angle identity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PauliCorr26.shared_angle_gap",
+          "coverage": "restricted",
+          "note": "With two anticommuting layers and a uniformly sampled common two-point angle, the difference from independent angle samples is the explicit squared cosine contrast."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source analyzes general Gaussian covariance effects, perturbative bath dynamics and the circuit overhead and performance of the method.",
+      "boundary": "Gaussian correlations, quantum bath, circuits and cost. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "daa18679101ecfb0467707a17bad1e3c29688d05"
+  }
+}
