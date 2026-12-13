@@ -1,0 +1,92 @@
+{
+  "id": "KostantRb26",
+  "cite_key": "KostantRb26",
+  "title": "Kostant relation in filtered randomized benchmarking for passive bosonic devices",
+  "authors": [
+    "David Amaro-Alcalá"
+  ],
+  "year": "2026",
+  "arxiv_id": "2511.00842",
+  "doi": "10.1103/xmlq-vssg",
+  "summary": "Uses the Kostant relation to compute filters for passive bosonic benchmarking.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2511.00842v2",
+    "version": "v2",
+    "sha256": "82971760bc9f45e875a7d4602987898030a302e12ec1d77ed0e5f1be9946de77"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§D, character permutation formula for immanants",
+      "statement": "An immanant is an entry product summed over permutations with symmetric-group character weights.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1–2, bosonic filters and analysis cost",
+      "statement": "The source identifies immanants with zero-weight traces, applies them to bosonic circuits and compares computational and sampling resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.KostantRb26.diagonal_immanant",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any finite index type and any character weights, a diagonal matrix has immanant equal to its diagonal product times the identity-character value. The zero-weight representation trace identity remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "An immanant is an entry product summed over permutations with symmetric-group character weights. The source identifies immanants with zero-weight traces, applies them to bosonic circuits and compares computational and sampling resources.",
+      "boundary": "§D, character permutation formula for immanants. For any finite index type and any character weights, a diagonal matrix has immanant equal to its diagonal product times the identity-character value. The zero-weight representation trace identity remains open. Theorems 1–2, bosonic filters and analysis cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.KostantRb26.diagonal_immanant",
+          "coverage": "restricted",
+          "note": "For any finite index type and any character weights, a diagonal matrix has immanant equal to its diagonal product times the identity-character value. The zero-weight representation trace identity remains open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source identifies immanants with zero-weight traces, applies them to bosonic circuits and compares computational and sampling resources.",
+      "boundary": "Theorems 1–2, bosonic filters and analysis cost. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "An immanant is an entry product summed over permutations with symmetric-group character weights. The source identifies immanants with zero-weight traces, applies them to bosonic circuits and compares computational and sampling resources.",
+      "boundary": "§D, character permutation formula for immanants. For any finite index type and any character weights, a diagonal matrix has immanant equal to its diagonal product times the identity-character value. The zero-weight representation trace identity remains open. Theorems 1–2, bosonic filters and analysis cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.KostantRb26.diagonal_immanant",
+          "coverage": "restricted",
+          "note": "For any finite index type and any character weights, a diagonal matrix has immanant equal to its diagonal product times the identity-character value. The zero-weight representation trace identity remains open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source identifies immanants with zero-weight traces, applies them to bosonic circuits and compares computational and sampling resources.",
+      "boundary": "Theorems 1–2, bosonic filters and analysis cost. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9f044dff610e898006283e49d21998ae3d13ba65"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "IsingRb17",
+  "cite_key": "IsingRb17",
+  "title": "Randomized Benchmarking, Correlated Noise, and Ising Models",
+  "authors": [
+    "Bryan H. Fong",
+    "Seth T. Merkel"
+  ],
+  "year": "2017",
+  "arxiv_id": "1703.09747",
+  "summary": "Represents noise-averaged randomized benchmarking using correlation-dependent spin-one Ising partition functions.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1703.09747v1",
+    "version": "v1",
+    "sha256": "ec81c62e62999818348eaab9974817aad8b90554974674a6c4fa9dad4d6d4361"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (5) and (10), diagonal covariance limit",
+      "statement": "Uncorrelated noise gives a product over independent spin-one sites and a single exponential with a cosine-dependent base.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "General correlated models and long-time behavior",
+      "statement": "The paper relates correlations, Ising couplings, quasistatic noise and long-depth deviations from single-exponential decay.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.IsingRb17.site_weight_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "The three complex weights for a spin-one site sum to one plus twice the damped phase cosine."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.IsingRb17.independent_partition",
+      "claims": [
+        "c001"
+      ],
+      "note": "The normalized finite partition sum factors into the power of this normalized single-site value. The Gaussian transform and interaction terms remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Uncorrelated noise gives a product over independent spin-one sites and a single exponential with a cosine-dependent base. The paper relates correlations, Ising couplings, quasistatic noise and long-depth deviations from single-exponential decay.",
+      "boundary": "Eqs. (5) and (10), diagonal covariance limit. The three complex weights for a spin-one site sum to one plus twice the damped phase cosine. The normalized finite partition sum factors into the power of this normalized single-site value. The Gaussian transform and interaction terms remain open. General correlated models and long-time behavior. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.IsingRb17.independent_partition",
+          "coverage": "restricted",
+          "note": "The normalized finite partition sum factors into the power of this normalized single-site value. The Gaussian transform and interaction terms remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.IsingRb17.site_weight_sum",
+          "coverage": "restricted",
+          "note": "The three complex weights for a spin-one site sum to one plus twice the damped phase cosine."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Uncorrelated noise gives a product over independent spin-one sites and a single exponential with a cosine-dependent base. The paper relates correlations, Ising couplings, quasistatic noise and long-depth deviations from single-exponential decay.",
+      "boundary": "Eqs. (5) and (10), diagonal covariance limit. The three complex weights for a spin-one site sum to one plus twice the damped phase cosine. The normalized finite partition sum factors into the power of this normalized single-site value. The Gaussian transform and interaction terms remain open. General correlated models and long-time behavior. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.IsingRb17.independent_partition",
+          "coverage": "restricted",
+          "note": "The normalized finite partition sum factors into the power of this normalized single-site value. The Gaussian transform and interaction terms remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.IsingRb17.site_weight_sum",
+          "coverage": "restricted",
+          "note": "The three complex weights for a spin-one site sum to one plus twice the damped phase cosine."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Uncorrelated noise gives a product over independent spin-one sites and a single exponential with a cosine-dependent base. The paper relates correlations, Ising couplings, quasistatic noise and long-depth deviations from single-exponential decay.",
+      "boundary": "Eqs. (5) and (10), diagonal covariance limit. The three complex weights for a spin-one site sum to one plus twice the damped phase cosine. The normalized finite partition sum factors into the power of this normalized single-site value. The Gaussian transform and interaction terms remain open. General correlated models and long-time behavior. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.IsingRb17.independent_partition",
+          "coverage": "restricted",
+          "note": "The normalized finite partition sum factors into the power of this normalized single-site value. The Gaussian transform and interaction terms remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.IsingRb17.site_weight_sum",
+          "coverage": "restricted",
+          "note": "The three complex weights for a spin-one site sum to one plus twice the damped phase cosine."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The source studies partition functions and decay as a function of depth and noise, without a resource-cost objective."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9f044dff610e898006283e49d21998ae3d13ba65"
+  }
+}

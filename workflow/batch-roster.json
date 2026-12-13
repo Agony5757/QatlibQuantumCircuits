@@ -16,7 +16,7 @@
       "source_pdf_sha256": "9988a28b99de4b20892e8ecc67fe367427e4289258d3cc77972c4c6d5327d5ea",
       "locator": "§III, Lemma 1 and Algorithm 1, followed by the synthesis section",
       "target": "Relate a CNOT to an elementary binary row operation, and check connectivity and the non-cut-vertex condition used by the initial mapping before analyzing the constrained elimination.",
-      "disposition": "unreviewed"
+      "disposition": "admitted"
     },
     {
       "batch": 1,
@@ -32,7 +32,7 @@
       "source_pdf_sha256": "38eaaec0ffdba786c75a349e6635fecef99523207e6924f807bcd96b0866f6d4",
       "locator": "§§2.3, 3.1 and 3.3, Algorithm 1",
       "target": "Track elementary binary row operations through GreedyGE on the triangular factor. First prove the elimination invariant, then verify the CNOT count independently.",
-      "disposition": "unreviewed"
+      "disposition": "admitted"
     },
     {
       "batch": 1,
@@ -48,7 +48,7 @@
       "source_pdf_sha256": "53312525eaa384e9dcdae0efb1ebecfc33d696ea2b15f3189063019c60385958",
       "locator": "§§3.4, 3.8 and 4, base case and reduction lemma",
       "target": "Prove one denominator-reduction step over D[ω] and check the dimensional and ancilla conditions used when deriving exact Clifford+T synthesis.",
-      "disposition": "unreviewed"
+      "disposition": "admitted"
     },
     {
       "batch": 1,
@@ -64,7 +64,7 @@
       "source_pdf_sha256": "b9224111682cd16035c7658be05e1b47004bc1123ca74eca113f6016b6e2b3ea",
       "locator": "§3, Lemma 1 and the meet-in-the-middle search",
       "target": "Prove the depth-split intersection criterion using inverse suffix circuits. Verify the gate-library assumptions and distinguish this correctness claim from the size of the enumerated layers.",
-      "disposition": "unreviewed"
+      "disposition": "admitted"
     },
     {
       "batch": 1,
@@ -80,7 +80,7 @@
       "source_pdf_sha256": "34a62206d179a49620191e1259eb394f733eeb8cb9d8f7534dddeda03b3b6c0c",
       "locator": "§§2.1–2.3 and 3, Algorithms 1–2 and Definition 2.1",
       "target": "Use the parity matrix to specify CNOT semantics, then check that legal hole plugging and renaming preserve the composition result. Separate this from the optimizer’s gate counts.",
-      "disposition": "unreviewed"
+      "disposition": "admitted"
     },
     {
       "batch": 1,
@@ -96,7 +96,7 @@
       "source_pdf_sha256": "f74ec9559ef1661b4c63f09c911055192ea155090aa86e178505e6f9429c8f04",
       "locator": "§§II–IV, phase-polynomial synthesis and SAT constraints",
       "target": "Fix the semantics of CNOT parity propagation and RZ phase accumulation. Check how the hardware graph enters the bounded search and how satisfying assignments decode as circuits.",
-      "disposition": "unreviewed"
+      "disposition": "admitted"
     },
     {
       "batch": 1,
@@ -112,7 +112,7 @@
       "source_pdf_sha256": "f9b5cef82337dd810e933d338d370ddcfad602af99ccc92ae8d5510f01400553",
       "locator": "§§3.2–3.3 and 4, Algorithms 1–2",
       "target": "Start with the approximation metric for diagonal unitaries and the contribution of an omitted phase term. Treat the importance score and path search as heuristics until a precise guarantee is identified.",
-      "disposition": "unreviewed"
+      "disposition": "admitted"
     },
     {
       "batch": 1,
@@ -128,7 +128,7 @@
       "source_pdf_sha256": "61887ef7bfb5352d5e1ea7f472f6b057da4de6997736ba06d282d9d412119989",
       "locator": "§§2–3, especially Lemma 1",
       "target": "Separate approximate single-qubit Z rotations using the two-ancilla construction from the gate-count lower bound. Check how the approximation norm and ancilla preparation enter.",
-      "disposition": "unreviewed"
+      "disposition": "admitted"
     },
     {
       "batch": 2,
@@ -4608,6 +4608,134 @@
       "source_pdf_sha256": "5961407d440bafd843cff0728c9fea60cbf9c24a65207dc1500bb2f831bd70cf",
       "locator": "Eq. (6), total dephasing rate",
       "target": "Prove the factorization of the transverse decay and its comparison with the half-relaxation factor.",
+      "disposition": "admitted"
+    },
+    {
+      "batch": 37,
+      "field": "A29",
+      "field_ordinal": 83,
+      "read_order": 1,
+      "paper_id": "MarkovRb24",
+      "arxiv_id": "2305.04704",
+      "qatlas_id": "qa_01m0qvednccp2jsaxe5c1paj0a",
+      "title": "Operational Markovianization in Randomized Benchmarking",
+      "source_version": "2305.04704v2",
+      "source_url": "https://arxiv.org/pdf/2305.04704v2",
+      "source_pdf_sha256": "90199f8622eadbf54e86f3618260301e11052b601d8c466bf7e066ee8466e262",
+      "locator": "Result 2, Eqs. (10)–(11), variance under twirl averaging",
+      "target": "Prove conditional weighted averaging cannot increase the average squared deviation about the same center.",
+      "disposition": "admitted"
+    },
+    {
+      "batch": 37,
+      "field": "A29",
+      "field_ordinal": 85,
+      "read_order": 2,
+      "paper_id": "DirectTheory25",
+      "arxiv_id": "2302.13853",
+      "qatlas_id": "qa_01m0qvdy3n2zt1ffpeq8mqgpy8",
+      "title": "A Theory of Direct Randomized Benchmarking",
+      "source_version": "2302.13853v2",
+      "source_url": "https://arxiv.org/pdf/2302.13853v2",
+      "source_pdf_sha256": "362bd185ca821c2e81ea200315029fc9a286204fc87eb8c6d589f5e9dfd7d483",
+      "locator": "§6.5, Eqs. (92)–(94), transfer matrix gauges",
+      "target": "Prove exact covariance of every depth power and invariance of its trace under similarity.",
+      "disposition": "admitted"
+    },
+    {
+      "batch": 37,
+      "field": "A29",
+      "field_ordinal": 87,
+      "read_order": 3,
+      "paper_id": "IsingRb17",
+      "arxiv_id": "1703.09747",
+      "qatlas_id": "qa_01m0qv5qvcjcpmzqka20bm8w82",
+      "title": "Randomized Benchmarking, Correlated Noise, and Ising Models",
+      "source_version": "1703.09747v1",
+      "source_url": "https://arxiv.org/pdf/1703.09747v1",
+      "source_pdf_sha256": "ec81c62e62999818348eaab9974817aad8b90554974674a6c4fa9dad4d6d4361",
+      "locator": "Eqs. (5) and (10), independent spin-one sites",
+      "target": "Prove the single-site factor and normalized finite partition expression with complex phase.",
+      "disposition": "admitted"
+    },
+    {
+      "batch": 37,
+      "field": "A29",
+      "field_ordinal": 86,
+      "read_order": 4,
+      "paper_id": "KostantRb26",
+      "arxiv_id": "2511.00842",
+      "qatlas_id": "qa_01m0qvkfk5gqvdgr3sa88pgx1m",
+      "title": "Kostant relation in filtered randomized benchmarking for passive bosonic devices",
+      "source_version": "2511.00842v2",
+      "source_url": "https://arxiv.org/pdf/2511.00842v2",
+      "source_pdf_sha256": "82971760bc9f45e875a7d4602987898030a302e12ec1d77ed0e5f1be9946de77",
+      "locator": "§D, symmetric-group immanant formula",
+      "target": "Prove the diagonal specialization for any finite character table.",
+      "disposition": "admitted"
+    },
+    {
+      "batch": 37,
+      "field": "A29",
+      "field_ordinal": 82,
+      "read_order": 5,
+      "paper_id": "IteratedRb15",
+      "arxiv_id": "1504.06597",
+      "qatlas_id": "qa_01m0qv43dkajb0k3yj7sxfhppg",
+      "title": "Characterizing errors on qubit operations via iterative randomized benchmarking",
+      "source_version": "1504.06597v1",
+      "source_url": "https://arxiv.org/pdf/1504.06597v1",
+      "source_pdf_sha256": "609232d9fc4f3066aec0bc520174e88107ed4444e70dcfec3e05e164f589f7c9",
+      "locator": "Eqs. (1)–(3), small coherent over-rotation",
+      "target": "Prove the exact normalized signal, its quadratic coefficient and the mismatch with the printed coefficient at two repetitions.",
+      "disposition": "admitted"
+    },
+    {
+      "batch": 37,
+      "field": "A29",
+      "field_ordinal": 84,
+      "read_order": 6,
+      "paper_id": "TRb16",
+      "arxiv_id": "1608.02943",
+      "qatlas_id": "qa_01m0qv58pmvf6xja5d0fehsr2z",
+      "title": "Estimating the fidelity of T gates using standard interleaved randomized benchmarking",
+      "source_version": "1608.02943v2",
+      "source_url": "https://arxiv.org/pdf/1608.02943v2",
+      "source_pdf_sha256": "f7337b90c592bb039ec5d3a9af97abcca2ad64203b7c28a1f187fd63c0e2b075",
+      "locator": "§I, Eq. (3) and §II, T pairs and Pauli conjugation",
+      "target": "Prove T squared gives S and its Pauli-X conjugate is an explicit phased Clifford product.",
+      "disposition": "admitted"
+    },
+    {
+      "batch": 37,
+      "field": "A29",
+      "field_ordinal": 88,
+      "read_order": 7,
+      "paper_id": "ControlledS21",
+      "arxiv_id": "2007.08532",
+      "qatlas_id": "qa_01m0qv9rfzv0hzv55c4a7k3g7r",
+      "title": "Experimental implementation of non-Clifford interleaved randomized benchmarking with a controlled-S gate",
+      "source_version": "2007.08532v2",
+      "source_url": "https://arxiv.org/pdf/2007.08532v2",
+      "source_pdf_sha256": "df35d16e6fafd24d57129bc10f86cf2d63755c7224e22db4ffcb6ee6fb60e9a8",
+      "locator": "§I and controlled-phase gate construction",
+      "target": "Prove the composition of two controlled phases and that controlled S squared equals controlled Z.",
+      "disposition": "admitted"
+    },
+    {
+      "batch": 37,
+      "field": "A29",
+      "field_ordinal": 81,
+      "read_order": 8,
+      "paper_id": "SingleRef26",
+      "arxiv_id": "2603.05422",
+      "qatlas_id": "qa_01m0qvmbdk3h7kcw95vvpjq1v3",
+      "title": "Interleaved Benchmarking with Single-Qubit References",
+      "source_version": "2603.05422v2",
+      "source_url": "https://arxiv.org/pdf/2603.05422v2",
+      "source_pdf_sha256": "c03dfc3c33094fc0ce5ae9ca8a42e58deda4ecc6dd40679224e40fcb704c4a86",
+      "locator": "Eq. (5), two-qubit simultaneous local-reference signal",
+      "target": "Prove the two-qubit polynomial form and its exact second-depth deviation under equal rates.",
       "disposition": "admitted"
     }
   ]

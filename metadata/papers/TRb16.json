@@ -1,0 +1,110 @@
+{
+  "id": "TRb16",
+  "cite_key": "TRb16",
+  "title": "Estimating the fidelity of T gates using standard interleaved randomized benchmarking",
+  "authors": [
+    "Robin Harper",
+    "Steven T. Flammia"
+  ],
+  "year": "2016",
+  "arxiv_id": "1608.02943",
+  "doi": "10.1088/2058-9565/aa5f8d",
+  "summary": "Estimates fidelity of T gates using interleaved Clifford randomized benchmarking.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1608.02943v2",
+    "version": "v2",
+    "sha256": "f7337b90c592bb039ec5d3a9af97abcca2ad64203b7c28a1f187fd63c0e2b075"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§I, Eq. (3) and §II, T square and Pauli conjugation",
+      "statement": "The interleaved protocol uses the fact that T squared is a Clifford and that T conjugates each Pauli to a Clifford up to phase.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Interleaved protocol, twirl and fitted fidelities",
+      "statement": "The source derives the full gate-set protocol, error bounds and finite gathering costs and compares it to other schemes.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.TRb16.t_square_s",
+      "claims": [
+        "c001"
+      ],
+      "note": "For the one-qubit phase whose square is i, the diagonal matrix square is precisely the S matrix."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.TRb16.conjugate_pauli_x",
+      "claims": [
+        "c001"
+      ],
+      "note": "For the same unit phase, the Pauli-X conjugate is exactly S times X with an explicit global factor. The remaining Pauli cases and the statistical protocol remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The interleaved protocol uses the fact that T squared is a Clifford and that T conjugates each Pauli to a Clifford up to phase. The source derives the full gate-set protocol, error bounds and finite gathering costs and compares it to other schemes.",
+      "boundary": "§I, Eq. (3) and §II, T square and Pauli conjugation. For the one-qubit phase whose square is i, the diagonal matrix square is precisely the S matrix. For the same unit phase, the Pauli-X conjugate is exactly S times X with an explicit global factor. The remaining Pauli cases and the statistical protocol remain open. Interleaved protocol, twirl and fitted fidelities. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TRb16.conjugate_pauli_x",
+          "coverage": "restricted",
+          "note": "For the same unit phase, the Pauli-X conjugate is exactly S times X with an explicit global factor. The remaining Pauli cases and the statistical protocol remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TRb16.t_square_s",
+          "coverage": "restricted",
+          "note": "For the one-qubit phase whose square is i, the diagonal matrix square is precisely the S matrix."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source derives the full gate-set protocol, error bounds and finite gathering costs and compares it to other schemes.",
+      "boundary": "Interleaved protocol, twirl and fitted fidelities. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The interleaved protocol uses the fact that T squared is a Clifford and that T conjugates each Pauli to a Clifford up to phase. The source derives the full gate-set protocol, error bounds and finite gathering costs and compares it to other schemes.",
+      "boundary": "§I, Eq. (3) and §II, T square and Pauli conjugation. For the one-qubit phase whose square is i, the diagonal matrix square is precisely the S matrix. For the same unit phase, the Pauli-X conjugate is exactly S times X with an explicit global factor. The remaining Pauli cases and the statistical protocol remain open. Interleaved protocol, twirl and fitted fidelities. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TRb16.conjugate_pauli_x",
+          "coverage": "restricted",
+          "note": "For the same unit phase, the Pauli-X conjugate is exactly S times X with an explicit global factor. The remaining Pauli cases and the statistical protocol remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TRb16.t_square_s",
+          "coverage": "restricted",
+          "note": "For the one-qubit phase whose square is i, the diagonal matrix square is precisely the S matrix."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source derives the full gate-set protocol, error bounds and finite gathering costs and compares it to other schemes.",
+      "boundary": "Interleaved protocol, twirl and fitted fidelities. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9f044dff610e898006283e49d21998ae3d13ba65"
+  }
+}

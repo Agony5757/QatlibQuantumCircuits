@@ -1,0 +1,114 @@
+{
+  "id": "DirectTheory25",
+  "cite_key": "DirectTheory25",
+  "title": "A Theory of Direct Randomized Benchmarking",
+  "authors": [
+    "Anthony M. Polloreno",
+    "Arnaud Carignan-Dugas",
+    "Jordan Hines",
+    "Robin Blume-Kohout",
+    "Kevin Young",
+    "Timothy Proctor"
+  ],
+  "year": "2025",
+  "arxiv_id": "2302.13853",
+  "doi": "10.22331/q-2025-09-05-1848",
+  "summary": "Proves conditions for the reliability and spectral behavior of direct randomized benchmarking.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2302.13853v2",
+    "version": "v2",
+    "sha256": "362bd185ca821c2e81ea200315029fc9a286204fc87eb8c6d589f5e9dfd7d483"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§6.5, Eqs. (92)–(94), gauge-related transfer matrices",
+      "statement": "Gauge changes conjugate a transfer matrix so quantities obtained from its similarity class remain invariant.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Main theorems, random gate layers and direct RB accuracy",
+      "statement": "The paper derives exponential fitting and agreement with average errors, analyzes scalability, and compares resource assumptions.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DirectTheory25.gauge_power",
+      "claims": [
+        "c001"
+      ],
+      "note": "Conjugating an arbitrary monoid element by a unit passes through every finite depth power."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.DirectTheory25.trace_gauge_power",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any finite complex transfer matrix the traces of all depth powers are invariant under gauge similarity. Construction of the physical gauge and complete spectral fit remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Gauge changes conjugate a transfer matrix so quantities obtained from its similarity class remain invariant. The paper derives exponential fitting and agreement with average errors, analyzes scalability, and compares resource assumptions.",
+      "boundary": "§6.5, Eqs. (92)–(94), gauge-related transfer matrices. Conjugating an arbitrary monoid element by a unit passes through every finite depth power. For any finite complex transfer matrix the traces of all depth powers are invariant under gauge similarity. Construction of the physical gauge and complete spectral fit remain open. Main theorems, random gate layers and direct RB accuracy. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DirectTheory25.gauge_power",
+          "coverage": "restricted",
+          "note": "Conjugating an arbitrary monoid element by a unit passes through every finite depth power."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DirectTheory25.trace_gauge_power",
+          "coverage": "restricted",
+          "note": "For any finite complex transfer matrix the traces of all depth powers are invariant under gauge similarity. Construction of the physical gauge and complete spectral fit remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper derives exponential fitting and agreement with average errors, analyzes scalability, and compares resource assumptions.",
+      "boundary": "Main theorems, random gate layers and direct RB accuracy. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Gauge changes conjugate a transfer matrix so quantities obtained from its similarity class remain invariant. The paper derives exponential fitting and agreement with average errors, analyzes scalability, and compares resource assumptions.",
+      "boundary": "§6.5, Eqs. (92)–(94), gauge-related transfer matrices. Conjugating an arbitrary monoid element by a unit passes through every finite depth power. For any finite complex transfer matrix the traces of all depth powers are invariant under gauge similarity. Construction of the physical gauge and complete spectral fit remain open. Main theorems, random gate layers and direct RB accuracy. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DirectTheory25.gauge_power",
+          "coverage": "restricted",
+          "note": "Conjugating an arbitrary monoid element by a unit passes through every finite depth power."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DirectTheory25.trace_gauge_power",
+          "coverage": "restricted",
+          "note": "For any finite complex transfer matrix the traces of all depth powers are invariant under gauge similarity. Construction of the physical gauge and complete spectral fit remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper derives exponential fitting and agreement with average errors, analyzes scalability, and compares resource assumptions.",
+      "boundary": "Main theorems, random gate layers and direct RB accuracy. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9f044dff610e898006283e49d21998ae3d13ba65"
+  }
+}

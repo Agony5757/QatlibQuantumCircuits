@@ -1,0 +1,88 @@
+{
+  "paper_id": "IsingRb17",
+  "source_sha256": "ec81c62e62999818348eaab9974817aad8b90554974674a6c4fa9dad4d6d4361",
+  "library_commit": "9f044dff610e898006283e49d21998ae3d13ba65",
+  "consumer": "verification/Batch37Consumer.lean",
+  "source_version": "1703.09747v1",
+  "dimensions": {
+    "math": {
+      "target": "Uncorrelated noise gives a product over independent spin-one sites and a single exponential with a cosine-dependent base. The paper relates correlations, Ising couplings, quasistatic noise and long-depth deviations from single-exponential decay.",
+      "boundary": "Eqs. (5) and (10), diagonal covariance limit. The three complex weights for a spin-one site sum to one plus twice the damped phase cosine. The normalized finite partition sum factors into the power of this normalized single-site value. The Gaussian transform and interaction terms remain open. General correlated models and long-time behavior. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.IsingRb17.site_weight_sum": {
+              "coverage": "restricted",
+              "note": "The three complex weights for a spin-one site sum to one plus twice the damped phase cosine."
+            },
+            "QatlibQuantumCircuits.IsingRb17.independent_partition": {
+              "coverage": "restricted",
+              "note": "The normalized finite partition sum factors into the power of this normalized single-site value. The Gaussian transform and interaction terms remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Uncorrelated noise gives a product over independent spin-one sites and a single exponential with a cosine-dependent base. The paper relates correlations, Ising couplings, quasistatic noise and long-depth deviations from single-exponential decay.",
+      "boundary": "Eqs. (5) and (10), diagonal covariance limit. The three complex weights for a spin-one site sum to one plus twice the damped phase cosine. The normalized finite partition sum factors into the power of this normalized single-site value. The Gaussian transform and interaction terms remain open. General correlated models and long-time behavior. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.IsingRb17.site_weight_sum": {
+              "coverage": "restricted",
+              "note": "The three complex weights for a spin-one site sum to one plus twice the damped phase cosine."
+            },
+            "QatlibQuantumCircuits.IsingRb17.independent_partition": {
+              "coverage": "restricted",
+              "note": "The normalized finite partition sum factors into the power of this normalized single-site value. The Gaussian transform and interaction terms remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Uncorrelated noise gives a product over independent spin-one sites and a single exponential with a cosine-dependent base. The paper relates correlations, Ising couplings, quasistatic noise and long-depth deviations from single-exponential decay.",
+      "boundary": "Eqs. (5) and (10), diagonal covariance limit. The three complex weights for a spin-one site sum to one plus twice the damped phase cosine. The normalized finite partition sum factors into the power of this normalized single-site value. The Gaussian transform and interaction terms remain open. General correlated models and long-time behavior. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.IsingRb17.site_weight_sum": {
+              "coverage": "restricted",
+              "note": "The three complex weights for a spin-one site sum to one plus twice the damped phase cosine."
+            },
+            "QatlibQuantumCircuits.IsingRb17.independent_partition": {
+              "coverage": "restricted",
+              "note": "The normalized finite partition sum factors into the power of this normalized single-site value. The Gaussian transform and interaction terms remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The source studies partition functions and decay as a function of depth and noise, without a resource-cost objective.",
+      "claims": {}
+    }
+  }
+}

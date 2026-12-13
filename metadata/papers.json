@@ -837,6 +837,29 @@
     "title": "Quantum Gate Decomposition: A Study of Compilation Time vs. Execution Time Trade-offs",
     "year": "2025"
   },
+  "ControlledS21": {
+    "arxiv_id": "2007.08532",
+    "authors": [
+      "Shelly Garion",
+      "Naoki Kanazawa",
+      "Haggai Landa",
+      "David C. McKay",
+      "Sarah Sheldon",
+      "Andrew W. Cross",
+      "Christopher J. Wood"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevresearch.3.013204",
+    "file": "metadata/papers/ControlledS21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ControlledS21.ConditionalPhase"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Experimental implementation of non-Clifford interleaved randomized benchmarking with a controlled-S gate",
+    "year": "2021"
+  },
   "ControlledU03": {
     "arxiv_id": "quant-ph/0308167",
     "authors": [
@@ -1295,6 +1318,28 @@
     "theorems": 3,
     "title": "Direct randomized benchmarking for multi-qubit devices",
     "year": "2019"
+  },
+  "DirectTheory25": {
+    "arxiv_id": "2302.13853",
+    "authors": [
+      "Anthony M. Polloreno",
+      "Arnaud Carignan-Dugas",
+      "Jordan Hines",
+      "Robin Blume-Kohout",
+      "Kevin Young",
+      "Timothy Proctor"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.22331/q-2025-09-05-1848",
+    "file": "metadata/papers/DirectTheory25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.DirectTheory25.GaugePowers"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A Theory of Direct Randomized Benchmarking",
+    "year": "2025"
   },
   "DirtyT18": {
     "arxiv_id": "1812.00954",
@@ -2343,6 +2388,23 @@
     "title": "High-Fidelity Universal Quantum Gate Compilation for Non-semisimple Ising Anyons via Genetic Algorithm-Optimized Solovay-Kitaev Decomposition",
     "year": "2026"
   },
+  "IsingRb17": {
+    "arxiv_id": "1703.09747",
+    "authors": [
+      "Bryan H. Fong",
+      "Seth T. Merkel"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/IsingRb17.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.IsingRb17.IndependentSites"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized Benchmarking, Correlated Noise, and Ising Models",
+    "year": "2017"
+  },
   "IsingZx23": {
     "arxiv_id": "2211.03855",
     "authors": [
@@ -2378,6 +2440,28 @@
     "theorems": 2,
     "title": "Synthesis of Quantum Circuits with an Island Genetic Algorithm",
     "year": "2023"
+  },
+  "IteratedRb15": {
+    "arxiv_id": "1504.06597",
+    "authors": [
+      "Sarah Sheldon",
+      "Lev S. Bishop",
+      "Easwar Magesan",
+      "Stefan Filipp",
+      "Jerry M. Chow",
+      "Jay M. Gambetta"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.93.012301",
+    "file": "metadata/papers/IteratedRb15.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.IteratedRb15.CoherentCoefficient"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Characterizing errors on qubit operations via iterative randomized benchmarking",
+    "year": "2015"
   },
   "Kindergarten21": {
     "arxiv_id": "2102.10984",
@@ -2423,6 +2507,23 @@
     "theorems": 2,
     "title": "Randomized Benchmarking of Quantum Gates",
     "year": "2007"
+  },
+  "KostantRb26": {
+    "arxiv_id": "2511.00842",
+    "authors": [
+      "David Amaro-Alcalá"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/xmlq-vssg",
+    "file": "metadata/papers/KostantRb26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.KostantRb26.DiagonalImmanant"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Kostant relation in filtered randomized benchmarking for passive bosonic devices",
+    "year": "2026"
   },
   "LeakageModel25": {
     "arxiv_id": "2502.00154",
@@ -2555,6 +2656,28 @@
     "theorems": 3,
     "title": "Manjushri: A Tool for Equivalence Checking of Quantum Circuits",
     "year": "2026"
+  },
+  "MarkovRb24": {
+    "arxiv_id": "2305.04704",
+    "authors": [
+      "Pedro Figueroa-Romero",
+      "Miha Papič",
+      "Adrian Auer",
+      "Min-Hsiu Hsieh",
+      "Kavan Modi",
+      "Inés de Vega"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1088/2058-9565/ad3f44",
+    "file": "metadata/papers/MarkovRb24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.MarkovRb24.VarianceAveraging"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Operational Markovianization in Randomized Benchmarking",
+    "year": "2024"
   },
   "MbqcRb16": {
     "arxiv_id": "1605.08053",
@@ -4441,6 +4564,34 @@
     "title": "A Simplified Stabilizer ZX-calculus",
     "year": "2017"
   },
+  "SingleRef26": {
+    "arxiv_id": "2603.05422",
+    "authors": [
+      "Ilya A. Simakov",
+      "Arina V. Zotova",
+      "Tatyana A. Chudakova",
+      "Alena S. Kazmina",
+      "Artyom M. Polyanskiy",
+      "Nikolay N. Abramov",
+      "Mikhail A. Tarkhov",
+      "Alexander M. Mumlyakov",
+      "Igor V. Trofimov",
+      "Nikita Yu. Rudenko",
+      "Maxim V. Chichkov",
+      "Vladimir I. Chichkov",
+      "Grigoriy S. Mazhorin"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/SingleRef26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SingleRef26.TwoReferenceDecay"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Interleaved Benchmarking with Single-Qubit References",
+    "year": "2026"
+  },
   "SkExpand12": {
     "arxiv_id": "1209.4139",
     "authors": [
@@ -4915,6 +5066,24 @@
     "theorems": 2,
     "title": "Reducing T-count with the ZX-calculus",
     "year": "2020"
+  },
+  "TRb16": {
+    "arxiv_id": "1608.02943",
+    "authors": [
+      "Robin Harper",
+      "Steven T. Flammia"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1088/2058-9565/aa5f8d",
+    "file": "metadata/papers/TRb16.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.TRb16.PhasePairs"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Estimating the fidelity of T gates using standard interleaved randomized benchmarking",
+    "year": "2016"
   },
   "TensorEncode20": {
     "arxiv_id": "2007.01417",

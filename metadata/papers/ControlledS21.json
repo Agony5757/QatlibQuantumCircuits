@@ -1,0 +1,115 @@
+{
+  "id": "ControlledS21",
+  "cite_key": "ControlledS21",
+  "title": "Experimental implementation of non-Clifford interleaved randomized benchmarking with a controlled-S gate",
+  "authors": [
+    "Shelly Garion",
+    "Naoki Kanazawa",
+    "Haggai Landa",
+    "David C. McKay",
+    "Sarah Sheldon",
+    "Andrew W. Cross",
+    "Christopher J. Wood"
+  ],
+  "year": "2021",
+  "arxiv_id": "2007.08532",
+  "doi": "10.1103/physrevresearch.3.013204",
+  "summary": "Implements a controlled S gate and benchmarks it with non-Clifford interleaved randomized sequences.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2007.08532v2",
+    "version": "v2",
+    "sha256": "df35d16e6fafd24d57129bc10f86cf2d63755c7224e22db4ffcb6ee6fb60e9a8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§I, controlled phase and the controlled-S construction",
+      "statement": "The controlled S gate is a two-qubit phase operation acting on the joint-one basis state.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Experimental calibration, gate decomposition and benchmarks",
+      "statement": "The source builds the gate with calibrated microwave pulses, compares entangling gate resources, and measures errors.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ControlledS21.phase_product",
+      "claims": [
+        "c001"
+      ],
+      "note": "For arbitrary complex phases, multiplying two matrices controlled on joint one multiplies only their selected phases."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ControlledS21.cs_square_cz",
+      "claims": [
+        "c001"
+      ],
+      "note": "Setting the phase to i gives controlled Z after exactly two repetitions. The pulse-level construction and protocol fidelity remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The controlled S gate is a two-qubit phase operation acting on the joint-one basis state. The source builds the gate with calibrated microwave pulses, compares entangling gate resources, and measures errors.",
+      "boundary": "§I, controlled phase and the controlled-S construction. For arbitrary complex phases, multiplying two matrices controlled on joint one multiplies only their selected phases. Setting the phase to i gives controlled Z after exactly two repetitions. The pulse-level construction and protocol fidelity remain open. Experimental calibration, gate decomposition and benchmarks. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ControlledS21.cs_square_cz",
+          "coverage": "restricted",
+          "note": "Setting the phase to i gives controlled Z after exactly two repetitions. The pulse-level construction and protocol fidelity remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ControlledS21.phase_product",
+          "coverage": "restricted",
+          "note": "For arbitrary complex phases, multiplying two matrices controlled on joint one multiplies only their selected phases."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source builds the gate with calibrated microwave pulses, compares entangling gate resources, and measures errors.",
+      "boundary": "Experimental calibration, gate decomposition and benchmarks. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The controlled S gate is a two-qubit phase operation acting on the joint-one basis state. The source builds the gate with calibrated microwave pulses, compares entangling gate resources, and measures errors.",
+      "boundary": "§I, controlled phase and the controlled-S construction. For arbitrary complex phases, multiplying two matrices controlled on joint one multiplies only their selected phases. Setting the phase to i gives controlled Z after exactly two repetitions. The pulse-level construction and protocol fidelity remain open. Experimental calibration, gate decomposition and benchmarks. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ControlledS21.cs_square_cz",
+          "coverage": "restricted",
+          "note": "Setting the phase to i gives controlled Z after exactly two repetitions. The pulse-level construction and protocol fidelity remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ControlledS21.phase_product",
+          "coverage": "restricted",
+          "note": "For arbitrary complex phases, multiplying two matrices controlled on joint one multiplies only their selected phases."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source builds the gate with calibrated microwave pulses, compares entangling gate resources, and measures errors.",
+      "boundary": "Experimental calibration, gate decomposition and benchmarks. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9f044dff610e898006283e49d21998ae3d13ba65"
+  }
+}
