@@ -1,0 +1,81 @@
+{
+  "paper_id": "ExponentMul23",
+  "source_sha256": "a3e518b84feb34a91930ae973ae4c19c25688742905dc6385a6dd6a9f51c07dc",
+  "library_commit": "9e0a0bcc7ac87a717da471a7f507d8ceadfa4e62",
+  "consumer": "verification/Batch42Consumer.lean",
+  "source_version": "2309.10204v3",
+  "dimensions": {
+    "math": {
+      "target": "Binary products can be calculated by grouping the pairwise sums of the occupied exponents and accumulating their multiplicities. The full approach prepares register states, estimates exponent multiplicities from shots and compares depth, gate count and simulation resources.",
+      "boundary": "§2.1, exponent sum pairs and grouping repeated powers. The product of two binary-weight sums equals the double sum of powers of their exponent sums for arbitrary finite exponent sets. A complete bounded histogram of those sums has the same weighted total, including repeated exponent values. Quantum preparation, sampling and complexity. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ExponentMul23.exponent_product": {
+              "coverage": "restricted",
+              "note": "The product of two binary-weight sums equals the double sum of powers of their exponent sums for arbitrary finite exponent sets."
+            },
+            "QatlibQuantumCircuits.ExponentMul23.histogram_product": {
+              "coverage": "restricted",
+              "note": "A complete bounded histogram of those sums has the same weighted total, including repeated exponent values."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The full approach prepares register states, estimates exponent multiplicities from shots and compares depth, gate count and simulation resources.",
+      "boundary": "Quantum preparation, sampling and complexity. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Binary products can be calculated by grouping the pairwise sums of the occupied exponents and accumulating their multiplicities. The full approach prepares register states, estimates exponent multiplicities from shots and compares depth, gate count and simulation resources.",
+      "boundary": "§2.1, exponent sum pairs and grouping repeated powers. The product of two binary-weight sums equals the double sum of powers of their exponent sums for arbitrary finite exponent sets. A complete bounded histogram of those sums has the same weighted total, including repeated exponent values. Quantum preparation, sampling and complexity. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ExponentMul23.exponent_product": {
+              "coverage": "restricted",
+              "note": "The product of two binary-weight sums equals the double sum of powers of their exponent sums for arbitrary finite exponent sets."
+            },
+            "QatlibQuantumCircuits.ExponentMul23.histogram_product": {
+              "coverage": "restricted",
+              "note": "A complete bounded histogram of those sums has the same weighted total, including repeated exponent values."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The full approach prepares register states, estimates exponent multiplicities from shots and compares depth, gate count and simulation resources.",
+      "boundary": "Quantum preparation, sampling and complexity. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

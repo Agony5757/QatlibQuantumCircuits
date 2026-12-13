@@ -1,0 +1,81 @@
+{
+  "paper_id": "NisqQcla21",
+  "source_sha256": "508db4c4b19d889d6a604544ad25fd22e3a4422d1189ebc16e4b5e6e8ec2bfe8",
+  "library_commit": "9e0a0bcc7ac87a717da471a7f507d8ceadfa4e62",
+  "consumer": "verification/Batch42Consumer.lean",
+  "source_version": "2106.04758v1",
+  "dimensions": {
+    "math": {
+      "target": "The proposed out-of-place lookahead uses fewer T gates than the compared resource formula under the standard binary weight and logarithm. The source constructs carry circuits using temporary operations and uses them in controlled arithmetic for bilinear interpolation.",
+      "boundary": "Table I, out-of-place T-count formulas. The exact difference of the two displayed integer formulas is ten times the width minus seven times the combined weight and logarithm. Given the stated bound on the combined quantity, the savings are bounded by three and ten times the width. Complete gate implementation, asymptotic costs and interpolation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NisqQcla21.t_count_difference": {
+              "coverage": "restricted",
+              "note": "The exact difference of the two displayed integer formulas is ten times the width minus seven times the combined weight and logarithm."
+            },
+            "QatlibQuantumCircuits.NisqQcla21.t_count_bounds": {
+              "coverage": "restricted",
+              "note": "Given the stated bound on the combined quantity, the savings are bounded by three and ten times the width."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source constructs carry circuits using temporary operations and uses them in controlled arithmetic for bilinear interpolation.",
+      "boundary": "Complete gate implementation, asymptotic costs and interpolation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source constructs carry circuits using temporary operations and uses them in controlled arithmetic for bilinear interpolation.",
+      "boundary": "Complete gate implementation, asymptotic costs and interpolation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The proposed out-of-place lookahead uses fewer T gates than the compared resource formula under the standard binary weight and logarithm. The source constructs carry circuits using temporary operations and uses them in controlled arithmetic for bilinear interpolation.",
+      "boundary": "Table I, out-of-place T-count formulas. The exact difference of the two displayed integer formulas is ten times the width minus seven times the combined weight and logarithm. Given the stated bound on the combined quantity, the savings are bounded by three and ten times the width. Complete gate implementation, asymptotic costs and interpolation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NisqQcla21.t_count_difference": {
+              "coverage": "restricted",
+              "note": "The exact difference of the two displayed integer formulas is ten times the width minus seven times the combined weight and logarithm."
+            },
+            "QatlibQuantumCircuits.NisqQcla21.t_count_bounds": {
+              "coverage": "restricted",
+              "note": "Given the stated bound on the combined quantity, the savings are bounded by three and ten times the width."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

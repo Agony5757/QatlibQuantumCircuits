@@ -1,0 +1,110 @@
+{
+  "id": "NisqQcla21",
+  "cite_key": "NisqQcla21",
+  "title": "Quantum Carry Lookahead Adders for NISQ and Quantum Image Processing",
+  "authors": [
+    "Himanshu Thapliyal",
+    "Edgard Muñoz-Coreas",
+    "Vladislav Khalus"
+  ],
+  "year": "2021",
+  "arxiv_id": "2106.04758",
+  "summary": "Optimizes carry-lookahead adders for T-count and applies them to image-processing arithmetic.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2106.04758v1",
+    "version": "v1",
+    "sha256": "508db4c4b19d889d6a604544ad25fd22e3a4422d1189ebc16e4b5e6e8ec2bfe8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Table I, out-of-place T-count formulas",
+      "statement": "The proposed out-of-place lookahead uses fewer T gates than the compared resource formula under the standard binary weight and logarithm.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Complete gate implementation, asymptotic costs and interpolation",
+      "statement": "The source constructs carry circuits using temporary operations and uses them in controlled arithmetic for bilinear interpolation.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.NisqQcla21.t_count_difference",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact difference of the two displayed integer formulas is ten times the width minus seven times the combined weight and logarithm."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.NisqQcla21.t_count_bounds",
+      "claims": [
+        "c001"
+      ],
+      "note": "Given the stated bound on the combined quantity, the savings are bounded by three and ten times the width."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The proposed out-of-place lookahead uses fewer T gates than the compared resource formula under the standard binary weight and logarithm. The source constructs carry circuits using temporary operations and uses them in controlled arithmetic for bilinear interpolation.",
+      "boundary": "Table I, out-of-place T-count formulas. The exact difference of the two displayed integer formulas is ten times the width minus seven times the combined weight and logarithm. Given the stated bound on the combined quantity, the savings are bounded by three and ten times the width. Complete gate implementation, asymptotic costs and interpolation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NisqQcla21.t_count_bounds",
+          "coverage": "restricted",
+          "note": "Given the stated bound on the combined quantity, the savings are bounded by three and ten times the width."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NisqQcla21.t_count_difference",
+          "coverage": "restricted",
+          "note": "The exact difference of the two displayed integer formulas is ten times the width minus seven times the combined weight and logarithm."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source constructs carry circuits using temporary operations and uses them in controlled arithmetic for bilinear interpolation.",
+      "boundary": "Complete gate implementation, asymptotic costs and interpolation. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The source constructs carry circuits using temporary operations and uses them in controlled arithmetic for bilinear interpolation.",
+      "boundary": "Complete gate implementation, asymptotic costs and interpolation. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The proposed out-of-place lookahead uses fewer T gates than the compared resource formula under the standard binary weight and logarithm. The source constructs carry circuits using temporary operations and uses them in controlled arithmetic for bilinear interpolation.",
+      "boundary": "Table I, out-of-place T-count formulas. The exact difference of the two displayed integer formulas is ten times the width minus seven times the combined weight and logarithm. Given the stated bound on the combined quantity, the savings are bounded by three and ten times the width. Complete gate implementation, asymptotic costs and interpolation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NisqQcla21.t_count_bounds",
+          "coverage": "restricted",
+          "note": "Given the stated bound on the combined quantity, the savings are bounded by three and ten times the width."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NisqQcla21.t_count_difference",
+          "coverage": "restricted",
+          "note": "The exact difference of the two displayed integer formulas is ten times the width minus seven times the combined weight and logarithm."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9e0a0bcc7ac87a717da471a7f507d8ceadfa4e62"
+  }
+}

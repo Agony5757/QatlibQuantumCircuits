@@ -1,0 +1,111 @@
+{
+  "id": "WalkQram20",
+  "cite_key": "WalkQram20",
+  "title": "Quantum random access memory via quantum walk",
+  "authors": [
+    "Ryo Asaka",
+    "Kazumitsu Sakai",
+    "Ryoko Yahagi"
+  ],
+  "year": "2020",
+  "arxiv_id": "2008.13365",
+  "doi": "10.1088/2058-9565/abf484",
+  "summary": "Implements the bucket-brigade concept with quantum walks on a binary tree.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2008.13365v3",
+    "version": "v3",
+    "sha256": "94a21c84bc3c492c5a165ae3c8c5533295b8b8e593f9f56c2042ff0f8c5c2f34"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Eqs. (2.1)–(2.3), local chirality step",
+      "statement": "A walker moves between the parent and the child selected by its chirality; the other child position is unchanged.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Address, access and retrieval across the full quantum walk",
+      "statement": "The paper builds a global coherent walk and compares time steps and equipment requirements to other QRAM schemes.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.WalkQram20.step_involutive",
+      "claims": [
+        "c001"
+      ],
+      "note": "The source's full local six-state basis action squares to the identity on every position-chirality label."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.WalkQram20.incompatible_child_stays",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two incompatible child-chirality inputs are exactly the fixed branches."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A walker moves between the parent and the child selected by its chirality; the other child position is unchanged. The paper builds a global coherent walk and compares time steps and equipment requirements to other QRAM schemes.",
+      "boundary": "§2, Eqs. (2.1)–(2.3), local chirality step. The source's full local six-state basis action squares to the identity on every position-chirality label. The two incompatible child-chirality inputs are exactly the fixed branches. Address, access and retrieval across the full quantum walk. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.WalkQram20.incompatible_child_stays",
+          "coverage": "restricted",
+          "note": "The two incompatible child-chirality inputs are exactly the fixed branches."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.WalkQram20.step_involutive",
+          "coverage": "restricted",
+          "note": "The source's full local six-state basis action squares to the identity on every position-chirality label."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper builds a global coherent walk and compares time steps and equipment requirements to other QRAM schemes.",
+      "boundary": "Address, access and retrieval across the full quantum walk. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A walker moves between the parent and the child selected by its chirality; the other child position is unchanged. The paper builds a global coherent walk and compares time steps and equipment requirements to other QRAM schemes.",
+      "boundary": "§2, Eqs. (2.1)–(2.3), local chirality step. The source's full local six-state basis action squares to the identity on every position-chirality label. The two incompatible child-chirality inputs are exactly the fixed branches. Address, access and retrieval across the full quantum walk. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.WalkQram20.incompatible_child_stays",
+          "coverage": "restricted",
+          "note": "The two incompatible child-chirality inputs are exactly the fixed branches."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.WalkQram20.step_involutive",
+          "coverage": "restricted",
+          "note": "The source's full local six-state basis action squares to the identity on every position-chirality label."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper builds a global coherent walk and compares time steps and equipment requirements to other QRAM schemes.",
+      "boundary": "Address, access and retrieval across the full quantum walk. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9e0a0bcc7ac87a717da471a7f507d8ceadfa4e62"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "paper_id": "SpinPhotQram21",
+  "source_sha256": "c65af3722d56921f9d05c06f24bd39632ac5f2f360b96c85be089db5a3941ddf",
+  "library_commit": "9e0a0bcc7ac87a717da471a7f507d8ceadfa4e62",
+  "consumer": "verification/Batch42Consumer.lean",
+  "source_version": "2103.07623v1",
+  "dimensions": {
+    "math": {
+      "target": "The mean time for two-layer query setup satisfies a renewal equation with separate restart terms after the first and second failures. The source models cavity routing, propagation losses, fidelity and rates as the number of layers and hardware parameters change.",
+      "boundary": "§III B, Eq. (5), two-level heralded restart. The stated real recurrence is equivalent to an explicit rational mean when the product success probability is nonzero. Deriving the recurrence and its convergence from physical trials remains open. Physical channels, heralding and general efficiencies. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SpinPhotQram21.wait_closed_form": {
+              "coverage": "restricted",
+              "note": "The stated real recurrence is equivalent to an explicit rational mean when the product success probability is nonzero. Deriving the recurrence and its convergence from physical trials remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source models cavity routing, propagation losses, fidelity and rates as the number of layers and hardware parameters change.",
+      "boundary": "Physical channels, heralding and general efficiencies. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source models cavity routing, propagation losses, fidelity and rates as the number of layers and hardware parameters change.",
+      "boundary": "Physical channels, heralding and general efficiencies. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The mean time for two-layer query setup satisfies a renewal equation with separate restart terms after the first and second failures. The source models cavity routing, propagation losses, fidelity and rates as the number of layers and hardware parameters change.",
+      "boundary": "§III B, Eq. (5), two-level heralded restart. The stated real recurrence is equivalent to an explicit rational mean when the product success probability is nonzero. Deriving the recurrence and its convergence from physical trials remains open. Physical channels, heralding and general efficiencies. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SpinPhotQram21.wait_closed_form": {
+              "coverage": "restricted",
+              "note": "The stated real recurrence is equivalent to an explicit rational mean when the product success probability is nonzero. Deriving the recurrence and its convergence from physical trials remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

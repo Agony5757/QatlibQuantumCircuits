@@ -18,6 +18,7 @@ public import QatlibQuantumCircuits.Papers.AncillaFree25.SpectralGap
 public import QatlibQuantumCircuits.Papers.ApproxAdder16.ReducedFidelity
 public import QatlibQuantumCircuits.Papers.ApproxDiag24.PhaseOmission
 public import QatlibQuantumCircuits.Papers.ApproxRb18.PrefixVariation
+public import QatlibQuantumCircuits.Papers.ArithSurvey24.QftPairCost
 public import QatlibQuantumCircuits.Papers.AtomArrayRb23.SurvivalReadout
 public import QatlibQuantumCircuits.Papers.AtomRb15.DetunedReturn
 public import QatlibQuantumCircuits.Papers.AutoCorrect12.BathProjection
@@ -63,6 +64,7 @@ public import QatlibQuantumCircuits.Papers.CorrDephase20.TwoStepSigns
 public import QatlibQuantumCircuits.Papers.CorrelatedRb20.TwoSubsystemWeights
 public import QatlibQuantumCircuits.Papers.CrossEcho20.CommutingEcho
 public import QatlibQuantumCircuits.Papers.CubicSk23.ShortCommutator
+public import QatlibQuantumCircuits.Papers.CuccaroRipple04.MajorityCleanup
 public import QatlibQuantumCircuits.Papers.CxBias22.ErrorPartition
 public import QatlibQuantumCircuits.Papers.CycleBench19.TwoLengthRatio
 public import QatlibQuantumCircuits.Papers.CyclotomicZx17.CyclotomicProduct
@@ -99,6 +101,7 @@ public import QatlibQuantumCircuits.Papers.ExactCT14.HadamardReduction
 public import QatlibQuantumCircuits.Papers.ExactMulti12.FirstColumn
 public import QatlibQuantumCircuits.Papers.ExactSingle12.EntryRing
 public import QatlibQuantumCircuits.Papers.ExhaustZx25.BoundedRewrite
+public import QatlibQuantumCircuits.Papers.ExponentMul23.PairProducts
 public import QatlibQuantumCircuits.Papers.Fallback14.ExpectedCost
 public import QatlibQuantumCircuits.Papers.FastEquiv10.ReversibleMiter
 public import QatlibQuantumCircuits.Papers.FatTree25.PipelineSlots
@@ -180,6 +183,7 @@ public import QatlibQuantumCircuits.Papers.MultiQubitRb12.InterleavedRate
 public import QatlibQuantumCircuits.Papers.MultiQudit15.ControlledZ
 public import QatlibQuantumCircuits.Papers.NearOptimal18.HadamardEuler
 public import QatlibQuantumCircuits.Papers.NeuralPhase25.SquaredMean
+public import QatlibQuantumCircuits.Papers.NisqQcla21.TCountDifference
 public import QatlibQuantumCircuits.Papers.NistGates18.DepthRecurrence
 public import QatlibQuantumCircuits.Papers.NmrRb08.QuarterTurns
 public import QatlibQuantumCircuits.Papers.NoiseSupp22.IndependentAverage
@@ -225,6 +229,7 @@ public import QatlibQuantumCircuits.Papers.QFlowNet26.Residual
 public import QatlibQuantumCircuits.Papers.QaoaFrames25.IsingExpectation
 public import QatlibQuantumCircuits.Papers.Qfast21.PhaseAlignment
 public import QatlibQuantumCircuits.Papers.QiteRc22.RescaledObservable
+public import QatlibQuantumCircuits.Papers.QramArch08.RouterCounts
 public import QatlibQuantumCircuits.Papers.QramIntro23.AddressPath
 public import QatlibQuantumCircuits.Papers.QramRepair23.BinomialYield
 public import QatlibQuantumCircuits.Papers.Qsyn24.ComposeInverse
@@ -282,6 +287,7 @@ public import QatlibQuantumCircuits.Papers.SpiderNest21.ParityExpansion
 public import QatlibQuantumCircuits.Papers.SpinBosonRb25.RefreshedBath
 public import QatlibQuantumCircuits.Papers.SpinCoupling13.PulseDuration
 public import QatlibQuantumCircuits.Papers.SpinOrbit20.BitFlipChannel
+public import QatlibQuantumCircuits.Papers.SpinPhotQram21.TwoLevelWait
 public import QatlibQuantumCircuits.Papers.SpinSpectra19.LogPowerSpectrum
 public import QatlibQuantumCircuits.Papers.SpinZx26.Symmetrizer
 public import QatlibQuantumCircuits.Papers.StabDecomp21.PairedMagic
@@ -314,8 +320,10 @@ public import QatlibQuantumCircuits.Papers.UnivQudit24.QutritPhaseOrder
 public import QatlibQuantumCircuits.Papers.UniversalRb22.ContractingRemainder
 public import QatlibQuantumCircuits.Papers.UniversalZx17.LambdaComposition
 public import QatlibQuantumCircuits.Papers.VariantsUrb24.CenteredPurity
+public import QatlibQuantumCircuits.Papers.VirtualQram23.PagedAddresses
 public import QatlibQuantumCircuits.Papers.VqeZne23.TwoNoiseLevels
 public import QatlibQuantumCircuits.Papers.VyZx22.ProportionalSemantics
+public import QatlibQuantumCircuits.Papers.WalkQram20.LocalChirality
 public import QatlibQuantumCircuits.Papers.WelchDiag14.IntervalEntangler
 public import QatlibQuantumCircuits.Papers.WorkingZx20.HadamardColor
 public import QatlibQuantumCircuits.Papers.XebTensor22.LinearBenchmark

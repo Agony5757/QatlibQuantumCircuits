@@ -1,0 +1,109 @@
+{
+  "paper_id": "QramArch08",
+  "source_sha256": "614e868f2e446931cedf81c01c8fd877cf46549a63c0063470db092187a70a39",
+  "library_commit": "9e0a0bcc7ac87a717da471a7f507d8ceadfa4e62",
+  "consumer": "verification/Batch42Consumer.lean",
+  "source_version": "0807.4994v2",
+  "dimensions": {
+    "math": {
+      "target": "A binary memory needs an exponential number of installed routing switches but only the switches on an address path are involved in addressing a basis input. The source extends the protocol to coherent address data and discusses logical and physical implementations and resource trade-offs.",
+      "boundary": "§I, bucket-brigade protocol, and Fig. 2. The full binary tree has exactly one less installed router than the number of leaves at every depth. The number of switch visits along a single address path is bounded by the installed count, including the empty address. Quantum addressing, coherence and implementation proposals. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QramArch08.installed_count": {
+              "coverage": "restricted",
+              "note": "The full binary tree has exactly one less installed router than the number of leaves at every depth."
+            },
+            "QatlibQuantumCircuits.QramArch08.path_count_le": {
+              "coverage": "restricted",
+              "note": "The number of switch visits along a single address path is bounded by the installed count, including the empty address."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "A binary memory needs an exponential number of installed routing switches but only the switches on an address path are involved in addressing a basis input. The source extends the protocol to coherent address data and discusses logical and physical implementations and resource trade-offs.",
+      "boundary": "§I, bucket-brigade protocol, and Fig. 2. The full binary tree has exactly one less installed router than the number of leaves at every depth. The number of switch visits along a single address path is bounded by the installed count, including the empty address. Quantum addressing, coherence and implementation proposals. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QramArch08.installed_count": {
+              "coverage": "restricted",
+              "note": "The full binary tree has exactly one less installed router than the number of leaves at every depth."
+            },
+            "QatlibQuantumCircuits.QramArch08.path_count_le": {
+              "coverage": "restricted",
+              "note": "The number of switch visits along a single address path is bounded by the installed count, including the empty address."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A binary memory needs an exponential number of installed routing switches but only the switches on an address path are involved in addressing a basis input. The source extends the protocol to coherent address data and discusses logical and physical implementations and resource trade-offs.",
+      "boundary": "§I, bucket-brigade protocol, and Fig. 2. The full binary tree has exactly one less installed router than the number of leaves at every depth. The number of switch visits along a single address path is bounded by the installed count, including the empty address. Quantum addressing, coherence and implementation proposals. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QramArch08.installed_count": {
+              "coverage": "restricted",
+              "note": "The full binary tree has exactly one less installed router than the number of leaves at every depth."
+            },
+            "QatlibQuantumCircuits.QramArch08.path_count_le": {
+              "coverage": "restricted",
+              "note": "The number of switch visits along a single address path is bounded by the installed count, including the empty address."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "A binary memory needs an exponential number of installed routing switches but only the switches on an address path are involved in addressing a basis input. The source extends the protocol to coherent address data and discusses logical and physical implementations and resource trade-offs.",
+      "boundary": "§I, bucket-brigade protocol, and Fig. 2. The full binary tree has exactly one less installed router than the number of leaves at every depth. The number of switch visits along a single address path is bounded by the installed count, including the empty address. Quantum addressing, coherence and implementation proposals. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QramArch08.installed_count": {
+              "coverage": "restricted",
+              "note": "The full binary tree has exactly one less installed router than the number of leaves at every depth."
+            },
+            "QatlibQuantumCircuits.QramArch08.path_count_le": {
+              "coverage": "restricted",
+              "note": "The number of switch visits along a single address path is bounded by the installed count, including the empty address."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
