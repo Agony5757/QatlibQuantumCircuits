@@ -1,0 +1,81 @@
+{
+  "paper_id": "RnsAdder24",
+  "source_sha256": "63e7b4a9d5fc8938fb629a5f3ac1397a15031e5b2d9c73d2bad8fe7ba197cc09",
+  "library_commit": "e302a288a8a8033aacf6c14758bfd1947e6e8b37",
+  "consumer": "verification/Batch51Consumer.lean",
+  "source_version": "2406.05294v1",
+  "dimensions": {
+    "math": {
+      "target": "The moduli immediately below, at and above a positive power of two are pairwise coprime and admit independent residue addition. The source designs distributed quantum adders and compares their hardware resources and observed output probabilities.",
+      "boundary": "§II B and Eq. (1), coprime channels and addition. All three pairwise coprimality predicates hold for every positive bit width. Reducing both words before adding gives the same exact final residue in each modulus. Physical mod-adders, reconstruction and cost comparison. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RnsAdder24.neighbor_moduli_coprime": {
+              "coverage": "restricted",
+              "note": "All three pairwise coprimality predicates hold for every positive bit width."
+            },
+            "QatlibQuantumCircuits.RnsAdder24.channel_add": {
+              "coverage": "restricted",
+              "note": "Reducing both words before adding gives the same exact final residue in each modulus."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source designs distributed quantum adders and compares their hardware resources and observed output probabilities.",
+      "boundary": "Physical mod-adders, reconstruction and cost comparison. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The moduli immediately below, at and above a positive power of two are pairwise coprime and admit independent residue addition. The source designs distributed quantum adders and compares their hardware resources and observed output probabilities.",
+      "boundary": "§II B and Eq. (1), coprime channels and addition. All three pairwise coprimality predicates hold for every positive bit width. Reducing both words before adding gives the same exact final residue in each modulus. Physical mod-adders, reconstruction and cost comparison. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RnsAdder24.neighbor_moduli_coprime": {
+              "coverage": "restricted",
+              "note": "All three pairwise coprimality predicates hold for every positive bit width."
+            },
+            "QatlibQuantumCircuits.RnsAdder24.channel_add": {
+              "coverage": "restricted",
+              "note": "Reducing both words before adding gives the same exact final residue in each modulus."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source designs distributed quantum adders and compares their hardware resources and observed output probabilities.",
+      "boundary": "Physical mod-adders, reconstruction and cost comparison. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
