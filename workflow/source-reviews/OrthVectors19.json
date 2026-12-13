@@ -1,0 +1,81 @@
+{
+  "paper_id": "OrthVectors19",
+  "source_sha256": "499dfee557ecd0094b243933856ae94c3eafdc915f7a83f13c1c8f0b1fca2786",
+  "library_commit": "9677be7234d2cdcf823ad9b6fd114905b4aa9dea",
+  "consumer": "verification/Batch52Consumer.lean",
+  "source_version": "1902.08382v2",
+  "dimensions": {
+    "math": {
+      "target": "The orthogonal-vector circuit marks pairs whose Boolean input vectors have zero integer dot product. The source builds circuits and derives strong and weak simulation consequences with and without QRAM under stated conjectures.",
+      "boundary": "§II, orthogonal-vector success predicate. For any finite coordinate set the dot product vanishes precisely when no selected coordinate is one in both vectors. The Boolean zero test reports true exactly for the same no-intersection condition. Full circuit reductions and asymptotic simulation bounds. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.OrthVectors19.dot_eq_zero_iff": {
+              "coverage": "restricted",
+              "note": "For any finite coordinate set the dot product vanishes precisely when no selected coordinate is one in both vectors."
+            },
+            "QatlibQuantumCircuits.OrthVectors19.flag_matches": {
+              "coverage": "restricted",
+              "note": "The Boolean zero test reports true exactly for the same no-intersection condition."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source builds circuits and derives strong and weak simulation consequences with and without QRAM under stated conjectures.",
+      "boundary": "Full circuit reductions and asymptotic simulation bounds. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The orthogonal-vector circuit marks pairs whose Boolean input vectors have zero integer dot product. The source builds circuits and derives strong and weak simulation consequences with and without QRAM under stated conjectures.",
+      "boundary": "§II, orthogonal-vector success predicate. For any finite coordinate set the dot product vanishes precisely when no selected coordinate is one in both vectors. The Boolean zero test reports true exactly for the same no-intersection condition. Full circuit reductions and asymptotic simulation bounds. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.OrthVectors19.dot_eq_zero_iff": {
+              "coverage": "restricted",
+              "note": "For any finite coordinate set the dot product vanishes precisely when no selected coordinate is one in both vectors."
+            },
+            "QatlibQuantumCircuits.OrthVectors19.flag_matches": {
+              "coverage": "restricted",
+              "note": "The Boolean zero test reports true exactly for the same no-intersection condition."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source builds circuits and derives strong and weak simulation consequences with and without QRAM under stated conjectures.",
+      "boundary": "Full circuit reductions and asymptotic simulation bounds. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

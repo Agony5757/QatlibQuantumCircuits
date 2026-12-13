@@ -1,0 +1,115 @@
+{
+  "paper_id": "HeteroQram25",
+  "source_sha256": "f3179e162c77d1f157a719a1a8e9fe7c5c09ed4ead1d7a455c3ff302e6a4db78",
+  "library_commit": "9677be7234d2cdcf823ad9b6fd114905b4aa9dea",
+  "consumer": "verification/Batch52Consumer.lean",
+  "source_version": "2504.21687v2",
+  "dimensions": {
+    "math": {
+      "target": "The no-error branch weight follows a recurrence whose finite solution is the product of the per-layer survival factors. The printed condition for the first-order expansion requires the indicated error-rate product to be much greater than one. The source analyzes code distances, full routing fidelity and physical resource costs for the heterogeneous architecture.",
+      "boundary": "§IV B, Eqs. (5)–(7), survival factors by layer. The recursive no-fault weights are exactly the product of the per-layer factors for arbitrary dwell times. A product of finite survival fractions is bounded below by one minus the sum of per-layer losses. §IV B, approximation condition immediately below Eq. (7). For normalized error and suppression parameters in the unit interval, the product of the squared error and any natural power of the suppression factor is at most one. Surface code and complete heterogeneous resource model. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HeteroQram25.survive_product": {
+              "coverage": "restricted",
+              "note": "The recursive no-fault weights are exactly the product of the per-layer factors for arbitrary dwell times."
+            },
+            "QatlibQuantumCircuits.HeteroQram25.finite_loss_bound": {
+              "coverage": "restricted",
+              "note": "A product of finite survival fractions is bounded below by one minus the sum of per-layer losses."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HeteroQram25.rate_product_le_one": {
+              "coverage": "restricted",
+              "note": "For normalized error and suppression parameters in the unit interval, the product of the squared error and any natural power of the suppression factor is at most one."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The printed condition for the first-order expansion requires the indicated error-rate product to be much greater than one. The source analyzes code distances, full routing fidelity and physical resource costs for the heterogeneous architecture.",
+      "boundary": "§IV B, approximation condition immediately below Eq. (7). For normalized error and suppression parameters in the unit interval, the product of the squared error and any natural power of the suppression factor is at most one. Surface code and complete heterogeneous resource model. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HeteroQram25.rate_product_le_one": {
+              "coverage": "restricted",
+              "note": "For normalized error and suppression parameters in the unit interval, the product of the squared error and any natural power of the suppression factor is at most one."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The no-error branch weight follows a recurrence whose finite solution is the product of the per-layer survival factors. The source analyzes code distances, full routing fidelity and physical resource costs for the heterogeneous architecture.",
+      "boundary": "§IV B, Eqs. (5)–(7), survival factors by layer. The recursive no-fault weights are exactly the product of the per-layer factors for arbitrary dwell times. A product of finite survival fractions is bounded below by one minus the sum of per-layer losses. Surface code and complete heterogeneous resource model. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HeteroQram25.survive_product": {
+              "coverage": "restricted",
+              "note": "The recursive no-fault weights are exactly the product of the per-layer factors for arbitrary dwell times."
+            },
+            "QatlibQuantumCircuits.HeteroQram25.finite_loss_bound": {
+              "coverage": "restricted",
+              "note": "A product of finite survival fractions is bounded below by one minus the sum of per-layer losses."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The no-error branch weight follows a recurrence whose finite solution is the product of the per-layer survival factors. The source analyzes code distances, full routing fidelity and physical resource costs for the heterogeneous architecture.",
+      "boundary": "§IV B, Eqs. (5)–(7), survival factors by layer. The recursive no-fault weights are exactly the product of the per-layer factors for arbitrary dwell times. A product of finite survival fractions is bounded below by one minus the sum of per-layer losses. Surface code and complete heterogeneous resource model. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HeteroQram25.survive_product": {
+              "coverage": "restricted",
+              "note": "The recursive no-fault weights are exactly the product of the per-layer factors for arbitrary dwell times."
+            },
+            "QatlibQuantumCircuits.HeteroQram25.finite_loss_bound": {
+              "coverage": "restricted",
+              "note": "A product of finite survival fractions is bounded below by one minus the sum of per-layer losses."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

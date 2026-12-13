@@ -1,0 +1,74 @@
+{
+  "paper_id": "NftSynth13",
+  "source_sha256": "e0f3e3bb28c9e3de34d2c909618aaf7552083b7164f1cbb795e5eabeae6b3e9f",
+  "library_commit": "9677be7234d2cdcf823ad9b6fd114905b4aa9dea",
+  "consumer": "verification/Batch52Consumer.lean",
+  "source_version": "1304.5804v2",
+  "dimensions": {
+    "math": {
+      "target": "The displayed elementary gate mappings specify the concrete six-gate example and claim agreement with the printed truth table. The source enumerates three-bit reversible permutations realizable with gate sublibraries and compares the extremal resources.",
+      "boundary": "§2.1, Eq. (3) and Fig. 4, gate cascade and printed truth table. Computing the listed gates in displayed left-to-right order yields the full revised truth table. Input 001 yields 111 in the drawn cascade. The printed truth table reports 110. Exhaustive minimum circuit and cost bounds. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NftSynth13.cascade_table": {
+              "coverage": "restricted",
+              "note": "Computing the listed gates in displayed left-to-right order yields the full revised truth table."
+            },
+            "QatlibQuantumCircuits.NftSynth13.second_row_discrepancy": {
+              "coverage": "restricted",
+              "note": "Input 001 yields 111 in the drawn cascade. The printed truth table reports 110."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The synthesis comparisons concern the fixed space of three-bit permutations.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The displayed elementary gate mappings specify the concrete six-gate example and claim agreement with the printed truth table. The source enumerates three-bit reversible permutations realizable with gate sublibraries and compares the extremal resources.",
+      "boundary": "§2.1, Eq. (3) and Fig. 4, gate cascade and printed truth table. Computing the listed gates in displayed left-to-right order yields the full revised truth table. Input 001 yields 111 in the drawn cascade. The printed truth table reports 110. Exhaustive minimum circuit and cost bounds. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NftSynth13.cascade_table": {
+              "coverage": "restricted",
+              "note": "Computing the listed gates in displayed left-to-right order yields the full revised truth table."
+            },
+            "QatlibQuantumCircuits.NftSynth13.second_row_discrepancy": {
+              "coverage": "restricted",
+              "note": "Input 001 yields 111 in the drawn cascade. The printed truth table reports 110."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source enumerates three-bit reversible permutations realizable with gate sublibraries and compares the extremal resources.",
+      "boundary": "Exhaustive minimum circuit and cost bounds. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

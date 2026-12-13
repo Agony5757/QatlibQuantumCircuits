@@ -1,0 +1,124 @@
+{
+  "id": "ToffoliCost11",
+  "cite_key": "ToffoliCost11",
+  "title": "Reducing Quantum Cost in Reversible Toffoli Circuits",
+  "authors": [
+    "Marek Szyprowski",
+    "Pawel Kerntopf"
+  ],
+  "year": "2011",
+  "arxiv_id": "1105.5831",
+  "summary": "Explores how smaller quantum cost can be obtained among three- and four-bit Toffoli circuits.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1105.5831v2",
+    "version": "v2",
+    "sha256": "ddeb0ec4fa626611586bfe1aa8737248b8ba1c1180b80c8d12569eaafa4a40fe"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Definition 4, Peres gate and ordering",
+      "statement": "The Peres gate composes a Toffoli followed by a CNOT and has a different inverse obtained by reversing the order.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Optimal circuits and weighted cost enumeration",
+      "statement": "The source describes optimal synthesis, gate cost conventions and enumeration of three- and four-bit circuits.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ToffoliCost11.inverse_peres",
+      "claims": [
+        "c001"
+      ],
+      "note": "Reversing the two gates after the forward order restores every Boolean input."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ToffoliCost11.peres_inverse",
+      "claims": [
+        "c001"
+      ],
+      "note": "The forward order also restores every Boolean input following the reverse order."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ToffoliCost11.peres_not_involutive",
+      "claims": [
+        "c001"
+      ],
+      "note": "The forward and reverse orders differ on the basis input with the first wire one and the other wires zero."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The Peres gate composes a Toffoli followed by a CNOT and has a different inverse obtained by reversing the order. The source describes optimal synthesis, gate cost conventions and enumeration of three- and four-bit circuits.",
+      "boundary": "§II, Definition 4, Peres gate and ordering. Reversing the two gates after the forward order restores every Boolean input. The forward order also restores every Boolean input following the reverse order. The forward and reverse orders differ on the basis input with the first wire one and the other wires zero. Optimal circuits and weighted cost enumeration. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ToffoliCost11.inverse_peres",
+          "coverage": "restricted",
+          "note": "Reversing the two gates after the forward order restores every Boolean input."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ToffoliCost11.peres_inverse",
+          "coverage": "restricted",
+          "note": "The forward order also restores every Boolean input following the reverse order."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ToffoliCost11.peres_not_involutive",
+          "coverage": "restricted",
+          "note": "The forward and reverse orders differ on the basis input with the first wire one and the other wires zero."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The analyzed optimal-cost circuits and enumeration are for fixed sizes three and four."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The Peres gate composes a Toffoli followed by a CNOT and has a different inverse obtained by reversing the order. The source describes optimal synthesis, gate cost conventions and enumeration of three- and four-bit circuits.",
+      "boundary": "§II, Definition 4, Peres gate and ordering. Reversing the two gates after the forward order restores every Boolean input. The forward order also restores every Boolean input following the reverse order. The forward and reverse orders differ on the basis input with the first wire one and the other wires zero. Optimal circuits and weighted cost enumeration. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ToffoliCost11.inverse_peres",
+          "coverage": "restricted",
+          "note": "Reversing the two gates after the forward order restores every Boolean input."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ToffoliCost11.peres_inverse",
+          "coverage": "restricted",
+          "note": "The forward order also restores every Boolean input following the reverse order."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ToffoliCost11.peres_not_involutive",
+          "coverage": "restricted",
+          "note": "The forward and reverse orders differ on the basis input with the first wire one and the other wires zero."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source describes optimal synthesis, gate cost conventions and enumeration of three- and four-bit circuits.",
+      "boundary": "Optimal circuits and weighted cost enumeration. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9677be7234d2cdcf823ad9b6fd114905b4aa9dea"
+  }
+}

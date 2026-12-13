@@ -1,0 +1,111 @@
+{
+  "id": "ApproxCnot24",
+  "cite_key": "ApproxCnot24",
+  "title": "Noise-Resilient and Reduced Depth Approximate Adders for NISQ Quantum Computing",
+  "authors": [
+    "Bhaskar Gaur",
+    "Travis S. Humble",
+    "Himanshu Thapliyal"
+  ],
+  "year": "2024",
+  "arxiv_id": "2408.00927",
+  "doi": "10.1145/3583781.3590315",
+  "summary": "Designs low-depth approximate adders that trade arithmetic accuracy for reduced circuit cost.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2408.00927v1",
+    "version": "v1",
+    "sha256": "8566f5aad38e0137dee89292c0f4250fdc67736cc0bd1da74eb7c8e06ee20732"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.1 and Table 2, AQA2 XOR-only sum",
+      "statement": "The XOR-only approximate sum omits the incoming carry from each exact sum bit.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Complete approximate circuits and measured fidelity",
+      "statement": "The source compares multiple approximate carry and sum designs, resource counts and simulated fidelity.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxCnot24.sum_bit_correct_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "For each combination of operand and incoming bits, the approximate and exact sum bits agree precisely when the carry is zero."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxCnot24.discrepancy_mask",
+      "claims": [
+        "c001"
+      ],
+      "note": "For arbitrary bit-index sets the difference mask between the two outputs equals the omitted carry function."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The XOR-only approximate sum omits the incoming carry from each exact sum bit. The source compares multiple approximate carry and sum designs, resource counts and simulated fidelity.",
+      "boundary": "§3.1 and Table 2, AQA2 XOR-only sum. For each combination of operand and incoming bits, the approximate and exact sum bits agree precisely when the carry is zero. For arbitrary bit-index sets the difference mask between the two outputs equals the omitted carry function. Complete approximate circuits and measured fidelity. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxCnot24.discrepancy_mask",
+          "coverage": "restricted",
+          "note": "For arbitrary bit-index sets the difference mask between the two outputs equals the omitted carry function."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxCnot24.sum_bit_correct_iff",
+          "coverage": "restricted",
+          "note": "For each combination of operand and incoming bits, the approximate and exact sum bits agree precisely when the carry is zero."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source compares multiple approximate carry and sum designs, resource counts and simulated fidelity.",
+      "boundary": "Complete approximate circuits and measured fidelity. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The XOR-only approximate sum omits the incoming carry from each exact sum bit. The source compares multiple approximate carry and sum designs, resource counts and simulated fidelity.",
+      "boundary": "§3.1 and Table 2, AQA2 XOR-only sum. For each combination of operand and incoming bits, the approximate and exact sum bits agree precisely when the carry is zero. For arbitrary bit-index sets the difference mask between the two outputs equals the omitted carry function. Complete approximate circuits and measured fidelity. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxCnot24.discrepancy_mask",
+          "coverage": "restricted",
+          "note": "For arbitrary bit-index sets the difference mask between the two outputs equals the omitted carry function."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxCnot24.sum_bit_correct_iff",
+          "coverage": "restricted",
+          "note": "For each combination of operand and incoming bits, the approximate and exact sum bits agree precisely when the carry is zero."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source compares multiple approximate carry and sum designs, resource counts and simulated fidelity.",
+      "boundary": "Complete approximate circuits and measured fidelity. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9677be7234d2cdcf823ad9b6fd114905b4aa9dea"
+  }
+}

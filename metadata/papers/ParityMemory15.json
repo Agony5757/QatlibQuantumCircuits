@@ -1,0 +1,111 @@
+{
+  "id": "ParityMemory15",
+  "cite_key": "ParityMemory15",
+  "title": "Scalable quantum memory in the ultrastrong coupling regime",
+  "authors": [
+    "T. H. Kyaw",
+    "S. Felicetti",
+    "G. Romero",
+    "E. Solano",
+    "L. -C. Kwek"
+  ],
+  "year": "2015",
+  "arxiv_id": "1404.5778",
+  "doi": "10.1038/srep08621",
+  "summary": "Proposes storage and retrieval using the low-energy parity-protected basis of a coupled qubit and resonator.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1404.5778v2",
+    "version": "v2",
+    "sha256": "87ece7105f1fe0f1bdeadd5c60cb436908c844152f306526432b075bfc01b881"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (2), logical branch coordinates",
+      "statement": "The ground and excited logical states have opposite symmetry in the displayed two-branch coordinate model.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Adiabatic storage and retrieval and physical resources",
+      "statement": "The source models the Rabi dynamics, coherence, fidelity, hardware and transport across cells.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ParityMemory15.restore_logical",
+      "claims": [
+        "c001"
+      ],
+      "note": "The reverse coordinate change restores arbitrary complex logical coefficients."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ParityMemory15.swap_branch_coordinates",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exchanging the two computational branch labels flips the ground component's sign and preserves the excited component."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The ground and excited logical states have opposite symmetry in the displayed two-branch coordinate model. The source models the Rabi dynamics, coherence, fidelity, hardware and transport across cells.",
+      "boundary": "Eq. (2), logical branch coordinates. The reverse coordinate change restores arbitrary complex logical coefficients. Exchanging the two computational branch labels flips the ground component's sign and preserves the excited component. Adiabatic storage and retrieval and physical resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParityMemory15.restore_logical",
+          "coverage": "restricted",
+          "note": "The reverse coordinate change restores arbitrary complex logical coefficients."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParityMemory15.swap_branch_coordinates",
+          "coverage": "restricted",
+          "note": "Exchanging the two computational branch labels flips the ground component's sign and preserves the excited component."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper studies physical dynamics and hardware cell behavior at finite parameter values."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The ground and excited logical states have opposite symmetry in the displayed two-branch coordinate model. The source models the Rabi dynamics, coherence, fidelity, hardware and transport across cells.",
+      "boundary": "Eq. (2), logical branch coordinates. The reverse coordinate change restores arbitrary complex logical coefficients. Exchanging the two computational branch labels flips the ground component's sign and preserves the excited component. Adiabatic storage and retrieval and physical resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParityMemory15.restore_logical",
+          "coverage": "restricted",
+          "note": "The reverse coordinate change restores arbitrary complex logical coefficients."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParityMemory15.swap_branch_coordinates",
+          "coverage": "restricted",
+          "note": "Exchanging the two computational branch labels flips the ground component's sign and preserves the excited component."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source models the Rabi dynamics, coherence, fidelity, hardware and transport across cells.",
+      "boundary": "Adiabatic storage and retrieval and physical resources. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9677be7234d2cdcf823ad9b6fd114905b4aa9dea"
+  }
+}

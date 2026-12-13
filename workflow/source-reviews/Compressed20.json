@@ -1,0 +1,81 @@
+{
+  "paper_id": "Compressed20",
+  "source_sha256": "56d61bc03606feec8d76ec0ee65f1ea3d63e975a1ef4007cf8daeff23efa3fb1",
+  "library_commit": "9677be7234d2cdcf823ad9b6fd114905b4aa9dea",
+  "consumer": "verification/Batch52Consumer.lean",
+  "source_version": "2010.11658v4",
+  "dimensions": {
+    "math": {
+      "target": "A database of already bounded support can gain at most the number of addresses contacted in each new parallel update. The source develops quantum compressed-oracle transitions, deriving probability bounds and applying them to sequential protocols.",
+      "boundary": "§§2 and 5, support size under parallel queries. For arbitrary finite old and new supports, when all new entries lie in the old support or the queried addresses the cardinal grows by no more than the queried count. Iterating a finite list of bounded query sets adds at most the per-batch cap times the number of rounds to the old support. Coherent compressed database, transition bounds and application. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.Compressed20.update_support_bound": {
+              "coverage": "restricted",
+              "note": "For arbitrary finite old and new supports, when all new entries lie in the old support or the queried addresses the cardinal grows by no more than the queried count."
+            },
+            "QatlibQuantumCircuits.Compressed20.batched_support_bound": {
+              "coverage": "restricted",
+              "note": "Iterating a finite list of bounded query sets adds at most the per-batch cap times the number of rounds to the old support."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source develops quantum compressed-oracle transitions, deriving probability bounds and applying them to sequential protocols.",
+      "boundary": "Coherent compressed database, transition bounds and application. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source develops quantum compressed-oracle transitions, deriving probability bounds and applying them to sequential protocols.",
+      "boundary": "Coherent compressed database, transition bounds and application. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "A database of already bounded support can gain at most the number of addresses contacted in each new parallel update. The source develops quantum compressed-oracle transitions, deriving probability bounds and applying them to sequential protocols.",
+      "boundary": "§§2 and 5, support size under parallel queries. For arbitrary finite old and new supports, when all new entries lie in the old support or the queried addresses the cardinal grows by no more than the queried count. Iterating a finite list of bounded query sets adds at most the per-batch cap times the number of rounds to the old support. Coherent compressed database, transition bounds and application. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.Compressed20.update_support_bound": {
+              "coverage": "restricted",
+              "note": "For arbitrary finite old and new supports, when all new entries lie in the old support or the queried addresses the cardinal grows by no more than the queried count."
+            },
+            "QatlibQuantumCircuits.Compressed20.batched_support_bound": {
+              "coverage": "restricted",
+              "note": "Iterating a finite list of bounded query sets adds at most the per-batch cap times the number of rounds to the old support."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

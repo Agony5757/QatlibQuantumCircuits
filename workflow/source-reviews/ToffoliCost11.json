@@ -1,0 +1,82 @@
+{
+  "paper_id": "ToffoliCost11",
+  "source_sha256": "ddeb0ec4fa626611586bfe1aa8737248b8ba1c1180b80c8d12569eaafa4a40fe",
+  "library_commit": "9677be7234d2cdcf823ad9b6fd114905b4aa9dea",
+  "consumer": "verification/Batch52Consumer.lean",
+  "source_version": "1105.5831v2",
+  "dimensions": {
+    "math": {
+      "target": "The Peres gate composes a Toffoli followed by a CNOT and has a different inverse obtained by reversing the order. The source describes optimal synthesis, gate cost conventions and enumeration of three- and four-bit circuits.",
+      "boundary": "§II, Definition 4, Peres gate and ordering. Reversing the two gates after the forward order restores every Boolean input. The forward order also restores every Boolean input following the reverse order. The forward and reverse orders differ on the basis input with the first wire one and the other wires zero. Optimal circuits and weighted cost enumeration. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ToffoliCost11.inverse_peres": {
+              "coverage": "restricted",
+              "note": "Reversing the two gates after the forward order restores every Boolean input."
+            },
+            "QatlibQuantumCircuits.ToffoliCost11.peres_inverse": {
+              "coverage": "restricted",
+              "note": "The forward order also restores every Boolean input following the reverse order."
+            },
+            "QatlibQuantumCircuits.ToffoliCost11.peres_not_involutive": {
+              "coverage": "restricted",
+              "note": "The forward and reverse orders differ on the basis input with the first wire one and the other wires zero."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The analyzed optimal-cost circuits and enumeration are for fixed sizes three and four.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The Peres gate composes a Toffoli followed by a CNOT and has a different inverse obtained by reversing the order. The source describes optimal synthesis, gate cost conventions and enumeration of three- and four-bit circuits.",
+      "boundary": "§II, Definition 4, Peres gate and ordering. Reversing the two gates after the forward order restores every Boolean input. The forward order also restores every Boolean input following the reverse order. The forward and reverse orders differ on the basis input with the first wire one and the other wires zero. Optimal circuits and weighted cost enumeration. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ToffoliCost11.inverse_peres": {
+              "coverage": "restricted",
+              "note": "Reversing the two gates after the forward order restores every Boolean input."
+            },
+            "QatlibQuantumCircuits.ToffoliCost11.peres_inverse": {
+              "coverage": "restricted",
+              "note": "The forward order also restores every Boolean input following the reverse order."
+            },
+            "QatlibQuantumCircuits.ToffoliCost11.peres_not_involutive": {
+              "coverage": "restricted",
+              "note": "The forward and reverse orders differ on the basis input with the first wire one and the other wires zero."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source describes optimal synthesis, gate cost conventions and enumeration of three- and four-bit circuits.",
+      "boundary": "Optimal circuits and weighted cost enumeration. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

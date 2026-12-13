@@ -1,0 +1,81 @@
+{
+  "paper_id": "ApproxCnot24",
+  "source_sha256": "8566f5aad38e0137dee89292c0f4250fdc67736cc0bd1da74eb7c8e06ee20732",
+  "library_commit": "9677be7234d2cdcf823ad9b6fd114905b4aa9dea",
+  "consumer": "verification/Batch52Consumer.lean",
+  "source_version": "2408.00927v1",
+  "dimensions": {
+    "math": {
+      "target": "The XOR-only approximate sum omits the incoming carry from each exact sum bit. The source compares multiple approximate carry and sum designs, resource counts and simulated fidelity.",
+      "boundary": "§3.1 and Table 2, AQA2 XOR-only sum. For each combination of operand and incoming bits, the approximate and exact sum bits agree precisely when the carry is zero. For arbitrary bit-index sets the difference mask between the two outputs equals the omitted carry function. Complete approximate circuits and measured fidelity. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxCnot24.sum_bit_correct_iff": {
+              "coverage": "restricted",
+              "note": "For each combination of operand and incoming bits, the approximate and exact sum bits agree precisely when the carry is zero."
+            },
+            "QatlibQuantumCircuits.ApproxCnot24.discrepancy_mask": {
+              "coverage": "restricted",
+              "note": "For arbitrary bit-index sets the difference mask between the two outputs equals the omitted carry function."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source compares multiple approximate carry and sum designs, resource counts and simulated fidelity.",
+      "boundary": "Complete approximate circuits and measured fidelity. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The XOR-only approximate sum omits the incoming carry from each exact sum bit. The source compares multiple approximate carry and sum designs, resource counts and simulated fidelity.",
+      "boundary": "§3.1 and Table 2, AQA2 XOR-only sum. For each combination of operand and incoming bits, the approximate and exact sum bits agree precisely when the carry is zero. For arbitrary bit-index sets the difference mask between the two outputs equals the omitted carry function. Complete approximate circuits and measured fidelity. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxCnot24.sum_bit_correct_iff": {
+              "coverage": "restricted",
+              "note": "For each combination of operand and incoming bits, the approximate and exact sum bits agree precisely when the carry is zero."
+            },
+            "QatlibQuantumCircuits.ApproxCnot24.discrepancy_mask": {
+              "coverage": "restricted",
+              "note": "For arbitrary bit-index sets the difference mask between the two outputs equals the omitted carry function."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source compares multiple approximate carry and sum designs, resource counts and simulated fidelity.",
+      "boundary": "Complete approximate circuits and measured fidelity. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
