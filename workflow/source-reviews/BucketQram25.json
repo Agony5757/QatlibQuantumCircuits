@@ -1,0 +1,81 @@
+{
+  "paper_id": "BucketQram25",
+  "source_sha256": "2551c83a4b812b7e9d94483c2625ce7586cadf3e74825d015d6a6e758a3afa05",
+  "library_commit": "37b80b1f008309767dea90dde11a43f18e9d9b3b",
+  "consumer": "verification/Batch40Consumer.lean",
+  "source_version": "2506.16682v1",
+  "dimensions": {
+    "math": {
+      "target": "The query leaves each address amplitude in place and writes the associated data to a clean register. The source develops a hardware-efficient decomposition, error mitigation and query experiments, with resource scaling and noise analysis.",
+      "boundary": "Eq. (1), binary table lookup in the address basis. For every Boolean table the coherent linear basis action retains each complex amplitude at the original address and writes the corresponding bit. The selected XOR extension is an involution on arbitrary binary data-bus labels and uncomputes the basis lookup. Physical routing protocol and robustness. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.BucketQram25.lookup_basis": {
+              "coverage": "restricted",
+              "note": "For every Boolean table the coherent linear basis action retains each complex amplitude at the original address and writes the corresponding bit."
+            },
+            "QatlibQuantumCircuits.BucketQram25.query_twice": {
+              "coverage": "restricted",
+              "note": "The selected XOR extension is an involution on arbitrary binary data-bus labels and uncomputes the basis lookup."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source develops a hardware-efficient decomposition, error mitigation and query experiments, with resource scaling and noise analysis.",
+      "boundary": "Physical routing protocol and robustness. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The query leaves each address amplitude in place and writes the associated data to a clean register. The source develops a hardware-efficient decomposition, error mitigation and query experiments, with resource scaling and noise analysis.",
+      "boundary": "Eq. (1), binary table lookup in the address basis. For every Boolean table the coherent linear basis action retains each complex amplitude at the original address and writes the corresponding bit. The selected XOR extension is an involution on arbitrary binary data-bus labels and uncomputes the basis lookup. Physical routing protocol and robustness. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.BucketQram25.lookup_basis": {
+              "coverage": "restricted",
+              "note": "For every Boolean table the coherent linear basis action retains each complex amplitude at the original address and writes the corresponding bit."
+            },
+            "QatlibQuantumCircuits.BucketQram25.query_twice": {
+              "coverage": "restricted",
+              "note": "The selected XOR extension is an involution on arbitrary binary data-bus labels and uncomputes the basis lookup."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source develops a hardware-efficient decomposition, error mitigation and query experiments, with resource scaling and noise analysis.",
+      "boundary": "Physical routing protocol and robustness. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "BucketQram25",
+  "cite_key": "BucketQram25",
+  "title": "Experimental realization of the bucket-brigade quantum random access memory",
+  "authors": [
+    "Fanhao Shen",
+    "Yujie Ji",
+    "Debin Xiang",
+    "Yanzhe Wang",
+    "Ke Wang",
+    "Chuanyu Zhang",
+    "Aosai Zhang",
+    "Yiren Zou",
+    "Yu Gao",
+    "Zhengyi Cui",
+    "Gongyu Liu",
+    "Jianan Yang",
+    "Yihang Han",
+    "Jinfeng Deng",
+    "Anbang Wang",
+    "Zhihong Zhang",
+    "Hekang Li",
+    "Qiujiang Guo",
+    "Pengfei Zhang",
+    "Chao Song",
+    "Liqiang Lu",
+    "Zhen Wang",
+    "Jianwei Yin"
+  ],
+  "year": "2025",
+  "arxiv_id": "2506.16682",
+  "summary": "Realizes a circuit-based bucket-brigade memory and measures query behavior.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2506.16682v1",
+    "version": "v1",
+    "sha256": "2551c83a4b812b7e9d94483c2625ce7586cadf3e74825d015d6a6e758a3afa05"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (1), binary table lookup in the address basis",
+      "statement": "The query leaves each address amplitude in place and writes the associated data to a clean register.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Physical routing protocol and robustness",
+      "statement": "The source develops a hardware-efficient decomposition, error mitigation and query experiments, with resource scaling and noise analysis.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.BucketQram25.lookup_basis",
+      "claims": [
+        "c001"
+      ],
+      "note": "For every Boolean table the coherent linear basis action retains each complex amplitude at the original address and writes the corresponding bit."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.BucketQram25.query_twice",
+      "claims": [
+        "c001"
+      ],
+      "note": "The selected XOR extension is an involution on arbitrary binary data-bus labels and uncomputes the basis lookup."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The query leaves each address amplitude in place and writes the associated data to a clean register. The source develops a hardware-efficient decomposition, error mitigation and query experiments, with resource scaling and noise analysis.",
+      "boundary": "Eq. (1), binary table lookup in the address basis. For every Boolean table the coherent linear basis action retains each complex amplitude at the original address and writes the corresponding bit. The selected XOR extension is an involution on arbitrary binary data-bus labels and uncomputes the basis lookup. Physical routing protocol and robustness. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BucketQram25.lookup_basis",
+          "coverage": "restricted",
+          "note": "For every Boolean table the coherent linear basis action retains each complex amplitude at the original address and writes the corresponding bit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.BucketQram25.query_twice",
+          "coverage": "restricted",
+          "note": "The selected XOR extension is an involution on arbitrary binary data-bus labels and uncomputes the basis lookup."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source develops a hardware-efficient decomposition, error mitigation and query experiments, with resource scaling and noise analysis.",
+      "boundary": "Physical routing protocol and robustness. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The query leaves each address amplitude in place and writes the associated data to a clean register. The source develops a hardware-efficient decomposition, error mitigation and query experiments, with resource scaling and noise analysis.",
+      "boundary": "Eq. (1), binary table lookup in the address basis. For every Boolean table the coherent linear basis action retains each complex amplitude at the original address and writes the corresponding bit. The selected XOR extension is an involution on arbitrary binary data-bus labels and uncomputes the basis lookup. Physical routing protocol and robustness. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BucketQram25.lookup_basis",
+          "coverage": "restricted",
+          "note": "For every Boolean table the coherent linear basis action retains each complex amplitude at the original address and writes the corresponding bit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.BucketQram25.query_twice",
+          "coverage": "restricted",
+          "note": "The selected XOR extension is an involution on arbitrary binary data-bus labels and uncomputes the basis lookup."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source develops a hardware-efficient decomposition, error mitigation and query experiments, with resource scaling and noise analysis.",
+      "boundary": "Physical routing protocol and robustness. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "37b80b1f008309767dea90dde11a43f18e9d9b3b"
+  }
+}

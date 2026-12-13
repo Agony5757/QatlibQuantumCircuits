@@ -29,6 +29,7 @@ public import QatlibQuantumCircuits.Papers.BlindRb25.EqualRateMemory
 public import QatlibQuantumCircuits.Papers.BlockZxz15.XGroup
 public import QatlibQuantumCircuits.Papers.BoxGate23.SineReflection
 public import QatlibQuantumCircuits.Papers.BraidedComp20.TwoTargetCnot
+public import QatlibQuantumCircuits.Papers.BucketQram25.LookupBasis
 public import QatlibQuantumCircuits.Papers.CartanQsd08.SquareFactor
 public import QatlibQuantumCircuits.Papers.CartanRec25.CartanSquare
 public import QatlibQuantumCircuits.Papers.CausalOpt24.InducedCausalFlow
@@ -46,6 +47,7 @@ public import QatlibQuantumCircuits.Papers.CliffordEq23.CnotPauliPropagation
 public import QatlibQuantumCircuits.Papers.CliffordSplit25.GreenPhasePartition
 public import QatlibQuantumCircuits.Papers.CliffordZx18.EighthRootReduction
 public import QatlibQuantumCircuits.Papers.CnotHoles23.OrderedPlugging
+public import QatlibQuantumCircuits.Papers.CoherRouter25.AddressBranches
 public import QatlibQuantumCircuits.Papers.CoherentEuler22.PhaseOffsets
 public import QatlibQuantumCircuits.Papers.CoherentRb21.AverageBranch
 public import QatlibQuantumCircuits.Papers.CoherentStart22.PhaseRelaxation
@@ -96,6 +98,7 @@ public import QatlibQuantumCircuits.Papers.ExactSingle12.EntryRing
 public import QatlibQuantumCircuits.Papers.ExhaustZx25.BoundedRewrite
 public import QatlibQuantumCircuits.Papers.Fallback14.ExpectedCost
 public import QatlibQuantumCircuits.Papers.FastEquiv10.ReversibleMiter
+public import QatlibQuantumCircuits.Papers.FatTree25.PipelineSlots
 public import QatlibQuantumCircuits.Papers.FaultTolZx24.ParityWebs
 public import QatlibQuantumCircuits.Papers.FaultZx26.WeightedFaults
 public import QatlibQuantumCircuits.Papers.FermionJw26.TwoOrbitalSigns
@@ -154,7 +157,9 @@ public import QatlibQuantumCircuits.Papers.LinearCnot03.Counting
 public import QatlibQuantumCircuits.Papers.LogicalRb17.ThreeBitLogical
 public import QatlibQuantumCircuits.Papers.Manjushri26.ProjectionFingerprint
 public import QatlibQuantumCircuits.Papers.MarkovRb24.VarianceAveraging
+public import QatlibQuantumCircuits.Papers.MbqcCla09.CarryNetworks
 public import QatlibQuantumCircuits.Papers.MbqcRb16.ClusterMeasurement
+public import QatlibQuantumCircuits.Papers.MbqcResources09.DepthFormula
 public import QatlibQuantumCircuits.Papers.MeierRb18.ClosedWords
 public import QatlibQuantumCircuits.Papers.MidMeasure24.OutcomeFourier
 public import QatlibQuantumCircuits.Papers.MinStabZx20.PhasePeriodicity
@@ -186,6 +191,7 @@ public import QatlibQuantumCircuits.Papers.OneQuery23.DiagonalPhase
 public import QatlibQuantumCircuits.Papers.OptCut24.SpiderExpansion
 public import QatlibQuantumCircuits.Papers.OptimalDepth21.LightConeCount
 public import QatlibQuantumCircuits.Papers.OscillatingRb22.ParitySurvival
+public import QatlibQuantumCircuits.Papers.OutplaceMbqc09.ReversibleSum
 public import QatlibQuantumCircuits.Papers.ParallelSynth16.ExactClaw
 public import QatlibQuantumCircuits.Papers.ParamEquiv24.TrigReduction
 public import QatlibQuantumCircuits.Papers.ParamRewrite25.PolarObstruction
@@ -212,6 +218,7 @@ public import QatlibQuantumCircuits.Papers.QFlowNet26.Residual
 public import QatlibQuantumCircuits.Papers.QaoaFrames25.IsingExpectation
 public import QatlibQuantumCircuits.Papers.Qfast21.PhaseAlignment
 public import QatlibQuantumCircuits.Papers.QiteRc22.RescaledObservable
+public import QatlibQuantumCircuits.Papers.QramRepair23.BinomialYield
 public import QatlibQuantumCircuits.Papers.Qsyn24.ComposeInverse
 public import QatlibQuantumCircuits.Papers.Quantify20.CancelAdjacentCnot
 public import QatlibQuantumCircuits.Papers.QuantumChip25.HadamardSubstitution
@@ -226,6 +233,7 @@ public import QatlibQuantumCircuits.Papers.QutritEuler17.ProjectiveEuler
 public import QatlibQuantumCircuits.Papers.QutritNormal18.WeylPair
 public import QatlibQuantumCircuits.Papers.QutritRb20.PopulationContrast
 public import QatlibQuantumCircuits.Papers.QutritStab18.FourierColumns
+public import QatlibQuantumCircuits.Papers.RadixCla23.CarryGroups
 public import QatlibQuantumCircuits.Papers.RandomCircuit23.LocalFrameFactor
 public import QatlibQuantumCircuits.Papers.RandomSk25.EnsembleDistance
 public import QatlibQuantumCircuits.Papers.RandomStimuli20.StimulusCount

@@ -1,0 +1,105 @@
+{
+  "paper_id": "MbqcCla09",
+  "source_sha256": "04a20a6dfdd23408ea296f259707d82621584ee7fb0b549ce22164b06cd4d7de",
+  "library_commit": "37b80b1f008309767dea90dde11a43f18e9d9b3b",
+  "consumer": "verification/Batch40Consumer.lean",
+  "source_version": "0903.0748v2",
+  "dimensions": {
+    "math": {
+      "target": "Consecutive carry blocks combine their generate bits and intersect propagation. The network uses XOR for the disjoint carry terms. The source describes in-place and out-of-place layouts and estimates lattice area, physical qubits and measurement depth.",
+      "boundary": "§2.2, Eqs. (5)–(10), generate and propagate blocks. A combined carry block acts on any incoming carry exactly as its two components in succession. The Boolean generate and propagate pair is associative, with the operand order fixed. For a valid block whose generate and propagate are exclusive, the disjunction representation reduces exactly to the source's XOR carry and generate expressions. Combining valid generate-propagate pairs preserves the exclusivity used for the XOR network. At one bit the XOR output and generated carry sum to the exact arithmetic total of both operands and the incoming carry. MBQC realizations, geometry and complexity. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.MbqcCla09.apply_combine": {
+              "coverage": "restricted",
+              "note": "A combined carry block acts on any incoming carry exactly as its two components in succession."
+            },
+            "QatlibQuantumCircuits.MbqcCla09.carry_assoc": {
+              "coverage": "restricted",
+              "note": "The Boolean generate and propagate pair is associative, with the operand order fixed."
+            },
+            "QatlibQuantumCircuits.MbqcCla09.xor_forms": {
+              "coverage": "restricted",
+              "note": "For a valid block whose generate and propagate are exclusive, the disjunction representation reduces exactly to the source's XOR carry and generate expressions."
+            },
+            "QatlibQuantumCircuits.MbqcCla09.combine_exclusive": {
+              "coverage": "restricted",
+              "note": "Combining valid generate-propagate pairs preserves the exclusivity used for the XOR network."
+            },
+            "QatlibQuantumCircuits.MbqcCla09.bit_sum": {
+              "coverage": "restricted",
+              "note": "At one bit the XOR output and generated carry sum to the exact arithmetic total of both operands and the incoming carry."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source describes in-place and out-of-place layouts and estimates lattice area, physical qubits and measurement depth.",
+      "boundary": "MBQC realizations, geometry and complexity. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Consecutive carry blocks combine their generate bits and intersect propagation. The network uses XOR for the disjoint carry terms. The source describes in-place and out-of-place layouts and estimates lattice area, physical qubits and measurement depth.",
+      "boundary": "§2.2, Eqs. (5)–(10), generate and propagate blocks. A combined carry block acts on any incoming carry exactly as its two components in succession. The Boolean generate and propagate pair is associative, with the operand order fixed. For a valid block whose generate and propagate are exclusive, the disjunction representation reduces exactly to the source's XOR carry and generate expressions. Combining valid generate-propagate pairs preserves the exclusivity used for the XOR network. At one bit the XOR output and generated carry sum to the exact arithmetic total of both operands and the incoming carry. MBQC realizations, geometry and complexity. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.MbqcCla09.apply_combine": {
+              "coverage": "restricted",
+              "note": "A combined carry block acts on any incoming carry exactly as its two components in succession."
+            },
+            "QatlibQuantumCircuits.MbqcCla09.carry_assoc": {
+              "coverage": "restricted",
+              "note": "The Boolean generate and propagate pair is associative, with the operand order fixed."
+            },
+            "QatlibQuantumCircuits.MbqcCla09.xor_forms": {
+              "coverage": "restricted",
+              "note": "For a valid block whose generate and propagate are exclusive, the disjunction representation reduces exactly to the source's XOR carry and generate expressions."
+            },
+            "QatlibQuantumCircuits.MbqcCla09.combine_exclusive": {
+              "coverage": "restricted",
+              "note": "Combining valid generate-propagate pairs preserves the exclusivity used for the XOR network."
+            },
+            "QatlibQuantumCircuits.MbqcCla09.bit_sum": {
+              "coverage": "restricted",
+              "note": "At one bit the XOR output and generated carry sum to the exact arithmetic total of both operands and the incoming carry."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source describes in-place and out-of-place layouts and estimates lattice area, physical qubits and measurement depth.",
+      "boundary": "MBQC realizations, geometry and complexity. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

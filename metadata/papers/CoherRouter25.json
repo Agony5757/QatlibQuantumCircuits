@@ -1,0 +1,128 @@
+{
+  "id": "CoherRouter25",
+  "cite_key": "CoherRouter25",
+  "title": "Demonstrating Coherent Quantum Routers for Bucket-Brigade Quantum Random Access Memory on a Superconducting Processor",
+  "authors": [
+    "Sheng Zhang",
+    "Yun-Jie Wang",
+    "Peng Wang",
+    "Ren-Ze Zhao",
+    "Xiao-Yan Yang",
+    "Ze-An Zhao",
+    "Tian-Le Wang",
+    "Hai-Feng Zhang",
+    "Zhi-Fei Li",
+    "Yuan Wu",
+    "Hao-Ran Tao",
+    "Liang-Liang Guo",
+    "Lei Du",
+    "Chi Zhang",
+    "Zhi-Long Jia",
+    "Wei-Cheng Kong",
+    "Zhuo-Zhi Zhang",
+    "Xiang-Xiang Song",
+    "Yu-Chun Wu",
+    "Zhao-Yun Chen",
+    "Peng Duan",
+    "Guo-Ping Guo"
+  ],
+  "year": "2025",
+  "arxiv_id": "2505.13958",
+  "doi": "10.1103/h5m3-qrn9",
+  "summary": "Implements coherent address-controlled routers with a superconducting processor.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2505.13958v1",
+    "version": "v1",
+    "sha256": "e66747940b752472105756c60a4dc83c2a9fe470e00d2f2d4aa5aea84c470679"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (1), Fig. 1, left and right logical routing",
+      "statement": "The logical address selects a swap of the input with exactly the designated output branch.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Experimental router construction and error filtering",
+      "statement": "The paper implements routing with superconducting operations, calibration and leakage detection and measures fidelity of one and two levels.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CoherRouter25.selected_routes",
+      "claims": [
+        "c001"
+      ],
+      "note": "The specified address states select the corresponding left or right data permutation."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CoherRouter25.route_involutive",
+      "claims": [
+        "c001"
+      ],
+      "note": "In the basis model each selected swap is self-inverse; an unspecified intermediate address is modeled as idle."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The logical address selects a swap of the input with exactly the designated output branch. The paper implements routing with superconducting operations, calibration and leakage detection and measures fidelity of one and two levels.",
+      "boundary": "Eq. (1), Fig. 1, left and right logical routing. The specified address states select the corresponding left or right data permutation. In the basis model each selected swap is self-inverse; an unspecified intermediate address is modeled as idle. Experimental router construction and error filtering. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CoherRouter25.route_involutive",
+          "coverage": "restricted",
+          "note": "In the basis model each selected swap is self-inverse; an unspecified intermediate address is modeled as idle."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CoherRouter25.selected_routes",
+          "coverage": "restricted",
+          "note": "The specified address states select the corresponding left or right data permutation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source presents a finite router experiment and qualitative scalability discussion without a formal asymptotic target."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The logical address selects a swap of the input with exactly the designated output branch. The paper implements routing with superconducting operations, calibration and leakage detection and measures fidelity of one and two levels.",
+      "boundary": "Eq. (1), Fig. 1, left and right logical routing. The specified address states select the corresponding left or right data permutation. In the basis model each selected swap is self-inverse; an unspecified intermediate address is modeled as idle. Experimental router construction and error filtering. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CoherRouter25.route_involutive",
+          "coverage": "restricted",
+          "note": "In the basis model each selected swap is self-inverse; an unspecified intermediate address is modeled as idle."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CoherRouter25.selected_routes",
+          "coverage": "restricted",
+          "note": "The specified address states select the corresponding left or right data permutation."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper implements routing with superconducting operations, calibration and leakage detection and measures fidelity of one and two levels.",
+      "boundary": "Experimental router construction and error filtering. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "37b80b1f008309767dea90dde11a43f18e9d9b3b"
+  }
+}

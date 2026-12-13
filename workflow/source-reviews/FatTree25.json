@@ -1,0 +1,107 @@
+{
+  "paper_id": "FatTree25",
+  "source_sha256": "dc4001e4f9a063c159775e11bb09b8675db0849a7937b46bfd4a06842bd3f401",
+  "library_commit": "37b80b1f008309767dea90dde11a43f18e9d9b3b",
+  "consumer": "verification/Batch40Consumer.lean",
+  "source_version": "2502.06767v2",
+  "dimensions": {
+    "math": {
+      "target": "Queries have staggered launch times and swap layers move data between disjoint adjacent pairs of a fixed parity. The source combines launch, loads, swaps, retrieval and uncomputation, and analyzes performance, fidelity and hardware overhead.",
+      "boundary": "§4.3.1, Algorithm 1 and Fig. 6, launch and swap slots. The natural-number schedule slot has residue one modulo four and division recovers the launch index. Different query indices receive different launch slots. Two distinct adjacent pairs of the same parity cannot share a node, as required by either local swap phase. Full architecture, scheduling and scaling estimates. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FatTree25.launch_decodes": {
+              "coverage": "restricted",
+              "note": "The natural-number schedule slot has residue one modulo four and division recovers the launch index."
+            },
+            "QatlibQuantumCircuits.FatTree25.launch_injective": {
+              "coverage": "restricted",
+              "note": "Different query indices receive different launch slots."
+            },
+            "QatlibQuantumCircuits.FatTree25.same_phase_pairs_disjoint": {
+              "coverage": "restricted",
+              "note": "Two distinct adjacent pairs of the same parity cannot share a node, as required by either local swap phase."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source combines launch, loads, swaps, retrieval and uncomputation, and analyzes performance, fidelity and hardware overhead.",
+      "boundary": "Full architecture, scheduling and scaling estimates. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Queries have staggered launch times and swap layers move data between disjoint adjacent pairs of a fixed parity. The source combines launch, loads, swaps, retrieval and uncomputation, and analyzes performance, fidelity and hardware overhead.",
+      "boundary": "§4.3.1, Algorithm 1 and Fig. 6, launch and swap slots. The natural-number schedule slot has residue one modulo four and division recovers the launch index. Different query indices receive different launch slots. Two distinct adjacent pairs of the same parity cannot share a node, as required by either local swap phase. Full architecture, scheduling and scaling estimates. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FatTree25.launch_decodes": {
+              "coverage": "restricted",
+              "note": "The natural-number schedule slot has residue one modulo four and division recovers the launch index."
+            },
+            "QatlibQuantumCircuits.FatTree25.launch_injective": {
+              "coverage": "restricted",
+              "note": "Different query indices receive different launch slots."
+            },
+            "QatlibQuantumCircuits.FatTree25.same_phase_pairs_disjoint": {
+              "coverage": "restricted",
+              "note": "Two distinct adjacent pairs of the same parity cannot share a node, as required by either local swap phase."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Queries have staggered launch times and swap layers move data between disjoint adjacent pairs of a fixed parity. The source combines launch, loads, swaps, retrieval and uncomputation, and analyzes performance, fidelity and hardware overhead.",
+      "boundary": "§4.3.1, Algorithm 1 and Fig. 6, launch and swap slots. The natural-number schedule slot has residue one modulo four and division recovers the launch index. Different query indices receive different launch slots. Two distinct adjacent pairs of the same parity cannot share a node, as required by either local swap phase. Full architecture, scheduling and scaling estimates. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FatTree25.launch_decodes": {
+              "coverage": "restricted",
+              "note": "The natural-number schedule slot has residue one modulo four and division recovers the launch index."
+            },
+            "QatlibQuantumCircuits.FatTree25.launch_injective": {
+              "coverage": "restricted",
+              "note": "Different query indices receive different launch slots."
+            },
+            "QatlibQuantumCircuits.FatTree25.same_phase_pairs_disjoint": {
+              "coverage": "restricted",
+              "note": "Two distinct adjacent pairs of the same parity cannot share a node, as required by either local swap phase."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
