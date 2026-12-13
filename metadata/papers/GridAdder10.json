@@ -1,0 +1,123 @@
+{
+  "id": "GridAdder10",
+  "cite_key": "GridAdder10",
+  "title": "An Θ(√n)-depth Quantum Adder on the 2D NTC Quantum Computer Architecture",
+  "authors": [
+    "Byung-Soo Choi",
+    "Rodney Van Meter"
+  ],
+  "year": "2010",
+  "arxiv_id": "1008.5093",
+  "doi": "10.1145/2287696.2287707",
+  "summary": "Constructs a square-root-depth quantum adder for a two-dimensional nearest-neighbor computer.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1008.5093v1",
+    "version": "v1",
+    "sha256": "68f7b26efb0751b82b6d08ea7b298d3f6d061b3540504195956a8607c247db69"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.1 and Fig. 1, interleaved operand layout",
+      "statement": "The two input bits at each significance occupy consecutive rows in a common layout slot.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Nearest-neighbor circuit, depth and workspace",
+      "statement": "The source maps complete addition to the grid and analyzes width, depth, gate decomposition and nearest-neighbor routing.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.GridAdder10.paired_rows",
+      "claims": [
+        "c001"
+      ],
+      "note": "The physical row for the second operand is exactly one beyond the first for any slot."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.GridAdder10.decode_row",
+      "claims": [
+        "c001"
+      ],
+      "note": "The modeled zero-based column and interleaved row coordinates recover both the original bit index and its operand selector."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The two input bits at each significance occupy consecutive rows in a common layout slot. The source maps complete addition to the grid and analyzes width, depth, gate decomposition and nearest-neighbor routing.",
+      "boundary": "§2.1 and Fig. 1, interleaved operand layout. The physical row for the second operand is exactly one beyond the first for any slot. The modeled zero-based column and interleaved row coordinates recover both the original bit index and its operand selector. Nearest-neighbor circuit, depth and workspace. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GridAdder10.decode_row",
+          "coverage": "restricted",
+          "note": "The modeled zero-based column and interleaved row coordinates recover both the original bit index and its operand selector."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GridAdder10.paired_rows",
+          "coverage": "restricted",
+          "note": "The physical row for the second operand is exactly one beyond the first for any slot."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source maps complete addition to the grid and analyzes width, depth, gate decomposition and nearest-neighbor routing.",
+      "boundary": "Nearest-neighbor circuit, depth and workspace. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The two input bits at each significance occupy consecutive rows in a common layout slot. The source maps complete addition to the grid and analyzes width, depth, gate decomposition and nearest-neighbor routing.",
+      "boundary": "§2.1 and Fig. 1, interleaved operand layout. The physical row for the second operand is exactly one beyond the first for any slot. The modeled zero-based column and interleaved row coordinates recover both the original bit index and its operand selector. Nearest-neighbor circuit, depth and workspace. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GridAdder10.decode_row",
+          "coverage": "restricted",
+          "note": "The modeled zero-based column and interleaved row coordinates recover both the original bit index and its operand selector."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GridAdder10.paired_rows",
+          "coverage": "restricted",
+          "note": "The physical row for the second operand is exactly one beyond the first for any slot."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The two input bits at each significance occupy consecutive rows in a common layout slot. The source maps complete addition to the grid and analyzes width, depth, gate decomposition and nearest-neighbor routing.",
+      "boundary": "§2.1 and Fig. 1, interleaved operand layout. The physical row for the second operand is exactly one beyond the first for any slot. The modeled zero-based column and interleaved row coordinates recover both the original bit index and its operand selector. Nearest-neighbor circuit, depth and workspace. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GridAdder10.decode_row",
+          "coverage": "restricted",
+          "note": "The modeled zero-based column and interleaved row coordinates recover both the original bit index and its operand selector."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GridAdder10.paired_rows",
+          "coverage": "restricted",
+          "note": "The physical row for the second operand is exactly one beyond the first for any slot."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ea6f16b8bdb25722f2f266d3317fc67f860a9886"
+  }
+}

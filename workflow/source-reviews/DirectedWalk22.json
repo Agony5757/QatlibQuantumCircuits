@@ -1,0 +1,81 @@
+{
+  "paper_id": "DirectedWalk22",
+  "source_sha256": "e0b6aad08a3c5e32c1e7374ca02c3d6c2474548e6b7c124df7f52ed2c3166938",
+  "library_commit": "ea6f16b8bdb25722f2f266d3317fc67f860a9886",
+  "consumer": "verification/Batch48Consumer.lean",
+  "source_version": "2204.08709v3",
+  "dimensions": {
+    "math": {
+      "target": "The encoding resets the prior common chirality and uses an address bit to set the next directions of all walkers. The paper constructs a full QRAM lookup using directed graph operations and compares execution steps and resources.",
+      "boundary": "Eqs. (3.6)–(3.8) and (3.14), resetting and setting a chirality family. Starting from any common known Boolean label, the reset and fan-out model gives the desired address value on every walker label. With the same known parameters a second basis re-encoding undoes the update on arbitrary walker labels. Full controlled walk, layout, transfer and depth analysis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DirectedWalk22.common_chirality": {
+              "coverage": "restricted",
+              "note": "Starting from any common known Boolean label, the reset and fan-out model gives the desired address value on every walker label."
+            },
+            "QatlibQuantumCircuits.DirectedWalk22.reencode_twice": {
+              "coverage": "restricted",
+              "note": "With the same known parameters a second basis re-encoding undoes the update on arbitrary walker labels."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper constructs a full QRAM lookup using directed graph operations and compares execution steps and resources.",
+      "boundary": "Full controlled walk, layout, transfer and depth analysis. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The encoding resets the prior common chirality and uses an address bit to set the next directions of all walkers. The paper constructs a full QRAM lookup using directed graph operations and compares execution steps and resources.",
+      "boundary": "Eqs. (3.6)–(3.8) and (3.14), resetting and setting a chirality family. Starting from any common known Boolean label, the reset and fan-out model gives the desired address value on every walker label. With the same known parameters a second basis re-encoding undoes the update on arbitrary walker labels. Full controlled walk, layout, transfer and depth analysis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DirectedWalk22.common_chirality": {
+              "coverage": "restricted",
+              "note": "Starting from any common known Boolean label, the reset and fan-out model gives the desired address value on every walker label."
+            },
+            "QatlibQuantumCircuits.DirectedWalk22.reencode_twice": {
+              "coverage": "restricted",
+              "note": "With the same known parameters a second basis re-encoding undoes the update on arbitrary walker labels."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper constructs a full QRAM lookup using directed graph operations and compares execution steps and resources.",
+      "boundary": "Full controlled walk, layout, transfer and depth analysis. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

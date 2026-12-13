@@ -1,0 +1,81 @@
+{
+  "paper_id": "RippleCost24",
+  "source_sha256": "8feff06f0a0663903b3ed8a768fac6e44aa81beedda59ef1f780b4010b8896d5",
+  "library_commit": "ea6f16b8bdb25722f2f266d3317fc67f860a9886",
+  "consumer": "verification/Batch48Consumer.lean",
+  "source_version": "2401.17921v3",
+  "dimensions": {
+    "math": {
+      "target": "The compared ripple-carry designs have different T-count and CNOT-depth tradeoffs. The source implements the circuit families and establishes gate counts, depth and workspace characteristics.",
+      "boundary": "Table 1, §§3.1–3.2, two resource formulas. The integer T-count formulas are strictly ordered in favor of the §3.1 model exactly from width four onwards. At those widths the §3.1 model has strictly smaller T count and strictly larger CNOT depth. Gate decompositions, ripple adders and comparator circuits. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RippleCost24.t_count_crossover": {
+              "coverage": "restricted",
+              "note": "The integer T-count formulas are strictly ordered in favor of the §3.1 model exactly from width four onwards."
+            },
+            "QatlibQuantumCircuits.RippleCost24.gate_depth_tradeoff": {
+              "coverage": "restricted",
+              "note": "At those widths the §3.1 model has strictly smaller T count and strictly larger CNOT depth."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source implements the circuit families and establishes gate counts, depth and workspace characteristics.",
+      "boundary": "Gate decompositions, ripple adders and comparator circuits. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source implements the circuit families and establishes gate counts, depth and workspace characteristics.",
+      "boundary": "Gate decompositions, ripple adders and comparator circuits. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The compared ripple-carry designs have different T-count and CNOT-depth tradeoffs. The source implements the circuit families and establishes gate counts, depth and workspace characteristics.",
+      "boundary": "Table 1, §§3.1–3.2, two resource formulas. The integer T-count formulas are strictly ordered in favor of the §3.1 model exactly from width four onwards. At those widths the §3.1 model has strictly smaller T count and strictly larger CNOT depth. Gate decompositions, ripple adders and comparator circuits. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RippleCost24.t_count_crossover": {
+              "coverage": "restricted",
+              "note": "The integer T-count formulas are strictly ordered in favor of the §3.1 model exactly from width four onwards."
+            },
+            "QatlibQuantumCircuits.RippleCost24.gate_depth_tradeoff": {
+              "coverage": "restricted",
+              "note": "At those widths the §3.1 model has strictly smaller T count and strictly larger CNOT depth."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

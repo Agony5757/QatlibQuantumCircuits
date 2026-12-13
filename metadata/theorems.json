@@ -159,6 +159,38 @@
     "statement": "theorem correct_readout : ∀ (p a b : ℝ),\n  2 * p - 1 ≠ 0 →\n    QatlibQuantumCircuits.AdaptiveQprc23.xorMix (QatlibQuantumCircuits.AdaptiveQprc23.correction p)\n        (QatlibQuantumCircuits.AdaptiveQprc23.xorMix (p, 1 - p) (a, b)) =\n      (a, b)",
     "statement_sha256": "29437ed41d8e855540303e95d3316f3c62eb248927fc143feb975bddda19a7ab"
   },
+  "QatlibQuantumCircuits.AdaptiveQrom20.aggregate_bound": {
+    "file": "QatlibQuantumCircuits/Papers/AdaptiveQrom20/BoundAggregation.lean",
+    "module": "QatlibQuantumCircuits.Papers.AdaptiveQrom20.BoundAggregation",
+    "note": "The accumulated scalar expression satisfies the source's uniform\nbound whenever every round lies below a common capped argument.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AdaptiveQrom20"
+      }
+    ],
+    "statement": "theorem aggregate_bound : ∀ {I : Type u_1} (rounds : Finset I) (arg : I → ℝ) (cap : ℝ),\n  (∀ i ∈ rounds, 0 ≤ arg i) →\n    (∀ i ∈ rounds, arg i ≤ cap) → cap ≤ 1 → ∑ i ∈ rounds, (√(arg i) + arg i / 2) ≤ ↑rounds.card * (3 / 2 * √cap)",
+    "statement_sha256": "d101215b7ed54dabb504295bb169e846e74391951e82ff6484c1362bbefe7516"
+  },
+  "QatlibQuantumCircuits.AdaptiveQrom20.sqrt_dominates": {
+    "file": "QatlibQuantumCircuits/Papers/AdaptiveQrom20/BoundAggregation.lean",
+    "module": "QatlibQuantumCircuits.Papers.AdaptiveQrom20.BoundAggregation",
+    "note": "When its argument is a nonnegative probability mass at most one,\na scalar per-round contribution is at most three halves its square root.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AdaptiveQrom20"
+      }
+    ],
+    "statement": "theorem sqrt_dominates : ∀ (x : ℝ), 0 ≤ x → x ≤ 1 → √x + x / 2 ≤ 3 / 2 * √x",
+    "statement_sha256": "9df9d68470856dc58a5628eac9834db0db7776378a4e961584fb5f93c53d5e44"
+  },
   "QatlibQuantumCircuits.AdderAutoenc18.decode_identity": {
     "file": "QatlibQuantumCircuits/Papers/AdderAutoenc18/RetainedDecode.lean",
     "module": "QatlibQuantumCircuits.Papers.AdderAutoenc18.RetainedDecode",
@@ -654,6 +686,38 @@
     ],
     "statement": "theorem balanced_transfer_zero : ∀ {I : Type u_1} {V : Type u_2} [inst : Fintype I] [inst_1 : Fintype V] [DecidableEq V] {copies : ℕ}\n  (sample : I ≃ (V → ZMod 2) × Fin copies) {mask : V → ZMod 2},\n  mask ≠ 0 →\n    ∀ (entry : ℂ),\n      (∑ i, QatlibQuantumCircuits.GraphicalCss23.paritySign (mask ⬝ᵥ (sample i).1) * entry) / ↑(Fintype.card I) = 0",
     "statement_sha256": "e5fafb78f1c3e16b7bcf900147b25584ab1741a0c02b42d804b4d9cb369a0380"
+  },
+  "QatlibQuantumCircuits.BandedAdder23.tail_identity": {
+    "file": "QatlibQuantumCircuits/Papers/BandedAdder23/PhaseTail.lean",
+    "module": "QatlibQuantumCircuits.Papers.BandedAdder23.PhaseTail",
+    "note": "The total weight of a finite omitted band has the exact\ngeometric-series expression, even when the ratio equals one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BandedAdder23"
+      }
+    ],
+    "statement": "theorem tail_identity : ∀ (ratio : ℝ) (band omitted : ℕ),\n  (1 - ratio) * QatlibQuantumCircuits.BandedAdder23.tailWeights ratio band omitted =\n    ratio ^ (band + 1) * (1 - ratio ^ omitted)",
+    "statement_sha256": "8480b8925b1b8a9a4c9455ad679149f7c7163e7d3973363d4f5c06f35227144c"
+  },
+  "QatlibQuantumCircuits.BandedAdder23.tail_le": {
+    "file": "QatlibQuantumCircuits/Papers/BandedAdder23/PhaseTail.lean",
+    "module": "QatlibQuantumCircuits.Papers.BandedAdder23.PhaseTail",
+    "note": "For a nonnegative ratio below one, retaining more phase\npositions gives the geometric upper envelope of the omitted weight.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BandedAdder23"
+      }
+    ],
+    "statement": "theorem tail_le : ∀ (ratio : ℝ) (band omitted : ℕ),\n  0 ≤ ratio →\n    ratio < 1 → QatlibQuantumCircuits.BandedAdder23.tailWeights ratio band omitted ≤ ratio ^ (band + 1) / (1 - ratio)",
+    "statement_sha256": "b009356764408e95dd6b15826fbd3a29ffbd76cb547b0a5de0da58e9287c6335"
   },
   "QatlibQuantumCircuits.Barrier24.bounded_barrier_excursion": {
     "file": "QatlibQuantumCircuits/Papers/Barrier24/HybridInduction.lean",
@@ -2766,6 +2830,38 @@
     "statement": "theorem trace_gauge_power : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (g : (Matrix V V ℂ)ˣ) (transfer : Matrix V V ℂ)\n  (depth : ℕ), ((↑g * transfer * ↑g⁻¹) ^ depth).trace = (transfer ^ depth).trace",
     "statement_sha256": "74ebc8a897c7d09730350141711ec0c594c44992b5bfe250136210bf0a4093ef"
   },
+  "QatlibQuantumCircuits.DirectedWalk22.common_chirality": {
+    "file": "QatlibQuantumCircuits/Papers/DirectedWalk22/ResetChirality.lean",
+    "module": "QatlibQuantumCircuits.Papers.DirectedWalk22.ResetChirality",
+    "note": "If all walkers start in the known old chirality, the next address\nbit becomes their common new chirality.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DirectedWalk22"
+      }
+    ],
+    "statement": "theorem common_chirality : ∀ {I : Type u_1} (old next : Bool),\n  (QatlibQuantumCircuits.DirectedWalk22.reencode old next fun x => old) = (next, fun x => next)",
+    "statement_sha256": "34af73e851af600ca8470ae92cab34af7fa44c0d4587d2ba15cdb0d7e92a0cbf"
+  },
+  "QatlibQuantumCircuits.DirectedWalk22.reencode_twice": {
+    "file": "QatlibQuantumCircuits/Papers/DirectedWalk22/ResetChirality.lean",
+    "module": "QatlibQuantumCircuits.Papers.DirectedWalk22.ResetChirality",
+    "note": "Undoing the same encoder recovers any basis walker labels.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DirectedWalk22"
+      }
+    ],
+    "statement": "theorem reencode_twice : ∀ {I : Type u_1} (old next : Bool) (walkers : I → Bool),\n  QatlibQuantumCircuits.DirectedWalk22.reencode old next\n      (QatlibQuantumCircuits.DirectedWalk22.reencode old next walkers).2 =\n    (next, walkers)",
+    "statement_sha256": "b825038169bb7dcf99924eeac9ad1057495ec26fafd0058d70749d917dc8b334"
+  },
   "QatlibQuantumCircuits.DirtyT18.cancel_dirty": {
     "file": "QatlibQuantumCircuits/Papers/DirtyT18/DirtyLinear.lean",
     "module": "QatlibQuantumCircuits.Papers.DirtyT18.DirtyLinear",
@@ -4430,6 +4526,38 @@
     "statement": "theorem reverse_synthesizes : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V))\n  (A : Matrix V V (ZMod 2)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A = 1 →\n    QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse = A",
     "statement_sha256": "9c6d0d901a2eb53810fa842c1608203de7b84e0a7224df0b3742ba1f61c5c395"
   },
+  "QatlibQuantumCircuits.GridAdder10.decode_row": {
+    "file": "QatlibQuantumCircuits/Papers/GridAdder10/InterleavedLayout.lean",
+    "module": "QatlibQuantumCircuits.Papers.GridAdder10.InterleavedLayout",
+    "note": "From the column and physical row one can recover the input bit\nindex as well as the operand selector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GridAdder10"
+      }
+    ],
+    "statement": "theorem decode_row : ∀ (height index : ℕ) (secondOperand : Bool),\n  height * (QatlibQuantumCircuits.GridAdder10.coordinates height index).1 +\n        QatlibQuantumCircuits.GridAdder10.physicalRow height index secondOperand / 2 =\n      index ∧\n    QatlibQuantumCircuits.GridAdder10.physicalRow height index secondOperand % 2 = secondOperand.toNat",
+    "statement_sha256": "58c19d71b778b43e438753c43cbd643e9a918ee1cba6918a9fe392830d650020"
+  },
+  "QatlibQuantumCircuits.GridAdder10.paired_rows": {
+    "file": "QatlibQuantumCircuits/Papers/GridAdder10/InterleavedLayout.lean",
+    "module": "QatlibQuantumCircuits.Papers.GridAdder10.InterleavedLayout",
+    "note": "The operand rows for every bit pair are adjacent.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GridAdder10"
+      }
+    ],
+    "statement": "theorem paired_rows : ∀ (height index : ℕ),\n  QatlibQuantumCircuits.GridAdder10.physicalRow height index true =\n    QatlibQuantumCircuits.GridAdder10.physicalRow height index false + 1",
+    "statement_sha256": "bca331647c4b6470199e73b808f1c545edd18457e7ab92f442f4f36474f7033c"
+  },
   "QatlibQuantumCircuits.GroverEquiv24.miter_false_iff": {
     "file": "QatlibQuantumCircuits/Papers/GroverEquiv24/BooleanMiter.lean",
     "module": "QatlibQuantumCircuits.Papers.GroverEquiv24.BooleanMiter",
@@ -5917,6 +6045,38 @@
     ],
     "statement": "theorem identity_closure : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (A : Matrix ι ι ℂ),\n  QatlibQuantumCircuits.ModelCount25.closedWeight A 1 = A.trace",
     "statement_sha256": "4af0f9084ac2a6f8bee7bbc2f688944f2abec431b7a74d9a15c020a521c26105"
+  },
+  "QatlibQuantumCircuits.ModularMul18.correct_candidate": {
+    "file": "QatlibQuantumCircuits/Papers/ModularMul18/BarrettCorrection.lean",
+    "module": "QatlibQuantumCircuits.Papers.ModularMul18.BarrettCorrection",
+    "note": "The corrected remainder is exactly the Euclidean remainder in the\nsource's candidate interval.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ModularMul18"
+      }
+    ],
+    "statement": "theorem correct_candidate : ∀ (modulus candidate : ℤ),\n  0 ≤ candidate →\n    candidate < 2 * modulus → QatlibQuantumCircuits.ModularMul18.correctOnce modulus candidate = candidate % modulus",
+    "statement_sha256": "7b2a93acf3e3babff03204adaffa7d30425d2154a16e6f43cde00e6b288df652"
+  },
+  "QatlibQuantumCircuits.ModularMul18.corrected_product": {
+    "file": "QatlibQuantumCircuits/Papers/ModularMul18/BarrettCorrection.lean",
+    "module": "QatlibQuantumCircuits.Papers.ModularMul18.BarrettCorrection",
+    "note": "A bounded intermediate value obtained by subtracting a multiple\nof the modulus recovers exactly the original product residue.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ModularMul18"
+      }
+    ],
+    "statement": "theorem corrected_product : ∀ (modulus product approx : ℤ),\n  0 ≤ product - approx * modulus →\n    product - approx * modulus < 2 * modulus →\n      QatlibQuantumCircuits.ModularMul18.correctOnce modulus (product - approx * modulus) = product % modulus",
+    "statement_sha256": "63ba5d6143ad0a62f57cce44353f884b458e4a8642efb4fd0f18fac3a5eb677e"
   },
   "QatlibQuantumCircuits.MpoEquiv25.real_trace_eq_dim_iff": {
     "file": "QatlibQuantumCircuits/Papers/MpoEquiv25/MpoTraceCheck.lean",
@@ -9102,6 +9262,38 @@
     "statement": "theorem pauli_eigenvalue_from_anticommuting_weight : ∀ {I : Type u_1} [inst : Fintype I] (weight : I → ℝ) (flip : I → Bool),\n  ∑ j, weight j = 1 → (∑ j, if flip j = true then -weight j else weight j) = 1 - 2 * ∑ j with flip j = true, weight j",
     "statement_sha256": "0ca3c8c9f755b1b60c250372ea4048f25c26c75349ae41d8fb48e8f7436331ae"
   },
+  "QatlibQuantumCircuits.RippleCost24.gate_depth_tradeoff": {
+    "file": "QatlibQuantumCircuits/Papers/RippleCost24/DesignTradeoff.lean",
+    "module": "QatlibQuantumCircuits.Papers.RippleCost24.DesignTradeoff",
+    "note": "At widths at least four the T improvement trades against greater CNOT depth.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RippleCost24"
+      }
+    ],
+    "statement": "theorem gate_depth_tradeoff : ∀ (n : ℤ),\n  4 ≤ n →\n    QatlibQuantumCircuits.RippleCost24.tCount31 n < QatlibQuantumCircuits.RippleCost24.tCount32 n ∧\n      QatlibQuantumCircuits.RippleCost24.cxDepth32 n < QatlibQuantumCircuits.RippleCost24.cxDepth31 n",
+    "statement_sha256": "df04b41308a79c526e8dee5390b9cc1c104dc4f7f8f9ab2f4ed674610dd55880"
+  },
+  "QatlibQuantumCircuits.RippleCost24.t_count_crossover": {
+    "file": "QatlibQuantumCircuits/Papers/RippleCost24/DesignTradeoff.lean",
+    "module": "QatlibQuantumCircuits.Papers.RippleCost24.DesignTradeoff",
+    "note": "The first design uses fewer T gates at integer widths at least four.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RippleCost24"
+      }
+    ],
+    "statement": "theorem t_count_crossover : ∀ (n : ℤ), QatlibQuantumCircuits.RippleCost24.tCount31 n < QatlibQuantumCircuits.RippleCost24.tCount32 n ↔ 4 ≤ n",
+    "statement_sha256": "d88ac3313d536a29032a59fb2ebaa5f91b851025ce2286807435cfd1f33cf3b9"
+  },
   "QatlibQuantumCircuits.RlGates25.incumbent_le_seen": {
     "file": "QatlibQuantumCircuits/Papers/RlGates25/RewardSelection.lean",
     "module": "QatlibQuantumCircuits.Papers.RlGates25.RewardSelection",
@@ -10350,6 +10542,38 @@
     "statement": "theorem graph_actions_commute : ∀ {V : Type u_1} [inst : DecidableEq V] [inst_1 : Fintype V] (graph : SimpleGraph V) (u v : V) (state : (V → Bool) → ℂ),\n  QatlibQuantumCircuits.StabilizerZx14.graphAction graph u\n      (QatlibQuantumCircuits.StabilizerZx14.graphAction graph v state) =\n    QatlibQuantumCircuits.StabilizerZx14.graphAction graph v\n      (QatlibQuantumCircuits.StabilizerZx14.graphAction graph u state)",
     "statement_sha256": "4d712c0bfd73ab81eb29d3e98f379eeacffc3dbc1249a76659c9c7c2a2be2927"
   },
+  "QatlibQuantumCircuits.StateTransfer16.contrast_attenuation": {
+    "file": "QatlibQuantumCircuits/Papers/StateTransfer16/PolarizationPopulations.lean",
+    "module": "QatlibQuantumCircuits.Papers.StateTransfer16.PolarizationPopulations",
+    "note": "The horizontal–vertical population contrast is attenuated by the\nsurvival factor of the input polarization.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StateTransfer16"
+      }
+    ],
+    "statement": "theorem contrast_attenuation : ∀ (p v h k : ℝ),\n  (QatlibQuantumCircuits.StateTransfer16.diagonal p v h k).2.1 -\n      (QatlibQuantumCircuits.StateTransfer16.diagonal p v h k).2.2 =\n    (1 - p) * (h - k)",
+    "statement_sha256": "5fbba8f743ffd85a4d504b168d417baca72c751f8be9d1b8c5cfd94926b9a76d"
+  },
+  "QatlibQuantumCircuits.StateTransfer16.population_preserved": {
+    "file": "QatlibQuantumCircuits/Papers/StateTransfer16/PolarizationPopulations.lean",
+    "module": "QatlibQuantumCircuits.Papers.StateTransfer16.PolarizationPopulations",
+    "note": "The vacuum term is unchanged and total single-photon population\nis conserved by symmetrically redistributing the depolarized mass.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StateTransfer16"
+      }
+    ],
+    "statement": "theorem population_preserved : ∀ (p v h k : ℝ),\n  (QatlibQuantumCircuits.StateTransfer16.diagonal p v h k).1 = v ∧\n    (QatlibQuantumCircuits.StateTransfer16.diagonal p v h k).2.1 +\n        (QatlibQuantumCircuits.StateTransfer16.diagonal p v h k).2.2 =\n      h + k",
+    "statement_sha256": "a3a3a4d2d6eaefaac5103bca76b9f02847df5f29200ef4b0475d54988df5c2d2"
+  },
   "QatlibQuantumCircuits.SteaneRc23.coherent_pair_sum": {
     "file": "QatlibQuantumCircuits/Papers/SteaneRc23/CoherentPair.lean",
     "module": "QatlibQuantumCircuits.Papers.SteaneRc23.CoherentPair",
@@ -11213,6 +11437,38 @@
     ],
     "statement": "theorem centered_trace_zero : ∀ {V : Type u_1} [inst : Fintype V] [Nonempty V] [inst_2 : DecidableEq V] (ρ : Matrix V V ℂ),\n  ρ.trace = 1 → (ρ - (↑(Fintype.card V))⁻¹ • 1).trace = 0",
     "statement_sha256": "0718c2598a9a0e4105f8a3894ce161724b92064b8cc668ec5dc97b70a4f68ee3"
+  },
+  "QatlibQuantumCircuits.VentAdder25.carry_phase_kickback": {
+    "file": "QatlibQuantumCircuits/Papers/VentAdder25/CarryPhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.VentAdder25.CarryPhase",
+    "note": "Two interleaved phase flips and carry-controlled XORs implement\na phase on the control while restoring the arbitrary target bit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "VentAdder25"
+      }
+    ],
+    "statement": "theorem carry_phase_kickback : ∀ (carry target : Bool),\n  (target ^^ carry ^^ carry,\n      QatlibQuantumCircuits.VentAdder25.signBit target * QatlibQuantumCircuits.VentAdder25.signBit (target ^^ carry)) =\n    (target, QatlibQuantumCircuits.VentAdder25.signBit carry)",
+    "statement_sha256": "1240f2ebdc64b457a42525043855ccb5f2f3de4224e62eb843c77a21afd6d640"
+  },
+  "QatlibQuantumCircuits.VentAdder25.vent_correction": {
+    "file": "QatlibQuantumCircuits/Papers/VentAdder25/CarryPhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.VentAdder25.CarryPhase",
+    "note": "The same conditional phase corrects the one-bit measurement phase\nfor both measurement outcomes and either carry.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "VentAdder25"
+      }
+    ],
+    "statement": "theorem vent_correction : ∀ (negativeOutcome carry : Bool),\n  QatlibQuantumCircuits.VentAdder25.ventPhase negativeOutcome carry *\n      QatlibQuantumCircuits.VentAdder25.ventPhase negativeOutcome carry =\n    1",
+    "statement_sha256": "c836c57bfbc56c15d4e4edc4d3dcd4e12e63f1e4bc78db9347b9a13d4f884d07"
   },
   "QatlibQuantumCircuits.VirtualQram23.decode_page_offset": {
     "file": "QatlibQuantumCircuits/Papers/VirtualQram23/PagedAddresses.lean",

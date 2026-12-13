@@ -1,0 +1,110 @@
+{
+  "id": "StateTransfer16",
+  "cite_key": "StateTransfer16",
+  "title": "Protected State Transfer via an Approximate Quantum Adder",
+  "authors": [
+    "G. Gatti",
+    "D. Barberena",
+    "M. Sanz",
+    "E. Solano"
+  ],
+  "year": "2016",
+  "arxiv_id": "1612.02303",
+  "doi": "10.1038/s41598-017-06425-3",
+  "summary": "Uses an approximate optical quantum adder to protect transfer against polarization noise.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1612.02303v1",
+    "version": "v1",
+    "sha256": "64d5aa28df71505811de8b540ae41a01d3390db74f39d89bf3014d70705500a2"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Protected transfer, diagonal of the depolarizing state",
+      "statement": "The modeled depolarizing channel redistributes the single-photon population symmetrically while retaining the vacuum population.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Optical setup, successful recovery and decoherence analysis",
+      "statement": "The source models vacuum and single-photon branches, extends to full density matrices, and examines optical recovery and success resources.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.StateTransfer16.population_preserved",
+      "claims": [
+        "c001"
+      ],
+      "note": "The displayed diagonal model leaves the vacuum weight and total one-photon population unchanged."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.StateTransfer16.contrast_attenuation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Subtracting the two final polarization weights gives exactly the old contrast times one minus the error parameter."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The modeled depolarizing channel redistributes the single-photon population symmetrically while retaining the vacuum population. The source models vacuum and single-photon branches, extends to full density matrices, and examines optical recovery and success resources.",
+      "boundary": "Protected transfer, diagonal of the depolarizing state. The displayed diagonal model leaves the vacuum weight and total one-photon population unchanged. Subtracting the two final polarization weights gives exactly the old contrast times one minus the error parameter. Optical setup, successful recovery and decoherence analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.StateTransfer16.contrast_attenuation",
+          "coverage": "restricted",
+          "note": "Subtracting the two final polarization weights gives exactly the old contrast times one minus the error parameter."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.StateTransfer16.population_preserved",
+          "coverage": "restricted",
+          "note": "The displayed diagonal model leaves the vacuum weight and total one-photon population unchanged."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper analyzes finite optical state-transfer operations and modelled noise without an asymptotic circuit-scaling target."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The modeled depolarizing channel redistributes the single-photon population symmetrically while retaining the vacuum population. The source models vacuum and single-photon branches, extends to full density matrices, and examines optical recovery and success resources.",
+      "boundary": "Protected transfer, diagonal of the depolarizing state. The displayed diagonal model leaves the vacuum weight and total one-photon population unchanged. Subtracting the two final polarization weights gives exactly the old contrast times one minus the error parameter. Optical setup, successful recovery and decoherence analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.StateTransfer16.contrast_attenuation",
+          "coverage": "restricted",
+          "note": "Subtracting the two final polarization weights gives exactly the old contrast times one minus the error parameter."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.StateTransfer16.population_preserved",
+          "coverage": "restricted",
+          "note": "The displayed diagonal model leaves the vacuum weight and total one-photon population unchanged."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source models vacuum and single-photon branches, extends to full density matrices, and examines optical recovery and success resources.",
+      "boundary": "Optical setup, successful recovery and decoherence analysis. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ea6f16b8bdb25722f2f266d3317fc67f860a9886"
+  }
+}

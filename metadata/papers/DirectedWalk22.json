@@ -1,0 +1,111 @@
+{
+  "id": "DirectedWalk22",
+  "cite_key": "DirectedWalk22",
+  "title": "Two-level Quantum Walkers on Directed Graphs II: An Application to qRAM",
+  "authors": [
+    "Ryo Asaka",
+    "Kazumitsu Sakai",
+    "Ryoko Yahagi"
+  ],
+  "year": "2022",
+  "arxiv_id": "2204.08709",
+  "doi": "10.1103/physreva.107.022416",
+  "summary": "Implements quantum random access memory using directed quantum walkers.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2204.08709v3",
+    "version": "v3",
+    "sha256": "e0b6aad08a3c5e32c1e7374ca02c3d6c2474548e6b7c124df7f52ed2c3166938"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (3.6)–(3.8) and (3.14), resetting and setting a chirality family",
+      "statement": "The encoding resets the prior common chirality and uses an address bit to set the next directions of all walkers.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Full controlled walk, layout, transfer and depth analysis",
+      "statement": "The paper constructs a full QRAM lookup using directed graph operations and compares execution steps and resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DirectedWalk22.common_chirality",
+      "claims": [
+        "c001"
+      ],
+      "note": "Starting from any common known Boolean label, the reset and fan-out model gives the desired address value on every walker label."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.DirectedWalk22.reencode_twice",
+      "claims": [
+        "c001"
+      ],
+      "note": "With the same known parameters a second basis re-encoding undoes the update on arbitrary walker labels."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The encoding resets the prior common chirality and uses an address bit to set the next directions of all walkers. The paper constructs a full QRAM lookup using directed graph operations and compares execution steps and resources.",
+      "boundary": "Eqs. (3.6)–(3.8) and (3.14), resetting and setting a chirality family. Starting from any common known Boolean label, the reset and fan-out model gives the desired address value on every walker label. With the same known parameters a second basis re-encoding undoes the update on arbitrary walker labels. Full controlled walk, layout, transfer and depth analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DirectedWalk22.common_chirality",
+          "coverage": "restricted",
+          "note": "Starting from any common known Boolean label, the reset and fan-out model gives the desired address value on every walker label."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DirectedWalk22.reencode_twice",
+          "coverage": "restricted",
+          "note": "With the same known parameters a second basis re-encoding undoes the update on arbitrary walker labels."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper constructs a full QRAM lookup using directed graph operations and compares execution steps and resources.",
+      "boundary": "Full controlled walk, layout, transfer and depth analysis. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The encoding resets the prior common chirality and uses an address bit to set the next directions of all walkers. The paper constructs a full QRAM lookup using directed graph operations and compares execution steps and resources.",
+      "boundary": "Eqs. (3.6)–(3.8) and (3.14), resetting and setting a chirality family. Starting from any common known Boolean label, the reset and fan-out model gives the desired address value on every walker label. With the same known parameters a second basis re-encoding undoes the update on arbitrary walker labels. Full controlled walk, layout, transfer and depth analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DirectedWalk22.common_chirality",
+          "coverage": "restricted",
+          "note": "Starting from any common known Boolean label, the reset and fan-out model gives the desired address value on every walker label."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DirectedWalk22.reencode_twice",
+          "coverage": "restricted",
+          "note": "With the same known parameters a second basis re-encoding undoes the update on arbitrary walker labels."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper constructs a full QRAM lookup using directed graph operations and compares execution steps and resources.",
+      "boundary": "Full controlled walk, layout, transfer and depth analysis. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ea6f16b8bdb25722f2f266d3317fc67f860a9886"
+  }
+}
