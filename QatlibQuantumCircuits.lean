@@ -18,6 +18,7 @@ public import QatlibQuantumCircuits.Papers.AncillaCT12.ControlledError
 public import QatlibQuantumCircuits.Papers.AncillaFree25.SpectralGap
 public import QatlibQuantumCircuits.Papers.ApproxAdder16.ReducedFidelity
 public import QatlibQuantumCircuits.Papers.ApproxDiag24.PhaseOmission
+public import QatlibQuantumCircuits.Papers.ApproxQram22.HammingAccounting
 public import QatlibQuantumCircuits.Papers.ApproxRb18.PrefixVariation
 public import QatlibQuantumCircuits.Papers.ArithSurvey24.QftPairCost
 public import QatlibQuantumCircuits.Papers.AtomArrayRb23.SurvivalReadout
@@ -32,6 +33,7 @@ public import QatlibQuantumCircuits.Papers.BlindRb25.EqualRateMemory
 public import QatlibQuantumCircuits.Papers.BlockZxz15.XGroup
 public import QatlibQuantumCircuits.Papers.BoxGate23.SineReflection
 public import QatlibQuantumCircuits.Papers.BraidedComp20.TwoTargetCnot
+public import QatlibQuantumCircuits.Papers.BucketNoise15.PathProbabilities
 public import QatlibQuantumCircuits.Papers.BucketQram25.LookupBasis
 public import QatlibQuantumCircuits.Papers.CartanQsd08.SquareFactor
 public import QatlibQuantumCircuits.Papers.CartanRec25.CartanSquare
@@ -42,6 +44,7 @@ public import QatlibQuantumCircuits.Papers.ChannelSk13.DilationError
 public import QatlibQuantumCircuits.Papers.CharGates11.PrefixCoordinates
 public import QatlibQuantumCircuits.Papers.CharRb19.WeightedTrace
 public import QatlibQuantumCircuits.Papers.CharacterRb21.OrderTwoProjectors
+public import QatlibQuantumCircuits.Papers.CircuitDb19.PostselectionMass
 public import QatlibQuantumCircuits.Papers.CircuitRb18.CenteredFidelity
 public import QatlibQuantumCircuits.Papers.CircuitReuse24.VarianceOptimum
 public import QatlibQuantumCircuits.Papers.CliffAgent24.GateCharge
@@ -87,6 +90,7 @@ public import QatlibQuantumCircuits.Papers.DirectRb19.PauliIncidence
 public import QatlibQuantumCircuits.Papers.DirectTheory25.GaugePowers
 public import QatlibQuantumCircuits.Papers.DirtyT18.DirtyLinear
 public import QatlibQuantumCircuits.Papers.DistribSynth25.ProbabilityRank
+public import QatlibQuantumCircuits.Papers.DraperCla04.WordArithmetic
 public import QatlibQuantumCircuits.Papers.DriftRb15.MixedDecay
 public import QatlibQuantumCircuits.Papers.DynCorrRb19.SharedWalk
 public import QatlibQuantumCircuits.Papers.DynamicAz25.BranchCorrection
@@ -103,12 +107,15 @@ public import QatlibQuantumCircuits.Papers.ExactMulti12.FirstColumn
 public import QatlibQuantumCircuits.Papers.ExactSingle12.EntryRing
 public import QatlibQuantumCircuits.Papers.ExhaustZx25.BoundedRewrite
 public import QatlibQuantumCircuits.Papers.ExponentMul23.PairProducts
+public import QatlibQuantumCircuits.Papers.ExtendedQram24.DelayedXFrame
 public import QatlibQuantumCircuits.Papers.Fallback14.ExpectedCost
+public import QatlibQuantumCircuits.Papers.FanoutAdder09.BasisFanout
 public import QatlibQuantumCircuits.Papers.FastEquiv10.ReversibleMiter
 public import QatlibQuantumCircuits.Papers.FatTree25.PipelineSlots
 public import QatlibQuantumCircuits.Papers.FaultTolZx24.ParityWebs
 public import QatlibQuantumCircuits.Papers.FaultTolerant19.SequentialCost
 public import QatlibQuantumCircuits.Papers.FaultZx26.WeightedFaults
+public import QatlibQuantumCircuits.Papers.FaultyTowers24.FlagMask
 public import QatlibQuantumCircuits.Papers.FermionJw26.TwoOrbitalSigns
 public import QatlibQuantumCircuits.Papers.FermionZx25.FermionParity
 public import QatlibQuantumCircuits.Papers.FewBasis17.FinitePathAmplitude
@@ -183,6 +190,7 @@ public import QatlibQuantumCircuits.Papers.MultiMode25.SignedColumns
 public import QatlibQuantumCircuits.Papers.MultiPhase24.SubsetParities
 public import QatlibQuantumCircuits.Papers.MultiQubitRb12.InterleavedRate
 public import QatlibQuantumCircuits.Papers.MultiQudit15.ControlledZ
+public import QatlibQuantumCircuits.Papers.NativeQram23.SwapPhases
 public import QatlibQuantumCircuits.Papers.NearOptimal18.HadamardEuler
 public import QatlibQuantumCircuits.Papers.NeuralPhase25.SquaredMean
 public import QatlibQuantumCircuits.Papers.NisqQcla21.TCountDifference

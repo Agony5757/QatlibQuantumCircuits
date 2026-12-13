@@ -1,0 +1,81 @@
+{
+  "paper_id": "ExtendedQram24",
+  "source_sha256": "0d36e67e3201bb7a90754946603ac3ee6754d1208a19efcc7c0d29fdd3f038b8",
+  "library_commit": "4064c5aef0235f471590324b01d55c855e139501",
+  "consumer": "verification/Batch44Consumer.lean",
+  "source_version": "2412.10318v2",
+  "dimensions": {
+    "math": {
+      "target": "An input X frame can be tracked along a known logical routing branch until it is corrected. The paper derives extended noise bounds and discusses the correctable Pauli operations in two- and three-level architectures.",
+      "boundary": "§IV, branchwise delayed Pauli correction. For a fixed Boolean control the controlled swap sends a single-wire X correction to exactly its routed destination. Applying the corresponding X after the selected branch recovers the ideal basis routing. General error channels, scaling and delayed twirling protocol. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ExtendedQram24.route_x_frame": {
+              "coverage": "restricted",
+              "note": "For a fixed Boolean control the controlled swap sends a single-wire X correction to exactly its routed destination."
+            },
+            "QatlibQuantumCircuits.ExtendedQram24.delayed_frame_cancels": {
+              "coverage": "restricted",
+              "note": "Applying the corresponding X after the selected branch recovers the ideal basis routing."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper derives extended noise bounds and discusses the correctable Pauli operations in two- and three-level architectures.",
+      "boundary": "General error channels, scaling and delayed twirling protocol. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "An input X frame can be tracked along a known logical routing branch until it is corrected. The paper derives extended noise bounds and discusses the correctable Pauli operations in two- and three-level architectures.",
+      "boundary": "§IV, branchwise delayed Pauli correction. For a fixed Boolean control the controlled swap sends a single-wire X correction to exactly its routed destination. Applying the corresponding X after the selected branch recovers the ideal basis routing. General error channels, scaling and delayed twirling protocol. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ExtendedQram24.route_x_frame": {
+              "coverage": "restricted",
+              "note": "For a fixed Boolean control the controlled swap sends a single-wire X correction to exactly its routed destination."
+            },
+            "QatlibQuantumCircuits.ExtendedQram24.delayed_frame_cancels": {
+              "coverage": "restricted",
+              "note": "Applying the corresponding X after the selected branch recovers the ideal basis routing."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper derives extended noise bounds and discusses the correctable Pauli operations in two- and three-level architectures.",
+      "boundary": "General error channels, scaling and delayed twirling protocol. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

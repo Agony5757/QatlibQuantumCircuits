@@ -1,0 +1,110 @@
+{
+  "id": "ExtendedQram24",
+  "cite_key": "ExtendedQram24",
+  "title": "Analysis and Suppression of Errors in Quantum Random Access Memory under Extended Noise Models",
+  "authors": [
+    "Rohan Mehta",
+    "Gideon Lee",
+    "Liang Jiang"
+  ],
+  "year": "2024",
+  "arxiv_id": "2412.10318",
+  "summary": "Extends bucket-brigade QRAM error analysis and studies delayed Pauli twirling.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2412.10318v2",
+    "version": "v2",
+    "sha256": "0d36e67e3201bb7a90754946603ac3ee6754d1208a19efcc7c0d29fdd3f038b8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV, branchwise delayed Pauli correction",
+      "statement": "An input X frame can be tracked along a known logical routing branch until it is corrected.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "General error channels, scaling and delayed twirling protocol",
+      "statement": "The paper derives extended noise bounds and discusses the correctable Pauli operations in two- and three-level architectures.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ExtendedQram24.route_x_frame",
+      "claims": [
+        "c001"
+      ],
+      "note": "For a fixed Boolean control the controlled swap sends a single-wire X correction to exactly its routed destination."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ExtendedQram24.delayed_frame_cancels",
+      "claims": [
+        "c001"
+      ],
+      "note": "Applying the corresponding X after the selected branch recovers the ideal basis routing."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "An input X frame can be tracked along a known logical routing branch until it is corrected. The paper derives extended noise bounds and discusses the correctable Pauli operations in two- and three-level architectures.",
+      "boundary": "§IV, branchwise delayed Pauli correction. For a fixed Boolean control the controlled swap sends a single-wire X correction to exactly its routed destination. Applying the corresponding X after the selected branch recovers the ideal basis routing. General error channels, scaling and delayed twirling protocol. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ExtendedQram24.delayed_frame_cancels",
+          "coverage": "restricted",
+          "note": "Applying the corresponding X after the selected branch recovers the ideal basis routing."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ExtendedQram24.route_x_frame",
+          "coverage": "restricted",
+          "note": "For a fixed Boolean control the controlled swap sends a single-wire X correction to exactly its routed destination."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper derives extended noise bounds and discusses the correctable Pauli operations in two- and three-level architectures.",
+      "boundary": "General error channels, scaling and delayed twirling protocol. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "An input X frame can be tracked along a known logical routing branch until it is corrected. The paper derives extended noise bounds and discusses the correctable Pauli operations in two- and three-level architectures.",
+      "boundary": "§IV, branchwise delayed Pauli correction. For a fixed Boolean control the controlled swap sends a single-wire X correction to exactly its routed destination. Applying the corresponding X after the selected branch recovers the ideal basis routing. General error channels, scaling and delayed twirling protocol. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ExtendedQram24.delayed_frame_cancels",
+          "coverage": "restricted",
+          "note": "Applying the corresponding X after the selected branch recovers the ideal basis routing."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ExtendedQram24.route_x_frame",
+          "coverage": "restricted",
+          "note": "For a fixed Boolean control the controlled swap sends a single-wire X correction to exactly its routed destination."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper derives extended noise bounds and discusses the correctable Pauli operations in two- and three-level architectures.",
+      "boundary": "General error channels, scaling and delayed twirling protocol. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "4064c5aef0235f471590324b01d55c855e139501"
+  }
+}

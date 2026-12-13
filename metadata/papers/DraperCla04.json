@@ -1,0 +1,112 @@
+{
+  "id": "DraperCla04",
+  "cite_key": "DraperCla04",
+  "title": "A logarithmic-depth quantum carry-lookahead adder",
+  "authors": [
+    "Thomas G. Draper",
+    "Samuel A. Kutin",
+    "Eric M. Rains",
+    "Krysta M. Svore"
+  ],
+  "year": "2004",
+  "arxiv_id": "quant-ph/0406142",
+  "doi": "10.26421/QIC6.4-5-4",
+  "summary": "Constructs quantum carry-lookahead circuits using interval carry status.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/0406142v1",
+    "version": "v1",
+    "sha256": "30b68cc62c73e5aa6e4d59a6c3cf3c582fb62420f8bde420de142506a2bb11d6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.2, carry status and binary output with high carry",
+      "statement": "Each pair of input bits kills, generates or propagates the incoming carry, and the carry bits determine the exact sum.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Quantum parallel lookahead, variants and resources",
+      "statement": "The paper implements prefix networks with workspace cleanup, derives depth and size and constructs modular variants.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DraperCla04.carry_status",
+      "claims": [
+        "c001"
+      ],
+      "note": "The generate and propagate block interface gives all the source's single-bit status actions."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.DraperCla04.sum_word_exact",
+      "claims": [
+        "c001"
+      ],
+      "note": "For arbitrary finite least-significant-first operand columns, recursively reading the sum and its high carry gives the exact natural-number addition for either initial carry."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Each pair of input bits kills, generates or propagates the incoming carry, and the carry bits determine the exact sum. The paper implements prefix networks with workspace cleanup, derives depth and size and constructs modular variants.",
+      "boundary": "§2.2, carry status and binary output with high carry. The generate and propagate block interface gives all the source's single-bit status actions. For arbitrary finite least-significant-first operand columns, recursively reading the sum and its high carry gives the exact natural-number addition for either initial carry. Quantum parallel lookahead, variants and resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DraperCla04.carry_status",
+          "coverage": "restricted",
+          "note": "The generate and propagate block interface gives all the source's single-bit status actions."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DraperCla04.sum_word_exact",
+          "coverage": "restricted",
+          "note": "For arbitrary finite least-significant-first operand columns, recursively reading the sum and its high carry gives the exact natural-number addition for either initial carry."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper implements prefix networks with workspace cleanup, derives depth and size and constructs modular variants.",
+      "boundary": "Quantum parallel lookahead, variants and resources. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Each pair of input bits kills, generates or propagates the incoming carry, and the carry bits determine the exact sum. The paper implements prefix networks with workspace cleanup, derives depth and size and constructs modular variants.",
+      "boundary": "§2.2, carry status and binary output with high carry. The generate and propagate block interface gives all the source's single-bit status actions. For arbitrary finite least-significant-first operand columns, recursively reading the sum and its high carry gives the exact natural-number addition for either initial carry. Quantum parallel lookahead, variants and resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DraperCla04.carry_status",
+          "coverage": "restricted",
+          "note": "The generate and propagate block interface gives all the source's single-bit status actions."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DraperCla04.sum_word_exact",
+          "coverage": "restricted",
+          "note": "For arbitrary finite least-significant-first operand columns, recursively reading the sum and its high carry gives the exact natural-number addition for either initial carry."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper implements prefix networks with workspace cleanup, derives depth and size and constructs modular variants.",
+      "boundary": "Quantum parallel lookahead, variants and resources. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "4064c5aef0235f471590324b01d55c855e139501"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "FanoutAdder09",
+  "source_sha256": "c885a3b32a311255bd43c57fda98ecc4b93acb24daa26771a283685ed3f23a20",
+  "library_commit": "4064c5aef0235f471590324b01d55c855e139501",
+  "consumer": "verification/Batch44Consumer.lean",
+  "source_version": "0910.2530v1",
+  "dimensions": {
+    "math": {
+      "target": "A fan-out gate retains a computational-basis source and copies it into clean targets. The paper derives several adder families and compares resource bounds with different allowed fan-out and ancilla assumptions.",
+      "boundary": "Introduction, computational-basis fan-out. For every index type the basis update puts exactly the same source bit in every initially zero target. The same simultaneous XOR update is reversible for arbitrary starting targets. Adder implementations, circuit widths, and depth–size tradeoffs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FanoutAdder09.clean_fanout": {
+              "coverage": "restricted",
+              "note": "For every index type the basis update puts exactly the same source bit in every initially zero target."
+            },
+            "QatlibQuantumCircuits.FanoutAdder09.fanout_involutive": {
+              "coverage": "restricted",
+              "note": "The same simultaneous XOR update is reversible for arbitrary starting targets."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper derives several adder families and compares resource bounds with different allowed fan-out and ancilla assumptions.",
+      "boundary": "Adder implementations, circuit widths, and depth–size tradeoffs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A fan-out gate retains a computational-basis source and copies it into clean targets. The paper derives several adder families and compares resource bounds with different allowed fan-out and ancilla assumptions.",
+      "boundary": "Introduction, computational-basis fan-out. For every index type the basis update puts exactly the same source bit in every initially zero target. The same simultaneous XOR update is reversible for arbitrary starting targets. Adder implementations, circuit widths, and depth–size tradeoffs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FanoutAdder09.clean_fanout": {
+              "coverage": "restricted",
+              "note": "For every index type the basis update puts exactly the same source bit in every initially zero target."
+            },
+            "QatlibQuantumCircuits.FanoutAdder09.fanout_involutive": {
+              "coverage": "restricted",
+              "note": "The same simultaneous XOR update is reversible for arbitrary starting targets."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper derives several adder families and compares resource bounds with different allowed fan-out and ancilla assumptions.",
+      "boundary": "Adder implementations, circuit widths, and depth–size tradeoffs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

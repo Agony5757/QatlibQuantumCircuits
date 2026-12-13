@@ -1,0 +1,81 @@
+{
+  "paper_id": "NativeQram23",
+  "source_sha256": "1053013e4a88468125aa48266a741422147df3fc4a729739a9f768435d7100e6",
+  "library_commit": "4064c5aef0235f471590324b01d55c855e139501",
+  "consumer": "verification/Batch44Consumer.lean",
+  "source_version": "2306.10250v2",
+  "dimensions": {
+    "math": {
+      "target": "An iSCZ yields SWAP with two local S-adjoint phase corrections applied before or after it. The source decomposes controlled routing swaps, maps physical gates and analyzes scaling, hardware implementation and performance.",
+      "boundary": "Eqs. (3)–(5), cancellation of native swap phase. The exact complex iSCZ basis phase cancels with the two inverse S phases on every pair of input bits. The same product cancels when inverse S phases are evaluated on the swapped output order. Controlled operations, full design and experimental resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NativeQram23.correct_before": {
+              "coverage": "restricted",
+              "note": "The exact complex iSCZ basis phase cancels with the two inverse S phases on every pair of input bits."
+            },
+            "QatlibQuantumCircuits.NativeQram23.correct_after": {
+              "coverage": "restricted",
+              "note": "The same product cancels when inverse S phases are evaluated on the swapped output order."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source decomposes controlled routing swaps, maps physical gates and analyzes scaling, hardware implementation and performance.",
+      "boundary": "Controlled operations, full design and experimental resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "An iSCZ yields SWAP with two local S-adjoint phase corrections applied before or after it. The source decomposes controlled routing swaps, maps physical gates and analyzes scaling, hardware implementation and performance.",
+      "boundary": "Eqs. (3)–(5), cancellation of native swap phase. The exact complex iSCZ basis phase cancels with the two inverse S phases on every pair of input bits. The same product cancels when inverse S phases are evaluated on the swapped output order. Controlled operations, full design and experimental resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NativeQram23.correct_before": {
+              "coverage": "restricted",
+              "note": "The exact complex iSCZ basis phase cancels with the two inverse S phases on every pair of input bits."
+            },
+            "QatlibQuantumCircuits.NativeQram23.correct_after": {
+              "coverage": "restricted",
+              "note": "The same product cancels when inverse S phases are evaluated on the swapped output order."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source decomposes controlled routing swaps, maps physical gates and analyzes scaling, hardware implementation and performance.",
+      "boundary": "Controlled operations, full design and experimental resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
