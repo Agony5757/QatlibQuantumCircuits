@@ -1,0 +1,111 @@
+{
+  "id": "RadixCla23",
+  "cite_key": "RadixCla23",
+  "title": "A Higher Radix Architecture for Quantum Carry-lookahead Adder",
+  "authors": [
+    "Siyi Wang",
+    "Anubhab Baksi",
+    "Anupam Chattopadhyay"
+  ],
+  "year": "2023",
+  "arxiv_id": "2304.02921",
+  "doi": "10.1038/s41598-023-41122-4",
+  "summary": "Groups a carry-lookahead network into higher radix blocks and compares the resource trade-offs.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2304.02921v2",
+    "version": "v2",
+    "sha256": "b2e073f57a7ea4ab46a1ad3712381f8d490cf250d3f5353ad33d78978df9148b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.2, Eqs. (4)–(7), grouping generate and propagate pairs",
+      "statement": "Higher radix blocks combine lower-level generate and propagate bits with the same operation.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Higher radix adder implementations and T resources",
+      "statement": "The full architectures implement the propagate circuits using multiple controlled gates, compare T depth and count, and select resource trade-offs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RadixCla23.summarize_append",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concatenating any two carry-block lists has the carry pair computed from their two individual summaries."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RadixCla23.summarize_groups",
+      "claims": [
+        "c001"
+      ],
+      "note": "For every finite partition into blocks the flattened summary equals the summary of grouped pairs."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Higher radix blocks combine lower-level generate and propagate bits with the same operation. The full architectures implement the propagate circuits using multiple controlled gates, compare T depth and count, and select resource trade-offs.",
+      "boundary": "§3.2, Eqs. (4)–(7), grouping generate and propagate pairs. Concatenating any two carry-block lists has the carry pair computed from their two individual summaries. For every finite partition into blocks the flattened summary equals the summary of grouped pairs. Higher radix adder implementations and T resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RadixCla23.summarize_append",
+          "coverage": "restricted",
+          "note": "Concatenating any two carry-block lists has the carry pair computed from their two individual summaries."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RadixCla23.summarize_groups",
+          "coverage": "restricted",
+          "note": "For every finite partition into blocks the flattened summary equals the summary of grouped pairs."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The full architectures implement the propagate circuits using multiple controlled gates, compare T depth and count, and select resource trade-offs.",
+      "boundary": "Higher radix adder implementations and T resources. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Higher radix blocks combine lower-level generate and propagate bits with the same operation. The full architectures implement the propagate circuits using multiple controlled gates, compare T depth and count, and select resource trade-offs.",
+      "boundary": "§3.2, Eqs. (4)–(7), grouping generate and propagate pairs. Concatenating any two carry-block lists has the carry pair computed from their two individual summaries. For every finite partition into blocks the flattened summary equals the summary of grouped pairs. Higher radix adder implementations and T resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RadixCla23.summarize_append",
+          "coverage": "restricted",
+          "note": "Concatenating any two carry-block lists has the carry pair computed from their two individual summaries."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RadixCla23.summarize_groups",
+          "coverage": "restricted",
+          "note": "For every finite partition into blocks the flattened summary equals the summary of grouped pairs."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The full architectures implement the propagate circuits using multiple controlled gates, compare T depth and count, and select resource trade-offs.",
+      "boundary": "Higher radix adder implementations and T resources. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "37b80b1f008309767dea90dde11a43f18e9d9b3b"
+  }
+}

@@ -493,6 +493,44 @@
     "title": "Effective Compression of Quantum Braided Circuits Aided by ZX-Calculus",
     "year": "2020"
   },
+  "BucketQram25": {
+    "arxiv_id": "2506.16682",
+    "authors": [
+      "Fanhao Shen",
+      "Yujie Ji",
+      "Debin Xiang",
+      "Yanzhe Wang",
+      "Ke Wang",
+      "Chuanyu Zhang",
+      "Aosai Zhang",
+      "Yiren Zou",
+      "Yu Gao",
+      "Zhengyi Cui",
+      "Gongyu Liu",
+      "Jianan Yang",
+      "Yihang Han",
+      "Jinfeng Deng",
+      "Anbang Wang",
+      "Zhihong Zhang",
+      "Hekang Li",
+      "Qiujiang Guo",
+      "Pengfei Zhang",
+      "Chao Song",
+      "Liqiang Lu",
+      "Zhen Wang",
+      "Jianwei Yin"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/BucketQram25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.BucketQram25.LookupBasis"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Experimental realization of the bucket-brigade quantum random access memory",
+    "year": "2025"
+  },
   "CartanQsd08": {
     "arxiv_id": "0806.4015",
     "authors": [
@@ -810,6 +848,44 @@
     "theorems": 4,
     "title": "Global Synthesis of CNOT Circuits with Holes",
     "year": "2023"
+  },
+  "CoherRouter25": {
+    "arxiv_id": "2505.13958",
+    "authors": [
+      "Sheng Zhang",
+      "Yun-Jie Wang",
+      "Peng Wang",
+      "Ren-Ze Zhao",
+      "Xiao-Yan Yang",
+      "Ze-An Zhao",
+      "Tian-Le Wang",
+      "Hai-Feng Zhang",
+      "Zhi-Fei Li",
+      "Yuan Wu",
+      "Hao-Ran Tao",
+      "Liang-Liang Guo",
+      "Lei Du",
+      "Chi Zhang",
+      "Zhi-Long Jia",
+      "Wei-Cheng Kong",
+      "Zhuo-Zhi Zhang",
+      "Xiang-Xiang Song",
+      "Yu-Chun Wu",
+      "Zhao-Yun Chen",
+      "Peng Duan",
+      "Guo-Ping Guo"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/h5m3-qrn9",
+    "file": "metadata/papers/CoherRouter25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CoherRouter25.AddressBranches"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Demonstrating Coherent Quantum Routers for Bucket-Brigade Quantum Random Access Memory on a Superconducting Processor",
+    "year": "2025"
   },
   "CoherentEuler22": {
     "arxiv_id": "2211.00365",
@@ -1783,6 +1859,25 @@
     "theorems": 2,
     "title": "Fast Equivalence-checking for Quantum Circuits",
     "year": "2010"
+  },
+  "FatTree25": {
+    "arxiv_id": "2502.06767",
+    "authors": [
+      "Shifan Xu",
+      "Alvin Lu",
+      "Yongshan Ding"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1145/3676641.3716256",
+    "file": "metadata/papers/FatTree25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.FatTree25.PipelineSlots"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Fat-Tree QRAM: A High-Bandwidth Shared Quantum Random Access Memory for Parallel Queries",
+    "year": "2025"
   },
   "FaultTolZx24": {
     "arxiv_id": "2303.08829",
@@ -2908,6 +3003,24 @@
     "title": "Operational Markovianization in Randomized Benchmarking",
     "year": "2024"
   },
+  "MbqcCla09": {
+    "arxiv_id": "0903.0748",
+    "authors": [
+      "Agung Trisetyarso",
+      "Rodney Van Meter"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1142/s0219749910006496",
+    "file": "metadata/papers/MbqcCla09.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.MbqcCla09.CarryNetworks"
+    ],
+    "supplemental_results": 0,
+    "theorems": 5,
+    "title": "Circuit Design for A Measurement-Based Quantum Carry-Lookahead Adder",
+    "year": "2009"
+  },
   "MbqcRb16": {
     "arxiv_id": "1605.08053",
     "authors": [
@@ -2926,6 +3039,24 @@
     "theorems": 2,
     "title": "Randomized benchmarking in measurement-based quantum computing",
     "year": "2016"
+  },
+  "MbqcResources09": {
+    "arxiv_id": "0901.3903",
+    "authors": [
+      "Agung Trisetyarso",
+      "Rodney Van Meter",
+      "Kohei M. Itoh"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/MbqcResources09.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.MbqcResources09.DepthFormula"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Resources for Measurement-Based Quantum Carry-Lookahead Adder",
+    "year": "2009"
   },
   "MeierRb18": {
     "arxiv_id": "1811.10040",
@@ -3521,6 +3652,24 @@
     "title": "Non-Exponential Behaviour in Logical Randomized Benchmarking",
     "year": "2022"
   },
+  "OutplaceMbqc09": {
+    "arxiv_id": "0901.3901",
+    "authors": [
+      "Agung Trisetyarso",
+      "Rodney Van Meter",
+      "Kohei M. Itoh"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/OutplaceMbqc09.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.OutplaceMbqc09.ReversibleSum"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A Measurement-Based Form of the Out-of-Place Quantum Carry-Lookahead Adder",
+    "year": "2009"
+  },
   "ParallelSynth16": {
     "arxiv_id": "1606.07413",
     "authors": [
@@ -4045,6 +4194,26 @@
     "title": "Leveraging Randomized Compiling for the QITE Algorithm",
     "year": "2022"
   },
+  "QramRepair23": {
+    "arxiv_id": "2312.17483",
+    "authors": [
+      "Dongmin Kim",
+      "Sengthai Heng",
+      "Sanghyeon Lee",
+      "Youngsun Han"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1038/s41598-025-32955-2",
+    "file": "metadata/papers/QramRepair23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QramRepair23.BinomialYield"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Enhancing the Yield of Bucket Brigade Quantum Random Access Memory using Redundancy Repair",
+    "year": "2023"
+  },
   "Qsyn24": {
     "arxiv_id": "2405.07197",
     "authors": [
@@ -4316,6 +4485,25 @@
     "theorems": 1,
     "title": "Qutrit ZX-calculus is Complete for Stabilizer Quantum Mechanics",
     "year": "2018"
+  },
+  "RadixCla23": {
+    "arxiv_id": "2304.02921",
+    "authors": [
+      "Siyi Wang",
+      "Anubhab Baksi",
+      "Anupam Chattopadhyay"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1038/s41598-023-41122-4",
+    "file": "metadata/papers/RadixCla23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RadixCla23.CarryGroups"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A Higher Radix Architecture for Quantum Carry-lookahead Adder",
+    "year": "2023"
   },
   "RandomCircuit23": {
     "arxiv_id": "2212.06181",

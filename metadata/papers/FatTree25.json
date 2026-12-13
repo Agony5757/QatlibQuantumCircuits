@@ -1,0 +1,146 @@
+{
+  "id": "FatTree25",
+  "cite_key": "FatTree25",
+  "title": "Fat-Tree QRAM: A High-Bandwidth Shared Quantum Random Access Memory for Parallel Queries",
+  "authors": [
+    "Shifan Xu",
+    "Alvin Lu",
+    "Yongshan Ding"
+  ],
+  "year": "2025",
+  "arxiv_id": "2502.06767",
+  "doi": "10.1145/3676641.3716256",
+  "summary": "Pipelines concurrent memory queries by alternating swaps across neighboring QRAM sizes.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2502.06767v2",
+    "version": "v2",
+    "sha256": "dc4001e4f9a063c159775e11bb09b8675db0849a7937b46bfd4a06842bd3f401"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4.3.1, Algorithm 1 and Fig. 6, launch and swap slots",
+      "statement": "Queries have staggered launch times and swap layers move data between disjoint adjacent pairs of a fixed parity.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Full architecture, scheduling and scaling estimates",
+      "statement": "The source combines launch, loads, swaps, retrieval and uncomputation, and analyzes performance, fidelity and hardware overhead.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.FatTree25.launch_decodes",
+      "claims": [
+        "c001"
+      ],
+      "note": "The natural-number schedule slot has residue one modulo four and division recovers the launch index."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.FatTree25.launch_injective",
+      "claims": [
+        "c001"
+      ],
+      "note": "Different query indices receive different launch slots."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.FatTree25.same_phase_pairs_disjoint",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two distinct adjacent pairs of the same parity cannot share a node, as required by either local swap phase."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Queries have staggered launch times and swap layers move data between disjoint adjacent pairs of a fixed parity. The source combines launch, loads, swaps, retrieval and uncomputation, and analyzes performance, fidelity and hardware overhead.",
+      "boundary": "§4.3.1, Algorithm 1 and Fig. 6, launch and swap slots. The natural-number schedule slot has residue one modulo four and division recovers the launch index. Different query indices receive different launch slots. Two distinct adjacent pairs of the same parity cannot share a node, as required by either local swap phase. Full architecture, scheduling and scaling estimates. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FatTree25.launch_decodes",
+          "coverage": "restricted",
+          "note": "The natural-number schedule slot has residue one modulo four and division recovers the launch index."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FatTree25.launch_injective",
+          "coverage": "restricted",
+          "note": "Different query indices receive different launch slots."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FatTree25.same_phase_pairs_disjoint",
+          "coverage": "restricted",
+          "note": "Two distinct adjacent pairs of the same parity cannot share a node, as required by either local swap phase."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source combines launch, loads, swaps, retrieval and uncomputation, and analyzes performance, fidelity and hardware overhead.",
+      "boundary": "Full architecture, scheduling and scaling estimates. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Queries have staggered launch times and swap layers move data between disjoint adjacent pairs of a fixed parity. The source combines launch, loads, swaps, retrieval and uncomputation, and analyzes performance, fidelity and hardware overhead.",
+      "boundary": "§4.3.1, Algorithm 1 and Fig. 6, launch and swap slots. The natural-number schedule slot has residue one modulo four and division recovers the launch index. Different query indices receive different launch slots. Two distinct adjacent pairs of the same parity cannot share a node, as required by either local swap phase. Full architecture, scheduling and scaling estimates. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FatTree25.launch_decodes",
+          "coverage": "restricted",
+          "note": "The natural-number schedule slot has residue one modulo four and division recovers the launch index."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FatTree25.launch_injective",
+          "coverage": "restricted",
+          "note": "Different query indices receive different launch slots."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FatTree25.same_phase_pairs_disjoint",
+          "coverage": "restricted",
+          "note": "Two distinct adjacent pairs of the same parity cannot share a node, as required by either local swap phase."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Queries have staggered launch times and swap layers move data between disjoint adjacent pairs of a fixed parity. The source combines launch, loads, swaps, retrieval and uncomputation, and analyzes performance, fidelity and hardware overhead.",
+      "boundary": "§4.3.1, Algorithm 1 and Fig. 6, launch and swap slots. The natural-number schedule slot has residue one modulo four and division recovers the launch index. Different query indices receive different launch slots. Two distinct adjacent pairs of the same parity cannot share a node, as required by either local swap phase. Full architecture, scheduling and scaling estimates. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FatTree25.launch_decodes",
+          "coverage": "restricted",
+          "note": "The natural-number schedule slot has residue one modulo four and division recovers the launch index."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FatTree25.launch_injective",
+          "coverage": "restricted",
+          "note": "Different query indices receive different launch slots."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FatTree25.same_phase_pairs_disjoint",
+          "coverage": "restricted",
+          "note": "Two distinct adjacent pairs of the same parity cannot share a node, as required by either local swap phase."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "37b80b1f008309767dea90dde11a43f18e9d9b3b"
+  }
+}

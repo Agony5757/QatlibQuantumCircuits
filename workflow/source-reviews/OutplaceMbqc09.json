@@ -1,0 +1,81 @@
+{
+  "paper_id": "OutplaceMbqc09",
+  "source_sha256": "3bc07886adf83f03d8f240f43731c345715d1c8a027daef6a3f692c639c7ff0d",
+  "library_commit": "37b80b1f008309767dea90dde11a43f18e9d9b3b",
+  "consumer": "verification/Batch40Consumer.lean",
+  "source_version": "0901.3901v1",
+  "dimensions": {
+    "math": {
+      "target": "The intended adder leaves the two input registers intact and writes the sum into a zero target. The source constructs a specific cluster pattern and compares its depth and lattice area with ripple-carry addition.",
+      "boundary": "p. 1 and Fig. 1, out-of-place register map. The reversible translation sends zero target to the desired sum for every pair of additive-group words. The inverse preserves the inputs and restores the zero target on valid computed outputs. Cluster-state gates, depth and size. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.OutplaceMbqc09.zero_target": {
+              "coverage": "restricted",
+              "note": "The reversible translation sends zero target to the desired sum for every pair of additive-group words."
+            },
+            "QatlibQuantumCircuits.OutplaceMbqc09.clean_target": {
+              "coverage": "restricted",
+              "note": "The inverse preserves the inputs and restores the zero target on valid computed outputs."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source constructs a specific cluster pattern and compares its depth and lattice area with ripple-carry addition.",
+      "boundary": "Cluster-state gates, depth and size. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The intended adder leaves the two input registers intact and writes the sum into a zero target. The source constructs a specific cluster pattern and compares its depth and lattice area with ripple-carry addition.",
+      "boundary": "p. 1 and Fig. 1, out-of-place register map. The reversible translation sends zero target to the desired sum for every pair of additive-group words. The inverse preserves the inputs and restores the zero target on valid computed outputs. Cluster-state gates, depth and size. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.OutplaceMbqc09.zero_target": {
+              "coverage": "restricted",
+              "note": "The reversible translation sends zero target to the desired sum for every pair of additive-group words."
+            },
+            "QatlibQuantumCircuits.OutplaceMbqc09.clean_target": {
+              "coverage": "restricted",
+              "note": "The inverse preserves the inputs and restores the zero target on valid computed outputs."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source constructs a specific cluster pattern and compares its depth and lattice area with ripple-carry addition.",
+      "boundary": "Cluster-state gates, depth and size. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

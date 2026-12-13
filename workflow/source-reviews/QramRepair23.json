@@ -1,0 +1,82 @@
+{
+  "paper_id": "QramRepair23",
+  "source_sha256": "3bd8ca7fc8304e600adb63bcc174228be8bb1a00bb1203f734da182014897a07",
+  "library_commit": "37b80b1f008309767dea90dde11a43f18e9d9b3b",
+  "consumer": "verification/Batch40Consumer.lean",
+  "source_version": "2312.17483v3",
+  "dimensions": {
+    "math": {
+      "target": "The paper measures yield with different spare capacities under binomial fabrication-fault sampling. The paper models logical defects on lattices, proposes a routing repair architecture and measures empirical yield and physical overhead.",
+      "boundary": "Eq. (2) and Experimental Setup, independent defects and redundancy. For a pool of independent interchangeable sites, allowing zero defects gives the all-functional probability. An extra interchangeable spare adds precisely the binomial mass at the new accepted defect count. For any defect probability between zero and one, spare capacity cannot decrease the yield in this threshold submodel. Surface-code defect criterion, architecture and simulation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QramRepair23.yield_without_spares": {
+              "coverage": "restricted",
+              "note": "For a pool of independent interchangeable sites, allowing zero defects gives the all-functional probability."
+            },
+            "QatlibQuantumCircuits.QramRepair23.yield_increment": {
+              "coverage": "restricted",
+              "note": "An extra interchangeable spare adds precisely the binomial mass at the new accepted defect count."
+            },
+            "QatlibQuantumCircuits.QramRepair23.yield_nondecreasing": {
+              "coverage": "restricted",
+              "note": "For any defect probability between zero and one, spare capacity cannot decrease the yield in this threshold submodel."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source studies finite numerical yield and overhead for parameter ranges without an asymptotic theorem.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The paper models logical defects on lattices, proposes a routing repair architecture and measures empirical yield and physical overhead.",
+      "boundary": "Surface-code defect criterion, architecture and simulation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper measures yield with different spare capacities under binomial fabrication-fault sampling. The paper models logical defects on lattices, proposes a routing repair architecture and measures empirical yield and physical overhead.",
+      "boundary": "Eq. (2) and Experimental Setup, independent defects and redundancy. For a pool of independent interchangeable sites, allowing zero defects gives the all-functional probability. An extra interchangeable spare adds precisely the binomial mass at the new accepted defect count. For any defect probability between zero and one, spare capacity cannot decrease the yield in this threshold submodel. Surface-code defect criterion, architecture and simulation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QramRepair23.yield_without_spares": {
+              "coverage": "restricted",
+              "note": "For a pool of independent interchangeable sites, allowing zero defects gives the all-functional probability."
+            },
+            "QatlibQuantumCircuits.QramRepair23.yield_increment": {
+              "coverage": "restricted",
+              "note": "An extra interchangeable spare adds precisely the binomial mass at the new accepted defect count."
+            },
+            "QatlibQuantumCircuits.QramRepair23.yield_nondecreasing": {
+              "coverage": "restricted",
+              "note": "For any defect probability between zero and one, spare capacity cannot decrease the yield in this threshold submodel."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "MbqcResources09",
+  "cite_key": "MbqcResources09",
+  "title": "Resources for Measurement-Based Quantum Carry-Lookahead Adder",
+  "authors": [
+    "Agung Trisetyarso",
+    "Rodney Van Meter",
+    "Kohei M. Itoh"
+  ],
+  "year": "2009",
+  "arxiv_id": "0901.3903",
+  "summary": "Compares and optimizes the physical resources and measurement depth of MBQC carry lookahead.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0901.3903v2",
+    "version": "v2",
+    "sha256": "53a023abd8909833ac92e94e02bfd9b6423173d59de2cc1ffc73ce92842a9bf5"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "p. 1, logarithmic depth formula preceding Fig. 2",
+      "statement": "The fixed carry-lookahead schedule has logarithmic depth with four logarithmic contributions and an additive constant.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Circuit layout and physical resource reduction",
+      "statement": "The source compares logical circuit depth, measurement-area requirements, physical qubit counts and communication cost for different compilations.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.MbqcResources09.measurement_depth_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact natural-number expression is at most four times the binary logarithm plus fourteen."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.MbqcResources09.measurement_depth_ge",
+      "claims": [
+        "c001"
+      ],
+      "note": "The same expression is at least the binary logarithm plus fourteen. Identification of actual circuit layers with the formula remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The fixed carry-lookahead schedule has logarithmic depth with four logarithmic contributions and an additive constant. The source compares logical circuit depth, measurement-area requirements, physical qubit counts and communication cost for different compilations.",
+      "boundary": "p. 1, logarithmic depth formula preceding Fig. 2. The exact natural-number expression is at most four times the binary logarithm plus fourteen. The same expression is at least the binary logarithm plus fourteen. Identification of actual circuit layers with the formula remains open. Circuit layout and physical resource reduction. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MbqcResources09.measurement_depth_ge",
+          "coverage": "restricted",
+          "note": "The same expression is at least the binary logarithm plus fourteen. Identification of actual circuit layers with the formula remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MbqcResources09.measurement_depth_le",
+          "coverage": "restricted",
+          "note": "The exact natural-number expression is at most four times the binary logarithm plus fourteen."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "The fixed carry-lookahead schedule has logarithmic depth with four logarithmic contributions and an additive constant. The source compares logical circuit depth, measurement-area requirements, physical qubit counts and communication cost for different compilations.",
+      "boundary": "p. 1, logarithmic depth formula preceding Fig. 2. The exact natural-number expression is at most four times the binary logarithm plus fourteen. The same expression is at least the binary logarithm plus fourteen. Identification of actual circuit layers with the formula remains open. Circuit layout and physical resource reduction. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MbqcResources09.measurement_depth_ge",
+          "coverage": "restricted",
+          "note": "The same expression is at least the binary logarithm plus fourteen. Identification of actual circuit layers with the formula remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MbqcResources09.measurement_depth_le",
+          "coverage": "restricted",
+          "note": "The exact natural-number expression is at most four times the binary logarithm plus fourteen."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The source compares logical circuit depth, measurement-area requirements, physical qubit counts and communication cost for different compilations.",
+      "boundary": "Circuit layout and physical resource reduction. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The fixed carry-lookahead schedule has logarithmic depth with four logarithmic contributions and an additive constant. The source compares logical circuit depth, measurement-area requirements, physical qubit counts and communication cost for different compilations.",
+      "boundary": "p. 1, logarithmic depth formula preceding Fig. 2. The exact natural-number expression is at most four times the binary logarithm plus fourteen. The same expression is at least the binary logarithm plus fourteen. Identification of actual circuit layers with the formula remains open. Circuit layout and physical resource reduction. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MbqcResources09.measurement_depth_ge",
+          "coverage": "restricted",
+          "note": "The same expression is at least the binary logarithm plus fourteen. Identification of actual circuit layers with the formula remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MbqcResources09.measurement_depth_le",
+          "coverage": "restricted",
+          "note": "The exact natural-number expression is at most four times the binary logarithm plus fourteen."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "37b80b1f008309767dea90dde11a43f18e9d9b3b"
+  }
+}
