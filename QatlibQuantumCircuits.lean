@@ -82,6 +82,7 @@ public import QatlibQuantumCircuits.Papers.Ddmf08.EdgeNormalize
 public import QatlibQuantumCircuits.Papers.DecodeCnot22.IntegerSyndrome
 public import QatlibQuantumCircuits.Papers.DecoheredZx25.DecoheredEntries
 public import QatlibQuantumCircuits.Papers.DepthOpt12.MeetInMiddle
+public import QatlibQuantumCircuits.Papers.DepthSynth12.XorRestoration
 public import QatlibQuantumCircuits.Papers.DesignRb21.IndependentCopies
 public import QatlibQuantumCircuits.Papers.DesignTools23.WeightedPaths
 public import QatlibQuantumCircuits.Papers.DiagDepth22.StageCounts
@@ -138,6 +139,7 @@ public import QatlibQuantumCircuits.Papers.GateLimit21.BlockDefect
 public import QatlibQuantumCircuits.Papers.GaugeRb17.DepolarizingContrast
 public import QatlibQuantumCircuits.Papers.GeneralRb20.ScalarModes
 public import QatlibQuantumCircuits.Papers.GenericZx18.ControlledState
+public import QatlibQuantumCircuits.Papers.GeneticAuto17.CodePhase
 public import QatlibQuantumCircuits.Papers.GeneticMut25.WordEdits
 public import QatlibQuantumCircuits.Papers.GhzCoding12.GhzBasis
 public import QatlibQuantumCircuits.Papers.GlobalGate25.CommutingCnot
@@ -183,6 +185,7 @@ public import QatlibQuantumCircuits.Papers.MbqcResources09.DepthFormula
 public import QatlibQuantumCircuits.Papers.MeierRb18.ClosedWords
 public import QatlibQuantumCircuits.Papers.MidMeasure24.OutcomeFourier
 public import QatlibQuantumCircuits.Papers.MinStabZx20.PhasePeriodicity
+public import QatlibQuantumCircuits.Papers.MinimumQram23.GroverRound
 public import QatlibQuantumCircuits.Papers.MirrorRb23.TwoBlockDepth
 public import QatlibQuantumCircuits.Papers.MixedZx25.MixedDimensions
 public import QatlibQuantumCircuits.Papers.ModelCount24.PauliCentralizer
@@ -230,6 +233,7 @@ public import QatlibQuantumCircuits.Papers.PartialRb22.ThreeDecayModes
 public import QatlibQuantumCircuits.Papers.PassiveBoson24.FockDimension
 public import QatlibQuantumCircuits.Papers.PathEquiv24.SubpathRegroup
 public import QatlibQuantumCircuits.Papers.PauliCorr26.TwoLayerEigenvalue
+public import QatlibQuantumCircuits.Papers.PebbleCompile15.ReversibleMove
 public import QatlibQuantumCircuits.Papers.Perceptron22.ThresholdOracle
 public import QatlibQuantumCircuits.Papers.PhaseFreeCss22.SubspaceState
 public import QatlibQuantumCircuits.Papers.PhaseGrid26.ExactGridFusion
@@ -244,6 +248,7 @@ public import QatlibQuantumCircuits.Papers.ProcessRb23.MemoryBond
 public import QatlibQuantumCircuits.Papers.ProjectiveGhz21.StarFanout
 public import QatlibQuantumCircuits.Papers.QFlowNet26.Residual
 public import QatlibQuantumCircuits.Papers.QaoaFrames25.IsingExpectation
+public import QatlibQuantumCircuits.Papers.QdcNetwork22.WeightedCosts
 public import QatlibQuantumCircuits.Papers.Qfast21.PhaseAlignment
 public import QatlibQuantumCircuits.Papers.QiteRc22.RescaledObservable
 public import QatlibQuantumCircuits.Papers.QmlReuse18.ReuseSeries
@@ -289,8 +294,10 @@ public import QatlibQuantumCircuits.Papers.RobustMemory12.UniformFlips
 public import QatlibQuantumCircuits.Papers.RobustQram20.GoodBranches
 public import QatlibQuantumCircuits.Papers.RobustRb10.OrderedRemainder
 public import QatlibQuantumCircuits.Papers.RobustTomog15.CliffordOverlaps
+public import QatlibQuantumCircuits.Papers.RotationSynth13.RotationComposition
 public import QatlibQuantumCircuits.Papers.RoutedPhase20.GadgetConjugation
 public import QatlibQuantumCircuits.Papers.RydbergMemory13.PopulationBalance
+public import QatlibQuantumCircuits.Papers.RydbergRoute26.PolarizedPhase
 public import QatlibQuantumCircuits.Papers.SatOracle21.ClauseRestoration
 public import QatlibQuantumCircuits.Papers.ScaleMirror22.HammingWeights
 public import QatlibQuantumCircuits.Papers.ScaleOracle21.FunctionArrow
@@ -348,6 +355,7 @@ public import QatlibQuantumCircuits.Papers.VirtualQram23.PagedAddresses
 public import QatlibQuantumCircuits.Papers.VqeZne23.TwoNoiseLevels
 public import QatlibQuantumCircuits.Papers.VyZx22.ProportionalSemantics
 public import QatlibQuantumCircuits.Papers.WalkQram20.LocalChirality
+public import QatlibQuantumCircuits.Papers.WalshQram24.XorCharacters
 public import QatlibQuantumCircuits.Papers.WelchDiag14.IntervalEntangler
 public import QatlibQuantumCircuits.Papers.WorkingZx20.HadamardColor
 public import QatlibQuantumCircuits.Papers.XebTensor22.LinearBenchmark
