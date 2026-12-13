@@ -1,0 +1,110 @@
+{
+  "id": "SmallPauli18",
+  "cite_key": "SmallPauli18",
+  "title": "Constructing Smaller Pauli Twirling Sets for Arbitrary Error Channels",
+  "authors": [
+    "Zhenyu Cai",
+    "Simon Benjamin"
+  ],
+  "year": "2018",
+  "arxiv_id": "1807.04973",
+  "doi": "10.1038/s41598-019-46722-7",
+  "summary": "Constructs reduced Pauli twirling sets for noise with restricted Pauli support.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1807.04973v3",
+    "version": "v3",
+    "sha256": "28168499e013d7ca88745646b07150f16ae6538510f0d567e3d7088589e4423b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III C–D, Eqs. (4)–(6), signs in one-gate and finite twirls",
+      "statement": "The paired twirl of a single Pauli preserves commuting coefficients and kills anticommuting coefficients. A full twirl removes off-diagonal terms when the corresponding sign sum vanishes.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§IV, small-set construction and resource tradeoffs",
+      "statement": "The source constructs a suitable set from the channel support and compares set size, shot and simulation requirements.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SmallPauli18.weighted_sign_cancels",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any finite index set a sign-reversing permutation that preserves the real weights forces the weighted coefficient to vanish."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SmallPauli18.one_gate_average",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two-element equal-weight scalar average preserves the commuting branch and kills the anticommuting branch."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The paired twirl of a single Pauli preserves commuting coefficients and kills anticommuting coefficients. A full twirl removes off-diagonal terms when the corresponding sign sum vanishes. The source constructs a suitable set from the channel support and compares set size, shot and simulation requirements.",
+      "boundary": "§III C–D, Eqs. (4)–(6), signs in one-gate and finite twirls. For any finite index set a sign-reversing permutation that preserves the real weights forces the weighted coefficient to vanish. The two-element equal-weight scalar average preserves the commuting branch and kills the anticommuting branch. §IV, small-set construction and resource tradeoffs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SmallPauli18.one_gate_average",
+          "coverage": "restricted",
+          "note": "The two-element equal-weight scalar average preserves the commuting branch and kills the anticommuting branch."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SmallPauli18.weighted_sign_cancels",
+          "coverage": "restricted",
+          "note": "For any finite index set a sign-reversing permutation that preserves the real weights forces the weighted coefficient to vanish."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source constructs a suitable set from the channel support and compares set size, shot and simulation requirements.",
+      "boundary": "§IV, small-set construction and resource tradeoffs. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The paired twirl of a single Pauli preserves commuting coefficients and kills anticommuting coefficients. A full twirl removes off-diagonal terms when the corresponding sign sum vanishes. The source constructs a suitable set from the channel support and compares set size, shot and simulation requirements.",
+      "boundary": "§III C–D, Eqs. (4)–(6), signs in one-gate and finite twirls. For any finite index set a sign-reversing permutation that preserves the real weights forces the weighted coefficient to vanish. The two-element equal-weight scalar average preserves the commuting branch and kills the anticommuting branch. §IV, small-set construction and resource tradeoffs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SmallPauli18.one_gate_average",
+          "coverage": "restricted",
+          "note": "The two-element equal-weight scalar average preserves the commuting branch and kills the anticommuting branch."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SmallPauli18.weighted_sign_cancels",
+          "coverage": "restricted",
+          "note": "For any finite index set a sign-reversing permutation that preserves the real weights forces the weighted coefficient to vanish."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source constructs a suitable set from the channel support and compares set size, shot and simulation requirements.",
+      "boundary": "§IV, small-set construction and resource tradeoffs. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "abb78fb9040f1f1d6341bd910f60be47750f811a"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "HwRc24",
+  "cite_key": "HwRc24",
+  "title": "Hardware-Efficient Randomized Compiling",
+  "authors": [
+    "Neelay Fruitwala",
+    "Akel Hashim",
+    "Abhi D. Rajagopala",
+    "Yilun Xu",
+    "Jordan Hines",
+    "Ravi K. Naik",
+    "Irfan Siddiqi",
+    "Katherine Klymko",
+    "Gang Huang",
+    "Kasra Nowrouzi"
+  ],
+  "year": "2024",
+  "arxiv_id": "2406.13967",
+  "summary": "Absorbs randomized compiling frame changes into hardware virtual-Z controls.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2406.13967v1",
+    "version": "v1",
+    "sha256": "169f64ff72e114ec7ac05aaf99a29859a0cac91e65bde1e33a72ffaa560ebb9a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eq. (1) and virtual-Z alternatives",
+      "statement": "Absorbing Pauli frames into the three virtual-Z pulses requires only identity, angle negation, pi minus angle, or pi plus angle.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "FPGA implementation and runtime comparison",
+      "statement": "The work builds a hardware implementation of the complete frame-dependent rewrite and compares classical scheduling and execution costs.",
+      "aspects": [
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.HwRc24.frame_coordinates",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any real angle and both binary choices, the equatorial sine and cosine outputs have the specified exact sign changes."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Absorbing Pauli frames into the three virtual-Z pulses requires only identity, angle negation, pi minus angle, or pi plus angle.",
+      "boundary": "§II, Eq. (1) and virtual-Z alternatives. For any real angle and both binary choices, the equatorial sine and cosine outputs have the specified exact sign changes.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.HwRc24.frame_coordinates",
+          "coverage": "restricted",
+          "note": "For any real angle and both binary choices, the equatorial sine and cosine outputs have the specified exact sign changes."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The work builds a hardware implementation of the complete frame-dependent rewrite and compares classical scheduling and execution costs.",
+      "boundary": "FPGA implementation and runtime comparison. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Absorbing Pauli frames into the three virtual-Z pulses requires only identity, angle negation, pi minus angle, or pi plus angle. The work builds a hardware implementation of the complete frame-dependent rewrite and compares classical scheduling and execution costs.",
+      "boundary": "§II, Eq. (1) and virtual-Z alternatives. For any real angle and both binary choices, the equatorial sine and cosine outputs have the specified exact sign changes. FPGA implementation and runtime comparison. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.HwRc24.frame_coordinates",
+          "coverage": "restricted",
+          "note": "For any real angle and both binary choices, the equatorial sine and cosine outputs have the specified exact sign changes."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The work builds a hardware implementation of the complete frame-dependent rewrite and compares classical scheduling and execution costs.",
+      "boundary": "FPGA implementation and runtime comparison. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "abb78fb9040f1f1d6341bd910f60be47750f811a"
+  }
+}

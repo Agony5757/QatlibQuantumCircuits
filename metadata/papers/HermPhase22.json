@@ -1,0 +1,125 @@
+{
+  "id": "HermPhase22",
+  "cite_key": "HermPhase22",
+  "title": "Noise-resilient phase estimation with randomized compiling",
+  "authors": [
+    "Yanwu Gu",
+    "Yunheng Ma",
+    "Nicolo Forcellini",
+    "Dong E. Liu"
+  ],
+  "year": "2022",
+  "arxiv_id": "2208.04100",
+  "doi": "10.1103/physrevlett.130.250601",
+  "summary": "Uses Hermitian noise structure and randomized compiling for resilient phase estimation.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2208.04100v2",
+    "version": "v2",
+    "sha256": "658f6cf490aab942ad285c0cb4107ec4c1599e989105cd393f68f21f309442b3"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1 and Appendix §I, Eq. (S4), nondegenerate modes",
+      "statement": "For Hermitian Kraus operators the first-order eigenvalue correction is radial, so the phase remains the same for small perturbations.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Degenerate modes, randomized compiling and experimental protocol",
+      "statement": "The source calculates degenerate perturbation, discusses tailoring of general noise and compares estimation resources and outcomes.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.HermPhase22.coefficient_real",
+      "claims": [
+        "c001"
+      ],
+      "note": "The finite Kraus-diagonal coefficient in the nondegenerate perturbation formula is self-conjugate under real diagonal expectations."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.HermPhase22.positive_radial_correction",
+      "claims": [
+        "c001"
+      ],
+      "note": "Any such correction whose total radial factor is positive leaves the complex argument fixed."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "For Hermitian Kraus operators the first-order eigenvalue correction is radial, so the phase remains the same for small perturbations. The source calculates degenerate perturbation, discusses tailoring of general noise and compares estimation resources and outcomes.",
+      "boundary": "Theorem 1 and Appendix §I, Eq. (S4), nondegenerate modes. The finite Kraus-diagonal coefficient in the nondegenerate perturbation formula is self-conjugate under real diagonal expectations. Any such correction whose total radial factor is positive leaves the complex argument fixed. Degenerate modes, randomized compiling and experimental protocol. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.HermPhase22.coefficient_real",
+          "coverage": "restricted",
+          "note": "The finite Kraus-diagonal coefficient in the nondegenerate perturbation formula is self-conjugate under real diagonal expectations."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.HermPhase22.positive_radial_correction",
+          "coverage": "restricted",
+          "note": "Any such correction whose total radial factor is positive leaves the complex argument fixed."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "For Hermitian Kraus operators the first-order eigenvalue correction is radial, so the phase remains the same for small perturbations. The source calculates degenerate perturbation, discusses tailoring of general noise and compares estimation resources and outcomes.",
+      "boundary": "Theorem 1 and Appendix §I, Eq. (S4), nondegenerate modes. The finite Kraus-diagonal coefficient in the nondegenerate perturbation formula is self-conjugate under real diagonal expectations. Any such correction whose total radial factor is positive leaves the complex argument fixed. Degenerate modes, randomized compiling and experimental protocol. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.HermPhase22.coefficient_real",
+          "coverage": "restricted",
+          "note": "The finite Kraus-diagonal coefficient in the nondegenerate perturbation formula is self-conjugate under real diagonal expectations."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.HermPhase22.positive_radial_correction",
+          "coverage": "restricted",
+          "note": "Any such correction whose total radial factor is positive leaves the complex argument fixed."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "For Hermitian Kraus operators the first-order eigenvalue correction is radial, so the phase remains the same for small perturbations. The source calculates degenerate perturbation, discusses tailoring of general noise and compares estimation resources and outcomes.",
+      "boundary": "Theorem 1 and Appendix §I, Eq. (S4), nondegenerate modes. The finite Kraus-diagonal coefficient in the nondegenerate perturbation formula is self-conjugate under real diagonal expectations. Any such correction whose total radial factor is positive leaves the complex argument fixed. Degenerate modes, randomized compiling and experimental protocol. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.HermPhase22.coefficient_real",
+          "coverage": "restricted",
+          "note": "The finite Kraus-diagonal coefficient in the nondegenerate perturbation formula is self-conjugate under real diagonal expectations."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.HermPhase22.positive_radial_correction",
+          "coverage": "restricted",
+          "note": "Any such correction whose total radial factor is positive leaves the complex argument fixed."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source calculates degenerate perturbation, discusses tailoring of general noise and compares estimation resources and outcomes.",
+      "boundary": "Degenerate modes, randomized compiling and experimental protocol. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "abb78fb9040f1f1d6341bd910f60be47750f811a"
+  }
+}

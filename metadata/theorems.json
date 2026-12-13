@@ -885,6 +885,38 @@
     "statement": "theorem average_centered_overlap : ∀ {I : Type u_1} {V : Type u_2} [inst : Fintype I] [inst_1 : NormedAddCommGroup V] [inst_2 : InnerProductSpace ℝ V]\n  (weight : I → ℝ) (deviation : I → V) (center : V) (ideal actual : V →ₗ[ℝ] V),\n  ∑ i, weight i = 1 →\n    ∑ i, weight i • deviation i = 0 →\n      ideal center = center →\n        actual center = center →\n          ∑ i, weight i * inner ℝ (ideal (center + deviation i)) (actual (center + deviation i)) =\n            inner ℝ center center + ∑ i, weight i * inner ℝ (ideal (deviation i)) (actual (deviation i))",
     "statement_sha256": "f35507536961334bc8d70e422412648ddac5be6cc2ddaad7ae932ee8ba66b438"
   },
+  "QatlibQuantumCircuits.CircuitReuse24.square_root_minimizes": {
+    "file": "QatlibQuantumCircuits/Papers/CircuitReuse24/VarianceOptimum.lean",
+    "module": "QatlibQuantumCircuits.Papers.CircuitReuse24.VarianceOptimum",
+    "note": "With positive cost and variance parameters, the source's square-root\nreuse count minimizes the variance among all positive real reuse counts.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CircuitReuse24"
+      }
+    ],
+    "statement": "theorem square_root_minimizes : ∀ (α β Y Z budget R : ℝ),\n  0 < α →\n    0 < β →\n      0 < Y →\n        0 < Z →\n          0 < budget →\n            0 < R →\n              QatlibQuantumCircuits.CircuitReuse24.reuseVariance α β Y Z budget √(α * Y / (β * Z)) ≤\n                QatlibQuantumCircuits.CircuitReuse24.reuseVariance α β Y Z budget R",
+    "statement_sha256": "99654790529db85db4d47788352f68c90fb70948efdac537abd55a1dd58363d0"
+  },
+  "QatlibQuantumCircuits.CircuitReuse24.variance_gap": {
+    "file": "QatlibQuantumCircuits/Papers/CircuitReuse24/VarianceOptimum.lean",
+    "module": "QatlibQuantumCircuits.Papers.CircuitReuse24.VarianceOptimum",
+    "note": "The excess variance over a positive balanced reuse count is an explicit square.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CircuitReuse24"
+      }
+    ],
+    "statement": "theorem variance_gap : ∀ (α β Y Z budget R r : ℝ),\n  budget ≠ 0 →\n    R ≠ 0 →\n      r ≠ 0 →\n        α * Y = β * Z * r ^ 2 →\n          QatlibQuantumCircuits.CircuitReuse24.reuseVariance α β Y Z budget R -\n              QatlibQuantumCircuits.CircuitReuse24.reuseVariance α β Y Z budget r =\n            β * Z * (R - r) ^ 2 / (R * budget)",
+    "statement_sha256": "fb6c6fd93557bf985dae0fa05d73b8f2cd0eb9e69ec7f3aae0a21ec6a6f98f36"
+  },
   "QatlibQuantumCircuits.CliffAgent24.gateReturn_eq": {
     "file": "QatlibQuantumCircuits/Papers/CliffAgent24/GateCharge.lean",
     "module": "QatlibQuantumCircuits.Papers.CliffAgent24.GateCharge",
@@ -2318,6 +2350,38 @@
     "statement": "theorem replace_preserves_run : ∀ {Gate : Type u_1} {Sem : Type u_2} [inst : Monoid Sem] (gateMap : Gate → Sem) (before old new after : List Gate),\n  QatlibQuantumCircuits.DynamicGroup25.run gateMap new = QatlibQuantumCircuits.DynamicGroup25.run gateMap old →\n    QatlibQuantumCircuits.DynamicGroup25.run gateMap (before ++ new ++ after) =\n      QatlibQuantumCircuits.DynamicGroup25.run gateMap (before ++ old ++ after)",
     "statement_sha256": "06cfe1c8ff84dedaa2db3c483282e7cb8c00c6786bb2ddc8deb748ba84ffe1e7"
   },
+  "QatlibQuantumCircuits.DynamicRb24.reset_eq_trace": {
+    "file": "QatlibQuantumCircuits/Papers/DynamicRb24/IdealReset.lean",
+    "module": "QatlibQuantumCircuits.Papers.DynamicRb24.IdealReset",
+    "note": "Summing the outcome branches outputs the zero state weighted by the input trace.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DynamicRb24"
+      }
+    ],
+    "statement": "theorem reset_eq_trace : ∀ (ρ : Matrix (Fin 2) (Fin 2) ℂ), QatlibQuantumCircuits.DynamicRb24.reset ρ = !![ρ.trace, 0; 0, 0]",
+    "statement_sha256": "da7c310a29ac9a33aaee349f7264518d82c233a5c751d0789e49ff292330ad5f"
+  },
+  "QatlibQuantumCircuits.DynamicRb24.reset_trace_idempotent": {
+    "file": "QatlibQuantumCircuits/Papers/DynamicRb24/IdealReset.lean",
+    "module": "QatlibQuantumCircuits.Papers.DynamicRb24.IdealReset",
+    "note": "The ideal reset preserves trace and a second reset has the same output.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DynamicRb24"
+      }
+    ],
+    "statement": "theorem reset_trace_idempotent : ∀ (ρ : Matrix (Fin 2) (Fin 2) ℂ),\n  (QatlibQuantumCircuits.DynamicRb24.reset ρ).trace = ρ.trace ∧\n    QatlibQuantumCircuits.DynamicRb24.reset (QatlibQuantumCircuits.DynamicRb24.reset ρ) =\n      QatlibQuantumCircuits.DynamicRb24.reset ρ",
+    "statement_sha256": "9f566324d959a10ed4a316b720c64d55155b55c28207a75b55ff3046d9788f0c"
+  },
   "QatlibQuantumCircuits.DynamicalZx26.encoded_identity_idempotent": {
     "file": "QatlibQuantumCircuits/Papers/DynamicalZx26/EncodedProducts.lean",
     "module": "QatlibQuantumCircuits.Papers.DynamicalZx26.EncodedProducts",
@@ -3070,6 +3134,38 @@
     "statement": "theorem scalar_blocks_zero_defect : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (unitary : Matrix ι ι ℂ),\n  unitary * unitary.conjTranspose = 1 →\n    ∀ (a b : ℂ) (first : ι),\n      have cross := a • unitary * (b • unitary).conjTranspose;\n      cross - cross first first • 1 = 0",
     "statement_sha256": "b99664beccb714548934483a2f28eea35656e41e77a72139802874b12052f05d"
   },
+  "QatlibQuantumCircuits.GeneralRb20.isolate_first_mode": {
+    "file": "QatlibQuantumCircuits/Papers/GeneralRb20/ScalarModes.lean",
+    "module": "QatlibQuantumCircuits.Papers.GeneralRb20.ScalarModes",
+    "note": "A constant rate filter set to the second rate leaves only the first mode.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GeneralRb20"
+      }
+    ],
+    "statement": "theorem isolate_first_mode : ∀ {R : Type u_1} [inst : CommRing R] (a b p q : R) (n : ℕ),\n  QatlibQuantumCircuits.GeneralRb20.signal a b p q (n + 1) - q * QatlibQuantumCircuits.GeneralRb20.signal a b p q n =\n    (p - q) * a * p ^ n",
+    "statement_sha256": "95d58b88f679328a8dd5bc9fa7e42c85335933d81e5b35eddeaec247596abf1b"
+  },
+  "QatlibQuantumCircuits.GeneralRb20.two_mode_recurrence": {
+    "file": "QatlibQuantumCircuits/Papers/GeneralRb20/ScalarModes.lean",
+    "module": "QatlibQuantumCircuits.Papers.GeneralRb20.ScalarModes",
+    "note": "The polynomial with the two rates as roots gives an exact recurrence\nat every depth, including when rates coincide.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GeneralRb20"
+      }
+    ],
+    "statement": "theorem two_mode_recurrence : ∀ {R : Type u_1} [inst : CommRing R] (a b p q : R) (n : ℕ),\n  QatlibQuantumCircuits.GeneralRb20.signal a b p q (n + 2) =\n    (p + q) * QatlibQuantumCircuits.GeneralRb20.signal a b p q (n + 1) -\n      p * q * QatlibQuantumCircuits.GeneralRb20.signal a b p q n",
+    "statement_sha256": "8e3a01ae7bfdf8dc3ef7448372c284570902ae4bfdab184d8550c4a8603392f4"
+  },
   "QatlibQuantumCircuits.GenericZx18.controlled_product": {
     "file": "QatlibQuantumCircuits/Papers/GenericZx18/ControlledState.lean",
     "module": "QatlibQuantumCircuits.Papers.GenericZx18.ControlledState",
@@ -3486,6 +3582,38 @@
     "statement": "theorem terminal_descendants_eq : ∀ {Term : Type u_1} {step : Term → Term → Prop},\n  (∀ (a b c : Term),\n      Relation.ReflTransGen step a b →\n        Relation.ReflTransGen step a c → Relation.Join (Relation.ReflTransGen step) b c) →\n    ∀ {a b c : Term},\n      Relation.ReflTransGen step a b →\n        Relation.ReflTransGen step a c →\n          QatlibQuantumCircuits.HeisenbergZx23.Terminal step b →\n            QatlibQuantumCircuits.HeisenbergZx23.Terminal step c → b = c",
     "statement_sha256": "64a32633d756b4afc03ebe823a506142b8da607c83148cbbd97eef2fa3158589"
   },
+  "QatlibQuantumCircuits.HermPhase22.coefficient_real": {
+    "file": "QatlibQuantumCircuits/Papers/HermPhase22/RadialCorrection.lean",
+    "module": "QatlibQuantumCircuits.Papers.HermPhase22.RadialCorrection",
+    "note": "Real diagonal expectations of the two Kraus actions make the\ncoefficient in the first-order perturbation real.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HermPhase22"
+      }
+    ],
+    "statement": "theorem coefficient_real : ∀ {K : Type u_1} [inst : Fintype K] (a b : K → ℂ),\n  (∀ (k : K), (starRingEnd ℂ) (a k) = a k) →\n    (∀ (k : K), (starRingEnd ℂ) (b k) = b k) →\n      (starRingEnd ℂ) (∑ k, a k * (starRingEnd ℂ) (b k) - 1) = ∑ k, a k * (starRingEnd ℂ) (b k) - 1",
+    "statement_sha256": "94b75a8c9c5b548aaafb9b2464d6efbfc9af5f7859bf6167daec0249b22eb60d"
+  },
+  "QatlibQuantumCircuits.HermPhase22.positive_radial_correction": {
+    "file": "QatlibQuantumCircuits/Papers/HermPhase22/RadialCorrection.lean",
+    "module": "QatlibQuantumCircuits.Papers.HermPhase22.RadialCorrection",
+    "note": "A real radial correction with strictly positive remaining amplitude\npreserves the argument of the original eigenvalue.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HermPhase22"
+      }
+    ],
+    "statement": "theorem positive_radial_correction : ∀ (eigenvalue coefficient : ℂ),\n  (starRingEnd ℂ) coefficient = coefficient →\n    0 < 1 + coefficient.re → (eigenvalue + eigenvalue * coefficient).arg = eigenvalue.arg",
+    "statement_sha256": "e4d0541b1eb4c82fc56297c703e1a74cd984bf737cd93cb2d3aca121e89cd933"
+  },
   "QatlibQuantumCircuits.HoloZx26.compress_stabilizer": {
     "file": "QatlibQuantumCircuits/Papers/HoloZx26/OperatorPushing.lean",
     "module": "QatlibQuantumCircuits.Papers.HoloZx26.OperatorPushing",
@@ -3549,6 +3677,22 @@
     ],
     "statement": "theorem extract_correct : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.Hopps25.Gate V))\n  (A : Matrix V V (ZMod 2)) (x : V → ZMod 2) (a : ℝ),\n  QatlibQuantumCircuits.Hopps25.run gs (A.mulVec x, a) =\n    ((QatlibQuantumCircuits.Hopps25.extract gs A).1.mulVec x,\n      a + QatlibQuantumCircuits.Hopps25.evalTerms (QatlibQuantumCircuits.Hopps25.extract gs A).2 x)",
     "statement_sha256": "ef86ea295d7adbb70af2fa72f78c93604181196ef0827eacf17a2f39aa759d5a"
+  },
+  "QatlibQuantumCircuits.HwRc24.frame_coordinates": {
+    "file": "QatlibQuantumCircuits/Papers/HwRc24/VirtualPhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.HwRc24.VirtualPhase",
+    "note": "The corresponding change of the equatorial coordinates is a pair of\nsign changes, with the sine sign depending on both bits.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HwRc24"
+      }
+    ],
+    "statement": "theorem frame_coordinates : ∀ (halfTurn reflect : Bool) (φ : ℝ),\n  (Real.cos (QatlibQuantumCircuits.HwRc24.frameAngle halfTurn reflect φ) =\n      if halfTurn = true then -Real.cos φ else Real.cos φ) ∧\n    Real.sin (QatlibQuantumCircuits.HwRc24.frameAngle halfTurn reflect φ) =\n      if (halfTurn != reflect) = true then -Real.sin φ else Real.sin φ",
+    "statement_sha256": "8f8abaa3b7d57ed6deb68e2b77c6ea2b5074f0926178bd208e8d4b2a4d8300e6"
   },
   "QatlibQuantumCircuits.HybridBridge25.controlled_dephase": {
     "file": "QatlibQuantumCircuits/Papers/HybridBridge25/CoherentBranchRetention.lean",
@@ -4734,6 +4878,38 @@
     "statement": "theorem alternating_parity_sum : ∀ {V : Type u_1} (S : Finset V),\n  S.Nonempty →\n    ∀ (bits : V → Bool),\n      ∑ t ∈ S.powerset, (-1) ^ t.card * ((-1) ^ {i ∈ t | bits i = true}.card - 1) =\n        2 ^ S.card * ∏ i ∈ S, QatlibQuantumCircuits.SpiderNest21.bitValue (bits i)",
     "statement_sha256": "1b33e31098095eca537c2635db941080cdcf12df02b2ae0d769ad12611bc8140"
   },
+  "QatlibQuantumCircuits.MultiQubitRb12.combine_error": {
+    "file": "QatlibQuantumCircuits/Papers/MultiQubitRb12/InterleavedRate.lean",
+    "module": "QatlibQuantumCircuits.Papers.MultiQubitRb12.InterleavedRate",
+    "note": "Multiplication of independent depolarizing survival factors gives\nthe exact combined error.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiQubitRb12"
+      }
+    ],
+    "statement": "theorem combine_error : ∀ (reference gate : ℝ),\n  3 / 4 * (1 - (1 - 4 * reference / 3) * (1 - 4 * gate / 3)) = reference + gate - 4 / 3 * reference * gate",
+    "statement_sha256": "4f72472a391060640f106dd61d2572c33ee83d11db5e20a8cfa5c4ce9577cbf5"
+  },
+  "QatlibQuantumCircuits.MultiQubitRb12.recover_gate": {
+    "file": "QatlibQuantumCircuits/Papers/MultiQubitRb12/InterleavedRate.lean",
+    "module": "QatlibQuantumCircuits.Papers.MultiQubitRb12.InterleavedRate",
+    "note": "The interleaved-to-reference ratio recovers the gate error whenever\nthe reference survival factor is nonzero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiQubitRb12"
+      }
+    ],
+    "statement": "theorem recover_gate : ∀ (reference gate combined : ℝ),\n  1 - 4 * combined / 3 = (1 - 4 * reference / 3) * (1 - 4 * gate / 3) →\n    1 - 4 * reference / 3 ≠ 0 → 3 / 4 * (1 - (1 - 4 * combined / 3) / (1 - 4 * reference / 3)) = gate",
+    "statement_sha256": "5c27f29294811e28678a3bccbb620b813945858ef4d0f76a8e4ab5b9898378ea"
+  },
   "QatlibQuantumCircuits.MultiQudit15.controlledZ_swap": {
     "file": "QatlibQuantumCircuits/Papers/MultiQudit15/ControlledZ.lean",
     "module": "QatlibQuantumCircuits.Papers.MultiQudit15.ControlledZ",
@@ -4829,6 +5005,38 @@
     ],
     "statement": "theorem squaredMean_smul : ∀ {I : Type u_1} [inst : Fintype I] (z : ℂ) (U : Matrix I I ℂ),\n  QatlibQuantumCircuits.NeuralPhase25.squaredMean (z • U) = z ^ 2 * QatlibQuantumCircuits.NeuralPhase25.squaredMean U",
     "statement_sha256": "b3ad4ecf34790c3cf7a80f5578c78ae84d889bcc9f536b94da5d2527c142db99"
+  },
+  "QatlibQuantumCircuits.NistGates18.isotropic_depth": {
+    "file": "QatlibQuantumCircuits/Papers/NistGates18/DepthRecurrence.lean",
+    "module": "QatlibQuantumCircuits.Papers.NistGates18.DepthRecurrence",
+    "note": "At equal noise rates, the exact observable recurrence started at\nthe identity reduces to the single Clifford decay for every depth.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NistGates18"
+      }
+    ],
+    "statement": "theorem isotropic_depth : ∀ (p : ℝ) (n : ℕ), (QatlibQuantumCircuits.NistGates18.nistStep p p p)^[n] (1, 1, 1) = (p ^ n, p ^ n, p ^ n)",
+    "statement_sha256": "d94c1ba67ea73ef2a250f295871d83b80fd9a7a4d8b956e229c93f5e3ad98cbf"
+  },
+  "QatlibQuantumCircuits.NistGates18.isotropic_other_modes": {
+    "file": "QatlibQuantumCircuits/Papers/NistGates18/DepthRecurrence.lean",
+    "module": "QatlibQuantumCircuits.Papers.NistGates18.DepthRecurrence",
+    "note": "The other two exact equal-rate modes have opposite half rates.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NistGates18"
+      }
+    ],
+    "statement": "theorem isotropic_other_modes : ∀ (p : ℝ),\n  QatlibQuantumCircuits.NistGates18.nistStep p p p (1, -1, 0) = (p / 2, -(p / 2), 0) ∧\n    QatlibQuantumCircuits.NistGates18.nistStep p p p (1, 1, -2) = (-(p / 2), -(p / 2), p)",
+    "statement_sha256": "31ae83a27eb50e1e5075ebbec7b280149358fcc5becf61e5031419b03df6279a"
   },
   "QatlibQuantumCircuits.NmrRb08.quarter_four_times": {
     "file": "QatlibQuantumCircuits/Papers/NmrRb08/QuarterTurns.lean",
@@ -7549,6 +7757,38 @@
     ],
     "statement": "theorem trace_conjugateSum : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G] {ι : Type u_2} [inst_2 : Fintype ι] [inst_3 : DecidableEq ι]\n  (representation : G →* (Matrix ι ι ℂ)ˣ) (x : Matrix ι ι ℂ),\n  (QatlibQuantumCircuits.SkIrrep17.conjugateSum representation x).trace = ↑(Fintype.card G) * x.trace",
     "statement_sha256": "bc667b9b7660ddbd07e18b3848f90e6977bb38da409634e157d0f4b207a5cea3"
+  },
+  "QatlibQuantumCircuits.SmallPauli18.one_gate_average": {
+    "file": "QatlibQuantumCircuits/Papers/SmallPauli18/SignCancellation.lean",
+    "module": "QatlibQuantumCircuits.Papers.SmallPauli18.SignCancellation",
+    "note": "The one-gate uniform twirl preserves a commuting term and kills\nan anticommuting term.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SmallPauli18"
+      }
+    ],
+    "statement": "theorem one_gate_average : ∀ (a : ℝ), (a + a) / 2 = a ∧ (a + -a) / 2 = 0",
+    "statement_sha256": "196ea2d4bd4bc3f3af9416785a3c5227b47bd8133432343efe10cff47ef227c8"
+  },
+  "QatlibQuantumCircuits.SmallPauli18.weighted_sign_cancels": {
+    "file": "QatlibQuantumCircuits/Papers/SmallPauli18/SignCancellation.lean",
+    "module": "QatlibQuantumCircuits.Papers.SmallPauli18.SignCancellation",
+    "note": "An invariant weight and a sign-flipping permutation annihilate the\noff-diagonal coefficient summed over the twirling set.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SmallPauli18"
+      }
+    ],
+    "statement": "theorem weighted_sign_cancels : ∀ {W : Type u_1} [inst : Fintype W] (flip : W ≃ W) (weight sign : W → ℝ),\n  (∀ (w : W), weight (flip w) = weight w) → (∀ (w : W), sign (flip w) = -sign w) → ∑ w, weight w * sign w = 0",
+    "statement_sha256": "13a2aeae8653a713b3ef48f5331bce9dea436d610cea4b6e06662d37541b5e85"
   },
   "QatlibQuantumCircuits.SolidQubit08.average_error_from_process_error": {
     "file": "QatlibQuantumCircuits/Papers/SolidQubit08/ProcessOverlap.lean",

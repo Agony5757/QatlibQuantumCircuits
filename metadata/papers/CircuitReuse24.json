@@ -1,0 +1,111 @@
+{
+  "id": "CircuitReuse24",
+  "cite_key": "CircuitReuse24",
+  "title": "Optimizing Circuit Reusing and its Application in Randomized Benchmarking",
+  "authors": [
+    "Zhuo Chen",
+    "Guoding Liu",
+    "Xiongfeng Ma"
+  ],
+  "year": "2024",
+  "arxiv_id": "2407.15582",
+  "doi": "10.22331/q-2025-01-23-1606",
+  "summary": "Optimizes reuse of sampled circuits under a model with fixed preparation and incremental measurement costs.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2407.15582v3",
+    "version": "v3",
+    "sha256": "173464f750fa53ac152aa76db26061c4c7f941e1859cbdc51f2f023fc3431677"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (8)–(9), fixed-budget continuous optimum",
+      "statement": "In the affine reuse cost model the optimum balances inverse-repeat variance against the per-repeat cost.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eq. (11) and applications, integer counts and benchmarking",
+      "statement": "The source analyzes the integer choice, speedup, and evaluation of the reuse protocol on circuits at fixed experiment cost.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CircuitReuse24.variance_gap",
+      "claims": [
+        "c001"
+      ],
+      "note": "Any positive candidate with the balance identity gives the exact squared-distance variance gap, with explicit denominator conditions."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CircuitReuse24.square_root_minimizes",
+      "claims": [
+        "c001"
+      ],
+      "note": "For positive coefficients and budget, every positive real reuse count has variance at least that of the square-root reuse count."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "In the affine reuse cost model the optimum balances inverse-repeat variance against the per-repeat cost. The source analyzes the integer choice, speedup, and evaluation of the reuse protocol on circuits at fixed experiment cost.",
+      "boundary": "Eqs. (8)–(9), fixed-budget continuous optimum. Any positive candidate with the balance identity gives the exact squared-distance variance gap, with explicit denominator conditions. For positive coefficients and budget, every positive real reuse count has variance at least that of the square-root reuse count. Eq. (11) and applications, integer counts and benchmarking. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CircuitReuse24.square_root_minimizes",
+          "coverage": "restricted",
+          "note": "For positive coefficients and budget, every positive real reuse count has variance at least that of the square-root reuse count."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CircuitReuse24.variance_gap",
+          "coverage": "restricted",
+          "note": "Any positive candidate with the balance identity gives the exact squared-distance variance gap, with explicit denominator conditions."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source analyzes the integer choice, speedup, and evaluation of the reuse protocol on circuits at fixed experiment cost.",
+      "boundary": "Eq. (11) and applications, integer counts and benchmarking. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The source analyzes the integer choice, speedup, and evaluation of the reuse protocol on circuits at fixed experiment cost.",
+      "boundary": "Eq. (11) and applications, integer counts and benchmarking. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "In the affine reuse cost model the optimum balances inverse-repeat variance against the per-repeat cost. The source analyzes the integer choice, speedup, and evaluation of the reuse protocol on circuits at fixed experiment cost.",
+      "boundary": "Eqs. (8)–(9), fixed-budget continuous optimum. Any positive candidate with the balance identity gives the exact squared-distance variance gap, with explicit denominator conditions. For positive coefficients and budget, every positive real reuse count has variance at least that of the square-root reuse count. Eq. (11) and applications, integer counts and benchmarking. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CircuitReuse24.square_root_minimizes",
+          "coverage": "restricted",
+          "note": "For positive coefficients and budget, every positive real reuse count has variance at least that of the square-root reuse count."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CircuitReuse24.variance_gap",
+          "coverage": "restricted",
+          "note": "Any positive candidate with the balance identity gives the exact squared-distance variance gap, with explicit denominator conditions."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "abb78fb9040f1f1d6341bd910f60be47750f811a"
+  }
+}

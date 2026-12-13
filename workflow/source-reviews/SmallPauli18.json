@@ -1,0 +1,81 @@
+{
+  "paper_id": "SmallPauli18",
+  "source_sha256": "28168499e013d7ca88745646b07150f16ae6538510f0d567e3d7088589e4423b",
+  "library_commit": "abb78fb9040f1f1d6341bd910f60be47750f811a",
+  "consumer": "verification/Batch38Consumer.lean",
+  "source_version": "1807.04973v3",
+  "dimensions": {
+    "math": {
+      "target": "The paired twirl of a single Pauli preserves commuting coefficients and kills anticommuting coefficients. A full twirl removes off-diagonal terms when the corresponding sign sum vanishes. The source constructs a suitable set from the channel support and compares set size, shot and simulation requirements.",
+      "boundary": "§III C–D, Eqs. (4)–(6), signs in one-gate and finite twirls. For any finite index set a sign-reversing permutation that preserves the real weights forces the weighted coefficient to vanish. The two-element equal-weight scalar average preserves the commuting branch and kills the anticommuting branch. §IV, small-set construction and resource tradeoffs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SmallPauli18.weighted_sign_cancels": {
+              "coverage": "restricted",
+              "note": "For any finite index set a sign-reversing permutation that preserves the real weights forces the weighted coefficient to vanish."
+            },
+            "QatlibQuantumCircuits.SmallPauli18.one_gate_average": {
+              "coverage": "restricted",
+              "note": "The two-element equal-weight scalar average preserves the commuting branch and kills the anticommuting branch."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source constructs a suitable set from the channel support and compares set size, shot and simulation requirements.",
+      "boundary": "§IV, small-set construction and resource tradeoffs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The paired twirl of a single Pauli preserves commuting coefficients and kills anticommuting coefficients. A full twirl removes off-diagonal terms when the corresponding sign sum vanishes. The source constructs a suitable set from the channel support and compares set size, shot and simulation requirements.",
+      "boundary": "§III C–D, Eqs. (4)–(6), signs in one-gate and finite twirls. For any finite index set a sign-reversing permutation that preserves the real weights forces the weighted coefficient to vanish. The two-element equal-weight scalar average preserves the commuting branch and kills the anticommuting branch. §IV, small-set construction and resource tradeoffs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SmallPauli18.weighted_sign_cancels": {
+              "coverage": "restricted",
+              "note": "For any finite index set a sign-reversing permutation that preserves the real weights forces the weighted coefficient to vanish."
+            },
+            "QatlibQuantumCircuits.SmallPauli18.one_gate_average": {
+              "coverage": "restricted",
+              "note": "The two-element equal-weight scalar average preserves the commuting branch and kills the anticommuting branch."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source constructs a suitable set from the channel support and compares set size, shot and simulation requirements.",
+      "boundary": "§IV, small-set construction and resource tradeoffs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

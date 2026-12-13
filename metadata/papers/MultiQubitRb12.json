@@ -1,0 +1,119 @@
+{
+  "id": "MultiQubitRb12",
+  "cite_key": "MultiQubitRb12",
+  "title": "Randomized Benchmarking of Multi-Qubit Gates",
+  "authors": [
+    "J. P. Gaebler",
+    "A. M. Meier",
+    "T. R. Tan",
+    "R. Bowler",
+    "Y. Lin",
+    "D. Hanneke",
+    "J. D. Jost",
+    "J. P. Home",
+    "E. Knill",
+    "D. Leibfried",
+    "D. J. Wineland"
+  ],
+  "year": "2012",
+  "arxiv_id": "1203.3733",
+  "doi": "10.1103/physrevlett.108.260503",
+  "summary": "Benchmarks multi-qubit gates with random Clifford sequences and interleaving.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1203.3733v2",
+    "version": "v2",
+    "sha256": "c9fb9719bea4f2d4e6e2fe3de006ecbdda9bcd26a4238872505ecfeb967aa816"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (3)–(4), independent two-qubit depolarizing errors",
+      "statement": "Independent depolarizing factors multiply, so the target error can be isolated by comparing the interleaved and reference decay factors.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sections III–VIII, multi-qubit protocol and experimental estimates",
+      "statement": "The source analyzes actual multi-qubit benchmarking sequences, target gate fidelity and uncertainty, with resource comparisons.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.MultiQubitRb12.combine_error",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multiplication of the two exact two-qubit depolarization factors yields the expanded combined rate, including the product correction."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.MultiQubitRb12.recover_gate",
+      "claims": [
+        "c001"
+      ],
+      "note": "When the reference factor is nonzero, the source rate-ratio expression exactly recovers the target parameter."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Independent depolarizing factors multiply, so the target error can be isolated by comparing the interleaved and reference decay factors. The source analyzes actual multi-qubit benchmarking sequences, target gate fidelity and uncertainty, with resource comparisons.",
+      "boundary": "Eqs. (3)–(4), independent two-qubit depolarizing errors. Multiplication of the two exact two-qubit depolarization factors yields the expanded combined rate, including the product correction. When the reference factor is nonzero, the source rate-ratio expression exactly recovers the target parameter. Sections III–VIII, multi-qubit protocol and experimental estimates. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MultiQubitRb12.combine_error",
+          "coverage": "restricted",
+          "note": "Multiplication of the two exact two-qubit depolarization factors yields the expanded combined rate, including the product correction."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MultiQubitRb12.recover_gate",
+          "coverage": "restricted",
+          "note": "When the reference factor is nonzero, the source rate-ratio expression exactly recovers the target parameter."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source analyzes actual multi-qubit benchmarking sequences, target gate fidelity and uncertainty, with resource comparisons.",
+      "boundary": "Sections III–VIII, multi-qubit protocol and experimental estimates. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Independent depolarizing factors multiply, so the target error can be isolated by comparing the interleaved and reference decay factors. The source analyzes actual multi-qubit benchmarking sequences, target gate fidelity and uncertainty, with resource comparisons.",
+      "boundary": "Eqs. (3)–(4), independent two-qubit depolarizing errors. Multiplication of the two exact two-qubit depolarization factors yields the expanded combined rate, including the product correction. When the reference factor is nonzero, the source rate-ratio expression exactly recovers the target parameter. Sections III–VIII, multi-qubit protocol and experimental estimates. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MultiQubitRb12.combine_error",
+          "coverage": "restricted",
+          "note": "Multiplication of the two exact two-qubit depolarization factors yields the expanded combined rate, including the product correction."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MultiQubitRb12.recover_gate",
+          "coverage": "restricted",
+          "note": "When the reference factor is nonzero, the source rate-ratio expression exactly recovers the target parameter."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source analyzes actual multi-qubit benchmarking sequences, target gate fidelity and uncertainty, with resource comparisons.",
+      "boundary": "Sections III–VIII, multi-qubit protocol and experimental estimates. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "abb78fb9040f1f1d6341bd910f60be47750f811a"
+  }
+}

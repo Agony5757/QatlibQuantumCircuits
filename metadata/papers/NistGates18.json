@@ -1,0 +1,125 @@
+{
+  "id": "NistGates18",
+  "cite_key": "NistGates18",
+  "title": "Randomized Benchmarking under Different Gatesets",
+  "authors": [
+    "Kristine Boone",
+    "Arnaud Carignan-Dugas",
+    "Joel J. Wallman",
+    "Joseph Emerson"
+  ],
+  "year": "2018",
+  "arxiv_id": "1811.01920",
+  "doi": "10.1103/physreva.99.032329",
+  "summary": "Compares NIST and Clifford randomized benchmarking gate sets.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1811.01920v1",
+    "version": "v1",
+    "sha256": "18a06cfef82333c000d218778248004064394bde2c4512ef34d12062238cb842"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (26)–(29), equal Bloch-diagonal rates",
+      "statement": "The restricted NIST gate set obeys a three-coordinate recursion, with distinct modes and a principal decay also related to the Clifford average.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Anisotropic spectrum, error factor and experiment",
+      "statement": "The paper analyzes departure from the common-rate case and compares error estimates and behavior with different experimental gate sequences.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.NistGates18.isotropic_depth",
+      "claims": [
+        "c001"
+      ],
+      "note": "When all three physical diagonal rates coincide, the exact recursion from the identity has the scalar Clifford decay at every depth."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.NistGates18.isotropic_other_modes",
+      "claims": [
+        "c001"
+      ],
+      "note": "At the same isotropic point the stated independent vectors have exact rates p/2 and minus p/2."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The restricted NIST gate set obeys a three-coordinate recursion, with distinct modes and a principal decay also related to the Clifford average. The paper analyzes departure from the common-rate case and compares error estimates and behavior with different experimental gate sequences.",
+      "boundary": "Eqs. (26)–(29), equal Bloch-diagonal rates. When all three physical diagonal rates coincide, the exact recursion from the identity has the scalar Clifford decay at every depth. At the same isotropic point the stated independent vectors have exact rates p/2 and minus p/2. Anisotropic spectrum, error factor and experiment. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NistGates18.isotropic_depth",
+          "coverage": "restricted",
+          "note": "When all three physical diagonal rates coincide, the exact recursion from the identity has the scalar Clifford decay at every depth."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NistGates18.isotropic_other_modes",
+          "coverage": "restricted",
+          "note": "At the same isotropic point the stated independent vectors have exact rates p/2 and minus p/2."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "The restricted NIST gate set obeys a three-coordinate recursion, with distinct modes and a principal decay also related to the Clifford average. The paper analyzes departure from the common-rate case and compares error estimates and behavior with different experimental gate sequences.",
+      "boundary": "Eqs. (26)–(29), equal Bloch-diagonal rates. When all three physical diagonal rates coincide, the exact recursion from the identity has the scalar Clifford decay at every depth. At the same isotropic point the stated independent vectors have exact rates p/2 and minus p/2. Anisotropic spectrum, error factor and experiment. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NistGates18.isotropic_depth",
+          "coverage": "restricted",
+          "note": "When all three physical diagonal rates coincide, the exact recursion from the identity has the scalar Clifford decay at every depth."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NistGates18.isotropic_other_modes",
+          "coverage": "restricted",
+          "note": "At the same isotropic point the stated independent vectors have exact rates p/2 and minus p/2."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The restricted NIST gate set obeys a three-coordinate recursion, with distinct modes and a principal decay also related to the Clifford average. The paper analyzes departure from the common-rate case and compares error estimates and behavior with different experimental gate sequences.",
+      "boundary": "Eqs. (26)–(29), equal Bloch-diagonal rates. When all three physical diagonal rates coincide, the exact recursion from the identity has the scalar Clifford decay at every depth. At the same isotropic point the stated independent vectors have exact rates p/2 and minus p/2. Anisotropic spectrum, error factor and experiment. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NistGates18.isotropic_depth",
+          "coverage": "restricted",
+          "note": "When all three physical diagonal rates coincide, the exact recursion from the identity has the scalar Clifford decay at every depth."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NistGates18.isotropic_other_modes",
+          "coverage": "restricted",
+          "note": "At the same isotropic point the stated independent vectors have exact rates p/2 and minus p/2."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper analyzes departure from the common-rate case and compares error estimates and behavior with different experimental gate sequences.",
+      "boundary": "Anisotropic spectrum, error factor and experiment. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "abb78fb9040f1f1d6341bd910f60be47750f811a"
+  }
+}

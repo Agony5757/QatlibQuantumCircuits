@@ -1,0 +1,68 @@
+{
+  "paper_id": "HwRc24",
+  "source_sha256": "169f64ff72e114ec7ac05aaf99a29859a0cac91e65bde1e33a72ffaa560ebb9a",
+  "library_commit": "abb78fb9040f1f1d6341bd910f60be47750f811a",
+  "consumer": "verification/Batch38Consumer.lean",
+  "source_version": "2406.13967v1",
+  "dimensions": {
+    "math": {
+      "target": "Absorbing Pauli frames into the three virtual-Z pulses requires only identity, angle negation, pi minus angle, or pi plus angle.",
+      "boundary": "§II, Eq. (1) and virtual-Z alternatives. For any real angle and both binary choices, the equatorial sine and cosine outputs have the specified exact sign changes.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HwRc24.frame_coordinates": {
+              "coverage": "restricted",
+              "note": "For any real angle and both binary choices, the equatorial sine and cosine outputs have the specified exact sign changes."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The work builds a hardware implementation of the complete frame-dependent rewrite and compares classical scheduling and execution costs.",
+      "boundary": "FPGA implementation and runtime comparison. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Absorbing Pauli frames into the three virtual-Z pulses requires only identity, angle negation, pi minus angle, or pi plus angle. The work builds a hardware implementation of the complete frame-dependent rewrite and compares classical scheduling and execution costs.",
+      "boundary": "§II, Eq. (1) and virtual-Z alternatives. For any real angle and both binary choices, the equatorial sine and cosine outputs have the specified exact sign changes. FPGA implementation and runtime comparison. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HwRc24.frame_coordinates": {
+              "coverage": "restricted",
+              "note": "For any real angle and both binary choices, the equatorial sine and cosine outputs have the specified exact sign changes."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The work builds a hardware implementation of the complete frame-dependent rewrite and compares classical scheduling and execution costs.",
+      "boundary": "FPGA implementation and runtime comparison. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "DynamicRb24",
+  "cite_key": "DynamicRb24",
+  "title": "Randomized Benchmarking Protocol for Dynamic Circuits",
+  "authors": [
+    "Liran Shirizly",
+    "Luke C. G. Govia",
+    "David C. McKay"
+  ],
+  "year": "2024",
+  "arxiv_id": "2408.07677",
+  "doi": "10.1103/physreva.111.012611",
+  "summary": "Benchmarks dynamic circuit operations interleaved with reference gates.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2408.07677v1",
+    "version": "v1",
+    "sha256": "ef94524d957c4eea7cbf40058810eb58cfa53c66f146bb40a11f1c92175a1d49"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II and Fig. 1, ideal measurement-qubit reset by conditional X",
+      "statement": "Measuring the measurement qubit and applying the conditional correction resets it to the zero basis state.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Noise analysis and experiments, assignment error and feedforward",
+      "statement": "The source analyzes and measures the reference and interleaved curves including measurement time, assignment errors and feedback operations.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DynamicRb24.reset_eq_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two unnormalized ideal matrix outcome branches sum to the input trace times the zero basis projector."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.DynamicRb24.reset_trace_idempotent",
+      "claims": [
+        "c001"
+      ],
+      "note": "The modeled ideal reset preserves trace and repeating it has the same output."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Measuring the measurement qubit and applying the conditional correction resets it to the zero basis state. The source analyzes and measures the reference and interleaved curves including measurement time, assignment errors and feedback operations.",
+      "boundary": "§II and Fig. 1, ideal measurement-qubit reset by conditional X. The two unnormalized ideal matrix outcome branches sum to the input trace times the zero basis projector. The modeled ideal reset preserves trace and repeating it has the same output. Noise analysis and experiments, assignment error and feedforward. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DynamicRb24.reset_eq_trace",
+          "coverage": "restricted",
+          "note": "The two unnormalized ideal matrix outcome branches sum to the input trace times the zero basis projector."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DynamicRb24.reset_trace_idempotent",
+          "coverage": "restricted",
+          "note": "The modeled ideal reset preserves trace and repeating it has the same output."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source analyzes and measures the reference and interleaved curves including measurement time, assignment errors and feedback operations.",
+      "boundary": "Noise analysis and experiments, assignment error and feedforward. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Measuring the measurement qubit and applying the conditional correction resets it to the zero basis state. The source analyzes and measures the reference and interleaved curves including measurement time, assignment errors and feedback operations.",
+      "boundary": "§II and Fig. 1, ideal measurement-qubit reset by conditional X. The two unnormalized ideal matrix outcome branches sum to the input trace times the zero basis projector. The modeled ideal reset preserves trace and repeating it has the same output. Noise analysis and experiments, assignment error and feedforward. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DynamicRb24.reset_eq_trace",
+          "coverage": "restricted",
+          "note": "The two unnormalized ideal matrix outcome branches sum to the input trace times the zero basis projector."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DynamicRb24.reset_trace_idempotent",
+          "coverage": "restricted",
+          "note": "The modeled ideal reset preserves trace and repeating it has the same output."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source analyzes and measures the reference and interleaved curves including measurement time, assignment errors and feedback operations.",
+      "boundary": "Noise analysis and experiments, assignment error and feedforward. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "abb78fb9040f1f1d6341bd910f60be47750f811a"
+  }
+}
