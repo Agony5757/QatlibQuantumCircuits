@@ -1,0 +1,81 @@
+{
+  "paper_id": "CxBias22",
+  "source_sha256": "9ab3ec42d5fa575e57d12fccf024f5412f6bba194109fae376c3f5fbf0dce5db",
+  "library_commit": "132e8f5d49a7a7245258bfa8feb68a06b3633bc2",
+  "consumer": "verification/Batch36Consumer.lean",
+  "source_version": "2206.00009v1",
+  "dimensions": {
+    "math": {
+      "target": "The two categories of nonidentity noise fix the total error and combine with their ratio to determine the bias and average gate fidelity. The source constructs phase-sensitive benchmark schemes and analyzes assumptions, estimator accuracy and experimental resources.",
+      "boundary": "Eqs. (3)–(7), error classes and average fidelity. The source's process-to-gate conversion expresses average infidelity as dimension over dimension plus one times the total of the two error weights. From a finite bias and nonzero total and nondephasing masses, the two original masses are recovered exactly. Deriving and measuring the masses from channels remains open. Protocols and simulated bias estimation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CxBias22.fidelity_from_error_partition": {
+              "coverage": "restricted",
+              "note": "The source's process-to-gate conversion expresses average infidelity as dimension over dimension plus one times the total of the two error weights."
+            },
+            "QatlibQuantumCircuits.CxBias22.reconstruct_error_partition": {
+              "coverage": "restricted",
+              "note": "From a finite bias and nonzero total and nondephasing masses, the two original masses are recovered exactly. Deriving and measuring the masses from channels remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source constructs phase-sensitive benchmark schemes and analyzes assumptions, estimator accuracy and experimental resources.",
+      "boundary": "Protocols and simulated bias estimation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The two categories of nonidentity noise fix the total error and combine with their ratio to determine the bias and average gate fidelity. The source constructs phase-sensitive benchmark schemes and analyzes assumptions, estimator accuracy and experimental resources.",
+      "boundary": "Eqs. (3)–(7), error classes and average fidelity. The source's process-to-gate conversion expresses average infidelity as dimension over dimension plus one times the total of the two error weights. From a finite bias and nonzero total and nondephasing masses, the two original masses are recovered exactly. Deriving and measuring the masses from channels remains open. Protocols and simulated bias estimation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CxBias22.fidelity_from_error_partition": {
+              "coverage": "restricted",
+              "note": "The source's process-to-gate conversion expresses average infidelity as dimension over dimension plus one times the total of the two error weights."
+            },
+            "QatlibQuantumCircuits.CxBias22.reconstruct_error_partition": {
+              "coverage": "restricted",
+              "note": "From a finite bias and nonzero total and nondephasing masses, the two original masses are recovered exactly. Deriving and measuring the masses from channels remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source constructs phase-sensitive benchmark schemes and analyzes assumptions, estimator accuracy and experimental resources.",
+      "boundary": "Protocols and simulated bias estimation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "MidMeasure24",
+  "cite_key": "MidMeasure24",
+  "title": "A generalized cycle benchmarking algorithm for characterizing mid-circuit measurements",
+  "authors": [
+    "Zhihan Zhang",
+    "Senrui Chen",
+    "Yunchao Liu",
+    "Liang Jiang"
+  ],
+  "year": "2024",
+  "arxiv_id": "2406.02669",
+  "doi": "10.1103/prxquantum.6.010310",
+  "summary": "Extends cycle benchmarking to mid-circuit measurements and their classical measurement outcomes.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2406.02669v2",
+    "version": "v2",
+    "sha256": "aefa6646bcbc83d80279b096e2eb15485d23099569bb06a6d27d6841bfe02e1e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (24) and protocol step 4, Fourier weights",
+      "statement": "Fourier signs of the recorded measurement bits weight the observed output to isolate components in the joint transform.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Learnability and complete mid-circuit protocol",
+      "statement": "The source characterizes learnable Pauli fidelities and their products along walks and develops a scalable system and measurement protocol.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.MidMeasure24.binary_fourier_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Adding the two classical one-bit Fourier coefficients gives twice the zero-outcome component."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.MidMeasure24.binary_fourier_difference",
+      "claims": [
+        "c001"
+      ],
+      "note": "Subtracting those coefficients gives twice the one-outcome component."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.MidMeasure24.outcome_mask_product",
+      "claims": [
+        "c001"
+      ],
+      "note": "For an arbitrary finite set of record bits, multiplying the two mask signs is precisely the sign of their xor. The joint transform of actual instruments remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Fourier signs of the recorded measurement bits weight the observed output to isolate components in the joint transform. The source characterizes learnable Pauli fidelities and their products along walks and develops a scalable system and measurement protocol.",
+      "boundary": "Eq. (24) and protocol step 4, Fourier weights. Adding the two classical one-bit Fourier coefficients gives twice the zero-outcome component. Subtracting those coefficients gives twice the one-outcome component. For an arbitrary finite set of record bits, multiplying the two mask signs is precisely the sign of their xor. The joint transform of actual instruments remains open. Learnability and complete mid-circuit protocol. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MidMeasure24.binary_fourier_difference",
+          "coverage": "restricted",
+          "note": "Subtracting those coefficients gives twice the one-outcome component."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MidMeasure24.binary_fourier_sum",
+          "coverage": "restricted",
+          "note": "Adding the two classical one-bit Fourier coefficients gives twice the zero-outcome component."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MidMeasure24.outcome_mask_product",
+          "coverage": "restricted",
+          "note": "For an arbitrary finite set of record bits, multiplying the two mask signs is precisely the sign of their xor. The joint transform of actual instruments remains open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source characterizes learnable Pauli fidelities and their products along walks and develops a scalable system and measurement protocol.",
+      "boundary": "Learnability and complete mid-circuit protocol. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Fourier signs of the recorded measurement bits weight the observed output to isolate components in the joint transform. The source characterizes learnable Pauli fidelities and their products along walks and develops a scalable system and measurement protocol.",
+      "boundary": "Eq. (24) and protocol step 4, Fourier weights. Adding the two classical one-bit Fourier coefficients gives twice the zero-outcome component. Subtracting those coefficients gives twice the one-outcome component. For an arbitrary finite set of record bits, multiplying the two mask signs is precisely the sign of their xor. The joint transform of actual instruments remains open. Learnability and complete mid-circuit protocol. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MidMeasure24.binary_fourier_difference",
+          "coverage": "restricted",
+          "note": "Subtracting those coefficients gives twice the one-outcome component."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MidMeasure24.binary_fourier_sum",
+          "coverage": "restricted",
+          "note": "Adding the two classical one-bit Fourier coefficients gives twice the zero-outcome component."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MidMeasure24.outcome_mask_product",
+          "coverage": "restricted",
+          "note": "For an arbitrary finite set of record bits, multiplying the two mask signs is precisely the sign of their xor. The joint transform of actual instruments remains open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source characterizes learnable Pauli fidelities and their products along walks and develops a scalable system and measurement protocol.",
+      "boundary": "Learnability and complete mid-circuit protocol. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "132e8f5d49a7a7245258bfa8feb68a06b3633bc2"
+  }
+}

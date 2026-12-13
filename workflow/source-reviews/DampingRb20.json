@@ -1,0 +1,81 @@
+{
+  "paper_id": "DampingRb20",
+  "source_sha256": "5961407d440bafd843cff0728c9fea60cbf9c24a65207dc1500bb2f831bd70cf",
+  "library_commit": "132e8f5d49a7a7245258bfa8feb68a06b3633bc2",
+  "consumer": "verification/Batch36Consumer.lean",
+  "source_version": "2008.09197v1",
+  "dimensions": {
+    "math": {
+      "target": "The total transverse rate equals one half the relaxation rate plus the pure dephasing rate. The source gives extraction methods robust to some state preparation and measurement errors, derives bounds and discusses experimental settings.",
+      "boundary": "Eq. (6), transverse damping. Exponentiating the stated sum gives the exact product of relaxation and pure dephasing factors at any time. For nonnegative time and pure dephasing the half-relaxation factor is an upper bound for the product. The open-system perturbation and diamond-norm derivations remain open. Sections IV–VII, generalized fitting and norm bounds. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DampingRb20.transverse_decay_factor": {
+              "coverage": "restricted",
+              "note": "Exponentiating the stated sum gives the exact product of relaxation and pure dephasing factors at any time."
+            },
+            "QatlibQuantumCircuits.DampingRb20.transverse_le_relaxation": {
+              "coverage": "restricted",
+              "note": "For nonnegative time and pure dephasing the half-relaxation factor is an upper bound for the product. The open-system perturbation and diamond-norm derivations remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source gives extraction methods robust to some state preparation and measurement errors, derives bounds and discusses experimental settings.",
+      "boundary": "Sections IV–VII, generalized fitting and norm bounds. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The total transverse rate equals one half the relaxation rate plus the pure dephasing rate. The source gives extraction methods robust to some state preparation and measurement errors, derives bounds and discusses experimental settings.",
+      "boundary": "Eq. (6), transverse damping. Exponentiating the stated sum gives the exact product of relaxation and pure dephasing factors at any time. For nonnegative time and pure dephasing the half-relaxation factor is an upper bound for the product. The open-system perturbation and diamond-norm derivations remain open. Sections IV–VII, generalized fitting and norm bounds. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DampingRb20.transverse_decay_factor": {
+              "coverage": "restricted",
+              "note": "Exponentiating the stated sum gives the exact product of relaxation and pure dephasing factors at any time."
+            },
+            "QatlibQuantumCircuits.DampingRb20.transverse_le_relaxation": {
+              "coverage": "restricted",
+              "note": "For nonnegative time and pure dephasing the half-relaxation factor is an upper bound for the product. The open-system perturbation and diamond-norm derivations remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source gives extraction methods robust to some state preparation and measurement errors, derives bounds and discusses experimental settings.",
+      "boundary": "Sections IV–VII, generalized fitting and norm bounds. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

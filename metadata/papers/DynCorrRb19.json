@@ -1,0 +1,114 @@
+{
+  "id": "DynCorrRb19",
+  "cite_key": "DynCorrRb19",
+  "title": "Dynamically corrected gates suppress spatio-temporal error correlations as measured by randomized benchmarking",
+  "authors": [
+    "C. L. Edmunds",
+    "C. Hempel",
+    "R. J. Harris",
+    "V. M. Frey",
+    "T. M. Stace",
+    "M. J. Biercuk"
+  ],
+  "year": "2019",
+  "arxiv_id": "1909.10727",
+  "doi": "10.1103/physrevresearch.2.013156",
+  "summary": "Analyzes how dynamically corrected gates affect measured spatio-temporal noise correlations.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1909.10727v1",
+    "version": "v1",
+    "sha256": "1ac0b6305bcd3e8eb762bfd67350ef89a47610427f3e661b2757e3204ee89590"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eq. (1) and Fig. 1(e), common-error walk",
+      "statement": "An error shared by all the steps multiplies the sequence's intrinsic walk and its norm statistics.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sections III–V, correlated errors and experimental suppression",
+      "statement": "The paper derives and measures how error correlations, composite gates and averaging costs affect measured benchmarking outcomes.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DynCorrRb19.shared_walk",
+      "claims": [
+        "c001"
+      ],
+      "note": "For every finite collection of real module steps, a shared perturbation scales the intrinsic walk exactly."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.DynCorrRb19.shared_walk_squared_norm",
+      "claims": [
+        "c001"
+      ],
+      "note": "The squared norm has the exact shared-error-squared factor. Correlation inference, pulse-dependent axes and physical noise ensembles remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "An error shared by all the steps multiplies the sequence's intrinsic walk and its norm statistics. The paper derives and measures how error correlations, composite gates and averaging costs affect measured benchmarking outcomes.",
+      "boundary": "§II, Eq. (1) and Fig. 1(e), common-error walk. For every finite collection of real module steps, a shared perturbation scales the intrinsic walk exactly. The squared norm has the exact shared-error-squared factor. Correlation inference, pulse-dependent axes and physical noise ensembles remain open. Sections III–V, correlated errors and experimental suppression. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DynCorrRb19.shared_walk",
+          "coverage": "restricted",
+          "note": "For every finite collection of real module steps, a shared perturbation scales the intrinsic walk exactly."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DynCorrRb19.shared_walk_squared_norm",
+          "coverage": "restricted",
+          "note": "The squared norm has the exact shared-error-squared factor. Correlation inference, pulse-dependent axes and physical noise ensembles remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper derives and measures how error correlations, composite gates and averaging costs affect measured benchmarking outcomes.",
+      "boundary": "Sections III–V, correlated errors and experimental suppression. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "An error shared by all the steps multiplies the sequence's intrinsic walk and its norm statistics. The paper derives and measures how error correlations, composite gates and averaging costs affect measured benchmarking outcomes.",
+      "boundary": "§II, Eq. (1) and Fig. 1(e), common-error walk. For every finite collection of real module steps, a shared perturbation scales the intrinsic walk exactly. The squared norm has the exact shared-error-squared factor. Correlation inference, pulse-dependent axes and physical noise ensembles remain open. Sections III–V, correlated errors and experimental suppression. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DynCorrRb19.shared_walk",
+          "coverage": "restricted",
+          "note": "For every finite collection of real module steps, a shared perturbation scales the intrinsic walk exactly."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DynCorrRb19.shared_walk_squared_norm",
+          "coverage": "restricted",
+          "note": "The squared norm has the exact shared-error-squared factor. Correlation inference, pulse-dependent axes and physical noise ensembles remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper derives and measures how error correlations, composite gates and averaging costs affect measured benchmarking outcomes.",
+      "boundary": "Sections III–V, correlated errors and experimental suppression. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "132e8f5d49a7a7245258bfa8feb68a06b3633bc2"
+  }
+}

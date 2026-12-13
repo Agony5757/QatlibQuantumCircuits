@@ -1,0 +1,95 @@
+{
+  "paper_id": "RobustRb10",
+  "source_sha256": "bba30fb0b3f6cdd9a8d0cfc3a6f48344a8688898b781477fa2595f5cebb26378",
+  "library_commit": "132e8f5d49a7a7245258bfa8feb68a06b3633bc2",
+  "consumer": "verification/Batch36Consumer.lean",
+  "source_version": "1009.3639v1",
+  "dimensions": {
+    "math": {
+      "target": "The leading perturbation comprises one insertion at a time and the higher-order residual is bounded by products of individual noise magnitudes. The source proves the constant and first-order fit models, higher-order estimates and scalable benchmarking resources.",
+      "boundary": "Eqs. (11) and (18), first-order sequence expansion. An arbitrary two-gate ordered product has an exact zeroth term, two ordered single perturbation terms and one ordered quadratic term. The quadratic remainder in a normed ring is bounded by the product of the two perturbation norms. The all-length averaged channel terms remain open. Benchmark protocol and all-order error scaling. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RobustRb10.ordered_first_order": {
+              "coverage": "restricted",
+              "note": "An arbitrary two-gate ordered product has an exact zeroth term, two ordered single perturbation terms and one ordered quadratic term."
+            },
+            "QatlibQuantumCircuits.RobustRb10.ordered_remainder_norm": {
+              "coverage": "restricted",
+              "note": "The quadratic remainder in a normed ring is bounded by the product of the two perturbation norms. The all-length averaged channel terms remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The leading perturbation comprises one insertion at a time and the higher-order residual is bounded by products of individual noise magnitudes. The source proves the constant and first-order fit models, higher-order estimates and scalable benchmarking resources.",
+      "boundary": "Eqs. (11) and (18), first-order sequence expansion. An arbitrary two-gate ordered product has an exact zeroth term, two ordered single perturbation terms and one ordered quadratic term. The quadratic remainder in a normed ring is bounded by the product of the two perturbation norms. The all-length averaged channel terms remain open. Benchmark protocol and all-order error scaling. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RobustRb10.ordered_first_order": {
+              "coverage": "restricted",
+              "note": "An arbitrary two-gate ordered product has an exact zeroth term, two ordered single perturbation terms and one ordered quadratic term."
+            },
+            "QatlibQuantumCircuits.RobustRb10.ordered_remainder_norm": {
+              "coverage": "restricted",
+              "note": "The quadratic remainder in a normed ring is bounded by the product of the two perturbation norms. The all-length averaged channel terms remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The leading perturbation comprises one insertion at a time and the higher-order residual is bounded by products of individual noise magnitudes. The source proves the constant and first-order fit models, higher-order estimates and scalable benchmarking resources.",
+      "boundary": "Eqs. (11) and (18), first-order sequence expansion. An arbitrary two-gate ordered product has an exact zeroth term, two ordered single perturbation terms and one ordered quadratic term. The quadratic remainder in a normed ring is bounded by the product of the two perturbation norms. The all-length averaged channel terms remain open. Benchmark protocol and all-order error scaling. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RobustRb10.ordered_first_order": {
+              "coverage": "restricted",
+              "note": "An arbitrary two-gate ordered product has an exact zeroth term, two ordered single perturbation terms and one ordered quadratic term."
+            },
+            "QatlibQuantumCircuits.RobustRb10.ordered_remainder_norm": {
+              "coverage": "restricted",
+              "note": "The quadratic remainder in a normed ring is bounded by the product of the two perturbation norms. The all-length averaged channel terms remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source proves the constant and first-order fit models, higher-order estimates and scalable benchmarking resources.",
+      "boundary": "Benchmark protocol and all-order error scaling. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

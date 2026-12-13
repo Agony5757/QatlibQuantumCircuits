@@ -1,0 +1,120 @@
+{
+  "id": "DesignRb21",
+  "cite_key": "DesignRb21",
+  "title": "Quantum circuits for exact unitary $t$-designs and applications to higher-order randomized benchmarking",
+  "authors": [
+    "Yoshifumi Nakata",
+    "Da Zhao",
+    "Takayuki Okuda",
+    "Eiichi Bannai",
+    "Yasunari Suzuki",
+    "Shiro Tamiya",
+    "Kentaro Heya",
+    "Zhiguang Yan",
+    "Kun Zuo",
+    "Shuhei Tamate",
+    "Yutaka Tabuchi",
+    "Yasunobu Nakamura"
+  ],
+  "year": "2021",
+  "arxiv_id": "2102.12617",
+  "doi": "10.1103/prxquantum.2.030339",
+  "summary": "Constructs exact unitary designs and uses higher moments for randomized benchmarking.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2102.12617v3",
+    "version": "v3",
+    "sha256": "1553ce444c3b5a80872aaa97420a1b4bc46d832b4d965c0d4ae14fc06eb2c68c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (33), higher-order conditional readout",
+      "statement": "The higher-order fidelity averages the chosen power of the circuit-conditioned expectation over random circuits.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Main results, exact circuits and higher-order benchmarking resources",
+      "statement": "The source constructs exact multiqubit designs, derives higher-order decay information and analyzes gate, sampling and circuit costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DesignRb21.independent_copy_moment",
+      "claims": [
+        "c001"
+      ],
+      "note": "For arbitrary finite readout weights, the expected product of independent copies gives exactly the power of the single-copy expectation."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.DesignRb21.averaged_copy_moment",
+      "claims": [
+        "c001"
+      ],
+      "note": "An outer finite circuit average preserves that conditional identity. Constructing the unitary design, spectral decomposition and full gate protocol remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The higher-order fidelity averages the chosen power of the circuit-conditioned expectation over random circuits. The source constructs exact multiqubit designs, derives higher-order decay information and analyzes gate, sampling and circuit costs.",
+      "boundary": "Eq. (33), higher-order conditional readout. For arbitrary finite readout weights, the expected product of independent copies gives exactly the power of the single-copy expectation. An outer finite circuit average preserves that conditional identity. Constructing the unitary design, spectral decomposition and full gate protocol remains open. Main results, exact circuits and higher-order benchmarking resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DesignRb21.averaged_copy_moment",
+          "coverage": "restricted",
+          "note": "An outer finite circuit average preserves that conditional identity. Constructing the unitary design, spectral decomposition and full gate protocol remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DesignRb21.independent_copy_moment",
+          "coverage": "restricted",
+          "note": "For arbitrary finite readout weights, the expected product of independent copies gives exactly the power of the single-copy expectation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source constructs exact multiqubit designs, derives higher-order decay information and analyzes gate, sampling and circuit costs.",
+      "boundary": "Main results, exact circuits and higher-order benchmarking resources. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The higher-order fidelity averages the chosen power of the circuit-conditioned expectation over random circuits. The source constructs exact multiqubit designs, derives higher-order decay information and analyzes gate, sampling and circuit costs.",
+      "boundary": "Eq. (33), higher-order conditional readout. For arbitrary finite readout weights, the expected product of independent copies gives exactly the power of the single-copy expectation. An outer finite circuit average preserves that conditional identity. Constructing the unitary design, spectral decomposition and full gate protocol remains open. Main results, exact circuits and higher-order benchmarking resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DesignRb21.averaged_copy_moment",
+          "coverage": "restricted",
+          "note": "An outer finite circuit average preserves that conditional identity. Constructing the unitary design, spectral decomposition and full gate protocol remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DesignRb21.independent_copy_moment",
+          "coverage": "restricted",
+          "note": "For arbitrary finite readout weights, the expected product of independent copies gives exactly the power of the single-copy expectation."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source constructs exact multiqubit designs, derives higher-order decay information and analyzes gate, sampling and circuit costs.",
+      "boundary": "Main results, exact circuits and higher-order benchmarking resources. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "132e8f5d49a7a7245258bfa8feb68a06b3633bc2"
+  }
+}

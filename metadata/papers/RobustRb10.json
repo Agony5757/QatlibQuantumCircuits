@@ -1,0 +1,124 @@
+{
+  "id": "RobustRb10",
+  "cite_key": "RobustRb10",
+  "title": "Robust randomized benchmarking of quantum processes",
+  "authors": [
+    "Easwar Magesan",
+    "J. M. Gambetta",
+    "Joseph Emerson"
+  ],
+  "year": "2010",
+  "arxiv_id": "1009.3639",
+  "doi": "10.1103/physrevlett.106.180504",
+  "summary": "Develops randomized benchmarking with perturbative gate-dependent error analysis.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1009.3639v1",
+    "version": "v1",
+    "sha256": "bba30fb0b3f6cdd9a8d0cfc3a6f48344a8688898b781477fa2595f5cebb26378"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (11) and (18), first-order sequence expansion",
+      "statement": "The leading perturbation comprises one insertion at a time and the higher-order residual is bounded by products of individual noise magnitudes.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Benchmark protocol and all-order error scaling",
+      "statement": "The source proves the constant and first-order fit models, higher-order estimates and scalable benchmarking resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RobustRb10.ordered_first_order",
+      "claims": [
+        "c001"
+      ],
+      "note": "An arbitrary two-gate ordered product has an exact zeroth term, two ordered single perturbation terms and one ordered quadratic term."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RobustRb10.ordered_remainder_norm",
+      "claims": [
+        "c001"
+      ],
+      "note": "The quadratic remainder in a normed ring is bounded by the product of the two perturbation norms. The all-length averaged channel terms remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The leading perturbation comprises one insertion at a time and the higher-order residual is bounded by products of individual noise magnitudes. The source proves the constant and first-order fit models, higher-order estimates and scalable benchmarking resources.",
+      "boundary": "Eqs. (11) and (18), first-order sequence expansion. An arbitrary two-gate ordered product has an exact zeroth term, two ordered single perturbation terms and one ordered quadratic term. The quadratic remainder in a normed ring is bounded by the product of the two perturbation norms. The all-length averaged channel terms remain open. Benchmark protocol and all-order error scaling. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RobustRb10.ordered_first_order",
+          "coverage": "restricted",
+          "note": "An arbitrary two-gate ordered product has an exact zeroth term, two ordered single perturbation terms and one ordered quadratic term."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RobustRb10.ordered_remainder_norm",
+          "coverage": "restricted",
+          "note": "The quadratic remainder in a normed ring is bounded by the product of the two perturbation norms. The all-length averaged channel terms remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "The leading perturbation comprises one insertion at a time and the higher-order residual is bounded by products of individual noise magnitudes. The source proves the constant and first-order fit models, higher-order estimates and scalable benchmarking resources.",
+      "boundary": "Eqs. (11) and (18), first-order sequence expansion. An arbitrary two-gate ordered product has an exact zeroth term, two ordered single perturbation terms and one ordered quadratic term. The quadratic remainder in a normed ring is bounded by the product of the two perturbation norms. The all-length averaged channel terms remain open. Benchmark protocol and all-order error scaling. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RobustRb10.ordered_first_order",
+          "coverage": "restricted",
+          "note": "An arbitrary two-gate ordered product has an exact zeroth term, two ordered single perturbation terms and one ordered quadratic term."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RobustRb10.ordered_remainder_norm",
+          "coverage": "restricted",
+          "note": "The quadratic remainder in a normed ring is bounded by the product of the two perturbation norms. The all-length averaged channel terms remain open."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The leading perturbation comprises one insertion at a time and the higher-order residual is bounded by products of individual noise magnitudes. The source proves the constant and first-order fit models, higher-order estimates and scalable benchmarking resources.",
+      "boundary": "Eqs. (11) and (18), first-order sequence expansion. An arbitrary two-gate ordered product has an exact zeroth term, two ordered single perturbation terms and one ordered quadratic term. The quadratic remainder in a normed ring is bounded by the product of the two perturbation norms. The all-length averaged channel terms remain open. Benchmark protocol and all-order error scaling. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RobustRb10.ordered_first_order",
+          "coverage": "restricted",
+          "note": "An arbitrary two-gate ordered product has an exact zeroth term, two ordered single perturbation terms and one ordered quadratic term."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RobustRb10.ordered_remainder_norm",
+          "coverage": "restricted",
+          "note": "The quadratic remainder in a normed ring is bounded by the product of the two perturbation norms. The all-length averaged channel terms remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source proves the constant and first-order fit models, higher-order estimates and scalable benchmarking resources.",
+      "boundary": "Benchmark protocol and all-order error scaling. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "132e8f5d49a7a7245258bfa8feb68a06b3633bc2"
+  }
+}

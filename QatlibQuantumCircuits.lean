@@ -17,6 +17,7 @@ public import QatlibQuantumCircuits.Papers.AncillaFree25.SpectralGap
 public import QatlibQuantumCircuits.Papers.ApproxDiag24.PhaseOmission
 public import QatlibQuantumCircuits.Papers.ApproxRb18.PrefixVariation
 public import QatlibQuantumCircuits.Papers.AtomArrayRb23.SurvivalReadout
+public import QatlibQuantumCircuits.Papers.AtomRb15.DetunedReturn
 public import QatlibQuantumCircuits.Papers.AutoCorrect12.BathProjection
 public import QatlibQuantumCircuits.Papers.BalancedPauli25.RestrictedSigns
 public import QatlibQuantumCircuits.Papers.Barrier24.HybridInduction
@@ -52,13 +53,16 @@ public import QatlibQuantumCircuits.Papers.CorrDephase20.TwoStepSigns
 public import QatlibQuantumCircuits.Papers.CorrelatedRb20.TwoSubsystemWeights
 public import QatlibQuantumCircuits.Papers.CrossEcho20.CommutingEcho
 public import QatlibQuantumCircuits.Papers.CubicSk23.ShortCommutator
+public import QatlibQuantumCircuits.Papers.CxBias22.ErrorPartition
 public import QatlibQuantumCircuits.Papers.CycleBench19.TwoLengthRatio
 public import QatlibQuantumCircuits.Papers.CyclotomicZx17.CyclotomicProduct
+public import QatlibQuantumCircuits.Papers.DampingRb20.RateRelations
 public import QatlibQuantumCircuits.Papers.DavioLayout25.Expansion
 public import QatlibQuantumCircuits.Papers.Ddmf08.EdgeNormalize
 public import QatlibQuantumCircuits.Papers.DecodeCnot22.IntegerSyndrome
 public import QatlibQuantumCircuits.Papers.DecoheredZx25.DecoheredEntries
 public import QatlibQuantumCircuits.Papers.DepthOpt12.MeetInMiddle
+public import QatlibQuantumCircuits.Papers.DesignRb21.IndependentCopies
 public import QatlibQuantumCircuits.Papers.DesignTools23.WeightedPaths
 public import QatlibQuantumCircuits.Papers.DiagDepth22.StageCounts
 public import QatlibQuantumCircuits.Papers.DiagPrecision24.RowBound
@@ -70,6 +74,7 @@ public import QatlibQuantumCircuits.Papers.DirectRb19.PauliIncidence
 public import QatlibQuantumCircuits.Papers.DirtyT18.DirtyLinear
 public import QatlibQuantumCircuits.Papers.DistribSynth25.ProbabilityRank
 public import QatlibQuantumCircuits.Papers.DriftRb15.MixedDecay
+public import QatlibQuantumCircuits.Papers.DynCorrRb19.SharedWalk
 public import QatlibQuantumCircuits.Papers.DynamicAz25.BranchCorrection
 public import QatlibQuantumCircuits.Papers.DynamicEquiv21.EnsembleComposition
 public import QatlibQuantumCircuits.Papers.DynamicGroup25.SubcircuitReplacement
@@ -93,6 +98,7 @@ public import QatlibQuantumCircuits.Papers.FewSamples19.PairedContrast
 public import QatlibQuantumCircuits.Papers.FewerT25.MonomialCount
 public import QatlibQuantumCircuits.Papers.FibBraidSk25.BraidTraceCost
 public import QatlibQuantumCircuits.Papers.FiniteGate25.TwoStepDeterminant
+public import QatlibQuantumCircuits.Papers.FixedLength24.QuarterConjugation
 public import QatlibQuantumCircuits.Papers.FlagSynth26.FlagParameters
 public import QatlibQuantumCircuits.Papers.FloatGear13.GearboxSuccess
 public import QatlibQuantumCircuits.Papers.FlowRewrite23.OddNeighborhood
@@ -133,6 +139,7 @@ public import QatlibQuantumCircuits.Papers.LogicalRb17.ThreeBitLogical
 public import QatlibQuantumCircuits.Papers.Manjushri26.ProjectionFingerprint
 public import QatlibQuantumCircuits.Papers.MbqcRb16.ClusterMeasurement
 public import QatlibQuantumCircuits.Papers.MeierRb18.ClosedWords
+public import QatlibQuantumCircuits.Papers.MidMeasure24.OutcomeFourier
 public import QatlibQuantumCircuits.Papers.MinStabZx20.PhasePeriodicity
 public import QatlibQuantumCircuits.Papers.MirrorRb23.TwoBlockDepth
 public import QatlibQuantumCircuits.Papers.MixedZx25.MixedDimensions
@@ -216,6 +223,7 @@ public import QatlibQuantumCircuits.Papers.RemoteCnot25.DarkState
 public import QatlibQuantumCircuits.Papers.RestrictedRb18.OrbitDecay
 public import QatlibQuantumCircuits.Papers.RlGates25.RewardSelection
 public import QatlibQuantumCircuits.Papers.RlZx24.NodeReward
+public import QatlibQuantumCircuits.Papers.RobustRb10.OrderedRemainder
 public import QatlibQuantumCircuits.Papers.RobustTomog15.CliffordOverlaps
 public import QatlibQuantumCircuits.Papers.RoutedPhase20.GadgetConjugation
 public import QatlibQuantumCircuits.Papers.SatOracle21.ClauseRestoration

@@ -367,6 +367,38 @@
     "statement": "theorem correct_conditional_binary : ∀ (population falsePositive falseNegative : ℝ),\n  1 - falsePositive - falseNegative ≠ 0 →\n    ((1 - falseNegative) * population + falsePositive * (1 - population) - falsePositive) /\n        (1 - falsePositive - falseNegative) =\n      population",
     "statement_sha256": "7ff4ee68b52c737a21aae3df067fe3c920527d65b0e242dedd5da050daaab0a4"
   },
+  "QatlibQuantumCircuits.AtomRb15.detuned_frequency_ratio": {
+    "file": "QatlibQuantumCircuits/Papers/AtomRb15/DetunedReturn.lean",
+    "module": "QatlibQuantumCircuits.Papers.AtomRb15.DetunedReturn",
+    "note": "For every positive index the effective detuned rotation frequency\nis exactly four times the resonant frequency times that index.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AtomRb15"
+      }
+    ],
+    "statement": "theorem detuned_frequency_ratio : ∀ {n : ℕ}, 0 < n → √(1 + QatlibQuantumCircuits.AtomRb15.detuning n ^ 2) = 4 * ↑n",
+    "statement_sha256": "b8e0951d5f603bb929f0d2c20a56c90f339baa5259ef05272db0cdddda798240"
+  },
+  "QatlibQuantumCircuits.AtomRb15.quarter_transition_zero": {
+    "file": "QatlibQuantumCircuits/Papers/AtomRb15/DetunedReturn.lean",
+    "module": "QatlibQuantumCircuits.Papers.AtomRb15.DetunedReturn",
+    "note": "At the detuned frequency, a nominal resonant quarter turn has zero\ntransition sine on the unaddressed site.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AtomRb15"
+      }
+    ],
+    "statement": "theorem quarter_transition_zero : ∀ {n : ℕ}, 0 < n → Real.sin (Real.pi / 4 * √(1 + QatlibQuantumCircuits.AtomRb15.detuning n ^ 2)) = 0",
+    "statement_sha256": "856758b03b73fbcb71b524cb243a3848578aa25a74a36e2adc4764913550485a"
+  },
   "QatlibQuantumCircuits.AutoCorrect12.reduced_residual": {
     "file": "QatlibQuantumCircuits/Papers/AutoCorrect12/BathProjection.lean",
     "module": "QatlibQuantumCircuits.Papers.AutoCorrect12.BathProjection",
@@ -1454,6 +1486,38 @@
     "statement": "theorem higherCommutatorWord_prod : ∀ {G : Type u_1} [inst : Group G] (f g h : G),\n  (QatlibQuantumCircuits.CubicSk23.higherCommutatorWord f g h).prod =\n    QatlibQuantumCircuits.CubicSk23.bracket (QatlibQuantumCircuits.CubicSk23.bracket f g)\n      (QatlibQuantumCircuits.CubicSk23.bracket g h)",
     "statement_sha256": "993930a5b68ea83f1c467680873abcc971d219cd0adfc482bbc238029a649766"
   },
+  "QatlibQuantumCircuits.CxBias22.fidelity_from_error_partition": {
+    "file": "QatlibQuantumCircuits/Papers/CxBias22/ErrorPartition.lean",
+    "module": "QatlibQuantumCircuits.Papers.CxBias22.ErrorPartition",
+    "note": "The average gate infidelity is dimension over dimension plus one times\nthe total nonidentity error probability.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CxBias22"
+      }
+    ],
+    "statement": "theorem fidelity_from_error_partition : ∀ (dimension phase bitFlip : ℝ),\n  dimension + 1 ≠ 0 →\n    1 - (dimension * (1 - phase - bitFlip) + 1) / (dimension + 1) = dimension / (dimension + 1) * (phase + bitFlip)",
+    "statement_sha256": "bbdf645b676599e5670065063f450fa2e858dd6a8bc5fe8d1c8170e8d25ad993"
+  },
+  "QatlibQuantumCircuits.CxBias22.reconstruct_error_partition": {
+    "file": "QatlibQuantumCircuits/Papers/CxBias22/ErrorPartition.lean",
+    "module": "QatlibQuantumCircuits.Papers.CxBias22.ErrorPartition",
+    "note": "Total nonidentity error and a finite bias recover the nondephasing and\ndephasing error weights when the total and the nondephasing weight are nonzero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CxBias22"
+      }
+    ],
+    "statement": "theorem reconstruct_error_partition : ∀ (phase bitFlip : ℝ),\n  bitFlip ≠ 0 →\n    phase + bitFlip ≠ 0 →\n      (phase + bitFlip) / (1 + phase / bitFlip) = bitFlip ∧\n        phase / bitFlip * ((phase + bitFlip) / (1 + phase / bitFlip)) = phase",
+    "statement_sha256": "8a980394136f31d7200b5a41718fee5e539142dd2abde4899c238dcfbe822156"
+  },
   "QatlibQuantumCircuits.CycleBench19.constant_cycle_ratio": {
     "file": "QatlibQuantumCircuits/Papers/CycleBench19/TwoLengthRatio.lean",
     "module": "QatlibQuantumCircuits.Papers.CycleBench19.TwoLengthRatio",
@@ -1501,6 +1565,38 @@
     ],
     "statement": "theorem phase_product : ∀ {K : Type u_1} [inst : CommRing K] [IsDomain K] {n : ℕ} {ζ : K},\n  IsPrimitiveRoot ζ n → 0 < n → ∀ (phase : K), ∏ k ∈ Finset.range n, (1 + phase * ζ ^ k) = 1 - (-phase) ^ n",
     "statement_sha256": "95a2f5424b8b3e43cb4eb34949804217eaed7dfca3e0a1a2d6eb77fe57027976"
+  },
+  "QatlibQuantumCircuits.DampingRb20.transverse_decay_factor": {
+    "file": "QatlibQuantumCircuits/Papers/DampingRb20/RateRelations.lean",
+    "module": "QatlibQuantumCircuits.Papers.DampingRb20.RateRelations",
+    "note": "The total transverse decay is the product of the half-relaxation factor\nand the pure dephasing factor.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DampingRb20"
+      }
+    ],
+    "statement": "theorem transverse_decay_factor : ∀ (relax pure time : ℝ),\n  Real.exp (-(relax / 2 + pure) * time) = Real.exp (-(relax / 2) * time) * Real.exp (-pure * time)",
+    "statement_sha256": "8d9347c9d3ce43c8be51dc71f19143ac0f75a38472c0dadd2c8246eacd055967"
+  },
+  "QatlibQuantumCircuits.DampingRb20.transverse_le_relaxation": {
+    "file": "QatlibQuantumCircuits/Papers/DampingRb20/RateRelations.lean",
+    "module": "QatlibQuantumCircuits.Papers.DampingRb20.RateRelations",
+    "note": "For nonnegative pure dephasing and time, the transverse survival factor\nis bounded above by the half-relaxation factor.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DampingRb20"
+      }
+    ],
+    "statement": "theorem transverse_le_relaxation : ∀ {relax pure time : ℝ}, 0 ≤ pure → 0 ≤ time → Real.exp (-(relax / 2 + pure) * time) ≤ Real.exp (-(relax / 2) * time)",
+    "statement_sha256": "a4753a58cf8f5f79686ba42cb4cea23109cd650fcd17514eef44b1ef8147579e"
   },
   "QatlibQuantumCircuits.DavioLayout25.davio_cofactor": {
     "file": "QatlibQuantumCircuits/Papers/DavioLayout25/Expansion.lean",
@@ -1677,6 +1773,38 @@
     ],
     "statement": "theorem split_iff : ∀ {G : Type u_1} [inst : Group G] (layers : Set G) (d e : ℕ) (U : G),\n  U ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers (d + e) ↔\n    ∃ V ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers d,\n      ∃ W ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers e, V⁻¹ * U = W",
     "statement_sha256": "87b668aff35edec97e3fd03d3619621654136e4ef11acd404efa4dc4d78b21c8"
+  },
+  "QatlibQuantumCircuits.DesignRb21.averaged_copy_moment": {
+    "file": "QatlibQuantumCircuits/Papers/DesignRb21/IndependentCopies.lean",
+    "module": "QatlibQuantumCircuits.Papers.DesignRb21.IndependentCopies",
+    "note": "Averaging over an external ensemble of circuits gives the moment by\naveraging those conditional independent-copy products.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DesignRb21"
+      }
+    ],
+    "statement": "theorem averaged_copy_moment : ∀ {I : Type u_1} {X : Type u_2} [inst : Fintype I] [inst_1 : Fintype X] (weight : I → ℝ) (mass value : I → X → ℝ)\n  (copies : ℕ),\n  ∑ i, weight i * ∑ record, ∏ j, mass i (record j) * value i (record j) =\n    ∑ i, weight i * (∑ x, mass i x * value i x) ^ copies",
+    "statement_sha256": "a06c6d3e7a10e46f69cf9fc0adc520f9f8f81094b8fdafb8dc86e4087a43d046"
+  },
+  "QatlibQuantumCircuits.DesignRb21.independent_copy_moment": {
+    "file": "QatlibQuantumCircuits/Papers/DesignRb21/IndependentCopies.lean",
+    "module": "QatlibQuantumCircuits.Papers.DesignRb21.IndependentCopies",
+    "note": "For each fixed circuit, the product readout over independent repeats\nhas expectation equal to the corresponding power of the one-copy expectation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DesignRb21"
+      }
+    ],
+    "statement": "theorem independent_copy_moment : ∀ {X : Type u_1} [inst : Fintype X] (mass value : X → ℝ) (copies : ℕ),\n  ∑ record, ∏ j, mass (record j) * value (record j) = (∑ x, mass x * value x) ^ copies",
+    "statement_sha256": "6610ee372e46d1c8fe881d95f1fc275bd287cf115bd853319e768a97f0847015"
   },
   "QatlibQuantumCircuits.DesignTools23.bell_path_values": {
     "file": "QatlibQuantumCircuits/Papers/DesignTools23/WeightedPaths.lean",
@@ -2013,6 +2141,38 @@
     ],
     "statement": "theorem mixture_quadratic_gap : ∀ {I : Type u_1} [inst : Fintype I] (weight rate : I → ℝ),\n  ∑ i, weight i = 1 →\n    ∑ i, weight i * rate i ^ 2 - (∑ i, weight i * rate i) ^ 2 = ∑ i, weight i * (rate i - ∑ j, weight j * rate j) ^ 2",
     "statement_sha256": "54f51be30b7fd7899a3623689fb91619811e3e0af368fc251d7c9ade8f02af3c"
+  },
+  "QatlibQuantumCircuits.DynCorrRb19.shared_walk": {
+    "file": "QatlibQuantumCircuits/Papers/DynCorrRb19/SharedWalk.lean",
+    "module": "QatlibQuantumCircuits.Papers.DynCorrRb19.SharedWalk",
+    "note": "A common error over all steps rescales the whole sequence-specific\nwalk vector, as in the fully correlated regime.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DynCorrRb19"
+      }
+    ],
+    "statement": "theorem shared_walk : ∀ {I : Type u_1} {V : Type u_2} [inst : Fintype I] [inst_1 : AddCommMonoid V] [inst_2 : Module ℝ V] (step : I → V)\n  (error : ℝ), ∑ i, error • step i = error • ∑ i, step i",
+    "statement_sha256": "18eca5604c5f7c8191c25347a0ea0740f0621ee4c8a628bf72c9d6a6929a108e"
+  },
+  "QatlibQuantumCircuits.DynCorrRb19.shared_walk_squared_norm": {
+    "file": "QatlibQuantumCircuits/Papers/DynCorrRb19/SharedWalk.lean",
+    "module": "QatlibQuantumCircuits.Papers.DynCorrRb19.SharedWalk",
+    "note": "The squared walk length under a common error is the intrinsic squared\nlength multiplied by the square of that error.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DynCorrRb19"
+      }
+    ],
+    "statement": "theorem shared_walk_squared_norm : ∀ {I : Type u_1} {V : Type u_2} [inst : Fintype I] [inst_1 : NormedAddCommGroup V] [inst_2 : NormedSpace ℝ V]\n  (step : I → V) (error : ℝ), ‖∑ i, error • step i‖ ^ 2 = error ^ 2 * ‖∑ i, step i‖ ^ 2",
+    "statement_sha256": "a4e213f82d24a9a27ea12d35ecbf63d13cddbe473e6929f6b97ffe128dfef350"
   },
   "QatlibQuantumCircuits.DynamicAz25.after_branch": {
     "file": "QatlibQuantumCircuits/Papers/DynamicAz25/BranchCorrection.lean",
@@ -2637,6 +2797,22 @@
     ],
     "statement": "theorem diagonal_covariance_determinant : ∀ (s t localTerm adjacent : ℝ),\n  (1 + 8 • (Matrix.diagonal ![s, t] * QatlibQuantumCircuits.FiniteGate25.filterBlock localTerm adjacent)).det =\n    (1 + 8 * s * localTerm) * (1 + 8 * t * localTerm) - 16 * s * t * adjacent ^ 2",
     "statement_sha256": "fb6de15a0b77334ae32f314dbf347c57c9e35c5f0bb271d3a91ea283956ef594"
+  },
+  "QatlibQuantumCircuits.FixedLength24.quarter_conjugation": {
+    "file": "QatlibQuantumCircuits/Papers/FixedLength24/QuarterConjugation.lean",
+    "module": "QatlibQuantumCircuits.Papers.FixedLength24.QuarterConjugation",
+    "note": "Conjugating the diagonal Z rotation by the fixed quarter turns\nproduces the Y rotation matrix with the normalization factor cleared.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FixedLength24"
+      }
+    ],
+    "statement": "theorem quarter_conjugation : ∀ (c s : ℂ),\n  QatlibQuantumCircuits.FixedLength24.inverseQuarterX * Matrix.diagonal ![c - Complex.I * s, c + Complex.I * s] *\n      QatlibQuantumCircuits.FixedLength24.quarterX =\n    2 • !![c, -s; s, c]",
+    "statement_sha256": "2e371e01ad29d20549d376e0ff1ca7d9c668ed6a32719033e73707516e3c5dc7"
   },
   "QatlibQuantumCircuits.FlagSynth26.flag_stage_count": {
     "file": "QatlibQuantumCircuits/Papers/FlagSynth26/FlagParameters.lean",
@@ -3997,6 +4173,54 @@
     ],
     "statement": "theorem single_fault_input_frame : ∀ {G : Type u_1} [inst : Group G] (before after : List G) (selected err : G),\n  (QatlibQuantumCircuits.MeierRb18.execute after * selected * QatlibQuantumCircuits.MeierRb18.execute before)⁻¹ *\n      (QatlibQuantumCircuits.MeierRb18.execute after * err * selected *\n        QatlibQuantumCircuits.MeierRb18.execute before) =\n    (QatlibQuantumCircuits.MeierRb18.execute before)⁻¹ * (selected⁻¹ * err * selected) *\n      QatlibQuantumCircuits.MeierRb18.execute before",
     "statement_sha256": "a96d415ccb2cc98992d8e716a0d54e36bdf5478027e0696c6690d8433d9d8a7a"
+  },
+  "QatlibQuantumCircuits.MidMeasure24.binary_fourier_difference": {
+    "file": "QatlibQuantumCircuits/Papers/MidMeasure24/OutcomeFourier.lean",
+    "module": "QatlibQuantumCircuits.Papers.MidMeasure24.OutcomeFourier",
+    "note": "Taking the difference of the two one-bit Fourier coefficients isolates\nthe one-outcome component with the same factor of two.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MidMeasure24"
+      }
+    ],
+    "statement": "theorem binary_fourier_difference : ∀ (outcome₀ outcome₁ : ℝ), outcome₀ + outcome₁ - (outcome₀ - outcome₁) = 2 * outcome₁",
+    "statement_sha256": "041aac698a3f7c42f9c04eee8b0400157430cc48317d01dd8157132095b4fccd"
+  },
+  "QatlibQuantumCircuits.MidMeasure24.binary_fourier_sum": {
+    "file": "QatlibQuantumCircuits/Papers/MidMeasure24/OutcomeFourier.lean",
+    "module": "QatlibQuantumCircuits.Papers.MidMeasure24.OutcomeFourier",
+    "note": "Summing the two one-bit Fourier coefficients isolates the zero-outcome\ncomponent, with the common factor of two.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MidMeasure24"
+      }
+    ],
+    "statement": "theorem binary_fourier_sum : ∀ (outcome₀ outcome₁ : ℝ), outcome₀ + outcome₁ + (outcome₀ - outcome₁) = 2 * outcome₀",
+    "statement_sha256": "1687dcb13b2964ae274b9e13ee7f6a9afc9f7667fee2265c7bcaa2f428d41edf"
+  },
+  "QatlibQuantumCircuits.MidMeasure24.outcome_mask_product": {
+    "file": "QatlibQuantumCircuits/Papers/MidMeasure24/OutcomeFourier.lean",
+    "module": "QatlibQuantumCircuits.Papers.MidMeasure24.OutcomeFourier",
+    "note": "The Fourier weight for two masks multiplied together is the weight at\ntheir bitwise xor, coordinate by coordinate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MidMeasure24"
+      }
+    ],
+    "statement": "theorem outcome_mask_product : ∀ {I : Type u_1} [inst : Fintype I] (outcome a b : I → Bool),\n  (∏ i, QatlibQuantumCircuits.MidMeasure24.outcomeSign (outcome i) (a i)) *\n      ∏ i, QatlibQuantumCircuits.MidMeasure24.outcomeSign (outcome i) (b i) =\n    ∏ i, QatlibQuantumCircuits.MidMeasure24.outcomeSign (outcome i) (a i ^^ b i)",
+    "statement_sha256": "8e503e33b679504021f6fc31af6a269a2dbb28e03bbf9b36f424341067b1e95d"
   },
   "QatlibQuantumCircuits.MinStabZx20.green_periodic": {
     "file": "QatlibQuantumCircuits/Papers/MinStabZx20/PhasePeriodicity.lean",
@@ -6605,6 +6829,38 @@
     ],
     "statement": "theorem reward_order_iff : ∀ {first second : ℕ → ℕ} {m n : ℕ},\n  first 0 = second 0 →\n    (∑ i ∈ Finset.range m, (↑(first i) - ↑(first (i + 1))) ≤ ∑ i ∈ Finset.range n, (↑(second i) - ↑(second (i + 1))) ↔\n      second n ≤ first m)",
     "statement_sha256": "ad347bb64942cb7a433206eab0137f3c97ca4de425de643c4a57d0a661bb1fd9"
+  },
+  "QatlibQuantumCircuits.RobustRb10.ordered_first_order": {
+    "file": "QatlibQuantumCircuits/Papers/RobustRb10/OrderedRemainder.lean",
+    "module": "QatlibQuantumCircuits.Papers.RobustRb10.OrderedRemainder",
+    "note": "The exact two-gate expansion retains the order of the two operators\nin each first-order term and in the quadratic remainder.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RobustRb10"
+      }
+    ],
+    "statement": "theorem ordered_first_order : ∀ {A : Type u_1} [inst : Ring A] (a b δa δb : A), (a + δa) * (b + δb) - (a * b + δa * b + a * δb) = δa * δb",
+    "statement_sha256": "56f8887a88e829d5bcd37288bfa1f475659b85762b41545d3d262d99e0522889"
+  },
+  "QatlibQuantumCircuits.RobustRb10.ordered_remainder_norm": {
+    "file": "QatlibQuantumCircuits/Papers/RobustRb10/OrderedRemainder.lean",
+    "module": "QatlibQuantumCircuits.Papers.RobustRb10.OrderedRemainder",
+    "note": "In a normed algebra the two-gate remainder is bounded by the product\nof the norms of the two perturbations.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RobustRb10"
+      }
+    ],
+    "statement": "theorem ordered_remainder_norm : ∀ {A : Type u_1} [inst : NormedRing A] (a b δa δb : A), ‖(a + δa) * (b + δb) - (a * b + δa * b + a * δb)‖ ≤ ‖δa‖ * ‖δb‖",
+    "statement_sha256": "e661e52ed81e73dc35aa3a7e4a2f5ed409d3cd2db9b64949d84661a743b7c642"
   },
   "QatlibQuantumCircuits.RobustTomog15.overlap_from_decay": {
     "file": "QatlibQuantumCircuits/Papers/RobustTomog15/CliffordOverlaps.lean",
