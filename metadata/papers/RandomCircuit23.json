@@ -1,0 +1,93 @@
+{
+  "id": "RandomCircuit23",
+  "cite_key": "RandomCircuit23",
+  "title": "Randomized benchmarking with random quantum circuits",
+  "authors": [
+    "Markus Heinrich",
+    "Martin Kliesch",
+    "Ingo Roth"
+  ],
+  "year": "2023",
+  "arxiv_id": "2212.06181",
+  "summary": "Analyzes filtered randomized benchmarking based on random quantum circuits and local Clifford representations.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2212.06181v3",
+    "version": "v3",
+    "sha256": "c8ac95002cca9be39093b7f0d856f60e01752325e091ff7a9e76aa2ce5c77281"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§V, local Clifford frame following Eq. (25)",
+      "statement": "The local Clifford frame factor is a product of trivial and adjoint factors indexed by binary support.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems and protocols, random circuits and filtered estimators",
+      "statement": "The source studies random sampling, multiple measurement frames and asymptotic and finite-resource guarantees.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RandomCircuit23.local_frame_factor",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any finite set of sites and any real adjoint factor, the product equals that factor raised to the number of adjoint sites. Deriving the local factor from the representation frame remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The local Clifford frame factor is a product of trivial and adjoint factors indexed by binary support. The source studies random sampling, multiple measurement frames and asymptotic and finite-resource guarantees.",
+      "boundary": "§V, local Clifford frame following Eq. (25). For any finite set of sites and any real adjoint factor, the product equals that factor raised to the number of adjoint sites. Deriving the local factor from the representation frame remains open. Theorems and protocols, random circuits and filtered estimators. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RandomCircuit23.local_frame_factor",
+          "coverage": "restricted",
+          "note": "For any finite set of sites and any real adjoint factor, the product equals that factor raised to the number of adjoint sites. Deriving the local factor from the representation frame remains open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source studies random sampling, multiple measurement frames and asymptotic and finite-resource guarantees.",
+      "boundary": "Theorems and protocols, random circuits and filtered estimators. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The local Clifford frame factor is a product of trivial and adjoint factors indexed by binary support. The source studies random sampling, multiple measurement frames and asymptotic and finite-resource guarantees.",
+      "boundary": "§V, local Clifford frame following Eq. (25). For any finite set of sites and any real adjoint factor, the product equals that factor raised to the number of adjoint sites. Deriving the local factor from the representation frame remains open. Theorems and protocols, random circuits and filtered estimators. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RandomCircuit23.local_frame_factor",
+          "coverage": "restricted",
+          "note": "For any finite set of sites and any real adjoint factor, the product equals that factor raised to the number of adjoint sites. Deriving the local factor from the representation frame remains open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source studies random sampling, multiple measurement frames and asymptotic and finite-resource guarantees.",
+      "boundary": "Theorems and protocols, random circuits and filtered estimators. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6ef82cda7198d314a763477bcf457c40bf9b50ff"
+  }
+}

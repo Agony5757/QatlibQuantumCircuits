@@ -1,0 +1,73 @@
+{
+  "paper_id": "RandomCircuit23",
+  "source_sha256": "c8ac95002cca9be39093b7f0d856f60e01752325e091ff7a9e76aa2ce5c77281",
+  "library_commit": "6ef82cda7198d314a763477bcf457c40bf9b50ff",
+  "consumer": "verification/Batch35Consumer.lean",
+  "source_version": "2212.06181v3",
+  "dimensions": {
+    "math": {
+      "target": "The local Clifford frame factor is a product of trivial and adjoint factors indexed by binary support. The source studies random sampling, multiple measurement frames and asymptotic and finite-resource guarantees.",
+      "boundary": "§V, local Clifford frame following Eq. (25). For any finite set of sites and any real adjoint factor, the product equals that factor raised to the number of adjoint sites. Deriving the local factor from the representation frame remains open. Theorems and protocols, random circuits and filtered estimators. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RandomCircuit23.local_frame_factor": {
+              "coverage": "restricted",
+              "note": "For any finite set of sites and any real adjoint factor, the product equals that factor raised to the number of adjoint sites. Deriving the local factor from the representation frame remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source studies random sampling, multiple measurement frames and asymptotic and finite-resource guarantees.",
+      "boundary": "Theorems and protocols, random circuits and filtered estimators. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The local Clifford frame factor is a product of trivial and adjoint factors indexed by binary support. The source studies random sampling, multiple measurement frames and asymptotic and finite-resource guarantees.",
+      "boundary": "§V, local Clifford frame following Eq. (25). For any finite set of sites and any real adjoint factor, the product equals that factor raised to the number of adjoint sites. Deriving the local factor from the representation frame remains open. Theorems and protocols, random circuits and filtered estimators. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RandomCircuit23.local_frame_factor": {
+              "coverage": "restricted",
+              "note": "For any finite set of sites and any real adjoint factor, the product equals that factor raised to the number of adjoint sites. Deriving the local factor from the representation frame remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source studies random sampling, multiple measurement frames and asymptotic and finite-resource guarantees.",
+      "boundary": "Theorems and protocols, random circuits and filtered estimators. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

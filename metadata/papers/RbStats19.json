@@ -1,0 +1,113 @@
+{
+  "id": "RbStats19",
+  "cite_key": "RbStats19",
+  "title": "Statistical analysis of randomized benchmarking",
+  "authors": [
+    "Robin Harper",
+    "Ian Hincks",
+    "Chris Ferrie",
+    "Steven T. Flammia",
+    "Joel J. Wallman"
+  ],
+  "year": "2019",
+  "arxiv_id": "1901.00535",
+  "doi": "10.1103/physreva.99.052350",
+  "summary": "Studies statistical bias, uncertainty and experimental design in randomized benchmarking.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1901.00535v1",
+    "version": "v1",
+    "sha256": "b2e4dc1e3fe0ff0863369500962be96ca9c5bedc404bd94faf4432357158b9fe"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (9)–(10), transformed survival estimates",
+      "statement": "Applying a power to a noisy survival estimate induces a correction determined by the centered moments.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sections III–V, general powers, optimization and samples",
+      "statement": "The paper derives asymptotic bias and uncertainty, chooses sequence lengths and studies statistical and acquisition resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RbStats19.square_power_bias",
+      "claims": [
+        "c001"
+      ],
+      "note": "For a finite centered perturbation and unit total weights, the square transformation adds exactly the centered second moment."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RbStats19.cubic_power_bias",
+      "claims": [
+        "c001"
+      ],
+      "note": "The cube transformation has the exact second-order term times three times the center plus the centered third moment."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Applying a power to a noisy survival estimate induces a correction determined by the centered moments. The paper derives asymptotic bias and uncertainty, chooses sequence lengths and studies statistical and acquisition resources.",
+      "boundary": "Eqs. (9)–(10), transformed survival estimates. For a finite centered perturbation and unit total weights, the square transformation adds exactly the centered second moment. The cube transformation has the exact second-order term times three times the center plus the centered third moment. Sections III–V, general powers, optimization and samples. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RbStats19.cubic_power_bias",
+          "coverage": "restricted",
+          "note": "The cube transformation has the exact second-order term times three times the center plus the centered third moment."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RbStats19.square_power_bias",
+          "coverage": "restricted",
+          "note": "For a finite centered perturbation and unit total weights, the square transformation adds exactly the centered second moment."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper derives asymptotic bias and uncertainty, chooses sequence lengths and studies statistical and acquisition resources.",
+      "boundary": "Sections III–V, general powers, optimization and samples. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Applying a power to a noisy survival estimate induces a correction determined by the centered moments. The paper derives asymptotic bias and uncertainty, chooses sequence lengths and studies statistical and acquisition resources.",
+      "boundary": "Eqs. (9)–(10), transformed survival estimates. For a finite centered perturbation and unit total weights, the square transformation adds exactly the centered second moment. The cube transformation has the exact second-order term times three times the center plus the centered third moment. Sections III–V, general powers, optimization and samples. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RbStats19.cubic_power_bias",
+          "coverage": "restricted",
+          "note": "The cube transformation has the exact second-order term times three times the center plus the centered third moment."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RbStats19.square_power_bias",
+          "coverage": "restricted",
+          "note": "For a finite centered perturbation and unit total weights, the square transformation adds exactly the centered second moment."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper derives asymptotic bias and uncertainty, chooses sequence lengths and studies statistical and acquisition resources.",
+      "boundary": "Sections III–V, general powers, optimization and samples. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6ef82cda7198d314a763477bcf457c40bf9b50ff"
+  }
+}

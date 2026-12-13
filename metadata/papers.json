@@ -779,6 +779,22 @@
     "title": "Quantum circuit synthesis for generalized coherent states",
     "year": "2019"
   },
+  "CompactRb21": {
+    "arxiv_id": "2111.10357",
+    "authors": [
+      "Linghang Kong"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/CompactRb21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CompactRb21.NearbyPowers"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "A framework for randomized benchmarking over compact groups",
+    "year": "2021"
+  },
   "CompileTrade25": {
     "arxiv_id": "2504.20291",
     "authors": [
@@ -1169,6 +1185,28 @@
     "theorems": 2,
     "title": "Scalable randomized benchmarking of non-Clifford gates",
     "year": "2015"
+  },
+  "DirectRb19": {
+    "arxiv_id": "1807.07975",
+    "authors": [
+      "Timothy J. Proctor",
+      "Arnaud Carignan-Dugas",
+      "Kenneth Rudinger",
+      "Erik Nielsen",
+      "Robin Blume-Kohout",
+      "Kevin Young"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevlett.123.030503",
+    "file": "metadata/papers/DirectRb19.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.DirectRb19.PauliIncidence"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Direct randomized benchmarking for multi-qubit devices",
+    "year": "2019"
   },
   "DirtyT18": {
     "arxiv_id": "1812.00954",
@@ -3279,6 +3317,37 @@
     "title": "Probabilistic unitary synthesis with optimal accuracy",
     "year": "2024"
   },
+  "ProcessRb23": {
+    "arxiv_id": "2312.06062",
+    "authors": [
+      "Xinfang Zhang",
+      "Zhihao Wu",
+      "Gregory A. L. White",
+      "Zhongcheng Xiang",
+      "Shun Hu",
+      "Zhihui Peng",
+      "Yong Liu",
+      "Dongning Zheng",
+      "Xiang Fu",
+      "Anqi Huang",
+      "Dario Poletti",
+      "Kavan Modi",
+      "Junjie Wu",
+      "Mingtang Deng",
+      "Chu Guo"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1038/s42005-025-01944-2",
+    "file": "metadata/papers/ProcessRb23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ProcessRb23.MemoryBond"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomised benchmarking for characterizing and forecasting correlated processes",
+    "year": "2023"
+  },
   "ProjectiveGhz21": {
     "arxiv_id": "2104.13297",
     "authors": [
@@ -3556,6 +3625,28 @@
     "title": "Qufinite ZX-calculus: a unified framework of qudit ZX-calculi",
     "year": "2022"
   },
+  "QutritCtl21": {
+    "arxiv_id": "2009.00599",
+    "authors": [
+      "M. Kononenko",
+      "M. A. Yurtalan",
+      "S. Ren",
+      "J. Shi",
+      "S. Ashhab",
+      "A. Lupascu"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevresearch.3.l042007",
+    "file": "metadata/papers/QutritCtl21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QutritCtl21.SwappedReadout"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Characterization of Control in a Superconducting Qutrit Using Randomized Benchmarking",
+    "year": "2021"
+  },
   "QutritEuler17": {
     "arxiv_id": "1704.05955",
     "authors": [
@@ -3635,6 +3726,24 @@
     "theorems": 1,
     "title": "Qutrit ZX-calculus is Complete for Stabilizer Quantum Mechanics",
     "year": "2018"
+  },
+  "RandomCircuit23": {
+    "arxiv_id": "2212.06181",
+    "authors": [
+      "Markus Heinrich",
+      "Martin Kliesch",
+      "Ingo Roth"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/RandomCircuit23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RandomCircuit23.LocalFrameFactor"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Randomized benchmarking with random quantum circuits",
+    "year": "2023"
   },
   "RandomSk25": {
     "arxiv_id": "2503.14788",
@@ -3773,6 +3882,47 @@
     "supplemental_results": 0,
     "theorems": 2,
     "title": "Randomized Benchmarking as Convolution: Fourier Analysis of Gate Dependent Errors",
+    "year": "2019"
+  },
+  "RbLimits13": {
+    "arxiv_id": "1308.2928",
+    "authors": [
+      "Jeffrey M. Epstein",
+      "Andrew W. Cross",
+      "Easwar Magesan",
+      "Jay M. Gambetta"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.89.062321",
+    "file": "metadata/papers/RbLimits13.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RbLimits13.MeanComposition"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Investigating the limits of randomized benchmarking protocols",
+    "year": "2013"
+  },
+  "RbStats19": {
+    "arxiv_id": "1901.00535",
+    "authors": [
+      "Robin Harper",
+      "Ian Hincks",
+      "Chris Ferrie",
+      "Steven T. Flammia",
+      "Joel J. Wallman"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.99.052350",
+    "file": "metadata/papers/RbStats19.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RbStats19.PowerBias"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Statistical analysis of randomized benchmarking",
     "year": "2019"
   },
   "RbTutorial25": {
@@ -4822,6 +4972,25 @@
     "theorems": 1,
     "title": "Estimation of correlations and non-separability in quantum channels via unitarity benchmarking",
     "year": "2022"
+  },
+  "UnivQudit24": {
+    "arxiv_id": "2407.10396",
+    "authors": [
+      "David Amaro-Alcalá",
+      "Barry C. Sanders",
+      "Hubert de Guise"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1088/1367-2630/ad6635",
+    "file": "metadata/papers/UnivQudit24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.UnivQudit24.QutritPhaseOrder"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Randomised benchmarking for universal qudit gates",
+    "year": "2024"
   },
   "UniversalRb22": {
     "arxiv_id": "2203.12703",

@@ -1,0 +1,81 @@
+{
+  "paper_id": "ProcessRb23",
+  "source_sha256": "7cd4d2d2c877ed7c10deabcb026c64c49a391f1d6aa62ad088ca045950f46339",
+  "library_commit": "6ef82cda7198d314a763477bcf457c40bf9b50ff",
+  "consumer": "verification/Batch35Consumer.lean",
+  "source_version": "2312.06062v1",
+  "dimensions": {
+    "math": {
+      "target": "The purified process tensor has a matrix product representation whose cut is contracted over the memory index. The source reconstructs correlated processes and relates bond dimension, entanglement and computational resources to predictive performance.",
+      "boundary": "Supplemental Material §S.III, Eq. (S3), memory tensor cut. Any finite complex contraction across a memory basis has matrix rank bounded by that basis size. Inserting matching inverse matrices on the two sides preserves the exact contracted coefficients. Constructing the state, process tensor and entropies remains open. Main text and Supplemental §§S.III–S.IV, forecasting and memory cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ProcessRb23.memory_bond_rank": {
+              "coverage": "restricted",
+              "note": "Any finite complex contraction across a memory basis has matrix rank bounded by that basis size."
+            },
+            "QatlibQuantumCircuits.ProcessRb23.memory_bond_basis_change": {
+              "coverage": "restricted",
+              "note": "Inserting matching inverse matrices on the two sides preserves the exact contracted coefficients. Constructing the state, process tensor and entropies remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source reconstructs correlated processes and relates bond dimension, entanglement and computational resources to predictive performance.",
+      "boundary": "Main text and Supplemental §§S.III–S.IV, forecasting and memory cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The purified process tensor has a matrix product representation whose cut is contracted over the memory index. The source reconstructs correlated processes and relates bond dimension, entanglement and computational resources to predictive performance.",
+      "boundary": "Supplemental Material §S.III, Eq. (S3), memory tensor cut. Any finite complex contraction across a memory basis has matrix rank bounded by that basis size. Inserting matching inverse matrices on the two sides preserves the exact contracted coefficients. Constructing the state, process tensor and entropies remains open. Main text and Supplemental §§S.III–S.IV, forecasting and memory cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ProcessRb23.memory_bond_rank": {
+              "coverage": "restricted",
+              "note": "Any finite complex contraction across a memory basis has matrix rank bounded by that basis size."
+            },
+            "QatlibQuantumCircuits.ProcessRb23.memory_bond_basis_change": {
+              "coverage": "restricted",
+              "note": "Inserting matching inverse matrices on the two sides preserves the exact contracted coefficients. Constructing the state, process tensor and entropies remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source reconstructs correlated processes and relates bond dimension, entanglement and computational resources to predictive performance.",
+      "boundary": "Main text and Supplemental §§S.III–S.IV, forecasting and memory cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

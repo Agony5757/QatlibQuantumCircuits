@@ -1,0 +1,95 @@
+{
+  "id": "RbLimits13",
+  "cite_key": "RbLimits13",
+  "title": "Investigating the limits of randomized benchmarking protocols",
+  "authors": [
+    "Jeffrey M. Epstein",
+    "Andrew W. Cross",
+    "Easwar Magesan",
+    "Jay M. Gambetta"
+  ],
+  "year": "2013",
+  "arxiv_id": "1308.2928",
+  "doi": "10.1103/physreva.89.062321",
+  "summary": "Investigates the accuracy and limitations of randomized benchmarking for nonuniform and correlated gate errors.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1308.2928v1",
+    "version": "v1",
+    "sha256": "cf9547d7ec761ef68e52d46bf64b78ec4b7d6f2c57be280f0b538ef27432c127"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Eqs. (2.1)–(2.2) and Assumption 2",
+      "statement": "The accuracy of replacing gate-dependent errors by a common matrix depends on how averaging interacts with composed errors.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sections III–V, noise models and accuracy of benchmarking",
+      "statement": "The source analyzes violations of benchmarking assumptions under physical noise and compares finite-sample and fitting behavior.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RbLimits13.two_gate_mean_correction",
+      "claims": [
+        "c001"
+      ],
+      "note": "For two jointly indexed finite real-weighted error tables in an associative real algebra, the difference between the average product and the product of averages equals the mean centered ordered product."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The accuracy of replacing gate-dependent errors by a common matrix depends on how averaging interacts with composed errors. The source analyzes violations of benchmarking assumptions under physical noise and compares finite-sample and fitting behavior.",
+      "boundary": "§II, Eqs. (2.1)–(2.2) and Assumption 2. For two jointly indexed finite real-weighted error tables in an associative real algebra, the difference between the average product and the product of averages equals the mean centered ordered product. Sections III–V, noise models and accuracy of benchmarking. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RbLimits13.two_gate_mean_correction",
+          "coverage": "restricted",
+          "note": "For two jointly indexed finite real-weighted error tables in an associative real algebra, the difference between the average product and the product of averages equals the mean centered ordered product."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source analyzes violations of benchmarking assumptions under physical noise and compares finite-sample and fitting behavior.",
+      "boundary": "Sections III–V, noise models and accuracy of benchmarking. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The accuracy of replacing gate-dependent errors by a common matrix depends on how averaging interacts with composed errors. The source analyzes violations of benchmarking assumptions under physical noise and compares finite-sample and fitting behavior.",
+      "boundary": "§II, Eqs. (2.1)–(2.2) and Assumption 2. For two jointly indexed finite real-weighted error tables in an associative real algebra, the difference between the average product and the product of averages equals the mean centered ordered product. Sections III–V, noise models and accuracy of benchmarking. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RbLimits13.two_gate_mean_correction",
+          "coverage": "restricted",
+          "note": "For two jointly indexed finite real-weighted error tables in an associative real algebra, the difference between the average product and the product of averages equals the mean centered ordered product."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source analyzes violations of benchmarking assumptions under physical noise and compares finite-sample and fitting behavior.",
+      "boundary": "Sections III–V, noise models and accuracy of benchmarking. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6ef82cda7198d314a763477bcf457c40bf9b50ff"
+  }
+}

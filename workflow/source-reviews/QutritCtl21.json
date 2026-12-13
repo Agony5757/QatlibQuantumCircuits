@@ -1,0 +1,81 @@
+{
+  "paper_id": "QutritCtl21",
+  "source_sha256": "31439298394d7cc76fff5e54acf2f300ae268a05b3a4cf1998c7a7dd7f666d4d",
+  "library_commit": "6ef82cda7198d314a763477bcf457c40bf9b50ff",
+  "consumer": "verification/Batch35Consumer.lean",
+  "source_version": "2009.00599v2",
+  "dimensions": {
+    "math": {
+      "target": "Calibrated measurements with different population swaps give a linear system for qutrit state populations. The source synthesizes qutrit gates and evaluates fidelity, physical leakage, pulse errors and scaling with dimension.",
+      "boundary": "Supplemental Eqs. (S1)–(S4), swapped population readout. The swap of levels zero and one isolates their voltage contrast times their population difference. With two nonzero calibration contrasts and normalized populations, the two differences determine the zero-level population exactly. Noisy constrained fitting remains open. Main text and supplements, control and characterization. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QutritCtl21.first_voltage_difference": {
+              "coverage": "restricted",
+              "note": "The swap of levels zero and one isolates their voltage contrast times their population difference."
+            },
+            "QatlibQuantumCircuits.QutritCtl21.population_zero_from_swaps": {
+              "coverage": "restricted",
+              "note": "With two nonzero calibration contrasts and normalized populations, the two differences determine the zero-level population exactly. Noisy constrained fitting remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source synthesizes qutrit gates and evaluates fidelity, physical leakage, pulse errors and scaling with dimension.",
+      "boundary": "Main text and supplements, control and characterization. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Calibrated measurements with different population swaps give a linear system for qutrit state populations. The source synthesizes qutrit gates and evaluates fidelity, physical leakage, pulse errors and scaling with dimension.",
+      "boundary": "Supplemental Eqs. (S1)–(S4), swapped population readout. The swap of levels zero and one isolates their voltage contrast times their population difference. With two nonzero calibration contrasts and normalized populations, the two differences determine the zero-level population exactly. Noisy constrained fitting remains open. Main text and supplements, control and characterization. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QutritCtl21.first_voltage_difference": {
+              "coverage": "restricted",
+              "note": "The swap of levels zero and one isolates their voltage contrast times their population difference."
+            },
+            "QatlibQuantumCircuits.QutritCtl21.population_zero_from_swaps": {
+              "coverage": "restricted",
+              "note": "With two nonzero calibration contrasts and normalized populations, the two differences determine the zero-level population exactly. Noisy constrained fitting remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source synthesizes qutrit gates and evaluates fidelity, physical leakage, pulse errors and scaling with dimension.",
+      "boundary": "Main text and supplements, control and characterization. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1269,6 +1269,22 @@
     "statement": "theorem expectation_overlap_bound : ∀ {ι : Type u_1} [inst : Fintype ι] (target candidate : ι → ℝ),\n  ∑ i, candidate i ^ 2 ≤ ∑ i, target i ^ 2 →\n    ∑ i, target i * candidate i ≤ ∑ i, target i ^ 2 ∧\n      (∑ i, target i * candidate i = ∑ i, target i ^ 2 → candidate = target)",
     "statement_sha256": "34e3bbf07e0d9ee5f61bcfa9b932e7a98ffbc111cba7f546bb431bfcb04e247e"
   },
+  "QatlibQuantumCircuits.CompactRb21.contraction_powers_distance": {
+    "file": "QatlibQuantumCircuits/Papers/CompactRb21/NearbyPowers.lean",
+    "module": "QatlibQuantumCircuits.Papers.CompactRb21.NearbyPowers",
+    "note": "Replacing a contraction by a nearby contraction changes its depth\npower by at most depth times the single-step distance.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CompactRb21"
+      }
+    ],
+    "statement": "theorem contraction_powers_distance : ∀ {A : Type u_1} [inst : NormedRing A] [NormOneClass A] (ideal actual : A),\n  ‖ideal‖ ≤ 1 → ‖actual‖ ≤ 1 → ∀ (depth : ℕ), ‖actual ^ depth - ideal ^ depth‖ ≤ ↑depth * ‖actual - ideal‖",
+    "statement_sha256": "43a441000d32b3fb2d8168da9d77cae9a194e638bc2ba132333edf6a6a8437a2"
+  },
   "QatlibQuantumCircuits.CompileTrade25.shallower_time_iff": {
     "file": "QatlibQuantumCircuits/Papers/CompileTrade25/LatencyThreshold.lean",
     "module": "QatlibQuantumCircuits.Papers.CompileTrade25.LatencyThreshold",
@@ -1853,6 +1869,54 @@
     ],
     "statement": "theorem affine_permutation_product : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module (ZMod 2) V] (A B : V ≃ₗ[ZMod 2] V) (a b : V),\n  (QatlibQuantumCircuits.DihedralRb15.affinePermutation B b).trans\n      (QatlibQuantumCircuits.DihedralRb15.affinePermutation A a) =\n    QatlibQuantumCircuits.DihedralRb15.affinePermutation (B ≪≫ₗ A) (A b + a)",
     "statement_sha256": "5b03e9406c1b04f856d958955514c8c00b9e042b4a69c905aa06f8eed8834406"
+  },
+  "QatlibQuantumCircuits.DirectRb19.eigenstate_fraction": {
+    "file": "QatlibQuantumCircuits/Papers/DirectRb19/PauliIncidence.lean",
+    "module": "QatlibQuantumCircuits.Papers.DirectRb19.PauliIncidence",
+    "note": "The nonidentity Pauli incidence fraction simplifies to one over the\nHilbert-space dimension plus one for a nontrivial dimension.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DirectRb19"
+      }
+    ],
+    "statement": "theorem eigenstate_fraction : ∀ (dimension : ℝ), dimension ≠ 1 → dimension ≠ -1 → (dimension - 1) / (dimension ^ 2 - 1) = 1 / (dimension + 1)",
+    "statement_sha256": "daec61f4422b667c8e4c381195039ee4f1caa2e3473917b88ae2e56838ed9d92"
+  },
+  "QatlibQuantumCircuits.DirectRb19.incidence_totals": {
+    "file": "QatlibQuantumCircuits/Papers/DirectRb19/PauliIncidence.lean",
+    "module": "QatlibQuantumCircuits.Papers.DirectRb19.PauliIncidence",
+    "note": "Double counting a finite incidence table equates the row-rate total\nand the column-rate total when both total incidences are uniform.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DirectRb19"
+      }
+    ],
+    "statement": "theorem incidence_totals : ∀ {S : Type u_1} {P : Type u_2} [inst : Fintype S] [inst_1 : Fintype P] (incidence : S → P → ℝ) (perState perPauli : ℝ),\n  (∀ (s : S), ∑ p, incidence s p = perState) →\n    (∀ (p : P), ∑ s, incidence s p = perPauli) → ↑(Fintype.card S) * perState = ↑(Fintype.card P) * perPauli",
+    "statement_sha256": "5c09779b3eda6b614c046c8466e718e06b368293bb7d2b9eb50572eddc92f1f0"
+  },
+  "QatlibQuantumCircuits.DirectRb19.normalized_incidence_fraction": {
+    "file": "QatlibQuantumCircuits/Papers/DirectRb19/PauliIncidence.lean",
+    "module": "QatlibQuantumCircuits.Papers.DirectRb19.PauliIncidence",
+    "note": "Under equal incidences per Pauli, the population fraction for a fixed\nPauli equals the fraction of Paulis in the stabilizer of each state.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DirectRb19"
+      }
+    ],
+    "statement": "theorem normalized_incidence_fraction : ∀ {S : Type u_1} {P : Type u_2} [inst : Fintype S] [inst_1 : Fintype P] [Nonempty S] [Nonempty P]\n  (incidence : S → P → ℝ) (perState perPauli : ℝ),\n  (∀ (s : S), ∑ p, incidence s p = perState) →\n    (∀ (p : P), ∑ s, incidence s p = perPauli) → perPauli / ↑(Fintype.card S) = perState / ↑(Fintype.card P)",
+    "statement_sha256": "149dff423f68b18427ecfb2eb1b879b32a4099fb630895ff5b955cdbc51e7912"
   },
   "QatlibQuantumCircuits.DirtyT18.cancel_dirty": {
     "file": "QatlibQuantumCircuits/Papers/DirtyT18/DirtyLinear.lean",
@@ -5438,6 +5502,38 @@
     "statement": "theorem mixed_phase_quadratic : ∀ (angle : ℝ), ‖1 - QatlibQuantumCircuits.ProbSynth23.meanPhase angle‖ = ‖1 - Complex.exp (↑angle * Complex.I)‖ ^ 2 / 2",
     "statement_sha256": "35cfc9eae5f92a6c3fe0b2c13dee1a71de2ba62d0c23d9016f3beb7bd6127c96"
   },
+  "QatlibQuantumCircuits.ProcessRb23.memory_bond_basis_change": {
+    "file": "QatlibQuantumCircuits/Papers/ProcessRb23/MemoryBond.lean",
+    "module": "QatlibQuantumCircuits.Papers.ProcessRb23.MemoryBond",
+    "note": "Matching invertible changes of basis on the two sides of the memory bond\nleave its contracted observable tensor exactly equal.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ProcessRb23"
+      }
+    ],
+    "statement": "theorem memory_bond_basis_change : ∀ {L : Type u_1} {M : Type u_2} {R : Type u_3} [inst : Fintype M] [inst_1 : DecidableEq M] (left : Matrix L M ℂ)\n  (right : Matrix M R ℂ) (changeBasis inverseBasis : Matrix M M ℂ),\n  changeBasis * inverseBasis = 1 → left * changeBasis * (inverseBasis * right) = left * right",
+    "statement_sha256": "5153770753832eb4beea70f40e2a9caf4ac00344d1e194c1ee0d62c30536d677"
+  },
+  "QatlibQuantumCircuits.ProcessRb23.memory_bond_rank": {
+    "file": "QatlibQuantumCircuits/Papers/ProcessRb23/MemoryBond.lean",
+    "module": "QatlibQuantumCircuits.Papers.ProcessRb23.MemoryBond",
+    "note": "A cut resolved through a memory basis has rank at most the size of\nthe finite memory index.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ProcessRb23"
+      }
+    ],
+    "statement": "theorem memory_bond_rank : ∀ {L : Type u_1} {M : Type u_2} {R : Type u_3} [Fintype L] [inst : Fintype M] [inst_1 : Fintype R] (left : Matrix L M ℂ)\n  (right : Matrix M R ℂ), (left * right).rank ≤ Fintype.card M",
+    "statement_sha256": "67cb29220bde98f02e63a3e3641daa39712efac63d99144bb475f263e91a81ec"
+  },
   "QatlibQuantumCircuits.ProjectiveGhz21.fanout_clean": {
     "file": "QatlibQuantumCircuits/Papers/ProjectiveGhz21/StarFanout.lean",
     "module": "QatlibQuantumCircuits.Papers.ProjectiveGhz21.StarFanout",
@@ -5854,6 +5950,38 @@
     "statement": "theorem split_entry : ∀ (m n : ℕ) {R : Type u_1} [inst : Zero R] [inst_1 : One R] (i : Fin m) (j : Fin n) (k : Fin (m * n)),\n  QatlibQuantumCircuits.QufiniteZx22.splitDim m n (i, j) k = if ↑k = ↑j + n * ↑i then 1 else 0",
     "statement_sha256": "c749de6acc313476a486b216c74b4abf8ddd7a6a51bd539941ab10ae07e44a56"
   },
+  "QatlibQuantumCircuits.QutritCtl21.first_voltage_difference": {
+    "file": "QatlibQuantumCircuits/Papers/QutritCtl21/SwappedReadout.lean",
+    "module": "QatlibQuantumCircuits.Papers.QutritCtl21.SwappedReadout",
+    "note": "Voltage before a swap on the first two levels, with the third level held fixed.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QutritCtl21"
+      }
+    ],
+    "statement": "theorem first_voltage_difference : ∀ (v₀ v₁ v₂ p₀ p₁ p₂ : ℝ), v₁ * p₀ + v₀ * p₁ + v₂ * p₂ - (v₀ * p₀ + v₁ * p₁ + v₂ * p₂) = (v₁ - v₀) * (p₀ - p₁)",
+    "statement_sha256": "9986bd6b3bfbae65f43b3fbd323cce9ba0c0d88668e6a1e22ff1434a138e4cd1"
+  },
+  "QatlibQuantumCircuits.QutritCtl21.population_zero_from_swaps": {
+    "file": "QatlibQuantumCircuits/Papers/QutritCtl21/SwappedReadout.lean",
+    "module": "QatlibQuantumCircuits.Papers.QutritCtl21.SwappedReadout",
+    "note": "With distinct calibration contrasts and normalized populations, the two\nswapped voltage differences recover the population of the first level.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QutritCtl21"
+      }
+    ],
+    "statement": "theorem population_zero_from_swaps : ∀ (v₀ v₁ v₂ p₀ p₁ p₂ : ℝ),\n  v₁ ≠ v₀ →\n    v₂ ≠ v₀ →\n      p₀ + p₁ + p₂ = 1 →\n        (1 + (v₁ * p₀ + v₀ * p₁ + v₂ * p₂ - (v₀ * p₀ + v₁ * p₁ + v₂ * p₂)) / (v₁ - v₀) +\n              (v₂ * p₀ + v₁ * p₁ + v₀ * p₂ - (v₀ * p₀ + v₁ * p₁ + v₂ * p₂)) / (v₂ - v₀)) /\n            3 =\n          p₀",
+    "statement_sha256": "8d9957bf7d9a9b930d6ea7477c217da09daf3583e5f4de156518023b8f2a59fd"
+  },
   "QatlibQuantumCircuits.QutritEuler17.euler_matrix": {
     "file": "QatlibQuantumCircuits/Papers/QutritEuler17/ProjectiveEuler.lean",
     "module": "QatlibQuantumCircuits.Papers.QutritEuler17.ProjectiveEuler",
@@ -5965,6 +6093,22 @@
     ],
     "statement": "theorem hadamard_gram : QatlibQuantumCircuits.QutritStab18.hadamard.conjTranspose * QatlibQuantumCircuits.QutritStab18.hadamard = 3 • 1",
     "statement_sha256": "6419da2d0c3a7dd3196611981633a0d4359566ae008fcc4e460abdd9a2c642fe"
+  },
+  "QatlibQuantumCircuits.RandomCircuit23.local_frame_factor": {
+    "file": "QatlibQuantumCircuits/Papers/RandomCircuit23/LocalFrameFactor.lean",
+    "module": "QatlibQuantumCircuits.Papers.RandomCircuit23.LocalFrameFactor",
+    "note": "At each site the trivial block contributes one and the adjoint block\ncontributes the same scalar. The product counts precisely the adjoint sites.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RandomCircuit23"
+      }
+    ],
+    "statement": "theorem local_frame_factor : ∀ {I : Type u_1} [inst : Fintype I] (isTrivial : I → Bool) (adjoint : ℝ),\n  (∏ i, if isTrivial i = true then 1 else adjoint) = adjoint ^ {i | isTrivial i = false}.card",
+    "statement_sha256": "8e581db17d7d8205d2353a03f1a2edbb3dfcd83c8f7f2afde968c24824fcad26"
   },
   "QatlibQuantumCircuits.RandomSk25.convex_average_error": {
     "file": "QatlibQuantumCircuits/Papers/RandomSk25/EnsembleDistance.lean",
@@ -6173,6 +6317,54 @@
     ],
     "statement": "theorem character_sum_convolution : ∀ {G : Type u_1} {A : Type u_2} [inst : Group G] [inst_1 : Fintype G] [inst_2 : Semiring A] [inst_3 : Algebra ℂ A]\n  (χ : G →* ℂ) (f g : G → A),\n  QatlibQuantumCircuits.RbFourier19.characterSum χ (QatlibQuantumCircuits.RbFourier19.convolutionSum f g) =\n    QatlibQuantumCircuits.RbFourier19.characterSum χ f * QatlibQuantumCircuits.RbFourier19.characterSum χ g",
     "statement_sha256": "1bb0ba1f09956211a65128c279516efdad73ec831bcf4ceb559b6e0d4dac9ec1"
+  },
+  "QatlibQuantumCircuits.RbLimits13.two_gate_mean_correction": {
+    "file": "QatlibQuantumCircuits/Papers/RbLimits13/MeanComposition.lean",
+    "module": "QatlibQuantumCircuits.Papers.RbLimits13.MeanComposition",
+    "note": "Replacing correlated two-gate errors by the product of their means leaves\nan exact correction determined by the centered product.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RbLimits13"
+      }
+    ],
+    "statement": "theorem two_gate_mean_correction : ∀ {I : Type u_1} {A : Type u_2} [inst : Fintype I] [inst_1 : Ring A] [inst_2 : Algebra ℝ A] (w : I → ℝ) (a b : I → A),\n  ∑ i, w i = 1 →\n    ∑ i, w i • (a i * b i) - (∑ i, w i • a i) * ∑ i, w i • b i =\n      ∑ i, w i • ((a i - ∑ j, w j • a j) * (b i - ∑ j, w j • b j))",
+    "statement_sha256": "5799c48b86bf260263827e7e6e37685ba2debfb22e7b7f4a652690096bac16ec"
+  },
+  "QatlibQuantumCircuits.RbStats19.cubic_power_bias": {
+    "file": "QatlibQuantumCircuits/Papers/RbStats19/PowerBias.lean",
+    "module": "QatlibQuantumCircuits.Papers.RbStats19.PowerBias",
+    "note": "For the cubic transformation, the remaining third-order correction is\nthe centered third moment.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RbStats19"
+      }
+    ],
+    "statement": "theorem cubic_power_bias : ∀ {I : Type u_1} [inst : Fintype I] (weight perturbation : I → ℝ) (center : ℝ),\n  ∑ i, weight i = 1 →\n    ∑ i, weight i * perturbation i = 0 →\n      ∑ i, weight i * (center + perturbation i) ^ 3 =\n        center ^ 3 + 3 * center * ∑ i, weight i * perturbation i ^ 2 + ∑ i, weight i * perturbation i ^ 3",
+    "statement_sha256": "871c445227b7e23675dd038aac4ee2265f91ef4a6f3cde907cc1fb8003c5b5c2"
+  },
+  "QatlibQuantumCircuits.RbStats19.square_power_bias": {
+    "file": "QatlibQuantumCircuits/Papers/RbStats19/PowerBias.lean",
+    "module": "QatlibQuantumCircuits.Papers.RbStats19.PowerBias",
+    "note": "For a centered finite perturbation, the square-power bias is exactly\nthe mean squared perturbation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RbStats19"
+      }
+    ],
+    "statement": "theorem square_power_bias : ∀ {I : Type u_1} [inst : Fintype I] (weight perturbation : I → ℝ) (center : ℝ),\n  ∑ i, weight i = 1 →\n    ∑ i, weight i * perturbation i = 0 →\n      ∑ i, weight i * (center + perturbation i) ^ 2 = center ^ 2 + ∑ i, weight i * perturbation i ^ 2",
+    "statement_sha256": "6b94ee9c6338ddb4d334be5d61f39db212c625ed618c972561149ebaece4a649"
   },
   "QatlibQuantumCircuits.RbTutorial25.depolarizing_projector_overlap": {
     "file": "QatlibQuantumCircuits/Papers/RbTutorial25/PureDepolarizing.lean",
@@ -7869,6 +8061,22 @@
     ],
     "statement": "theorem block_trace_orthogonal : ∀ {X : Type u_1} {Y : Type u_2} [inst : Fintype X] [inst_1 : Fintype Y] [inst_2 : DecidableEq X]\n  [inst_3 : DecidableEq Y] (T : Matrix Y X ℝ) (L : Matrix Y Y ℝ) (R : Matrix X X ℝ),\n  L.transpose * L = 1 →\n    R.transpose * R = 1 → ((L * T * R.transpose).transpose * (L * T * R.transpose)).trace = (T.transpose * T).trace",
     "statement_sha256": "0ca4c5a58dfa4cc611d14a3921f9f96b2042a87f0ffb5792b094eaaf621a977a"
+  },
+  "QatlibQuantumCircuits.UnivQudit24.qutrit_t_power_iff": {
+    "file": "QatlibQuantumCircuits/Papers/UnivQudit24/QutritPhaseOrder.lean",
+    "module": "QatlibQuantumCircuits.Papers.UnivQudit24.QutritPhaseOrder",
+    "note": "With a primitive ninth root for its phase, the qutrit gate has identity\npower exactly at the multiples of nine.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "UnivQudit24"
+      }
+    ],
+    "statement": "theorem qutrit_t_power_iff : ∀ {ω : ℂ}, IsPrimitiveRoot ω 9 → ∀ (n : ℕ), QatlibQuantumCircuits.UnivQudit24.qutritT ω ^ n = 1 ↔ 9 ∣ n",
+    "statement_sha256": "678cf07f5096f1013579ca9d5632932413bd1c9a4f5b1609c434c2f5259ca417"
   },
   "QatlibQuantumCircuits.UniversalRb22.observed_remainder_le": {
     "file": "QatlibQuantumCircuits/Papers/UniversalRb22/ContractingRemainder.lean",
