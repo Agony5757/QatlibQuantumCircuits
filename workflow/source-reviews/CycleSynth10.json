@@ -1,0 +1,73 @@
+{
+  "paper_id": "CycleSynth10",
+  "source_sha256": "fe4a5233a94f63a4e2d708f0bdd6dd31f616517d07405e529345eb85b0f7b671",
+  "library_commit": "91bddb18ac24420b5a3d809f848b709033ba309b",
+  "consumer": "verification/Batch47Consumer.lean",
+  "source_version": "1004.4320v2",
+  "dimensions": {
+    "math": {
+      "target": "Three-cycles are distinct basic building blocks for reversible synthesis. The source implements several cycle blocks and compares worst-case and benchmark circuit costs.",
+      "boundary": "§3.1, oriented three-cycle building block. For any three distinct labels, the two named transpositions perform the intended oriented cycle at every input, with other labels fixed. Complete cycle synthesis, benchmarks and cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CycleSynth10.cycle_decomposition": {
+              "coverage": "restricted",
+              "note": "For any three distinct labels, the two named transpositions perform the intended oriented cycle at every input, with other labels fixed."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source implements several cycle blocks and compares worst-case and benchmark circuit costs.",
+      "boundary": "Complete cycle synthesis, benchmarks and cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Three-cycles are distinct basic building blocks for reversible synthesis. The source implements several cycle blocks and compares worst-case and benchmark circuit costs.",
+      "boundary": "§3.1, oriented three-cycle building block. For any three distinct labels, the two named transpositions perform the intended oriented cycle at every input, with other labels fixed. Complete cycle synthesis, benchmarks and cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CycleSynth10.cycle_decomposition": {
+              "coverage": "restricted",
+              "note": "For any three distinct labels, the two named transpositions perform the intended oriented cycle at every input, with other labels fixed."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source implements several cycle blocks and compares worst-case and benchmark circuit costs.",
+      "boundary": "Complete cycle synthesis, benchmarks and cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

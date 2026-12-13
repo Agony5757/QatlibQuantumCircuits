@@ -1,0 +1,81 @@
+{
+  "paper_id": "QramFilter25",
+  "source_sha256": "c7f4e0b28eb26f5235d981cf47490d92c0169b5cf828b3b87e0624db43d07ddf",
+  "library_commit": "91bddb18ac24420b5a3d809f848b709033ba309b",
+  "consumer": "verification/Batch47Consumer.lean",
+  "source_version": "2503.13832v2",
+  "dimensions": {
+    "math": {
+      "target": "Two controlled calls interfere through the ancilla, and the protocol selects the coherent branch. The source studies system size and hardware noise, detects limits of asymptotic filtering and compares simulation and success costs.",
+      "boundary": "§II B and Fig. 2, two-call recombination and postselection. For arbitrary complex paired amplitudes, the squared weights of the sum and difference halves add to their original average weight. When the two amplitudes agree, the discarded branch vanishes and the selected one retains the original amplitude. Noise simulation, accuracy scaling and practical criteria. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QramFilter25.total_outcome_mass": {
+              "coverage": "restricted",
+              "note": "For arbitrary complex paired amplitudes, the squared weights of the sum and difference halves add to their original average weight."
+            },
+            "QatlibQuantumCircuits.QramFilter25.matching_branches": {
+              "coverage": "restricted",
+              "note": "When the two amplitudes agree, the discarded branch vanishes and the selected one retains the original amplitude."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source studies system size and hardware noise, detects limits of asymptotic filtering and compares simulation and success costs.",
+      "boundary": "Noise simulation, accuracy scaling and practical criteria. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Two controlled calls interfere through the ancilla, and the protocol selects the coherent branch. The source studies system size and hardware noise, detects limits of asymptotic filtering and compares simulation and success costs.",
+      "boundary": "§II B and Fig. 2, two-call recombination and postselection. For arbitrary complex paired amplitudes, the squared weights of the sum and difference halves add to their original average weight. When the two amplitudes agree, the discarded branch vanishes and the selected one retains the original amplitude. Noise simulation, accuracy scaling and practical criteria. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QramFilter25.total_outcome_mass": {
+              "coverage": "restricted",
+              "note": "For arbitrary complex paired amplitudes, the squared weights of the sum and difference halves add to their original average weight."
+            },
+            "QatlibQuantumCircuits.QramFilter25.matching_branches": {
+              "coverage": "restricted",
+              "note": "When the two amplitudes agree, the discarded branch vanishes and the selected one retains the original amplitude."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source studies system size and hardware noise, detects limits of asymptotic filtering and compares simulation and success costs.",
+      "boundary": "Noise simulation, accuracy scaling and practical criteria. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

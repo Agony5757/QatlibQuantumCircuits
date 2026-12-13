@@ -1414,6 +1414,26 @@
     "title": "Characterizing large-scale quantum computers via cycle benchmarking",
     "year": "2019"
   },
+  "CycleSynth10": {
+    "arxiv_id": "1004.4320",
+    "authors": [
+      "Mehdi Saeedi",
+      "Morteza Saheb Zamani",
+      "Mehdi Sedighi",
+      "Zahra Sasanian"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1145/1877745.1877747",
+    "file": "metadata/papers/CycleSynth10.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CycleSynth10.ThreeCycle"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Reversible Circuit Synthesis Using a Cycle-Based Approach",
+    "year": "2010"
+  },
   "CyclotomicZx17": {
     "arxiv_id": "1702.01945",
     "authors": [
@@ -3381,6 +3401,25 @@
     "title": "Efficient Synthesis of Linear Reversible Circuits",
     "year": "2003"
   },
+  "LocalAdder13": {
+    "arxiv_id": "1304.0432",
+    "authors": [
+      "Mehdi Saeedi",
+      "Alireza Shafaei",
+      "Massoud Pedram"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1007/978-3-642-38986-3_6",
+    "file": "metadata/papers/LocalAdder13.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.LocalAdder13.LeadingDepth"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Constant-Factor Optimization of Quantum Adders on 2D Quantum Architectures",
+    "year": "2013"
+  },
   "LogicalRb17": {
     "arxiv_id": "1702.03688",
     "authors": [
@@ -4011,6 +4050,28 @@
     "theorems": 2,
     "title": "Approximate Equivalence Checking of Noisy Quantum Circuits",
     "year": "2021"
+  },
+  "NoisyNetwork22": {
+    "arxiv_id": "2210.13494",
+    "authors": [
+      "Luís Bugalho",
+      "Emmanuel Zambrini Cruzeiro",
+      "Kevin C. Chen",
+      "Wenhan Dai",
+      "Dirk Englund",
+      "Yasser Omar"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1038/s41534-023-00773-x",
+    "file": "metadata/papers/NoisyNetwork22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.NoisyNetwork22.CornerCoherence"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Resource-efficient simulation of noisy quantum circuits and application to network-enabled QRAM optimization",
+    "year": "2022"
   },
   "NonCliffRL25": {
     "arxiv_id": "2509.21709",
@@ -4908,6 +4969,31 @@
     "title": "Architectures for a quantum random access memory",
     "year": "2008"
   },
+  "QramFilter25": {
+    "arxiv_id": "2503.13832",
+    "authors": [
+      "Yun-Jie Wang",
+      "Tai-Ping Sun",
+      "Xi-Ning Zhuang",
+      "Xiao-Fan Xu",
+      "Huan-Yu Liu",
+      "Cheng Xue",
+      "Yu-Chun Wu",
+      "Zhao-Yun Chen",
+      "Guo-Ping Guo"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/r2pt-dzn8",
+    "file": "metadata/papers/QramFilter25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QramFilter25.OutputBranches"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Refined Criteria for QRAM Error Suppression via Efficient Large-Scale QRAM Simulator",
+    "year": "2025"
+  },
   "QramIntro23": {
     "arxiv_id": "2305.01178",
     "authors": [
@@ -4945,6 +5031,24 @@
     "supplemental_results": 0,
     "theorems": 3,
     "title": "Enhancing the Yield of Bucket Brigade Quantum Random Access Memory using Redundancy Repair",
+    "year": "2023"
+  },
+  "QramSurvey23": {
+    "arxiv_id": "2305.10310",
+    "authors": [
+      "Samuel Jaques",
+      "Arthur G. Rattew"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.22331/q-2025-12-02-1922",
+    "file": "metadata/papers/QramSurvey23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QramSurvey23.LightAddress"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "QRAM: A Survey and Critique",
     "year": "2023"
   },
   "QromPredecode22": {
@@ -6478,6 +6582,30 @@
     "title": "Estimating the fidelity of T gates using standard interleaved randomized benchmarking",
     "year": "2016"
   },
+  "TeleportQram25": {
+    "arxiv_id": "2505.20265",
+    "authors": [
+      "Alexander M. Dalzell",
+      "András Gilyén",
+      "Connor T. Hann",
+      "Sam McArdle",
+      "Grant Salton",
+      "Quynh T. Nguyen",
+      "Aleksander Kubica",
+      "Fernando G. S. L. Brandão"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1109/focs63196.2025.00008",
+    "file": "metadata/papers/TeleportQram25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.TeleportQram25.PhaseDerivative"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A distillation-teleportation protocol for fault-tolerant QRAM",
+    "year": "2025"
+  },
   "TensorEncode20": {
     "arxiv_id": "2007.01417",
     "authors": [
@@ -6590,6 +6718,23 @@
     "theorems": 1,
     "title": "Reducing T Gates with Unitary Synthesis",
     "year": "2026"
+  },
+  "TreePrepare25": {
+    "arxiv_id": "2510.16149",
+    "authors": [
+      "Alessandro Berti",
+      "Francesco Ghisoni"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/TreePrepare25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.TreePrepare25.AddressPartitions"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Efficient Quantum State Preparation with Bucket Brigade QRAM",
+    "year": "2025"
   },
   "TriangleSpeed23": {
     "arxiv_id": "2307.01803",
@@ -6722,6 +6867,22 @@
     "theorems": 1,
     "title": "Randomised benchmarking for universal qudit gates",
     "year": "2024"
+  },
+  "UniversalGate13": {
+    "arxiv_id": "1306.1254",
+    "authors": [
+      "Ahmed Younes"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/UniversalGate13.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.UniversalGate13.PrefixToggle"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A Single Universal n-bit Gate for Reversible Circuit Synthesis",
+    "year": "2013"
   },
   "UniversalQram25": {
     "arxiv_id": "2512.12999",

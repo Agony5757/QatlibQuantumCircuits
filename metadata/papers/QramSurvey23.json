@@ -1,0 +1,123 @@
+{
+  "id": "QramSurvey23",
+  "cite_key": "QramSurvey23",
+  "title": "QRAM: A Survey and Critique",
+  "authors": [
+    "Samuel Jaques",
+    "Arthur G. Rattew"
+  ],
+  "year": "2023",
+  "arxiv_id": "2305.10310",
+  "doi": "10.22331/q-2025-12-02-1922",
+  "summary": "Surveys QRAM models and develops limits to its distillation.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2305.10310v2",
+    "version": "v2",
+    "sha256": "137585b820b7a0a92b63fa122f27db4e5da264df2f6d86da8e1047a89a7a1a22"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Appendix C, Eq. (27), a low-weight address",
+      "statement": "Among all input query weights one can select addresses whose aggregate weight is at most the corresponding average fraction.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Multi-address trace-distance argument and resource assumptions",
+      "statement": "The source proves a no-distillation theorem using input amplitudes and distinguishability and examines QRAM construction assumptions and costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.QramSurvey23.address_le_average",
+      "claims": [
+        "c001"
+      ],
+      "note": "For the singleton selection, some member of any nonempty finite address set has mass at most its average weight."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.QramSurvey23.address_le_budget",
+      "claims": [
+        "c001"
+      ],
+      "note": "Replacing the total by a known upper bound still gives an address within the corresponding per-address budget."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Among all input query weights one can select addresses whose aggregate weight is at most the corresponding average fraction. The source proves a no-distillation theorem using input amplitudes and distinguishability and examines QRAM construction assumptions and costs.",
+      "boundary": "Appendix C, Eq. (27), a low-weight address. For the singleton selection, some member of any nonempty finite address set has mass at most its average weight. Replacing the total by a known upper bound still gives an address within the corresponding per-address budget. Multi-address trace-distance argument and resource assumptions. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QramSurvey23.address_le_average",
+          "coverage": "restricted",
+          "note": "For the singleton selection, some member of any nonempty finite address set has mass at most its average weight."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QramSurvey23.address_le_budget",
+          "coverage": "restricted",
+          "note": "Replacing the total by a known upper bound still gives an address within the corresponding per-address budget."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Among all input query weights one can select addresses whose aggregate weight is at most the corresponding average fraction. The source proves a no-distillation theorem using input amplitudes and distinguishability and examines QRAM construction assumptions and costs.",
+      "boundary": "Appendix C, Eq. (27), a low-weight address. For the singleton selection, some member of any nonempty finite address set has mass at most its average weight. Replacing the total by a known upper bound still gives an address within the corresponding per-address budget. Multi-address trace-distance argument and resource assumptions. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QramSurvey23.address_le_average",
+          "coverage": "restricted",
+          "note": "For the singleton selection, some member of any nonempty finite address set has mass at most its average weight."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QramSurvey23.address_le_budget",
+          "coverage": "restricted",
+          "note": "Replacing the total by a known upper bound still gives an address within the corresponding per-address budget."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The source proves a no-distillation theorem using input amplitudes and distinguishability and examines QRAM construction assumptions and costs.",
+      "boundary": "Multi-address trace-distance argument and resource assumptions. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Among all input query weights one can select addresses whose aggregate weight is at most the corresponding average fraction. The source proves a no-distillation theorem using input amplitudes and distinguishability and examines QRAM construction assumptions and costs.",
+      "boundary": "Appendix C, Eq. (27), a low-weight address. For the singleton selection, some member of any nonempty finite address set has mass at most its average weight. Replacing the total by a known upper bound still gives an address within the corresponding per-address budget. Multi-address trace-distance argument and resource assumptions. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QramSurvey23.address_le_average",
+          "coverage": "restricted",
+          "note": "For the singleton selection, some member of any nonempty finite address set has mass at most its average weight."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QramSurvey23.address_le_budget",
+          "coverage": "restricted",
+          "note": "Replacing the total by a known upper bound still gives an address within the corresponding per-address budget."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "91bddb18ac24420b5a3d809f848b709033ba309b"
+  }
+}

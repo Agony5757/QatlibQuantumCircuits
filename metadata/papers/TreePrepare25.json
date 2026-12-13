@@ -1,0 +1,122 @@
+{
+  "id": "TreePrepare25",
+  "cite_key": "TreePrepare25",
+  "title": "Efficient Quantum State Preparation with Bucket Brigade QRAM",
+  "authors": [
+    "Alessandro Berti",
+    "Francesco Ghisoni"
+  ],
+  "year": "2025",
+  "arxiv_id": "2510.16149",
+  "summary": "Maps a segment tree into bucket-brigade memory to prepare amplitude-encoded states.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2510.16149v2",
+    "version": "v2",
+    "sha256": "582addb751550b8a9507163b5c8fef3b52908cfae78ab28e279a84ecaf4af222"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Proposition 3 and §5.2, address partition for sibling pairs",
+      "statement": "The sibling pairs at each height occupy their own power-of-two-sized contiguous memory interval.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Full state preparation, retrieval circuits and complexity",
+      "statement": "The source maps the full tree, builds controlled retrieval and state preparation, and analyzes precision, ancillas and depth.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.TreePrepare25.address_range",
+      "claims": [
+        "c001"
+      ],
+      "note": "At arbitrary zero-based height, exactly the slots below the corresponding power of two give an address in the stated contiguous interval."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.TreePrepare25.lower_level_before",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every valid address at one level precedes every address in the next level, proving consecutive address partitions do not intersect."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The sibling pairs at each height occupy their own power-of-two-sized contiguous memory interval. The source maps the full tree, builds controlled retrieval and state preparation, and analyzes precision, ancillas and depth.",
+      "boundary": "Proposition 3 and §5.2, address partition for sibling pairs. At arbitrary zero-based height, exactly the slots below the corresponding power of two give an address in the stated contiguous interval. Every valid address at one level precedes every address in the next level, proving consecutive address partitions do not intersect. Full state preparation, retrieval circuits and complexity. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TreePrepare25.address_range",
+          "coverage": "restricted",
+          "note": "At arbitrary zero-based height, exactly the slots below the corresponding power of two give an address in the stated contiguous interval."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TreePrepare25.lower_level_before",
+          "coverage": "restricted",
+          "note": "Every valid address at one level precedes every address in the next level, proving consecutive address partitions do not intersect."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source maps the full tree, builds controlled retrieval and state preparation, and analyzes precision, ancillas and depth.",
+      "boundary": "Full state preparation, retrieval circuits and complexity. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The sibling pairs at each height occupy their own power-of-two-sized contiguous memory interval. The source maps the full tree, builds controlled retrieval and state preparation, and analyzes precision, ancillas and depth.",
+      "boundary": "Proposition 3 and §5.2, address partition for sibling pairs. At arbitrary zero-based height, exactly the slots below the corresponding power of two give an address in the stated contiguous interval. Every valid address at one level precedes every address in the next level, proving consecutive address partitions do not intersect. Full state preparation, retrieval circuits and complexity. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TreePrepare25.address_range",
+          "coverage": "restricted",
+          "note": "At arbitrary zero-based height, exactly the slots below the corresponding power of two give an address in the stated contiguous interval."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TreePrepare25.lower_level_before",
+          "coverage": "restricted",
+          "note": "Every valid address at one level precedes every address in the next level, proving consecutive address partitions do not intersect."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The sibling pairs at each height occupy their own power-of-two-sized contiguous memory interval. The source maps the full tree, builds controlled retrieval and state preparation, and analyzes precision, ancillas and depth.",
+      "boundary": "Proposition 3 and §5.2, address partition for sibling pairs. At arbitrary zero-based height, exactly the slots below the corresponding power of two give an address in the stated contiguous interval. Every valid address at one level precedes every address in the next level, proving consecutive address partitions do not intersect. Full state preparation, retrieval circuits and complexity. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TreePrepare25.address_range",
+          "coverage": "restricted",
+          "note": "At arbitrary zero-based height, exactly the slots below the corresponding power of two give an address in the stated contiguous interval."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TreePrepare25.lower_level_before",
+          "coverage": "restricted",
+          "note": "Every valid address at one level precedes every address in the next level, proving consecutive address partitions do not intersect."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "91bddb18ac24420b5a3d809f848b709033ba309b"
+  }
+}

@@ -2190,6 +2190,22 @@
     "statement": "theorem survival_two_length_ratio : ∀ (factor : ℕ → ℝ) (scale : ℝ) (short extra : ℕ),\n  scale * ∏ j ∈ Finset.range short, factor j ≠ 0 →\n    (scale * ∏ j ∈ Finset.range (short + extra), factor j) / (scale * ∏ j ∈ Finset.range short, factor j) =\n      ∏ j ∈ Finset.range extra, factor (short + j)",
     "statement_sha256": "0b9cce76a9935dac24640aec460ce553ca9409b6aa3fbdbe1cb0755d9cbe1cc8"
   },
+  "QatlibQuantumCircuits.CycleSynth10.cycle_decomposition": {
+    "file": "QatlibQuantumCircuits/Papers/CycleSynth10/ThreeCycle.lean",
+    "module": "QatlibQuantumCircuits.Papers.CycleSynth10.ThreeCycle",
+    "note": "Two transpositions give the exact oriented cycle and leave\nevery other label fixed.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CycleSynth10"
+      }
+    ],
+    "statement": "theorem cycle_decomposition : ∀ {I : Type u_1} [inst : DecidableEq I] (a b c x : I),\n  a ≠ b → b ≠ c → a ≠ c → (Equiv.swap a b * Equiv.swap b c) x = QatlibQuantumCircuits.CycleSynth10.cycle a b c x",
+    "statement_sha256": "bb371b11fb1acfc1b302832af739bf6175d6ec344a8ee5679b5c6ad38b15d338"
+  },
   "QatlibQuantumCircuits.CyclotomicZx17.phase_product": {
     "file": "QatlibQuantumCircuits/Papers/CyclotomicZx17/CyclotomicProduct.lean",
     "module": "QatlibQuantumCircuits.Papers.CyclotomicZx17.CyclotomicProduct",
@@ -5294,6 +5310,38 @@
     "statement": "theorem synthesize_reverse : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V))\n  (A : Matrix V V (ZMod 2)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A = 1 →\n    QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse = A",
     "statement_sha256": "7345663b4ab944fd7bef1f3fd0ac27f7aebe5dff8aaa4f0510c506fb3dadf3c0"
   },
+  "QatlibQuantumCircuits.LocalAdder13.savings": {
+    "file": "QatlibQuantumCircuits/Papers/LocalAdder13/LeadingDepth.lean",
+    "module": "QatlibQuantumCircuits.Papers.LocalAdder13.LeadingDepth",
+    "note": "The full difference between the specified 140 and 92 coefficient\nmodels separates the leading savings from the offsets.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LocalAdder13"
+      }
+    ],
+    "statement": "theorem savings : ∀ (width earlierOffset updateOffset : ℝ),\n  QatlibQuantumCircuits.LocalAdder13.depth 140 earlierOffset width -\n      QatlibQuantumCircuits.LocalAdder13.depth 92 updateOffset width =\n    48 * √width + (earlierOffset - updateOffset)",
+    "statement_sha256": "a505e62fc995071f2b73e651a9d361da434630f942abb8160fab4f0ceb9b2d6b"
+  },
+  "QatlibQuantumCircuits.LocalAdder13.strict_improvement": {
+    "file": "QatlibQuantumCircuits/Papers/LocalAdder13/LeadingDepth.lean",
+    "module": "QatlibQuantumCircuits.Papers.LocalAdder13.LeadingDepth",
+    "note": "At any positive width, equal or smaller updated offset gives\na strict improvement of the depth expression.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LocalAdder13"
+      }
+    ],
+    "statement": "theorem strict_improvement : ∀ (width earlierOffset updateOffset : ℝ),\n  0 < width →\n    updateOffset ≤ earlierOffset →\n      QatlibQuantumCircuits.LocalAdder13.depth 92 updateOffset width <\n        QatlibQuantumCircuits.LocalAdder13.depth 140 earlierOffset width",
+    "statement_sha256": "ec183fc25a067071538ee0bcb7b903bf2dd6c9200217ee07e2977ad670dd0609"
+  },
   "QatlibQuantumCircuits.LogicalRb17.recovered_logical_fidelity": {
     "file": "QatlibQuantumCircuits/Papers/LogicalRb17/ThreeBitLogical.lean",
     "module": "QatlibQuantumCircuits.Papers.LogicalRb17.ThreeBitLogical",
@@ -6445,6 +6493,38 @@
     ],
     "statement": "theorem fidelity_eq_trace_sum : ∀ {Q : Type u_1} {K : Type u_2} [inst : Fintype Q] [inst_1 : DecidableEq Q] [inst_2 : Fintype K]\n  (relative : K → Matrix Q Q ℂ),\n  ∑ k, Complex.normSq (QatlibQuantumCircuits.NoisyEquiv21.bellOverlap (relative k)) =\n    (∑ k, Complex.normSq (relative k).trace) / ↑(Fintype.card Q) ^ 2",
     "statement_sha256": "b8232ea717418361318f42703970bdbb1a0e3ea744c5ed55f6f122d107420608"
+  },
+  "QatlibQuantumCircuits.NoisyNetwork22.dephase_composition": {
+    "file": "QatlibQuantumCircuits/Papers/NoisyNetwork22/CornerCoherence.lean",
+    "module": "QatlibQuantumCircuits.Papers.NoisyNetwork22.CornerCoherence",
+    "note": "Applying two independent dephasing factors in succession multiplies\ntheir off-diagonal factors and preserves both populations.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NoisyNetwork22"
+      }
+    ],
+    "statement": "theorem dephase_composition : ∀ (first second : ℂ) (m : Matrix Bool Bool ℂ),\n  QatlibQuantumCircuits.NoisyNetwork22.dephase second (QatlibQuantumCircuits.NoisyNetwork22.dephase first m) =\n    QatlibQuantumCircuits.NoisyNetwork22.dephase (second * first) m",
+    "statement_sha256": "3bbcefc602ac61e4aefe4bcbd83dbd712b51d87581c957028a2a80cc1a11de6f"
+  },
+  "QatlibQuantumCircuits.NoisyNetwork22.dephase_iterated": {
+    "file": "QatlibQuantumCircuits/Papers/NoisyNetwork22/CornerCoherence.lean",
+    "module": "QatlibQuantumCircuits.Papers.NoisyNetwork22.CornerCoherence",
+    "note": "Iterating the same reduced dephasing map has the exact depth power.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NoisyNetwork22"
+      }
+    ],
+    "statement": "theorem dephase_iterated : ∀ (factor : ℂ) (n : ℕ) (m : Matrix Bool Bool ℂ),\n  (QatlibQuantumCircuits.NoisyNetwork22.dephase factor)^[n] m =\n    QatlibQuantumCircuits.NoisyNetwork22.dephase (factor ^ n) m",
+    "statement_sha256": "7ff4beaa63ca0e8fab96766b91825075a62f1367b811f37a32d79fa7b5f52509"
   },
   "QatlibQuantumCircuits.NonCliffRL25.failure_bounds": {
     "file": "QatlibQuantumCircuits/Papers/NonCliffRL25/CurriculumReturn.lean",
@@ -7982,6 +8062,38 @@
     "statement": "theorem path_count_le : ∀ (address : List Bool), address.length ≤ QatlibQuantumCircuits.QramArch08.routers address.length",
     "statement_sha256": "f5237a29aa871987ddf7794778d89cf3228761592ed004458deb2e14f2005cf5"
   },
+  "QatlibQuantumCircuits.QramFilter25.matching_branches": {
+    "file": "QatlibQuantumCircuits/Papers/QramFilter25/OutputBranches.lean",
+    "module": "QatlibQuantumCircuits.Papers.QramFilter25.OutputBranches",
+    "note": "Equal branches give the original amplitude in the retained outcome\nand zero in the other outcome.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QramFilter25"
+      }
+    ],
+    "statement": "theorem matching_branches : ∀ (a : ℂ), QatlibQuantumCircuits.QramFilter25.outcomeAmplitudes a a = (a, 0)",
+    "statement_sha256": "dbabb1656aef6801ed70c39bd64506698560fcc42860cbfd4dd6cce4cc0fd793"
+  },
+  "QatlibQuantumCircuits.QramFilter25.total_outcome_mass": {
+    "file": "QatlibQuantumCircuits/Papers/QramFilter25/OutputBranches.lean",
+    "module": "QatlibQuantumCircuits.Papers.QramFilter25.OutputBranches",
+    "note": "The two outcomes together carry the average squared mass, before\nconditioning on the selected outcome.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QramFilter25"
+      }
+    ],
+    "statement": "theorem total_outcome_mass : ∀ (a b : ℂ),\n  Complex.normSq (QatlibQuantumCircuits.QramFilter25.outcomeAmplitudes a b).1 +\n      Complex.normSq (QatlibQuantumCircuits.QramFilter25.outcomeAmplitudes a b).2 =\n    (Complex.normSq a + Complex.normSq b) / 2",
+    "statement_sha256": "e42307bfebfc405ae1280a19f88ee1be85a17be1e21d009bb8e9810e426846f8"
+  },
   "QatlibQuantumCircuits.QramIntro23.route_in_bounds": {
     "file": "QatlibQuantumCircuits/Papers/QramIntro23/AddressPath.lean",
     "module": "QatlibQuantumCircuits.Papers.QramIntro23.AddressPath",
@@ -8061,6 +8173,38 @@
     ],
     "statement": "theorem yield_without_spares : ∀ (n : ℕ) (p : ℝ), QatlibQuantumCircuits.QramRepair23.repairYield n 0 p = (1 - p) ^ n",
     "statement_sha256": "4c381e811797c36b44c009ddbbb864e7e8a0c716111861abc5da599ba3b74c03"
+  },
+  "QatlibQuantumCircuits.QramSurvey23.address_le_average": {
+    "file": "QatlibQuantumCircuits/Papers/QramSurvey23/LightAddress.lean",
+    "module": "QatlibQuantumCircuits.Papers.QramSurvey23.LightAddress",
+    "note": "At least one address among a finite, nonempty set has combined\nquery weight at most the arithmetic mean.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QramSurvey23"
+      }
+    ],
+    "statement": "theorem address_le_average : ∀ {I : Type u_1} (addresses : Finset I),\n  addresses.Nonempty → ∀ (mass : I → ℝ), ∃ i ∈ addresses, mass i ≤ (∑ j ∈ addresses, mass j) / ↑addresses.card",
+    "statement_sha256": "d7b0c7d16f4e7e362f0849381c7d9f99ef6e88deb6e9e8b64a39b5f9ac226354"
+  },
+  "QatlibQuantumCircuits.QramSurvey23.address_le_budget": {
+    "file": "QatlibQuantumCircuits/Papers/QramSurvey23/LightAddress.lean",
+    "module": "QatlibQuantumCircuits.Papers.QramSurvey23.LightAddress",
+    "note": "If total weight is bounded, that same budget divided by the\nnumber of addresses bounds at least one address's weight.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QramSurvey23"
+      }
+    ],
+    "statement": "theorem address_le_budget : ∀ {I : Type u_1} (addresses : Finset I),\n  addresses.Nonempty →\n    ∀ (mass : I → ℝ) (budget : ℝ), ∑ j ∈ addresses, mass j ≤ budget → ∃ i ∈ addresses, mass i ≤ budget / ↑addresses.card",
+    "statement_sha256": "992934e3b83328cbec98e68eb0dd9a078a5b119447a717fafb9287036fdcf1cf"
   },
   "QatlibQuantumCircuits.QromPredecode22.matches_split": {
     "file": "QatlibQuantumCircuits/Papers/QromPredecode22/AddressGroups.lean",
@@ -10510,6 +10654,38 @@
     "statement": "theorem t_square_s : ∀ {ω : ℂ},\n  ω ^ 2 = Complex.I → QatlibQuantumCircuits.TRb16.phaseMatrix ω ^ 2 = QatlibQuantumCircuits.TRb16.phaseMatrix Complex.I",
     "statement_sha256": "4f4c01978f02899ac2b45ab5cd7c01be722b908b36a915843a108eb41c43e43e"
   },
+  "QatlibQuantumCircuits.TeleportQram25.derivative_correction": {
+    "file": "QatlibQuantumCircuits/Papers/TeleportQram25/PhaseDerivative.lean",
+    "module": "QatlibQuantumCircuits.Papers.TeleportQram25.PhaseDerivative",
+    "note": "Conjugating an address shift by a phase lookup introduces exactly\nthe phase from the Boolean derivative of its database.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TeleportQram25"
+      }
+    ],
+    "statement": "theorem derivative_correction : ∀ {A : Type u_1} (shift : A → A) (table : A → Bool) (x : A),\n  QatlibQuantumCircuits.TeleportQram25.phase (table x) * QatlibQuantumCircuits.TeleportQram25.phase (table (shift x)) =\n    QatlibQuantumCircuits.TeleportQram25.phase (QatlibQuantumCircuits.TeleportQram25.derivative shift table x)",
+    "statement_sha256": "37b3a70e5937378d7fb1460e5bcbe5638fa9b62e6be9305cbc0e75a8a90e9991"
+  },
+  "QatlibQuantumCircuits.TeleportQram25.repeated_direction_zero": {
+    "file": "QatlibQuantumCircuits/Papers/TeleportQram25/PhaseDerivative.lean",
+    "module": "QatlibQuantumCircuits.Papers.TeleportQram25.PhaseDerivative",
+    "note": "Applying the same derivative twice along an involutive address\nshift gives the identically zero Boolean function.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TeleportQram25"
+      }
+    ],
+    "statement": "theorem repeated_direction_zero : ∀ {A : Type u_1} (shift : A → A),\n  Function.Involutive shift →\n    ∀ (table : A → Bool) (x : A),\n      QatlibQuantumCircuits.TeleportQram25.derivative shift\n          (QatlibQuantumCircuits.TeleportQram25.derivative shift table) x =\n        false",
+    "statement_sha256": "5cecec2cec34bea0ff97bde489188f831983d52616dae467f71e1bafd6e87cd1"
+  },
   "QatlibQuantumCircuits.TensorEncode20.compress_tensor": {
     "file": "QatlibQuantumCircuits/Papers/TensorEncode20/Compression.lean",
     "module": "QatlibQuantumCircuits.Papers.TensorEncode20.Compression",
@@ -10653,6 +10829,38 @@
     ],
     "statement": "theorem control_phase_commutes : ∀ {Wire : Type u_1} [inst : Fintype Wire] [inst_1 : DecidableEq Wire]\n  (gate : QatlibQuantumCircuits.BinaryCircuit.Cnot Wire) (labels : Wire → ZMod 2) (phase : ZMod 2 → ℂ) (amplitude : ℂ),\n  (gate.parity.mulVec labels, phase (gate.parity.mulVec labels gate.control) * amplitude) =\n    (gate.parity.mulVec labels, phase (labels gate.control) * amplitude)",
     "statement_sha256": "025f29bad1992bcaaaaf598622bd0a661c6637c2abfc3460053e318ac06f93e1"
+  },
+  "QatlibQuantumCircuits.TreePrepare25.address_range": {
+    "file": "QatlibQuantumCircuits/Papers/TreePrepare25/AddressPartitions.lean",
+    "module": "QatlibQuantumCircuits.Papers.TreePrepare25.AddressPartitions",
+    "note": "Exactly the valid slots lie in the contiguous interval assigned to\ntheir level, from the power of two to the next power of two.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TreePrepare25"
+      }
+    ],
+    "statement": "theorem address_range : ∀ (height slot : ℕ),\n  slot < 2 ^ height ↔\n    2 ^ height ≤ QatlibQuantumCircuits.TreePrepare25.address height slot ∧\n      QatlibQuantumCircuits.TreePrepare25.address height slot < 2 ^ (height + 1)",
+    "statement_sha256": "6e7b6f4fd0da3d4da5b0786c89854772965e6efceded69f26f8562cde525917f"
+  },
+  "QatlibQuantumCircuits.TreePrepare25.lower_level_before": {
+    "file": "QatlibQuantumCircuits/Papers/TreePrepare25/AddressPartitions.lean",
+    "module": "QatlibQuantumCircuits.Papers.TreePrepare25.AddressPartitions",
+    "note": "A valid location at one level precedes all locations at the next level.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TreePrepare25"
+      }
+    ],
+    "statement": "theorem lower_level_before : ∀ (height slot nextSlot : ℕ),\n  slot < 2 ^ height →\n    QatlibQuantumCircuits.TreePrepare25.address height slot <\n      QatlibQuantumCircuits.TreePrepare25.address (height + 1) nextSlot",
+    "statement_sha256": "270ede047257a6960cf2fdc94e095bf75b4790d773598eaf2c3abb835ce2d767"
   },
   "QatlibQuantumCircuits.TriangleSpeed23.star_from_triangle": {
     "file": "QatlibQuantumCircuits/Papers/TriangleSpeed23/StarExpansion.lean",
@@ -10829,6 +11037,38 @@
     ],
     "statement": "theorem qutrit_t_power_iff : ∀ {ω : ℂ}, IsPrimitiveRoot ω 9 → ∀ (n : ℕ), QatlibQuantumCircuits.UnivQudit24.qutritT ω ^ n = 1 ↔ 9 ∣ n",
     "statement_sha256": "678cf07f5096f1013579ca9d5632932413bd1c9a4f5b1609c434c2f5259ca417"
+  },
+  "QatlibQuantumCircuits.UniversalGate13.decode_encode": {
+    "file": "QatlibQuantumCircuits/Papers/UniversalGate13/PrefixToggle.lean",
+    "module": "QatlibQuantumCircuits.Papers.UniversalGate13.PrefixToggle",
+    "note": "All input words are recovered by triangular prefix reconstruction.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "UniversalGate13"
+      }
+    ],
+    "statement": "theorem decode_encode : ∀ (active : Bool) (input : List Bool),\n  QatlibQuantumCircuits.UniversalGate13.decode active (QatlibQuantumCircuits.UniversalGate13.encode active input) =\n    input",
+    "statement_sha256": "5c5a0206118b7cb444099496c4cb986e7968f160812c5777fbf2aaf2d998cfe0"
+  },
+  "QatlibQuantumCircuits.UniversalGate13.encode_decode": {
+    "file": "QatlibQuantumCircuits/Papers/UniversalGate13/PrefixToggle.lean",
+    "module": "QatlibQuantumCircuits.Papers.UniversalGate13.PrefixToggle",
+    "note": "Re-encoding reconstructed words recovers arbitrary output words,\ngiving the other inverse direction for the source gate family.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "UniversalGate13"
+      }
+    ],
+    "statement": "theorem encode_decode : ∀ (active : Bool) (output : List Bool),\n  QatlibQuantumCircuits.UniversalGate13.encode active (QatlibQuantumCircuits.UniversalGate13.decode active output) =\n    output",
+    "statement_sha256": "92bca2611479b0572745ef6ddafbfb19a7b7c820ca78b52171658e5ac0b07cb6"
   },
   "QatlibQuantumCircuits.UniversalQram25.cell_involutive": {
     "file": "QatlibQuantumCircuits/Papers/UniversalQram25/CommutingCells.lean",

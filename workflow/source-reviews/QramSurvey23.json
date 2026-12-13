@@ -1,0 +1,95 @@
+{
+  "paper_id": "QramSurvey23",
+  "source_sha256": "137585b820b7a0a92b63fa122f27db4e5da264df2f6d86da8e1047a89a7a1a22",
+  "library_commit": "91bddb18ac24420b5a3d809f848b709033ba309b",
+  "consumer": "verification/Batch47Consumer.lean",
+  "source_version": "2305.10310v2",
+  "dimensions": {
+    "math": {
+      "target": "Among all input query weights one can select addresses whose aggregate weight is at most the corresponding average fraction. The source proves a no-distillation theorem using input amplitudes and distinguishability and examines QRAM construction assumptions and costs.",
+      "boundary": "Appendix C, Eq. (27), a low-weight address. For the singleton selection, some member of any nonempty finite address set has mass at most its average weight. Replacing the total by a known upper bound still gives an address within the corresponding per-address budget. Multi-address trace-distance argument and resource assumptions. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QramSurvey23.address_le_average": {
+              "coverage": "restricted",
+              "note": "For the singleton selection, some member of any nonempty finite address set has mass at most its average weight."
+            },
+            "QatlibQuantumCircuits.QramSurvey23.address_le_budget": {
+              "coverage": "restricted",
+              "note": "Replacing the total by a known upper bound still gives an address within the corresponding per-address budget."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Among all input query weights one can select addresses whose aggregate weight is at most the corresponding average fraction. The source proves a no-distillation theorem using input amplitudes and distinguishability and examines QRAM construction assumptions and costs.",
+      "boundary": "Appendix C, Eq. (27), a low-weight address. For the singleton selection, some member of any nonempty finite address set has mass at most its average weight. Replacing the total by a known upper bound still gives an address within the corresponding per-address budget. Multi-address trace-distance argument and resource assumptions. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QramSurvey23.address_le_average": {
+              "coverage": "restricted",
+              "note": "For the singleton selection, some member of any nonempty finite address set has mass at most its average weight."
+            },
+            "QatlibQuantumCircuits.QramSurvey23.address_le_budget": {
+              "coverage": "restricted",
+              "note": "Replacing the total by a known upper bound still gives an address within the corresponding per-address budget."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source proves a no-distillation theorem using input amplitudes and distinguishability and examines QRAM construction assumptions and costs.",
+      "boundary": "Multi-address trace-distance argument and resource assumptions. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Among all input query weights one can select addresses whose aggregate weight is at most the corresponding average fraction. The source proves a no-distillation theorem using input amplitudes and distinguishability and examines QRAM construction assumptions and costs.",
+      "boundary": "Appendix C, Eq. (27), a low-weight address. For the singleton selection, some member of any nonempty finite address set has mass at most its average weight. Replacing the total by a known upper bound still gives an address within the corresponding per-address budget. Multi-address trace-distance argument and resource assumptions. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QramSurvey23.address_le_average": {
+              "coverage": "restricted",
+              "note": "For the singleton selection, some member of any nonempty finite address set has mass at most its average weight."
+            },
+            "QatlibQuantumCircuits.QramSurvey23.address_le_budget": {
+              "coverage": "restricted",
+              "note": "Replacing the total by a known upper bound still gives an address within the corresponding per-address budget."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

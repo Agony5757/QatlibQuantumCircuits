@@ -1,0 +1,108 @@
+{
+  "id": "UniversalGate13",
+  "cite_key": "UniversalGate13",
+  "title": "A Single Universal n-bit Gate for Reversible Circuit Synthesis",
+  "authors": [
+    "Ahmed Younes"
+  ],
+  "year": "2013",
+  "arxiv_id": "1306.1254",
+  "summary": "Constructs an extendable reversible gate family using prefix-controlled target flips.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1306.1254v1",
+    "version": "v1",
+    "sha256": "20b5b554477cd336c988a5a38f76cbdea6ca2e4206410d0021c5f3cf01e852bf"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definition of the G-n gates and Eq. (13), natural-order gate",
+      "statement": "The gate toggles each output based on the conjunction of the earlier input bits in the selected order.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Universal library and synthesis cost",
+      "statement": "The source considers different gate orders, universal reversible libraries and the observed synthesis sizes.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.UniversalGate13.decode_encode",
+      "claims": [
+        "c001"
+      ],
+      "note": "Reading back original control bits in order exactly undoes the natural-order gate for any bit list and incoming condition."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.UniversalGate13.encode_decode",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every output list is obtained from its reconstructed input, including empty lists."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The gate toggles each output based on the conjunction of the earlier input bits in the selected order. The source considers different gate orders, universal reversible libraries and the observed synthesis sizes.",
+      "boundary": "Definition of the G-n gates and Eq. (13), natural-order gate. Reading back original control bits in order exactly undoes the natural-order gate for any bit list and incoming condition. Every output list is obtained from its reconstructed input, including empty lists. Universal library and synthesis cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalGate13.decode_encode",
+          "coverage": "restricted",
+          "note": "Reading back original control bits in order exactly undoes the natural-order gate for any bit list and incoming condition."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalGate13.encode_decode",
+          "coverage": "restricted",
+          "note": "Every output list is obtained from its reconstructed input, including empty lists."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source considers different gate orders, universal reversible libraries and the observed synthesis sizes.",
+      "boundary": "Universal library and synthesis cost. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The gate toggles each output based on the conjunction of the earlier input bits in the selected order. The source considers different gate orders, universal reversible libraries and the observed synthesis sizes.",
+      "boundary": "Definition of the G-n gates and Eq. (13), natural-order gate. Reading back original control bits in order exactly undoes the natural-order gate for any bit list and incoming condition. Every output list is obtained from its reconstructed input, including empty lists. Universal library and synthesis cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalGate13.decode_encode",
+          "coverage": "restricted",
+          "note": "Reading back original control bits in order exactly undoes the natural-order gate for any bit list and incoming condition."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalGate13.encode_decode",
+          "coverage": "restricted",
+          "note": "Every output list is obtained from its reconstructed input, including empty lists."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source considers different gate orders, universal reversible libraries and the observed synthesis sizes.",
+      "boundary": "Universal library and synthesis cost. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "91bddb18ac24420b5a3d809f848b709033ba309b"
+  }
+}

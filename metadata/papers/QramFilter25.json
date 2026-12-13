@@ -1,0 +1,117 @@
+{
+  "id": "QramFilter25",
+  "cite_key": "QramFilter25",
+  "title": "Refined Criteria for QRAM Error Suppression via Efficient Large-Scale QRAM Simulator",
+  "authors": [
+    "Yun-Jie Wang",
+    "Tai-Ping Sun",
+    "Xi-Ning Zhuang",
+    "Xiao-Fan Xu",
+    "Huan-Yu Liu",
+    "Cheng Xue",
+    "Yu-Chun Wu",
+    "Zhao-Yun Chen",
+    "Guo-Ping Guo"
+  ],
+  "year": "2025",
+  "arxiv_id": "2503.13832",
+  "doi": "10.1103/r2pt-dzn8",
+  "summary": "Studies error filtration in larger bucket-brigade QRAM circuits using simulation.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2503.13832v2",
+    "version": "v2",
+    "sha256": "c7f4e0b28eb26f5235d981cf47490d92c0169b5cf828b3b87e0624db43d07ddf"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II B and Fig. 2, two-call recombination and postselection",
+      "statement": "Two controlled calls interfere through the ancilla, and the protocol selects the coherent branch.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Noise simulation, accuracy scaling and practical criteria",
+      "statement": "The source studies system size and hardware noise, detects limits of asymptotic filtering and compares simulation and success costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.QramFilter25.total_outcome_mass",
+      "claims": [
+        "c001"
+      ],
+      "note": "For arbitrary complex paired amplitudes, the squared weights of the sum and difference halves add to their original average weight."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.QramFilter25.matching_branches",
+      "claims": [
+        "c001"
+      ],
+      "note": "When the two amplitudes agree, the discarded branch vanishes and the selected one retains the original amplitude."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Two controlled calls interfere through the ancilla, and the protocol selects the coherent branch. The source studies system size and hardware noise, detects limits of asymptotic filtering and compares simulation and success costs.",
+      "boundary": "§II B and Fig. 2, two-call recombination and postselection. For arbitrary complex paired amplitudes, the squared weights of the sum and difference halves add to their original average weight. When the two amplitudes agree, the discarded branch vanishes and the selected one retains the original amplitude. Noise simulation, accuracy scaling and practical criteria. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QramFilter25.matching_branches",
+          "coverage": "restricted",
+          "note": "When the two amplitudes agree, the discarded branch vanishes and the selected one retains the original amplitude."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QramFilter25.total_outcome_mass",
+          "coverage": "restricted",
+          "note": "For arbitrary complex paired amplitudes, the squared weights of the sum and difference halves add to their original average weight."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source studies system size and hardware noise, detects limits of asymptotic filtering and compares simulation and success costs.",
+      "boundary": "Noise simulation, accuracy scaling and practical criteria. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Two controlled calls interfere through the ancilla, and the protocol selects the coherent branch. The source studies system size and hardware noise, detects limits of asymptotic filtering and compares simulation and success costs.",
+      "boundary": "§II B and Fig. 2, two-call recombination and postselection. For arbitrary complex paired amplitudes, the squared weights of the sum and difference halves add to their original average weight. When the two amplitudes agree, the discarded branch vanishes and the selected one retains the original amplitude. Noise simulation, accuracy scaling and practical criteria. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QramFilter25.matching_branches",
+          "coverage": "restricted",
+          "note": "When the two amplitudes agree, the discarded branch vanishes and the selected one retains the original amplitude."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QramFilter25.total_outcome_mass",
+          "coverage": "restricted",
+          "note": "For arbitrary complex paired amplitudes, the squared weights of the sum and difference halves add to their original average weight."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source studies system size and hardware noise, detects limits of asymptotic filtering and compares simulation and success costs.",
+      "boundary": "Noise simulation, accuracy scaling and practical criteria. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "91bddb18ac24420b5a3d809f848b709033ba309b"
+  }
+}
