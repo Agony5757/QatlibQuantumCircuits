@@ -1,0 +1,111 @@
+{
+  "id": "WindowCarry25",
+  "cite_key": "WindowCarry25",
+  "title": "Resource analysis of Shor's elliptic curve algorithm with an improved quantum adder on a two-dimensional lattice",
+  "authors": [
+    "Quan Gu",
+    "Han Ye",
+    "Junjie Chen",
+    "Xiongfeng Ma"
+  ],
+  "year": "2025",
+  "arxiv_id": "2510.23212",
+  "summary": "Uses a windowed parallel carry computation that combines local and inter-block carry trees.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2510.23212v1",
+    "version": "v1",
+    "sha256": "0d9061151450ea285b38f9345a58e9bdf8e3775695288fee46dbb81ea817ea13"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Appendix B, Algorithm 2, block and merge phases",
+      "statement": "The prefix of a block combines its local generate bit with the incoming block carry masked by the local propagator.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Full carry and accounting for a two-dimensional layout",
+      "statement": "The source analyzes the complete reversible adder, routing, gate depth and workspace on a two-dimensional lattice.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.WindowCarry25.summary_apply",
+      "claims": [
+        "c001"
+      ],
+      "note": "For arbitrary finite Boolean input columns, applying the computed generate–propagate summary equals the serial carry fold."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.WindowCarry25.merge_phase",
+      "claims": [
+        "c001"
+      ],
+      "note": "The XOR merge gives the serial carry at any chosen within-block prefix after processing the preceding low columns."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The prefix of a block combines its local generate bit with the incoming block carry masked by the local propagator. The source analyzes the complete reversible adder, routing, gate depth and workspace on a two-dimensional lattice.",
+      "boundary": "Appendix B, Algorithm 2, block and merge phases. For arbitrary finite Boolean input columns, applying the computed generate–propagate summary equals the serial carry fold. The XOR merge gives the serial carry at any chosen within-block prefix after processing the preceding low columns. Full carry and accounting for a two-dimensional layout. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.WindowCarry25.merge_phase",
+          "coverage": "restricted",
+          "note": "The XOR merge gives the serial carry at any chosen within-block prefix after processing the preceding low columns."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.WindowCarry25.summary_apply",
+          "coverage": "restricted",
+          "note": "For arbitrary finite Boolean input columns, applying the computed generate–propagate summary equals the serial carry fold."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source analyzes the complete reversible adder, routing, gate depth and workspace on a two-dimensional lattice.",
+      "boundary": "Full carry and accounting for a two-dimensional layout. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The prefix of a block combines its local generate bit with the incoming block carry masked by the local propagator. The source analyzes the complete reversible adder, routing, gate depth and workspace on a two-dimensional lattice.",
+      "boundary": "Appendix B, Algorithm 2, block and merge phases. For arbitrary finite Boolean input columns, applying the computed generate–propagate summary equals the serial carry fold. The XOR merge gives the serial carry at any chosen within-block prefix after processing the preceding low columns. Full carry and accounting for a two-dimensional layout. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.WindowCarry25.merge_phase",
+          "coverage": "restricted",
+          "note": "The XOR merge gives the serial carry at any chosen within-block prefix after processing the preceding low columns."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.WindowCarry25.summary_apply",
+          "coverage": "restricted",
+          "note": "For arbitrary finite Boolean input columns, applying the computed generate–propagate summary equals the serial carry fold."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source analyzes the complete reversible adder, routing, gate depth and workspace on a two-dimensional lattice.",
+      "boundary": "Full carry and accounting for a two-dimensional layout. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "eae80c5f0a6e7d28211e3bdaf29548199a5e20a3"
+  }
+}

@@ -160,6 +160,26 @@
     "title": "Experimental Implementation of a Quantum Autoencoder via Quantum Adders",
     "year": "2018"
   },
+  "AdderWalk21": {
+    "arxiv_id": "2012.10268",
+    "authors": [
+      "Daniel Koch",
+      "Michael Samodurov",
+      "Andrew Projansky",
+      "Paul M. Alsing"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1142/S021974992150043X",
+    "file": "metadata/papers/AdderWalk21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.AdderWalk21.CyclicShift"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Gate-Based Circuit Designs For Quantum Adder Inspired Quantum Random Walks on Superconducting Qubits",
+    "year": "2021"
+  },
   "AdvEquiv21": {
     "arxiv_id": "2004.08420",
     "authors": [
@@ -1307,6 +1327,23 @@
     "title": "Quantum Gate Decomposition: A Study of Compilation Time vs. Execution Time Trade-offs",
     "year": "2025"
   },
+  "ComplexBbr26": {
+    "arxiv_id": "2604.25644",
+    "authors": [
+      "Alessandro Berti",
+      "Francesco Ghisoni"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/ComplexBbr26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ComplexBbr26.RotationSplit"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Efficient Complex-Valued State Preparation on Bucket Brigade QRAM",
+    "year": "2026"
+  },
   "ContQram20": {
     "arxiv_id": "2011.07977",
     "authors": [
@@ -2108,6 +2145,23 @@
     "theorems": 2,
     "title": "Chutes and Ladders: Dynamical Automorphisms via the ZX-Calculus",
     "year": "2026"
+  },
+  "EcrToffoli25": {
+    "arxiv_id": "2501.02222",
+    "authors": [
+      "M. AbuGhanem"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1007/s40509-025-00369-4",
+    "file": "metadata/papers/EcrToffoli25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.EcrToffoli25.EchoMatrix"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A Toffoli Gate Decomposition via Echoed Cross-Resonance Gates",
+    "year": "2025"
   },
   "EigenLogic17": {
     "arxiv_id": "1703.10788",
@@ -4489,6 +4543,23 @@
     "title": "A Measurement-Based Form of the Out-of-Place Quantum Carry-Lookahead Adder",
     "year": "2009"
   },
+  "ParallelMul26": {
+    "arxiv_id": "2604.09847",
+    "authors": [
+      "Fred Sun",
+      "Anton Borissov"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/ParallelMul26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ParallelMul26.OverlapSum"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "A Polylogarithmic-Depth Quantum Multiplier",
+    "year": "2026"
+  },
   "ParallelQuery20": {
     "arxiv_id": "2002.09340",
     "authors": [
@@ -5794,6 +5865,22 @@
     "title": "Hands-on Introduction to Randomized Benchmarking",
     "year": "2025"
   },
+  "ReadOpacity25": {
+    "arxiv_id": "2512.18526",
+    "authors": [
+      "Leonardo Bohac"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/ReadOpacity25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ReadOpacity25.MemoryBlocks"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Read-Only Opacity and Restricted-Access Inference on Quantum Memories via U-QRAM",
+    "year": "2025"
+  },
   "ReadoutRc23": {
     "arxiv_id": "2304.06599",
     "authors": [
@@ -6553,6 +6640,27 @@
     "title": "Simulating quantum circuits with ZX-calculus reduced stabiliser decompositions",
     "year": "2021"
   },
+  "StabQram26": {
+    "arxiv_id": "2509.26494",
+    "authors": [
+      "Guangyi Li",
+      "Yu Gan",
+      "Zeguan Wu",
+      "Xueyue Zhang",
+      "Zheshen Zhang",
+      "Junyu Liu"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/StabQram26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.StabQram26.AffineRows"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Stab-QRAM: A Clifford-Only Quantum Oracle for Affine Boolean Data",
+    "year": "2026"
+  },
   "StabThesis16": {
     "arxiv_id": "1602.08954",
     "authors": [
@@ -6692,6 +6800,26 @@
     "theorems": 2,
     "title": "The ZX calculus is a language for surface code lattice surgery",
     "year": "2020"
+  },
+  "SwapQueue21": {
+    "arxiv_id": "2106.13998",
+    "authors": [
+      "Evan E. Dobbs",
+      "Robert Basmadjian",
+      "Alexandru Paler",
+      "Joseph S. Friedman"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1007/978-3-030-79837-6_16",
+    "file": "metadata/papers/SwapQueue21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SwapQueue21.FiniteCapacity"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Fast Swapping in a Quantum Multiplier Modelled as a Queuing Network",
+    "year": "2021"
   },
   "SymTdd23": {
     "arxiv_id": "2308.00440",
@@ -7336,6 +7464,25 @@
     "theorems": 2,
     "title": "Efficient Approximation of Diagonal Unitaries over the Clifford+T Basis",
     "year": "2015"
+  },
+  "WindowCarry25": {
+    "arxiv_id": "2510.23212",
+    "authors": [
+      "Quan Gu",
+      "Han Ye",
+      "Junjie Chen",
+      "Xiongfeng Ma"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/WindowCarry25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.WindowCarry25.BlockCarry"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Resource analysis of Shor's elliptic curve algorithm with an improved quantum adder on a two-dimensional lattice",
+    "year": "2025"
   },
   "WorkingZx20": {
     "arxiv_id": "2012.13966",

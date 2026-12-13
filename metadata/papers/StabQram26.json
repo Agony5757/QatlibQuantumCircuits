@@ -1,0 +1,113 @@
+{
+  "id": "StabQram26",
+  "cite_key": "StabQram26",
+  "title": "Stab-QRAM: A Clifford-Only Quantum Oracle for Affine Boolean Data",
+  "authors": [
+    "Guangyi Li",
+    "Yu Gan",
+    "Zeguan Wu",
+    "Xueyue Zhang",
+    "Zheshen Zhang",
+    "Junyu Liu"
+  ],
+  "year": "2026",
+  "arxiv_id": "2509.26494",
+  "summary": "Synthesizes affine Boolean data loading with Clifford operations and analyzes its structural limitations.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2509.26494v3",
+    "version": "v3",
+    "sha256": "db9731d04836dc77ffcb6c196744868981940e68a32df1561c00aba8a9ba1673"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II A, Lemma II.1 and Eq. (1), affine synthesis",
+      "statement": "Selected CNOTs implement each binary matrix row and X gates supply the affine offsets.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Converse, scheduling and resource comparisons",
+      "statement": "The source proves a converse for basis-preserving Clifford circuits and studies circuit-depth and application resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.StabQram26.loadRow_action",
+      "claims": [
+        "c001"
+      ],
+      "note": "A finite list of CNOT controls adds the corresponding binary row value to any initial target bit."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.StabQram26.affine_oracle_action",
+      "claims": [
+        "c001"
+      ],
+      "note": "Adding a row offset gives the affine oracle action on an arbitrary family of target bits."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Selected CNOTs implement each binary matrix row and X gates supply the affine offsets. The source proves a converse for basis-preserving Clifford circuits and studies circuit-depth and application resources.",
+      "boundary": "§II A, Lemma II.1 and Eq. (1), affine synthesis. A finite list of CNOT controls adds the corresponding binary row value to any initial target bit. Adding a row offset gives the affine oracle action on an arbitrary family of target bits. Converse, scheduling and resource comparisons. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.StabQram26.affine_oracle_action",
+          "coverage": "restricted",
+          "note": "Adding a row offset gives the affine oracle action on an arbitrary family of target bits."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.StabQram26.loadRow_action",
+          "coverage": "restricted",
+          "note": "A finite list of CNOT controls adds the corresponding binary row value to any initial target bit."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source proves a converse for basis-preserving Clifford circuits and studies circuit-depth and application resources.",
+      "boundary": "Converse, scheduling and resource comparisons. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Selected CNOTs implement each binary matrix row and X gates supply the affine offsets. The source proves a converse for basis-preserving Clifford circuits and studies circuit-depth and application resources.",
+      "boundary": "§II A, Lemma II.1 and Eq. (1), affine synthesis. A finite list of CNOT controls adds the corresponding binary row value to any initial target bit. Adding a row offset gives the affine oracle action on an arbitrary family of target bits. Converse, scheduling and resource comparisons. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.StabQram26.affine_oracle_action",
+          "coverage": "restricted",
+          "note": "Adding a row offset gives the affine oracle action on an arbitrary family of target bits."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.StabQram26.loadRow_action",
+          "coverage": "restricted",
+          "note": "A finite list of CNOT controls adds the corresponding binary row value to any initial target bit."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source proves a converse for basis-preserving Clifford circuits and studies circuit-depth and application resources.",
+      "boundary": "Converse, scheduling and resource comparisons. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "eae80c5f0a6e7d28211e3bdaf29548199a5e20a3"
+  }
+}

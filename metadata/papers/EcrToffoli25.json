@@ -1,0 +1,107 @@
+{
+  "id": "EcrToffoli25",
+  "cite_key": "EcrToffoli25",
+  "title": "A Toffoli Gate Decomposition via Echoed Cross-Resonance Gates",
+  "authors": [
+    "M. AbuGhanem"
+  ],
+  "year": "2025",
+  "arxiv_id": "2501.02222",
+  "doi": "10.1007/s40509-025-00369-4",
+  "summary": "Implements a Toffoli gate using echoed cross-resonance gates and local operations.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2501.02222v1",
+    "version": "v1",
+    "sha256": "8fe4adc3dd85652c9b7b221cfc3253d02c38105826e8959167f06911a7270b21"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III C, Eq. (19), displayed normalized two-qubit matrix",
+      "statement": "The ECR operation uses a normalized complex matrix in the ordered computational basis.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Toffoli synthesis and hardware resources",
+      "statement": "The nine-gate product is considered with local gates, coupling and experimental comparisons.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.EcrToffoli25.numerator_square",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact displayed numerator matrix squares to twice the identity."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.EcrToffoli25.echo_involution",
+      "claims": [
+        "c001"
+      ],
+      "note": "Including the factor inverse square root of two gives an involution on the two-qubit basis space."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The ECR operation uses a normalized complex matrix in the ordered computational basis. The nine-gate product is considered with local gates, coupling and experimental comparisons.",
+      "boundary": "§III C, Eq. (19), displayed normalized two-qubit matrix. The exact displayed numerator matrix squares to twice the identity. Including the factor inverse square root of two gives an involution on the two-qubit basis space. Toffoli synthesis and hardware resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.EcrToffoli25.echo_involution",
+          "coverage": "restricted",
+          "note": "Including the factor inverse square root of two gives an involution on the two-qubit basis space."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.EcrToffoli25.numerator_square",
+          "coverage": "restricted",
+          "note": "The exact displayed numerator matrix squares to twice the identity."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source concerns a specific fixed-size Toffoli decomposition and hardware measurements."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The ECR operation uses a normalized complex matrix in the ordered computational basis. The nine-gate product is considered with local gates, coupling and experimental comparisons.",
+      "boundary": "§III C, Eq. (19), displayed normalized two-qubit matrix. The exact displayed numerator matrix squares to twice the identity. Including the factor inverse square root of two gives an involution on the two-qubit basis space. Toffoli synthesis and hardware resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.EcrToffoli25.echo_involution",
+          "coverage": "restricted",
+          "note": "Including the factor inverse square root of two gives an involution on the two-qubit basis space."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.EcrToffoli25.numerator_square",
+          "coverage": "restricted",
+          "note": "The exact displayed numerator matrix squares to twice the identity."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The nine-gate product is considered with local gates, coupling and experimental comparisons.",
+      "boundary": "Toffoli synthesis and hardware resources. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "eae80c5f0a6e7d28211e3bdaf29548199a5e20a3"
+  }
+}

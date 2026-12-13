@@ -255,6 +255,38 @@
     "statement": "theorem retained_state_fixed_iff : ∀ {K : Type u_1} {V : Type u_2} {W : Type u_3} [inst : Semiring K] [inst_1 : AddCommMonoid V] [inst_2 : AddCommMonoid W]\n  [inst_3 : Module K V] [inst_4 : Module K W] (encoder : V ≃ₗ[K] W) (operation : W →ₗ[K] W) (input : V),\n  QatlibQuantumCircuits.AdderAutoenc18.decodeAfter encoder operation input = input ↔\n    operation (encoder input) = encoder input",
     "statement_sha256": "702afea7b0748db62a9f92b562561cdcb54fd005bdd993dc7961a4b3f4980bad"
   },
+  "QatlibQuantumCircuits.AdderWalk21.constant_coin_steps": {
+    "file": "QatlibQuantumCircuits/Papers/AdderWalk21/CyclicShift.lean",
+    "module": "QatlibQuantumCircuits.Papers.AdderWalk21.CyclicShift",
+    "note": "Repeated shifts under an unchanged coin equal translation by the signed step count in the\ncyclic register.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AdderWalk21"
+      }
+    ],
+    "statement": "theorem constant_coin_steps : ∀ (n : ℕ) (coin : Bool) (count : ℕ) (site : ZMod n),\n  (QatlibQuantumCircuits.AdderWalk21.shift n coin)^[count] site = site + ↑count * if coin = true then -1 else 1",
+    "statement_sha256": "83bdd2cacf9f6d28e62b0c56976237cc9bbba8220a5df67dc0cbef5aff37b396"
+  },
+  "QatlibQuantumCircuits.AdderWalk21.reverse_shift": {
+    "file": "QatlibQuantumCircuits/Papers/AdderWalk21/CyclicShift.lean",
+    "module": "QatlibQuantumCircuits.Papers.AdderWalk21.CyclicShift",
+    "note": "For every cyclic register position, reversing the coin after a shift restores the\nposition.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AdderWalk21"
+      }
+    ],
+    "statement": "theorem reverse_shift : ∀ (n : ℕ) (coin : Bool) (site : ZMod n),\n  QatlibQuantumCircuits.AdderWalk21.shift n (!coin) (QatlibQuantumCircuits.AdderWalk21.shift n coin site) = site",
+    "statement_sha256": "d4db9913da4f8cffad1be65f7ca772972c1487af9c1d16421e01f98b8c33dd28"
+  },
   "QatlibQuantumCircuits.AdvEquiv21.adjoint_miter_iff": {
     "file": "QatlibQuantumCircuits/Papers/AdvEquiv21/UnitaryMiter.lean",
     "module": "QatlibQuantumCircuits.Papers.AdvEquiv21.UnitaryMiter",
@@ -2037,6 +2069,38 @@
     "statement": "theorem shallower_time_iff : ∀ (compileA compileB latency depthA depthB : ℝ),\n  depthA < depthB →\n    (QatlibQuantumCircuits.CompileTrade25.time compileA latency depthA ≤\n        QatlibQuantumCircuits.CompileTrade25.time compileB latency depthB ↔\n      (compileA - compileB) / (depthB - depthA) ≤ latency)",
     "statement_sha256": "8be37058d31cd0f7a24be81b356755028530fecb3e0443416c0997f79107129a"
   },
+  "QatlibQuantumCircuits.ComplexBbr26.rotation_split": {
+    "file": "QatlibQuantumCircuits/Papers/ComplexBbr26/RotationSplit.lean",
+    "module": "QatlibQuantumCircuits.Papers.ComplexBbr26.RotationSplit",
+    "note": "Cosine and sine of half the precomputed angle give the complete two-branch real magnitude\nvector whenever the total weight is positive.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ComplexBbr26"
+      }
+    ],
+    "statement": "theorem rotation_split : ∀ (left right : ℝ),\n  0 ≤ left →\n    0 ≤ right →\n      0 < left + right →\n        Real.cos (QatlibQuantumCircuits.ComplexBbr26.angle left right / 2) = √(left / (left + right)) ∧\n          Real.sin (QatlibQuantumCircuits.ComplexBbr26.angle left right / 2) = √(right / (left + right))",
+    "statement_sha256": "51bb62c1ca14a38c7d167788debf56b9e533e647ae01abe9b178e5a120963263"
+  },
+  "QatlibQuantumCircuits.ComplexBbr26.weighted_probabilities": {
+    "file": "QatlibQuantumCircuits/Papers/ComplexBbr26/RotationSplit.lean",
+    "module": "QatlibQuantumCircuits.Papers.ComplexBbr26.RotationSplit",
+    "note": "Multiplying the squared amplitudes by the parent weight gives the exact child weights,\nincluding the all-zero branch.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ComplexBbr26"
+      }
+    ],
+    "statement": "theorem weighted_probabilities : ∀ (left right : ℝ),\n  0 ≤ left →\n    0 ≤ right →\n      (left + right) * Real.cos (QatlibQuantumCircuits.ComplexBbr26.angle left right / 2) ^ 2 = left ∧\n        (left + right) * Real.sin (QatlibQuantumCircuits.ComplexBbr26.angle left right / 2) ^ 2 = right",
+    "statement_sha256": "ab749d53728c81a025e0a8a194c61d201ee39ea55125afa32f784b03c857131a"
+  },
   "QatlibQuantumCircuits.Concepts.WirePermutation.wire_permutation_square_eq_one": {
     "file": "QatlibQuantumCircuits/Concepts/WirePermutation/Involutions.lean",
     "module": "QatlibQuantumCircuits.Concepts.WirePermutation.Involutions",
@@ -3261,6 +3325,38 @@
     ],
     "statement": "theorem encoded_mul : ∀ {L : Type u_1} {P : Type u_2} [inst : Fintype L] [inst_1 : DecidableEq L] [inst_2 : Fintype P] (U : Matrix P L ℂ),\n  U.conjTranspose * U = 1 →\n    ∀ (A B : Matrix L L ℂ),\n      QatlibQuantumCircuits.DynamicalZx26.encoded U A * QatlibQuantumCircuits.DynamicalZx26.encoded U B =\n        QatlibQuantumCircuits.DynamicalZx26.encoded U (A * B)",
     "statement_sha256": "770f3dab7cfc2940e124fb6bccd99790a308a672a41084946180f173b6606596"
+  },
+  "QatlibQuantumCircuits.EcrToffoli25.echo_involution": {
+    "file": "QatlibQuantumCircuits/Papers/EcrToffoli25/EchoMatrix.lean",
+    "module": "QatlibQuantumCircuits.Papers.EcrToffoli25.EchoMatrix",
+    "note": "Including the factor inverse square root of two gives an involution on the two-qubit basis\nspace.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "EcrToffoli25"
+      }
+    ],
+    "statement": "theorem echo_involution : QatlibQuantumCircuits.EcrToffoli25.echo * QatlibQuantumCircuits.EcrToffoli25.echo = 1",
+    "statement_sha256": "31f7af1556f50a6fa0607ee012e4d8530af249b6af1ea9a9a08b000d9cb65735"
+  },
+  "QatlibQuantumCircuits.EcrToffoli25.numerator_square": {
+    "file": "QatlibQuantumCircuits/Papers/EcrToffoli25/EchoMatrix.lean",
+    "module": "QatlibQuantumCircuits.Papers.EcrToffoli25.EchoMatrix",
+    "note": "The exact displayed numerator matrix squares to twice the identity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "EcrToffoli25"
+      }
+    ],
+    "statement": "theorem numerator_square : QatlibQuantumCircuits.EcrToffoli25.numerator * QatlibQuantumCircuits.EcrToffoli25.numerator = 2 • 1",
+    "statement_sha256": "23970f83e416595865ece5d5e15d5ed1bc1c2d6ab3628ed754c37135c89e0fe7"
   },
   "QatlibQuantumCircuits.EigenLogic17.basis_projector": {
     "file": "QatlibQuantumCircuits/Papers/EigenLogic17/SpectralInterpolation.lean",
@@ -7278,6 +7374,54 @@
     "statement": "theorem zero_target : ∀ {G : Type u_1} [inst : AddGroup G] (a b : G),\n  QatlibQuantumCircuits.OutplaceMbqc09.addIntoTarget (a, b, 0) = (a, b, a + b)",
     "statement_sha256": "47e577d3ed2bae88f802a281bf445e6494f496323f63ce2069cfebea3970bdfe"
   },
+  "QatlibQuantumCircuits.ParallelMul26.copy_low_suffix": {
+    "file": "QatlibQuantumCircuits/Papers/ParallelMul26/OverlapSum.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParallelMul26.OverlapSum",
+    "note": "The word remainder below the supplied shift is unchanged by adding the shifted high term.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParallelMul26"
+      }
+    ],
+    "statement": "theorem copy_low_suffix : ∀ (width low high : ℕ), (low + 2 ^ width * high) % 2 ^ width = low % 2 ^ width",
+    "statement_sha256": "8c2c6a7e876b811470e1c5eb8998c089db0bfe6c906ad0dbc5c8d01286885977"
+  },
+  "QatlibQuantumCircuits.ParallelMul26.merge_with_carry": {
+    "file": "QatlibQuantumCircuits/Papers/ParallelMul26/OverlapSum.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParallelMul26.OverlapSum",
+    "note": "The copied suffix, overlap remainder and propagated upper carry exactly reconstruct the\nshifted sum.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParallelMul26"
+      }
+    ],
+    "statement": "theorem merge_with_carry : ∀ (shift overlap low high : ℕ),\n  low + 2 ^ shift * high =\n    low % 2 ^ shift + 2 ^ shift * ((low / 2 ^ shift + high) % 2 ^ overlap) +\n      2 ^ (shift + overlap) * ((low / 2 ^ shift + high) / 2 ^ overlap)",
+    "statement_sha256": "dcced23821c5cf06edcbd1516dabc19648fa2e196357adb8c51d11989d8ea108"
+  },
+  "QatlibQuantumCircuits.ParallelMul26.overlap_quotient": {
+    "file": "QatlibQuantumCircuits/Papers/ParallelMul26/OverlapSum.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParallelMul26.OverlapSum",
+    "note": "The upper quotient equals the old upper quotient plus the high term.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParallelMul26"
+      }
+    ],
+    "statement": "theorem overlap_quotient : ∀ (width low high : ℕ), (low + 2 ^ width * high) / 2 ^ width = low / 2 ^ width + high",
+    "statement_sha256": "dc6e947860cf898c79b7fa23d6188841e4f2923d582ef7e434835d61f0b58819"
+  },
   "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_linear": {
     "file": "QatlibQuantumCircuits/Papers/ParallelQuery20/DepthComparison.lean",
     "module": "QatlibQuantumCircuits.Papers.ParallelQuery20.DepthComparison",
@@ -9374,6 +9518,38 @@
     "statement": "theorem depolarizing_projector_overlap : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (P : Matrix V V ℂ),\n  P * P = P →\n    P.trace = 1 → ∀ (p : ℂ), ((p • P + ((1 - p) / ↑(Fintype.card V)) • 1) * P).trace = p + (1 - p) / ↑(Fintype.card V)",
     "statement_sha256": "ff249ab609c524a9c7c557cb67a76c3362fe9fe47ed01c43cd6f0e87a60647a9"
   },
+  "QatlibQuantumCircuits.ReadOpacity25.accessible_dephasing": {
+    "file": "QatlibQuantumCircuits/Papers/ReadOpacity25/MemoryBlocks.lean",
+    "module": "QatlibQuantumCircuits.Papers.ReadOpacity25.MemoryBlocks",
+    "note": "Summing diagonal memory blocks after such a composition gives the same accessible operator\nfor the original or dephased input.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ReadOpacity25"
+      }
+    ],
+    "statement": "theorem accessible_dephasing : ∀ {M : Type u_1} {V : Type u_2} {R : Type u_3} [inst : Semiring R] [inst_1 : AddCommMonoid V] [inst_2 : Module R V]\n  [inst_3 : DecidableEq M] (memory : Finset M) (maps : List (M → M → V →ₗ[R] V)) (ρ : M → M → V),\n  QatlibQuantumCircuits.ReadOpacity25.traceMemory memory (QatlibQuantumCircuits.ReadOpacity25.evolve maps ρ) =\n    QatlibQuantumCircuits.ReadOpacity25.traceMemory memory\n      (QatlibQuantumCircuits.ReadOpacity25.evolve maps (QatlibQuantumCircuits.ReadOpacity25.dephase ρ))",
+    "statement_sha256": "0f1b6a53153b7e99aa11f46b02a1401da4c84777453a9ef191e9cbb9f6d1835f"
+  },
+  "QatlibQuantumCircuits.ReadOpacity25.dephase_commutes": {
+    "file": "QatlibQuantumCircuits/Papers/ReadOpacity25/MemoryBlocks.lean",
+    "module": "QatlibQuantumCircuits.Papers.ReadOpacity25.MemoryBlocks",
+    "note": "Any finite composition of linear operations acting separately on ordered pairs of memory\nlabels commutes with deletion of off-diagonal blocks.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ReadOpacity25"
+      }
+    ],
+    "statement": "theorem dephase_commutes : ∀ {M : Type u_1} {V : Type u_2} {R : Type u_3} [inst : Semiring R] [inst_1 : AddCommMonoid V] [inst_2 : Module R V]\n  [inst_3 : DecidableEq M] (maps : List (M → M → V →ₗ[R] V)) (ρ : M → M → V),\n  QatlibQuantumCircuits.ReadOpacity25.dephase (QatlibQuantumCircuits.ReadOpacity25.evolve maps ρ) =\n    QatlibQuantumCircuits.ReadOpacity25.evolve maps (QatlibQuantumCircuits.ReadOpacity25.dephase ρ)",
+    "statement_sha256": "623c2d735e5b6a65b75f80a6d34bcdcf09bbc0deb721a91e73c17ab927cad9be"
+  },
   "QatlibQuantumCircuits.ReadoutRc23.average_z_conjugation": {
     "file": "QatlibQuantumCircuits/Papers/ReadoutRc23/DiagonalAverage.lean",
     "module": "QatlibQuantumCircuits.Papers.ReadoutRc23.DiagonalAverage",
@@ -10686,6 +10862,38 @@
     "statement": "theorem paired_magic_decomposition : ∀ (a b : Bool),\n  QatlibQuantumCircuits.StabDecomp21.magic a * QatlibQuantumCircuits.StabDecomp21.magic b =\n    1 / 2 * QatlibQuantumCircuits.StabDecomp21.evenBranch a b +\n      QatlibQuantumCircuits.CliffordZx18.omega / 2 * QatlibQuantumCircuits.StabDecomp21.oddBranch a b",
     "statement_sha256": "09f8b6767debcdc358beeca81005daca270135ad6e0d68c9f361eac87c6cc85a"
   },
+  "QatlibQuantumCircuits.StabQram26.affine_oracle_action": {
+    "file": "QatlibQuantumCircuits/Papers/StabQram26/AffineRows.lean",
+    "module": "QatlibQuantumCircuits.Papers.StabQram26.AffineRows",
+    "note": "Adding a row offset gives the affine oracle action on an arbitrary family of target bits.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabQram26"
+      }
+    ],
+    "statement": "theorem affine_oracle_action : ∀ {I : Type u_1} {J : Type u_2} (address : I → ZMod 2) (rows : J → List (Bool × I)) (offset target : J → ZMod 2),\n  (fun j => QatlibQuantumCircuits.StabQram26.loadRow address (rows j) (target j + offset j)) = fun j =>\n    target j + (QatlibQuantumCircuits.StabQram26.rowValue address (rows j) + offset j)",
+    "statement_sha256": "cbbdf71164fa8806fcedcca31a7c5a67fd9abcdf32ba53c03d6be1bffb7004a9"
+  },
+  "QatlibQuantumCircuits.StabQram26.loadRow_action": {
+    "file": "QatlibQuantumCircuits/Papers/StabQram26/AffineRows.lean",
+    "module": "QatlibQuantumCircuits.Papers.StabQram26.AffineRows",
+    "note": "A finite list of CNOT controls adds the corresponding binary row value to any initial\ntarget bit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabQram26"
+      }
+    ],
+    "statement": "theorem loadRow_action : ∀ {I : Type u_1} (address : I → ZMod 2) (row : List (Bool × I)) (target : ZMod 2),\n  QatlibQuantumCircuits.StabQram26.loadRow address row target =\n    target + QatlibQuantumCircuits.StabQram26.rowValue address row",
+    "statement_sha256": "8c69c41308029991756957409a12613556a8754522bf3c9170bd8a7241ba46ab"
+  },
   "QatlibQuantumCircuits.StabThesis16.scalarForm_injective": {
     "file": "QatlibQuantumCircuits/Papers/StabThesis16/ScalarNormalForm.lean",
     "module": "QatlibQuantumCircuits.Papers.StabThesis16.ScalarNormalForm",
@@ -10909,6 +11117,38 @@
     ],
     "statement": "theorem split_after_merge : QatlibQuantumCircuits.SurgeryZx20.smoothSplit * QatlibQuantumCircuits.SurgeryZx20.smoothSplit.conjTranspose =\n  Matrix.diagonal fun label => if label.1 = label.2 then 1 else 0",
     "statement_sha256": "8be3250a519d494b35a3dc3995db8565918cfefbc6b7e89f1fbd083a27b1759d"
+  },
+  "QatlibQuantumCircuits.SwapQueue21.fullWeight_closed": {
+    "file": "QatlibQuantumCircuits/Papers/SwapQueue21/FiniteCapacity.lean",
+    "module": "QatlibQuantumCircuits.Papers.SwapQueue21.FiniteCapacity",
+    "note": "The normalized finite geometric weight equals the quotient in Eq. (2) whenever that\nquotient has a nonzero denominator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SwapQueue21"
+      }
+    ],
+    "statement": "theorem fullWeight_closed : ∀ (capacity : ℕ) (load : ℝ),\n  1 - load ^ (capacity + 1) ≠ 0 →\n    QatlibQuantumCircuits.SwapQueue21.fullWeight capacity load =\n      load ^ capacity * (1 - load) / (1 - load ^ (capacity + 1))",
+    "statement_sha256": "efd631dbc1836e1e01bcc1545df3ae152de7c298ae99ec3e477b72105d904482"
+  },
+  "QatlibQuantumCircuits.SwapQueue21.fullWeight_unit_load": {
+    "file": "QatlibQuantumCircuits/Papers/SwapQueue21/FiniteCapacity.lean",
+    "module": "QatlibQuantumCircuits.Papers.SwapQueue21.FiniteCapacity",
+    "note": "Evaluating the normalized finite weights at load one produces one over capacity plus one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SwapQueue21"
+      }
+    ],
+    "statement": "theorem fullWeight_unit_load : ∀ (capacity : ℕ), QatlibQuantumCircuits.SwapQueue21.fullWeight capacity 1 = 1 / (↑capacity + 1)",
+    "statement_sha256": "944d5093ccb6b4a93ed9328d334c33e37a535d7e36ebe2a5c827f9ea1f039793"
   },
   "QatlibQuantumCircuits.SymTdd23.normalize_reconstruct": {
     "file": "QatlibQuantumCircuits/Papers/SymTdd23/LocalFactors.lean",
@@ -11949,6 +12189,38 @@
     ],
     "statement": "theorem entangle_empty : ∀ {m : ℕ} (p : ℕ) (s : Fin m × ZMod 2), QatlibQuantumCircuits.WelchDiag14.entangle p p s = s",
     "statement_sha256": "003fe1201e54f2f21029fa89c96994856d21986724532971486ed13ef28db0c7"
+  },
+  "QatlibQuantumCircuits.WindowCarry25.merge_phase": {
+    "file": "QatlibQuantumCircuits/Papers/WindowCarry25/BlockCarry.lean",
+    "module": "QatlibQuantumCircuits.Papers.WindowCarry25.BlockCarry",
+    "note": "The inter-block carry, masked by the local propagator, is XORed into the local generator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WindowCarry25"
+      }
+    ],
+    "statement": "theorem merge_phase : ∀ (low within : List (Bool × Bool)),\n  (QatlibQuantumCircuits.WindowCarry25.summarize (low ++ within)).apply false =\n    ((QatlibQuantumCircuits.WindowCarry25.summarize within).gen ^^\n      (QatlibQuantumCircuits.WindowCarry25.summarize within).prop &&\n        (QatlibQuantumCircuits.WindowCarry25.summarize low).apply false)",
+    "statement_sha256": "20cc04598041b7e8e73851d9f146403e326830ff1e04a44c5a655a28a4d956fc"
+  },
+  "QatlibQuantumCircuits.WindowCarry25.summary_apply": {
+    "file": "QatlibQuantumCircuits/Papers/WindowCarry25/BlockCarry.lean",
+    "module": "QatlibQuantumCircuits.Papers.WindowCarry25.BlockCarry",
+    "note": "For arbitrary finite Boolean input columns, applying the computed generate–propagate\nsummary equals the serial carry fold.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WindowCarry25"
+      }
+    ],
+    "statement": "theorem summary_apply : ∀ (columns : List (Bool × Bool)) (incoming : Bool),\n  (QatlibQuantumCircuits.WindowCarry25.summarize columns).apply incoming =\n    List.foldl\n      (fun c x =>\n        match x with\n        | (a, b) => (QatlibQuantumCircuits.MbqcCla09.Carry.bit a b).apply c)\n      incoming columns",
+    "statement_sha256": "cee38f6e96838b618a52be17dfe7580b3931174a3e17b9cd17201a5f632aa76a"
   },
   "QatlibQuantumCircuits.WorkingZx20.hadamard_color_change": {
     "file": "QatlibQuantumCircuits/Papers/WorkingZx20/HadamardColor.lean",

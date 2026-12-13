@@ -1,0 +1,109 @@
+{
+  "id": "ComplexBbr26",
+  "cite_key": "ComplexBbr26",
+  "title": "Efficient Complex-Valued State Preparation on Bucket Brigade QRAM",
+  "authors": [
+    "Alessandro Berti",
+    "Francesco Ghisoni"
+  ],
+  "year": "2026",
+  "arxiv_id": "2604.25644",
+  "summary": "Precomputes tree rotation angles and leaf phases for complex state preparation using bucket-brigade QRAM.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2604.25644v1",
+    "version": "v1",
+    "sha256": "cf9558bc23155014bffc621ff19cc0a6520a378893952698fe5c3edc7bb2b701"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV A, Definition 9 and Eq. (2), rotation split",
+      "statement": "The precomputed angle splits the parent magnitude into the square roots of the two normalized child weights.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Coherent loading, leaf phases, arithmetic and resource effects",
+      "statement": "The proposed method prepares complex amplitudes using QRAM queries and estimates errors, gate counts and workspace.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ComplexBbr26.rotation_split",
+      "claims": [
+        "c001"
+      ],
+      "note": "Cosine and sine of half the precomputed angle give the complete two-branch real magnitude vector whenever the total weight is positive."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ComplexBbr26.weighted_probabilities",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multiplying the squared amplitudes by the parent weight gives the exact child weights, including the all-zero branch."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The precomputed angle splits the parent magnitude into the square roots of the two normalized child weights. The proposed method prepares complex amplitudes using QRAM queries and estimates errors, gate counts and workspace.",
+      "boundary": "§IV A, Definition 9 and Eq. (2), rotation split. Cosine and sine of half the precomputed angle give the complete two-branch real magnitude vector whenever the total weight is positive. Multiplying the squared amplitudes by the parent weight gives the exact child weights, including the all-zero branch. Coherent loading, leaf phases, arithmetic and resource effects. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ComplexBbr26.rotation_split",
+          "coverage": "restricted",
+          "note": "Cosine and sine of half the precomputed angle give the complete two-branch real magnitude vector whenever the total weight is positive."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ComplexBbr26.weighted_probabilities",
+          "coverage": "restricted",
+          "note": "Multiplying the squared amplitudes by the parent weight gives the exact child weights, including the all-zero branch."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The proposed method prepares complex amplitudes using QRAM queries and estimates errors, gate counts and workspace.",
+      "boundary": "Coherent loading, leaf phases, arithmetic and resource effects. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The precomputed angle splits the parent magnitude into the square roots of the two normalized child weights. The proposed method prepares complex amplitudes using QRAM queries and estimates errors, gate counts and workspace.",
+      "boundary": "§IV A, Definition 9 and Eq. (2), rotation split. Cosine and sine of half the precomputed angle give the complete two-branch real magnitude vector whenever the total weight is positive. Multiplying the squared amplitudes by the parent weight gives the exact child weights, including the all-zero branch. Coherent loading, leaf phases, arithmetic and resource effects. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ComplexBbr26.rotation_split",
+          "coverage": "restricted",
+          "note": "Cosine and sine of half the precomputed angle give the complete two-branch real magnitude vector whenever the total weight is positive."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ComplexBbr26.weighted_probabilities",
+          "coverage": "restricted",
+          "note": "Multiplying the squared amplitudes by the parent weight gives the exact child weights, including the all-zero branch."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The proposed method prepares complex amplitudes using QRAM queries and estimates errors, gate counts and workspace.",
+      "boundary": "Coherent loading, leaf phases, arithmetic and resource effects. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "eae80c5f0a6e7d28211e3bdaf29548199a5e20a3"
+  }
+}
