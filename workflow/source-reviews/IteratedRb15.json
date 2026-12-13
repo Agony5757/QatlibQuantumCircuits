@@ -1,0 +1,107 @@
+{
+  "paper_id": "IteratedRb15",
+  "source_sha256": "609232d9fc4f3066aec0bc520174e88107ed4444e70dcfec3e05e164f589f7c9",
+  "library_commit": "9f044dff610e898006283e49d21998ae3d13ba65",
+  "consumer": "verification/Batch37Consumer.lean",
+  "source_version": "1504.06597v1",
+  "dimensions": {
+    "math": {
+      "target": "The repeated coherent rotation causes a quadratic dependence on repetition count at the lowest nontrivial order. The source compares different noise mechanisms in a measured device and analyzes fitting and finite experimental gate choices.",
+      "boundary": "Eqs. (1)–(3), one-axis unitary repetition. The exact rotation-eigenphase model has a signal gap equal to four thirds times the sine squared of the accumulated half angle. The punctured small-angle limit of the signal gap divided by the angle squared is the squared repetition count divided by three. At two repetitions the value of the coefficient printed in Eq. (3) differs from the exact small-angle limit. Figures 1–3 and experiment, coherent and incoherent mechanisms. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.IteratedRb15.coherent_signal_gap": {
+              "coverage": "restricted",
+              "note": "The exact rotation-eigenphase model has a signal gap equal to four thirds times the sine squared of the accumulated half angle."
+            },
+            "QatlibQuantumCircuits.IteratedRb15.coherent_quadratic_coefficient": {
+              "coverage": "restricted",
+              "note": "The punctured small-angle limit of the signal gap divided by the angle squared is the squared repetition count divided by three."
+            },
+            "QatlibQuantumCircuits.IteratedRb15.printed_two_repetitions_differs": {
+              "coverage": "restricted",
+              "note": "At two repetitions the value of the coefficient printed in Eq. (3) differs from the exact small-angle limit."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The repeated coherent rotation causes a quadratic dependence on repetition count at the lowest nontrivial order. The source compares different noise mechanisms in a measured device and analyzes fitting and finite experimental gate choices.",
+      "boundary": "Eqs. (1)–(3), one-axis unitary repetition. The exact rotation-eigenphase model has a signal gap equal to four thirds times the sine squared of the accumulated half angle. The punctured small-angle limit of the signal gap divided by the angle squared is the squared repetition count divided by three. At two repetitions the value of the coefficient printed in Eq. (3) differs from the exact small-angle limit. Figures 1–3 and experiment, coherent and incoherent mechanisms. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.IteratedRb15.coherent_signal_gap": {
+              "coverage": "restricted",
+              "note": "The exact rotation-eigenphase model has a signal gap equal to four thirds times the sine squared of the accumulated half angle."
+            },
+            "QatlibQuantumCircuits.IteratedRb15.coherent_quadratic_coefficient": {
+              "coverage": "restricted",
+              "note": "The punctured small-angle limit of the signal gap divided by the angle squared is the squared repetition count divided by three."
+            },
+            "QatlibQuantumCircuits.IteratedRb15.printed_two_repetitions_differs": {
+              "coverage": "restricted",
+              "note": "At two repetitions the value of the coefficient printed in Eq. (3) differs from the exact small-angle limit."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The repeated coherent rotation causes a quadratic dependence on repetition count at the lowest nontrivial order. The source compares different noise mechanisms in a measured device and analyzes fitting and finite experimental gate choices.",
+      "boundary": "Eqs. (1)–(3), one-axis unitary repetition. The exact rotation-eigenphase model has a signal gap equal to four thirds times the sine squared of the accumulated half angle. The punctured small-angle limit of the signal gap divided by the angle squared is the squared repetition count divided by three. At two repetitions the value of the coefficient printed in Eq. (3) differs from the exact small-angle limit. Figures 1–3 and experiment, coherent and incoherent mechanisms. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.IteratedRb15.coherent_signal_gap": {
+              "coverage": "restricted",
+              "note": "The exact rotation-eigenphase model has a signal gap equal to four thirds times the sine squared of the accumulated half angle."
+            },
+            "QatlibQuantumCircuits.IteratedRb15.coherent_quadratic_coefficient": {
+              "coverage": "restricted",
+              "note": "The punctured small-angle limit of the signal gap divided by the angle squared is the squared repetition count divided by three."
+            },
+            "QatlibQuantumCircuits.IteratedRb15.printed_two_repetitions_differs": {
+              "coverage": "restricted",
+              "note": "At two repetitions the value of the coefficient printed in Eq. (3) differs from the exact small-angle limit."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source compares different noise mechanisms in a measured device and analyzes fitting and finite experimental gate choices.",
+      "boundary": "Figures 1–3 and experiment, coherent and incoherent mechanisms. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

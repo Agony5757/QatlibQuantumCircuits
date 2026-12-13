@@ -1,0 +1,81 @@
+{
+  "paper_id": "ControlledS21",
+  "source_sha256": "df35d16e6fafd24d57129bc10f86cf2d63755c7224e22db4ffcb6ee6fb60e9a8",
+  "library_commit": "9f044dff610e898006283e49d21998ae3d13ba65",
+  "consumer": "verification/Batch37Consumer.lean",
+  "source_version": "2007.08532v2",
+  "dimensions": {
+    "math": {
+      "target": "The controlled S gate is a two-qubit phase operation acting on the joint-one basis state. The source builds the gate with calibrated microwave pulses, compares entangling gate resources, and measures errors.",
+      "boundary": "§I, controlled phase and the controlled-S construction. For arbitrary complex phases, multiplying two matrices controlled on joint one multiplies only their selected phases. Setting the phase to i gives controlled Z after exactly two repetitions. The pulse-level construction and protocol fidelity remain open. Experimental calibration, gate decomposition and benchmarks. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ControlledS21.phase_product": {
+              "coverage": "restricted",
+              "note": "For arbitrary complex phases, multiplying two matrices controlled on joint one multiplies only their selected phases."
+            },
+            "QatlibQuantumCircuits.ControlledS21.cs_square_cz": {
+              "coverage": "restricted",
+              "note": "Setting the phase to i gives controlled Z after exactly two repetitions. The pulse-level construction and protocol fidelity remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source builds the gate with calibrated microwave pulses, compares entangling gate resources, and measures errors.",
+      "boundary": "Experimental calibration, gate decomposition and benchmarks. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The controlled S gate is a two-qubit phase operation acting on the joint-one basis state. The source builds the gate with calibrated microwave pulses, compares entangling gate resources, and measures errors.",
+      "boundary": "§I, controlled phase and the controlled-S construction. For arbitrary complex phases, multiplying two matrices controlled on joint one multiplies only their selected phases. Setting the phase to i gives controlled Z after exactly two repetitions. The pulse-level construction and protocol fidelity remain open. Experimental calibration, gate decomposition and benchmarks. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ControlledS21.phase_product": {
+              "coverage": "restricted",
+              "note": "For arbitrary complex phases, multiplying two matrices controlled on joint one multiplies only their selected phases."
+            },
+            "QatlibQuantumCircuits.ControlledS21.cs_square_cz": {
+              "coverage": "restricted",
+              "note": "Setting the phase to i gives controlled Z after exactly two repetitions. The pulse-level construction and protocol fidelity remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source builds the gate with calibrated microwave pulses, compares entangling gate resources, and measures errors.",
+      "boundary": "Experimental calibration, gate decomposition and benchmarks. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

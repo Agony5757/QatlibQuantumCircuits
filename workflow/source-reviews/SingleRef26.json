@@ -1,0 +1,95 @@
+{
+  "paper_id": "SingleRef26",
+  "source_sha256": "c03dfc3c33094fc0ce5ae9ca8a42e58deda4ecc6dd40679224e40fcb704c4a86",
+  "library_commit": "9f044dff610e898006283e49d21998ae3d13ba65",
+  "consumer": "verification/Batch37Consumer.lean",
+  "source_version": "2603.05422v2",
+  "dimensions": {
+    "math": {
+      "target": "The simultaneous one-qubit reference signal combines individual rate powers with a joint term and may deviate from single-exponential decay. The source derives the continuous outcome distributions, studies interleaved fidelity estimates and compares experimental circuit resources.",
+      "boundary": "Eq. (5), two-qubit local-reference expression. For two qubits the Eq. (5) expression simplifies exactly to the stated weighted individual and joint powers. Even with equal one-qubit rates the gap between the depth-two value and the square of the depth-one value has the stated exact nonnegative factor. Appendices and experiments, generic depths and local references. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SingleRef26.two_reference_expansion": {
+              "coverage": "restricted",
+              "note": "For two qubits the Eq. (5) expression simplifies exactly to the stated weighted individual and joint powers."
+            },
+            "QatlibQuantumCircuits.SingleRef26.equal_rates_second_gap": {
+              "coverage": "restricted",
+              "note": "Even with equal one-qubit rates the gap between the depth-two value and the square of the depth-one value has the stated exact nonnegative factor."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The simultaneous one-qubit reference signal combines individual rate powers with a joint term and may deviate from single-exponential decay. The source derives the continuous outcome distributions, studies interleaved fidelity estimates and compares experimental circuit resources.",
+      "boundary": "Eq. (5), two-qubit local-reference expression. For two qubits the Eq. (5) expression simplifies exactly to the stated weighted individual and joint powers. Even with equal one-qubit rates the gap between the depth-two value and the square of the depth-one value has the stated exact nonnegative factor. Appendices and experiments, generic depths and local references. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SingleRef26.two_reference_expansion": {
+              "coverage": "restricted",
+              "note": "For two qubits the Eq. (5) expression simplifies exactly to the stated weighted individual and joint powers."
+            },
+            "QatlibQuantumCircuits.SingleRef26.equal_rates_second_gap": {
+              "coverage": "restricted",
+              "note": "Even with equal one-qubit rates the gap between the depth-two value and the square of the depth-one value has the stated exact nonnegative factor."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The simultaneous one-qubit reference signal combines individual rate powers with a joint term and may deviate from single-exponential decay. The source derives the continuous outcome distributions, studies interleaved fidelity estimates and compares experimental circuit resources.",
+      "boundary": "Eq. (5), two-qubit local-reference expression. For two qubits the Eq. (5) expression simplifies exactly to the stated weighted individual and joint powers. Even with equal one-qubit rates the gap between the depth-two value and the square of the depth-one value has the stated exact nonnegative factor. Appendices and experiments, generic depths and local references. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SingleRef26.two_reference_expansion": {
+              "coverage": "restricted",
+              "note": "For two qubits the Eq. (5) expression simplifies exactly to the stated weighted individual and joint powers."
+            },
+            "QatlibQuantumCircuits.SingleRef26.equal_rates_second_gap": {
+              "coverage": "restricted",
+              "note": "Even with equal one-qubit rates the gap between the depth-two value and the square of the depth-one value has the stated exact nonnegative factor."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source derives the continuous outcome distributions, studies interleaved fidelity estimates and compares experimental circuit resources.",
+      "boundary": "Appendices and experiments, generic depths and local references. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

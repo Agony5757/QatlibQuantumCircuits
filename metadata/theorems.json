@@ -1342,6 +1342,38 @@
     "statement": "theorem wire_permutation_square_eq_one : ∀ {n : ℕ} (e : Qatlib.Concepts.CircuitLang.WireReg.Wire n ≃ Qatlib.Concepts.CircuitLang.WireReg.Wire n),\n  e.symm = e →\n    Qatlib.Concepts.CircuitLang.WirePerm.WirePermGate e * Qatlib.Concepts.CircuitLang.WirePerm.WirePermGate e = 1",
     "statement_sha256": "58f6d7c5c2d81398cdc9758c3adb821eab078a629000d8a023f81a9feb18d990"
   },
+  "QatlibQuantumCircuits.ControlledS21.cs_square_cz": {
+    "file": "QatlibQuantumCircuits/Papers/ControlledS21/ConditionalPhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.ControlledS21.ConditionalPhase",
+    "note": "The controlled S square gives precisely controlled Z.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ControlledS21"
+      }
+    ],
+    "statement": "theorem cs_square_cz : QatlibQuantumCircuits.ControlledS21.conditionalPhase Complex.I ^ 2 =\n  QatlibQuantumCircuits.ControlledS21.conditionalPhase (-1)",
+    "statement_sha256": "900d2928e083f912b8d1eba8b58152e73e57eb9e03be0b69821e9e3a9275034b"
+  },
+  "QatlibQuantumCircuits.ControlledS21.phase_product": {
+    "file": "QatlibQuantumCircuits/Papers/ControlledS21/ConditionalPhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.ControlledS21.ConditionalPhase",
+    "note": "Two controlled phases on the same two wires multiply their selected phases.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ControlledS21"
+      }
+    ],
+    "statement": "theorem phase_product : ∀ (a b : ℂ),\n  QatlibQuantumCircuits.ControlledS21.conditionalPhase a * QatlibQuantumCircuits.ControlledS21.conditionalPhase b =\n    QatlibQuantumCircuits.ControlledS21.conditionalPhase (a * b)",
+    "statement_sha256": "f9a348628a59580a9fd88680718ca5f6b74fc1224db3725fb711fab2fef41eb3"
+  },
   "QatlibQuantumCircuits.ControlledU03.swap_budget": {
     "file": "QatlibQuantumCircuits/Papers/ControlledU03/SwapBudget.lean",
     "module": "QatlibQuantumCircuits.Papers.ControlledU03.SwapBudget",
@@ -2045,6 +2077,38 @@
     ],
     "statement": "theorem normalized_incidence_fraction : ∀ {S : Type u_1} {P : Type u_2} [inst : Fintype S] [inst_1 : Fintype P] [Nonempty S] [Nonempty P]\n  (incidence : S → P → ℝ) (perState perPauli : ℝ),\n  (∀ (s : S), ∑ p, incidence s p = perState) →\n    (∀ (p : P), ∑ s, incidence s p = perPauli) → perPauli / ↑(Fintype.card S) = perState / ↑(Fintype.card P)",
     "statement_sha256": "149dff423f68b18427ecfb2eb1b879b32a4099fb630895ff5b955cdbc51e7912"
+  },
+  "QatlibQuantumCircuits.DirectTheory25.gauge_power": {
+    "file": "QatlibQuantumCircuits/Papers/DirectTheory25/GaugePowers.lean",
+    "module": "QatlibQuantumCircuits.Papers.DirectTheory25.GaugePowers",
+    "note": "A common gauge conjugation passes through every depth power of a transfer operator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DirectTheory25"
+      }
+    ],
+    "statement": "theorem gauge_power : ∀ {A : Type u_1} [inst : Monoid A] (g : Aˣ) (transfer : A) (depth : ℕ),\n  (↑g * transfer * ↑g⁻¹) ^ depth = ↑g * transfer ^ depth * ↑g⁻¹",
+    "statement_sha256": "d7b0f561c4cbeddc72d85089267dca2f72dbb5022016eb41a5da3cbff896ad34"
+  },
+  "QatlibQuantumCircuits.DirectTheory25.trace_gauge_power": {
+    "file": "QatlibQuantumCircuits/Papers/DirectTheory25/GaugePowers.lean",
+    "module": "QatlibQuantumCircuits.Papers.DirectTheory25.GaugePowers",
+    "note": "The trace of the finite transfer power is independent of the gauge.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DirectTheory25"
+      }
+    ],
+    "statement": "theorem trace_gauge_power : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (g : (Matrix V V ℂ)ˣ) (transfer : Matrix V V ℂ)\n  (depth : ℕ), ((↑g * transfer * ↑g⁻¹) ^ depth).trace = (transfer ^ depth).trace",
+    "statement_sha256": "74ebc8a897c7d09730350141711ec0c594c44992b5bfe250136210bf0a4093ef"
   },
   "QatlibQuantumCircuits.DirtyT18.cancel_dirty": {
     "file": "QatlibQuantumCircuits/Papers/DirtyT18/DirtyLinear.lean",
@@ -3678,6 +3742,38 @@
     "statement": "theorem unitarityDefect_nonneg : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (block : Matrix ι ι ℂ),\n  0 ≤ (QatlibQuantumCircuits.IsingBraid25.unitarityDefect block).re",
     "statement_sha256": "04106a82a6b2e7b2a7088233a1852b592ea1c459dec7b88911bdd1a0474e1977"
   },
+  "QatlibQuantumCircuits.IsingRb17.independent_partition": {
+    "file": "QatlibQuantumCircuits/Papers/IsingRb17/IndependentSites.lean",
+    "module": "QatlibQuantumCircuits.Papers.IsingRb17.IndependentSites",
+    "note": "With independent sites, the normalized partition function is the\npower of the normalized local factor.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IsingRb17"
+      }
+    ],
+    "statement": "theorem independent_partition : ∀ (damping phase : ℂ) (sites : ℕ),\n  (∑ configuration, ∏ i, QatlibQuantumCircuits.IsingRb17.siteWeight damping phase (configuration i)) / 3 ^ sites =\n    ((1 + 2 * damping * Complex.cos phase) / 3) ^ sites",
+    "statement_sha256": "48bb4e22de7a14b4a32d8cb502d2e4de49732e8a625391f9bd4af1d4cf58bfa8"
+  },
+  "QatlibQuantumCircuits.IsingRb17.site_weight_sum": {
+    "file": "QatlibQuantumCircuits/Papers/IsingRb17/IndependentSites.lean",
+    "module": "QatlibQuantumCircuits.Papers.IsingRb17.IndependentSites",
+    "note": "Summing the spin-one weights gives the cosine factor in the uncorrelated model.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IsingRb17"
+      }
+    ],
+    "statement": "theorem site_weight_sum : ∀ (damping phase : ℂ),\n  ∑ i, QatlibQuantumCircuits.IsingRb17.siteWeight damping phase i = 1 + 2 * damping * Complex.cos phase",
+    "statement_sha256": "5949259b06784b7980b11b6a580f0161c9a2898e6225f80fd92a4037e9cf1878"
+  },
   "QatlibQuantumCircuits.IsingZx23.ising_yang_baxter": {
     "file": "QatlibQuantumCircuits/Papers/IsingZx23/SingleQubitBraid.lean",
     "module": "QatlibQuantumCircuits.Papers.IsingZx23.SingleQubitBraid",
@@ -3742,6 +3838,54 @@
     "statement": "theorem traceFidelity_exact : ∀ (qubits : ℕ) (target : Matrix (Fin (2 ^ qubits)) (Fin (2 ^ qubits)) ℂ),\n  target.conjTranspose * target = 1 → QatlibQuantumCircuits.IslandGa21.traceFidelity qubits target target = 1",
     "statement_sha256": "c50e1c22d7ff89f6170970484945696dea0d4f9b29968b926820077611910e61"
   },
+  "QatlibQuantumCircuits.IteratedRb15.coherent_quadratic_coefficient": {
+    "file": "QatlibQuantumCircuits/Papers/IteratedRb15/CoherentCoefficient.lean",
+    "module": "QatlibQuantumCircuits.Papers.IteratedRb15.CoherentCoefficient",
+    "note": "In the exact unitary repetition model, the coefficient of the\nsmall over-rotation squared is the square of the repetition count divided by three.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IteratedRb15"
+      }
+    ],
+    "statement": "theorem coherent_quadratic_coefficient : ∀ (repetitions : ℝ),\n  Filter.Tendsto (fun error => (1 - QatlibQuantumCircuits.IteratedRb15.coherentSignal repetitions error) / error ^ 2)\n    (nhdsWithin 0 {0}ᶜ) (nhds (repetitions ^ 2 / 3))",
+    "statement_sha256": "a20eaf7b392653b1ee7fead0fc6b6b1afa6f1dce116943a3f28178b211d71209"
+  },
+  "QatlibQuantumCircuits.IteratedRb15.coherent_signal_gap": {
+    "file": "QatlibQuantumCircuits/Papers/IteratedRb15/CoherentCoefficient.lean",
+    "module": "QatlibQuantumCircuits.Papers.IteratedRb15.CoherentCoefficient",
+    "note": "The one-minus-polarization signal is exactly the squared sine of\nthe accumulated half angle, with coefficient four thirds.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IteratedRb15"
+      }
+    ],
+    "statement": "theorem coherent_signal_gap : ∀ (repetitions error : ℝ),\n  1 - QatlibQuantumCircuits.IteratedRb15.coherentSignal repetitions error =\n    4 / 3 * Real.sin (repetitions * error / 2) ^ 2",
+    "statement_sha256": "6124d3658d9f88e4d7641daf1ddb1a2560d375e3a5cd0e553f0d566f39396195"
+  },
+  "QatlibQuantumCircuits.IteratedRb15.printed_two_repetitions_differs": {
+    "file": "QatlibQuantumCircuits/Papers/IteratedRb15/CoherentCoefficient.lean",
+    "module": "QatlibQuantumCircuits.Papers.IteratedRb15.CoherentCoefficient",
+    "note": "At two repetitions the coefficient printed in Eq. (3) and the\ncoefficient of the exact model have distinct values.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IteratedRb15"
+      }
+    ],
+    "statement": "theorem printed_two_repetitions_differs : 2 * (2 * 2 - 1) / 3 ≠ 2 ^ 2 / 3",
+    "statement_sha256": "be0f8eda58ec8d57c86f1ea4611221f6fb98e4baea46dd8cc948e129cc64c3ae"
+  },
   "QatlibQuantumCircuits.Kindergarten21.cap_cup_id": {
     "file": "QatlibQuantumCircuits/Papers/Kindergarten21/BellYanking.lean",
     "module": "QatlibQuantumCircuits.Papers.Kindergarten21.BellYanking",
@@ -3789,6 +3933,22 @@
     ],
     "statement": "theorem repeated_pulse_error : ∀ (fixed pulse : ℝ) (depth : ℕ),\n  (QatlibQuantumCircuits.KnillRb07.noiseStep pulse)^[depth] (fixed / 2) = (1 - (1 - fixed) * (1 - pulse) ^ depth) / 2",
     "statement_sha256": "24bd6932742de098bbc377ffab64dc2b693587a472c26b5978751cd55bb319b2"
+  },
+  "QatlibQuantumCircuits.KostantRb26.diagonal_immanant": {
+    "file": "QatlibQuantumCircuits/Papers/KostantRb26/DiagonalImmanant.lean",
+    "module": "QatlibQuantumCircuits.Papers.KostantRb26.DiagonalImmanant",
+    "note": "Only the identity permutation can contribute a nonzero product on a\ndiagonal matrix, so the answer is the diagonal product times the identity character.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "KostantRb26"
+      }
+    ],
+    "statement": "theorem diagonal_immanant : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (character : Equiv.Perm I → ℂ) (diagonal : I → ℂ),\n  QatlibQuantumCircuits.KostantRb26.immanant character (Matrix.diagonal diagonal) = character 1 * ∏ i, diagonal i",
+    "statement_sha256": "813707f5e02b82527f8c98bd726dce0a544f2bca9d44d6821ac84a6279504f4c"
   },
   "QatlibQuantumCircuits.LeakageModel25.postselected_survival": {
     "file": "QatlibQuantumCircuits/Papers/LeakageModel25/RetainedPopulation.lean",
@@ -4077,6 +4237,38 @@
     ],
     "statement": "theorem fingerprint_self_adjoint : ∀ {Q : Type u_1} [inst : Fintype Q] (circuit projection : Matrix Q Q ℂ),\n  projection.conjTranspose = projection →\n    (QatlibQuantumCircuits.Manjushri26.fingerprint circuit projection).conjTranspose =\n      QatlibQuantumCircuits.Manjushri26.fingerprint circuit projection",
     "statement_sha256": "31298be5b1520af2bac1fb9b019b749a3df8aeec9c3d7f4e4974fdffd8cfa065"
+  },
+  "QatlibQuantumCircuits.MarkovRb24.conditional_average_sq_le": {
+    "file": "QatlibQuantumCircuits/Papers/MarkovRb24/VarianceAveraging.lean",
+    "module": "QatlibQuantumCircuits.Papers.MarkovRb24.VarianceAveraging",
+    "note": "Replacing each conditional readout table by its mean reduces the\nsquared deviation from any common center.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MarkovRb24"
+      }
+    ],
+    "statement": "theorem conditional_average_sq_le : ∀ {X : Type u_1} [inst : Fintype X] (weight value : X → ℝ),\n  (∀ (x : X), 0 ≤ weight x) →\n    ∑ x, weight x = 1 → ∀ (center : ℝ), (∑ x, weight x * value x - center) ^ 2 ≤ ∑ x, weight x * (value x - center) ^ 2",
+    "statement_sha256": "98996e46bce28ecd08445bca126b9f8be2836cba6f6ecd912de34e6a609c0c21"
+  },
+  "QatlibQuantumCircuits.MarkovRb24.variance_averaging_le": {
+    "file": "QatlibQuantumCircuits/Papers/MarkovRb24/VarianceAveraging.lean",
+    "module": "QatlibQuantumCircuits.Papers.MarkovRb24.VarianceAveraging",
+    "note": "Averaging the conditional squares over a nonnegative gate distribution\npreserves the variance comparison.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MarkovRb24"
+      }
+    ],
+    "statement": "theorem variance_averaging_le : ∀ {G : Type u_1} {X : Type u_2} [inst : Fintype G] [inst_1 : Fintype X] (outer : G → ℝ) (weight value : G → X → ℝ),\n  (∀ (g : G), 0 ≤ outer g) →\n    (∀ (g : G) (x : X), 0 ≤ weight g x) →\n      (∀ (g : G), ∑ x, weight g x = 1) →\n        ∀ (center : ℝ),\n          ∑ g, outer g * (∑ x, weight g x * value g x - center) ^ 2 ≤\n            ∑ g, outer g * ∑ x, weight g x * (value g x - center) ^ 2",
+    "statement_sha256": "6d349a4127293d0dd27ad8a343493e37a3438372b4f9150c621b13bf0f459357"
   },
   "QatlibQuantumCircuits.MbqcRb16.negative_outcome_swap": {
     "file": "QatlibQuantumCircuits/Papers/MbqcRb16/ClusterMeasurement.lean",
@@ -7214,6 +7406,38 @@
     "statement": "theorem nullary_pi_zero : (QatlibQuantumCircuits.Zx.green 0 0 (Complex.exp (↑Real.pi * Complex.I)) (fun i => i.elim0) fun i => i.elim0) = 0",
     "statement_sha256": "26473379b79e38a30824766e6df930ef62985e12aac4514bc7f2aed5ad6f7072"
   },
+  "QatlibQuantumCircuits.SingleRef26.equal_rates_second_gap": {
+    "file": "QatlibQuantumCircuits/Papers/SingleRef26/TwoReferenceDecay.lean",
+    "module": "QatlibQuantumCircuits.Papers.SingleRef26.TwoReferenceDecay",
+    "note": "Even with equal one-qubit rates, the second depth differs from\nthe square of the first by the explicit mixture variance.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SingleRef26"
+      }
+    ],
+    "statement": "theorem equal_rates_second_gap : ∀ (p : ℝ),\n  QatlibQuantumCircuits.SingleRef26.twoReferences (p ^ 2) (p ^ 2) -\n      QatlibQuantumCircuits.SingleRef26.twoReferences p p ^ 2 =\n    30 / 169 * (p - p ^ 2) ^ 2",
+    "statement_sha256": "f3857d623780a6480e447f1659f42c1c5b18c0fe00add2afbb973e5070b84aec"
+  },
+  "QatlibQuantumCircuits.SingleRef26.two_reference_expansion": {
+    "file": "QatlibQuantumCircuits/Papers/SingleRef26/TwoReferenceDecay.lean",
+    "module": "QatlibQuantumCircuits.Papers.SingleRef26.TwoReferenceDecay",
+    "note": "The local-reference fidelity contains an exact joint decay term\nin addition to the two individual contributions.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SingleRef26"
+      }
+    ],
+    "statement": "theorem two_reference_expansion : ∀ (a b : ℝ), QatlibQuantumCircuits.SingleRef26.twoReferences a b = (5 * a + 5 * b + 3 * a * b) / 13",
+    "statement_sha256": "e714c23d94c71865edf8a5a0dabcf7e5d6c730e0651227933b85516bba3b3bb0"
+  },
   "QatlibQuantumCircuits.SkExpand12.product_error_budget": {
     "file": "QatlibQuantumCircuits/Papers/SkExpand12/ProductError.lean",
     "module": "QatlibQuantumCircuits.Papers.SkExpand12.ProductError",
@@ -8013,6 +8237,38 @@
     ],
     "statement": "theorem fuse_odd_quarter_turns : ∀ {Label : Type u_1} [inst : DecidableEq Label] [inst_1 : Fintype Label] (parity : Label → Bool) (quarter : ℝ)\n  {a b : ℤ},\n  Odd a →\n    Odd b →\n      ∃ c,\n        Even c ∧\n          QatlibQuantumCircuits.TCount20.gadget parity (↑a * quarter) *\n              QatlibQuantumCircuits.TCount20.gadget parity (↑b * quarter) =\n            QatlibQuantumCircuits.TCount20.gadget parity (↑c * quarter)",
     "statement_sha256": "c199182c9f3ebcd762f139af0bd519a56417dcadd5dcaef557ef47f7ecdf822f"
+  },
+  "QatlibQuantumCircuits.TRb16.conjugate_pauli_x": {
+    "file": "QatlibQuantumCircuits/Papers/TRb16/PhasePairs.lean",
+    "module": "QatlibQuantumCircuits.Papers.TRb16.PhasePairs",
+    "note": "Conjugating Pauli X by the T phase gives S times X,\nwith the precise global phase given by conjugation of the T phase.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TRb16"
+      }
+    ],
+    "statement": "theorem conjugate_pauli_x : ∀ {ω : ℂ},\n  ω ^ 2 = Complex.I →\n    star ω * ω = 1 →\n      QatlibQuantumCircuits.TRb16.phaseMatrix ω * !![0, 1; 1, 0] *\n          (QatlibQuantumCircuits.TRb16.phaseMatrix ω).conjTranspose =\n        star ω • (QatlibQuantumCircuits.TRb16.phaseMatrix Complex.I * !![0, 1; 1, 0])",
+    "statement_sha256": "3f56e989a6c1ecf0ade2592c7921935349a8f76587bfff6a84b5e03d3f444a49"
+  },
+  "QatlibQuantumCircuits.TRb16.t_square_s": {
+    "file": "QatlibQuantumCircuits/Papers/TRb16/PhasePairs.lean",
+    "module": "QatlibQuantumCircuits.Papers.TRb16.PhasePairs",
+    "note": "If the T phase squares to i, the matrix square is the S phase gate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TRb16"
+      }
+    ],
+    "statement": "theorem t_square_s : ∀ {ω : ℂ},\n  ω ^ 2 = Complex.I → QatlibQuantumCircuits.TRb16.phaseMatrix ω ^ 2 = QatlibQuantumCircuits.TRb16.phaseMatrix Complex.I",
+    "statement_sha256": "4f4c01978f02899ac2b45ab5cd7c01be722b908b36a915843a108eb41c43e43e"
   },
   "QatlibQuantumCircuits.TensorEncode20.compress_tensor": {
     "file": "QatlibQuantumCircuits/Papers/TensorEncode20/Compression.lean",

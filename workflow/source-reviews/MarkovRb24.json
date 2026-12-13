@@ -1,0 +1,81 @@
+{
+  "paper_id": "MarkovRb24",
+  "source_sha256": "90199f8622eadbf54e86f3618260301e11052b601d8c466bf7e066ee8466e262",
+  "library_commit": "9f044dff610e898006283e49d21998ae3d13ba65",
+  "consumer": "verification/Batch37Consumer.lean",
+  "source_version": "2305.04704v2",
+  "dimensions": {
+    "math": {
+      "target": "Under the relevant twirling and noise assumptions, averaging over additional circuit operations reduces the variance of sequence fidelities. The source analyzes the operational effects of suppression, variance, correlated models, and resources for performing the twirls.",
+      "boundary": "Result 2, Eqs. (10)–(11), variance under conditional averaging. For any finite normalized nonnegative weights, the square of the centered conditional average is bounded by the conditional average of centered squares. A finite nonnegative outside distribution preserves the conditional comparison about the common center. Showing that physical Pauli-twirled sequences yield these conditional readouts remains open. Results 1–3 and deployment, dynamic decoupling and memory. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.MarkovRb24.conditional_average_sq_le": {
+              "coverage": "restricted",
+              "note": "For any finite normalized nonnegative weights, the square of the centered conditional average is bounded by the conditional average of centered squares."
+            },
+            "QatlibQuantumCircuits.MarkovRb24.variance_averaging_le": {
+              "coverage": "restricted",
+              "note": "A finite nonnegative outside distribution preserves the conditional comparison about the common center. Showing that physical Pauli-twirled sequences yield these conditional readouts remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source analyzes the operational effects of suppression, variance, correlated models, and resources for performing the twirls.",
+      "boundary": "Results 1–3 and deployment, dynamic decoupling and memory. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Under the relevant twirling and noise assumptions, averaging over additional circuit operations reduces the variance of sequence fidelities. The source analyzes the operational effects of suppression, variance, correlated models, and resources for performing the twirls.",
+      "boundary": "Result 2, Eqs. (10)–(11), variance under conditional averaging. For any finite normalized nonnegative weights, the square of the centered conditional average is bounded by the conditional average of centered squares. A finite nonnegative outside distribution preserves the conditional comparison about the common center. Showing that physical Pauli-twirled sequences yield these conditional readouts remains open. Results 1–3 and deployment, dynamic decoupling and memory. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.MarkovRb24.conditional_average_sq_le": {
+              "coverage": "restricted",
+              "note": "For any finite normalized nonnegative weights, the square of the centered conditional average is bounded by the conditional average of centered squares."
+            },
+            "QatlibQuantumCircuits.MarkovRb24.variance_averaging_le": {
+              "coverage": "restricted",
+              "note": "A finite nonnegative outside distribution preserves the conditional comparison about the common center. Showing that physical Pauli-twirled sequences yield these conditional readouts remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source analyzes the operational effects of suppression, variance, correlated models, and resources for performing the twirls.",
+      "boundary": "Results 1–3 and deployment, dynamic decoupling and memory. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
