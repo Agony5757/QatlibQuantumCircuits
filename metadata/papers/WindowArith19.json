@@ -1,0 +1,108 @@
+{
+  "id": "WindowArith19",
+  "cite_key": "WindowArith19",
+  "title": "Windowed quantum arithmetic",
+  "authors": [
+    "Craig Gidney"
+  ],
+  "year": "2019",
+  "arxiv_id": "1905.07682",
+  "summary": "Introduces windowed table lookups to replace individual controlled additions in quantum arithmetic.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1905.07682v1",
+    "version": "v1",
+    "sha256": "a2196cd3a0e39958865dc958cd59a565de49af01f52562911f8bc535d34120a4"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.1, windowed product addition",
+      "statement": "A window obtains a table entry equal to the multiplier times its digit and adds it at the corresponding binary weight.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Table uncomputation, nested lookup and costs",
+      "statement": "The source analyzes implementation costs, lookup cleanup and additional arithmetic applications.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.WindowArith19.addWindows_exact",
+      "claims": [
+        "c001"
+      ],
+      "note": "The list of weighted additions adds precisely the multiplier times the decoded digit word to an arbitrary target."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.WindowArith19.addWindows_modular",
+      "claims": [
+        "c001"
+      ],
+      "note": "In a binary word of fixed width the final wrapped result is the modular product sum."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A window obtains a table entry equal to the multiplier times its digit and adds it at the corresponding binary weight. The source analyzes implementation costs, lookup cleanup and additional arithmetic applications.",
+      "boundary": "§3.1, windowed product addition. The list of weighted additions adds precisely the multiplier times the decoded digit word to an arbitrary target. In a binary word of fixed width the final wrapped result is the modular product sum. Table uncomputation, nested lookup and costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.WindowArith19.addWindows_exact",
+          "coverage": "restricted",
+          "note": "The list of weighted additions adds precisely the multiplier times the decoded digit word to an arbitrary target."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.WindowArith19.addWindows_modular",
+          "coverage": "restricted",
+          "note": "In a binary word of fixed width the final wrapped result is the modular product sum."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source analyzes implementation costs, lookup cleanup and additional arithmetic applications.",
+      "boundary": "Table uncomputation, nested lookup and costs. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A window obtains a table entry equal to the multiplier times its digit and adds it at the corresponding binary weight. The source analyzes implementation costs, lookup cleanup and additional arithmetic applications.",
+      "boundary": "§3.1, windowed product addition. The list of weighted additions adds precisely the multiplier times the decoded digit word to an arbitrary target. In a binary word of fixed width the final wrapped result is the modular product sum. Table uncomputation, nested lookup and costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.WindowArith19.addWindows_exact",
+          "coverage": "restricted",
+          "note": "The list of weighted additions adds precisely the multiplier times the decoded digit word to an arbitrary target."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.WindowArith19.addWindows_modular",
+          "coverage": "restricted",
+          "note": "In a binary word of fixed width the final wrapped result is the modular product sum."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source analyzes implementation costs, lookup cleanup and additional arithmetic applications.",
+      "boundary": "Table uncomputation, nested lookup and costs. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e302a288a8a8033aacf6c14758bfd1947e6e8b37"
+  }
+}

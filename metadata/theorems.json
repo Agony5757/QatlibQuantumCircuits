@@ -1061,6 +1061,38 @@
     "statement": "theorem blockX_mul : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (A B : Matrix I I ℂ),\n  QatlibQuantumCircuits.BlockZxz15.blockX A * QatlibQuantumCircuits.BlockZxz15.blockX B =\n    QatlibQuantumCircuits.BlockZxz15.blockX (A * B)",
     "statement_sha256": "1f23703bb4d26df1b41e8e04e23b312c6b41c8baa5184d0dab3faf1ccd342799"
   },
+  "QatlibQuantumCircuits.BoundedQram24.equal_block_budget": {
+    "file": "QatlibQuantumCircuits/Papers/BoundedQram24/BlockBudget.lean",
+    "module": "QatlibQuantumCircuits.Papers.BoundedQram24.BlockBudget",
+    "note": "For arbitrary nonnegative block count and positive capacity, the scalar formulas for the\ntwo expressions coincide.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BoundedQram24"
+      }
+    ],
+    "statement": "theorem equal_block_budget : ∀ (blocks : ℕ) (capacity : ℝ), 0 < capacity → ↑blocks * √capacity = ↑blocks * capacity / √capacity",
+    "statement_sha256": "687090e4fd2d5f3dc06ba24e2abbc9281ea79a02f399c45e08f6f4b81be09213"
+  },
+  "QatlibQuantumCircuits.BoundedQram24.larger_block_budget": {
+    "file": "QatlibQuantumCircuits/Papers/BoundedQram24/BlockBudget.lean",
+    "module": "QatlibQuantumCircuits.Papers.BoundedQram24.BlockBudget",
+    "note": "For fixed nonnegative total size the budget is monotone decreasing as positive block\ncapacity increases.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BoundedQram24"
+      }
+    ],
+    "statement": "theorem larger_block_budget : ∀ (items small large : ℝ), 0 ≤ items → 0 < small → small ≤ large → items / √large ≤ items / √small",
+    "statement_sha256": "ef8b01e3f6fd72e97f2c38df5fb259b7be7298bfde67bb8a0a273e652304ac51"
+  },
   "QatlibQuantumCircuits.BoxGate23.even_triple_coefficient_zero": {
     "file": "QatlibQuantumCircuits/Papers/BoxGate23/SineReflection.lean",
     "module": "QatlibQuantumCircuits.Papers.BoxGate23.SineReflection",
@@ -2109,6 +2141,54 @@
     "paper_links": [],
     "statement": "theorem wire_permutation_square_eq_one : ∀ {n : ℕ} (e : Qatlib.Concepts.CircuitLang.WireReg.Wire n ≃ Qatlib.Concepts.CircuitLang.WireReg.Wire n),\n  e.symm = e →\n    Qatlib.Concepts.CircuitLang.WirePerm.WirePermGate e * Qatlib.Concepts.CircuitLang.WirePerm.WirePermGate e = 1",
     "statement_sha256": "58f6d7c5c2d81398cdc9758c3adb821eab078a629000d8a023f81a9feb18d990"
+  },
+  "QatlibQuantumCircuits.ConstantAdd25.controlled_t_count": {
+    "file": "QatlibQuantumCircuits/Papers/ConstantAdd25/MajoritySlice.lean",
+    "module": "QatlibQuantumCircuits.Papers.ConstantAdd25.MajoritySlice",
+    "note": "The two stated groups of gates give the controlled T-count formula by exact integer\narithmetic.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ConstantAdd25"
+      }
+    ],
+    "statement": "theorem controlled_t_count : ∀ (width : ℤ), 4 * (width - 2) + 7 * (width - 1) = 11 * width - 15",
+    "statement_sha256": "1fedd1ee9298f163336381d31aebd5a4aa7043ce388cd2b910c43f27d97c96c7"
+  },
+  "QatlibQuantumCircuits.ConstantAdd25.odd_low_bit": {
+    "file": "QatlibQuantumCircuits/Papers/ConstantAdd25/MajoritySlice.lean",
+    "module": "QatlibQuantumCircuits.Papers.ConstantAdd25.MajoritySlice",
+    "note": "For an odd operand the low sum bit complements the input low bit and its carry is the\noriginal bit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ConstantAdd25"
+      }
+    ],
+    "statement": "theorem odd_low_bit : ∀ (b : Bool), (true ^^ b, QatlibQuantumCircuits.ConstantAdd25.majority true b false) = (!b, b)",
+    "statement_sha256": "f2d4daebf145eb5f002a86875a773adbd1a86237d9a58c40d617c7d9645d1988"
+  },
+  "QatlibQuantumCircuits.ConstantAdd25.specialize_majority": {
+    "file": "QatlibQuantumCircuits/Papers/ConstantAdd25/MajoritySlice.lean",
+    "module": "QatlibQuantumCircuits.Papers.ConstantAdd25.MajoritySlice",
+    "note": "The fixed zero and one operand cases give AND and OR respectively on the variable bit and\ncarry.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ConstantAdd25"
+      }
+    ],
+    "statement": "theorem specialize_majority : ∀ (b carry : Bool),\n  QatlibQuantumCircuits.ConstantAdd25.majority false b carry = (b && carry) ∧\n    QatlibQuantumCircuits.ConstantAdd25.majority true b carry = (b || carry)",
+    "statement_sha256": "1f365d977161914341710bb4bd40cc3705fdd71599a1b17c0b0b8676f034ccef"
   },
   "QatlibQuantumCircuits.ContQram20.rotation_preserves_mass": {
     "file": "QatlibQuantumCircuits/Papers/ContQram20/LoadingRotation.lean",
@@ -5277,6 +5357,38 @@
     ],
     "statement": "theorem unitarityDefect_nonneg : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (block : Matrix ι ι ℂ),\n  0 ≤ (QatlibQuantumCircuits.IsingBraid25.unitarityDefect block).re",
     "statement_sha256": "04106a82a6b2e7b2a7088233a1852b592ea1c459dec7b88911bdd1a0474e1977"
+  },
+  "QatlibQuantumCircuits.IsingMaps04.balanced_step_population": {
+    "file": "QatlibQuantumCircuits/Papers/IsingMaps04/MeanPopulation.lean",
+    "module": "QatlibQuantumCircuits.Papers.IsingMaps04.MeanPopulation",
+    "note": "Averaging the two opposite signs of an arbitrary complex step cancels the cross terms.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IsingMaps04"
+      }
+    ],
+    "statement": "theorem balanced_step_population : ∀ (start pulse : ℂ),\n  (Complex.normSq (start + pulse) + Complex.normSq (start - pulse)) / 2 = Complex.normSq start + Complex.normSq pulse",
+    "statement_sha256": "94a849f54b8e57fa442ad61faa7bc3cdba3a0a1608ad0e9d704b0b3c77dc6d9c"
+  },
+  "QatlibQuantumCircuits.IsingMaps04.meanPopulation_exact": {
+    "file": "QatlibQuantumCircuits/Papers/IsingMaps04/MeanPopulation.lean",
+    "module": "QatlibQuantumCircuits.Papers.IsingMaps04.MeanPopulation",
+    "note": "For a finite list of arbitrary pulse amplitudes the exact mean over equiprobable\nindependent signs adds their individual squared norms.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IsingMaps04"
+      }
+    ],
+    "statement": "theorem meanPopulation_exact : ∀ (pulses : List ℂ) (start : ℂ),\n  QatlibQuantumCircuits.IsingMaps04.meanPopulation pulses start =\n    Complex.normSq start + (List.map (⇑Complex.normSq) pulses).sum",
+    "statement_sha256": "14dc385949900aa11dbc69723a6f0571f13b70d9784f58729243760c3a38c357"
   },
   "QatlibQuantumCircuits.IsingRb17.independent_partition": {
     "file": "QatlibQuantumCircuits/Papers/IsingRb17/IndependentSites.lean",
@@ -8894,6 +9006,38 @@
     "statement": "theorem hadamard_sub_twice : ∀ (a b : ℂ),\n  QatlibQuantumCircuits.QuantumChip25.hadamardSub\n      (QatlibQuantumCircuits.QuantumChip25.hadamardSub (QatlibQuantumCircuits.QuantumChip25.qubit a b)) =\n    QatlibQuantumCircuits.QuantumChip25.qubit (2 * a) (2 * b)",
     "statement_sha256": "39f3764465376c5bc75225d0d6eb41fbe37e4e35a3503f27002e53b62a93279e"
   },
+  "QatlibQuantumCircuits.QuantumDict22.extract_of_match": {
+    "file": "QatlibQuantumCircuits/Papers/QuantumDict22/ExtractPair.lean",
+    "module": "QatlibQuantumCircuits.Papers.QuantumDict22.ExtractPair",
+    "note": "When the first matching pair follows an arbitrary prefix of nonmatches, the pair is\nextracted and remaining entries stay in order.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuantumDict22"
+      }
+    ],
+    "statement": "theorem extract_of_match : ∀ {A : Type u_1} {V : Type u_2} [inst : DecidableEq A] (query : A) (value : V) (before suffix : List (A × V)),\n  (∀ e ∈ before, e.1 ≠ query) →\n    QatlibQuantumCircuits.QuantumDict22.extract query (before ++ (query, value) :: suffix) =\n      (some (query, value), before ++ suffix)",
+    "statement_sha256": "8bdca1eeaafe347d35a8cbd3053f28b6d83f6b021066c027c365023ac8a56407"
+  },
+  "QatlibQuantumCircuits.QuantumDict22.extract_of_missing": {
+    "file": "QatlibQuantumCircuits/Papers/QuantumDict22/ExtractPair.lean",
+    "module": "QatlibQuantumCircuits.Papers.QuantumDict22.ExtractPair",
+    "note": "For an arbitrary absent address the abstract extraction has no selected entry and\npreserves the entire list.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuantumDict22"
+      }
+    ],
+    "statement": "theorem extract_of_missing : ∀ {A : Type u_1} {V : Type u_2} [inst : DecidableEq A] (query : A) (entries : List (A × V)),\n  (∀ e ∈ entries, e.1 ≠ query) → QatlibQuantumCircuits.QuantumDict22.extract query entries = (none, entries)",
+    "statement_sha256": "573d39b005195b0d795447c6d9f2957135348e1d2e84c44e4d46641ece545ac2"
+  },
   "QatlibQuantumCircuits.QuantumModel21.positive_sum_kernel": {
     "file": "QatlibQuantumCircuits/Papers/QuantumModel21/PositiveSupport.lean",
     "module": "QatlibQuantumCircuits.Papers.QuantumModel21.PositiveSupport",
@@ -9805,6 +9949,38 @@
     ],
     "statement": "theorem reward_order_iff : ∀ {first second : ℕ → ℕ} {m n : ℕ},\n  first 0 = second 0 →\n    (∑ i ∈ Finset.range m, (↑(first i) - ↑(first (i + 1))) ≤ ∑ i ∈ Finset.range n, (↑(second i) - ↑(second (i + 1))) ↔\n      second n ≤ first m)",
     "statement_sha256": "ad347bb64942cb7a433206eab0137f3c97ca4de425de643c4a57d0a661bb1fd9"
+  },
+  "QatlibQuantumCircuits.RnsAdder24.channel_add": {
+    "file": "QatlibQuantumCircuits/Papers/RnsAdder24/NeighborModuli.lean",
+    "module": "QatlibQuantumCircuits.Papers.RnsAdder24.NeighborModuli",
+    "note": "Reducing both words before adding gives the same exact final residue in each modulus.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RnsAdder24"
+      }
+    ],
+    "statement": "theorem channel_add : ∀ (a b modulus : ℕ), (a % modulus + b % modulus) % modulus = (a + b) % modulus",
+    "statement_sha256": "ec5f917469fee3fb3b63ebbe0667ad9527cfc68cd59e590482174e0e2b6ce5b5"
+  },
+  "QatlibQuantumCircuits.RnsAdder24.neighbor_moduli_coprime": {
+    "file": "QatlibQuantumCircuits/Papers/RnsAdder24/NeighborModuli.lean",
+    "module": "QatlibQuantumCircuits.Papers.RnsAdder24.NeighborModuli",
+    "note": "All three pairwise coprimality predicates hold for every positive bit width.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RnsAdder24"
+      }
+    ],
+    "statement": "theorem neighbor_moduli_coprime : ∀ (n : ℕ), 0 < n → (2 ^ n - 1).Coprime (2 ^ n) ∧ (2 ^ n).Coprime (2 ^ n + 1) ∧ (2 ^ n - 1).Coprime (2 ^ n + 1)",
+    "statement_sha256": "c79eb20e8ef5be5b6e9bac43b2e553fcdd31d0880b322feb30f649c81b2a7379"
   },
   "QatlibQuantumCircuits.RobustMemory12.complementary_flips": {
     "file": "QatlibQuantumCircuits/Papers/RobustMemory12/UniformFlips.lean",
@@ -11422,6 +11598,54 @@
     "statement": "theorem compress_tensor : ∀ {H : Type u_1} {K : Type u_2} {I : Type u_3} {J : Type u_4} {O : Type u_5} {P : Type u_6} [inst : Fintype H]\n  [inst_1 : Fintype K] (U : Matrix H H ℂ) (V : Matrix K K ℂ) (L : Matrix H O ℂ) (R : Matrix H I ℂ) (L' : Matrix K P ℂ)\n  (R' : Matrix K J ℂ),\n  Qatlib.Concepts.Execution.WorkspaceCP.compress (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) L L')\n      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) U V) (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) R R') =\n    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Qatlib.Concepts.Execution.WorkspaceCP.compress L U R)\n      (Qatlib.Concepts.Execution.WorkspaceCP.compress L' V R')",
     "statement_sha256": "ee48bc7fb274a2b5458387ad72f49e1495f3e4ce437f45b7a1beba16690e3ae4"
   },
+  "QatlibQuantumCircuits.TimeBin14.blockade_matched": {
+    "file": "QatlibQuantumCircuits/Papers/TimeBin14/ImpedanceMatch.lean",
+    "module": "QatlibQuantumCircuits.Papers.TimeBin14.ImpedanceMatch",
+    "note": "Substitution of the matching parameter into Eq. (9) gives Eq. (10) for nonnegative control\ncooperativity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimeBin14"
+      }
+    ],
+    "statement": "theorem blockade_matched : ∀ (c : ℝ), 0 ≤ c → 4 / (1 + 1 + 4 * c) ^ 2 = ((1 + 2 * c) ^ 2)⁻¹",
+    "statement_sha256": "d7cc582ddc6d85aa42c7f1237462befc89d11630e98b9ce055aebe83008cc201"
+  },
+  "QatlibQuantumCircuits.TimeBin14.perfect_transmission_iff": {
+    "file": "QatlibQuantumCircuits/Papers/TimeBin14/ImpedanceMatch.lean",
+    "module": "QatlibQuantumCircuits.Papers.TimeBin14.ImpedanceMatch",
+    "note": "Among all nonnegative cooperativity parameters, perfect transmission holds exactly at one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimeBin14"
+      }
+    ],
+    "statement": "theorem perfect_transmission_iff : ∀ (c : ℝ), 0 ≤ c → (QatlibQuantumCircuits.TimeBin14.transmission c = 1 ↔ c = 1)",
+    "statement_sha256": "cdf135b1d2db221d9fb9ce3b6b7e52ee73f1f65a2dce822e4a34715be626745d"
+  },
+  "QatlibQuantumCircuits.TimeBin14.transmission_deficit": {
+    "file": "QatlibQuantumCircuits/Papers/TimeBin14/ImpedanceMatch.lean",
+    "module": "QatlibQuantumCircuits.Papers.TimeBin14.ImpedanceMatch",
+    "note": "The exact deficit is the square of the impedance mismatch divided by the positive squared\ndenominator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TimeBin14"
+      }
+    ],
+    "statement": "theorem transmission_deficit : ∀ (c : ℝ), 0 ≤ c → 1 - QatlibQuantumCircuits.TimeBin14.transmission c = (c - 1) ^ 2 / (1 + c) ^ 2",
+    "statement_sha256": "86816e20e5d6a3b23c7a4982c1cad128cbc75e4644defa3e6ac9e18fbac6291a"
+  },
   "QatlibQuantumCircuits.TokenCnot20.reverse_routing": {
     "file": "QatlibQuantumCircuits/Papers/TokenCnot20/OutputMapping.lean",
     "module": "QatlibQuantumCircuits.Papers.TokenCnot20.OutputMapping",
@@ -12126,6 +12350,38 @@
     "statement": "theorem step_involutive : ∀ (input : QatlibQuantumCircuits.WalkQram20.Node × Bool),\n  QatlibQuantumCircuits.WalkQram20.step (QatlibQuantumCircuits.WalkQram20.step input) = input",
     "statement_sha256": "dbffe26e5dd7249caa950fac73c743069884a11587a6430c5a7ffa8ae0adec0b"
   },
+  "QatlibQuantumCircuits.WalshDvr26.flip_compose": {
+    "file": "QatlibQuantumCircuits/Papers/WalshDvr26/SignedTranslation.lean",
+    "module": "QatlibQuantumCircuits.Papers.WalshDvr26.SignedTranslation",
+    "note": "Two parity-controlled complements combine as the XOR of their control parity bits.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WalshDvr26"
+      }
+    ],
+    "statement": "theorem flip_compose : ∀ (bits : ℕ) (p q : Bool) (word : ZMod (2 ^ bits)),\n  QatlibQuantumCircuits.WalshDvr26.flip bits p (QatlibQuantumCircuits.WalshDvr26.flip bits q word) =\n    QatlibQuantumCircuits.WalshDvr26.flip bits (p ^^ q) word",
+    "statement_sha256": "238dceed214a33afe0ee6c2ccf19a34a7c4cdacbb266de517ad1c870adb6848b"
+  },
+  "QatlibQuantumCircuits.WalshDvr26.parity_signed_translation": {
+    "file": "QatlibQuantumCircuits/Papers/WalshDvr26/SignedTranslation.lean",
+    "module": "QatlibQuantumCircuits.Papers.WalshDvr26.SignedTranslation",
+    "note": "Conjugating a fixed-width translation by the controlled complement gives the exact signed\ntranslation on every word.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WalshDvr26"
+      }
+    ],
+    "statement": "theorem parity_signed_translation : ∀ (bits : ℕ) (parity : Bool) (word amount : ZMod (2 ^ bits)),\n  QatlibQuantumCircuits.WalshDvr26.flip bits parity (QatlibQuantumCircuits.WalshDvr26.flip bits parity word + amount) =\n    word + if parity = true then -amount else amount",
+    "statement_sha256": "d6c79343a4bf064cb917e58b5716bb2e3153dba610d9c19d26644948bb4494c2"
+  },
   "QatlibQuantumCircuits.WalshQram24.character_sq": {
     "file": "QatlibQuantumCircuits/Papers/WalshQram24/XorCharacters.lean",
     "module": "QatlibQuantumCircuits.Papers.WalshQram24.XorCharacters",
@@ -12189,6 +12445,38 @@
     ],
     "statement": "theorem entangle_empty : ∀ {m : ℕ} (p : ℕ) (s : Fin m × ZMod 2), QatlibQuantumCircuits.WelchDiag14.entangle p p s = s",
     "statement_sha256": "003fe1201e54f2f21029fa89c96994856d21986724532971486ed13ef28db0c7"
+  },
+  "QatlibQuantumCircuits.WindowArith19.addWindows_exact": {
+    "file": "QatlibQuantumCircuits/Papers/WindowArith19/ProductWindows.lean",
+    "module": "QatlibQuantumCircuits.Papers.WindowArith19.ProductWindows",
+    "note": "The list of weighted additions adds precisely the multiplier times the decoded digit word\nto an arbitrary target.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WindowArith19"
+      }
+    ],
+    "statement": "theorem addWindows_exact : ∀ (radix : ℕ) (windows : List ℕ) (multiplier target : ℕ),\n  QatlibQuantumCircuits.WindowArith19.addWindows radix windows multiplier target =\n    target + multiplier * QatlibQuantumCircuits.WindowArith19.wordValue radix windows",
+    "statement_sha256": "5d7485288cd7fb8e8feb9ccb37bb1e9b9656710eb5997128c0728cece6f8d86d"
+  },
+  "QatlibQuantumCircuits.WindowArith19.addWindows_modular": {
+    "file": "QatlibQuantumCircuits/Papers/WindowArith19/ProductWindows.lean",
+    "module": "QatlibQuantumCircuits.Papers.WindowArith19.ProductWindows",
+    "note": "In a binary word of fixed width the final wrapped result is the modular product sum.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WindowArith19"
+      }
+    ],
+    "statement": "theorem addWindows_modular : ∀ (bits width : ℕ) (windows : List ℕ) (multiplier target : ℕ),\n  QatlibQuantumCircuits.WindowArith19.addWindows (2 ^ width) windows multiplier target % 2 ^ bits =\n    (target + multiplier * QatlibQuantumCircuits.WindowArith19.wordValue (2 ^ width) windows) % 2 ^ bits",
+    "statement_sha256": "e55fba78724dac60567fa0c3433980d07dac2bc809d2bbbbff60f87023a45f18"
   },
   "QatlibQuantumCircuits.WindowCarry25.merge_phase": {
     "file": "QatlibQuantumCircuits/Papers/WindowCarry25/BlockCarry.lean",

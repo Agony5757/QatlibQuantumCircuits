@@ -1,0 +1,95 @@
+{
+  "paper_id": "BoundedQram24",
+  "source_sha256": "666484aad25c045a5a4c7c9ddcef6584ec32c1f6a1db214be20f47b87c309258",
+  "library_commit": "e302a288a8a8033aacf6c14758bfd1947e6e8b37",
+  "consumer": "verification/Batch51Consumer.lean",
+  "source_version": "2410.15565v1",
+  "dimensions": {
+    "math": {
+      "target": "The number of equal positive-capacity blocks times the square-root cost per block simplifies to the total size divided by the square root of the capacity. The source demonstrates and bounds query complexity in the quantum model with a limited memory, and applies it to further problems.",
+      "boundary": "§3, Lemma 1 proof sketch, scalar block budget. For arbitrary nonnegative block count and positive capacity, the scalar formulas for the two expressions coincide. For fixed nonnegative total size the budget is monotone decreasing as positive block capacity increases. Quantum query algorithms and matching lower bounds. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.BoundedQram24.equal_block_budget": {
+              "coverage": "restricted",
+              "note": "For arbitrary nonnegative block count and positive capacity, the scalar formulas for the two expressions coincide."
+            },
+            "QatlibQuantumCircuits.BoundedQram24.larger_block_budget": {
+              "coverage": "restricted",
+              "note": "For fixed nonnegative total size the budget is monotone decreasing as positive block capacity increases."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The number of equal positive-capacity blocks times the square-root cost per block simplifies to the total size divided by the square root of the capacity. The source demonstrates and bounds query complexity in the quantum model with a limited memory, and applies it to further problems.",
+      "boundary": "§3, Lemma 1 proof sketch, scalar block budget. For arbitrary nonnegative block count and positive capacity, the scalar formulas for the two expressions coincide. For fixed nonnegative total size the budget is monotone decreasing as positive block capacity increases. Quantum query algorithms and matching lower bounds. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.BoundedQram24.equal_block_budget": {
+              "coverage": "restricted",
+              "note": "For arbitrary nonnegative block count and positive capacity, the scalar formulas for the two expressions coincide."
+            },
+            "QatlibQuantumCircuits.BoundedQram24.larger_block_budget": {
+              "coverage": "restricted",
+              "note": "For fixed nonnegative total size the budget is monotone decreasing as positive block capacity increases."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source demonstrates and bounds query complexity in the quantum model with a limited memory, and applies it to further problems.",
+      "boundary": "Quantum query algorithms and matching lower bounds. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The number of equal positive-capacity blocks times the square-root cost per block simplifies to the total size divided by the square root of the capacity. The source demonstrates and bounds query complexity in the quantum model with a limited memory, and applies it to further problems.",
+      "boundary": "§3, Lemma 1 proof sketch, scalar block budget. For arbitrary nonnegative block count and positive capacity, the scalar formulas for the two expressions coincide. For fixed nonnegative total size the budget is monotone decreasing as positive block capacity increases. Quantum query algorithms and matching lower bounds. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.BoundedQram24.equal_block_budget": {
+              "coverage": "restricted",
+              "note": "For arbitrary nonnegative block count and positive capacity, the scalar formulas for the two expressions coincide."
+            },
+            "QatlibQuantumCircuits.BoundedQram24.larger_block_budget": {
+              "coverage": "restricted",
+              "note": "For fixed nonnegative total size the budget is monotone decreasing as positive block capacity increases."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

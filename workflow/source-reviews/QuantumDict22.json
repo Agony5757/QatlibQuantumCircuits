@@ -1,0 +1,81 @@
+{
+  "paper_id": "QuantumDict22",
+  "source_sha256": "e17ad62426df109cffadd1ed181d3edfb9487be004d4b420ef6bdd38be251203",
+  "library_commit": "e302a288a8a8033aacf6c14758bfd1947e6e8b37",
+  "consumer": "verification/Batch51Consumer.lean",
+  "source_version": "2204.13835v1",
+  "dimensions": {
+    "math": {
+      "target": "An addressed pair is extracted when present and the other entries retain their original order. The paper discusses exact reversible sparse dictionary operations, comparison cleanup and resource costs.",
+      "boundary": "§2 and Figs. 1–2, extraction of a matching pair. For an arbitrary absent address the abstract extraction has no selected entry and preserves the entire list. When the first matching pair follows an arbitrary prefix of nonmatches, the pair is extracted and remaining entries stay in order. Sparse reversible circuit and extraction costs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QuantumDict22.extract_of_missing": {
+              "coverage": "restricted",
+              "note": "For an arbitrary absent address the abstract extraction has no selected entry and preserves the entire list."
+            },
+            "QatlibQuantumCircuits.QuantumDict22.extract_of_match": {
+              "coverage": "restricted",
+              "note": "When the first matching pair follows an arbitrary prefix of nonmatches, the pair is extracted and remaining entries stay in order."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper discusses exact reversible sparse dictionary operations, comparison cleanup and resource costs.",
+      "boundary": "Sparse reversible circuit and extraction costs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "An addressed pair is extracted when present and the other entries retain their original order. The paper discusses exact reversible sparse dictionary operations, comparison cleanup and resource costs.",
+      "boundary": "§2 and Figs. 1–2, extraction of a matching pair. For an arbitrary absent address the abstract extraction has no selected entry and preserves the entire list. When the first matching pair follows an arbitrary prefix of nonmatches, the pair is extracted and remaining entries stay in order. Sparse reversible circuit and extraction costs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QuantumDict22.extract_of_missing": {
+              "coverage": "restricted",
+              "note": "For an arbitrary absent address the abstract extraction has no selected entry and preserves the entire list."
+            },
+            "QatlibQuantumCircuits.QuantumDict22.extract_of_match": {
+              "coverage": "restricted",
+              "note": "When the first matching pair follows an arbitrary prefix of nonmatches, the pair is extracted and remaining entries stay in order."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper discusses exact reversible sparse dictionary operations, comparison cleanup and resource costs.",
+      "boundary": "Sparse reversible circuit and extraction costs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

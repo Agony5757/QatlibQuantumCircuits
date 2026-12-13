@@ -1,0 +1,82 @@
+{
+  "paper_id": "TimeBin14",
+  "source_sha256": "b5b7eb819d5e3972ddae414b0f5eb8fd9f6d21cb9a9fba5ea003068a10455360",
+  "library_commit": "e302a288a8a8033aacf6c14758bfd1947e6e8b37",
+  "consumer": "verification/Batch51Consumer.lean",
+  "source_version": "1412.2459v1",
+  "dimensions": {
+    "math": {
+      "target": "The storage efficiency peaks at impedance matching, where the blockade efficiency reduces to a simple scalar expression. The source derives the optical and matter dynamics, synchronization and memory recovery efficiency.",
+      "boundary": "§III, Eqs. (5), (9) and (10), impedance matching. The exact deficit is the square of the impedance mismatch divided by the positive squared denominator. Among all nonnegative cooperativity parameters, perfect transmission holds exactly at one. Substitution of the matching parameter into Eq. (9) gives Eq. (10) for nonnegative control cooperativity. Physical storage, retrieval and multi-time-bin operation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TimeBin14.transmission_deficit": {
+              "coverage": "restricted",
+              "note": "The exact deficit is the square of the impedance mismatch divided by the positive squared denominator."
+            },
+            "QatlibQuantumCircuits.TimeBin14.perfect_transmission_iff": {
+              "coverage": "restricted",
+              "note": "Among all nonnegative cooperativity parameters, perfect transmission holds exactly at one."
+            },
+            "QatlibQuantumCircuits.TimeBin14.blockade_matched": {
+              "coverage": "restricted",
+              "note": "Substitution of the matching parameter into Eq. (9) gives Eq. (10) for nonnegative control cooperativity."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The proposed time-bin memory is analyzed through physical parameters and finite efficiency formulas.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The storage efficiency peaks at impedance matching, where the blockade efficiency reduces to a simple scalar expression. The source derives the optical and matter dynamics, synchronization and memory recovery efficiency.",
+      "boundary": "§III, Eqs. (5), (9) and (10), impedance matching. The exact deficit is the square of the impedance mismatch divided by the positive squared denominator. Among all nonnegative cooperativity parameters, perfect transmission holds exactly at one. Substitution of the matching parameter into Eq. (9) gives Eq. (10) for nonnegative control cooperativity. Physical storage, retrieval and multi-time-bin operation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TimeBin14.transmission_deficit": {
+              "coverage": "restricted",
+              "note": "The exact deficit is the square of the impedance mismatch divided by the positive squared denominator."
+            },
+            "QatlibQuantumCircuits.TimeBin14.perfect_transmission_iff": {
+              "coverage": "restricted",
+              "note": "Among all nonnegative cooperativity parameters, perfect transmission holds exactly at one."
+            },
+            "QatlibQuantumCircuits.TimeBin14.blockade_matched": {
+              "coverage": "restricted",
+              "note": "Substitution of the matching parameter into Eq. (9) gives Eq. (10) for nonnegative control cooperativity."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source derives the optical and matter dynamics, synchronization and memory recovery efficiency.",
+      "boundary": "Physical storage, retrieval and multi-time-bin operation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

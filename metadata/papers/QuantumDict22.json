@@ -1,0 +1,108 @@
+{
+  "id": "QuantumDict22",
+  "cite_key": "QuantumDict22",
+  "title": "Quantum Dictionaries without QRAM",
+  "authors": [
+    "Craig Gidney"
+  ],
+  "year": "2022",
+  "arxiv_id": "2204.13835",
+  "summary": "Implements bounded sparse quantum dictionaries by moving an addressed pair into an external register.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2204.13835v1",
+    "version": "v1",
+    "sha256": "e17ad62426df109cffadd1ed181d3edfb9487be004d4b420ef6bdd38be251203"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2 and Figs. 1–2, extraction of a matching pair",
+      "statement": "An addressed pair is extracted when present and the other entries retain their original order.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sparse reversible circuit and extraction costs",
+      "statement": "The paper discusses exact reversible sparse dictionary operations, comparison cleanup and resource costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.QuantumDict22.extract_of_missing",
+      "claims": [
+        "c001"
+      ],
+      "note": "For an arbitrary absent address the abstract extraction has no selected entry and preserves the entire list."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.QuantumDict22.extract_of_match",
+      "claims": [
+        "c001"
+      ],
+      "note": "When the first matching pair follows an arbitrary prefix of nonmatches, the pair is extracted and remaining entries stay in order."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "An addressed pair is extracted when present and the other entries retain their original order. The paper discusses exact reversible sparse dictionary operations, comparison cleanup and resource costs.",
+      "boundary": "§2 and Figs. 1–2, extraction of a matching pair. For an arbitrary absent address the abstract extraction has no selected entry and preserves the entire list. When the first matching pair follows an arbitrary prefix of nonmatches, the pair is extracted and remaining entries stay in order. Sparse reversible circuit and extraction costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QuantumDict22.extract_of_match",
+          "coverage": "restricted",
+          "note": "When the first matching pair follows an arbitrary prefix of nonmatches, the pair is extracted and remaining entries stay in order."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QuantumDict22.extract_of_missing",
+          "coverage": "restricted",
+          "note": "For an arbitrary absent address the abstract extraction has no selected entry and preserves the entire list."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper discusses exact reversible sparse dictionary operations, comparison cleanup and resource costs.",
+      "boundary": "Sparse reversible circuit and extraction costs. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "An addressed pair is extracted when present and the other entries retain their original order. The paper discusses exact reversible sparse dictionary operations, comparison cleanup and resource costs.",
+      "boundary": "§2 and Figs. 1–2, extraction of a matching pair. For an arbitrary absent address the abstract extraction has no selected entry and preserves the entire list. When the first matching pair follows an arbitrary prefix of nonmatches, the pair is extracted and remaining entries stay in order. Sparse reversible circuit and extraction costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QuantumDict22.extract_of_match",
+          "coverage": "restricted",
+          "note": "When the first matching pair follows an arbitrary prefix of nonmatches, the pair is extracted and remaining entries stay in order."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QuantumDict22.extract_of_missing",
+          "coverage": "restricted",
+          "note": "For an arbitrary absent address the abstract extraction has no selected entry and preserves the entire list."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper discusses exact reversible sparse dictionary operations, comparison cleanup and resource costs.",
+      "boundary": "Sparse reversible circuit and extraction costs. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e302a288a8a8033aacf6c14758bfd1947e6e8b37"
+  }
+}

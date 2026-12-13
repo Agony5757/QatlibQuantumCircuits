@@ -1,0 +1,143 @@
+{
+  "id": "ConstantAdd25",
+  "cite_key": "ConstantAdd25",
+  "title": "New Circuit for Quantum Adder by Constant",
+  "authors": [
+    "Dmytro Fedoriaka"
+  ],
+  "year": "2025",
+  "arxiv_id": "2501.07060",
+  "summary": "Specializes reversible addition to a fixed classical operand and compares ancillary and T resources.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2501.07060v1",
+    "version": "v1",
+    "sha256": "edf36daf4f8c0c76ac1aed4362f1e03bccf72d06b8b7502d744493ea65b30b16"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§3.1 and 3.4, constant-wire carry and controlled gate accounting",
+      "statement": "Fixing the constant operand reduces the majority gate, and the controlled circuit has the displayed T-count calculation.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "In-place circuit schedules and comparative resources",
+      "statement": "The proposed circuits cancel neighboring gates and compare workspace and T counts with common architectures.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ConstantAdd25.specialize_majority",
+      "claims": [
+        "c001"
+      ],
+      "note": "The fixed zero and one operand cases give AND and OR respectively on the variable bit and carry."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ConstantAdd25.odd_low_bit",
+      "claims": [
+        "c001"
+      ],
+      "note": "For an odd operand the low sum bit complements the input low bit and its carry is the original bit."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ConstantAdd25.controlled_t_count",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two stated groups of gates give the controlled T-count formula by exact integer arithmetic."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Fixing the constant operand reduces the majority gate, and the controlled circuit has the displayed T-count calculation. The proposed circuits cancel neighboring gates and compare workspace and T counts with common architectures.",
+      "boundary": "§§3.1 and 3.4, constant-wire carry and controlled gate accounting. The fixed zero and one operand cases give AND and OR respectively on the variable bit and carry. For an odd operand the low sum bit complements the input low bit and its carry is the original bit. The two stated groups of gates give the controlled T-count formula by exact integer arithmetic. In-place circuit schedules and comparative resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ConstantAdd25.controlled_t_count",
+          "coverage": "restricted",
+          "note": "The two stated groups of gates give the controlled T-count formula by exact integer arithmetic."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ConstantAdd25.odd_low_bit",
+          "coverage": "restricted",
+          "note": "For an odd operand the low sum bit complements the input low bit and its carry is the original bit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ConstantAdd25.specialize_majority",
+          "coverage": "restricted",
+          "note": "The fixed zero and one operand cases give AND and OR respectively on the variable bit and carry."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The proposed circuits cancel neighboring gates and compare workspace and T counts with common architectures.",
+      "boundary": "In-place circuit schedules and comparative resources. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Fixing the constant operand reduces the majority gate, and the controlled circuit has the displayed T-count calculation. The proposed circuits cancel neighboring gates and compare workspace and T counts with common architectures.",
+      "boundary": "§§3.1 and 3.4, constant-wire carry and controlled gate accounting. The fixed zero and one operand cases give AND and OR respectively on the variable bit and carry. For an odd operand the low sum bit complements the input low bit and its carry is the original bit. The two stated groups of gates give the controlled T-count formula by exact integer arithmetic. In-place circuit schedules and comparative resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ConstantAdd25.controlled_t_count",
+          "coverage": "restricted",
+          "note": "The two stated groups of gates give the controlled T-count formula by exact integer arithmetic."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ConstantAdd25.odd_low_bit",
+          "coverage": "restricted",
+          "note": "For an odd operand the low sum bit complements the input low bit and its carry is the original bit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ConstantAdd25.specialize_majority",
+          "coverage": "restricted",
+          "note": "The fixed zero and one operand cases give AND and OR respectively on the variable bit and carry."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Fixing the constant operand reduces the majority gate, and the controlled circuit has the displayed T-count calculation. The proposed circuits cancel neighboring gates and compare workspace and T counts with common architectures.",
+      "boundary": "§§3.1 and 3.4, constant-wire carry and controlled gate accounting. The fixed zero and one operand cases give AND and OR respectively on the variable bit and carry. For an odd operand the low sum bit complements the input low bit and its carry is the original bit. The two stated groups of gates give the controlled T-count formula by exact integer arithmetic. In-place circuit schedules and comparative resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ConstantAdd25.controlled_t_count",
+          "coverage": "restricted",
+          "note": "The two stated groups of gates give the controlled T-count formula by exact integer arithmetic."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ConstantAdd25.odd_low_bit",
+          "coverage": "restricted",
+          "note": "For an odd operand the low sum bit complements the input low bit and its carry is the original bit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ConstantAdd25.specialize_majority",
+          "coverage": "restricted",
+          "note": "The fixed zero and one operand cases give AND and OR respectively on the variable bit and carry."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e302a288a8a8033aacf6c14758bfd1947e6e8b37"
+  }
+}

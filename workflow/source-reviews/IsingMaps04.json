@@ -1,0 +1,81 @@
+{
+  "paper_id": "IsingMaps04",
+  "source_sha256": "d736ecb8ee04f5dc956361226b73e6e1b3180d4f749187ea97194ece85dd4af2",
+  "library_commit": "e302a288a8a8033aacf6c14758bfd1947e6e8b37",
+  "consumer": "verification/Batch51Consumer.lean",
+  "source_version": "quant-ph/0403085v1",
+  "dimensions": {
+    "math": {
+      "target": "With random phase, population changes are governed by the cross term in the squared modulus and can accumulate linearly in the mean. The source constructs circuit pulse maps and compares numerical error behavior across register sizes.",
+      "boundary": "§VI C, linear accumulation of population errors. Averaging the two opposite signs of an arbitrary complex step cancels the cross terms. For a finite list of arbitrary pulse amplitudes the exact mean over equiprobable independent signs adds their individual squared norms. Full spin model, pulse synthesis and simulation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.IsingMaps04.balanced_step_population": {
+              "coverage": "restricted",
+              "note": "Averaging the two opposite signs of an arbitrary complex step cancels the cross terms."
+            },
+            "QatlibQuantumCircuits.IsingMaps04.meanPopulation_exact": {
+              "coverage": "restricted",
+              "note": "For a finite list of arbitrary pulse amplitudes the exact mean over equiprobable independent signs adds their individual squared norms."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "With random phase, population changes are governed by the cross term in the squared modulus and can accumulate linearly in the mean. The source constructs circuit pulse maps and compares numerical error behavior across register sizes.",
+      "boundary": "§VI C, linear accumulation of population errors. Averaging the two opposite signs of an arbitrary complex step cancels the cross terms. For a finite list of arbitrary pulse amplitudes the exact mean over equiprobable independent signs adds their individual squared norms. Full spin model, pulse synthesis and simulation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.IsingMaps04.balanced_step_population": {
+              "coverage": "restricted",
+              "note": "Averaging the two opposite signs of an arbitrary complex step cancels the cross terms."
+            },
+            "QatlibQuantumCircuits.IsingMaps04.meanPopulation_exact": {
+              "coverage": "restricted",
+              "note": "For a finite list of arbitrary pulse amplitudes the exact mean over equiprobable independent signs adds their individual squared norms."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source constructs circuit pulse maps and compares numerical error behavior across register sizes.",
+      "boundary": "Full spin model, pulse synthesis and simulation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source constructs circuit pulse maps and compares numerical error behavior across register sizes.",
+      "boundary": "Full spin model, pulse synthesis and simulation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

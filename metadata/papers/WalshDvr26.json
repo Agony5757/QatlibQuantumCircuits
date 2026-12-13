@@ -1,0 +1,111 @@
+{
+  "id": "WalshDvr26",
+  "cite_key": "WalshDvr26",
+  "title": "Simulating high-accuracy nuclear motion Hamiltonians using discrete variable representation and Walsh-Hadamard QROM on fault-tolerant quantum computers",
+  "authors": [
+    "Michał Szczepanik",
+    "Ákos Nagy",
+    "Emil Żak"
+  ],
+  "year": "2026",
+  "arxiv_id": "2510.19062",
+  "doi": "10.1088/2058-9565/ae9d1b",
+  "summary": "Uses Walsh–Hadamard QROM to encode structured Hamiltonian functions for quantum algorithms.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2510.19062v2",
+    "version": "v2",
+    "sha256": "1b7ac8cb9a22fe0146f7ef4dff84c5ce26515480edb1343647e91ddf2d7f7db1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§VI D.1, Eqs. (68)–(70), parity-controlled conjugation",
+      "statement": "Complementing a word before and after a fixed translation changes the sign of the translated amount when parity is one.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Walsh synthesis, approximations and circuit resource analysis",
+      "statement": "The source proves transform synthesis and approximation methods and quantifies the cost of the Hamiltonian simulation.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.WalshDvr26.flip_compose",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two parity-controlled complements combine as the XOR of their control parity bits."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.WalshDvr26.parity_signed_translation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Conjugating a fixed-width translation by the controlled complement gives the exact signed translation on every word."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Complementing a word before and after a fixed translation changes the sign of the translated amount when parity is one. The source proves transform synthesis and approximation methods and quantifies the cost of the Hamiltonian simulation.",
+      "boundary": "§VI D.1, Eqs. (68)–(70), parity-controlled conjugation. Two parity-controlled complements combine as the XOR of their control parity bits. Conjugating a fixed-width translation by the controlled complement gives the exact signed translation on every word. Walsh synthesis, approximations and circuit resource analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.WalshDvr26.flip_compose",
+          "coverage": "restricted",
+          "note": "Two parity-controlled complements combine as the XOR of their control parity bits."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.WalshDvr26.parity_signed_translation",
+          "coverage": "restricted",
+          "note": "Conjugating a fixed-width translation by the controlled complement gives the exact signed translation on every word."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source proves transform synthesis and approximation methods and quantifies the cost of the Hamiltonian simulation.",
+      "boundary": "Walsh synthesis, approximations and circuit resource analysis. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Complementing a word before and after a fixed translation changes the sign of the translated amount when parity is one. The source proves transform synthesis and approximation methods and quantifies the cost of the Hamiltonian simulation.",
+      "boundary": "§VI D.1, Eqs. (68)–(70), parity-controlled conjugation. Two parity-controlled complements combine as the XOR of their control parity bits. Conjugating a fixed-width translation by the controlled complement gives the exact signed translation on every word. Walsh synthesis, approximations and circuit resource analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.WalshDvr26.flip_compose",
+          "coverage": "restricted",
+          "note": "Two parity-controlled complements combine as the XOR of their control parity bits."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.WalshDvr26.parity_signed_translation",
+          "coverage": "restricted",
+          "note": "Conjugating a fixed-width translation by the controlled complement gives the exact signed translation on every word."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source proves transform synthesis and approximation methods and quantifies the cost of the Hamiltonian simulation.",
+      "boundary": "Walsh synthesis, approximations and circuit resource analysis. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e302a288a8a8033aacf6c14758bfd1947e6e8b37"
+  }
+}

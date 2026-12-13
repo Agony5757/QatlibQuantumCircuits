@@ -1,0 +1,125 @@
+{
+  "id": "TimeBin14",
+  "cite_key": "TimeBin14",
+  "title": "Multi-qubit time-bin quantum RAM",
+  "authors": [
+    "E. S. Moiseev",
+    "S. A. Moiseev"
+  ],
+  "year": "2014",
+  "arxiv_id": "1412.2459",
+  "doi": "10.1080/09500340.2016.1182222",
+  "summary": "Models a time-bin memory where a control atom switches between transmission into an ensemble and blockade.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1412.2459v1",
+    "version": "v1",
+    "sha256": "b5b7eb819d5e3972ddae414b0f5eb8fd9f6d21cb9a9fba5ea003068a10455360"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III, Eqs. (5), (9) and (10), impedance matching",
+      "statement": "The storage efficiency peaks at impedance matching, where the blockade efficiency reduces to a simple scalar expression.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Physical storage, retrieval and multi-time-bin operation",
+      "statement": "The source derives the optical and matter dynamics, synchronization and memory recovery efficiency.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.TimeBin14.transmission_deficit",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact deficit is the square of the impedance mismatch divided by the positive squared denominator."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.TimeBin14.perfect_transmission_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Among all nonnegative cooperativity parameters, perfect transmission holds exactly at one."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.TimeBin14.blockade_matched",
+      "claims": [
+        "c001"
+      ],
+      "note": "Substitution of the matching parameter into Eq. (9) gives Eq. (10) for nonnegative control cooperativity."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The storage efficiency peaks at impedance matching, where the blockade efficiency reduces to a simple scalar expression. The source derives the optical and matter dynamics, synchronization and memory recovery efficiency.",
+      "boundary": "§III, Eqs. (5), (9) and (10), impedance matching. The exact deficit is the square of the impedance mismatch divided by the positive squared denominator. Among all nonnegative cooperativity parameters, perfect transmission holds exactly at one. Substitution of the matching parameter into Eq. (9) gives Eq. (10) for nonnegative control cooperativity. Physical storage, retrieval and multi-time-bin operation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TimeBin14.blockade_matched",
+          "coverage": "restricted",
+          "note": "Substitution of the matching parameter into Eq. (9) gives Eq. (10) for nonnegative control cooperativity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TimeBin14.perfect_transmission_iff",
+          "coverage": "restricted",
+          "note": "Among all nonnegative cooperativity parameters, perfect transmission holds exactly at one."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TimeBin14.transmission_deficit",
+          "coverage": "restricted",
+          "note": "The exact deficit is the square of the impedance mismatch divided by the positive squared denominator."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The proposed time-bin memory is analyzed through physical parameters and finite efficiency formulas."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The storage efficiency peaks at impedance matching, where the blockade efficiency reduces to a simple scalar expression. The source derives the optical and matter dynamics, synchronization and memory recovery efficiency.",
+      "boundary": "§III, Eqs. (5), (9) and (10), impedance matching. The exact deficit is the square of the impedance mismatch divided by the positive squared denominator. Among all nonnegative cooperativity parameters, perfect transmission holds exactly at one. Substitution of the matching parameter into Eq. (9) gives Eq. (10) for nonnegative control cooperativity. Physical storage, retrieval and multi-time-bin operation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TimeBin14.blockade_matched",
+          "coverage": "restricted",
+          "note": "Substitution of the matching parameter into Eq. (9) gives Eq. (10) for nonnegative control cooperativity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TimeBin14.perfect_transmission_iff",
+          "coverage": "restricted",
+          "note": "Among all nonnegative cooperativity parameters, perfect transmission holds exactly at one."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TimeBin14.transmission_deficit",
+          "coverage": "restricted",
+          "note": "The exact deficit is the square of the impedance mismatch divided by the positive squared denominator."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source derives the optical and matter dynamics, synchronization and memory recovery efficiency.",
+      "boundary": "Physical storage, retrieval and multi-time-bin operation. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e302a288a8a8033aacf6c14758bfd1947e6e8b37"
+  }
+}
