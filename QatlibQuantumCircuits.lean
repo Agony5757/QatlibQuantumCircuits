@@ -10,6 +10,7 @@ public import QatlibQuantumCircuits.Papers.ActiveQram18.AddressCount
 public import QatlibQuantumCircuits.Papers.AdaptiveComp22.FidelityGap
 public import QatlibQuantumCircuits.Papers.AdaptiveQprc23.OneBitInverse
 public import QatlibQuantumCircuits.Papers.AdaptiveQrom20.BoundAggregation
+public import QatlibQuantumCircuits.Papers.AdaptiveTree24.PauliSupport
 public import QatlibQuantumCircuits.Papers.AdderAutoenc18.RetainedDecode
 public import QatlibQuantumCircuits.Papers.AdderWalk21.CyclicShift
 public import QatlibQuantumCircuits.Papers.AdvEquiv21.UnitaryMiter
@@ -73,6 +74,7 @@ public import QatlibQuantumCircuits.Papers.CoherentEuler22.PhaseOffsets
 public import QatlibQuantumCircuits.Papers.CoherentRb21.AverageBranch
 public import QatlibQuantumCircuits.Papers.CoherentStart22.PhaseRelaxation
 public import QatlibQuantumCircuits.Papers.CoherentState18.PurityCertificate
+public import QatlibQuantumCircuits.Papers.CommuteMap19.SharedCnot
 public import QatlibQuantumCircuits.Papers.CompactRb21.NearbyPowers
 public import QatlibQuantumCircuits.Papers.CompileTrade25.LatencyThreshold
 public import QatlibQuantumCircuits.Papers.ComplexBbr26.RotationSplit
@@ -113,6 +115,7 @@ public import QatlibQuantumCircuits.Papers.DirtyT18.DirtyLinear
 public import QatlibQuantumCircuits.Papers.DistribSynth25.ProbabilityRank
 public import QatlibQuantumCircuits.Papers.DraperCla04.WordArithmetic
 public import QatlibQuantumCircuits.Papers.DriftRb15.MixedDecay
+public import QatlibQuantumCircuits.Papers.Duostra24.OccupiedPath
 public import QatlibQuantumCircuits.Papers.DynCorrRb19.SharedWalk
 public import QatlibQuantumCircuits.Papers.DynamicAz25.BranchCorrection
 public import QatlibQuantumCircuits.Papers.DynamicEquiv21.EnsembleComposition
@@ -225,6 +228,7 @@ public import QatlibQuantumCircuits.Papers.MultiMode25.SignedColumns
 public import QatlibQuantumCircuits.Papers.MultiPhase24.SubsetParities
 public import QatlibQuantumCircuits.Papers.MultiQubitRb12.InterleavedRate
 public import QatlibQuantumCircuits.Papers.MultiQudit15.ControlledZ
+public import QatlibQuantumCircuits.Papers.Muqut19.ActivationConstraints
 public import QatlibQuantumCircuits.Papers.NativeQram23.SwapPhases
 public import QatlibQuantumCircuits.Papers.NearOptimal18.HadamardEuler
 public import QatlibQuantumCircuits.Papers.NeuralPhase25.SquaredMean
@@ -273,6 +277,7 @@ public import QatlibQuantumCircuits.Papers.PhaseFreeCss22.SubspaceState
 public import QatlibQuantumCircuits.Papers.PhaseGrid26.ExactGridFusion
 public import QatlibQuantumCircuits.Papers.PhononRouter24.Interferometer
 public import QatlibQuantumCircuits.Papers.PivotReal14.PivotNeighborhood
+public import QatlibQuantumCircuits.Papers.Placement08.CouplingTime
 public import QatlibQuantumCircuits.Papers.PlateauZx22.PhaseMoments
 public import QatlibQuantumCircuits.Papers.PolyQram24.AddressPolynomial
 public import QatlibQuantumCircuits.Papers.PracticalRL24.CurriculumWitness
@@ -369,6 +374,7 @@ public import QatlibQuantumCircuits.Papers.StabilizerRb21.GroupVerification
 public import QatlibQuantumCircuits.Papers.StabilizerZx14.GraphStabilizer
 public import QatlibQuantumCircuits.Papers.StateTransfer16.PolarizationPopulations
 public import QatlibQuantumCircuits.Papers.SteaneRc23.CoherentPair
+public import QatlibQuantumCircuits.Papers.Subarch23.EmbeddedRoutes
 public import QatlibQuantumCircuits.Papers.Superconduct21.VariationMixtures
 public import QatlibQuantumCircuits.Papers.SurgeryZx20.SmoothSurgery
 public import QatlibQuantumCircuits.Papers.SwapLightcone24.LaplacianLabels
@@ -382,6 +388,7 @@ public import QatlibQuantumCircuits.Papers.TCount20.PhaseGadget
 public import QatlibQuantumCircuits.Papers.TRb16.PhasePairs
 public import QatlibQuantumCircuits.Papers.TeleportQram25.PhaseDerivative
 public import QatlibQuantumCircuits.Papers.TensorEncode20.Compression
+public import QatlibQuantumCircuits.Papers.TernaryMap20.CompleteTreeCount
 public import QatlibQuantumCircuits.Papers.TimeBin14.ImpedanceMatch
 public import QatlibQuantumCircuits.Papers.ToffoliCost11.PeresAction
 public import QatlibQuantumCircuits.Papers.TokenCnot20.OutputMapping
@@ -401,6 +408,7 @@ public import QatlibQuantumCircuits.Papers.UniversalGate13.PrefixToggle
 public import QatlibQuantumCircuits.Papers.UniversalQram25.CommutingCells
 public import QatlibQuantumCircuits.Papers.UniversalRb22.ContractingRemainder
 public import QatlibQuantumCircuits.Papers.UniversalZx17.LambdaComposition
+public import QatlibQuantumCircuits.Papers.VariAware21.ErrorProduct
 public import QatlibQuantumCircuits.Papers.VariantsUrb24.CenteredPurity
 public import QatlibQuantumCircuits.Papers.VentAdder25.CarryPhase
 public import QatlibQuantumCircuits.Papers.VirtualQram23.PagedAddresses
