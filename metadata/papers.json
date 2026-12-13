@@ -225,6 +225,26 @@
     "title": "Optimal ancilla-free Clifford+T synthesis for general single-qubit unitaries",
     "year": "2025"
   },
+  "ApproxAdder16": {
+    "arxiv_id": "1611.07851",
+    "authors": [
+      "Rui Li",
+      "Unai Alvarez-Rodriguez",
+      "Lucas Lamata",
+      "Enrique Solano"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1515/qmetro-2017-0001",
+    "file": "metadata/papers/ApproxAdder16.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ApproxAdder16.ReducedFidelity"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Approximate Quantum Adders with Genetic Algorithms: An IBM Quantum Experience",
+    "year": "2016"
+  },
   "ApproxDiag24": {
     "arxiv_id": "2412.01869",
     "authors": [
@@ -584,6 +604,44 @@
     "theorems": 2,
     "title": "Causal flow preserving optimisation of quantum circuits in the ZX-calculus",
     "year": "2024"
+  },
+  "CavityQram23": {
+    "arxiv_id": "2310.08288",
+    "authors": [
+      "D. K. Weiss",
+      "Shruti Puri",
+      "S. M. Girvin"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/prxquantum.5.020312",
+    "file": "metadata/papers/CavityQram23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CavityQram23.DualRailSwap"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Quantum random access memory architectures using superconducting cavities",
+    "year": "2023"
+  },
+  "CayleySynth12": {
+    "arxiv_id": "1209.3275",
+    "authors": [
+      "A. C. Ribeiro",
+      "C. M. H. de Figueiredo",
+      "F. L. Marquezino",
+      "L. A. B. Kowada"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/CayleySynth12.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CayleySynth12.WordReachability"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Cayley graphs and analysis of quantum cost for reversible circuit synthesis",
+    "year": "2012"
   },
   "ChannelSk13": {
     "arxiv_id": "1305.2783",
@@ -2601,6 +2659,32 @@
     "title": "Quantum Circuit Equivalence Checking: A Tractable Bridge From Unitary to Hybrid Circuits",
     "year": "2025"
   },
+  "HybridQram23": {
+    "arxiv_id": "2303.05207",
+    "authors": [
+      "Zhao-Yun Chen",
+      "Cheng Xue",
+      "Yun-Jie Wang",
+      "Tai-Ping Sun",
+      "Huan-Yu Liu",
+      "Xi-Ning Zhuang",
+      "Meng-Han Dou",
+      "Tian-Rui Zou",
+      "Yuan Fang",
+      "Yu-Chun Wu",
+      "Guo-Ping Guo"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/HybridQram23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.HybridQram23.BranchSchedule"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Efficient and Error-Resilient Data Access Protocols for a Limited-Sized Quantum Random Access Memory",
+    "year": "2023"
+  },
   "HybridRb20": {
     "arxiv_id": "2011.01585",
     "authors": [
@@ -3560,6 +3644,24 @@
     "title": "Equivalence checking of quantum circuits by nonlocality",
     "year": "2022"
   },
+  "NtcAdder08": {
+    "arxiv_id": "0809.4317",
+    "authors": [
+      "Byung-Soo Choi",
+      "Rodney Van Meter"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1145/2000502.2000504",
+    "file": "metadata/papers/NtcAdder08.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.NtcAdder08.RemoteCnot"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "On the Effect of Quantum Interaction Distance on Quantum Addition Circuits",
+    "year": "2008"
+  },
   "OneQubitZx15": {
     "arxiv_id": "1412.8553",
     "authors": [
@@ -3611,6 +3713,26 @@
     "supplemental_results": 0,
     "theorems": 2,
     "title": "Procedurally Optimised ZX-Diagram Cutting for Efficient T-Decomposition in Classical Simulation",
+    "year": "2024"
+  },
+  "OptToffoli24": {
+    "arxiv_id": "2405.02523",
+    "authors": [
+      "Siyi Wang",
+      "Suman Deb",
+      "Ankit Mondal",
+      "Anupam Chattopadhyay"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1145/3743691",
+    "file": "metadata/papers/OptToffoli24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.OptToffoli24.DependencyCone"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Optimal Toffoli-Depth Quantum Adder",
     "year": "2024"
   },
   "OptimalDepth21": {
@@ -4000,6 +4122,23 @@
     "title": "Analyzing the barren plateau phenomenon in training quantum neural networks with the ZX-calculus",
     "year": "2021"
   },
+  "PolyQram24": {
+    "arxiv_id": "2408.16794",
+    "authors": [
+      "Priyanka Mukhopadhyay"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1038/s41598-025-95283-5",
+    "file": "metadata/papers/PolyQram24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.PolyQram24.AddressPolynomial"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A quantum random access memory (QRAM) using a polynomial encoding of binary strings",
+    "year": "2024"
+  },
   "PracticalRL24": {
     "arxiv_id": "2405.13196",
     "authors": [
@@ -4193,6 +4332,25 @@
     "theorems": 2,
     "title": "Leveraging Randomized Compiling for the QITE Algorithm",
     "year": "2022"
+  },
+  "QramIntro23": {
+    "arxiv_id": "2305.01178",
+    "authors": [
+      "Koustubh Phalak",
+      "Avimita Chatterjee",
+      "Swaroop Ghosh"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.3390/s23177462",
+    "file": "metadata/papers/QramIntro23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QramIntro23.AddressPath"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Quantum Random Access Memory For Dummies",
+    "year": "2023"
   },
   "QramRepair23": {
     "arxiv_id": "2312.17483",

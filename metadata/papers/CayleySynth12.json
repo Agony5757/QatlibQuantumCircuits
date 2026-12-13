@@ -1,0 +1,111 @@
+{
+  "id": "CayleySynth12",
+  "cite_key": "CayleySynth12",
+  "title": "Cayley graphs and analysis of quantum cost for reversible circuit synthesis",
+  "authors": [
+    "A. C. Ribeiro",
+    "C. M. H. de Figueiredo",
+    "F. L. Marquezino",
+    "L. A. B. Kowada"
+  ],
+  "year": "2012",
+  "arxiv_id": "1209.3275",
+  "summary": "Models reversible synthesis as length-limited paths in Cayley graphs.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1209.3275v1",
+    "version": "v1",
+    "sha256": "540a27c0e2c0df331527e3932e18aaaff103a9f0a440f7287151f7582beaeeec"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definitions 1–3, path distances and reversible word lengths",
+      "statement": "Gate words implement paths with the number of generators equal to the path length.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Cayley graph diameters, optimal synthesis and quantum cost",
+      "statement": "The source studies particular reversible gate libraries and proves bounds on diameter, gate counts and circuit synthesis cost.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CayleySynth12.reaches_translate",
+      "claims": [
+        "c001"
+      ],
+      "note": "Left translation preserves length-bounded word reachability for any group and any generating set."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CayleySynth12.reaches_triangle",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concatenating implementation words reaches the composed target with length at most the sum of the input bounds."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Gate words implement paths with the number of generators equal to the path length. The source studies particular reversible gate libraries and proves bounds on diameter, gate counts and circuit synthesis cost.",
+      "boundary": "Definitions 1–3, path distances and reversible word lengths. Left translation preserves length-bounded word reachability for any group and any generating set. Concatenating implementation words reaches the composed target with length at most the sum of the input bounds. Cayley graph diameters, optimal synthesis and quantum cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CayleySynth12.reaches_translate",
+          "coverage": "restricted",
+          "note": "Left translation preserves length-bounded word reachability for any group and any generating set."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CayleySynth12.reaches_triangle",
+          "coverage": "restricted",
+          "note": "Concatenating implementation words reaches the composed target with length at most the sum of the input bounds."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source studies particular reversible gate libraries and proves bounds on diameter, gate counts and circuit synthesis cost.",
+      "boundary": "Cayley graph diameters, optimal synthesis and quantum cost. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Gate words implement paths with the number of generators equal to the path length. The source studies particular reversible gate libraries and proves bounds on diameter, gate counts and circuit synthesis cost.",
+      "boundary": "Definitions 1–3, path distances and reversible word lengths. Left translation preserves length-bounded word reachability for any group and any generating set. Concatenating implementation words reaches the composed target with length at most the sum of the input bounds. Cayley graph diameters, optimal synthesis and quantum cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CayleySynth12.reaches_translate",
+          "coverage": "restricted",
+          "note": "Left translation preserves length-bounded word reachability for any group and any generating set."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CayleySynth12.reaches_triangle",
+          "coverage": "restricted",
+          "note": "Concatenating implementation words reaches the composed target with length at most the sum of the input bounds."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source studies particular reversible gate libraries and proves bounds on diameter, gate counts and circuit synthesis cost.",
+      "boundary": "Cayley graph diameters, optimal synthesis and quantum cost. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d81028a636f1f8eadfe7180dbe6572a565bf1157"
+  }
+}

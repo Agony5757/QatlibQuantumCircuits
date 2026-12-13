@@ -1,0 +1,109 @@
+{
+  "paper_id": "OptToffoli24",
+  "source_sha256": "da3704cfdde49556b0960b441457452cd19588b804251663f49235a27641b82a",
+  "library_commit": "d81028a636f1f8eadfe7180dbe6572a565bf1157",
+  "consumer": "verification/Batch41Consumer.lean",
+  "source_version": "2405.02523v1",
+  "dimensions": {
+    "math": {
+      "target": "Binary carry-composition dependencies grow exponentially with depth and distinguish logarithmic-depth prefix structures. The source compares many full constructions and analyzes optimizing Toffoli depth with the needed auxiliary resources.",
+      "boundary": "Parallel prefix discussion and Sklansky depth comparison. For every binary dependency tree, the number of input occurrences is at most two to its combine depth. A family of balanced dependency trees reaches this capacity at every depth. This proves a binary-tree property and leaves physical Toffoli layer realization open. Sklansky and Ling adder constructions, resource comparison and optimality. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.OptToffoli24.inputs_le_two_pow_depth": {
+              "coverage": "restricted",
+              "note": "For every binary dependency tree, the number of input occurrences is at most two to its combine depth."
+            },
+            "QatlibQuantumCircuits.OptToffoli24.balanced_capacity": {
+              "coverage": "restricted",
+              "note": "A family of balanced dependency trees reaches this capacity at every depth. This proves a binary-tree property and leaves physical Toffoli layer realization open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Binary carry-composition dependencies grow exponentially with depth and distinguish logarithmic-depth prefix structures. The source compares many full constructions and analyzes optimizing Toffoli depth with the needed auxiliary resources.",
+      "boundary": "Parallel prefix discussion and Sklansky depth comparison. For every binary dependency tree, the number of input occurrences is at most two to its combine depth. A family of balanced dependency trees reaches this capacity at every depth. This proves a binary-tree property and leaves physical Toffoli layer realization open. Sklansky and Ling adder constructions, resource comparison and optimality. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.OptToffoli24.inputs_le_two_pow_depth": {
+              "coverage": "restricted",
+              "note": "For every binary dependency tree, the number of input occurrences is at most two to its combine depth."
+            },
+            "QatlibQuantumCircuits.OptToffoli24.balanced_capacity": {
+              "coverage": "restricted",
+              "note": "A family of balanced dependency trees reaches this capacity at every depth. This proves a binary-tree property and leaves physical Toffoli layer realization open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Binary carry-composition dependencies grow exponentially with depth and distinguish logarithmic-depth prefix structures. The source compares many full constructions and analyzes optimizing Toffoli depth with the needed auxiliary resources.",
+      "boundary": "Parallel prefix discussion and Sklansky depth comparison. For every binary dependency tree, the number of input occurrences is at most two to its combine depth. A family of balanced dependency trees reaches this capacity at every depth. This proves a binary-tree property and leaves physical Toffoli layer realization open. Sklansky and Ling adder constructions, resource comparison and optimality. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.OptToffoli24.inputs_le_two_pow_depth": {
+              "coverage": "restricted",
+              "note": "For every binary dependency tree, the number of input occurrences is at most two to its combine depth."
+            },
+            "QatlibQuantumCircuits.OptToffoli24.balanced_capacity": {
+              "coverage": "restricted",
+              "note": "A family of balanced dependency trees reaches this capacity at every depth. This proves a binary-tree property and leaves physical Toffoli layer realization open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Binary carry-composition dependencies grow exponentially with depth and distinguish logarithmic-depth prefix structures. The source compares many full constructions and analyzes optimizing Toffoli depth with the needed auxiliary resources.",
+      "boundary": "Parallel prefix discussion and Sklansky depth comparison. For every binary dependency tree, the number of input occurrences is at most two to its combine depth. A family of balanced dependency trees reaches this capacity at every depth. This proves a binary-tree property and leaves physical Toffoli layer realization open. Sklansky and Ling adder constructions, resource comparison and optimality. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.OptToffoli24.inputs_le_two_pow_depth": {
+              "coverage": "restricted",
+              "note": "For every binary dependency tree, the number of input occurrences is at most two to its combine depth."
+            },
+            "QatlibQuantumCircuits.OptToffoli24.balanced_capacity": {
+              "coverage": "restricted",
+              "note": "A family of balanced dependency trees reaches this capacity at every depth. This proves a binary-tree property and leaves physical Toffoli layer realization open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

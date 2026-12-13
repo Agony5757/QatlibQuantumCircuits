@@ -1,0 +1,109 @@
+{
+  "id": "PolyQram24",
+  "cite_key": "PolyQram24",
+  "title": "A quantum random access memory (QRAM) using a polynomial encoding of binary strings",
+  "authors": [
+    "Priyanka Mukhopadhyay"
+  ],
+  "year": "2024",
+  "arxiv_id": "2408.16794",
+  "doi": "10.1038/s41598-025-95283-5",
+  "summary": "Uses polynomial encoding over Boolean addresses to implement memory access.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2408.16794v2",
+    "version": "v2",
+    "sha256": "aa4ac56d905e5997d61b18a889595718e5299efd684b4d60ca849a58cc09ff86"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, Eqs. (4)–(5) and Lemma 1, address evaluation",
+      "statement": "A product of Boolean address factors is one at the matching address and zero at every other address modulo two.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Polynomial expansion, address circuits and T resource estimates",
+      "statement": "The paper derives weight and circuit representations and compares T depth, complexity and qubit requirements for different data.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.PolyQram24.eval_selector",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact finite product evaluates to the Kronecker selector in the two-element ring."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.PolyQram24.evaluate_table",
+      "claims": [
+        "c001"
+      ],
+      "note": "The sum with an arbitrary two-element table coefficient at each address recovers exactly the queried coefficient."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A product of Boolean address factors is one at the matching address and zero at every other address modulo two. The paper derives weight and circuit representations and compares T depth, complexity and qubit requirements for different data.",
+      "boundary": "§2, Eqs. (4)–(5) and Lemma 1, address evaluation. The exact finite product evaluates to the Kronecker selector in the two-element ring. The sum with an arbitrary two-element table coefficient at each address recovers exactly the queried coefficient. Polynomial expansion, address circuits and T resource estimates. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PolyQram24.eval_selector",
+          "coverage": "restricted",
+          "note": "The exact finite product evaluates to the Kronecker selector in the two-element ring."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PolyQram24.evaluate_table",
+          "coverage": "restricted",
+          "note": "The sum with an arbitrary two-element table coefficient at each address recovers exactly the queried coefficient."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper derives weight and circuit representations and compares T depth, complexity and qubit requirements for different data.",
+      "boundary": "Polynomial expansion, address circuits and T resource estimates. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A product of Boolean address factors is one at the matching address and zero at every other address modulo two. The paper derives weight and circuit representations and compares T depth, complexity and qubit requirements for different data.",
+      "boundary": "§2, Eqs. (4)–(5) and Lemma 1, address evaluation. The exact finite product evaluates to the Kronecker selector in the two-element ring. The sum with an arbitrary two-element table coefficient at each address recovers exactly the queried coefficient. Polynomial expansion, address circuits and T resource estimates. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PolyQram24.eval_selector",
+          "coverage": "restricted",
+          "note": "The exact finite product evaluates to the Kronecker selector in the two-element ring."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PolyQram24.evaluate_table",
+          "coverage": "restricted",
+          "note": "The sum with an arbitrary two-element table coefficient at each address recovers exactly the queried coefficient."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper derives weight and circuit representations and compares T depth, complexity and qubit requirements for different data.",
+      "boundary": "Polynomial expansion, address circuits and T resource estimates. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d81028a636f1f8eadfe7180dbe6572a565bf1157"
+  }
+}

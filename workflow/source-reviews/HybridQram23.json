@@ -1,0 +1,81 @@
+{
+  "paper_id": "HybridQram23",
+  "source_sha256": "198adb50088798448fb05ab6813134582ad432b3aa3c8f9942076e4d0fad7cb1",
+  "library_commit": "d81028a636f1f8eadfe7180dbe6572a565bf1157",
+  "consumer": "verification/Batch41Consumer.lean",
+  "source_version": "2303.05207v2",
+  "dimensions": {
+    "math": {
+      "target": "Distinct high-address stages load their respective entries without changing the other branches. The source realizes word loading and uncomputation, studies limited trees and derives time, noise and resource scaling.",
+      "boundary": "Eqs. (2)–(3) and Fig. 5, separated high- and low-address stages. Any selection absent from a schedule leaves its basis data bit untouched. In an arbitrary duplicate-free schedule, each present basis high label receives exactly the low-address XOR load from its own table row. Full access circuits, parallelism and error scaling. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HybridQram23.absent_branch": {
+              "coverage": "restricted",
+              "note": "Any selection absent from a schedule leaves its basis data bit untouched."
+            },
+            "QatlibQuantumCircuits.HybridQram23.present_branch_once": {
+              "coverage": "restricted",
+              "note": "In an arbitrary duplicate-free schedule, each present basis high label receives exactly the low-address XOR load from its own table row."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source realizes word loading and uncomputation, studies limited trees and derives time, noise and resource scaling.",
+      "boundary": "Full access circuits, parallelism and error scaling. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Distinct high-address stages load their respective entries without changing the other branches. The source realizes word loading and uncomputation, studies limited trees and derives time, noise and resource scaling.",
+      "boundary": "Eqs. (2)–(3) and Fig. 5, separated high- and low-address stages. Any selection absent from a schedule leaves its basis data bit untouched. In an arbitrary duplicate-free schedule, each present basis high label receives exactly the low-address XOR load from its own table row. Full access circuits, parallelism and error scaling. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HybridQram23.absent_branch": {
+              "coverage": "restricted",
+              "note": "Any selection absent from a schedule leaves its basis data bit untouched."
+            },
+            "QatlibQuantumCircuits.HybridQram23.present_branch_once": {
+              "coverage": "restricted",
+              "note": "In an arbitrary duplicate-free schedule, each present basis high label receives exactly the low-address XOR load from its own table row."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source realizes word loading and uncomputation, studies limited trees and derives time, noise and resource scaling.",
+      "boundary": "Full access circuits, parallelism and error scaling. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

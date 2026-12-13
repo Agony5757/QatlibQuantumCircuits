@@ -1,0 +1,111 @@
+{
+  "id": "QramIntro23",
+  "cite_key": "QramIntro23",
+  "title": "Quantum Random Access Memory For Dummies",
+  "authors": [
+    "Koustubh Phalak",
+    "Avimita Chatterjee",
+    "Swaroop Ghosh"
+  ],
+  "year": "2023",
+  "arxiv_id": "2305.01178",
+  "doi": "10.3390/s23177462",
+  "summary": "Surveys quantum random access memory architectures and explains their operation.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2305.01178v1",
+    "version": "v1",
+    "sha256": "f1c6064fb92fddaa6320255d8653f16ad1c9f5a015bbb31301416024652059fc"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Fig. 3 and bucket-brigade address-loading discussion",
+      "statement": "A binary address is sent from most significant to least significant bit and each bit selects a direction in the tree.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Memory architectures, circuits and resource comparisons",
+      "statement": "The survey contrasts logical routing, widths, depths and practical implementation costs across several memory designs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.QramIntro23.route_in_bounds",
+      "claims": [
+        "c001"
+      ],
+      "note": "A finite list of address bits gives a leaf index in the exact range of a full tree of that depth."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.QramIntro23.route_injective_same_width",
+      "claims": [
+        "c001"
+      ],
+      "note": "At fixed address width equal leaf indices force all selected directions to agree."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A binary address is sent from most significant to least significant bit and each bit selects a direction in the tree. The survey contrasts logical routing, widths, depths and practical implementation costs across several memory designs.",
+      "boundary": "Fig. 3 and bucket-brigade address-loading discussion. A finite list of address bits gives a leaf index in the exact range of a full tree of that depth. At fixed address width equal leaf indices force all selected directions to agree. Memory architectures, circuits and resource comparisons. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QramIntro23.route_in_bounds",
+          "coverage": "restricted",
+          "note": "A finite list of address bits gives a leaf index in the exact range of a full tree of that depth."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QramIntro23.route_injective_same_width",
+          "coverage": "restricted",
+          "note": "At fixed address width equal leaf indices force all selected directions to agree."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The survey contrasts logical routing, widths, depths and practical implementation costs across several memory designs.",
+      "boundary": "Memory architectures, circuits and resource comparisons. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A binary address is sent from most significant to least significant bit and each bit selects a direction in the tree. The survey contrasts logical routing, widths, depths and practical implementation costs across several memory designs.",
+      "boundary": "Fig. 3 and bucket-brigade address-loading discussion. A finite list of address bits gives a leaf index in the exact range of a full tree of that depth. At fixed address width equal leaf indices force all selected directions to agree. Memory architectures, circuits and resource comparisons. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QramIntro23.route_in_bounds",
+          "coverage": "restricted",
+          "note": "A finite list of address bits gives a leaf index in the exact range of a full tree of that depth."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QramIntro23.route_injective_same_width",
+          "coverage": "restricted",
+          "note": "At fixed address width equal leaf indices force all selected directions to agree."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The survey contrasts logical routing, widths, depths and practical implementation costs across several memory designs.",
+      "boundary": "Memory architectures, circuits and resource comparisons. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d81028a636f1f8eadfe7180dbe6572a565bf1157"
+  }
+}
