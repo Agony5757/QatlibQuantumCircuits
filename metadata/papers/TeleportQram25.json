@@ -1,0 +1,116 @@
+{
+  "id": "TeleportQram25",
+  "cite_key": "TeleportQram25",
+  "title": "A distillation-teleportation protocol for fault-tolerant QRAM",
+  "authors": [
+    "Alexander M. Dalzell",
+    "András Gilyén",
+    "Connor T. Hann",
+    "Sam McArdle",
+    "Grant Salton",
+    "Quynh T. Nguyen",
+    "Aleksander Kubica",
+    "Fernando G. S. L. Brandão"
+  ],
+  "year": "2025",
+  "arxiv_id": "2505.20265",
+  "doi": "10.1109/focs63196.2025.00008",
+  "summary": "Designs a fault-tolerant phase-query protocol using teleportation and distillation.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2505.20265v1",
+    "version": "v1",
+    "sha256": "59dd8fa9228a151590b4dee52a4d428fc9503a78f923acebcc1fb923a8e84093"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Recursive teleportation corrections for a phase query",
+      "statement": "A basis address shift introduces a phase correction associated with XOR of the original and shifted table values.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Full teleportation protocol and overhead",
+      "statement": "The source derives the correction hierarchy, constructs resource preparation and fault tolerance, and studies run time, error rates and physical costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.TeleportQram25.derivative_correction",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any table and shift, the product of the original and shifted phase signs is precisely the directional Boolean derivative sign."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.TeleportQram25.repeated_direction_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Applying that derivative twice along the same involutive address shift yields zero at every address."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A basis address shift introduces a phase correction associated with XOR of the original and shifted table values. The source derives the correction hierarchy, constructs resource preparation and fault tolerance, and studies run time, error rates and physical costs.",
+      "boundary": "Recursive teleportation corrections for a phase query. For any table and shift, the product of the original and shifted phase signs is precisely the directional Boolean derivative sign. Applying that derivative twice along the same involutive address shift yields zero at every address. Full teleportation protocol and overhead. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TeleportQram25.derivative_correction",
+          "coverage": "restricted",
+          "note": "For any table and shift, the product of the original and shifted phase signs is precisely the directional Boolean derivative sign."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TeleportQram25.repeated_direction_zero",
+          "coverage": "restricted",
+          "note": "Applying that derivative twice along the same involutive address shift yields zero at every address."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source derives the correction hierarchy, constructs resource preparation and fault tolerance, and studies run time, error rates and physical costs.",
+      "boundary": "Full teleportation protocol and overhead. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A basis address shift introduces a phase correction associated with XOR of the original and shifted table values. The source derives the correction hierarchy, constructs resource preparation and fault tolerance, and studies run time, error rates and physical costs.",
+      "boundary": "Recursive teleportation corrections for a phase query. For any table and shift, the product of the original and shifted phase signs is precisely the directional Boolean derivative sign. Applying that derivative twice along the same involutive address shift yields zero at every address. Full teleportation protocol and overhead. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.TeleportQram25.derivative_correction",
+          "coverage": "restricted",
+          "note": "For any table and shift, the product of the original and shifted phase signs is precisely the directional Boolean derivative sign."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.TeleportQram25.repeated_direction_zero",
+          "coverage": "restricted",
+          "note": "Applying that derivative twice along the same involutive address shift yields zero at every address."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source derives the correction hierarchy, constructs resource preparation and fault tolerance, and studies run time, error rates and physical costs.",
+      "boundary": "Full teleportation protocol and overhead. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "91bddb18ac24420b5a3d809f848b709033ba309b"
+  }
+}

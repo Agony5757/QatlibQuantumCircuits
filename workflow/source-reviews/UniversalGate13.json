@@ -1,0 +1,81 @@
+{
+  "paper_id": "UniversalGate13",
+  "source_sha256": "20b5b554477cd336c988a5a38f76cbdea6ca2e4206410d0021c5f3cf01e852bf",
+  "library_commit": "91bddb18ac24420b5a3d809f848b709033ba309b",
+  "consumer": "verification/Batch47Consumer.lean",
+  "source_version": "1306.1254v1",
+  "dimensions": {
+    "math": {
+      "target": "The gate toggles each output based on the conjunction of the earlier input bits in the selected order. The source considers different gate orders, universal reversible libraries and the observed synthesis sizes.",
+      "boundary": "Definition of the G-n gates and Eq. (13), natural-order gate. Reading back original control bits in order exactly undoes the natural-order gate for any bit list and incoming condition. Every output list is obtained from its reconstructed input, including empty lists. Universal library and synthesis cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.UniversalGate13.decode_encode": {
+              "coverage": "restricted",
+              "note": "Reading back original control bits in order exactly undoes the natural-order gate for any bit list and incoming condition."
+            },
+            "QatlibQuantumCircuits.UniversalGate13.encode_decode": {
+              "coverage": "restricted",
+              "note": "Every output list is obtained from its reconstructed input, including empty lists."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source considers different gate orders, universal reversible libraries and the observed synthesis sizes.",
+      "boundary": "Universal library and synthesis cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The gate toggles each output based on the conjunction of the earlier input bits in the selected order. The source considers different gate orders, universal reversible libraries and the observed synthesis sizes.",
+      "boundary": "Definition of the G-n gates and Eq. (13), natural-order gate. Reading back original control bits in order exactly undoes the natural-order gate for any bit list and incoming condition. Every output list is obtained from its reconstructed input, including empty lists. Universal library and synthesis cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.UniversalGate13.decode_encode": {
+              "coverage": "restricted",
+              "note": "Reading back original control bits in order exactly undoes the natural-order gate for any bit list and incoming condition."
+            },
+            "QatlibQuantumCircuits.UniversalGate13.encode_decode": {
+              "coverage": "restricted",
+              "note": "Every output list is obtained from its reconstructed input, including empty lists."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source considers different gate orders, universal reversible libraries and the observed synthesis sizes.",
+      "boundary": "Universal library and synthesis cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

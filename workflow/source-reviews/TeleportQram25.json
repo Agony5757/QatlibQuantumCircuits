@@ -1,0 +1,81 @@
+{
+  "paper_id": "TeleportQram25",
+  "source_sha256": "59dd8fa9228a151590b4dee52a4d428fc9503a78f923acebcc1fb923a8e84093",
+  "library_commit": "91bddb18ac24420b5a3d809f848b709033ba309b",
+  "consumer": "verification/Batch47Consumer.lean",
+  "source_version": "2505.20265v1",
+  "dimensions": {
+    "math": {
+      "target": "A basis address shift introduces a phase correction associated with XOR of the original and shifted table values. The source derives the correction hierarchy, constructs resource preparation and fault tolerance, and studies run time, error rates and physical costs.",
+      "boundary": "Recursive teleportation corrections for a phase query. For any table and shift, the product of the original and shifted phase signs is precisely the directional Boolean derivative sign. Applying that derivative twice along the same involutive address shift yields zero at every address. Full teleportation protocol and overhead. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TeleportQram25.derivative_correction": {
+              "coverage": "restricted",
+              "note": "For any table and shift, the product of the original and shifted phase signs is precisely the directional Boolean derivative sign."
+            },
+            "QatlibQuantumCircuits.TeleportQram25.repeated_direction_zero": {
+              "coverage": "restricted",
+              "note": "Applying that derivative twice along the same involutive address shift yields zero at every address."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source derives the correction hierarchy, constructs resource preparation and fault tolerance, and studies run time, error rates and physical costs.",
+      "boundary": "Full teleportation protocol and overhead. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A basis address shift introduces a phase correction associated with XOR of the original and shifted table values. The source derives the correction hierarchy, constructs resource preparation and fault tolerance, and studies run time, error rates and physical costs.",
+      "boundary": "Recursive teleportation corrections for a phase query. For any table and shift, the product of the original and shifted phase signs is precisely the directional Boolean derivative sign. Applying that derivative twice along the same involutive address shift yields zero at every address. Full teleportation protocol and overhead. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TeleportQram25.derivative_correction": {
+              "coverage": "restricted",
+              "note": "For any table and shift, the product of the original and shifted phase signs is precisely the directional Boolean derivative sign."
+            },
+            "QatlibQuantumCircuits.TeleportQram25.repeated_direction_zero": {
+              "coverage": "restricted",
+              "note": "Applying that derivative twice along the same involutive address shift yields zero at every address."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source derives the correction hierarchy, constructs resource preparation and fault tolerance, and studies run time, error rates and physical costs.",
+      "boundary": "Full teleportation protocol and overhead. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

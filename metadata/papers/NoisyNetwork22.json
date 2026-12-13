@@ -1,0 +1,114 @@
+{
+  "id": "NoisyNetwork22",
+  "cite_key": "NoisyNetwork22",
+  "title": "Resource-efficient simulation of noisy quantum circuits and application to network-enabled QRAM optimization",
+  "authors": [
+    "Luís Bugalho",
+    "Emmanuel Zambrini Cruzeiro",
+    "Kevin C. Chen",
+    "Wenhan Dai",
+    "Dirk Englund",
+    "Yasser Omar"
+  ],
+  "year": "2022",
+  "arxiv_id": "2210.13494",
+  "doi": "10.1038/s41534-023-00773-x",
+  "summary": "Builds resource-efficient noisy circuit simulation for network QRAM.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2210.13494v2",
+    "version": "v2",
+    "sha256": "bbef57ff280b15f8b3499796b5b270e5b20963241170d249b5f66990500d0e75"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Noise channel building blocks and Eq. (12), corner coherence factors",
+      "statement": "Several independent factors multiply the two-branch GHZ coherence in the simulation.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Stochastic network simulation and resource-efficiency analysis",
+      "statement": "The source models distributed gates, GHZ creation and multiple channels and compares simulation and hardware resource requirements.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.NoisyNetwork22.dephase_composition",
+      "claims": [
+        "c001"
+      ],
+      "note": "On a modeled two-label coherence block, sequential reduced dephasing multiplies off-diagonal coefficients while retaining both diagonal entries."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.NoisyNetwork22.dephase_iterated",
+      "claims": [
+        "c001"
+      ],
+      "note": "Identical steps at any finite depth are exactly the dephasing map with the depth power."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Several independent factors multiply the two-branch GHZ coherence in the simulation. The source models distributed gates, GHZ creation and multiple channels and compares simulation and hardware resource requirements.",
+      "boundary": "Noise channel building blocks and Eq. (12), corner coherence factors. On a modeled two-label coherence block, sequential reduced dephasing multiplies off-diagonal coefficients while retaining both diagonal entries. Identical steps at any finite depth are exactly the dephasing map with the depth power. Stochastic network simulation and resource-efficiency analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NoisyNetwork22.dephase_composition",
+          "coverage": "restricted",
+          "note": "On a modeled two-label coherence block, sequential reduced dephasing multiplies off-diagonal coefficients while retaining both diagonal entries."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NoisyNetwork22.dephase_iterated",
+          "coverage": "restricted",
+          "note": "Identical steps at any finite depth are exactly the dephasing map with the depth power."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source models distributed gates, GHZ creation and multiple channels and compares simulation and hardware resource requirements.",
+      "boundary": "Stochastic network simulation and resource-efficiency analysis. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Several independent factors multiply the two-branch GHZ coherence in the simulation. The source models distributed gates, GHZ creation and multiple channels and compares simulation and hardware resource requirements.",
+      "boundary": "Noise channel building blocks and Eq. (12), corner coherence factors. On a modeled two-label coherence block, sequential reduced dephasing multiplies off-diagonal coefficients while retaining both diagonal entries. Identical steps at any finite depth are exactly the dephasing map with the depth power. Stochastic network simulation and resource-efficiency analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NoisyNetwork22.dephase_composition",
+          "coverage": "restricted",
+          "note": "On a modeled two-label coherence block, sequential reduced dephasing multiplies off-diagonal coefficients while retaining both diagonal entries."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NoisyNetwork22.dephase_iterated",
+          "coverage": "restricted",
+          "note": "Identical steps at any finite depth are exactly the dephasing map with the depth power."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source models distributed gates, GHZ creation and multiple channels and compares simulation and hardware resource requirements.",
+      "boundary": "Stochastic network simulation and resource-efficiency analysis. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "91bddb18ac24420b5a3d809f848b709033ba309b"
+  }
+}

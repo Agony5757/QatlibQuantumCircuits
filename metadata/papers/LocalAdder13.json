@@ -1,0 +1,124 @@
+{
+  "id": "LocalAdder13",
+  "cite_key": "LocalAdder13",
+  "title": "Constant-Factor Optimization of Quantum Adders on 2D Quantum Architectures",
+  "authors": [
+    "Mehdi Saeedi",
+    "Alireza Shafaei",
+    "Massoud Pedram"
+  ],
+  "year": "2013",
+  "arxiv_id": "1304.0432",
+  "doi": "10.1007/978-3-642-38986-3_6",
+  "summary": "Improves depth constants for two-dimensional nearest-neighbor addition.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1304.0432v1",
+    "version": "v1",
+    "sha256": "d0d4ebfccec77e12d1a96cf13e634fa762e10b91c8c8ee910b1cc6dc6ce7ea32"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Original and optimized square-root depth expressions",
+      "statement": "The leading depth coefficient of the optimized two-dimensional adder is reduced from 140 to 92.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Gate implementations, geometric schedule and cost",
+      "statement": "The paper optimizes elementary gate blocks and their integration into the spatial addition schedule.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.LocalAdder13.savings",
+      "claims": [
+        "c001"
+      ],
+      "note": "The difference between the two explicit real depth expressions equals 48 times the square root of width plus the offset difference."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.LocalAdder13.strict_improvement",
+      "claims": [
+        "c001"
+      ],
+      "note": "At positive width, when the new offset is at most the old offset the formula gives a strict depth reduction."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The leading depth coefficient of the optimized two-dimensional adder is reduced from 140 to 92. The paper optimizes elementary gate blocks and their integration into the spatial addition schedule.",
+      "boundary": "Original and optimized square-root depth expressions. The difference between the two explicit real depth expressions equals 48 times the square root of width plus the offset difference. At positive width, when the new offset is at most the old offset the formula gives a strict depth reduction. Gate implementations, geometric schedule and cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.LocalAdder13.savings",
+          "coverage": "restricted",
+          "note": "The difference between the two explicit real depth expressions equals 48 times the square root of width plus the offset difference."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.LocalAdder13.strict_improvement",
+          "coverage": "restricted",
+          "note": "At positive width, when the new offset is at most the old offset the formula gives a strict depth reduction."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "The leading depth coefficient of the optimized two-dimensional adder is reduced from 140 to 92. The paper optimizes elementary gate blocks and their integration into the spatial addition schedule.",
+      "boundary": "Original and optimized square-root depth expressions. The difference between the two explicit real depth expressions equals 48 times the square root of width plus the offset difference. At positive width, when the new offset is at most the old offset the formula gives a strict depth reduction. Gate implementations, geometric schedule and cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.LocalAdder13.savings",
+          "coverage": "restricted",
+          "note": "The difference between the two explicit real depth expressions equals 48 times the square root of width plus the offset difference."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.LocalAdder13.strict_improvement",
+          "coverage": "restricted",
+          "note": "At positive width, when the new offset is at most the old offset the formula gives a strict depth reduction."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The paper optimizes elementary gate blocks and their integration into the spatial addition schedule.",
+      "boundary": "Gate implementations, geometric schedule and cost. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The leading depth coefficient of the optimized two-dimensional adder is reduced from 140 to 92. The paper optimizes elementary gate blocks and their integration into the spatial addition schedule.",
+      "boundary": "Original and optimized square-root depth expressions. The difference between the two explicit real depth expressions equals 48 times the square root of width plus the offset difference. At positive width, when the new offset is at most the old offset the formula gives a strict depth reduction. Gate implementations, geometric schedule and cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.LocalAdder13.savings",
+          "coverage": "restricted",
+          "note": "The difference between the two explicit real depth expressions equals 48 times the square root of width plus the offset difference."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.LocalAdder13.strict_improvement",
+          "coverage": "restricted",
+          "note": "At positive width, when the new offset is at most the old offset the formula gives a strict depth reduction."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "91bddb18ac24420b5a3d809f848b709033ba309b"
+  }
+}

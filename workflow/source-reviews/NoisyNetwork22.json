@@ -1,0 +1,81 @@
+{
+  "paper_id": "NoisyNetwork22",
+  "source_sha256": "bbef57ff280b15f8b3499796b5b270e5b20963241170d249b5f66990500d0e75",
+  "library_commit": "91bddb18ac24420b5a3d809f848b709033ba309b",
+  "consumer": "verification/Batch47Consumer.lean",
+  "source_version": "2210.13494v2",
+  "dimensions": {
+    "math": {
+      "target": "Several independent factors multiply the two-branch GHZ coherence in the simulation. The source models distributed gates, GHZ creation and multiple channels and compares simulation and hardware resource requirements.",
+      "boundary": "Noise channel building blocks and Eq. (12), corner coherence factors. On a modeled two-label coherence block, sequential reduced dephasing multiplies off-diagonal coefficients while retaining both diagonal entries. Identical steps at any finite depth are exactly the dephasing map with the depth power. Stochastic network simulation and resource-efficiency analysis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NoisyNetwork22.dephase_composition": {
+              "coverage": "restricted",
+              "note": "On a modeled two-label coherence block, sequential reduced dephasing multiplies off-diagonal coefficients while retaining both diagonal entries."
+            },
+            "QatlibQuantumCircuits.NoisyNetwork22.dephase_iterated": {
+              "coverage": "restricted",
+              "note": "Identical steps at any finite depth are exactly the dephasing map with the depth power."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source models distributed gates, GHZ creation and multiple channels and compares simulation and hardware resource requirements.",
+      "boundary": "Stochastic network simulation and resource-efficiency analysis. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Several independent factors multiply the two-branch GHZ coherence in the simulation. The source models distributed gates, GHZ creation and multiple channels and compares simulation and hardware resource requirements.",
+      "boundary": "Noise channel building blocks and Eq. (12), corner coherence factors. On a modeled two-label coherence block, sequential reduced dephasing multiplies off-diagonal coefficients while retaining both diagonal entries. Identical steps at any finite depth are exactly the dephasing map with the depth power. Stochastic network simulation and resource-efficiency analysis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.NoisyNetwork22.dephase_composition": {
+              "coverage": "restricted",
+              "note": "On a modeled two-label coherence block, sequential reduced dephasing multiplies off-diagonal coefficients while retaining both diagonal entries."
+            },
+            "QatlibQuantumCircuits.NoisyNetwork22.dephase_iterated": {
+              "coverage": "restricted",
+              "note": "Identical steps at any finite depth are exactly the dephasing map with the depth power."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source models distributed gates, GHZ creation and multiple channels and compares simulation and hardware resource requirements.",
+      "boundary": "Stochastic network simulation and resource-efficiency analysis. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
