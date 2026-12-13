@@ -1,0 +1,110 @@
+{
+  "id": "ApproxQram22",
+  "cite_key": "ApproxQram22",
+  "title": "Approximate Quantum Random Access Memory Architectures",
+  "authors": [
+    "Koustubh Phalak",
+    "Junde Li",
+    "Swaroop Ghosh"
+  ],
+  "year": "2022",
+  "arxiv_id": "2210.14804",
+  "summary": "Studies approximate QRAM architectures using machine-learning models and clustered data.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2210.14804v2",
+    "version": "v2",
+    "sha256": "18ce225caa392a5810ddecdcf13a80d477d79d810a6a8176fad34f7191e249be"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Training methodology, Hamming discrepancy and prediction correctness",
+      "statement": "A predicted word is marked correct exactly when its Hamming discrepancy from the stored word is zero.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Approximate architectures, training and cost",
+      "statement": "The source compares circuits and data representations on finite experiments and discusses scaling and resource overhead.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxQram22.hamming_accepts_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "On every finite bit index type the zero-discrepancy criterion agrees with exact equality."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxQram22.incorrect_count_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "On any finite training or evaluation set the number of incorrect word predictions is bounded by the total bit Hamming discrepancy."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A predicted word is marked correct exactly when its Hamming discrepancy from the stored word is zero. The source compares circuits and data representations on finite experiments and discusses scaling and resource overhead.",
+      "boundary": "Training methodology, Hamming discrepancy and prediction correctness. On every finite bit index type the zero-discrepancy criterion agrees with exact equality. On any finite training or evaluation set the number of incorrect word predictions is bounded by the total bit Hamming discrepancy. Approximate architectures, training and cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxQram22.hamming_accepts_iff",
+          "coverage": "restricted",
+          "note": "On every finite bit index type the zero-discrepancy criterion agrees with exact equality."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxQram22.incorrect_count_le",
+          "coverage": "restricted",
+          "note": "On any finite training or evaluation set the number of incorrect word predictions is bounded by the total bit Hamming discrepancy."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source compares circuits and data representations on finite experiments and discusses scaling and resource overhead.",
+      "boundary": "Approximate architectures, training and cost. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A predicted word is marked correct exactly when its Hamming discrepancy from the stored word is zero. The source compares circuits and data representations on finite experiments and discusses scaling and resource overhead.",
+      "boundary": "Training methodology, Hamming discrepancy and prediction correctness. On every finite bit index type the zero-discrepancy criterion agrees with exact equality. On any finite training or evaluation set the number of incorrect word predictions is bounded by the total bit Hamming discrepancy. Approximate architectures, training and cost. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxQram22.hamming_accepts_iff",
+          "coverage": "restricted",
+          "note": "On every finite bit index type the zero-discrepancy criterion agrees with exact equality."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxQram22.incorrect_count_le",
+          "coverage": "restricted",
+          "note": "On any finite training or evaluation set the number of incorrect word predictions is bounded by the total bit Hamming discrepancy."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source compares circuits and data representations on finite experiments and discusses scaling and resource overhead.",
+      "boundary": "Approximate architectures, training and cost. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "4064c5aef0235f471590324b01d55c855e139501"
+  }
+}

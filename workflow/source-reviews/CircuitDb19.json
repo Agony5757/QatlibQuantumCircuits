@@ -1,0 +1,81 @@
+{
+  "paper_id": "CircuitDb19",
+  "source_sha256": "066525d9848b60094e8e7e5b678c5ff6b05f3c390be6d89b524c7196d5e08847",
+  "library_commit": "4064c5aef0235f471590324b01d55c855e139501",
+  "consumer": "verification/Batch44Consumer.lean",
+  "source_version": "1901.02362v1",
+  "dimensions": {
+    "math": {
+      "target": "Postselecting the register one branch weights each orthogonal data label by the square of the sine of its rotation angle. The paper builds the full memory operations, handles encoding of other data kinds and estimates complexity and postselection overhead.",
+      "boundary": "Eq. (9), complementary final register probabilities. The finite sine-square success and cosine-square failure branches sum to the full initial address weight. Any normalized nonnegative weights make the source success mass at most one for any real rotation angles. Exact loading circuit, continuous data and query cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CircuitDb19.branch_mass_sum": {
+              "coverage": "restricted",
+              "note": "The finite sine-square success and cosine-square failure branches sum to the full initial address weight."
+            },
+            "QatlibQuantumCircuits.CircuitDb19.success_le_one": {
+              "coverage": "restricted",
+              "note": "Any normalized nonnegative weights make the source success mass at most one for any real rotation angles."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper builds the full memory operations, handles encoding of other data kinds and estimates complexity and postselection overhead.",
+      "boundary": "Exact loading circuit, continuous data and query cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Postselecting the register one branch weights each orthogonal data label by the square of the sine of its rotation angle. The paper builds the full memory operations, handles encoding of other data kinds and estimates complexity and postselection overhead.",
+      "boundary": "Eq. (9), complementary final register probabilities. The finite sine-square success and cosine-square failure branches sum to the full initial address weight. Any normalized nonnegative weights make the source success mass at most one for any real rotation angles. Exact loading circuit, continuous data and query cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CircuitDb19.branch_mass_sum": {
+              "coverage": "restricted",
+              "note": "The finite sine-square success and cosine-square failure branches sum to the full initial address weight."
+            },
+            "QatlibQuantumCircuits.CircuitDb19.success_le_one": {
+              "coverage": "restricted",
+              "note": "Any normalized nonnegative weights make the source success mass at most one for any real rotation angles."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper builds the full memory operations, handles encoding of other data kinds and estimates complexity and postselection overhead.",
+      "boundary": "Exact loading circuit, continuous data and query cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

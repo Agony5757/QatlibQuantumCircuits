@@ -1,0 +1,148 @@
+{
+  "id": "BucketNoise15",
+  "cite_key": "BucketNoise15",
+  "title": "On the robustness of bucket brigade quantum RAM",
+  "authors": [
+    "Srinivasan Arunachalam",
+    "Vlad Gheorghiu",
+    "Tomas Jochym-O'Connor",
+    "Michele Mosca",
+    "Priyaa Varshinee Srinivasan"
+  ],
+  "year": "2015",
+  "arxiv_id": "1502.03450",
+  "doi": "10.1088/1367-2630/17/12/123010",
+  "summary": "Analyzes fault propagation in bucket-brigade memory and its consequences for quantum oracles.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1502.03450v4",
+    "version": "v4",
+    "sha256": "1335b6df871e707d99e4122f09669646f1772f1e0d36fd68ed2a72be64c6c38b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III A, Eqs. (5)–(8), independent router flips",
+      "statement": "The model assigns distinct right, wrong and absent path probabilities from the sequence of per-step router survival factors.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Faulty oracles, search and physical scaling",
+      "statement": "The source analyzes algorithm-level success and general resource behavior when a memory implements a query oracle.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.BucketNoise15.any_path_formula",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact product for any-path survival equals the base raised to the triangular exponent."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.BucketNoise15.right_path_factor",
+      "claims": [
+        "c001"
+      ],
+      "note": "The additional time-step contributions for right-path survival multiply the any-path expression by one power per address level."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.BucketNoise15.wrong_path_factor",
+      "claims": [
+        "c001"
+      ],
+      "note": "Subtracting the right-path event yields the factored wrong-path probability."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The model assigns distinct right, wrong and absent path probabilities from the sequence of per-step router survival factors. The source analyzes algorithm-level success and general resource behavior when a memory implements a query oracle.",
+      "boundary": "§III A, Eqs. (5)–(8), independent router flips. The exact product for any-path survival equals the base raised to the triangular exponent. The additional time-step contributions for right-path survival multiply the any-path expression by one power per address level. Subtracting the right-path event yields the factored wrong-path probability. Faulty oracles, search and physical scaling. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BucketNoise15.any_path_formula",
+          "coverage": "restricted",
+          "note": "The exact product for any-path survival equals the base raised to the triangular exponent."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.BucketNoise15.right_path_factor",
+          "coverage": "restricted",
+          "note": "The additional time-step contributions for right-path survival multiply the any-path expression by one power per address level."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.BucketNoise15.wrong_path_factor",
+          "coverage": "restricted",
+          "note": "Subtracting the right-path event yields the factored wrong-path probability."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "The model assigns distinct right, wrong and absent path probabilities from the sequence of per-step router survival factors. The source analyzes algorithm-level success and general resource behavior when a memory implements a query oracle.",
+      "boundary": "§III A, Eqs. (5)–(8), independent router flips. The exact product for any-path survival equals the base raised to the triangular exponent. The additional time-step contributions for right-path survival multiply the any-path expression by one power per address level. Subtracting the right-path event yields the factored wrong-path probability. Faulty oracles, search and physical scaling. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BucketNoise15.any_path_formula",
+          "coverage": "restricted",
+          "note": "The exact product for any-path survival equals the base raised to the triangular exponent."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.BucketNoise15.right_path_factor",
+          "coverage": "restricted",
+          "note": "The additional time-step contributions for right-path survival multiply the any-path expression by one power per address level."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.BucketNoise15.wrong_path_factor",
+          "coverage": "restricted",
+          "note": "Subtracting the right-path event yields the factored wrong-path probability."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The model assigns distinct right, wrong and absent path probabilities from the sequence of per-step router survival factors. The source analyzes algorithm-level success and general resource behavior when a memory implements a query oracle.",
+      "boundary": "§III A, Eqs. (5)–(8), independent router flips. The exact product for any-path survival equals the base raised to the triangular exponent. The additional time-step contributions for right-path survival multiply the any-path expression by one power per address level. Subtracting the right-path event yields the factored wrong-path probability. Faulty oracles, search and physical scaling. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.BucketNoise15.any_path_formula",
+          "coverage": "restricted",
+          "note": "The exact product for any-path survival equals the base raised to the triangular exponent."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.BucketNoise15.right_path_factor",
+          "coverage": "restricted",
+          "note": "The additional time-step contributions for right-path survival multiply the any-path expression by one power per address level."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.BucketNoise15.wrong_path_factor",
+          "coverage": "restricted",
+          "note": "Subtracting the right-path event yields the factored wrong-path probability."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source analyzes algorithm-level success and general resource behavior when a memory implements a query oracle.",
+      "boundary": "Faulty oracles, search and physical scaling. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "4064c5aef0235f471590324b01d55c855e139501"
+  }
+}

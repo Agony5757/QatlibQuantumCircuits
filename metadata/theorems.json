@@ -399,6 +399,38 @@
     "statement": "theorem omit_one : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (active : Finset I) (base : I → ℂ),\n  (∀ (i : I), ‖base i‖ = 1) →\n    ∀ (z : ℂ),\n      (QatlibQuantumCircuits.ApproxDiag24.diagonalErrorSq base fun i => base i * if i ∈ active then z else 1) =\n        ↑active.card * (‖1 - z‖ / 2) ^ 2",
     "statement_sha256": "1382d9f2f838151aff849235d90d59f00f2ebf11226ffed649db78f1f6f0b9c1"
   },
+  "QatlibQuantumCircuits.ApproxQram22.hamming_accepts_iff": {
+    "file": "QatlibQuantumCircuits/Papers/ApproxQram22/HammingAccounting.lean",
+    "module": "QatlibQuantumCircuits.Papers.ApproxQram22.HammingAccounting",
+    "note": "Zero Hamming discrepancy agrees with exact word correctness.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ApproxQram22"
+      }
+    ],
+    "statement": "theorem hamming_accepts_iff : ∀ {I : Type u_1} [inst : Fintype I] (pred actual : I → Bool), hammingDist pred actual = 0 ↔ pred = actual",
+    "statement_sha256": "c3bc5f808e6f0d99b8745fbadecd6857d76577df2e82db25a4050d2b72cbadd2"
+  },
+  "QatlibQuantumCircuits.ApproxQram22.incorrect_count_le": {
+    "file": "QatlibQuantumCircuits/Papers/ApproxQram22/HammingAccounting.lean",
+    "module": "QatlibQuantumCircuits.Papers.ApproxQram22.HammingAccounting",
+    "note": "Every incorrectly predicted word contributes at least one bit\nerror. This bounds the number of failures by the total Hamming loss.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ApproxQram22"
+      }
+    ],
+    "statement": "theorem incorrect_count_le : ∀ {S : Type u_1} {I : Type u_2} [inst : Fintype S] [inst_1 : Fintype I] (pred actual : S → I → Bool),\n  (∑ s, if hammingDist (pred s) (actual s) = 0 then 0 else 1) ≤ ∑ s, hammingDist (pred s) (actual s)",
+    "statement_sha256": "43e1cd1aaf3237aecb9ad47d5da0379aab649fa2a207d90089a0f47cc9c87754"
+  },
   "QatlibQuantumCircuits.ApproxRb18.independent_variation_le": {
     "file": "QatlibQuantumCircuits/Papers/ApproxRb18/PrefixVariation.lean",
     "module": "QatlibQuantumCircuits.Papers.ApproxRb18.PrefixVariation",
@@ -869,6 +901,54 @@
     "statement": "theorem two_target_commute : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (g h : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  g.control = h.control → g.target ≠ h.target → h.parity * g.parity = g.parity * h.parity",
     "statement_sha256": "337d0e42935f343b33ff9cffa46297332906534ee38e6fe5d832c97cd082f917"
   },
+  "QatlibQuantumCircuits.BucketNoise15.any_path_formula": {
+    "file": "QatlibQuantumCircuits/Papers/BucketNoise15/PathProbabilities.lean",
+    "module": "QatlibQuantumCircuits.Papers.BucketNoise15.PathProbabilities",
+    "note": "Products of per-step survival reduce to the exponent for any path.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BucketNoise15"
+      }
+    ],
+    "statement": "theorem any_path_formula : ∀ (s : ℝ) (n : ℕ), ∏ k ∈ Finset.range n, s ^ k = s ^ (n * (n - 1) / 2)",
+    "statement_sha256": "cb11ebd36b44ea75b0cf15705194f48fca36b68ebc397ccbdaaae425bdd64baa"
+  },
+  "QatlibQuantumCircuits.BucketNoise15.right_path_factor": {
+    "file": "QatlibQuantumCircuits/Papers/BucketNoise15/PathProbabilities.lean",
+    "module": "QatlibQuantumCircuits.Papers.BucketNoise15.PathProbabilities",
+    "note": "Right-path survival has one additional factor for each address bit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BucketNoise15"
+      }
+    ],
+    "statement": "theorem right_path_factor : ∀ (s : ℝ) (n : ℕ), ∏ k ∈ Finset.range (n + 1), s ^ k = (∏ k ∈ Finset.range n, s ^ k) * s ^ n",
+    "statement_sha256": "7cc284d432154dba1f091ec62f8715e4582e396c1f5c01d6101364809f10ffce"
+  },
+  "QatlibQuantumCircuits.BucketNoise15.wrong_path_factor": {
+    "file": "QatlibQuantumCircuits/Papers/BucketNoise15/PathProbabilities.lean",
+    "module": "QatlibQuantumCircuits.Papers.BucketNoise15.PathProbabilities",
+    "note": "Wrong-path probability is the any-path probability times the\ncomplement of the extra right-path survival factor.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BucketNoise15"
+      }
+    ],
+    "statement": "theorem wrong_path_factor : ∀ (s : ℝ) (n : ℕ), ∏ k ∈ Finset.range n, s ^ k - ∏ k ∈ Finset.range (n + 1), s ^ k = s ^ (n * (n - 1) / 2) * (1 - s ^ n)",
+    "statement_sha256": "e42e5b9182b8c59d9e39f1e2bdaf4c23324b39bb769a1f1b4f00e7298cec3c05"
+  },
   "QatlibQuantumCircuits.BucketQram25.lookup_basis": {
     "file": "QatlibQuantumCircuits/Papers/BucketQram25/LookupBasis.lean",
     "module": "QatlibQuantumCircuits.Papers.BucketQram25.LookupBasis",
@@ -1156,6 +1236,38 @@
     ],
     "statement": "theorem order_two_idempotent : ∀ {A : Type u_1} [inst : Ring A] [inst_1 : Algebra ℂ A] (u : A),\n  u * u = 1 →\n    QatlibQuantumCircuits.CharacterRb21.trivialProjector u * QatlibQuantumCircuits.CharacterRb21.trivialProjector u =\n        QatlibQuantumCircuits.CharacterRb21.trivialProjector u ∧\n      QatlibQuantumCircuits.CharacterRb21.signProjector u * QatlibQuantumCircuits.CharacterRb21.signProjector u =\n        QatlibQuantumCircuits.CharacterRb21.signProjector u",
     "statement_sha256": "474d24381c16c4e93eec678e5c39b196fd8373b58b25bc3d4698788900a6ef82"
+  },
+  "QatlibQuantumCircuits.CircuitDb19.branch_mass_sum": {
+    "file": "QatlibQuantumCircuits/Papers/CircuitDb19/PostselectionMass.lean",
+    "module": "QatlibQuantumCircuits.Papers.CircuitDb19.PostselectionMass",
+    "note": "The two postselection branches partition the original probability mass.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CircuitDb19"
+      }
+    ],
+    "statement": "theorem branch_mass_sum : ∀ {I : Type u_1} [inst : Fintype I] (weight angle : I → ℝ),\n  QatlibQuantumCircuits.CircuitDb19.successMass weight angle +\n      QatlibQuantumCircuits.CircuitDb19.failureMass weight angle =\n    ∑ i, weight i",
+    "statement_sha256": "e9c55526a582d67c64bb04986eab7dea798f5e1cdb9408617d876d3523e5aca3"
+  },
+  "QatlibQuantumCircuits.CircuitDb19.success_le_one": {
+    "file": "QatlibQuantumCircuits/Papers/CircuitDb19/PostselectionMass.lean",
+    "module": "QatlibQuantumCircuits.Papers.CircuitDb19.PostselectionMass",
+    "note": "A normalized nonnegative set of weights gives success probability\nat most one for all rotation angles.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CircuitDb19"
+      }
+    ],
+    "statement": "theorem success_le_one : ∀ {I : Type u_1} [inst : Fintype I] (weight angle : I → ℝ),\n  (∀ (i : I), 0 ≤ weight i) → ∑ i, weight i = 1 → QatlibQuantumCircuits.CircuitDb19.successMass weight angle ≤ 1",
+    "statement_sha256": "38e8f22e444c8729356f6cd132a49bc98a40e31772510e04a9869cff025b14fe"
   },
   "QatlibQuantumCircuits.CircuitRb18.average_centered_overlap": {
     "file": "QatlibQuantumCircuits/Papers/CircuitRb18/CenteredFidelity.lean",
@@ -2558,6 +2670,38 @@
     "statement": "theorem probability_rank_le_of_schmidt_bound : ∀ {X : Type u_1} {Y : Type u_2} {K : Type u_3} [Fintype X] [inst : Fintype Y] [inst_1 : Fintype K] (left : Matrix X K ℂ)\n  (right : Matrix K Y ℂ) (exchanged : ℕ),\n  Fintype.card K ≤ 2 ^ exchanged →\n    (QatlibQuantumCircuits.DistribSynth25.probabilities left right).rank ≤ 2 ^ (2 * exchanged)",
     "statement_sha256": "f7e54394b52b9027f7a3f3f5f2e39d43aa182e6a71cb57bd3ca79f39437d190b"
   },
+  "QatlibQuantumCircuits.DraperCla04.carry_status": {
+    "file": "QatlibQuantumCircuits/Papers/DraperCla04/WordArithmetic.lean",
+    "module": "QatlibQuantumCircuits.Papers.DraperCla04.WordArithmetic",
+    "note": "The three legal single-column cases kill, generate or propagate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DraperCla04"
+      }
+    ],
+    "statement": "theorem carry_status : ∀ (cin : Bool),\n  (QatlibQuantumCircuits.MbqcCla09.Carry.bit false false).apply cin = false ∧\n    (QatlibQuantumCircuits.MbqcCla09.Carry.bit true true).apply cin = true ∧\n      (QatlibQuantumCircuits.MbqcCla09.Carry.bit false true).apply cin = cin ∧\n        (QatlibQuantumCircuits.MbqcCla09.Carry.bit true false).apply cin = cin",
+    "statement_sha256": "9cfbd234d684fb7d9f0ad6c3a9b26fdfbc07d736a38b6199aeba5dce0b807dde"
+  },
+  "QatlibQuantumCircuits.DraperCla04.sum_word_exact": {
+    "file": "QatlibQuantumCircuits/Papers/DraperCla04/WordArithmetic.lean",
+    "module": "QatlibQuantumCircuits.Papers.DraperCla04.WordArithmetic",
+    "note": "For every finite packed operand and arbitrary incoming carry, the\nsum word including its high carry has exactly the input numerical sum.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DraperCla04"
+      }
+    ],
+    "statement": "theorem sum_word_exact : ∀ (columns : List (Bool × Bool)) (cin : Bool),\n  QatlibQuantumCircuits.DraperCla04.sumValue columns cin =\n    QatlibQuantumCircuits.DraperCla04.laneValue Prod.fst columns +\n        QatlibQuantumCircuits.DraperCla04.laneValue Prod.snd columns +\n      cin.toNat",
+    "statement_sha256": "a9c51c125677461994bd48dc89d555265a4056fcd175d922bfca6c12b9959c58"
+  },
   "QatlibQuantumCircuits.DriftRb15.mixture_exceeds_single_rate": {
     "file": "QatlibQuantumCircuits/Papers/DriftRb15/MixedDecay.lean",
     "module": "QatlibQuantumCircuits.Papers.DriftRb15.MixedDecay",
@@ -3022,6 +3166,38 @@
     "statement": "theorem histogram_product : ∀ (a b : Finset ℕ) (limit : ℕ),\n  (∀ i ∈ a, ∀ j ∈ b, i + j < limit) →\n    (∑ e ∈ Finset.range limit, ∑ i ∈ a, ∑ j ∈ b, if i + j = e then 2 ^ e else 0) = (∑ i ∈ a, 2 ^ i) * ∑ j ∈ b, 2 ^ j",
     "statement_sha256": "b4b03e827d40dfa1ee58a53b1b38e2640b43e50920ea488fbce2e9497bb78ff9"
   },
+  "QatlibQuantumCircuits.ExtendedQram24.delayed_frame_cancels": {
+    "file": "QatlibQuantumCircuits/Papers/ExtendedQram24/DelayedXFrame.lean",
+    "module": "QatlibQuantumCircuits.Papers.ExtendedQram24.DelayedXFrame",
+    "note": "Applying the carried frame at the destination recovers the ideal routing.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ExtendedQram24"
+      }
+    ],
+    "statement": "theorem delayed_frame_cancels : ∀ (control source : Bool) (data : Bool × Bool),\n  QatlibQuantumCircuits.ExtendedQram24.flipAt (source ^^ control)\n      (QatlibQuantumCircuits.ExtendedQram24.route control (QatlibQuantumCircuits.ExtendedQram24.flipAt source data)) =\n    QatlibQuantumCircuits.ExtendedQram24.route control data",
+    "statement_sha256": "0eac348ea22d90d81e71fc4e4dd123da5ec9502229654f670664accb5b97f12b"
+  },
+  "QatlibQuantumCircuits.ExtendedQram24.route_x_frame": {
+    "file": "QatlibQuantumCircuits/Papers/ExtendedQram24/DelayedXFrame.lean",
+    "module": "QatlibQuantumCircuits.Papers.ExtendedQram24.DelayedXFrame",
+    "note": "A pending bit flip follows the logical destination wire when moved\nfrom the input to the output side of a controlled swap.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ExtendedQram24"
+      }
+    ],
+    "statement": "theorem route_x_frame : ∀ (control source : Bool) (data : Bool × Bool),\n  QatlibQuantumCircuits.ExtendedQram24.route control (QatlibQuantumCircuits.ExtendedQram24.flipAt source data) =\n    QatlibQuantumCircuits.ExtendedQram24.flipAt (source ^^ control)\n      (QatlibQuantumCircuits.ExtendedQram24.route control data)",
+    "statement_sha256": "73b57055ac7825d882187399737460decb4af8ed59010cd150a976389aac8471"
+  },
   "QatlibQuantumCircuits.Fallback14.expectedCost_closed": {
     "file": "QatlibQuantumCircuits/Papers/Fallback14/ExpectedCost.lean",
     "module": "QatlibQuantumCircuits.Papers.Fallback14.ExpectedCost",
@@ -3037,6 +3213,38 @@
     ],
     "statement": "theorem expectedCost_closed : ∀ (q c f : ℝ),\n  q ≠ 1 → ∀ (n : ℕ), QatlibQuantumCircuits.Fallback14.expectedCost q c f n = c / (1 - q) + q ^ n * (f - c / (1 - q))",
     "statement_sha256": "3df2b58db6521a4598ffd1a2af74ffc80891217cc6f0f74a08814717ada56c9b"
+  },
+  "QatlibQuantumCircuits.FanoutAdder09.clean_fanout": {
+    "file": "QatlibQuantumCircuits/Papers/FanoutAdder09/BasisFanout.lean",
+    "module": "QatlibQuantumCircuits.Papers.FanoutAdder09.BasisFanout",
+    "note": "A clean target register receives a copy of the source on every\nbasis label, while the original control remains available.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FanoutAdder09"
+      }
+    ],
+    "statement": "theorem clean_fanout : ∀ {I : Type u_1} (b : Bool), QatlibQuantumCircuits.FanoutAdder09.fanout (b, fun x => false) = (b, fun x => b)",
+    "statement_sha256": "31f82148075c21ba39c9355ca5348bae15092b2a102c621552f2b3d3765e7943"
+  },
+  "QatlibQuantumCircuits.FanoutAdder09.fanout_involutive": {
+    "file": "QatlibQuantumCircuits/Papers/FanoutAdder09/BasisFanout.lean",
+    "module": "QatlibQuantumCircuits.Papers.FanoutAdder09.BasisFanout",
+    "note": "For arbitrary initial targets, the same fan-out uncomputes the update.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FanoutAdder09"
+      }
+    ],
+    "statement": "theorem fanout_involutive : ∀ {I : Type u_1} (input : Bool × (I → Bool)),\n  QatlibQuantumCircuits.FanoutAdder09.fanout (QatlibQuantumCircuits.FanoutAdder09.fanout input) = input",
+    "statement_sha256": "0970f4476a5eb5cc342800cec1f228a7d0e64e842584859febba6816f955a8a5"
   },
   "QatlibQuantumCircuits.FastEquiv10.reversible_miter_cancel_prefix": {
     "file": "QatlibQuantumCircuits/Papers/FastEquiv10/ReversibleMiter.lean",
@@ -3213,6 +3421,38 @@
     ],
     "statement": "theorem equivalent_at : ∀ {Effect : Type u_1} [inst : Zero Effect] (threshold : ℕ),\n  Equivalence fun first second =>\n    QatlibQuantumCircuits.FaultZx26.BoundedBy threshold first second ∧\n      QatlibQuantumCircuits.FaultZx26.BoundedBy threshold second first",
     "statement_sha256": "b82501c8e0665caffec34612c055ee9026d88ac376ac7d2fc010e8a65b77a0b9"
+  },
+  "QatlibQuantumCircuits.FaultyTowers24.flag_cleanup": {
+    "file": "QatlibQuantumCircuits/Papers/FaultyTowers24/FlagMask.lean",
+    "module": "QatlibQuantumCircuits.Papers.FaultyTowers24.FlagMask",
+    "note": "A bit flag computed from a guard can be uncomputed on the\nnew address whose guard value is still the same.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FaultyTowers24"
+      }
+    ],
+    "statement": "theorem flag_cleanup : ∀ {I : Type u_1} (tested : Finset I) (mask input expected : I → Bool),\n  (∀ k ∈ tested, mask k = false) →\n    have flag := decide (∀ k ∈ tested, input k = expected k);\n    have changed := QatlibQuantumCircuits.FaultyTowers24.flipMasked mask flag input;\n    (flag ^^ decide (∀ k ∈ tested, changed k = expected k)) = false",
+    "statement_sha256": "9eefe67a10ede16537dc8537971458191b6d3864bc8e510cbab3c634fb371dbc"
+  },
+  "QatlibQuantumCircuits.FaultyTowers24.guard_invariant": {
+    "file": "QatlibQuantumCircuits/Papers/FaultyTowers24/FlagMask.lean",
+    "module": "QatlibQuantumCircuits.Papers.FaultyTowers24.FlagMask",
+    "note": "A flagged address flip does not alter the predicate used to compute\nthe flag if every tested bit is outside the flip mask.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FaultyTowers24"
+      }
+    ],
+    "statement": "theorem guard_invariant : ∀ {I : Type u_1} (tested : Finset I) (mask input expected : I → Bool) (flag : Bool),\n  (∀ k ∈ tested, mask k = false) →\n    ((∀ k ∈ tested, QatlibQuantumCircuits.FaultyTowers24.flipMasked mask flag input k = expected k) ↔\n      ∀ k ∈ tested, input k = expected k)",
+    "statement_sha256": "83594a9db4e440b01d386c72ea1d16402585a67b582aac88d3e312428557af10"
   },
   "QatlibQuantumCircuits.FermionJw26.creation_anticommutes": {
     "file": "QatlibQuantumCircuits/Papers/FermionJw26/TwoOrbitalSigns.lean",
@@ -5645,6 +5885,38 @@
     ],
     "statement": "theorem rotation_sign : ∀ (c s : ℂ), Matrix.diagonal ![1, -1] * !![c, -s; s, c] * Matrix.diagonal ![1, -1] = !![c, s; -s, c]",
     "statement_sha256": "7dae5a61fdb8cab161cb2dd36f0fce598b8c8a9d4b404b23d83b1c137205f742"
+  },
+  "QatlibQuantumCircuits.NativeQram23.correct_after": {
+    "file": "QatlibQuantumCircuits/Papers/NativeQram23/SwapPhases.lean",
+    "module": "QatlibQuantumCircuits.Papers.NativeQram23.SwapPhases",
+    "note": "Applying the two local inverse phases in the swapped wire order\nafter iSCZ also gives the phase-free swap.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NativeQram23"
+      }
+    ],
+    "statement": "theorem correct_after : ∀ (a b : Bool),\n  QatlibQuantumCircuits.NativeQram23.nativePhase a b *\n      (QatlibQuantumCircuits.NativeQram23.adjointS b * QatlibQuantumCircuits.NativeQram23.adjointS a) =\n    1",
+    "statement_sha256": "c6a4dcad9e4b2da4dab95b10b36c90ff1beb219f1996bdb2d0a6cef41c211f0e"
+  },
+  "QatlibQuantumCircuits.NativeQram23.correct_before": {
+    "file": "QatlibQuantumCircuits/Papers/NativeQram23/SwapPhases.lean",
+    "module": "QatlibQuantumCircuits.Papers.NativeQram23.SwapPhases",
+    "note": "Applying the two local inverse phases before iSCZ gives exactly the\nphase-free swap on every basis input.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NativeQram23"
+      }
+    ],
+    "statement": "theorem correct_before : ∀ (a b : Bool),\n  QatlibQuantumCircuits.NativeQram23.adjointS a * QatlibQuantumCircuits.NativeQram23.adjointS b *\n      QatlibQuantumCircuits.NativeQram23.nativePhase a b =\n    1",
+    "statement_sha256": "5c64d251dfa6c6a1e2721d7a5ee97e8d97415466e215e9755b95523dca9f5965"
   },
   "QatlibQuantumCircuits.NearOptimal18.hadamard_euler": {
     "file": "QatlibQuantumCircuits/Papers/NearOptimal18/HadamardEuler.lean",

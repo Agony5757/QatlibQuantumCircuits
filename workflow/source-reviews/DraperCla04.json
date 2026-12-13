@@ -1,0 +1,81 @@
+{
+  "paper_id": "DraperCla04",
+  "source_sha256": "30b68cc62c73e5aa6e4d59a6c3cf3c582fb62420f8bde420de142506a2bb11d6",
+  "library_commit": "4064c5aef0235f471590324b01d55c855e139501",
+  "consumer": "verification/Batch44Consumer.lean",
+  "source_version": "quant-ph/0406142v1",
+  "dimensions": {
+    "math": {
+      "target": "Each pair of input bits kills, generates or propagates the incoming carry, and the carry bits determine the exact sum. The paper implements prefix networks with workspace cleanup, derives depth and size and constructs modular variants.",
+      "boundary": "§2.2, carry status and binary output with high carry. The generate and propagate block interface gives all the source's single-bit status actions. For arbitrary finite least-significant-first operand columns, recursively reading the sum and its high carry gives the exact natural-number addition for either initial carry. Quantum parallel lookahead, variants and resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DraperCla04.carry_status": {
+              "coverage": "restricted",
+              "note": "The generate and propagate block interface gives all the source's single-bit status actions."
+            },
+            "QatlibQuantumCircuits.DraperCla04.sum_word_exact": {
+              "coverage": "restricted",
+              "note": "For arbitrary finite least-significant-first operand columns, recursively reading the sum and its high carry gives the exact natural-number addition for either initial carry."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper implements prefix networks with workspace cleanup, derives depth and size and constructs modular variants.",
+      "boundary": "Quantum parallel lookahead, variants and resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Each pair of input bits kills, generates or propagates the incoming carry, and the carry bits determine the exact sum. The paper implements prefix networks with workspace cleanup, derives depth and size and constructs modular variants.",
+      "boundary": "§2.2, carry status and binary output with high carry. The generate and propagate block interface gives all the source's single-bit status actions. For arbitrary finite least-significant-first operand columns, recursively reading the sum and its high carry gives the exact natural-number addition for either initial carry. Quantum parallel lookahead, variants and resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DraperCla04.carry_status": {
+              "coverage": "restricted",
+              "note": "The generate and propagate block interface gives all the source's single-bit status actions."
+            },
+            "QatlibQuantumCircuits.DraperCla04.sum_word_exact": {
+              "coverage": "restricted",
+              "note": "For arbitrary finite least-significant-first operand columns, recursively reading the sum and its high carry gives the exact natural-number addition for either initial carry."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper implements prefix networks with workspace cleanup, derives depth and size and constructs modular variants.",
+      "boundary": "Quantum parallel lookahead, variants and resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

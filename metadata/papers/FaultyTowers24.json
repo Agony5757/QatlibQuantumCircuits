@@ -1,0 +1,112 @@
+{
+  "id": "FaultyTowers24",
+  "cite_key": "FaultyTowers24",
+  "title": "Faulty towers: recovering a functioning quantum random access memory in the presence of defective routers",
+  "authors": [
+    "D. K. Weiss",
+    "Shifan Xu",
+    "Shruti Puri",
+    "Yongshan Ding",
+    "S. M. Girvin"
+  ],
+  "year": "2024",
+  "arxiv_id": "2411.15612",
+  "summary": "Repairs a QRAM with defective routers using classical mappings and quantum flags.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2411.15612v1",
+    "version": "v1",
+    "sha256": "d6b011414a78bc26e7ef4319ade3e5652a5c3a44ccb4c684d02dd24765e7206c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§V B, Figs. 6–8, guards for flag-controlled address masks",
+      "statement": "Flag-conditioned bit flips redirect selected addresses and the flags are uncomputed after rerouting.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Repair algorithms, routing and resource estimates",
+      "statement": "The paper constructs repair mappings and assesses how many usable addresses, ancillary flags and operations they require.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.FaultyTowers24.guard_invariant",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any finite set of tested address bits the equality guard remains unchanged if the flip mask is zero on every tested bit."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.FaultyTowers24.flag_cleanup",
+      "claims": [
+        "c001"
+      ],
+      "note": "The original computed flag XORed with the guard on the changed address is exactly zero under that assumption."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Flag-conditioned bit flips redirect selected addresses and the flags are uncomputed after rerouting. The paper constructs repair mappings and assesses how many usable addresses, ancillary flags and operations they require.",
+      "boundary": "§V B, Figs. 6–8, guards for flag-controlled address masks. For any finite set of tested address bits the equality guard remains unchanged if the flip mask is zero on every tested bit. The original computed flag XORed with the guard on the changed address is exactly zero under that assumption. Repair algorithms, routing and resource estimates. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FaultyTowers24.flag_cleanup",
+          "coverage": "restricted",
+          "note": "The original computed flag XORed with the guard on the changed address is exactly zero under that assumption."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FaultyTowers24.guard_invariant",
+          "coverage": "restricted",
+          "note": "For any finite set of tested address bits the equality guard remains unchanged if the flip mask is zero on every tested bit."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper constructs repair mappings and assesses how many usable addresses, ancillary flags and operations they require.",
+      "boundary": "Repair algorithms, routing and resource estimates. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Flag-conditioned bit flips redirect selected addresses and the flags are uncomputed after rerouting. The paper constructs repair mappings and assesses how many usable addresses, ancillary flags and operations they require.",
+      "boundary": "§V B, Figs. 6–8, guards for flag-controlled address masks. For any finite set of tested address bits the equality guard remains unchanged if the flip mask is zero on every tested bit. The original computed flag XORed with the guard on the changed address is exactly zero under that assumption. Repair algorithms, routing and resource estimates. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.FaultyTowers24.flag_cleanup",
+          "coverage": "restricted",
+          "note": "The original computed flag XORed with the guard on the changed address is exactly zero under that assumption."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.FaultyTowers24.guard_invariant",
+          "coverage": "restricted",
+          "note": "For any finite set of tested address bits the equality guard remains unchanged if the flip mask is zero on every tested bit."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper constructs repair mappings and assesses how many usable addresses, ancillary flags and operations they require.",
+      "boundary": "Repair algorithms, routing and resource estimates. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "4064c5aef0235f471590324b01d55c855e139501"
+  }
+}

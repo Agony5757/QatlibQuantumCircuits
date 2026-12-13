@@ -1,0 +1,81 @@
+{
+  "paper_id": "FaultyTowers24",
+  "source_sha256": "d6b011414a78bc26e7ef4319ade3e5652a5c3a44ccb4c684d02dd24765e7206c",
+  "library_commit": "4064c5aef0235f471590324b01d55c855e139501",
+  "consumer": "verification/Batch44Consumer.lean",
+  "source_version": "2411.15612v1",
+  "dimensions": {
+    "math": {
+      "target": "Flag-conditioned bit flips redirect selected addresses and the flags are uncomputed after rerouting. The paper constructs repair mappings and assesses how many usable addresses, ancillary flags and operations they require.",
+      "boundary": "§V B, Figs. 6–8, guards for flag-controlled address masks. For any finite set of tested address bits the equality guard remains unchanged if the flip mask is zero on every tested bit. The original computed flag XORed with the guard on the changed address is exactly zero under that assumption. Repair algorithms, routing and resource estimates. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FaultyTowers24.guard_invariant": {
+              "coverage": "restricted",
+              "note": "For any finite set of tested address bits the equality guard remains unchanged if the flip mask is zero on every tested bit."
+            },
+            "QatlibQuantumCircuits.FaultyTowers24.flag_cleanup": {
+              "coverage": "restricted",
+              "note": "The original computed flag XORed with the guard on the changed address is exactly zero under that assumption."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper constructs repair mappings and assesses how many usable addresses, ancillary flags and operations they require.",
+      "boundary": "Repair algorithms, routing and resource estimates. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Flag-conditioned bit flips redirect selected addresses and the flags are uncomputed after rerouting. The paper constructs repair mappings and assesses how many usable addresses, ancillary flags and operations they require.",
+      "boundary": "§V B, Figs. 6–8, guards for flag-controlled address masks. For any finite set of tested address bits the equality guard remains unchanged if the flip mask is zero on every tested bit. The original computed flag XORed with the guard on the changed address is exactly zero under that assumption. Repair algorithms, routing and resource estimates. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FaultyTowers24.guard_invariant": {
+              "coverage": "restricted",
+              "note": "For any finite set of tested address bits the equality guard remains unchanged if the flip mask is zero on every tested bit."
+            },
+            "QatlibQuantumCircuits.FaultyTowers24.flag_cleanup": {
+              "coverage": "restricted",
+              "note": "The original computed flag XORed with the guard on the changed address is exactly zero under that assumption."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper constructs repair mappings and assesses how many usable addresses, ancillary flags and operations they require.",
+      "boundary": "Repair algorithms, routing and resource estimates. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
