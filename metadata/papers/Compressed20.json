@@ -1,0 +1,112 @@
+{
+  "id": "Compressed20",
+  "cite_key": "Compressed20",
+  "title": "On the Compressed-Oracle Technique, and Post-Quantum Security of Proofs of Sequential Work",
+  "authors": [
+    "Kai-Min Chung",
+    "Serge Fehr",
+    "Yu-Hsuan Huang",
+    "Tai-Ning Liao"
+  ],
+  "year": "2021",
+  "arxiv_id": "2010.11658",
+  "doi": "10.1007/978-3-030-77886-6_21",
+  "summary": "Studies compressed-oracle transitions and applications to proofs of sequential work.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2010.11658v4",
+    "version": "v4",
+    "sha256": "56d61bc03606feec8d76ec0ee65f1ea3d63e975a1ef4007cf8daeff23efa3fb1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§2 and 5, support size under parallel queries",
+      "statement": "A database of already bounded support can gain at most the number of addresses contacted in each new parallel update.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Coherent compressed database, transition bounds and application",
+      "statement": "The source develops quantum compressed-oracle transitions, deriving probability bounds and applying them to sequential protocols.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.Compressed20.update_support_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "For arbitrary finite old and new supports, when all new entries lie in the old support or the queried addresses the cardinal grows by no more than the queried count."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Compressed20.batched_support_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Iterating a finite list of bounded query sets adds at most the per-batch cap times the number of rounds to the old support."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A database of already bounded support can gain at most the number of addresses contacted in each new parallel update. The source develops quantum compressed-oracle transitions, deriving probability bounds and applying them to sequential protocols.",
+      "boundary": "§§2 and 5, support size under parallel queries. For arbitrary finite old and new supports, when all new entries lie in the old support or the queried addresses the cardinal grows by no more than the queried count. Iterating a finite list of bounded query sets adds at most the per-batch cap times the number of rounds to the old support. Coherent compressed database, transition bounds and application. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Compressed20.batched_support_bound",
+          "coverage": "restricted",
+          "note": "Iterating a finite list of bounded query sets adds at most the per-batch cap times the number of rounds to the old support."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Compressed20.update_support_bound",
+          "coverage": "restricted",
+          "note": "For arbitrary finite old and new supports, when all new entries lie in the old support or the queried addresses the cardinal grows by no more than the queried count."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source develops quantum compressed-oracle transitions, deriving probability bounds and applying them to sequential protocols.",
+      "boundary": "Coherent compressed database, transition bounds and application. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The source develops quantum compressed-oracle transitions, deriving probability bounds and applying them to sequential protocols.",
+      "boundary": "Coherent compressed database, transition bounds and application. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "A database of already bounded support can gain at most the number of addresses contacted in each new parallel update. The source develops quantum compressed-oracle transitions, deriving probability bounds and applying them to sequential protocols.",
+      "boundary": "§§2 and 5, support size under parallel queries. For arbitrary finite old and new supports, when all new entries lie in the old support or the queried addresses the cardinal grows by no more than the queried count. Iterating a finite list of bounded query sets adds at most the per-batch cap times the number of rounds to the old support. Coherent compressed database, transition bounds and application. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Compressed20.batched_support_bound",
+          "coverage": "restricted",
+          "note": "Iterating a finite list of bounded query sets adds at most the per-batch cap times the number of rounds to the old support."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Compressed20.update_support_bound",
+          "coverage": "restricted",
+          "note": "For arbitrary finite old and new supports, when all new entries lie in the old support or the queried addresses the cardinal grows by no more than the queried count."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9677be7234d2cdcf823ad9b6fd114905b4aa9dea"
+  }
+}

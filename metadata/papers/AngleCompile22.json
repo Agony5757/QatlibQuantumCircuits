@@ -1,0 +1,112 @@
+{
+  "id": "AngleCompile22",
+  "cite_key": "AngleCompile22",
+  "title": "Automated Quantum Memory Compilation with Improved Dynamic Range",
+  "authors": [
+    "Aviraj Sinha",
+    "Elena R. Henderson",
+    "Jessie M. Henderson",
+    "Mitchell A. Thornton"
+  ],
+  "year": "2022",
+  "arxiv_id": "2211.09860",
+  "doi": "10.1109/QCS56647.2022.00008",
+  "summary": "Compiles quantum memory using angle-based encodings with a significand and an exponent.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2211.09860v1",
+    "version": "v1",
+    "sha256": "b45e1d90caa5b8edfa81d06030582b0dc73421b3c11c01b542a2323e9068476b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III B.2, fixed-point significand hidden bit",
+      "statement": "A leading one known from normalization can be encoded implicitly while keeping the low bits available for precision.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Exponent interpretation and complete memory synthesis",
+      "statement": "The source optimizes memory implementation and discusses angle precision, reads and circuit hardware resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.AngleCompile22.hidden_bit_roundtrip",
+      "claims": [
+        "c001"
+      ],
+      "note": "With a valid tail, restoring the fixed leading bit gives that bit as the high quotient and preserves the whole stored tail."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.AngleCompile22.significand_range",
+      "claims": [
+        "c001"
+      ],
+      "note": "The recovered integer significand occupies exactly the interval associated with the required leading bit."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A leading one known from normalization can be encoded implicitly while keeping the low bits available for precision. The source optimizes memory implementation and discusses angle precision, reads and circuit hardware resources.",
+      "boundary": "§III B.2, fixed-point significand hidden bit. With a valid tail, restoring the fixed leading bit gives that bit as the high quotient and preserves the whole stored tail. The recovered integer significand occupies exactly the interval associated with the required leading bit. Exponent interpretation and complete memory synthesis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AngleCompile22.hidden_bit_roundtrip",
+          "coverage": "restricted",
+          "note": "With a valid tail, restoring the fixed leading bit gives that bit as the high quotient and preserves the whole stored tail."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AngleCompile22.significand_range",
+          "coverage": "restricted",
+          "note": "The recovered integer significand occupies exactly the interval associated with the required leading bit."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source optimizes memory implementation and discusses angle precision, reads and circuit hardware resources.",
+      "boundary": "Exponent interpretation and complete memory synthesis. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A leading one known from normalization can be encoded implicitly while keeping the low bits available for precision. The source optimizes memory implementation and discusses angle precision, reads and circuit hardware resources.",
+      "boundary": "§III B.2, fixed-point significand hidden bit. With a valid tail, restoring the fixed leading bit gives that bit as the high quotient and preserves the whole stored tail. The recovered integer significand occupies exactly the interval associated with the required leading bit. Exponent interpretation and complete memory synthesis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AngleCompile22.hidden_bit_roundtrip",
+          "coverage": "restricted",
+          "note": "With a valid tail, restoring the fixed leading bit gives that bit as the high quotient and preserves the whole stored tail."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AngleCompile22.significand_range",
+          "coverage": "restricted",
+          "note": "The recovered integer significand occupies exactly the interval associated with the required leading bit."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source optimizes memory implementation and discusses angle precision, reads and circuit hardware resources.",
+      "boundary": "Exponent interpretation and complete memory synthesis. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9677be7234d2cdcf823ad9b6fd114905b4aa9dea"
+  }
+}

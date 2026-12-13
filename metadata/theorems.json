@@ -511,6 +511,38 @@
     "statement": "theorem chord_trace_complement : ∀ (e₁ e₂ : ℂ),\n  Complex.normSq e₁ = 1 → Complex.normSq e₂ = 1 → Complex.normSq (e₁ - e₂) / 4 = 1 - Complex.normSq (e₁ + e₂) / 4",
     "statement_sha256": "2da3142b86fa50679674bcfd384adf2abbf408fe824dfea1b4f30195bf0a91ee"
   },
+  "QatlibQuantumCircuits.AngleCompile22.hidden_bit_roundtrip": {
+    "file": "QatlibQuantumCircuits/Papers/AngleCompile22/HiddenSignificand.lean",
+    "module": "QatlibQuantumCircuits.Papers.AngleCompile22.HiddenSignificand",
+    "note": "With a valid tail, restoring the fixed leading bit gives that bit as the high quotient and\npreserves the whole stored tail.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AngleCompile22"
+      }
+    ],
+    "statement": "theorem hidden_bit_roundtrip : ∀ (tailBits tail : ℕ),\n  tail < 2 ^ tailBits →\n    QatlibQuantumCircuits.AngleCompile22.restoreLeading tailBits tail / 2 ^ tailBits = 1 ∧\n      QatlibQuantumCircuits.AngleCompile22.restoreLeading tailBits tail % 2 ^ tailBits = tail",
+    "statement_sha256": "36ea762a4e62c809d929be7d86ef98f17f73970214c98de4e5e93945b0459474"
+  },
+  "QatlibQuantumCircuits.AngleCompile22.significand_range": {
+    "file": "QatlibQuantumCircuits/Papers/AngleCompile22/HiddenSignificand.lean",
+    "module": "QatlibQuantumCircuits.Papers.AngleCompile22.HiddenSignificand",
+    "note": "The recovered integer significand occupies exactly the interval associated with the\nrequired leading bit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AngleCompile22"
+      }
+    ],
+    "statement": "theorem significand_range : ∀ (tailBits tail : ℕ),\n  tail < 2 ^ tailBits →\n    2 ^ tailBits ≤ QatlibQuantumCircuits.AngleCompile22.restoreLeading tailBits tail ∧\n      QatlibQuantumCircuits.AngleCompile22.restoreLeading tailBits tail < 2 ^ (tailBits + 1)",
+    "statement_sha256": "2211cc38acbe6e286534a3b482388fa6df2482f3bb4b452cf08a20aa5af3f04f"
+  },
   "QatlibQuantumCircuits.ApproxAdder16.basis_fidelity": {
     "file": "QatlibQuantumCircuits/Papers/ApproxAdder16/ReducedFidelity.lean",
     "module": "QatlibQuantumCircuits.Papers.ApproxAdder16.ReducedFidelity",
@@ -542,6 +574,38 @@
     ],
     "statement": "theorem branch_phases_preserve_fidelity : ∀ {R : Type u_1} {X : Type u_2} [inst : Fintype R] (ψ : R → X → ℂ) (phase : R → ℂ),\n  (∀ (r : R), Complex.normSq (phase r) = 1) →\n    ∀ (x : X),\n      (QatlibQuantumCircuits.ApproxAdder16.reduced (fun r y => phase r * ψ r y) x x).re =\n        (QatlibQuantumCircuits.ApproxAdder16.reduced ψ x x).re",
     "statement_sha256": "2c9e20180309c49b9b831a96d83abf45d189f94b9bc01b2c776783d7a4d00f46"
+  },
+  "QatlibQuantumCircuits.ApproxCnot24.discrepancy_mask": {
+    "file": "QatlibQuantumCircuits/Papers/ApproxCnot24/OmittedCarry.lean",
+    "module": "QatlibQuantumCircuits.Papers.ApproxCnot24.OmittedCarry",
+    "note": "For arbitrary bit-index sets the difference mask between the two outputs equals the\nomitted carry function.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ApproxCnot24"
+      }
+    ],
+    "statement": "theorem discrepancy_mask : ∀ {I : Type u_1} (a b carry : I → Bool),\n  (fun i => QatlibQuantumCircuits.ApproxCnot24.approximate (a i) (b i) ^^ (a i ^^ b i ^^ carry i)) = carry",
+    "statement_sha256": "aa5c7032b113555279a6d563bb68ab1c4c9708be302f508f0855a47bd952e68b"
+  },
+  "QatlibQuantumCircuits.ApproxCnot24.sum_bit_correct_iff": {
+    "file": "QatlibQuantumCircuits/Papers/ApproxCnot24/OmittedCarry.lean",
+    "module": "QatlibQuantumCircuits.Papers.ApproxCnot24.OmittedCarry",
+    "note": "For each combination of operand and incoming bits, the approximate and exact sum bits\nagree precisely when the carry is zero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ApproxCnot24"
+      }
+    ],
+    "statement": "theorem sum_bit_correct_iff : ∀ (a b carry : Bool), QatlibQuantumCircuits.ApproxCnot24.approximate a b = (a ^^ b ^^ carry) ↔ carry = false",
+    "statement_sha256": "ae2b83b423849457348a4f78adaf83439f5c7c0c6107807c6c2820b7208f72f8"
   },
   "QatlibQuantumCircuits.ApproxDiag24.omit_one": {
     "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/PhaseOmission.lean",
@@ -2132,6 +2196,38 @@
     ],
     "statement": "theorem weighted_probabilities : ∀ (left right : ℝ),\n  0 ≤ left →\n    0 ≤ right →\n      (left + right) * Real.cos (QatlibQuantumCircuits.ComplexBbr26.angle left right / 2) ^ 2 = left ∧\n        (left + right) * Real.sin (QatlibQuantumCircuits.ComplexBbr26.angle left right / 2) ^ 2 = right",
     "statement_sha256": "ab749d53728c81a025e0a8a194c61d201ee39ea55125afa32f784b03c857131a"
+  },
+  "QatlibQuantumCircuits.Compressed20.batched_support_bound": {
+    "file": "QatlibQuantumCircuits/Papers/Compressed20/SupportGrowth.lean",
+    "module": "QatlibQuantumCircuits.Papers.Compressed20.SupportGrowth",
+    "note": "Iterating a finite list of bounded query sets adds at most the per-batch cap times the\nnumber of rounds to the old support.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Compressed20"
+      }
+    ],
+    "statement": "theorem batched_support_bound : ∀ {A : Type u_1} [inst : DecidableEq A] (initial : Finset A) (batches : List (Finset A)) (width : ℕ),\n  (∀ touched ∈ batches, touched.card ≤ width) →\n    (QatlibQuantumCircuits.Compressed20.possibleSupport initial batches).card ≤ initial.card + batches.length * width",
+    "statement_sha256": "628f0bbef962c95af25e858875347b937d588ffe0608ee9296db2e3bb0e7eb3d"
+  },
+  "QatlibQuantumCircuits.Compressed20.update_support_bound": {
+    "file": "QatlibQuantumCircuits/Papers/Compressed20/SupportGrowth.lean",
+    "module": "QatlibQuantumCircuits.Papers.Compressed20.SupportGrowth",
+    "note": "For arbitrary finite old and new supports, when all new entries lie in the old support or\nthe queried addresses the cardinal grows by no more than the queried count.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Compressed20"
+      }
+    ],
+    "statement": "theorem update_support_bound : ∀ {A : Type u_1} [DecidableEq A] (before after touched : Finset A),\n  (∀ a ∈ after, a ∈ touched ∨ a ∈ before) → after.card ≤ before.card + touched.card",
+    "statement_sha256": "a9cad53cc8dc4f0e03ca42e16a9ab89a2e60996a248dd4a2cb1a62ac9c1dc0e5"
   },
   "QatlibQuantumCircuits.Concepts.WirePermutation.wire_permutation_square_eq_one": {
     "file": "QatlibQuantumCircuits/Concepts/WirePermutation/Involutions.lean",
@@ -5022,6 +5118,54 @@
     "statement": "theorem positive_radial_correction : ∀ (eigenvalue coefficient : ℂ),\n  (starRingEnd ℂ) coefficient = coefficient →\n    0 < 1 + coefficient.re → (eigenvalue + eigenvalue * coefficient).arg = eigenvalue.arg",
     "statement_sha256": "e4d0541b1eb4c82fc56297c703e1a74cd984bf737cd93cb2d3aca121e89cd933"
   },
+  "QatlibQuantumCircuits.HeteroQram25.finite_loss_bound": {
+    "file": "QatlibQuantumCircuits/Papers/HeteroQram25/LayerSurvival.lean",
+    "module": "QatlibQuantumCircuits.Papers.HeteroQram25.LayerSurvival",
+    "note": "A product of finite survival fractions is bounded below by one minus the sum of per-layer\nlosses.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HeteroQram25"
+      }
+    ],
+    "statement": "theorem finite_loss_bound : ∀ (missing : List ℝ), (∀ x ∈ missing, 0 ≤ x ∧ x ≤ 1) → 1 - missing.sum ≤ (List.map (fun x => 1 - x) missing).prod",
+    "statement_sha256": "b90153921a0a9a10f47319c170665270a28a2e63817005eca16768587adec4d2"
+  },
+  "QatlibQuantumCircuits.HeteroQram25.rate_product_le_one": {
+    "file": "QatlibQuantumCircuits/Papers/HeteroQram25/LayerSurvival.lean",
+    "module": "QatlibQuantumCircuits.Papers.HeteroQram25.LayerSurvival",
+    "note": "For normalized error and suppression parameters in the unit interval, the product of the\nsquared error and any natural power of the suppression factor is at most one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "HeteroQram25"
+      }
+    ],
+    "statement": "theorem rate_product_le_one : ∀ (error scale : ℝ) (exponent : ℕ), 0 ≤ error → error ≤ 1 → 0 ≤ scale → scale ≤ 1 → error ^ 2 * scale ^ exponent ≤ 1",
+    "statement_sha256": "a79a9eb453800760e0abba694bdd62ac3869e4eb88a281ba0ea31237ddfed352"
+  },
+  "QatlibQuantumCircuits.HeteroQram25.survive_product": {
+    "file": "QatlibQuantumCircuits/Papers/HeteroQram25/LayerSurvival.lean",
+    "module": "QatlibQuantumCircuits.Papers.HeteroQram25.LayerSurvival",
+    "note": "The recursive no-fault weights are exactly the product of the per-layer factors for\narbitrary dwell times.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HeteroQram25"
+      }
+    ],
+    "statement": "theorem survive_product : ∀ (layers : List (ℝ × ℕ)),\n  QatlibQuantumCircuits.HeteroQram25.survive layers = (List.map (fun et => (1 - et.1) ^ et.2) layers).prod",
+    "statement_sha256": "b6f06c981ca1d12c24675e91551747366f168b73e3c268c2f7e62b34cb97ff83"
+  },
   "QatlibQuantumCircuits.HoloZx26.compress_stabilizer": {
     "file": "QatlibQuantumCircuits/Papers/HoloZx26/OperatorPushing.lean",
     "module": "QatlibQuantumCircuits.Papers.HoloZx26.OperatorPushing",
@@ -6782,6 +6926,38 @@
     "statement": "theorem squaredMean_smul : ∀ {I : Type u_1} [inst : Fintype I] (z : ℂ) (U : Matrix I I ℂ),\n  QatlibQuantumCircuits.NeuralPhase25.squaredMean (z • U) = z ^ 2 * QatlibQuantumCircuits.NeuralPhase25.squaredMean U",
     "statement_sha256": "b3ad4ecf34790c3cf7a80f5578c78ae84d889bcc9f536b94da5d2527c142db99"
   },
+  "QatlibQuantumCircuits.NftSynth13.cascade_table": {
+    "file": "QatlibQuantumCircuits/Papers/NftSynth13/FigureCascade.lean",
+    "module": "QatlibQuantumCircuits.Papers.NftSynth13.FigureCascade",
+    "note": "Computing the listed gates in displayed left-to-right order yields the full revised truth\ntable.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NftSynth13"
+      }
+    ],
+    "statement": "theorem cascade_table : [QatlibQuantumCircuits.NftSynth13.cascade false false false, QatlibQuantumCircuits.NftSynth13.cascade false false true,\n    QatlibQuantumCircuits.NftSynth13.cascade false true false, QatlibQuantumCircuits.NftSynth13.cascade false true true,\n    QatlibQuantumCircuits.NftSynth13.cascade true false false, QatlibQuantumCircuits.NftSynth13.cascade true false true,\n    QatlibQuantumCircuits.NftSynth13.cascade true true false, QatlibQuantumCircuits.NftSynth13.cascade true true true] =\n  [2, 7, 5, 0, 3, 4, 1, 6]",
+    "statement_sha256": "8458652bf6ae928efb720a934b203d8524890f9210ffd2df733afb85e6573568"
+  },
+  "QatlibQuantumCircuits.NftSynth13.second_row_discrepancy": {
+    "file": "QatlibQuantumCircuits/Papers/NftSynth13/FigureCascade.lean",
+    "module": "QatlibQuantumCircuits.Papers.NftSynth13.FigureCascade",
+    "note": "Fig. 4b reports output six in the second row, while Fig. 4a sends that input to seven.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NftSynth13"
+      }
+    ],
+    "statement": "theorem second_row_discrepancy : QatlibQuantumCircuits.NftSynth13.cascade false false true = 7 ∧\n  QatlibQuantumCircuits.NftSynth13.cascade false false true ≠ 6",
+    "statement_sha256": "05d84aa85233d7bf9830b9a74ddb5abb3fb1d42b94dcfe0f7d47b46a048dfe4f"
+  },
   "QatlibQuantumCircuits.NisqQcla21.t_count_bounds": {
     "file": "QatlibQuantumCircuits/Papers/NisqQcla21/TCountDifference.lean",
     "module": "QatlibQuantumCircuits.Papers.NisqQcla21.TCountDifference",
@@ -7422,6 +7598,38 @@
     "statement": "theorem uniform_sector_factor : ∀ (k : ℕ), ∑ x, (1 / 2 ^ k) ^ 2 = (1 / 2) ^ k",
     "statement_sha256": "06e19cd8442c247ce3f1d698c5227b6b846be2934567b901e285b2244e3fbbae"
   },
+  "QatlibQuantumCircuits.OrthVectors19.dot_eq_zero_iff": {
+    "file": "QatlibQuantumCircuits/Papers/OrthVectors19/IntersectionMarker.lean",
+    "module": "QatlibQuantumCircuits.Papers.OrthVectors19.IntersectionMarker",
+    "note": "For any finite coordinate set the dot product vanishes precisely when no selected\ncoordinate is one in both vectors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OrthVectors19"
+      }
+    ],
+    "statement": "theorem dot_eq_zero_iff : ∀ {I : Type u_1} (coordinates : Finset I) (u v : I → Bool),\n  QatlibQuantumCircuits.OrthVectors19.dot coordinates u v = 0 ↔ ∀ i ∈ coordinates, (u i && v i) = false",
+    "statement_sha256": "298510035a217e0915656bc86c4bce9d740fd2b9387c3f8f30db600d142cb7f6"
+  },
+  "QatlibQuantumCircuits.OrthVectors19.flag_matches": {
+    "file": "QatlibQuantumCircuits/Papers/OrthVectors19/IntersectionMarker.lean",
+    "module": "QatlibQuantumCircuits.Papers.OrthVectors19.IntersectionMarker",
+    "note": "The Boolean zero test reports true exactly for the same no-intersection condition.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OrthVectors19"
+      }
+    ],
+    "statement": "theorem flag_matches : ∀ {I : Type u_1} (coordinates : Finset I) (u v : I → Bool),\n  decide (QatlibQuantumCircuits.OrthVectors19.dot coordinates u v = 0) = true ↔ ∀ i ∈ coordinates, (u i && v i) = false",
+    "statement_sha256": "ebd8fc28cffc72a5ec2409b16a0d0c17352697d3a6b1af37eae0bac192ef3d34"
+  },
   "QatlibQuantumCircuits.OscillatingRb22.alternating_not_nonnegative_decay": {
     "file": "QatlibQuantumCircuits/Papers/OscillatingRb22/ParitySurvival.lean",
     "module": "QatlibQuantumCircuits.Papers.OscillatingRb22.ParitySurvival",
@@ -7725,6 +7933,38 @@
     ],
     "statement": "theorem opposite_charge_dispersion : ∀ (charge : ℝ),\n  QatlibQuantumCircuits.ParityDetect26.chargeTerm charge (-1) =\n    -QatlibQuantumCircuits.ParityDetect26.chargeTerm charge 1",
     "statement_sha256": "1ddefda15845cfd06248b53ef7d3d189cd320e7414ff0a49c59d0edf95a3683d"
+  },
+  "QatlibQuantumCircuits.ParityMemory15.restore_logical": {
+    "file": "QatlibQuantumCircuits/Papers/ParityMemory15/LogicalBasis.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParityMemory15.LogicalBasis",
+    "note": "The reverse coordinate change restores arbitrary complex logical coefficients.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParityMemory15"
+      }
+    ],
+    "statement": "theorem restore_logical : ∀ (ground excited : ℂ),\n  QatlibQuantumCircuits.ParityMemory15.decode (QatlibQuantumCircuits.ParityMemory15.encode ground excited).1\n      (QatlibQuantumCircuits.ParityMemory15.encode ground excited).2 =\n    (ground, excited)",
+    "statement_sha256": "75bc1fc5389068a4c48c8e249984f16780f37d3976da8f616c2fc32e130bcbc1"
+  },
+  "QatlibQuantumCircuits.ParityMemory15.swap_branch_coordinates": {
+    "file": "QatlibQuantumCircuits/Papers/ParityMemory15/LogicalBasis.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParityMemory15.LogicalBasis",
+    "note": "Exchanging the two computational branch labels flips the ground component's sign and\npreserves the excited component.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParityMemory15"
+      }
+    ],
+    "statement": "theorem swap_branch_coordinates : ∀ (ground excited : ℂ),\n  (QatlibQuantumCircuits.ParityMemory15.encode ground excited).swap =\n    QatlibQuantumCircuits.ParityMemory15.encode (-ground) excited",
+    "statement_sha256": "c284818a23ec9a85c70e83b91dd813b50ab5daf31274ab96b25cae938748ad1d"
   },
   "QatlibQuantumCircuits.ParityNet21.weight_delta": {
     "file": "QatlibQuantumCircuits/Papers/ParityNet21/RowCost.lean",
@@ -11645,6 +11885,54 @@
     ],
     "statement": "theorem transmission_deficit : ∀ (c : ℝ), 0 ≤ c → 1 - QatlibQuantumCircuits.TimeBin14.transmission c = (c - 1) ^ 2 / (1 + c) ^ 2",
     "statement_sha256": "86816e20e5d6a3b23c7a4982c1cad128cbc75e4644defa3e6ac9e18fbac6291a"
+  },
+  "QatlibQuantumCircuits.ToffoliCost11.inverse_peres": {
+    "file": "QatlibQuantumCircuits/Papers/ToffoliCost11/PeresAction.lean",
+    "module": "QatlibQuantumCircuits.Papers.ToffoliCost11.PeresAction",
+    "note": "Reversing the two gates after the forward order restores every Boolean input.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ToffoliCost11"
+      }
+    ],
+    "statement": "theorem inverse_peres : ∀ (a b c : Bool),\n  have out := QatlibQuantumCircuits.ToffoliCost11.peres a b c;\n  QatlibQuantumCircuits.ToffoliCost11.inversePeres out.1 out.2.1 out.2.2 = (a, b, c)",
+    "statement_sha256": "43ce6028f32f3b808650fd89a5139c7884aae857f62c61c639743b594da484f1"
+  },
+  "QatlibQuantumCircuits.ToffoliCost11.peres_inverse": {
+    "file": "QatlibQuantumCircuits/Papers/ToffoliCost11/PeresAction.lean",
+    "module": "QatlibQuantumCircuits.Papers.ToffoliCost11.PeresAction",
+    "note": "The forward order also restores every Boolean input following the reverse order.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ToffoliCost11"
+      }
+    ],
+    "statement": "theorem peres_inverse : ∀ (a b c : Bool),\n  have out := QatlibQuantumCircuits.ToffoliCost11.inversePeres a b c;\n  QatlibQuantumCircuits.ToffoliCost11.peres out.1 out.2.1 out.2.2 = (a, b, c)",
+    "statement_sha256": "2102fc2ca9bc6408091b692726c21ad205adca5503182bd0afe19bf474bb086b"
+  },
+  "QatlibQuantumCircuits.ToffoliCost11.peres_not_involutive": {
+    "file": "QatlibQuantumCircuits/Papers/ToffoliCost11/PeresAction.lean",
+    "module": "QatlibQuantumCircuits.Papers.ToffoliCost11.PeresAction",
+    "note": "The forward and reverse orders differ on the basis input with the first wire one and the\nother wires zero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ToffoliCost11"
+      }
+    ],
+    "statement": "theorem peres_not_involutive : QatlibQuantumCircuits.ToffoliCost11.peres true false false ≠\n  QatlibQuantumCircuits.ToffoliCost11.inversePeres true false false",
+    "statement_sha256": "5683f534d2fc793520729dd022933e54067c124d38492602226f2ad82c621723"
   },
   "QatlibQuantumCircuits.TokenCnot20.reverse_routing": {
     "file": "QatlibQuantumCircuits/Papers/TokenCnot20/OutputMapping.lean",

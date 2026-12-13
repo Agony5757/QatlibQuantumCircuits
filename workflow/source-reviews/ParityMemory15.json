@@ -1,0 +1,74 @@
+{
+  "paper_id": "ParityMemory15",
+  "source_sha256": "87ece7105f1fe0f1bdeadd5c60cb436908c844152f306526432b075bfc01b881",
+  "library_commit": "9677be7234d2cdcf823ad9b6fd114905b4aa9dea",
+  "consumer": "verification/Batch52Consumer.lean",
+  "source_version": "1404.5778v2",
+  "dimensions": {
+    "math": {
+      "target": "The ground and excited logical states have opposite symmetry in the displayed two-branch coordinate model. The source models the Rabi dynamics, coherence, fidelity, hardware and transport across cells.",
+      "boundary": "Eq. (2), logical branch coordinates. The reverse coordinate change restores arbitrary complex logical coefficients. Exchanging the two computational branch labels flips the ground component's sign and preserves the excited component. Adiabatic storage and retrieval and physical resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ParityMemory15.restore_logical": {
+              "coverage": "restricted",
+              "note": "The reverse coordinate change restores arbitrary complex logical coefficients."
+            },
+            "QatlibQuantumCircuits.ParityMemory15.swap_branch_coordinates": {
+              "coverage": "restricted",
+              "note": "Exchanging the two computational branch labels flips the ground component's sign and preserves the excited component."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The paper studies physical dynamics and hardware cell behavior at finite parameter values.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The ground and excited logical states have opposite symmetry in the displayed two-branch coordinate model. The source models the Rabi dynamics, coherence, fidelity, hardware and transport across cells.",
+      "boundary": "Eq. (2), logical branch coordinates. The reverse coordinate change restores arbitrary complex logical coefficients. Exchanging the two computational branch labels flips the ground component's sign and preserves the excited component. Adiabatic storage and retrieval and physical resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ParityMemory15.restore_logical": {
+              "coverage": "restricted",
+              "note": "The reverse coordinate change restores arbitrary complex logical coefficients."
+            },
+            "QatlibQuantumCircuits.ParityMemory15.swap_branch_coordinates": {
+              "coverage": "restricted",
+              "note": "Exchanging the two computational branch labels flips the ground component's sign and preserves the excited component."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source models the Rabi dynamics, coherence, fidelity, hardware and transport across cells.",
+      "boundary": "Adiabatic storage and retrieval and physical resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

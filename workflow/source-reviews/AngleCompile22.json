@@ -1,0 +1,81 @@
+{
+  "paper_id": "AngleCompile22",
+  "source_sha256": "b45e1d90caa5b8edfa81d06030582b0dc73421b3c11c01b542a2323e9068476b",
+  "library_commit": "9677be7234d2cdcf823ad9b6fd114905b4aa9dea",
+  "consumer": "verification/Batch52Consumer.lean",
+  "source_version": "2211.09860v1",
+  "dimensions": {
+    "math": {
+      "target": "A leading one known from normalization can be encoded implicitly while keeping the low bits available for precision. The source optimizes memory implementation and discusses angle precision, reads and circuit hardware resources.",
+      "boundary": "§III B.2, fixed-point significand hidden bit. With a valid tail, restoring the fixed leading bit gives that bit as the high quotient and preserves the whole stored tail. The recovered integer significand occupies exactly the interval associated with the required leading bit. Exponent interpretation and complete memory synthesis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AngleCompile22.hidden_bit_roundtrip": {
+              "coverage": "restricted",
+              "note": "With a valid tail, restoring the fixed leading bit gives that bit as the high quotient and preserves the whole stored tail."
+            },
+            "QatlibQuantumCircuits.AngleCompile22.significand_range": {
+              "coverage": "restricted",
+              "note": "The recovered integer significand occupies exactly the interval associated with the required leading bit."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source optimizes memory implementation and discusses angle precision, reads and circuit hardware resources.",
+      "boundary": "Exponent interpretation and complete memory synthesis. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A leading one known from normalization can be encoded implicitly while keeping the low bits available for precision. The source optimizes memory implementation and discusses angle precision, reads and circuit hardware resources.",
+      "boundary": "§III B.2, fixed-point significand hidden bit. With a valid tail, restoring the fixed leading bit gives that bit as the high quotient and preserves the whole stored tail. The recovered integer significand occupies exactly the interval associated with the required leading bit. Exponent interpretation and complete memory synthesis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AngleCompile22.hidden_bit_roundtrip": {
+              "coverage": "restricted",
+              "note": "With a valid tail, restoring the fixed leading bit gives that bit as the high quotient and preserves the whole stored tail."
+            },
+            "QatlibQuantumCircuits.AngleCompile22.significand_range": {
+              "coverage": "restricted",
+              "note": "The recovered integer significand occupies exactly the interval associated with the required leading bit."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source optimizes memory implementation and discusses angle precision, reads and circuit hardware resources.",
+      "boundary": "Exponent interpretation and complete memory synthesis. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
