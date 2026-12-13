@@ -1,0 +1,73 @@
+{
+  "paper_id": "OriginalQram07",
+  "source_sha256": "d5100e93a31ad3c4ab7136b6638b75bc97ca18d2beb58c3a65260b4b72c86d82",
+  "library_commit": "c69b3a459734f9ceb7d4fc748c63a475daf94cc1",
+  "consumer": "verification/Batch43Consumer.lean",
+  "source_version": "0708.1879v2",
+  "dimensions": {
+    "math": {
+      "target": "Dephasing on k binary address lines can lead to a 2-to-the-negative-k fidelity factor in the equal-branch model. The source introduces an address-controlled routing tree and derives resource comparisons and noise mechanisms across two architectures.",
+      "boundary": "Fanout dephasing discussion near Fig. 1. For a uniform partition into 2^k sectors the sum of squared sector weights is exactly (1/2)^k, including k = 0. Quantum routing and hardware resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.OriginalQram07.uniform_sector_factor": {
+              "coverage": "restricted",
+              "note": "For a uniform partition into 2^k sectors the sum of squared sector weights is exactly (1/2)^k, including k = 0."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source introduces an address-controlled routing tree and derives resource comparisons and noise mechanisms across two architectures.",
+      "boundary": "Quantum routing and hardware resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Dephasing on k binary address lines can lead to a 2-to-the-negative-k fidelity factor in the equal-branch model. The source introduces an address-controlled routing tree and derives resource comparisons and noise mechanisms across two architectures.",
+      "boundary": "Fanout dephasing discussion near Fig. 1. For a uniform partition into 2^k sectors the sum of squared sector weights is exactly (1/2)^k, including k = 0. Quantum routing and hardware resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.OriginalQram07.uniform_sector_factor": {
+              "coverage": "restricted",
+              "note": "For a uniform partition into 2^k sectors the sum of squared sector weights is exactly (1/2)^k, including k = 0."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source introduces an address-controlled routing tree and derives resource comparisons and noise mechanisms across two architectures.",
+      "boundary": "Quantum routing and hardware resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

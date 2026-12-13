@@ -5,6 +5,7 @@ public import QatlibQuantumCircuits.Concepts.WirePermutation.Involutions
 public import QatlibQuantumCircuits.Concepts.Zx.GreenSpider
 public import QatlibQuantumCircuits.Papers.AbInitio22.HillClimb
 public import QatlibQuantumCircuits.Papers.AcceleratedRb14.SingleShotMixture
+public import QatlibQuantumCircuits.Papers.AcousticQram19.ResonantTransfer
 public import QatlibQuantumCircuits.Papers.AdaptiveComp22.FidelityGap
 public import QatlibQuantumCircuits.Papers.AdaptiveQprc23.OneBitInverse
 public import QatlibQuantumCircuits.Papers.AdvEquiv21.UnitaryMiter
@@ -106,6 +107,7 @@ public import QatlibQuantumCircuits.Papers.Fallback14.ExpectedCost
 public import QatlibQuantumCircuits.Papers.FastEquiv10.ReversibleMiter
 public import QatlibQuantumCircuits.Papers.FatTree25.PipelineSlots
 public import QatlibQuantumCircuits.Papers.FaultTolZx24.ParityWebs
+public import QatlibQuantumCircuits.Papers.FaultTolerant19.SequentialCost
 public import QatlibQuantumCircuits.Papers.FaultZx26.WeightedFaults
 public import QatlibQuantumCircuits.Papers.FermionJw26.TwoOrbitalSigns
 public import QatlibQuantumCircuits.Papers.FermionZx25.FermionParity
@@ -200,6 +202,7 @@ public import QatlibQuantumCircuits.Papers.OneQuery23.DiagonalPhase
 public import QatlibQuantumCircuits.Papers.OptCut24.SpiderExpansion
 public import QatlibQuantumCircuits.Papers.OptToffoli24.DependencyCone
 public import QatlibQuantumCircuits.Papers.OptimalDepth21.LightConeCount
+public import QatlibQuantumCircuits.Papers.OriginalQram07.UniformDephasing
 public import QatlibQuantumCircuits.Papers.OscillatingRb22.ParitySurvival
 public import QatlibQuantumCircuits.Papers.OutplaceMbqc09.ReversibleSum
 public import QatlibQuantumCircuits.Papers.ParallelSynth16.ExactClaw
@@ -217,6 +220,7 @@ public import QatlibQuantumCircuits.Papers.PauliCorr26.TwoLayerEigenvalue
 public import QatlibQuantumCircuits.Papers.Perceptron22.ThresholdOracle
 public import QatlibQuantumCircuits.Papers.PhaseFreeCss22.SubspaceState
 public import QatlibQuantumCircuits.Papers.PhaseGrid26.ExactGridFusion
+public import QatlibQuantumCircuits.Papers.PhononRouter24.Interferometer
 public import QatlibQuantumCircuits.Papers.PivotReal14.PivotNeighborhood
 public import QatlibQuantumCircuits.Papers.PlateauZx22.PhaseMoments
 public import QatlibQuantumCircuits.Papers.PolyQram24.AddressPolynomial
@@ -229,6 +233,8 @@ public import QatlibQuantumCircuits.Papers.QFlowNet26.Residual
 public import QatlibQuantumCircuits.Papers.QaoaFrames25.IsingExpectation
 public import QatlibQuantumCircuits.Papers.Qfast21.PhaseAlignment
 public import QatlibQuantumCircuits.Papers.QiteRc22.RescaledObservable
+public import QatlibQuantumCircuits.Papers.QmlReuse18.ReuseSeries
+public import QatlibQuantumCircuits.Papers.QrMitigation24.IdealFolding
 public import QatlibQuantumCircuits.Papers.QramArch08.RouterCounts
 public import QatlibQuantumCircuits.Papers.QramIntro23.AddressPath
 public import QatlibQuantumCircuits.Papers.QramRepair23.BinomialYield
@@ -265,6 +271,7 @@ public import QatlibQuantumCircuits.Papers.RemoteCnot25.DarkState
 public import QatlibQuantumCircuits.Papers.RestrictedRb18.OrbitDecay
 public import QatlibQuantumCircuits.Papers.RlGates25.RewardSelection
 public import QatlibQuantumCircuits.Papers.RlZx24.NodeReward
+public import QatlibQuantumCircuits.Papers.RobustQram20.GoodBranches
 public import QatlibQuantumCircuits.Papers.RobustRb10.OrderedRemainder
 public import QatlibQuantumCircuits.Papers.RobustTomog15.CliffordOverlaps
 public import QatlibQuantumCircuits.Papers.RoutedPhase20.GadgetConjugation
@@ -317,6 +324,7 @@ public import QatlibQuantumCircuits.Papers.TwoQExact26.CountParity
 public import QatlibQuantumCircuits.Papers.UnitarityRb19.TraceSquareBound
 public import QatlibQuantumCircuits.Papers.UnitaryCorr22.BasisInvariance
 public import QatlibQuantumCircuits.Papers.UnivQudit24.QutritPhaseOrder
+public import QatlibQuantumCircuits.Papers.UniversalQram25.CommutingCells
 public import QatlibQuantumCircuits.Papers.UniversalRb22.ContractingRemainder
 public import QatlibQuantumCircuits.Papers.UniversalZx17.LambdaComposition
 public import QatlibQuantumCircuits.Papers.VariantsUrb24.CenteredPurity

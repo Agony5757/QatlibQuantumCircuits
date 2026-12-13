@@ -1,0 +1,81 @@
+{
+  "paper_id": "PhononRouter24",
+  "source_sha256": "0f815069c97111118a5042ef30c80d2389339f04768ac9b3792a73ad665daa0b",
+  "library_commit": "c69b3a459734f9ceb7d4fc748c63a475daf94cc1",
+  "consumer": "verification/Batch43Consumer.lean",
+  "source_version": "2411.00719v2",
+  "dimensions": {
+    "math": {
+      "target": "The router applies a sign to the left path between two identical beam splitters, switching the output port. The source models the conditional scatterer, plans router integration and quantifies errors, layout demands and experimental limits.",
+      "boundary": "Fig. 1(b), two-port beam splitting and controlled phase. For normalized splitter scale the action on arbitrary two-port amplitudes is exactly the identity for the unshifted control. The controlled path phase gives the exact two-port swap matrix in the paper's sign convention. Hardware simulation, error detection and query protocol. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.PhononRouter24.unshifted_identity": {
+              "coverage": "restricted",
+              "note": "For normalized splitter scale the action on arbitrary two-port amplitudes is exactly the identity for the unshifted control."
+            },
+            "QatlibQuantumCircuits.PhononRouter24.shifted_exchange": {
+              "coverage": "restricted",
+              "note": "The controlled path phase gives the exact two-port swap matrix in the paper's sign convention."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source models the conditional scatterer, plans router integration and quantifies errors, layout demands and experimental limits.",
+      "boundary": "Hardware simulation, error detection and query protocol. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The router applies a sign to the left path between two identical beam splitters, switching the output port. The source models the conditional scatterer, plans router integration and quantifies errors, layout demands and experimental limits.",
+      "boundary": "Fig. 1(b), two-port beam splitting and controlled phase. For normalized splitter scale the action on arbitrary two-port amplitudes is exactly the identity for the unshifted control. The controlled path phase gives the exact two-port swap matrix in the paper's sign convention. Hardware simulation, error detection and query protocol. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.PhononRouter24.unshifted_identity": {
+              "coverage": "restricted",
+              "note": "For normalized splitter scale the action on arbitrary two-port amplitudes is exactly the identity for the unshifted control."
+            },
+            "QatlibQuantumCircuits.PhononRouter24.shifted_exchange": {
+              "coverage": "restricted",
+              "note": "The controlled path phase gives the exact two-port swap matrix in the paper's sign convention."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source models the conditional scatterer, plans router integration and quantifies errors, layout demands and experimental limits.",
+      "boundary": "Hardware simulation, error detection and query protocol. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

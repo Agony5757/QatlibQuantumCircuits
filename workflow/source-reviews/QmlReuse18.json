@@ -1,0 +1,95 @@
+{
+  "paper_id": "QmlReuse18",
+  "source_sha256": "611c24095f204bbae9d3f1e2b8ecf9de9510f6bb37bc70ba57e3a9d6bb507d72",
+  "library_commit": "c69b3a459734f9ceb7d4fc748c63a475daf94cc1",
+  "consumer": "verification/Batch43Consumer.lean",
+  "source_version": "1809.04814v2",
+  "dimensions": {
+    "math": {
+      "target": "The reuse analysis presents a weighted geometric series and links it to an expected number of reuses. The source establishes recovery constraints and proposes repeated use of the quantum input data.",
+      "boundary": "Eq. (15), weighted geometric series and operational reuse. The stated unnormalized series has exactly the printed value for every reuse probability below one. When successes are independent at a constant probability, the normalized count of successes before the first failure has mean r over one minus r. Reliability–reuse trade-off and quantum recovery protocol. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QmlReuse18.series_value": {
+              "coverage": "restricted",
+              "note": "The stated unnormalized series has exactly the printed value for every reuse probability below one."
+            },
+            "QatlibQuantumCircuits.QmlReuse18.stopping_mean": {
+              "coverage": "restricted",
+              "note": "When successes are independent at a constant probability, the normalized count of successes before the first failure has mean r over one minus r."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The reuse analysis presents a weighted geometric series and links it to an expected number of reuses. The source establishes recovery constraints and proposes repeated use of the quantum input data.",
+      "boundary": "Eq. (15), weighted geometric series and operational reuse. The stated unnormalized series has exactly the printed value for every reuse probability below one. When successes are independent at a constant probability, the normalized count of successes before the first failure has mean r over one minus r. Reliability–reuse trade-off and quantum recovery protocol. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QmlReuse18.series_value": {
+              "coverage": "restricted",
+              "note": "The stated unnormalized series has exactly the printed value for every reuse probability below one."
+            },
+            "QatlibQuantumCircuits.QmlReuse18.stopping_mean": {
+              "coverage": "restricted",
+              "note": "When successes are independent at a constant probability, the normalized count of successes before the first failure has mean r over one minus r."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source establishes recovery constraints and proposes repeated use of the quantum input data.",
+      "boundary": "Reliability–reuse trade-off and quantum recovery protocol. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The reuse analysis presents a weighted geometric series and links it to an expected number of reuses. The source establishes recovery constraints and proposes repeated use of the quantum input data.",
+      "boundary": "Eq. (15), weighted geometric series and operational reuse. The stated unnormalized series has exactly the printed value for every reuse probability below one. When successes are independent at a constant probability, the normalized count of successes before the first failure has mean r over one minus r. Reliability–reuse trade-off and quantum recovery protocol. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QmlReuse18.series_value": {
+              "coverage": "restricted",
+              "note": "The stated unnormalized series has exactly the printed value for every reuse probability below one."
+            },
+            "QatlibQuantumCircuits.QmlReuse18.stopping_mean": {
+              "coverage": "restricted",
+              "note": "When successes are independent at a constant probability, the normalized count of successes before the first failure has mean r over one minus r."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

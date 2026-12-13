@@ -63,6 +63,38 @@
     "statement": "theorem two_observations_posterior : ∀ (prior first second z₁ z₂ : ℝ),\n  z₁ ≠ 0 → z₂ ≠ 0 → prior * first / z₁ * second / (z₂ / z₁) = prior * first * second / z₂",
     "statement_sha256": "91b9e2ce3aa6546b8f5ce696660b777805afd483abadda72328375fe4a91891d"
   },
+  "QatlibQuantumCircuits.AcousticQram19.balanced_angle": {
+    "file": "QatlibQuantumCircuits/Papers/AcousticQram19/ResonantTransfer.lean",
+    "module": "QatlibQuantumCircuits.Papers.AcousticQram19.ResonantTransfer",
+    "note": "At half the swap angle both mode probabilities are exactly one half.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AcousticQram19"
+      }
+    ],
+    "statement": "theorem balanced_angle : Complex.normSq (QatlibQuantumCircuits.AcousticQram19.oneExcitation (Real.pi / 4)).1 = 1 / 2 ∧\n  Complex.normSq (QatlibQuantumCircuits.AcousticQram19.oneExcitation (Real.pi / 4)).2 = 1 / 2",
+    "statement_sha256": "032e04929dd57937f6aa94f96f2a2803ebc82806d26797a66fac7a7788db475b"
+  },
+  "QatlibQuantumCircuits.AcousticQram19.swap_angle": {
+    "file": "QatlibQuantumCircuits/Papers/AcousticQram19/ResonantTransfer.lean",
+    "module": "QatlibQuantumCircuits.Papers.AcousticQram19.ResonantTransfer",
+    "note": "At the swap angle the excitation moves entirely to the other mode,\nwith the phase dictated by the exchange Hamiltonian.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AcousticQram19"
+      }
+    ],
+    "statement": "theorem swap_angle : QatlibQuantumCircuits.AcousticQram19.oneExcitation (Real.pi / 2) = (0, -Complex.I)",
+    "statement_sha256": "45dd278fc691e25df00d1f6c82a7fe619b1e3ee6aaf3fb393069e4435a3a02ad"
+  },
   "QatlibQuantumCircuits.AdaptiveComp22.fidelity_gap": {
     "file": "QatlibQuantumCircuits/Papers/AdaptiveComp22/FidelityGap.lean",
     "module": "QatlibQuantumCircuits.Papers.AdaptiveComp22.FidelityGap",
@@ -3117,6 +3149,38 @@
     ],
     "statement": "theorem overlap_cancels : ∀ {Wire : Type u_1} (a b : Wire → ZMod 2) (w : Wire), a w = 1 → b w = 1 → (a + b) w = 0",
     "statement_sha256": "66c9a41f3c72bb0ab861a619e4d9ab952e8ffadde6638bce67a930ae2e1b4cf8"
+  },
+  "QatlibQuantumCircuits.FaultTolerant19.next_level_count": {
+    "file": "QatlibQuantumCircuits/Papers/FaultTolerant19/SequentialCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.FaultTolerant19.SequentialCost",
+    "note": "At positive address width, the next level doubles the previous\nToffoli count and adds four.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FaultTolerant19"
+      }
+    ],
+    "statement": "theorem next_level_count : ∀ (n : ℕ),\n  0 < n →\n    QatlibQuantumCircuits.FaultTolerant19.toffoliCount (n + 1) =\n      2 * QatlibQuantumCircuits.FaultTolerant19.toffoliCount n + 4",
+    "statement_sha256": "463cb737ac488ad19e0a4eb10a4704f409dfb5cf5f3ae73c922d5032e4fa802e"
+  },
+  "QatlibQuantumCircuits.FaultTolerant19.sequential_t_count": {
+    "file": "QatlibQuantumCircuits/Papers/FaultTolerant19/SequentialCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.FaultTolerant19.SequentialCost",
+    "note": "With seven T gates per Toffoli, the sequential count reduces to the\nformula displayed in the source.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "FaultTolerant19"
+      }
+    ],
+    "statement": "theorem sequential_t_count : ∀ (n : ℕ), 7 * QatlibQuantumCircuits.FaultTolerant19.toffoliCount n = 21 * 2 ^ n - 28",
+    "statement_sha256": "b338ec2e2d7d46cfe9205c5561dc6d816e319ef9242a9f2ce875e15fc94fe299"
   },
   "QatlibQuantumCircuits.FaultZx26.boundedBy_trans": {
     "file": "QatlibQuantumCircuits/Papers/FaultZx26/WeightedFaults.lean",
@@ -6206,6 +6270,22 @@
     "statement": "theorem predecessorLayer_card : ∀ {Wire : Type u_1} [inst : DecidableEq Wire] (predecessors : Wire → Finset Wire) (layer : Finset Wire),\n  (∀ (wire : Wire), (predecessors wire).card ≤ 2) →\n    (QatlibQuantumCircuits.OptimalDepth21.predecessorLayer predecessors layer).card ≤ 2 * layer.card",
     "statement_sha256": "5f14d528ba8367d54415c45a358d5d02b4b4591bcf7a164159193e5e9536c234"
   },
+  "QatlibQuantumCircuits.OriginalQram07.uniform_sector_factor": {
+    "file": "QatlibQuantumCircuits/Papers/OriginalQram07/UniformDephasing.lean",
+    "module": "QatlibQuantumCircuits.Papers.OriginalQram07.UniformDephasing",
+    "note": "In the uniform address model the squared contributions of the\n2^k orthogonal sectors sum to the dephasing factor 2^(-k).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OriginalQram07"
+      }
+    ],
+    "statement": "theorem uniform_sector_factor : ∀ (k : ℕ), ∑ x, (1 / 2 ^ k) ^ 2 = (1 / 2) ^ k",
+    "statement_sha256": "06e19cd8442c247ce3f1d698c5227b6b846be2934567b901e285b2244e3fbbae"
+  },
   "QatlibQuantumCircuits.OscillatingRb22.alternating_not_nonnegative_decay": {
     "file": "QatlibQuantumCircuits/Papers/OscillatingRb22/ParitySurvival.lean",
     "module": "QatlibQuantumCircuits.Papers.OscillatingRb22.ParitySurvival",
@@ -6766,6 +6846,38 @@
     "statement": "theorem turn_lift_index : ∀ {order common : ℕ},\n  order ≠ 0 →\n    common ≠ 0 →\n      order ∣ common →\n        ∀ (index : ℤ),\n          QatlibQuantumCircuits.PhaseGrid26.turn common\n              (QatlibQuantumCircuits.PhaseGrid26.liftIndex order common index) =\n            QatlibQuantumCircuits.PhaseGrid26.turn order index",
     "statement_sha256": "65b8a7755a01a68efdec895aa4ee80e990ca02c8c5cfb6a0cbad52fc8bca8108"
   },
+  "QatlibQuantumCircuits.PhononRouter24.shifted_exchange": {
+    "file": "QatlibQuantumCircuits/Papers/PhononRouter24/Interferometer.lean",
+    "module": "QatlibQuantumCircuits.Papers.PhononRouter24.Interferometer",
+    "note": "Flipping the left internal path exchanges the two output ports.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PhononRouter24"
+      }
+    ],
+    "statement": "theorem shifted_exchange : ∀ (k x y : ℂ), 2 * k ^ 2 = 1 → QatlibQuantumCircuits.PhononRouter24.routed k true (x, y) = (y, x)",
+    "statement_sha256": "268a5f91ecbfc65cdc220f8e0071aa9d5d044163395dbec8cdb63d5e78b21903"
+  },
+  "QatlibQuantumCircuits.PhononRouter24.unshifted_identity": {
+    "file": "QatlibQuantumCircuits/Papers/PhononRouter24/Interferometer.lean",
+    "module": "QatlibQuantumCircuits.Papers.PhononRouter24.Interferometer",
+    "note": "With no phase shift the normalized splitter pair is the identity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PhononRouter24"
+      }
+    ],
+    "statement": "theorem unshifted_identity : ∀ (k x y : ℂ), 2 * k ^ 2 = 1 → QatlibQuantumCircuits.PhononRouter24.routed k false (x, y) = (x, y)",
+    "statement_sha256": "e61efc1348d9556e9119b6ce95251ed183808da8ac20c6cf17d18eb54500d967"
+  },
   "QatlibQuantumCircuits.PivotReal14.pivot_first_endpoint": {
     "file": "QatlibQuantumCircuits/Papers/PivotReal14/PivotNeighborhood.lean",
     "module": "QatlibQuantumCircuits.Papers.PivotReal14.PivotNeighborhood",
@@ -7181,6 +7293,70 @@
     ],
     "statement": "theorem uniform_attenuation_rescales : ∀ {P : Type u_1} [inst : Fintype P] (weight ideal : P → ℝ) {decay : ℝ},\n  decay ≠ 0 → (∑ p, weight p * (decay * ideal p)) / decay = ∑ p, weight p * ideal p",
     "statement_sha256": "8b3cf446f3d333ae16396c833996ee309ac6391a53ed07b6bca1bb3f9c4c2ba8"
+  },
+  "QatlibQuantumCircuits.QmlReuse18.series_value": {
+    "file": "QatlibQuantumCircuits/Papers/QmlReuse18/ReuseSeries.lean",
+    "module": "QatlibQuantumCircuits.Papers.QmlReuse18.ReuseSeries",
+    "note": "The weighted geometric series printed in the reuse analysis.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QmlReuse18"
+      }
+    ],
+    "statement": "theorem series_value : ∀ (r : ℝ), 0 ≤ r → r < 1 → ∑' (n : ℕ), ↑n * r ^ n = r / (1 - r) ^ 2",
+    "statement_sha256": "ee02e9639e1d61f4359dd9f2c37047627491800c2d475103a35387f92896633b"
+  },
+  "QatlibQuantumCircuits.QmlReuse18.stopping_mean": {
+    "file": "QatlibQuantumCircuits/Papers/QmlReuse18/ReuseSeries.lean",
+    "module": "QatlibQuantumCircuits.Papers.QmlReuse18.ReuseSeries",
+    "note": "If each continued successful reuse has probability r independently,\nthe normalized stopping-time mean has one power of the denominator.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QmlReuse18"
+      }
+    ],
+    "statement": "theorem stopping_mean : ∀ (r : ℝ), 0 ≤ r → r < 1 → ∑' (n : ℕ), (1 - r) * (↑n * r ^ n) = r / (1 - r)",
+    "statement_sha256": "5cd3800267609ee3f98a82a91e561d22fa8c181b37e37d3336d7c9e9eeda085d"
+  },
+  "QatlibQuantumCircuits.QrMitigation24.global_fold": {
+    "file": "QatlibQuantumCircuits/Papers/QrMitigation24/IdealFolding.lean",
+    "module": "QatlibQuantumCircuits.Papers.QrMitigation24.IdealFolding",
+    "note": "Global folding inserts an arbitrary number of inverse/forward pairs.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QrMitigation24"
+      }
+    ],
+    "statement": "theorem global_fold : ∀ {G : Type u_1} [inst : Group G] (u : G) (n : ℕ), u * (u⁻¹ * u) ^ n = u",
+    "statement_sha256": "e757bb9f882f767634cf17898a0e238f17ae8d6084f7362f4f2b1062dc1a268c"
+  },
+  "QatlibQuantumCircuits.QrMitigation24.local_fold": {
+    "file": "QatlibQuantumCircuits/Papers/QrMitigation24/IdealFolding.lean",
+    "module": "QatlibQuantumCircuits.Papers.QrMitigation24.IdealFolding",
+    "note": "The logical operation and the increased gate count both follow from\nevaluating the folded subword.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QrMitigation24"
+      }
+    ],
+    "statement": "theorem local_fold : ∀ {G : Type u_1} [inst : Group G] (g : G) (n : ℕ),\n  (QatlibQuantumCircuits.QrMitigation24.foldedWord g n).prod = g ∧\n    (QatlibQuantumCircuits.QrMitigation24.foldedWord g n).length = 2 * n + 1",
+    "statement_sha256": "847ee7752aa350bd7262c276ee8896df3834bebc50527893a8a28d1dfce39738"
   },
   "QatlibQuantumCircuits.QramArch08.installed_count": {
     "file": "QatlibQuantumCircuits/Papers/QramArch08/RouterCounts.lean",
@@ -8237,6 +8413,38 @@
     ],
     "statement": "theorem reward_order_iff : ∀ {first second : ℕ → ℕ} {m n : ℕ},\n  first 0 = second 0 →\n    (∑ i ∈ Finset.range m, (↑(first i) - ↑(first (i + 1))) ≤ ∑ i ∈ Finset.range n, (↑(second i) - ↑(second (i + 1))) ↔\n      second n ≤ first m)",
     "statement_sha256": "ad347bb64942cb7a433206eab0137f3c97ca4de425de643c4a57d0a661bb1fd9"
+  },
+  "QatlibQuantumCircuits.RobustQram20.expected_good_power": {
+    "file": "QatlibQuantumCircuits/Papers/RobustQram20/GoodBranches.lean",
+    "module": "QatlibQuantumCircuits.Papers.RobustQram20.GoodBranches",
+    "note": "The recurrence gives the depth power for all finite depths.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RobustQram20"
+      }
+    ],
+    "statement": "theorem expected_good_power : ∀ (layerFactor : ℝ) (depth : ℕ), QatlibQuantumCircuits.RobustQram20.expectedGood layerFactor depth = layerFactor ^ depth",
+    "statement_sha256": "4eb27f72d5da8cdd43af8c17ed1bb63b987b60056075050afe11d1620617a5da"
+  },
+  "QatlibQuantumCircuits.RobustQram20.good_branch_bound": {
+    "file": "QatlibQuantumCircuits/Papers/RobustQram20/GoodBranches.lean",
+    "module": "QatlibQuantumCircuits.Papers.RobustQram20.GoodBranches",
+    "note": "When the good-branch amplitude is at least half and the bad part\nhas norm at most its complementary weight, the squared norm has the\npaper's lower bound.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RobustQram20"
+      }
+    ],
+    "statement": "theorem good_branch_bound : ∀ (good : ℝ) (bad : ℂ), 1 / 2 ≤ good → ‖bad‖ ≤ 1 - good → (2 * good - 1) ^ 2 ≤ ‖↑good + bad‖ ^ 2",
+    "statement_sha256": "29a68c3051506748e7f5b8bc545e7d7db8d123481af1b4f419ad17d21984b631"
   },
   "QatlibQuantumCircuits.RobustRb10.ordered_first_order": {
     "file": "QatlibQuantumCircuits/Papers/RobustRb10/OrderedRemainder.lean",
@@ -9853,6 +10061,38 @@
     ],
     "statement": "theorem qutrit_t_power_iff : ∀ {ω : ℂ}, IsPrimitiveRoot ω 9 → ∀ (n : ℕ), QatlibQuantumCircuits.UnivQudit24.qutritT ω ^ n = 1 ↔ 9 ∣ n",
     "statement_sha256": "678cf07f5096f1013579ca9d5632932413bd1c9a4f5b1609c434c2f5259ca417"
+  },
+  "QatlibQuantumCircuits.UniversalQram25.cell_involutive": {
+    "file": "QatlibQuantumCircuits/Papers/UniversalQram25/CommutingCells.lean",
+    "module": "QatlibQuantumCircuits.Papers.UniversalQram25.CommutingCells",
+    "note": "Applying the same cell twice always restores the original basis state.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "UniversalQram25"
+      }
+    ],
+    "statement": "theorem cell_involutive : ∀ {A : Type u_1} {W : Type u_2} [inst : DecidableEq A] [inst_1 : DecidableEq W] (a : A) (j : W)\n  (s : QatlibQuantumCircuits.UniversalQram25.Basis A W),\n  QatlibQuantumCircuits.UniversalQram25.cell a j (QatlibQuantumCircuits.UniversalQram25.cell a j s) = s",
+    "statement_sha256": "4388944f7833171cf39a4bd73f68def9ebfc5ce1b4bbc4d9599feac060fa1632"
+  },
+  "QatlibQuantumCircuits.UniversalQram25.cells_commute": {
+    "file": "QatlibQuantumCircuits/Papers/UniversalQram25/CommutingCells.lean",
+    "module": "QatlibQuantumCircuits.Papers.UniversalQram25.CommutingCells",
+    "note": "Any two cells give the same basis map in either order, because both\ncontrol masks depend only on registers neither can change.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "UniversalQram25"
+      }
+    ],
+    "statement": "theorem cells_commute : ∀ {A : Type u_1} {W : Type u_2} [inst : DecidableEq A] [inst_1 : DecidableEq W] (a b : A) (j k : W)\n  (s : QatlibQuantumCircuits.UniversalQram25.Basis A W),\n  QatlibQuantumCircuits.UniversalQram25.cell a j (QatlibQuantumCircuits.UniversalQram25.cell b k s) =\n    QatlibQuantumCircuits.UniversalQram25.cell b k (QatlibQuantumCircuits.UniversalQram25.cell a j s)",
+    "statement_sha256": "ad8e67e516e5d1fe99bfd72d710aa0661d1b7ade777127074401d744a3610283"
   },
   "QatlibQuantumCircuits.UniversalRb22.observed_remainder_le": {
     "file": "QatlibQuantumCircuits/Papers/UniversalRb22/ContractingRemainder.lean",

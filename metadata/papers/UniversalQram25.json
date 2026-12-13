@@ -1,0 +1,108 @@
+{
+  "id": "UniversalQram25",
+  "cite_key": "UniversalQram25",
+  "title": "Universal Quantum Random Access Memory: A Data-Independent Unitary with a Commuting-Projector Hamiltonian",
+  "authors": [
+    "Leonardo Bohac"
+  ],
+  "year": "2025",
+  "arxiv_id": "2512.12999",
+  "summary": "Defines a database-independent QRAM operation using controlled cell factors.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2512.12999v3",
+    "version": "v3",
+    "sha256": "0be580ad7d8ee3c9fc3fdcf9686eeb0c9a452df3f634f2658ebe3b52224ca423"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (3), Lemma 2.3 and Corollary 2.4, basis cell factors",
+      "statement": "The joint lookup comprises controlled flips of output bits in which the same address and memory registers remain the controls.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Full universal unitary, commuting-projector Hamiltonian and routing",
+      "statement": "The work derives a full lookup unitary and Hamiltonian, discusses locality and states assumptions needed for execution-time claims.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.UniversalQram25.cells_commute",
+      "claims": [
+        "c001"
+      ],
+      "note": "For arbitrary address and word index types with decidable equality any two cell basis actions commute, with no distinction between coincident and separate indices needed."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.UniversalQram25.cell_involutive",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every cell action squares to the identity on the full symbolic address, output and memory record."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The joint lookup comprises controlled flips of output bits in which the same address and memory registers remain the controls. The work derives a full lookup unitary and Hamiltonian, discusses locality and states assumptions needed for execution-time claims.",
+      "boundary": "Eq. (3), Lemma 2.3 and Corollary 2.4, basis cell factors. For arbitrary address and word index types with decidable equality any two cell basis actions commute, with no distinction between coincident and separate indices needed. Every cell action squares to the identity on the full symbolic address, output and memory record. Full universal unitary, commuting-projector Hamiltonian and routing. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalQram25.cell_involutive",
+          "coverage": "restricted",
+          "note": "Every cell action squares to the identity on the full symbolic address, output and memory record."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalQram25.cells_commute",
+          "coverage": "restricted",
+          "note": "For arbitrary address and word index types with decidable equality any two cell basis actions commute, with no distinction between coincident and separate indices needed."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The work derives a full lookup unitary and Hamiltonian, discusses locality and states assumptions needed for execution-time claims.",
+      "boundary": "Full universal unitary, commuting-projector Hamiltonian and routing. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The joint lookup comprises controlled flips of output bits in which the same address and memory registers remain the controls. The work derives a full lookup unitary and Hamiltonian, discusses locality and states assumptions needed for execution-time claims.",
+      "boundary": "Eq. (3), Lemma 2.3 and Corollary 2.4, basis cell factors. For arbitrary address and word index types with decidable equality any two cell basis actions commute, with no distinction between coincident and separate indices needed. Every cell action squares to the identity on the full symbolic address, output and memory record. Full universal unitary, commuting-projector Hamiltonian and routing. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalQram25.cell_involutive",
+          "coverage": "restricted",
+          "note": "Every cell action squares to the identity on the full symbolic address, output and memory record."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.UniversalQram25.cells_commute",
+          "coverage": "restricted",
+          "note": "For arbitrary address and word index types with decidable equality any two cell basis actions commute, with no distinction between coincident and separate indices needed."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The work derives a full lookup unitary and Hamiltonian, discusses locality and states assumptions needed for execution-time claims.",
+      "boundary": "Full universal unitary, commuting-projector Hamiltonian and routing. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c69b3a459734f9ceb7d4fc748c63a475daf94cc1"
+  }
+}

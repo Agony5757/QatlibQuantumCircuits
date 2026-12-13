@@ -1,0 +1,125 @@
+{
+  "id": "RobustQram20",
+  "cite_key": "RobustQram20",
+  "title": "Resilience of quantum random access memory to generic noise",
+  "authors": [
+    "Connor T. Hann",
+    "Gideon Lee",
+    "S. M. Girvin",
+    "Liang Jiang"
+  ],
+  "year": "2020",
+  "arxiv_id": "2012.05340",
+  "doi": "10.1103/prxquantum.2.020311",
+  "summary": "Analyzes the noise resilience of bucket-brigade quantum random access memory.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2012.05340v2",
+    "version": "v2",
+    "sha256": "55d5a3e138ef3842474f2ad28fff5af195fa51a950c2ebd0a75039ea90ec49d8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (22)–(24), fidelity of good branches and depth decay",
+      "statement": "The good branch contribution bounds fidelity from below and its expected population decays by a per-level multiplier.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "General channels, correlated noise, and resource comparison",
+      "statement": "The source proves polylogarithmic error scaling in the implemented architecture and considers error correction and competing architectures.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RobustQram20.good_branch_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "If the nonnegative good amplitude exceeds one half and the bad contribution has norm at most its complementary weight, the square of the total overlap has the paper's bound."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RobustQram20.expected_good_power",
+      "claims": [
+        "c001"
+      ],
+      "note": "Iteration of a per-level factor from clean depth zero gives its exact power for every natural depth."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The good branch contribution bounds fidelity from below and its expected population decays by a per-level multiplier. The source proves polylogarithmic error scaling in the implemented architecture and considers error correction and competing architectures.",
+      "boundary": "Eqs. (22)–(24), fidelity of good branches and depth decay. If the nonnegative good amplitude exceeds one half and the bad contribution has norm at most its complementary weight, the square of the total overlap has the paper's bound. Iteration of a per-level factor from clean depth zero gives its exact power for every natural depth. General channels, correlated noise, and resource comparison. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RobustQram20.expected_good_power",
+          "coverage": "restricted",
+          "note": "Iteration of a per-level factor from clean depth zero gives its exact power for every natural depth."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RobustQram20.good_branch_bound",
+          "coverage": "restricted",
+          "note": "If the nonnegative good amplitude exceeds one half and the bad contribution has norm at most its complementary weight, the square of the total overlap has the paper's bound."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "The good branch contribution bounds fidelity from below and its expected population decays by a per-level multiplier. The source proves polylogarithmic error scaling in the implemented architecture and considers error correction and competing architectures.",
+      "boundary": "Eqs. (22)–(24), fidelity of good branches and depth decay. If the nonnegative good amplitude exceeds one half and the bad contribution has norm at most its complementary weight, the square of the total overlap has the paper's bound. Iteration of a per-level factor from clean depth zero gives its exact power for every natural depth. General channels, correlated noise, and resource comparison. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RobustQram20.expected_good_power",
+          "coverage": "restricted",
+          "note": "Iteration of a per-level factor from clean depth zero gives its exact power for every natural depth."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RobustQram20.good_branch_bound",
+          "coverage": "restricted",
+          "note": "If the nonnegative good amplitude exceeds one half and the bad contribution has norm at most its complementary weight, the square of the total overlap has the paper's bound."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The good branch contribution bounds fidelity from below and its expected population decays by a per-level multiplier. The source proves polylogarithmic error scaling in the implemented architecture and considers error correction and competing architectures.",
+      "boundary": "Eqs. (22)–(24), fidelity of good branches and depth decay. If the nonnegative good amplitude exceeds one half and the bad contribution has norm at most its complementary weight, the square of the total overlap has the paper's bound. Iteration of a per-level factor from clean depth zero gives its exact power for every natural depth. General channels, correlated noise, and resource comparison. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RobustQram20.expected_good_power",
+          "coverage": "restricted",
+          "note": "Iteration of a per-level factor from clean depth zero gives its exact power for every natural depth."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RobustQram20.good_branch_bound",
+          "coverage": "restricted",
+          "note": "If the nonnegative good amplitude exceeds one half and the bad contribution has norm at most its complementary weight, the square of the total overlap has the paper's bound."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source proves polylogarithmic error scaling in the implemented architecture and considers error correction and competing architectures.",
+      "boundary": "General channels, correlated noise, and resource comparison. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c69b3a459734f9ceb7d4fc748c63a475daf94cc1"
+  }
+}
