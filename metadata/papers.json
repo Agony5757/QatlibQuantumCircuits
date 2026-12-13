@@ -139,6 +139,30 @@
     "title": "Tight adaptive reprogramming in the QROM",
     "year": "2020"
   },
+  "AdaptiveTree24": {
+    "arxiv_id": "2409.02010",
+    "authors": [
+      "Yuhao Liu",
+      "Kevin Yao",
+      "Jonathan Hong",
+      "Julien Froustey",
+      "Ermal Rrapaj",
+      "Costin Iancu",
+      "Gushu Li",
+      "Yunong Shi"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1109/hpca61900.2025.00022",
+    "file": "metadata/papers/AdaptiveTree24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.AdaptiveTree24.PauliSupport"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "HATT: Hamiltonian Adaptive Ternary Tree for Optimizing Fermion-to-Qubit Mapping",
+    "year": "2024"
+  },
   "AdderAutoenc18": {
     "arxiv_id": "1807.10643",
     "authors": [
@@ -1376,6 +1400,26 @@
     "title": "Quantum circuit synthesis for generalized coherent states",
     "year": "2019"
   },
+  "CommuteMap19": {
+    "arxiv_id": "1907.02686",
+    "authors": [
+      "Toshinari Itoko",
+      "Rudy Raymond",
+      "Takashi Imamichi",
+      "Atsushi Matsuo"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1016/j.vlsi.2019.10.004",
+    "file": "metadata/papers/CommuteMap19.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CommuteMap19.SharedCnot"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Optimization of Quantum Circuit Mapping using Gate Transformation and Commutation",
+    "year": "2019"
+  },
   "CompactRb21": {
     "arxiv_id": "2111.10357",
     "authors": [
@@ -2165,6 +2209,28 @@
     "theorems": 2,
     "title": "Non-exponential Fidelity Decay in Randomized Benchmarking with Low-Frequency Noise",
     "year": "2015"
+  },
+  "Duostra24": {
+    "arxiv_id": "2210.01306",
+    "authors": [
+      "Chin-Yi Cheng",
+      "Chien-Yi Yang",
+      "Yi-Hsiang Kuo",
+      "Ren-Chu Wang",
+      "Hao-Chung Cheng",
+      "Chung-Yang Ric Huang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1145/3680291",
+    "file": "metadata/papers/Duostra24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.Duostra24.OccupiedPath"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Robust Qubit Mapping Algorithm via Double-Source Optimal Routing on Large Quantum Circuits",
+    "year": "2024"
   },
   "DynCorrRb19": {
     "arxiv_id": "1909.10727",
@@ -4316,6 +4382,27 @@
     "title": "Optimal synthesis of multivalued quantum circuit",
     "year": "2015"
   },
+  "Muqut19": {
+    "arxiv_id": "1911.08559",
+    "authors": [
+      "Debjyoti Bhattacharjee",
+      "Abdullah Ash Saki",
+      "Mahabubul Alam",
+      "Anupam Chattopadhyay",
+      "Swaroop Ghosh"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1109/ICCAD45719.2019.8942132",
+    "file": "metadata/papers/Muqut19.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.Muqut19.ActivationConstraints"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "MUQUT: Multi-Constraint Quantum Circuit Mapping on Noisy Intermediate-Scale Quantum Computers",
+    "year": "2019"
+  },
   "NativeQram23": {
     "arxiv_id": "2306.10250",
     "authors": [
@@ -5234,6 +5321,25 @@
     "theorems": 2,
     "title": "Pivoting makes the ZX-calculus complete for real stabilizers",
     "year": "2014"
+  },
+  "Placement08": {
+    "arxiv_id": "quant-ph/0703256",
+    "authors": [
+      "D. Maslov",
+      "S. M. Falconer",
+      "M. Mosca"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1109/tcad.2008.917562",
+    "file": "metadata/papers/Placement08.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.Placement08.CouplingTime"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Quantum Circuit Placement",
+    "year": "2008"
   },
   "PlateauZx22": {
     "arxiv_id": "2102.01828",
@@ -7111,6 +7217,25 @@
     "title": "Improved quantum error correction with randomized compiling",
     "year": "2023"
   },
+  "Subarch23": {
+    "arxiv_id": "2210.09321",
+    "authors": [
+      "Tom Peham",
+      "Lukas Burgholzer",
+      "Robert Wille"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1145/3593594",
+    "file": "metadata/papers/Subarch23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.Subarch23.EmbeddedRoutes"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "On Optimal Subarchitectures for Quantum Circuit Mapping",
+    "year": "2023"
+  },
   "Superconduct21": {
     "arxiv_id": "2010.00215",
     "authors": [
@@ -7382,6 +7507,26 @@
     "supplemental_results": 0,
     "theorems": 1,
     "title": "Approximate Quantum Circuit Synthesis using Block-Encodings",
+    "year": "2020"
+  },
+  "TernaryMap20": {
+    "arxiv_id": "1910.10746",
+    "authors": [
+      "Zhang Jiang",
+      "Amir Kalev",
+      "Wojciech Mruczkiewicz",
+      "Hartmut Neven"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.22331/q-2020-06-04-276",
+    "file": "metadata/papers/TernaryMap20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.TernaryMap20.CompleteTreeCount"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Optimal fermion-to-qubit mapping via ternary trees with applications to reduced quantum states learning",
     "year": "2020"
   },
   "TimeBin14": {
@@ -7730,6 +7875,27 @@
     "theorems": 3,
     "title": "A universal completion of the ZX-calculus",
     "year": "2017"
+  },
+  "VariAware21": {
+    "arxiv_id": "2111.09033",
+    "authors": [
+      "Pengcheng Zhu",
+      "Weiping Ding",
+      "Lihua Wei",
+      "Zhijin Guan",
+      "Shiguang Feng"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1109/TC.2023.3242208",
+    "file": "metadata/papers/VariAware21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.VariAware21.ErrorProduct"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A Variation-Aware Quantum Circuit Mapping Approach Based on Multi-agent Cooperation",
+    "year": "2021"
   },
   "VariantsUrb24": {
     "arxiv_id": "2410.20528",

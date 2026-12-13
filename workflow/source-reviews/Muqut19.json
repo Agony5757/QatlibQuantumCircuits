@@ -1,0 +1,81 @@
+{
+  "paper_id": "Muqut19",
+  "source_sha256": "16cb01f85e5935d4f3fd990a2079c0167933eaa48261f6092c0fe6cc86cc82b4",
+  "library_commit": "42ce41a1a63b1e80260c4be7f3cf9cfc7dc2984b",
+  "consumer": "verification/Batch54Consumer.lean",
+  "source_version": "1911.08559v1",
+  "dimensions": {
+    "math": {
+      "target": "Each cycle has at most one active level, and an unmet interaction forbids activation. The source uses an ILP with placements, neighbors and swap timing and compares its resulting circuits.",
+      "boundary": "§III B, Eqs. (3)–(5), activation conditions. Among any finite set of levels with at most one active bit, any two active candidates in the same cycle coincide. The binary inequality used for compatibility rules out an activation when the blocked-interaction indicator is one. Feasibility constraints, resource optimization and hardware evaluation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.Muqut19.one_activation_per_cycle": {
+              "coverage": "restricted",
+              "note": "Among any finite set of levels with at most one active bit, any two active candidates in the same cycle coincide."
+            },
+            "QatlibQuantumCircuits.Muqut19.blocked_not_active": {
+              "coverage": "restricted",
+              "note": "The binary inequality used for compatibility rules out an activation when the blocked-interaction indicator is one."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source uses an ILP with placements, neighbors and swap timing and compares its resulting circuits.",
+      "boundary": "Feasibility constraints, resource optimization and hardware evaluation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Each cycle has at most one active level, and an unmet interaction forbids activation. The source uses an ILP with placements, neighbors and swap timing and compares its resulting circuits.",
+      "boundary": "§III B, Eqs. (3)–(5), activation conditions. Among any finite set of levels with at most one active bit, any two active candidates in the same cycle coincide. The binary inequality used for compatibility rules out an activation when the blocked-interaction indicator is one. Feasibility constraints, resource optimization and hardware evaluation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.Muqut19.one_activation_per_cycle": {
+              "coverage": "restricted",
+              "note": "Among any finite set of levels with at most one active bit, any two active candidates in the same cycle coincide."
+            },
+            "QatlibQuantumCircuits.Muqut19.blocked_not_active": {
+              "coverage": "restricted",
+              "note": "The binary inequality used for compatibility rules out an activation when the blocked-interaction indicator is one."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source uses an ILP with placements, neighbors and swap timing and compares its resulting circuits.",
+      "boundary": "Feasibility constraints, resource optimization and hardware evaluation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

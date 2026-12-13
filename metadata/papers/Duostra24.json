@@ -1,0 +1,127 @@
+{
+  "id": "Duostra24",
+  "cite_key": "Duostra24",
+  "title": "Robust Qubit Mapping Algorithm via Double-Source Optimal Routing on Large Quantum Circuits",
+  "authors": [
+    "Chin-Yi Cheng",
+    "Chien-Yi Yang",
+    "Yi-Hsiang Kuo",
+    "Ren-Chu Wang",
+    "Hao-Chung Cheng",
+    "Chung-Yang Ric Huang"
+  ],
+  "year": "2024",
+  "arxiv_id": "2210.01306",
+  "doi": "10.1145/3680291",
+  "summary": "Routes from both ends of an interaction with dynamically occupied times and evaluates global scheduling heuristics.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2210.01306v5",
+    "version": "v5",
+    "sha256": "a7e86dbd8bcfde345e46184bda30f7c7a51ec6dfef5e5441b4e481a078d479ad"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3.2.3 and Algorithm 2, occupied-time path recurrence",
+      "statement": "Each movement along a selected path waits for availability and then takes one SWAP duration.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Dual-source optimality and full circuit scheduling",
+      "statement": "The source studies optimal routing for a selected interaction, scheduling heuristics and execution overhead.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.Duostra24.arrival_length_lower",
+      "claims": [
+        "c001"
+      ],
+      "note": "Even with arbitrary finite occupation constraints the completion time is at least the starting time plus the length times the swap duration."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Duostra24.arrival_unblocked",
+      "claims": [
+        "c001"
+      ],
+      "note": "When all vertices are initially available, that lower bound is exact."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Each movement along a selected path waits for availability and then takes one SWAP duration. The source studies optimal routing for a selected interaction, scheduling heuristics and execution overhead.",
+      "boundary": "§3.2.3 and Algorithm 2, occupied-time path recurrence. Even with arbitrary finite occupation constraints the completion time is at least the starting time plus the length times the swap duration. When all vertices are initially available, that lower bound is exact. Dual-source optimality and full circuit scheduling. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Duostra24.arrival_length_lower",
+          "coverage": "restricted",
+          "note": "Even with arbitrary finite occupation constraints the completion time is at least the starting time plus the length times the swap duration."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Duostra24.arrival_unblocked",
+          "coverage": "restricted",
+          "note": "When all vertices are initially available, that lower bound is exact."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source studies optimal routing for a selected interaction, scheduling heuristics and execution overhead.",
+      "boundary": "Dual-source optimality and full circuit scheduling. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Each movement along a selected path waits for availability and then takes one SWAP duration. The source studies optimal routing for a selected interaction, scheduling heuristics and execution overhead.",
+      "boundary": "§3.2.3 and Algorithm 2, occupied-time path recurrence. Even with arbitrary finite occupation constraints the completion time is at least the starting time plus the length times the swap duration. When all vertices are initially available, that lower bound is exact. Dual-source optimality and full circuit scheduling. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Duostra24.arrival_length_lower",
+          "coverage": "restricted",
+          "note": "Even with arbitrary finite occupation constraints the completion time is at least the starting time plus the length times the swap duration."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Duostra24.arrival_unblocked",
+          "coverage": "restricted",
+          "note": "When all vertices are initially available, that lower bound is exact."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Each movement along a selected path waits for availability and then takes one SWAP duration. The source studies optimal routing for a selected interaction, scheduling heuristics and execution overhead.",
+      "boundary": "§3.2.3 and Algorithm 2, occupied-time path recurrence. Even with arbitrary finite occupation constraints the completion time is at least the starting time plus the length times the swap duration. When all vertices are initially available, that lower bound is exact. Dual-source optimality and full circuit scheduling. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Duostra24.arrival_length_lower",
+          "coverage": "restricted",
+          "note": "Even with arbitrary finite occupation constraints the completion time is at least the starting time plus the length times the swap duration."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Duostra24.arrival_unblocked",
+          "coverage": "restricted",
+          "note": "When all vertices are initially available, that lower bound is exact."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "42ce41a1a63b1e80260c4be7f3cf9cfc7dc2984b"
+  }
+}
