@@ -1,0 +1,112 @@
+{
+  "id": "AdderWalk21",
+  "cite_key": "AdderWalk21",
+  "title": "Gate-Based Circuit Designs For Quantum Adder Inspired Quantum Random Walks on Superconducting Qubits",
+  "authors": [
+    "Daniel Koch",
+    "Michael Samodurov",
+    "Andrew Projansky",
+    "Paul M. Alsing"
+  ],
+  "year": "2021",
+  "arxiv_id": "2012.10268",
+  "doi": "10.1142/S021974992150043X",
+  "summary": "Implements periodic quantum walks with an adder shift and analyzes boundary conditions and device costs.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2012.10268v2",
+    "version": "v2",
+    "sha256": "11e84cab91b50e41ff254917fba8988449c09f2b3698d3c9b49429d5d47071e5"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II B and Fig. 1, one-dimensional periodic shift",
+      "statement": "The coin selects whether the periodic position register increments or decrements.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "QFT synthesis and walks with boundaries",
+      "statement": "The source models the Fourier implementation, boundary conditions, circuit scalability and gate resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.AdderWalk21.reverse_shift",
+      "claims": [
+        "c001"
+      ],
+      "note": "For every cyclic register position, reversing the coin after a shift restores the position."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.AdderWalk21.constant_coin_steps",
+      "claims": [
+        "c001"
+      ],
+      "note": "Repeated shifts under an unchanged coin equal translation by the signed step count in the cyclic register."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The coin selects whether the periodic position register increments or decrements. The source models the Fourier implementation, boundary conditions, circuit scalability and gate resources.",
+      "boundary": "§II B and Fig. 1, one-dimensional periodic shift. For every cyclic register position, reversing the coin after a shift restores the position. Repeated shifts under an unchanged coin equal translation by the signed step count in the cyclic register. QFT synthesis and walks with boundaries. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AdderWalk21.constant_coin_steps",
+          "coverage": "restricted",
+          "note": "Repeated shifts under an unchanged coin equal translation by the signed step count in the cyclic register."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AdderWalk21.reverse_shift",
+          "coverage": "restricted",
+          "note": "For every cyclic register position, reversing the coin after a shift restores the position."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source models the Fourier implementation, boundary conditions, circuit scalability and gate resources.",
+      "boundary": "QFT synthesis and walks with boundaries. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The coin selects whether the periodic position register increments or decrements. The source models the Fourier implementation, boundary conditions, circuit scalability and gate resources.",
+      "boundary": "§II B and Fig. 1, one-dimensional periodic shift. For every cyclic register position, reversing the coin after a shift restores the position. Repeated shifts under an unchanged coin equal translation by the signed step count in the cyclic register. QFT synthesis and walks with boundaries. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AdderWalk21.constant_coin_steps",
+          "coverage": "restricted",
+          "note": "Repeated shifts under an unchanged coin equal translation by the signed step count in the cyclic register."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AdderWalk21.reverse_shift",
+          "coverage": "restricted",
+          "note": "For every cyclic register position, reversing the coin after a shift restores the position."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source models the Fourier implementation, boundary conditions, circuit scalability and gate resources.",
+      "boundary": "QFT synthesis and walks with boundaries. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "eae80c5f0a6e7d28211e3bdaf29548199a5e20a3"
+  }
+}

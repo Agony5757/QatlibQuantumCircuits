@@ -1,0 +1,81 @@
+{
+  "paper_id": "StabQram26",
+  "source_sha256": "db9731d04836dc77ffcb6c196744868981940e68a32df1561c00aba8a9ba1673",
+  "library_commit": "eae80c5f0a6e7d28211e3bdaf29548199a5e20a3",
+  "consumer": "verification/Batch50Consumer.lean",
+  "source_version": "2509.26494v3",
+  "dimensions": {
+    "math": {
+      "target": "Selected CNOTs implement each binary matrix row and X gates supply the affine offsets. The source proves a converse for basis-preserving Clifford circuits and studies circuit-depth and application resources.",
+      "boundary": "§II A, Lemma II.1 and Eq. (1), affine synthesis. A finite list of CNOT controls adds the corresponding binary row value to any initial target bit. Adding a row offset gives the affine oracle action on an arbitrary family of target bits. Converse, scheduling and resource comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.StabQram26.loadRow_action": {
+              "coverage": "restricted",
+              "note": "A finite list of CNOT controls adds the corresponding binary row value to any initial target bit."
+            },
+            "QatlibQuantumCircuits.StabQram26.affine_oracle_action": {
+              "coverage": "restricted",
+              "note": "Adding a row offset gives the affine oracle action on an arbitrary family of target bits."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source proves a converse for basis-preserving Clifford circuits and studies circuit-depth and application resources.",
+      "boundary": "Converse, scheduling and resource comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Selected CNOTs implement each binary matrix row and X gates supply the affine offsets. The source proves a converse for basis-preserving Clifford circuits and studies circuit-depth and application resources.",
+      "boundary": "§II A, Lemma II.1 and Eq. (1), affine synthesis. A finite list of CNOT controls adds the corresponding binary row value to any initial target bit. Adding a row offset gives the affine oracle action on an arbitrary family of target bits. Converse, scheduling and resource comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.StabQram26.loadRow_action": {
+              "coverage": "restricted",
+              "note": "A finite list of CNOT controls adds the corresponding binary row value to any initial target bit."
+            },
+            "QatlibQuantumCircuits.StabQram26.affine_oracle_action": {
+              "coverage": "restricted",
+              "note": "Adding a row offset gives the affine oracle action on an arbitrary family of target bits."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source proves a converse for basis-preserving Clifford circuits and studies circuit-depth and application resources.",
+      "boundary": "Converse, scheduling and resource comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

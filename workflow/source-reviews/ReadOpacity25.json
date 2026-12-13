@@ -1,0 +1,74 @@
+{
+  "paper_id": "ReadOpacity25",
+  "source_sha256": "125d15170b846e3a1a5f483db5e1031af92174972e44d048b01a050ffaaaee29",
+  "library_commit": "eae80c5f0a6e7d28211e3bdaf29548199a5e20a3",
+  "consumer": "verification/Batch50Consumer.lean",
+  "source_version": "2512.18526v1",
+  "dimensions": {
+    "math": {
+      "target": "Dephasing commutes with memory-label-preserving processing and may be inserted before an accessible partial trace. The paper proves the correspondence to the query model with measurements, adaptation and CPTP processing and gives discrimination examples.",
+      "boundary": "§4, Lemma 4.1 and Theorem 4.2, finite memory blocks. Any finite composition of linear operations acting separately on ordered pairs of memory labels commutes with deletion of off-diagonal blocks. Summing diagonal memory blocks after such a composition gives the same accessible operator for the original or dephased input. Physical channels, adaptive protocols and inference examples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ReadOpacity25.dephase_commutes": {
+              "coverage": "restricted",
+              "note": "Any finite composition of linear operations acting separately on ordered pairs of memory labels commutes with deletion of off-diagonal blocks."
+            },
+            "QatlibQuantumCircuits.ReadOpacity25.accessible_dephasing": {
+              "coverage": "restricted",
+              "note": "Summing diagonal memory blocks after such a composition gives the same accessible operator for the original or dephased input."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source's opacity theorem is uniform over query counts. The stated results concern exact finite access and discrimination.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Dephasing commutes with memory-label-preserving processing and may be inserted before an accessible partial trace. The paper proves the correspondence to the query model with measurements, adaptation and CPTP processing and gives discrimination examples.",
+      "boundary": "§4, Lemma 4.1 and Theorem 4.2, finite memory blocks. Any finite composition of linear operations acting separately on ordered pairs of memory labels commutes with deletion of off-diagonal blocks. Summing diagonal memory blocks after such a composition gives the same accessible operator for the original or dephased input. Physical channels, adaptive protocols and inference examples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ReadOpacity25.dephase_commutes": {
+              "coverage": "restricted",
+              "note": "Any finite composition of linear operations acting separately on ordered pairs of memory labels commutes with deletion of off-diagonal blocks."
+            },
+            "QatlibQuantumCircuits.ReadOpacity25.accessible_dephasing": {
+              "coverage": "restricted",
+              "note": "Summing diagonal memory blocks after such a composition gives the same accessible operator for the original or dephased input."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper proves the correspondence to the query model with measurements, adaptation and CPTP processing and gives discrimination examples.",
+      "boundary": "Physical channels, adaptive protocols and inference examples. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

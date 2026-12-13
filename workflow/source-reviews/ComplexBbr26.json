@@ -1,0 +1,81 @@
+{
+  "paper_id": "ComplexBbr26",
+  "source_sha256": "cf9558bc23155014bffc621ff19cc0a6520a378893952698fe5c3edc7bb2b701",
+  "library_commit": "eae80c5f0a6e7d28211e3bdaf29548199a5e20a3",
+  "consumer": "verification/Batch50Consumer.lean",
+  "source_version": "2604.25644v1",
+  "dimensions": {
+    "math": {
+      "target": "The precomputed angle splits the parent magnitude into the square roots of the two normalized child weights. The proposed method prepares complex amplitudes using QRAM queries and estimates errors, gate counts and workspace.",
+      "boundary": "§IV A, Definition 9 and Eq. (2), rotation split. Cosine and sine of half the precomputed angle give the complete two-branch real magnitude vector whenever the total weight is positive. Multiplying the squared amplitudes by the parent weight gives the exact child weights, including the all-zero branch. Coherent loading, leaf phases, arithmetic and resource effects. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ComplexBbr26.rotation_split": {
+              "coverage": "restricted",
+              "note": "Cosine and sine of half the precomputed angle give the complete two-branch real magnitude vector whenever the total weight is positive."
+            },
+            "QatlibQuantumCircuits.ComplexBbr26.weighted_probabilities": {
+              "coverage": "restricted",
+              "note": "Multiplying the squared amplitudes by the parent weight gives the exact child weights, including the all-zero branch."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The proposed method prepares complex amplitudes using QRAM queries and estimates errors, gate counts and workspace.",
+      "boundary": "Coherent loading, leaf phases, arithmetic and resource effects. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The precomputed angle splits the parent magnitude into the square roots of the two normalized child weights. The proposed method prepares complex amplitudes using QRAM queries and estimates errors, gate counts and workspace.",
+      "boundary": "§IV A, Definition 9 and Eq. (2), rotation split. Cosine and sine of half the precomputed angle give the complete two-branch real magnitude vector whenever the total weight is positive. Multiplying the squared amplitudes by the parent weight gives the exact child weights, including the all-zero branch. Coherent loading, leaf phases, arithmetic and resource effects. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ComplexBbr26.rotation_split": {
+              "coverage": "restricted",
+              "note": "Cosine and sine of half the precomputed angle give the complete two-branch real magnitude vector whenever the total weight is positive."
+            },
+            "QatlibQuantumCircuits.ComplexBbr26.weighted_probabilities": {
+              "coverage": "restricted",
+              "note": "Multiplying the squared amplitudes by the parent weight gives the exact child weights, including the all-zero branch."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The proposed method prepares complex amplitudes using QRAM queries and estimates errors, gate counts and workspace.",
+      "boundary": "Coherent loading, leaf phases, arithmetic and resource effects. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "ParallelMul26",
+  "cite_key": "ParallelMul26",
+  "title": "A Polylogarithmic-Depth Quantum Multiplier",
+  "authors": [
+    "Fred Sun",
+    "Anton Borissov"
+  ],
+  "year": "2026",
+  "arxiv_id": "2604.09847",
+  "summary": "Constructs a partial-product arithmetic tree with shifted overlap merges and reusable carry-lookahead adders.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2604.09847v1",
+    "version": "v1",
+    "sha256": "a500ad473c9b4d30e910c5a2348ce103ab6cd1d36cd05a69d0e96df7871e8326"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II D, Eq. (9) and Fig. 2, shifted merge",
+      "statement": "A shifted term preserves a low suffix. The remaining overlap and any high carry can be processed separately.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Complete parallel multiplication tree and costs",
+      "statement": "The source implements the multiplication circuit and derives its polylogarithmic depth and ancilla costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ParallelMul26.copy_low_suffix",
+      "claims": [
+        "c001"
+      ],
+      "note": "The word remainder below the supplied shift is unchanged by adding the shifted high term."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ParallelMul26.overlap_quotient",
+      "claims": [
+        "c001"
+      ],
+      "note": "The upper quotient equals the old upper quotient plus the high term."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ParallelMul26.merge_with_carry",
+      "claims": [
+        "c001"
+      ],
+      "note": "The copied suffix, overlap remainder and propagated upper carry exactly reconstruct the shifted sum."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A shifted term preserves a low suffix. The remaining overlap and any high carry can be processed separately. The source implements the multiplication circuit and derives its polylogarithmic depth and ancilla costs.",
+      "boundary": "§II D, Eq. (9) and Fig. 2, shifted merge. The word remainder below the supplied shift is unchanged by adding the shifted high term. The upper quotient equals the old upper quotient plus the high term. The copied suffix, overlap remainder and propagated upper carry exactly reconstruct the shifted sum. Complete parallel multiplication tree and costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelMul26.copy_low_suffix",
+          "coverage": "restricted",
+          "note": "The word remainder below the supplied shift is unchanged by adding the shifted high term."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelMul26.merge_with_carry",
+          "coverage": "restricted",
+          "note": "The copied suffix, overlap remainder and propagated upper carry exactly reconstruct the shifted sum."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelMul26.overlap_quotient",
+          "coverage": "restricted",
+          "note": "The upper quotient equals the old upper quotient plus the high term."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source implements the multiplication circuit and derives its polylogarithmic depth and ancilla costs.",
+      "boundary": "Complete parallel multiplication tree and costs. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A shifted term preserves a low suffix. The remaining overlap and any high carry can be processed separately. The source implements the multiplication circuit and derives its polylogarithmic depth and ancilla costs.",
+      "boundary": "§II D, Eq. (9) and Fig. 2, shifted merge. The word remainder below the supplied shift is unchanged by adding the shifted high term. The upper quotient equals the old upper quotient plus the high term. The copied suffix, overlap remainder and propagated upper carry exactly reconstruct the shifted sum. Complete parallel multiplication tree and costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelMul26.copy_low_suffix",
+          "coverage": "restricted",
+          "note": "The word remainder below the supplied shift is unchanged by adding the shifted high term."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelMul26.merge_with_carry",
+          "coverage": "restricted",
+          "note": "The copied suffix, overlap remainder and propagated upper carry exactly reconstruct the shifted sum."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelMul26.overlap_quotient",
+          "coverage": "restricted",
+          "note": "The upper quotient equals the old upper quotient plus the high term."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source implements the multiplication circuit and derives its polylogarithmic depth and ancilla costs.",
+      "boundary": "Complete parallel multiplication tree and costs. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "eae80c5f0a6e7d28211e3bdaf29548199a5e20a3"
+  }
+}

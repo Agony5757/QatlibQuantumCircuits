@@ -1,0 +1,89 @@
+{
+  "paper_id": "ParallelMul26",
+  "source_sha256": "a500ad473c9b4d30e910c5a2348ce103ab6cd1d36cd05a69d0e96df7871e8326",
+  "library_commit": "eae80c5f0a6e7d28211e3bdaf29548199a5e20a3",
+  "consumer": "verification/Batch50Consumer.lean",
+  "source_version": "2604.09847v1",
+  "dimensions": {
+    "math": {
+      "target": "A shifted term preserves a low suffix. The remaining overlap and any high carry can be processed separately. The source implements the multiplication circuit and derives its polylogarithmic depth and ancilla costs.",
+      "boundary": "§II D, Eq. (9) and Fig. 2, shifted merge. The word remainder below the supplied shift is unchanged by adding the shifted high term. The upper quotient equals the old upper quotient plus the high term. The copied suffix, overlap remainder and propagated upper carry exactly reconstruct the shifted sum. Complete parallel multiplication tree and costs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ParallelMul26.copy_low_suffix": {
+              "coverage": "restricted",
+              "note": "The word remainder below the supplied shift is unchanged by adding the shifted high term."
+            },
+            "QatlibQuantumCircuits.ParallelMul26.overlap_quotient": {
+              "coverage": "restricted",
+              "note": "The upper quotient equals the old upper quotient plus the high term."
+            },
+            "QatlibQuantumCircuits.ParallelMul26.merge_with_carry": {
+              "coverage": "restricted",
+              "note": "The copied suffix, overlap remainder and propagated upper carry exactly reconstruct the shifted sum."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source implements the multiplication circuit and derives its polylogarithmic depth and ancilla costs.",
+      "boundary": "Complete parallel multiplication tree and costs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A shifted term preserves a low suffix. The remaining overlap and any high carry can be processed separately. The source implements the multiplication circuit and derives its polylogarithmic depth and ancilla costs.",
+      "boundary": "§II D, Eq. (9) and Fig. 2, shifted merge. The word remainder below the supplied shift is unchanged by adding the shifted high term. The upper quotient equals the old upper quotient plus the high term. The copied suffix, overlap remainder and propagated upper carry exactly reconstruct the shifted sum. Complete parallel multiplication tree and costs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ParallelMul26.copy_low_suffix": {
+              "coverage": "restricted",
+              "note": "The word remainder below the supplied shift is unchanged by adding the shifted high term."
+            },
+            "QatlibQuantumCircuits.ParallelMul26.overlap_quotient": {
+              "coverage": "restricted",
+              "note": "The upper quotient equals the old upper quotient plus the high term."
+            },
+            "QatlibQuantumCircuits.ParallelMul26.merge_with_carry": {
+              "coverage": "restricted",
+              "note": "The copied suffix, overlap remainder and propagated upper carry exactly reconstruct the shifted sum."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source implements the multiplication circuit and derives its polylogarithmic depth and ancilla costs.",
+      "boundary": "Complete parallel multiplication tree and costs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

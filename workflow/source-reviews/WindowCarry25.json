@@ -1,0 +1,81 @@
+{
+  "paper_id": "WindowCarry25",
+  "source_sha256": "0d9061151450ea285b38f9345a58e9bdf8e3775695288fee46dbb81ea817ea13",
+  "library_commit": "eae80c5f0a6e7d28211e3bdaf29548199a5e20a3",
+  "consumer": "verification/Batch50Consumer.lean",
+  "source_version": "2510.23212v1",
+  "dimensions": {
+    "math": {
+      "target": "The prefix of a block combines its local generate bit with the incoming block carry masked by the local propagator. The source analyzes the complete reversible adder, routing, gate depth and workspace on a two-dimensional lattice.",
+      "boundary": "Appendix B, Algorithm 2, block and merge phases. For arbitrary finite Boolean input columns, applying the computed generate–propagate summary equals the serial carry fold. The XOR merge gives the serial carry at any chosen within-block prefix after processing the preceding low columns. Full carry and accounting for a two-dimensional layout. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.WindowCarry25.summary_apply": {
+              "coverage": "restricted",
+              "note": "For arbitrary finite Boolean input columns, applying the computed generate–propagate summary equals the serial carry fold."
+            },
+            "QatlibQuantumCircuits.WindowCarry25.merge_phase": {
+              "coverage": "restricted",
+              "note": "The XOR merge gives the serial carry at any chosen within-block prefix after processing the preceding low columns."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source analyzes the complete reversible adder, routing, gate depth and workspace on a two-dimensional lattice.",
+      "boundary": "Full carry and accounting for a two-dimensional layout. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The prefix of a block combines its local generate bit with the incoming block carry masked by the local propagator. The source analyzes the complete reversible adder, routing, gate depth and workspace on a two-dimensional lattice.",
+      "boundary": "Appendix B, Algorithm 2, block and merge phases. For arbitrary finite Boolean input columns, applying the computed generate–propagate summary equals the serial carry fold. The XOR merge gives the serial carry at any chosen within-block prefix after processing the preceding low columns. Full carry and accounting for a two-dimensional layout. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.WindowCarry25.summary_apply": {
+              "coverage": "restricted",
+              "note": "For arbitrary finite Boolean input columns, applying the computed generate–propagate summary equals the serial carry fold."
+            },
+            "QatlibQuantumCircuits.WindowCarry25.merge_phase": {
+              "coverage": "restricted",
+              "note": "The XOR merge gives the serial carry at any chosen within-block prefix after processing the preceding low columns."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source analyzes the complete reversible adder, routing, gate depth and workspace on a two-dimensional lattice.",
+      "boundary": "Full carry and accounting for a two-dimensional layout. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

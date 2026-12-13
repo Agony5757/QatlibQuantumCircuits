@@ -1,0 +1,81 @@
+{
+  "paper_id": "SwapQueue21",
+  "source_sha256": "cab65214f6cbe0e690abf3d889177c26a4e49602c4e659fbffaf2dc5e3a3ea0b",
+  "library_commit": "eae80c5f0a6e7d28211e3bdaf29548199a5e20a3",
+  "consumer": "verification/Batch50Consumer.lean",
+  "source_version": "2106.13998v1",
+  "dimensions": {
+    "math": {
+      "target": "The geometric stationary full weight has the quotient expression away from its singularities and is uniform at unit load. The source relates a network response estimate to compiled SWAP depths and discusses scalability.",
+      "boundary": "§§3.3–3.4, Eq. (2), full finite-capacity queue. The normalized finite geometric weight equals the quotient in Eq. (2) whenever that quotient has a nonzero denominator. Evaluating the normalized finite weights at load one produces one over capacity plus one. Queue-network and compiled SWAP validation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SwapQueue21.fullWeight_closed": {
+              "coverage": "restricted",
+              "note": "The normalized finite geometric weight equals the quotient in Eq. (2) whenever that quotient has a nonzero denominator."
+            },
+            "QatlibQuantumCircuits.SwapQueue21.fullWeight_unit_load": {
+              "coverage": "restricted",
+              "note": "Evaluating the normalized finite weights at load one produces one over capacity plus one."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source relates a network response estimate to compiled SWAP depths and discusses scalability.",
+      "boundary": "Queue-network and compiled SWAP validation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source relates a network response estimate to compiled SWAP depths and discusses scalability.",
+      "boundary": "Queue-network and compiled SWAP validation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The geometric stationary full weight has the quotient expression away from its singularities and is uniform at unit load. The source relates a network response estimate to compiled SWAP depths and discusses scalability.",
+      "boundary": "§§3.3–3.4, Eq. (2), full finite-capacity queue. The normalized finite geometric weight equals the quotient in Eq. (2) whenever that quotient has a nonzero denominator. Evaluating the normalized finite weights at load one produces one over capacity plus one. Queue-network and compiled SWAP validation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.SwapQueue21.fullWeight_closed": {
+              "coverage": "restricted",
+              "note": "The normalized finite geometric weight equals the quotient in Eq. (2) whenever that quotient has a nonzero denominator."
+            },
+            "QatlibQuantumCircuits.SwapQueue21.fullWeight_unit_load": {
+              "coverage": "restricted",
+              "note": "Evaluating the normalized finite weights at load one produces one over capacity plus one."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

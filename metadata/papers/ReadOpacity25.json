@@ -1,0 +1,106 @@
+{
+  "id": "ReadOpacity25",
+  "cite_key": "ReadOpacity25",
+  "title": "Read-Only Opacity and Restricted-Access Inference on Quantum Memories via U-QRAM",
+  "authors": [
+    "Leonardo Bohac"
+  ],
+  "year": "2025",
+  "arxiv_id": "2512.18526",
+  "summary": "Studies which memory-state statistics are visible to read-only QRAM queries.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2512.18526v1",
+    "version": "v1",
+    "sha256": "125d15170b846e3a1a5f483db5e1031af92174972e44d048b01a050ffaaaee29"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4, Lemma 4.1 and Theorem 4.2, finite memory blocks",
+      "statement": "Dephasing commutes with memory-label-preserving processing and may be inserted before an accessible partial trace.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Physical channels, adaptive protocols and inference examples",
+      "statement": "The paper proves the correspondence to the query model with measurements, adaptation and CPTP processing and gives discrimination examples.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ReadOpacity25.dephase_commutes",
+      "claims": [
+        "c001"
+      ],
+      "note": "Any finite composition of linear operations acting separately on ordered pairs of memory labels commutes with deletion of off-diagonal blocks."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ReadOpacity25.accessible_dephasing",
+      "claims": [
+        "c001"
+      ],
+      "note": "Summing diagonal memory blocks after such a composition gives the same accessible operator for the original or dephased input."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Dephasing commutes with memory-label-preserving processing and may be inserted before an accessible partial trace. The paper proves the correspondence to the query model with measurements, adaptation and CPTP processing and gives discrimination examples.",
+      "boundary": "§4, Lemma 4.1 and Theorem 4.2, finite memory blocks. Any finite composition of linear operations acting separately on ordered pairs of memory labels commutes with deletion of off-diagonal blocks. Summing diagonal memory blocks after such a composition gives the same accessible operator for the original or dephased input. Physical channels, adaptive protocols and inference examples. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ReadOpacity25.accessible_dephasing",
+          "coverage": "restricted",
+          "note": "Summing diagonal memory blocks after such a composition gives the same accessible operator for the original or dephased input."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ReadOpacity25.dephase_commutes",
+          "coverage": "restricted",
+          "note": "Any finite composition of linear operations acting separately on ordered pairs of memory labels commutes with deletion of off-diagonal blocks."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source's opacity theorem is uniform over query counts. The stated results concern exact finite access and discrimination."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Dephasing commutes with memory-label-preserving processing and may be inserted before an accessible partial trace. The paper proves the correspondence to the query model with measurements, adaptation and CPTP processing and gives discrimination examples.",
+      "boundary": "§4, Lemma 4.1 and Theorem 4.2, finite memory blocks. Any finite composition of linear operations acting separately on ordered pairs of memory labels commutes with deletion of off-diagonal blocks. Summing diagonal memory blocks after such a composition gives the same accessible operator for the original or dephased input. Physical channels, adaptive protocols and inference examples. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ReadOpacity25.accessible_dephasing",
+          "coverage": "restricted",
+          "note": "Summing diagonal memory blocks after such a composition gives the same accessible operator for the original or dephased input."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ReadOpacity25.dephase_commutes",
+          "coverage": "restricted",
+          "note": "Any finite composition of linear operations acting separately on ordered pairs of memory labels commutes with deletion of off-diagonal blocks."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper proves the correspondence to the query model with measurements, adaptation and CPTP processing and gives discrimination examples.",
+      "boundary": "Physical channels, adaptive protocols and inference examples. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "eae80c5f0a6e7d28211e3bdaf29548199a5e20a3"
+  }
+}

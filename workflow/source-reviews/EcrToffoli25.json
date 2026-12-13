@@ -1,0 +1,74 @@
+{
+  "paper_id": "EcrToffoli25",
+  "source_sha256": "8fe4adc3dd85652c9b7b221cfc3253d02c38105826e8959167f06911a7270b21",
+  "library_commit": "eae80c5f0a6e7d28211e3bdaf29548199a5e20a3",
+  "consumer": "verification/Batch50Consumer.lean",
+  "source_version": "2501.02222v1",
+  "dimensions": {
+    "math": {
+      "target": "The ECR operation uses a normalized complex matrix in the ordered computational basis. The nine-gate product is considered with local gates, coupling and experimental comparisons.",
+      "boundary": "§III C, Eq. (19), displayed normalized two-qubit matrix. The exact displayed numerator matrix squares to twice the identity. Including the factor inverse square root of two gives an involution on the two-qubit basis space. Toffoli synthesis and hardware resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.EcrToffoli25.numerator_square": {
+              "coverage": "restricted",
+              "note": "The exact displayed numerator matrix squares to twice the identity."
+            },
+            "QatlibQuantumCircuits.EcrToffoli25.echo_involution": {
+              "coverage": "restricted",
+              "note": "Including the factor inverse square root of two gives an involution on the two-qubit basis space."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source concerns a specific fixed-size Toffoli decomposition and hardware measurements.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The ECR operation uses a normalized complex matrix in the ordered computational basis. The nine-gate product is considered with local gates, coupling and experimental comparisons.",
+      "boundary": "§III C, Eq. (19), displayed normalized two-qubit matrix. The exact displayed numerator matrix squares to twice the identity. Including the factor inverse square root of two gives an involution on the two-qubit basis space. Toffoli synthesis and hardware resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.EcrToffoli25.numerator_square": {
+              "coverage": "restricted",
+              "note": "The exact displayed numerator matrix squares to twice the identity."
+            },
+            "QatlibQuantumCircuits.EcrToffoli25.echo_involution": {
+              "coverage": "restricted",
+              "note": "Including the factor inverse square root of two gives an involution on the two-qubit basis space."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The nine-gate product is considered with local gates, coupling and experimental comparisons.",
+      "boundary": "Toffoli synthesis and hardware resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
