@@ -1,0 +1,73 @@
+{
+  "paper_id": "UnivQudit24",
+  "source_sha256": "4da24cc95b07b3c4c0bcb649b041854b038e35c2acd8158ca1636da340889d86",
+  "library_commit": "6ef82cda7198d314a763477bcf457c40bf9b50ff",
+  "consumer": "verification/Batch35Consumer.lean",
+  "source_version": "2407.10396v2",
+  "dimensions": {
+    "math": {
+      "target": "The qutrit diagonal T generator has order nine. The source constructs groups for multiple dimensions, derives representation and decay formulas and compares circuit and sample resources.",
+      "boundary": "Eqs. (3.1) and (4.8), order of the primitive qutrit phase. For any primitive ninth-root phase, the three-dimensional primitive diagonal gate shown in Eq. (4.8) has identity power exactly at multiples of nine. Sections 3–5, group construction and numerical benchmarking. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.UnivQudit24.qutrit_t_power_iff": {
+              "coverage": "restricted",
+              "note": "For any primitive ninth-root phase, the three-dimensional primitive diagonal gate shown in Eq. (4.8) has identity power exactly at multiples of nine."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source constructs groups for multiple dimensions, derives representation and decay formulas and compares circuit and sample resources.",
+      "boundary": "Sections 3–5, group construction and numerical benchmarking. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The qutrit diagonal T generator has order nine. The source constructs groups for multiple dimensions, derives representation and decay formulas and compares circuit and sample resources.",
+      "boundary": "Eqs. (3.1) and (4.8), order of the primitive qutrit phase. For any primitive ninth-root phase, the three-dimensional primitive diagonal gate shown in Eq. (4.8) has identity power exactly at multiples of nine. Sections 3–5, group construction and numerical benchmarking. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.UnivQudit24.qutrit_t_power_iff": {
+              "coverage": "restricted",
+              "note": "For any primitive ninth-root phase, the three-dimensional primitive diagonal gate shown in Eq. (4.8) has identity power exactly at multiples of nine."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source constructs groups for multiple dimensions, derives representation and decay formulas and compares circuit and sample resources.",
+      "boundary": "Sections 3–5, group construction and numerical benchmarking. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

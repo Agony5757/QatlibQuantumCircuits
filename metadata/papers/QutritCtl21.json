@@ -1,0 +1,114 @@
+{
+  "id": "QutritCtl21",
+  "cite_key": "QutritCtl21",
+  "title": "Characterization of Control in a Superconducting Qutrit Using Randomized Benchmarking",
+  "authors": [
+    "M. Kononenko",
+    "M. A. Yurtalan",
+    "S. Ren",
+    "J. Shi",
+    "S. Ashhab",
+    "A. Lupascu"
+  ],
+  "year": "2021",
+  "arxiv_id": "2009.00599",
+  "doi": "10.1103/physrevresearch.3.l042007",
+  "summary": "Benchmarks synthesized control gates on a superconducting three-level device.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2009.00599v2",
+    "version": "v2",
+    "sha256": "31439298394d7cc76fff5e54acf2f300ae268a05b3a4cf1998c7a7dd7f666d4d"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Supplemental Eqs. (S1)–(S4), swapped population readout",
+      "statement": "Calibrated measurements with different population swaps give a linear system for qutrit state populations.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Main text and supplements, control and characterization",
+      "statement": "The source synthesizes qutrit gates and evaluates fidelity, physical leakage, pulse errors and scaling with dimension.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.QutritCtl21.first_voltage_difference",
+      "claims": [
+        "c001"
+      ],
+      "note": "The swap of levels zero and one isolates their voltage contrast times their population difference."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.QutritCtl21.population_zero_from_swaps",
+      "claims": [
+        "c001"
+      ],
+      "note": "With two nonzero calibration contrasts and normalized populations, the two differences determine the zero-level population exactly. Noisy constrained fitting remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Calibrated measurements with different population swaps give a linear system for qutrit state populations. The source synthesizes qutrit gates and evaluates fidelity, physical leakage, pulse errors and scaling with dimension.",
+      "boundary": "Supplemental Eqs. (S1)–(S4), swapped population readout. The swap of levels zero and one isolates their voltage contrast times their population difference. With two nonzero calibration contrasts and normalized populations, the two differences determine the zero-level population exactly. Noisy constrained fitting remains open. Main text and supplements, control and characterization. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QutritCtl21.first_voltage_difference",
+          "coverage": "restricted",
+          "note": "The swap of levels zero and one isolates their voltage contrast times their population difference."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QutritCtl21.population_zero_from_swaps",
+          "coverage": "restricted",
+          "note": "With two nonzero calibration contrasts and normalized populations, the two differences determine the zero-level population exactly. Noisy constrained fitting remains open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source synthesizes qutrit gates and evaluates fidelity, physical leakage, pulse errors and scaling with dimension.",
+      "boundary": "Main text and supplements, control and characterization. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Calibrated measurements with different population swaps give a linear system for qutrit state populations. The source synthesizes qutrit gates and evaluates fidelity, physical leakage, pulse errors and scaling with dimension.",
+      "boundary": "Supplemental Eqs. (S1)–(S4), swapped population readout. The swap of levels zero and one isolates their voltage contrast times their population difference. With two nonzero calibration contrasts and normalized populations, the two differences determine the zero-level population exactly. Noisy constrained fitting remains open. Main text and supplements, control and characterization. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QutritCtl21.first_voltage_difference",
+          "coverage": "restricted",
+          "note": "The swap of levels zero and one isolates their voltage contrast times their population difference."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QutritCtl21.population_zero_from_swaps",
+          "coverage": "restricted",
+          "note": "With two nonzero calibration contrasts and normalized populations, the two differences determine the zero-level population exactly. Noisy constrained fitting remains open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source synthesizes qutrit gates and evaluates fidelity, physical leakage, pulse errors and scaling with dimension.",
+      "boundary": "Main text and supplements, control and characterization. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6ef82cda7198d314a763477bcf457c40bf9b50ff"
+  }
+}

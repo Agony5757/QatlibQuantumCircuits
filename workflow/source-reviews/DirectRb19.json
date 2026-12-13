@@ -1,0 +1,89 @@
+{
+  "paper_id": "DirectRb19",
+  "source_sha256": "92745bf197f20a180522bf1d0fb99d2595aab4c0f534b4ec6747ef21efb17eff",
+  "library_commit": "6ef82cda7198d314a763477bcf457c40bf9b50ff",
+  "consumer": "verification/Batch35Consumer.lean",
+  "source_version": "1807.07975v3",
+  "dimensions": {
+    "math": {
+      "target": "A random stabilizer state is an eigenstate of a fixed nonidentity Pauli with probability given by the ratio of nonidentity stabilizers to nonidentity Paulis. The source constructs the native-layer protocol, compares costs and errors with Clifford benchmarking, and studies direct decay.",
+      "boundary": "DRB simulations, Pauli incidence with stabilizer states. A finite balanced incidence table satisfies exact double counting of the row and column totals. When both finite types are nonempty, the normalized incidence rate per Pauli equals the normalized incidence rate per stabilizer state. The dimension expression simplifies to the reciprocal of dimension plus one. Concrete stabilizer incidence counting and transitivity remain open. Protocol, experiment and asymptotic simulations. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DirectRb19.incidence_totals": {
+              "coverage": "restricted",
+              "note": "A finite balanced incidence table satisfies exact double counting of the row and column totals."
+            },
+            "QatlibQuantumCircuits.DirectRb19.normalized_incidence_fraction": {
+              "coverage": "restricted",
+              "note": "When both finite types are nonempty, the normalized incidence rate per Pauli equals the normalized incidence rate per stabilizer state."
+            },
+            "QatlibQuantumCircuits.DirectRb19.eigenstate_fraction": {
+              "coverage": "restricted",
+              "note": "The dimension expression simplifies to the reciprocal of dimension plus one. Concrete stabilizer incidence counting and transitivity remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source constructs the native-layer protocol, compares costs and errors with Clifford benchmarking, and studies direct decay.",
+      "boundary": "Protocol, experiment and asymptotic simulations. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A random stabilizer state is an eigenstate of a fixed nonidentity Pauli with probability given by the ratio of nonidentity stabilizers to nonidentity Paulis. The source constructs the native-layer protocol, compares costs and errors with Clifford benchmarking, and studies direct decay.",
+      "boundary": "DRB simulations, Pauli incidence with stabilizer states. A finite balanced incidence table satisfies exact double counting of the row and column totals. When both finite types are nonempty, the normalized incidence rate per Pauli equals the normalized incidence rate per stabilizer state. The dimension expression simplifies to the reciprocal of dimension plus one. Concrete stabilizer incidence counting and transitivity remain open. Protocol, experiment and asymptotic simulations. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DirectRb19.incidence_totals": {
+              "coverage": "restricted",
+              "note": "A finite balanced incidence table satisfies exact double counting of the row and column totals."
+            },
+            "QatlibQuantumCircuits.DirectRb19.normalized_incidence_fraction": {
+              "coverage": "restricted",
+              "note": "When both finite types are nonempty, the normalized incidence rate per Pauli equals the normalized incidence rate per stabilizer state."
+            },
+            "QatlibQuantumCircuits.DirectRb19.eigenstate_fraction": {
+              "coverage": "restricted",
+              "note": "The dimension expression simplifies to the reciprocal of dimension plus one. Concrete stabilizer incidence counting and transitivity remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source constructs the native-layer protocol, compares costs and errors with Clifford benchmarking, and studies direct decay.",
+      "boundary": "Protocol, experiment and asymptotic simulations. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

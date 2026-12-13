@@ -1,0 +1,94 @@
+{
+  "id": "UnivQudit24",
+  "cite_key": "UnivQudit24",
+  "title": "Randomised benchmarking for universal qudit gates",
+  "authors": [
+    "David Amaro-Alcalá",
+    "Barry C. Sanders",
+    "Hubert de Guise"
+  ],
+  "year": "2024",
+  "arxiv_id": "2407.10396",
+  "doi": "10.1088/1367-2630/ad6635",
+  "summary": "Uses real hyperdihedral groups to benchmark universal qudit gate sets.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2407.10396v2",
+    "version": "v2",
+    "sha256": "4da24cc95b07b3c4c0bcb649b041854b038e35c2acd8158ca1636da340889d86"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (3.1) and (4.8), order of the primitive qutrit phase",
+      "statement": "The qutrit diagonal T generator has order nine.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sections 3–5, group construction and numerical benchmarking",
+      "statement": "The source constructs groups for multiple dimensions, derives representation and decay formulas and compares circuit and sample resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.UnivQudit24.qutrit_t_power_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any primitive ninth-root phase, the three-dimensional primitive diagonal gate shown in Eq. (4.8) has identity power exactly at multiples of nine."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The qutrit diagonal T generator has order nine. The source constructs groups for multiple dimensions, derives representation and decay formulas and compares circuit and sample resources.",
+      "boundary": "Eqs. (3.1) and (4.8), order of the primitive qutrit phase. For any primitive ninth-root phase, the three-dimensional primitive diagonal gate shown in Eq. (4.8) has identity power exactly at multiples of nine. Sections 3–5, group construction and numerical benchmarking. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.UnivQudit24.qutrit_t_power_iff",
+          "coverage": "restricted",
+          "note": "For any primitive ninth-root phase, the three-dimensional primitive diagonal gate shown in Eq. (4.8) has identity power exactly at multiples of nine."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source constructs groups for multiple dimensions, derives representation and decay formulas and compares circuit and sample resources.",
+      "boundary": "Sections 3–5, group construction and numerical benchmarking. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The qutrit diagonal T generator has order nine. The source constructs groups for multiple dimensions, derives representation and decay formulas and compares circuit and sample resources.",
+      "boundary": "Eqs. (3.1) and (4.8), order of the primitive qutrit phase. For any primitive ninth-root phase, the three-dimensional primitive diagonal gate shown in Eq. (4.8) has identity power exactly at multiples of nine. Sections 3–5, group construction and numerical benchmarking. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.UnivQudit24.qutrit_t_power_iff",
+          "coverage": "restricted",
+          "note": "For any primitive ninth-root phase, the three-dimensional primitive diagonal gate shown in Eq. (4.8) has identity power exactly at multiples of nine."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source constructs groups for multiple dimensions, derives representation and decay formulas and compares circuit and sample resources.",
+      "boundary": "Sections 3–5, group construction and numerical benchmarking. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6ef82cda7198d314a763477bcf457c40bf9b50ff"
+  }
+}

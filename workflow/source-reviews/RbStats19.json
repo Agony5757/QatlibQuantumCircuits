@@ -1,0 +1,81 @@
+{
+  "paper_id": "RbStats19",
+  "source_sha256": "b2e4dc1e3fe0ff0863369500962be96ca9c5bedc404bd94faf4432357158b9fe",
+  "library_commit": "6ef82cda7198d314a763477bcf457c40bf9b50ff",
+  "consumer": "verification/Batch35Consumer.lean",
+  "source_version": "1901.00535v1",
+  "dimensions": {
+    "math": {
+      "target": "Applying a power to a noisy survival estimate induces a correction determined by the centered moments. The paper derives asymptotic bias and uncertainty, chooses sequence lengths and studies statistical and acquisition resources.",
+      "boundary": "Eqs. (9)–(10), transformed survival estimates. For a finite centered perturbation and unit total weights, the square transformation adds exactly the centered second moment. The cube transformation has the exact second-order term times three times the center plus the centered third moment. Sections III–V, general powers, optimization and samples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RbStats19.square_power_bias": {
+              "coverage": "restricted",
+              "note": "For a finite centered perturbation and unit total weights, the square transformation adds exactly the centered second moment."
+            },
+            "QatlibQuantumCircuits.RbStats19.cubic_power_bias": {
+              "coverage": "restricted",
+              "note": "The cube transformation has the exact second-order term times three times the center plus the centered third moment."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper derives asymptotic bias and uncertainty, chooses sequence lengths and studies statistical and acquisition resources.",
+      "boundary": "Sections III–V, general powers, optimization and samples. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Applying a power to a noisy survival estimate induces a correction determined by the centered moments. The paper derives asymptotic bias and uncertainty, chooses sequence lengths and studies statistical and acquisition resources.",
+      "boundary": "Eqs. (9)–(10), transformed survival estimates. For a finite centered perturbation and unit total weights, the square transformation adds exactly the centered second moment. The cube transformation has the exact second-order term times three times the center plus the centered third moment. Sections III–V, general powers, optimization and samples. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RbStats19.square_power_bias": {
+              "coverage": "restricted",
+              "note": "For a finite centered perturbation and unit total weights, the square transformation adds exactly the centered second moment."
+            },
+            "QatlibQuantumCircuits.RbStats19.cubic_power_bias": {
+              "coverage": "restricted",
+              "note": "The cube transformation has the exact second-order term times three times the center plus the centered third moment."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper derives asymptotic bias and uncertainty, chooses sequence lengths and studies statistical and acquisition resources.",
+      "boundary": "Sections III–V, general powers, optimization and samples. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

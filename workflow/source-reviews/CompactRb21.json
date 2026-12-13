@@ -1,0 +1,83 @@
+{
+  "paper_id": "CompactRb21",
+  "source_sha256": "9e8f42f1d4ec8992930e2089e19dea5508b1f1b133dc6798206e173629b2d657",
+  "library_commit": "6ef82cda7198d314a763477bcf457c40bf9b50ff",
+  "consumer": "verification/Batch35Consumer.lean",
+  "source_version": "2111.10357v1",
+  "dimensions": {
+    "math": {
+      "target": "The model based on iterates of near-ideal operators controls the effect of each step perturbation on the length-dependent signal. The source proves a finite-mode fit for compact-group sampling and discusses experimental quantities and efficacy.",
+      "boundary": "§2.2, matrix-depth model and perturbation. For two contractions in a unital normed ring with unit norm, their finite depth powers differ in norm by at most the depth times their single-step difference. The compact-group integral and the sharper spectral error in Theorem 1 remain open. Theorem 1 and applications, compact Fourier spectra. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CompactRb21.contraction_powers_distance": {
+              "coverage": "restricted",
+              "note": "For two contractions in a unital normed ring with unit norm, their finite depth powers differ in norm by at most the depth times their single-step difference. The compact-group integral and the sharper spectral error in Theorem 1 remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The model based on iterates of near-ideal operators controls the effect of each step perturbation on the length-dependent signal. The source proves a finite-mode fit for compact-group sampling and discusses experimental quantities and efficacy.",
+      "boundary": "§2.2, matrix-depth model and perturbation. For two contractions in a unital normed ring with unit norm, their finite depth powers differ in norm by at most the depth times their single-step difference. The compact-group integral and the sharper spectral error in Theorem 1 remain open. Theorem 1 and applications, compact Fourier spectra. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CompactRb21.contraction_powers_distance": {
+              "coverage": "restricted",
+              "note": "For two contractions in a unital normed ring with unit norm, their finite depth powers differ in norm by at most the depth times their single-step difference. The compact-group integral and the sharper spectral error in Theorem 1 remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The model based on iterates of near-ideal operators controls the effect of each step perturbation on the length-dependent signal. The source proves a finite-mode fit for compact-group sampling and discusses experimental quantities and efficacy.",
+      "boundary": "§2.2, matrix-depth model and perturbation. For two contractions in a unital normed ring with unit norm, their finite depth powers differ in norm by at most the depth times their single-step difference. The compact-group integral and the sharper spectral error in Theorem 1 remain open. Theorem 1 and applications, compact Fourier spectra. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CompactRb21.contraction_powers_distance": {
+              "coverage": "restricted",
+              "note": "For two contractions in a unital normed ring with unit norm, their finite depth powers differ in norm by at most the depth times their single-step difference. The compact-group integral and the sharper spectral error in Theorem 1 remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source proves a finite-mode fit for compact-group sampling and discusses experimental quantities and efficacy.",
+      "boundary": "Theorem 1 and applications, compact Fourier spectra. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
