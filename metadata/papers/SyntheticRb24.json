@@ -1,0 +1,113 @@
+{
+  "id": "SyntheticRb24",
+  "cite_key": "SyntheticRb24",
+  "title": "Randomized Benchmarking with Synthetic Quantum Circuits",
+  "authors": [
+    "Yale Fan",
+    "Riley Murray",
+    "Thaddeus D. Ladd",
+    "Kevin Young",
+    "Robin Blume-Kohout"
+  ],
+  "year": "2026",
+  "arxiv_id": "2412.18578",
+  "doi": "10.1088/2058-9565/ae8b56",
+  "summary": "Performs randomized benchmarking by constructing weighted synthetic gates and measurements from physical circuits.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2412.18578v3",
+    "version": "v3",
+    "sha256": "22f97ab695ead6e246585f929fae8abb85d7668ad535b3d136b073fcdaf1456e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II C and Eq. (11), finite synthetic gates",
+      "statement": "A synthetic operation is a signed linear combination whose measured signal is evaluated by weighting real circuit results.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–VI, synthetic frames, rank-one and sampled protocols",
+      "statement": "The source derives frame identities and protocols for large representations, analyzes circuit resources, and compares fitting and sampling.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SyntheticRb24.one_synthetic_gate",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every finite linear observation of a signed synthetic gate is precisely the signed sum of its physical gate observations."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SyntheticRb24.two_synthetic_gates",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two synthetic insertions admit an exact two-index expansion with the product of their individual weights. Constructing frames, representation projectors and estimating sampling overhead remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A synthetic operation is a signed linear combination whose measured signal is evaluated by weighting real circuit results. The source derives frame identities and protocols for large representations, analyzes circuit resources, and compares fitting and sampling.",
+      "boundary": "§II C and Eq. (11), finite synthetic gates. Every finite linear observation of a signed synthetic gate is precisely the signed sum of its physical gate observations. Two synthetic insertions admit an exact two-index expansion with the product of their individual weights. Constructing frames, representation projectors and estimating sampling overhead remain open. §§III–VI, synthetic frames, rank-one and sampled protocols. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SyntheticRb24.one_synthetic_gate",
+          "coverage": "restricted",
+          "note": "Every finite linear observation of a signed synthetic gate is precisely the signed sum of its physical gate observations."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SyntheticRb24.two_synthetic_gates",
+          "coverage": "restricted",
+          "note": "Two synthetic insertions admit an exact two-index expansion with the product of their individual weights. Constructing frames, representation projectors and estimating sampling overhead remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source derives frame identities and protocols for large representations, analyzes circuit resources, and compares fitting and sampling.",
+      "boundary": "§§III–VI, synthetic frames, rank-one and sampled protocols. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A synthetic operation is a signed linear combination whose measured signal is evaluated by weighting real circuit results. The source derives frame identities and protocols for large representations, analyzes circuit resources, and compares fitting and sampling.",
+      "boundary": "§II C and Eq. (11), finite synthetic gates. Every finite linear observation of a signed synthetic gate is precisely the signed sum of its physical gate observations. Two synthetic insertions admit an exact two-index expansion with the product of their individual weights. Constructing frames, representation projectors and estimating sampling overhead remain open. §§III–VI, synthetic frames, rank-one and sampled protocols. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SyntheticRb24.one_synthetic_gate",
+          "coverage": "restricted",
+          "note": "Every finite linear observation of a signed synthetic gate is precisely the signed sum of its physical gate observations."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SyntheticRb24.two_synthetic_gates",
+          "coverage": "restricted",
+          "note": "Two synthetic insertions admit an exact two-index expansion with the product of their individual weights. Constructing frames, representation projectors and estimating sampling overhead remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source derives frame identities and protocols for large representations, analyzes circuit resources, and compares fitting and sampling.",
+      "boundary": "§§III–VI, synthetic frames, rank-one and sampled protocols. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d48ca2ebf4b4abbca03001a6ca2aef2404ac2d66"
+  }
+}

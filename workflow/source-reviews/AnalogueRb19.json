@@ -1,0 +1,81 @@
+{
+  "paper_id": "AnalogueRb19",
+  "source_sha256": "32371c1b3ff1d1e8e568f0aa02e47c36a1481276c1090949c14265a60cb5ee96",
+  "library_commit": "d48ca2ebf4b4abbca03001a6ca2aef2404ac2d66",
+  "consumer": "verification/Batch34Consumer.lean",
+  "source_version": "1909.01295v2",
+  "dimensions": {
+    "math": {
+      "target": "A mismatch between the forward and reversed evolution durations leaves a coherent residual in the round trip. The source investigates effective designs, multiple noise models, scalability and finite experiment cost for analogue simulators.",
+      "boundary": "§IV B and Fig. 4, inversion timing. For any real energy eigenvalue, the exact two evolution factors combine into the phase of the difference between durations. Every common forward and backward duration yields unit phase in the eigenmode. The multi-Hamiltonian approximate design and simulator noise model remain open. §§III–V, approximate designs and simulation studies. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AnalogueRb19.reverse_timing_phase": {
+              "coverage": "restricted",
+              "note": "For any real energy eigenvalue, the exact two evolution factors combine into the phase of the difference between durations."
+            },
+            "QatlibQuantumCircuits.AnalogueRb19.matched_duration_cancels": {
+              "coverage": "restricted",
+              "note": "Every common forward and backward duration yields unit phase in the eigenmode. The multi-Hamiltonian approximate design and simulator noise model remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source investigates effective designs, multiple noise models, scalability and finite experiment cost for analogue simulators.",
+      "boundary": "§§III–V, approximate designs and simulation studies. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A mismatch between the forward and reversed evolution durations leaves a coherent residual in the round trip. The source investigates effective designs, multiple noise models, scalability and finite experiment cost for analogue simulators.",
+      "boundary": "§IV B and Fig. 4, inversion timing. For any real energy eigenvalue, the exact two evolution factors combine into the phase of the difference between durations. Every common forward and backward duration yields unit phase in the eigenmode. The multi-Hamiltonian approximate design and simulator noise model remain open. §§III–V, approximate designs and simulation studies. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AnalogueRb19.reverse_timing_phase": {
+              "coverage": "restricted",
+              "note": "For any real energy eigenvalue, the exact two evolution factors combine into the phase of the difference between durations."
+            },
+            "QatlibQuantumCircuits.AnalogueRb19.matched_duration_cancels": {
+              "coverage": "restricted",
+              "note": "Every common forward and backward duration yields unit phase in the eigenmode. The multi-Hamiltonian approximate design and simulator noise model remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source investigates effective designs, multiple noise models, scalability and finite experiment cost for analogue simulators.",
+      "boundary": "§§III–V, approximate designs and simulation studies. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "MultiLayerCb24",
+  "cite_key": "MultiLayerCb24",
+  "title": "Multi-Layer Cycle Benchmarking for high-accuracy error characterization",
+  "authors": [
+    "Alessio Calzona",
+    "Miha Papič",
+    "Pedro Figueroa-Romero",
+    "Adrian Auer"
+  ],
+  "year": "2026",
+  "arxiv_id": "2412.09332",
+  "doi": "10.1103/4hbl-hpl3",
+  "summary": "Improves learnability of multi-layer error parameters by benchmarking closed orbits across several Clifford layers.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2412.09332v2",
+    "version": "v2",
+    "sha256": "751324d64b4f929c8a610bc27911d55a2d832cdf33546d7945ea6ec1d65cd1e6"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (11)–(14) and Fig. 3, closed two-layer Pauli orbit",
+      "statement": "The fidelity of a closed Pauli orbit spanning two layers contains a product of Pauli eigenvalues from both layers.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–VI and Appendix C, gauge-invariant combinations and deployment",
+      "statement": "The paper identifies additional learnable ratios and analyzes various layers, models and measurement costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.MultiLayerCb24.closed_two_layer_coefficient",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two weighted linear transitions that close on an initial mode multiply the two coefficients exactly."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.MultiLayerCb24.repeated_closed_orbit",
+      "claims": [
+        "c001"
+      ],
+      "note": "The number of repeated layer pairs gives the exact power of the product. Constructing physical Pauli orbits, fitting, and the gauge learnability proof remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The fidelity of a closed Pauli orbit spanning two layers contains a product of Pauli eigenvalues from both layers. The paper identifies additional learnable ratios and analyzes various layers, models and measurement costs.",
+      "boundary": "Eqs. (11)–(14) and Fig. 3, closed two-layer Pauli orbit. Two weighted linear transitions that close on an initial mode multiply the two coefficients exactly. The number of repeated layer pairs gives the exact power of the product. Constructing physical Pauli orbits, fitting, and the gauge learnability proof remain open. §§III–VI and Appendix C, gauge-invariant combinations and deployment. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MultiLayerCb24.closed_two_layer_coefficient",
+          "coverage": "restricted",
+          "note": "Two weighted linear transitions that close on an initial mode multiply the two coefficients exactly."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MultiLayerCb24.repeated_closed_orbit",
+          "coverage": "restricted",
+          "note": "The number of repeated layer pairs gives the exact power of the product. Constructing physical Pauli orbits, fitting, and the gauge learnability proof remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper identifies additional learnable ratios and analyzes various layers, models and measurement costs.",
+      "boundary": "§§III–VI and Appendix C, gauge-invariant combinations and deployment. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The fidelity of a closed Pauli orbit spanning two layers contains a product of Pauli eigenvalues from both layers. The paper identifies additional learnable ratios and analyzes various layers, models and measurement costs.",
+      "boundary": "Eqs. (11)–(14) and Fig. 3, closed two-layer Pauli orbit. Two weighted linear transitions that close on an initial mode multiply the two coefficients exactly. The number of repeated layer pairs gives the exact power of the product. Constructing physical Pauli orbits, fitting, and the gauge learnability proof remain open. §§III–VI and Appendix C, gauge-invariant combinations and deployment. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MultiLayerCb24.closed_two_layer_coefficient",
+          "coverage": "restricted",
+          "note": "Two weighted linear transitions that close on an initial mode multiply the two coefficients exactly."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MultiLayerCb24.repeated_closed_orbit",
+          "coverage": "restricted",
+          "note": "The number of repeated layer pairs gives the exact power of the product. Constructing physical Pauli orbits, fitting, and the gauge learnability proof remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper identifies additional learnable ratios and analyzes various layers, models and measurement costs.",
+      "boundary": "§§III–VI and Appendix C, gauge-invariant combinations and deployment. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d48ca2ebf4b4abbca03001a6ca2aef2404ac2d66"
+  }
+}

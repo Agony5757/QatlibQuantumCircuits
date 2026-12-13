@@ -1,0 +1,128 @@
+{
+  "id": "StabilizerRb21",
+  "cite_key": "StabilizerRb21",
+  "title": "Randomized Benchmarking with Stabilizer Verification and Gate Synthesis",
+  "authors": [
+    "Ellen Derbyshire",
+    "Rawad Mezher",
+    "Theodoros Kapourniotis",
+    "Elham Kashefi"
+  ],
+  "year": "2021",
+  "arxiv_id": "2102.13044",
+  "summary": "Uses stabilizer verification and gate synthesis to perform benchmarking without the usual inverse circuit.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2102.13044v1",
+    "version": "v1",
+    "sha256": "d3a6ec5d3e7c572be9e8e0ff2fac604024652c15be7ecc5ead9f64475fc7a171"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II B and §III, uniform stabilizer verification",
+      "statement": "Stabilizer states are common fixed points of their verification operations and are accepted by ideal stabilizer measurements.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems and experimental proposal, verification costs and gate synthesis",
+      "statement": "The paper studies acceptance bounds, sequence and gate synthesis choices and measurements for the benchmarking scheme.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.StabilizerRb21.average_action_fixed",
+      "claims": [
+        "c001"
+      ],
+      "note": "The uniform average of a finite linear representation is fixed by each group member."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.StabilizerRb21.average_action_of_fixed",
+      "claims": [
+        "c001"
+      ],
+      "note": "The average recovers every input fixed by every member."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.StabilizerRb21.average_action_idempotent",
+      "claims": [
+        "c001"
+      ],
+      "note": "A second application of the finite uniform average recovers the same projected output. Concrete Pauli measurements and conditional acceptance remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Stabilizer states are common fixed points of their verification operations and are accepted by ideal stabilizer measurements. The paper studies acceptance bounds, sequence and gate synthesis choices and measurements for the benchmarking scheme.",
+      "boundary": "§II B and §III, uniform stabilizer verification. The uniform average of a finite linear representation is fixed by each group member. The average recovers every input fixed by every member. A second application of the finite uniform average recovers the same projected output. Concrete Pauli measurements and conditional acceptance remain open. Theorems and experimental proposal, verification costs and gate synthesis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.StabilizerRb21.average_action_fixed",
+          "coverage": "restricted",
+          "note": "The uniform average of a finite linear representation is fixed by each group member."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.StabilizerRb21.average_action_idempotent",
+          "coverage": "restricted",
+          "note": "A second application of the finite uniform average recovers the same projected output. Concrete Pauli measurements and conditional acceptance remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.StabilizerRb21.average_action_of_fixed",
+          "coverage": "restricted",
+          "note": "The average recovers every input fixed by every member."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper studies acceptance bounds, sequence and gate synthesis choices and measurements for the benchmarking scheme.",
+      "boundary": "Theorems and experimental proposal, verification costs and gate synthesis. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Stabilizer states are common fixed points of their verification operations and are accepted by ideal stabilizer measurements. The paper studies acceptance bounds, sequence and gate synthesis choices and measurements for the benchmarking scheme.",
+      "boundary": "§II B and §III, uniform stabilizer verification. The uniform average of a finite linear representation is fixed by each group member. The average recovers every input fixed by every member. A second application of the finite uniform average recovers the same projected output. Concrete Pauli measurements and conditional acceptance remain open. Theorems and experimental proposal, verification costs and gate synthesis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.StabilizerRb21.average_action_fixed",
+          "coverage": "restricted",
+          "note": "The uniform average of a finite linear representation is fixed by each group member."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.StabilizerRb21.average_action_idempotent",
+          "coverage": "restricted",
+          "note": "A second application of the finite uniform average recovers the same projected output. Concrete Pauli measurements and conditional acceptance remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.StabilizerRb21.average_action_of_fixed",
+          "coverage": "restricted",
+          "note": "The average recovers every input fixed by every member."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper studies acceptance bounds, sequence and gate synthesis choices and measurements for the benchmarking scheme.",
+      "boundary": "Theorems and experimental proposal, verification costs and gate synthesis. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d48ca2ebf4b4abbca03001a6ca2aef2404ac2d66"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "paper_id": "LogicalRb17",
+  "source_sha256": "6c96b564e8de0fd3074806b5da1996e59dcbe8fc4f7a9406371d78c6b2d4df73",
+  "library_commit": "d48ca2ebf4b4abbca03001a6ca2aef2404ac2d66",
+  "consumer": "verification/Batch34Consumer.lean",
+  "source_version": "1702.03688v1",
+  "dimensions": {
+    "math": {
+      "target": "In the three-qubit code, independent physical flips give two different explicit logical-fidelity expressions with and without recovery. The source proves a randomized protocol for logical fidelity with syndrome processing and analyzes correlation and experimental resources.",
+      "boundary": "§4.1, Eqs. (13a)–(14c), bit-flip logical fidelity. The independent two- and three-flip weights give the source's recovered cubic under the qubit fidelity scaling. The weight complementary to the zero-flip event gives the source's no-recovery cubic. The two cubic expressions differ by precisely the single-flip contribution in the same fidelity normalization. Full recovery maps and average gate fidelity derivations remain open. §§2–4 and appendices, benchmarking logical channels. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.LogicalRb17.recovered_logical_fidelity": {
+              "coverage": "restricted",
+              "note": "The independent two- and three-flip weights give the source's recovered cubic under the qubit fidelity scaling."
+            },
+            "QatlibQuantumCircuits.LogicalRb17.unrecovered_logical_fidelity": {
+              "coverage": "restricted",
+              "note": "The weight complementary to the zero-flip event gives the source's no-recovery cubic."
+            },
+            "QatlibQuantumCircuits.LogicalRb17.recovery_gain": {
+              "coverage": "restricted",
+              "note": "The two cubic expressions differ by precisely the single-flip contribution in the same fidelity normalization. Full recovery maps and average gate fidelity derivations remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source proves a randomized protocol for logical fidelity with syndrome processing and analyzes correlation and experimental resources.",
+      "boundary": "§§2–4 and appendices, benchmarking logical channels. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "In the three-qubit code, independent physical flips give two different explicit logical-fidelity expressions with and without recovery. The source proves a randomized protocol for logical fidelity with syndrome processing and analyzes correlation and experimental resources.",
+      "boundary": "§4.1, Eqs. (13a)–(14c), bit-flip logical fidelity. The independent two- and three-flip weights give the source's recovered cubic under the qubit fidelity scaling. The weight complementary to the zero-flip event gives the source's no-recovery cubic. The two cubic expressions differ by precisely the single-flip contribution in the same fidelity normalization. Full recovery maps and average gate fidelity derivations remain open. §§2–4 and appendices, benchmarking logical channels. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.LogicalRb17.recovered_logical_fidelity": {
+              "coverage": "restricted",
+              "note": "The independent two- and three-flip weights give the source's recovered cubic under the qubit fidelity scaling."
+            },
+            "QatlibQuantumCircuits.LogicalRb17.unrecovered_logical_fidelity": {
+              "coverage": "restricted",
+              "note": "The weight complementary to the zero-flip event gives the source's no-recovery cubic."
+            },
+            "QatlibQuantumCircuits.LogicalRb17.recovery_gain": {
+              "coverage": "restricted",
+              "note": "The two cubic expressions differ by precisely the single-flip contribution in the same fidelity normalization. Full recovery maps and average gate fidelity derivations remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source proves a randomized protocol for logical fidelity with syndrome processing and analyzes correlation and experimental resources.",
+      "boundary": "§§2–4 and appendices, benchmarking logical channels. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

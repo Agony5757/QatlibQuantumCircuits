@@ -1,0 +1,89 @@
+{
+  "paper_id": "StabilizerRb21",
+  "source_sha256": "d3a6ec5d3e7c572be9e8e0ff2fac604024652c15be7ecc5ead9f64475fc7a171",
+  "library_commit": "d48ca2ebf4b4abbca03001a6ca2aef2404ac2d66",
+  "consumer": "verification/Batch34Consumer.lean",
+  "source_version": "2102.13044v1",
+  "dimensions": {
+    "math": {
+      "target": "Stabilizer states are common fixed points of their verification operations and are accepted by ideal stabilizer measurements. The paper studies acceptance bounds, sequence and gate synthesis choices and measurements for the benchmarking scheme.",
+      "boundary": "§II B and §III, uniform stabilizer verification. The uniform average of a finite linear representation is fixed by each group member. The average recovers every input fixed by every member. A second application of the finite uniform average recovers the same projected output. Concrete Pauli measurements and conditional acceptance remain open. Theorems and experimental proposal, verification costs and gate synthesis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.StabilizerRb21.average_action_fixed": {
+              "coverage": "restricted",
+              "note": "The uniform average of a finite linear representation is fixed by each group member."
+            },
+            "QatlibQuantumCircuits.StabilizerRb21.average_action_of_fixed": {
+              "coverage": "restricted",
+              "note": "The average recovers every input fixed by every member."
+            },
+            "QatlibQuantumCircuits.StabilizerRb21.average_action_idempotent": {
+              "coverage": "restricted",
+              "note": "A second application of the finite uniform average recovers the same projected output. Concrete Pauli measurements and conditional acceptance remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper studies acceptance bounds, sequence and gate synthesis choices and measurements for the benchmarking scheme.",
+      "boundary": "Theorems and experimental proposal, verification costs and gate synthesis. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Stabilizer states are common fixed points of their verification operations and are accepted by ideal stabilizer measurements. The paper studies acceptance bounds, sequence and gate synthesis choices and measurements for the benchmarking scheme.",
+      "boundary": "§II B and §III, uniform stabilizer verification. The uniform average of a finite linear representation is fixed by each group member. The average recovers every input fixed by every member. A second application of the finite uniform average recovers the same projected output. Concrete Pauli measurements and conditional acceptance remain open. Theorems and experimental proposal, verification costs and gate synthesis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.StabilizerRb21.average_action_fixed": {
+              "coverage": "restricted",
+              "note": "The uniform average of a finite linear representation is fixed by each group member."
+            },
+            "QatlibQuantumCircuits.StabilizerRb21.average_action_of_fixed": {
+              "coverage": "restricted",
+              "note": "The average recovers every input fixed by every member."
+            },
+            "QatlibQuantumCircuits.StabilizerRb21.average_action_idempotent": {
+              "coverage": "restricted",
+              "note": "A second application of the finite uniform average recovers the same projected output. Concrete Pauli measurements and conditional acceptance remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper studies acceptance bounds, sequence and gate synthesis choices and measurements for the benchmarking scheme.",
+      "boundary": "Theorems and experimental proposal, verification costs and gate synthesis. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -159,6 +159,38 @@
     "statement": "theorem switch_rows_twice : ∀ {R : Type u_1} {X : Type u_2} {Y : Type u_3} [inst : DecidableEq X] (a b : X) (A : Matrix X Y R),\n  QatlibQuantumCircuits.AlgebraicZx23.switchRows a b (QatlibQuantumCircuits.AlgebraicZx23.switchRows a b A) = A",
     "statement_sha256": "d0431bd511ab42e9ff5545f106078abd42f6556a68ddb38123444d5bf8fd9554"
   },
+  "QatlibQuantumCircuits.AnalogueRb19.matched_duration_cancels": {
+    "file": "QatlibQuantumCircuits/Papers/AnalogueRb19/TimingPhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.AnalogueRb19.TimingPhase",
+    "note": "Arbitrary changes in the forward duration are removed when the\nbackward pulse uses exactly that same duration.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AnalogueRb19"
+      }
+    ],
+    "statement": "theorem matched_duration_cancels : ∀ (energy duration : ℝ),\n  Complex.exp (-Complex.I * ↑energy * ↑duration) * Complex.exp (Complex.I * ↑energy * ↑duration) = 1",
+    "statement_sha256": "cfb86a700d400b987cbbee267e8644d0ca5a1494d083fbc1a67001e8559a6ade"
+  },
+  "QatlibQuantumCircuits.AnalogueRb19.reverse_timing_phase": {
+    "file": "QatlibQuantumCircuits/Papers/AnalogueRb19/TimingPhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.AnalogueRb19.TimingPhase",
+    "note": "For a fixed Hamiltonian eigenmode, forward evolution followed by a\ndifferent backward duration leaves the phase from their difference.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AnalogueRb19"
+      }
+    ],
+    "statement": "theorem reverse_timing_phase : ∀ (energy forward backward : ℝ),\n  Complex.exp (-Complex.I * ↑energy * ↑forward) * Complex.exp (Complex.I * ↑energy * ↑backward) =\n    Complex.exp (Complex.I * ↑energy * (↑backward - ↑forward))",
+    "statement_sha256": "b43b89ac451dafa616ae7f94e5c47052cc012998167ae808ab9fb57d767c6138"
+  },
   "QatlibQuantumCircuits.AnalyticZx24.green_spider_entry_hasDerivAt": {
     "file": "QatlibQuantumCircuits/Papers/AnalyticZx24/SpiderDerivative.lean",
     "module": "QatlibQuantumCircuits.Papers.AnalyticZx24.SpiderDerivative",
@@ -1790,6 +1822,38 @@
     "statement": "theorem opposite_scores : ∀ {I : Type u_1} [inst : Fintype I] (token generated : I → ℝ),\n  -token ⬝ᵥ generated = -(token ⬝ᵥ generated) ∧ |-token ⬝ᵥ generated| = |token ⬝ᵥ generated|",
     "statement_sha256": "51281458124865e9468f45a5ee01ed73fc71ed63416d567394726c7fa4dced93"
   },
+  "QatlibQuantumCircuits.DihedralRb15.affine_permutation_inverse": {
+    "file": "QatlibQuantumCircuits/Papers/DihedralRb15/AffinePermutations.lean",
+    "module": "QatlibQuantumCircuits.Papers.DihedralRb15.AffinePermutations",
+    "note": "The inverse action has the inverse linear part and the transported negative shift.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DihedralRb15"
+      }
+    ],
+    "statement": "theorem affine_permutation_inverse : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module (ZMod 2) V] (A : V ≃ₗ[ZMod 2] V) (a : V),\n  (QatlibQuantumCircuits.DihedralRb15.affinePermutation A a).symm =\n    QatlibQuantumCircuits.DihedralRb15.affinePermutation A.symm (-A.symm a)",
+    "statement_sha256": "da82149b4d05c8ed052bec093aa7cd50cb385c695a3ff4a156d4bfac1d4e2127"
+  },
+  "QatlibQuantumCircuits.DihedralRb15.affine_permutation_product": {
+    "file": "QatlibQuantumCircuits/Papers/DihedralRb15/AffinePermutations.lean",
+    "module": "QatlibQuantumCircuits.Papers.DihedralRb15.AffinePermutations",
+    "note": "The permutation subgroup product has the affine semidirect-product law.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DihedralRb15"
+      }
+    ],
+    "statement": "theorem affine_permutation_product : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module (ZMod 2) V] (A B : V ≃ₗ[ZMod 2] V) (a b : V),\n  (QatlibQuantumCircuits.DihedralRb15.affinePermutation B b).trans\n      (QatlibQuantumCircuits.DihedralRb15.affinePermutation A a) =\n    QatlibQuantumCircuits.DihedralRb15.affinePermutation (B ≪≫ₗ A) (A b + a)",
+    "statement_sha256": "5b03e9406c1b04f856d958955514c8c00b9e042b4a69c905aa06f8eed8834406"
+  },
   "QatlibQuantumCircuits.DirtyT18.cancel_dirty": {
     "file": "QatlibQuantumCircuits/Papers/DirtyT18/DirtyLinear.lean",
     "module": "QatlibQuantumCircuits.Papers.DirtyT18.DirtyLinear",
@@ -3278,6 +3342,38 @@
     "statement": "theorem futureReward_strictAnti : StrictAnti QatlibQuantumCircuits.HybridReward25.futureReward",
     "statement_sha256": "7014a465da5080dd2e8aeecde2a3d8ca4bb7100064b6cab1e46480f461d29e6b"
   },
+  "QatlibQuantumCircuits.IndividualRb18.common_mode_depth": {
+    "file": "QatlibQuantumCircuits/Papers/IndividualRb18/IsolatedMode.lean",
+    "module": "QatlibQuantumCircuits.Papers.IndividualRb18.IsolatedMode",
+    "note": "On a mode common to the target and twirled error, the two coefficients\nappear together in every depth.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IndividualRb18"
+      }
+    ],
+    "statement": "theorem common_mode_depth : ∀ {V : Type u_1} [inst : AddCommMonoid V] [inst_1 : Module ℂ V] (target noise : V →ₗ[ℂ] V) (v : V) (phase decay : ℂ),\n  target v = phase • v →\n    noise v = decay • v → ∀ (depth : ℕ), (⇑(noise ∘ₗ target))^[depth] v = (phase * decay) ^ depth • v",
+    "statement_sha256": "44f9920badf80d412fa8e8b6056783c1613452ecc038bfbfe26f86ba60fa3104"
+  },
+  "QatlibQuantumCircuits.IndividualRb18.isolate_decay": {
+    "file": "QatlibQuantumCircuits/Papers/IndividualRb18/IsolatedMode.lean",
+    "module": "QatlibQuantumCircuits.Papers.IndividualRb18.IsolatedMode",
+    "note": "Once the target's unit complex phase is known, multiplying by its\nconjugate recovers the noise coefficient from the fitted modal factor.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "IndividualRb18"
+      }
+    ],
+    "statement": "theorem isolate_decay : ∀ (phase decay : ℂ), star phase * phase = 1 → star phase * (phase * decay) = decay",
+    "statement_sha256": "992939b1731f6fb13262f90578a11a5412bbf3448a0250711b7e63a25427d016"
+  },
   "QatlibQuantumCircuits.InvFreeSk21.pauli_twirl": {
     "file": "QatlibQuantumCircuits/Papers/InvFreeSk21/PauliTwirl.lean",
     "module": "QatlibQuantumCircuits.Papers.InvFreeSk21.PauliTwirl",
@@ -3645,6 +3741,54 @@
     ],
     "statement": "theorem synthesize_reverse : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V))\n  (A : Matrix V V (ZMod 2)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A = 1 →\n    QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse = A",
     "statement_sha256": "7345663b4ab944fd7bef1f3fd0ac27f7aebe5dff8aaa4f0510c506fb3dadf3c0"
+  },
+  "QatlibQuantumCircuits.LogicalRb17.recovered_logical_fidelity": {
+    "file": "QatlibQuantumCircuits/Papers/LogicalRb17/ThreeBitLogical.lean",
+    "module": "QatlibQuantumCircuits.Papers.LogicalRb17.ThreeBitLogical",
+    "note": "With ideal majority recovery, two or three independent flips are logical\nfailures. Correcting the average qubit fidelity gives the source's cubic.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LogicalRb17"
+      }
+    ],
+    "statement": "theorem recovered_logical_fidelity : ∀ (p : ℝ), 1 - 2 / 3 * (3 * p ^ 2 * (1 - p) + p ^ 3) = 1 - 2 * p ^ 2 + 4 / 3 * p ^ 3",
+    "statement_sha256": "31db63abd1dfcebea58c247fa9b0a67b71a86fa41321265736039430c167a165"
+  },
+  "QatlibQuantumCircuits.LogicalRb17.recovery_gain": {
+    "file": "QatlibQuantumCircuits/Papers/LogicalRb17/ThreeBitLogical.lean",
+    "module": "QatlibQuantumCircuits.Papers.LogicalRb17.ThreeBitLogical",
+    "note": "The difference between the two fidelities is the weight of single flips\nwith the average-fidelity factor.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LogicalRb17"
+      }
+    ],
+    "statement": "theorem recovery_gain : ∀ (p : ℝ), 1 - 2 * p ^ 2 + 4 / 3 * p ^ 3 - (1 - 2 * p + 2 * p ^ 2 - 2 / 3 * p ^ 3) = 2 * p * (1 - p) ^ 2",
+    "statement_sha256": "198e6b3304bf6274bd538208c03125e2e6d16732d8261d2f1e1d5413d8a76dc8"
+  },
+  "QatlibQuantumCircuits.LogicalRb17.unrecovered_logical_fidelity": {
+    "file": "QatlibQuantumCircuits/Papers/LogicalRb17/ThreeBitLogical.lean",
+    "module": "QatlibQuantumCircuits.Papers.LogicalRb17.ThreeBitLogical",
+    "note": "Accepting only the zero-flip branch gives the no-recovery expression\nused in the source's comparison.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LogicalRb17"
+      }
+    ],
+    "statement": "theorem unrecovered_logical_fidelity : ∀ (p : ℝ), 1 - 2 / 3 * (1 - (1 - p) ^ 3) = 1 - 2 * p + 2 * p ^ 2 - 2 / 3 * p ^ 3",
+    "statement_sha256": "93195240c26a09e2795a1ee20cc9ddd11e8c9eb453dabe43dc1cf5df684cadba"
   },
   "QatlibQuantumCircuits.Manjushri26.fingerprint_idempotent": {
     "file": "QatlibQuantumCircuits/Papers/Manjushri26/ProjectionFingerprint.lean",
@@ -4029,6 +4173,38 @@
     ],
     "statement": "theorem optimized_dyadic_depth_bound : ∀ (depth : ℕ → ℝ) (budget overhead : ℝ),\n  (∀ (k : ℕ), depth (k + 2) ≤ 4 * depth (k + 1) + 22 * depth k + overhead) →\n    depth 0 + overhead / 25 ≤ budget →\n      depth 1 + overhead / 25 ≤ budget * QatlibQuantumCircuits.MultiCtrl24.optimizedGrowth →\n        ∀ (k : ℕ), depth k + overhead / 25 ≤ budget * QatlibQuantumCircuits.MultiCtrl24.optimizedGrowth ^ k",
     "statement_sha256": "2ce1ca0aa948100a920a5c3d07897724b1ddd3793692521f1a3cb2a56abfc08d"
+  },
+  "QatlibQuantumCircuits.MultiLayerCb24.closed_two_layer_coefficient": {
+    "file": "QatlibQuantumCircuits/Papers/MultiLayerCb24/ClosedPauliOrbit.lean",
+    "module": "QatlibQuantumCircuits.Papers.MultiLayerCb24.ClosedPauliOrbit",
+    "note": "If the first layer goes to the intermediate Pauli and the second returns\nto the original Pauli, the closed orbit has the product eigenvalue.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiLayerCb24"
+      }
+    ],
+    "statement": "theorem closed_two_layer_coefficient : ∀ {V : Type u_1} [inst : AddCommMonoid V] [inst_1 : Module ℝ V] (blue green : V →ₗ[ℝ] V) (first middle : V) (fb fg : ℝ),\n  blue first = fb • middle → green middle = fg • first → (green ∘ₗ blue) first = (fb * fg) • first",
+    "statement_sha256": "0d83670a45f06e7c3c051e1d6e334b991318bf9873c1025e31976e5f63bf51fe"
+  },
+  "QatlibQuantumCircuits.MultiLayerCb24.repeated_closed_orbit": {
+    "file": "QatlibQuantumCircuits/Papers/MultiLayerCb24/ClosedPauliOrbit.lean",
+    "module": "QatlibQuantumCircuits.Papers.MultiLayerCb24.ClosedPauliOrbit",
+    "note": "Repeating the closed two-layer orbit raises that product to the number\nof layer pairs.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiLayerCb24"
+      }
+    ],
+    "statement": "theorem repeated_closed_orbit : ∀ {V : Type u_1} [inst : AddCommMonoid V] [inst_1 : Module ℝ V] (blue green : V →ₗ[ℝ] V) (first middle : V) (fb fg : ℝ),\n  blue first = fb • middle → green middle = fg • first → ∀ (n : ℕ), (⇑(green ∘ₗ blue))^[n] first = (fb * fg) ^ n • first",
+    "statement_sha256": "0550ecd2294a43227e44e931e9da4119ec62dab5d0ad4346e602858cff8433ad"
   },
   "QatlibQuantumCircuits.MultiMode25.canonical_split": {
     "file": "QatlibQuantumCircuits/Papers/MultiMode25/SignedColumns.lean",
@@ -4765,6 +4941,38 @@
     ],
     "statement": "theorem walsh_dyadic : ∀ {n : ℕ} (k : (Fin n → ZMod 2) → ℤ) (y : Fin n → ZMod 2),\n  ∃ z, QatlibQuantumCircuits.ParityComplex17.walshCoefficient k y * 2 ^ n = ↑z",
     "statement_sha256": "1ab3cc0fdcba2bd1cc550178c2a501a3066f8a6e4ffb5c8b0cb1f0263c09a7db"
+  },
+  "QatlibQuantumCircuits.ParityDetect26.central_charge_degeneracy": {
+    "file": "QatlibQuantumCircuits/Papers/ParityDetect26/ChargeDispersion.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParityDetect26.ChargeDispersion",
+    "note": "At the central charge degeneracy, both parity-dependent contributions vanish.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParityDetect26"
+      }
+    ],
+    "statement": "theorem central_charge_degeneracy : QatlibQuantumCircuits.ParityDetect26.chargeTerm (1 / 4) 1 = 0 ∧\n  QatlibQuantumCircuits.ParityDetect26.chargeTerm (1 / 4) (-1) = 0",
+    "statement_sha256": "f332b0b4c8ff3848c763961a22cd543b788678cd46066b623721f1ba6c739a11"
+  },
+  "QatlibQuantumCircuits.ParityDetect26.opposite_charge_dispersion": {
+    "file": "QatlibQuantumCircuits/Papers/ParityDetect26/ChargeDispersion.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParityDetect26.ChargeDispersion",
+    "note": "The two physical parity labels shift the cosine by exactly pi.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParityDetect26"
+      }
+    ],
+    "statement": "theorem opposite_charge_dispersion : ∀ (charge : ℝ),\n  QatlibQuantumCircuits.ParityDetect26.chargeTerm charge (-1) =\n    -QatlibQuantumCircuits.ParityDetect26.chargeTerm charge 1",
+    "statement_sha256": "1ddefda15845cfd06248b53ef7d3d189cd320e7414ff0a49c59d0edf95a3683d"
   },
   "QatlibQuantumCircuits.ParityNet21.weight_delta": {
     "file": "QatlibQuantumCircuits/Papers/ParityNet21/RowCost.lean",
@@ -7006,6 +7214,54 @@
     "statement": "theorem scalarForm_norm : ∀ (exponent : ℤ) (phase : Fin 8), ‖QatlibQuantumCircuits.StabThesis16.scalarForm exponent phase‖ = √2 ^ exponent",
     "statement_sha256": "5a7befb88860c7140f9eacae19023fd9712d5e7c334e438dc113bff9bcc8febf"
   },
+  "QatlibQuantumCircuits.StabilizerRb21.average_action_fixed": {
+    "file": "QatlibQuantumCircuits/Papers/StabilizerRb21/GroupVerification.lean",
+    "module": "QatlibQuantumCircuits.Papers.StabilizerRb21.GroupVerification",
+    "note": "Every stabilizer fixes the uniformly averaged vector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerRb21"
+      }
+    ],
+    "statement": "theorem average_action_fixed : ∀ {G : Type u_1} {V : Type u_2} [inst : Group G] [inst_1 : Fintype G] [inst_2 : AddCommMonoid V] [inst_3 : Module ℂ V]\n  (rep : G →* Module.End ℂ V) (v : V) (h : G),\n  (rep h) (QatlibQuantumCircuits.StabilizerRb21.averageAction rep v) =\n    QatlibQuantumCircuits.StabilizerRb21.averageAction rep v",
+    "statement_sha256": "ac4054c1413fbb51444d29bd248ea19c0bac12ff4a446c9c4f6cf6d2674a3d90"
+  },
+  "QatlibQuantumCircuits.StabilizerRb21.average_action_idempotent": {
+    "file": "QatlibQuantumCircuits/Papers/StabilizerRb21/GroupVerification.lean",
+    "module": "QatlibQuantumCircuits.Papers.StabilizerRb21.GroupVerification",
+    "note": "The average acts as a projector onto the simultaneous fixed subspace.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerRb21"
+      }
+    ],
+    "statement": "theorem average_action_idempotent : ∀ {G : Type u_1} {V : Type u_2} [inst : Group G] [inst_1 : Fintype G] [inst_2 : AddCommMonoid V] [inst_3 : Module ℂ V]\n  (rep : G →* Module.End ℂ V) (v : V),\n  QatlibQuantumCircuits.StabilizerRb21.averageAction rep (QatlibQuantumCircuits.StabilizerRb21.averageAction rep v) =\n    QatlibQuantumCircuits.StabilizerRb21.averageAction rep v",
+    "statement_sha256": "fd4a4a075b64fcaf50fff1987d14daa9063043173286efdd5dff49c0a874dd5e"
+  },
+  "QatlibQuantumCircuits.StabilizerRb21.average_action_of_fixed": {
+    "file": "QatlibQuantumCircuits/Papers/StabilizerRb21/GroupVerification.lean",
+    "module": "QatlibQuantumCircuits.Papers.StabilizerRb21.GroupVerification",
+    "note": "A vector accepted by every stabilizer is recovered exactly by the average.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerRb21"
+      }
+    ],
+    "statement": "theorem average_action_of_fixed : ∀ {G : Type u_1} {V : Type u_2} [inst : Group G] [inst_1 : Fintype G] [inst_2 : AddCommMonoid V] [inst_3 : Module ℂ V]\n  (rep : G →* Module.End ℂ V) (v : V),\n  (∀ (g : G), (rep g) v = v) → QatlibQuantumCircuits.StabilizerRb21.averageAction rep v = v",
+    "statement_sha256": "8eda1f1a809012d2abd64d5ec68a007b1328d34cbc9a6539c0932c54d9e6e336"
+  },
   "QatlibQuantumCircuits.StabilizerZx14.graph_action_involutive": {
     "file": "QatlibQuantumCircuits/Papers/StabilizerZx14/GraphStabilizer.lean",
     "module": "QatlibQuantumCircuits.Papers.StabilizerZx14.GraphStabilizer",
@@ -7245,6 +7501,38 @@
     ],
     "statement": "theorem architecture_card : ∀ {Gate : Type u_1} [inst : Fintype Gate] (qubits layers : ℕ),\n  Fintype.card (Fin qubits → Fin layers → Gate) = Fintype.card Gate ^ (qubits * layers)",
     "statement_sha256": "59c067e6133cc9120898929cf99f310de6545a87257b2808f3bbf2077e1bc6fe"
+  },
+  "QatlibQuantumCircuits.SyntheticRb24.one_synthetic_gate": {
+    "file": "QatlibQuantumCircuits/Papers/SyntheticRb24/WeightedCircuits.lean",
+    "module": "QatlibQuantumCircuits.Papers.SyntheticRb24.WeightedCircuits",
+    "note": "With a fixed observable and remaining circuit, a synthetic gate's weighted\nlinear combination can be recovered by processing the physical-circuit outputs.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SyntheticRb24"
+      }
+    ],
+    "statement": "theorem one_synthetic_gate : ∀ {I : Type u_1} {A : Type u_2} [inst : Fintype I] [inst_1 : Semiring A] [inst_2 : Algebra ℝ A] (observe : A →ₗ[ℝ] ℝ)\n  (weight : I → ℝ) (gate : I → A), observe (∑ i, weight i • gate i) = ∑ i, weight i * observe (gate i)",
+    "statement_sha256": "7cb50b127fd5ad96d2a4e7d428265207e489358e5726594cbc436cc4e48a27fb"
+  },
+  "QatlibQuantumCircuits.SyntheticRb24.two_synthetic_gates": {
+    "file": "QatlibQuantumCircuits/Papers/SyntheticRb24/WeightedCircuits.lean",
+    "module": "QatlibQuantumCircuits.Papers.SyntheticRb24.WeightedCircuits",
+    "note": "For two synthetic gates, the signed circuit weights factor as one\ncoefficient per substituted gate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SyntheticRb24"
+      }
+    ],
+    "statement": "theorem two_synthetic_gates : ∀ {I : Type u_1} {J : Type u_2} {A : Type u_3} [inst : Fintype I] [inst_1 : Fintype J] [inst_2 : Semiring A]\n  [inst_3 : Algebra ℝ A] (observe : A →ₗ[ℝ] ℝ) (w : I → ℝ) (u : J → ℝ) (gate : I → A) (other : J → A),\n  observe ((∑ i, w i • gate i) * ∑ j, u j • other j) = ∑ i, ∑ j, w i * u j * observe (gate i * other j)",
+    "statement_sha256": "52e418529fb9359fa0b9bc8f0ab302a79ee160cf79c9c9bbcf01fce7588bf9c8"
   },
   "QatlibQuantumCircuits.TCount20.fuse_gadgets": {
     "file": "QatlibQuantumCircuits/Papers/TCount20/PhaseGadget.lean",

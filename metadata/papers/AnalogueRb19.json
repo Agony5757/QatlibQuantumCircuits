@@ -1,0 +1,113 @@
+{
+  "id": "AnalogueRb19",
+  "cite_key": "AnalogueRb19",
+  "title": "Randomized Benchmarking in the Analogue Setting",
+  "authors": [
+    "Ellen Derbyshire",
+    "Jorge Yago Malo",
+    "Andrew Daley",
+    "Elham Kashefi",
+    "Petros Wallden"
+  ],
+  "year": "2019",
+  "arxiv_id": "1909.01295",
+  "doi": "10.1088/2058-9565/ab7eec",
+  "summary": "Adapts randomized benchmarking to analogue simulators and models systematic errors in time inversion.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1909.01295v2",
+    "version": "v2",
+    "sha256": "32371c1b3ff1d1e8e568f0aa02e47c36a1481276c1090949c14265a60cb5ee96"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV B and Fig. 4, inversion timing",
+      "statement": "A mismatch between the forward and reversed evolution durations leaves a coherent residual in the round trip.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§III–V, approximate designs and simulation studies",
+      "statement": "The source investigates effective designs, multiple noise models, scalability and finite experiment cost for analogue simulators.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.AnalogueRb19.reverse_timing_phase",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any real energy eigenvalue, the exact two evolution factors combine into the phase of the difference between durations."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.AnalogueRb19.matched_duration_cancels",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every common forward and backward duration yields unit phase in the eigenmode. The multi-Hamiltonian approximate design and simulator noise model remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A mismatch between the forward and reversed evolution durations leaves a coherent residual in the round trip. The source investigates effective designs, multiple noise models, scalability and finite experiment cost for analogue simulators.",
+      "boundary": "§IV B and Fig. 4, inversion timing. For any real energy eigenvalue, the exact two evolution factors combine into the phase of the difference between durations. Every common forward and backward duration yields unit phase in the eigenmode. The multi-Hamiltonian approximate design and simulator noise model remain open. §§III–V, approximate designs and simulation studies. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AnalogueRb19.matched_duration_cancels",
+          "coverage": "restricted",
+          "note": "Every common forward and backward duration yields unit phase in the eigenmode. The multi-Hamiltonian approximate design and simulator noise model remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AnalogueRb19.reverse_timing_phase",
+          "coverage": "restricted",
+          "note": "For any real energy eigenvalue, the exact two evolution factors combine into the phase of the difference between durations."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source investigates effective designs, multiple noise models, scalability and finite experiment cost for analogue simulators.",
+      "boundary": "§§III–V, approximate designs and simulation studies. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A mismatch between the forward and reversed evolution durations leaves a coherent residual in the round trip. The source investigates effective designs, multiple noise models, scalability and finite experiment cost for analogue simulators.",
+      "boundary": "§IV B and Fig. 4, inversion timing. For any real energy eigenvalue, the exact two evolution factors combine into the phase of the difference between durations. Every common forward and backward duration yields unit phase in the eigenmode. The multi-Hamiltonian approximate design and simulator noise model remain open. §§III–V, approximate designs and simulation studies. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AnalogueRb19.matched_duration_cancels",
+          "coverage": "restricted",
+          "note": "Every common forward and backward duration yields unit phase in the eigenmode. The multi-Hamiltonian approximate design and simulator noise model remain open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AnalogueRb19.reverse_timing_phase",
+          "coverage": "restricted",
+          "note": "For any real energy eigenvalue, the exact two evolution factors combine into the phase of the difference between durations."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source investigates effective designs, multiple noise models, scalability and finite experiment cost for analogue simulators.",
+      "boundary": "§§III–V, approximate designs and simulation studies. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d48ca2ebf4b4abbca03001a6ca2aef2404ac2d66"
+  }
+}

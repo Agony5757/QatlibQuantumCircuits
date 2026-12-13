@@ -1,0 +1,81 @@
+{
+  "paper_id": "DihedralRb15",
+  "source_sha256": "a05b5f7eff3217b514fb7c4ccbe603c3e7a7d5d107b56f7d05246fc7ae49c658",
+  "library_commit": "d48ca2ebf4b4abbca03001a6ca2aef2404ac2d66",
+  "consumer": "verification/Batch34Consumer.lean",
+  "source_version": "1510.02720v1",
+  "dimensions": {
+    "math": {
+      "target": "The permutation subgroup acts by a binary invertible linear transformation and a binary translation. The source characterizes the complete finite group, canonical gate decompositions, and benchmarking and sampling efficiency.",
+      "boundary": "Lemma 1, the affine permutation subgroup. The exact product of arbitrary affine binary linear-equivalence actions composes the linear transformations and transports the inner translation. The inverse has the inverse linear transformation and opposite transported translation. Identifying the full gate-generated subgroup and its diagonal phases remains open. Lemmas 2–5 and protocol, CNOT-dihedral synthesis and twirl. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DihedralRb15.affine_permutation_product": {
+              "coverage": "restricted",
+              "note": "The exact product of arbitrary affine binary linear-equivalence actions composes the linear transformations and transports the inner translation."
+            },
+            "QatlibQuantumCircuits.DihedralRb15.affine_permutation_inverse": {
+              "coverage": "restricted",
+              "note": "The inverse has the inverse linear transformation and opposite transported translation. Identifying the full gate-generated subgroup and its diagonal phases remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source characterizes the complete finite group, canonical gate decompositions, and benchmarking and sampling efficiency.",
+      "boundary": "Lemmas 2–5 and protocol, CNOT-dihedral synthesis and twirl. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The permutation subgroup acts by a binary invertible linear transformation and a binary translation. The source characterizes the complete finite group, canonical gate decompositions, and benchmarking and sampling efficiency.",
+      "boundary": "Lemma 1, the affine permutation subgroup. The exact product of arbitrary affine binary linear-equivalence actions composes the linear transformations and transports the inner translation. The inverse has the inverse linear transformation and opposite transported translation. Identifying the full gate-generated subgroup and its diagonal phases remains open. Lemmas 2–5 and protocol, CNOT-dihedral synthesis and twirl. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DihedralRb15.affine_permutation_product": {
+              "coverage": "restricted",
+              "note": "The exact product of arbitrary affine binary linear-equivalence actions composes the linear transformations and transports the inner translation."
+            },
+            "QatlibQuantumCircuits.DihedralRb15.affine_permutation_inverse": {
+              "coverage": "restricted",
+              "note": "The inverse has the inverse linear transformation and opposite transported translation. Identifying the full gate-generated subgroup and its diagonal phases remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source characterizes the complete finite group, canonical gate decompositions, and benchmarking and sampling efficiency.",
+      "boundary": "Lemmas 2–5 and protocol, CNOT-dihedral synthesis and twirl. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
