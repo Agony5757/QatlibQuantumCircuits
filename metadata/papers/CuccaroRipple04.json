@@ -1,0 +1,111 @@
+{
+  "id": "CuccaroRipple04",
+  "cite_key": "CuccaroRipple04",
+  "title": "A new quantum ripple-carry addition circuit",
+  "authors": [
+    "Steven A. Cuccaro",
+    "Thomas G. Draper",
+    "Samuel A. Kutin",
+    "David Petrie Moulton"
+  ],
+  "year": "2004",
+  "arxiv_id": "quant-ph/0410184",
+  "summary": "Builds a reversible ripple-carry adder around majority and cleanup operations.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/0410184v1",
+    "version": "v1",
+    "sha256": "a13d655d7dd8f605374458f750fd2d8f98fa3253ec03bf76b151f7d81d43d9c0"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Figs. 1–3, MAJ and UMA on a carry and two input bits",
+      "statement": "The majority gadget writes the outgoing carry and its cleanup version restores the input carry and first addend while writing the sum.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Arbitrary width, linear cost and adder variants",
+      "statement": "The paper composes and cleans the full ripple, establishes logical cost counts and compares ancillary resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CuccaroRipple04.maj_carry",
+      "claims": [
+        "c001"
+      ],
+      "note": "The explicit two-CNOT and Toffoli sequence gives the exact Boolean majority on the third wire and the two specified XOR records."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CuccaroRipple04.uma_restores_and_adds",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two-CNOT UMA composed with the MAJ circuit recovers both kept bits and gives the correct sum bit for every input."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The majority gadget writes the outgoing carry and its cleanup version restores the input carry and first addend while writing the sum. The paper composes and cleans the full ripple, establishes logical cost counts and compares ancillary resources.",
+      "boundary": "Figs. 1–3, MAJ and UMA on a carry and two input bits. The explicit two-CNOT and Toffoli sequence gives the exact Boolean majority on the third wire and the two specified XOR records. The two-CNOT UMA composed with the MAJ circuit recovers both kept bits and gives the correct sum bit for every input. Arbitrary width, linear cost and adder variants. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CuccaroRipple04.maj_carry",
+          "coverage": "restricted",
+          "note": "The explicit two-CNOT and Toffoli sequence gives the exact Boolean majority on the third wire and the two specified XOR records."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CuccaroRipple04.uma_restores_and_adds",
+          "coverage": "restricted",
+          "note": "The two-CNOT UMA composed with the MAJ circuit recovers both kept bits and gives the correct sum bit for every input."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper composes and cleans the full ripple, establishes logical cost counts and compares ancillary resources.",
+      "boundary": "Arbitrary width, linear cost and adder variants. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The majority gadget writes the outgoing carry and its cleanup version restores the input carry and first addend while writing the sum. The paper composes and cleans the full ripple, establishes logical cost counts and compares ancillary resources.",
+      "boundary": "Figs. 1–3, MAJ and UMA on a carry and two input bits. The explicit two-CNOT and Toffoli sequence gives the exact Boolean majority on the third wire and the two specified XOR records. The two-CNOT UMA composed with the MAJ circuit recovers both kept bits and gives the correct sum bit for every input. Arbitrary width, linear cost and adder variants. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CuccaroRipple04.maj_carry",
+          "coverage": "restricted",
+          "note": "The explicit two-CNOT and Toffoli sequence gives the exact Boolean majority on the third wire and the two specified XOR records."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CuccaroRipple04.uma_restores_and_adds",
+          "coverage": "restricted",
+          "note": "The two-CNOT UMA composed with the MAJ circuit recovers both kept bits and gives the correct sum bit for every input."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper composes and cleans the full ripple, establishes logical cost counts and compares ancillary resources.",
+      "boundary": "Arbitrary width, linear cost and adder variants. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9e0a0bcc7ac87a717da471a7f507d8ceadfa4e62"
+  }
+}

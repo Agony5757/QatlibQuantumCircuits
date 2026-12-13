@@ -399,6 +399,38 @@
     "statement": "theorem two_prefixes_variation : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G] (p q : G → ℝ) (uniformMass : ℝ),\n  ∑ word, |p word.1 * q word.2 - uniformMass| = ∑ path, |p path.1 * q (path.2 * path.1⁻¹) - uniformMass|",
     "statement_sha256": "40a25c196cd0a468f34cee507fd5531a4f1dee1e9b38e0bae3fec3f68314cfec"
   },
+  "QatlibQuantumCircuits.ArithSurvey24.phase_count_succ": {
+    "file": "QatlibQuantumCircuits/Papers/ArithSurvey24/QftPairCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.ArithSurvey24.QftPairCost",
+    "note": "Adding one wire contributes one pair phase for each prior wire.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ArithSurvey24"
+      }
+    ],
+    "statement": "theorem phase_count_succ : ∀ (n : ℕ), QatlibQuantumCircuits.ArithSurvey24.phaseCount (n + 1) = QatlibQuantumCircuits.ArithSurvey24.phaseCount n + n",
+    "statement_sha256": "5af857afa2cc2931c59f2193e09db0c25f1df6c2b08d970db5ef291bdc9b853d"
+  },
+  "QatlibQuantumCircuits.ArithSurvey24.two_block_phase_count": {
+    "file": "QatlibQuantumCircuits/Papers/ArithSurvey24/QftPairCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.ArithSurvey24.QftPairCost",
+    "note": "A QFT and its inverse require the same number of pair phases. The\ntwo blocks together have n(n-1) pair phases.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ArithSurvey24"
+      }
+    ],
+    "statement": "theorem two_block_phase_count : ∀ (n : ℕ),\n  QatlibQuantumCircuits.ArithSurvey24.phaseCount n + QatlibQuantumCircuits.ArithSurvey24.phaseCount n = n * (n - 1)",
+    "statement_sha256": "1ae036b13f1e0aa0c90a1730564fc005981d023a7808080450bcb7f9c1a46439"
+  },
   "QatlibQuantumCircuits.AtomArrayRb23.conditional_bright": {
     "file": "QatlibQuantumCircuits/Papers/AtomArrayRb23/SurvivalReadout.lean",
     "module": "QatlibQuantumCircuits.Papers.AtomArrayRb23.SurvivalReadout",
@@ -1806,6 +1838,38 @@
     "statement": "theorem higherCommutatorWord_prod : ∀ {G : Type u_1} [inst : Group G] (f g h : G),\n  (QatlibQuantumCircuits.CubicSk23.higherCommutatorWord f g h).prod =\n    QatlibQuantumCircuits.CubicSk23.bracket (QatlibQuantumCircuits.CubicSk23.bracket f g)\n      (QatlibQuantumCircuits.CubicSk23.bracket g h)",
     "statement_sha256": "993930a5b68ea83f1c467680873abcc971d219cd0adfc482bbc238029a649766"
   },
+  "QatlibQuantumCircuits.CuccaroRipple04.maj_carry": {
+    "file": "QatlibQuantumCircuits/Papers/CuccaroRipple04/MajorityCleanup.lean",
+    "module": "QatlibQuantumCircuits.Papers.CuccaroRipple04.MajorityCleanup",
+    "note": "MAJ places the majority carry on the last wire and leaves the two\nXOR records available for subsequent uncomputation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CuccaroRipple04"
+      }
+    ],
+    "statement": "theorem maj_carry : ∀ (cin b a : Bool),\n  QatlibQuantumCircuits.CuccaroRipple04.majGate cin b a = (cin ^^ a, b ^^ a, a && b ^^ a && cin ^^ b && cin)",
+    "statement_sha256": "d4bbce16c2b5f0556ce9313e9cd65cb6ab3bd2b106d2d818e3a3164853ab29f4"
+  },
+  "QatlibQuantumCircuits.CuccaroRipple04.uma_restores_and_adds": {
+    "file": "QatlibQuantumCircuits/Papers/CuccaroRipple04/MajorityCleanup.lean",
+    "module": "QatlibQuantumCircuits.Papers.CuccaroRipple04.MajorityCleanup",
+    "note": "UMA recovers the input carry and first addend and writes the sum bit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CuccaroRipple04"
+      }
+    ],
+    "statement": "theorem uma_restores_and_adds : ∀ (cin b a : Bool),\n  QatlibQuantumCircuits.CuccaroRipple04.umaGate (QatlibQuantumCircuits.CuccaroRipple04.majGate cin b a) =\n    (cin, a ^^ b ^^ cin, a)",
+    "statement_sha256": "008350e8e66d0289847ee4eaad5124b7d84bdcf5a49f9659aea7a30039aa7c96"
+  },
   "QatlibQuantumCircuits.CxBias22.fidelity_from_error_partition": {
     "file": "QatlibQuantumCircuits/Papers/CxBias22/ErrorPartition.lean",
     "module": "QatlibQuantumCircuits.Papers.CxBias22.ErrorPartition",
@@ -2893,6 +2957,38 @@
     ],
     "statement": "theorem exists_best_candidate : ∀ {Diagram : Type u_1} {Cost : Type u_2} [inst : DecidableEq Diagram] [inst_1 : LinearOrder Cost]\n  (next : Diagram → Finset Diagram) (extractable : Diagram → Prop) [inst_2 : DecidablePred extractable]\n  (objective : Diagram → Cost) (start : Diagram) (depth : ℕ),\n  (Finset.filter extractable (QatlibQuantumCircuits.ExhaustZx25.candidates next start depth)).Nonempty →\n    ∃ d ∈ Finset.filter extractable (QatlibQuantumCircuits.ExhaustZx25.candidates next start depth),\n      ∀ other ∈ QatlibQuantumCircuits.ExhaustZx25.candidates next start depth,\n        extractable other → objective d ≤ objective other",
     "statement_sha256": "4cfdda850cb34effa65f732ac23fdadfb22a35d224c814b3c3f866599a053c21"
+  },
+  "QatlibQuantumCircuits.ExponentMul23.exponent_product": {
+    "file": "QatlibQuantumCircuits/Papers/ExponentMul23/PairProducts.lean",
+    "module": "QatlibQuantumCircuits.Papers.ExponentMul23.PairProducts",
+    "note": "The product of two numbers given by their nonzero binary positions\nis the sum of powers at all pairwise exponent sums.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ExponentMul23"
+      }
+    ],
+    "statement": "theorem exponent_product : ∀ (a b : Finset ℕ), (∑ i ∈ a, 2 ^ i) * ∑ j ∈ b, 2 ^ j = ∑ i ∈ a, ∑ j ∈ b, 2 ^ (i + j)",
+    "statement_sha256": "73a4c8f821a0ba42572ea4261cf2b018b96d3d74be188a8757d7407e4741c855"
+  },
+  "QatlibQuantumCircuits.ExponentMul23.histogram_product": {
+    "file": "QatlibQuantumCircuits/Papers/ExponentMul23/PairProducts.lean",
+    "module": "QatlibQuantumCircuits.Papers.ExponentMul23.PairProducts",
+    "note": "A bounded exponent histogram gives the same product when all pair\nsums occur below the histogram limit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ExponentMul23"
+      }
+    ],
+    "statement": "theorem histogram_product : ∀ (a b : Finset ℕ) (limit : ℕ),\n  (∀ i ∈ a, ∀ j ∈ b, i + j < limit) →\n    (∑ e ∈ Finset.range limit, ∑ i ∈ a, ∑ j ∈ b, if i + j = e then 2 ^ e else 0) = (∑ i ∈ a, 2 ^ i) * ∑ j ∈ b, 2 ^ j",
+    "statement_sha256": "b4b03e827d40dfa1ee58a53b1b38e2640b43e50920ea488fbce2e9497bb78ff9"
   },
   "QatlibQuantumCircuits.Fallback14.expectedCost_closed": {
     "file": "QatlibQuantumCircuits/Papers/Fallback14/ExpectedCost.lean",
@@ -5550,6 +5646,38 @@
     "statement": "theorem squaredMean_smul : ∀ {I : Type u_1} [inst : Fintype I] (z : ℂ) (U : Matrix I I ℂ),\n  QatlibQuantumCircuits.NeuralPhase25.squaredMean (z • U) = z ^ 2 * QatlibQuantumCircuits.NeuralPhase25.squaredMean U",
     "statement_sha256": "b3ad4ecf34790c3cf7a80f5578c78ae84d889bcc9f536b94da5d2527c142db99"
   },
+  "QatlibQuantumCircuits.NisqQcla21.t_count_bounds": {
+    "file": "QatlibQuantumCircuits/Papers/NisqQcla21/TCountDifference.lean",
+    "module": "QatlibQuantumCircuits.Papers.NisqQcla21.TCountDifference",
+    "note": "If the combined weight and logarithm lie between zero and the\nwidth, the formula's savings lie between three and ten gates per bit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NisqQcla21"
+      }
+    ],
+    "statement": "theorem t_count_bounds : ∀ (n weight log : ℤ),\n  0 ≤ weight + log →\n    weight + log ≤ n →\n      3 * n ≤\n          QatlibQuantumCircuits.NisqQcla21.earlier n weight log -\n            QatlibQuantumCircuits.NisqQcla21.proposed n weight log ∧\n        QatlibQuantumCircuits.NisqQcla21.earlier n weight log - QatlibQuantumCircuits.NisqQcla21.proposed n weight log ≤\n          10 * n",
+    "statement_sha256": "1e60ca49fc5e27423a04a8d5d516f2b7ca96b8044ba0d44cf5eb18690e586575"
+  },
+  "QatlibQuantumCircuits.NisqQcla21.t_count_difference": {
+    "file": "QatlibQuantumCircuits/Papers/NisqQcla21/TCountDifference.lean",
+    "module": "QatlibQuantumCircuits.Papers.NisqQcla21.TCountDifference",
+    "note": "The difference of the two displayed T-count expressions.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NisqQcla21"
+      }
+    ],
+    "statement": "theorem t_count_difference : ∀ (n weight log : ℤ),\n  QatlibQuantumCircuits.NisqQcla21.earlier n weight log - QatlibQuantumCircuits.NisqQcla21.proposed n weight log =\n    10 * n - 7 * (weight + log)",
+    "statement_sha256": "d719810c6cc5cf27321161d0ab525f98ec19d4b2603ae7d7f692e7aa27d15269"
+  },
   "QatlibQuantumCircuits.NistGates18.isotropic_depth": {
     "file": "QatlibQuantumCircuits/Papers/NistGates18/DepthRecurrence.lean",
     "module": "QatlibQuantumCircuits.Papers.NistGates18.DepthRecurrence",
@@ -7053,6 +7181,38 @@
     ],
     "statement": "theorem uniform_attenuation_rescales : ∀ {P : Type u_1} [inst : Fintype P] (weight ideal : P → ℝ) {decay : ℝ},\n  decay ≠ 0 → (∑ p, weight p * (decay * ideal p)) / decay = ∑ p, weight p * ideal p",
     "statement_sha256": "8b3cf446f3d333ae16396c833996ee309ac6391a53ed07b6bca1bb3f9c4c2ba8"
+  },
+  "QatlibQuantumCircuits.QramArch08.installed_count": {
+    "file": "QatlibQuantumCircuits/Papers/QramArch08/RouterCounts.lean",
+    "module": "QatlibQuantumCircuits.Papers.QramArch08.RouterCounts",
+    "note": "The number of installed routers is one less than the number of leaves.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QramArch08"
+      }
+    ],
+    "statement": "theorem installed_count : ∀ (depth : ℕ), QatlibQuantumCircuits.QramArch08.routers depth + 1 = 2 ^ depth",
+    "statement_sha256": "343c3fba59540d0e73425a1325548fd093b23599450f478fafd8d68e563de535"
+  },
+  "QatlibQuantumCircuits.QramArch08.path_count_le": {
+    "file": "QatlibQuantumCircuits/Papers/QramArch08/RouterCounts.lean",
+    "module": "QatlibQuantumCircuits.Papers.QramArch08.RouterCounts",
+    "note": "Any one address path uses one switch per level. Its length is\nbounded by the installed router count.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QramArch08"
+      }
+    ],
+    "statement": "theorem path_count_le : ∀ (address : List Bool), address.length ≤ QatlibQuantumCircuits.QramArch08.routers address.length",
+    "statement_sha256": "f5237a29aa871987ddf7794778d89cf3228761592ed004458deb2e14f2005cf5"
   },
   "QatlibQuantumCircuits.QramIntro23.route_in_bounds": {
     "file": "QatlibQuantumCircuits/Papers/QramIntro23/AddressPath.lean",
@@ -8862,6 +9022,22 @@
     "statement": "theorem bitFlip_trace : ∀ (probability : ℝ) (state : Matrix (Fin 2) (Fin 2) ℂ),\n  (QatlibQuantumCircuits.SpinOrbit20.bitFlip probability state).trace = state.trace",
     "statement_sha256": "f4920a458cd5e4992ebbd6dfcd32cb91c28dde7bbafa2e3db26f3b48e5114e4d"
   },
+  "QatlibQuantumCircuits.SpinPhotQram21.wait_closed_form": {
+    "file": "QatlibQuantumCircuits/Papers/SpinPhotQram21/TwoLevelWait.lean",
+    "module": "QatlibQuantumCircuits.Papers.SpinPhotQram21.TwoLevelWait",
+    "note": "When the full-attempt success probability is nonzero, the renewal\nequation gives the stated closed form for mean waiting time.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SpinPhotQram21"
+      }
+    ],
+    "statement": "theorem wait_closed_form : ∀ (p q t u reset wait : ℝ),\n  p * q ≠ 0 →\n    (wait = QatlibQuantumCircuits.SpinPhotQram21.restart p q t u reset wait ↔\n      wait = (t + p * u + (1 - p * q) * reset) / (p * q))",
+    "statement_sha256": "0bfeb43690e0d672a29462a3f777205f9f1d70926bdcfd693a40c112142b5f00"
+  },
   "QatlibQuantumCircuits.SpinSpectra19.log_spectrum": {
     "file": "QatlibQuantumCircuits/Papers/SpinSpectra19/LogPowerSpectrum.lean",
     "module": "QatlibQuantumCircuits.Papers.SpinSpectra19.LogPowerSpectrum",
@@ -9790,6 +9966,38 @@
     "statement": "theorem centered_trace_zero : ∀ {V : Type u_1} [inst : Fintype V] [Nonempty V] [inst_2 : DecidableEq V] (ρ : Matrix V V ℂ),\n  ρ.trace = 1 → (ρ - (↑(Fintype.card V))⁻¹ • 1).trace = 0",
     "statement_sha256": "0718c2598a9a0e4105f8a3894ce161724b92064b8cc668ec5dc97b70a4f68ee3"
   },
+  "QatlibQuantumCircuits.VirtualQram23.decode_page_offset": {
+    "file": "QatlibQuantumCircuits/Papers/VirtualQram23/PagedAddresses.lean",
+    "module": "QatlibQuantumCircuits.Papers.VirtualQram23.PagedAddresses",
+    "note": "A valid offset and a selected page decode to exactly the chosen pair.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "VirtualQram23"
+      }
+    ],
+    "statement": "theorem decode_page_offset : ∀ (pageSize page offset : ℕ),\n  offset < pageSize →\n    QatlibQuantumCircuits.VirtualQram23.splitAddress pageSize (pageSize * page + offset) = (page, offset)",
+    "statement_sha256": "067564537bbe6ee7b2480c1d66d94380648a077403f84e55e7fa21d1d1ea6da9"
+  },
+  "QatlibQuantumCircuits.VirtualQram23.split_recovers_address": {
+    "file": "QatlibQuantumCircuits/Papers/VirtualQram23/PagedAddresses.lean",
+    "module": "QatlibQuantumCircuits.Papers.VirtualQram23.PagedAddresses",
+    "note": "Concatenating the page and the offset always reconstructs the original index.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "VirtualQram23"
+      }
+    ],
+    "statement": "theorem split_recovers_address : ∀ (pageSize i : ℕ),\n  pageSize * (QatlibQuantumCircuits.VirtualQram23.splitAddress pageSize i).1 +\n      (QatlibQuantumCircuits.VirtualQram23.splitAddress pageSize i).2 =\n    i",
+    "statement_sha256": "72ae6d2fd9aee15129e398e3c65313cf3569feb219e85ff35127a6368744b3a3"
+  },
   "QatlibQuantumCircuits.VqeZne23.affine_intercept": {
     "file": "QatlibQuantumCircuits/Papers/VqeZne23/TwoNoiseLevels.lean",
     "module": "QatlibQuantumCircuits.Papers.VqeZne23.TwoNoiseLevels",
@@ -9885,6 +10093,38 @@
     ],
     "statement": "theorem proportional_stack : ∀ {X : Type u_1} {Y : Type u_2} {U : Type u_3} {V : Type u_4} {A A' : Matrix Y X ℂ} {B B' : Matrix V U ℂ},\n  QatlibQuantumCircuits.VyZx22.Proportional A A' →\n    QatlibQuantumCircuits.VyZx22.Proportional B B' →\n      QatlibQuantumCircuits.VyZx22.Proportional (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A B)\n        (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A' B')",
     "statement_sha256": "d11012585a8b792bb9be690a8a4eef7fe14d4d9814a38272d6052c588b5badef"
+  },
+  "QatlibQuantumCircuits.WalkQram20.incompatible_child_stays": {
+    "file": "QatlibQuantumCircuits/Papers/WalkQram20/LocalChirality.lean",
+    "module": "QatlibQuantumCircuits.Papers.WalkQram20.LocalChirality",
+    "note": "A walker on the other branch does not participate in the move.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WalkQram20"
+      }
+    ],
+    "statement": "theorem incompatible_child_stays : QatlibQuantumCircuits.WalkQram20.step (QatlibQuantumCircuits.WalkQram20.Node.left, true) =\n    (QatlibQuantumCircuits.WalkQram20.Node.left, true) ∧\n  QatlibQuantumCircuits.WalkQram20.step (QatlibQuantumCircuits.WalkQram20.Node.right, false) =\n    (QatlibQuantumCircuits.WalkQram20.Node.right, false)",
+    "statement_sha256": "e20809449e6bf0e98ab61479c54e158c9a17f3f97bfe0fdd3bfb5e08b3f1eb86"
+  },
+  "QatlibQuantumCircuits.WalkQram20.step_involutive": {
+    "file": "QatlibQuantumCircuits/Papers/WalkQram20/LocalChirality.lean",
+    "module": "QatlibQuantumCircuits.Papers.WalkQram20.LocalChirality",
+    "note": "The source's six-state step is a reversible permutation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WalkQram20"
+      }
+    ],
+    "statement": "theorem step_involutive : ∀ (input : QatlibQuantumCircuits.WalkQram20.Node × Bool),\n  QatlibQuantumCircuits.WalkQram20.step (QatlibQuantumCircuits.WalkQram20.step input) = input",
+    "statement_sha256": "dbffe26e5dd7249caa950fac73c743069884a11587a6430c5a7ffa8ae0adec0b"
   },
   "QatlibQuantumCircuits.WelchDiag14.entangle_adjacent": {
     "file": "QatlibQuantumCircuits/Papers/WelchDiag14/IntervalEntangler.lean",

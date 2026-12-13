@@ -1,0 +1,81 @@
+{
+  "paper_id": "CuccaroRipple04",
+  "source_sha256": "a13d655d7dd8f605374458f750fd2d8f98fa3253ec03bf76b151f7d81d43d9c0",
+  "library_commit": "9e0a0bcc7ac87a717da471a7f507d8ceadfa4e62",
+  "consumer": "verification/Batch42Consumer.lean",
+  "source_version": "quant-ph/0410184v1",
+  "dimensions": {
+    "math": {
+      "target": "The majority gadget writes the outgoing carry and its cleanup version restores the input carry and first addend while writing the sum. The paper composes and cleans the full ripple, establishes logical cost counts and compares ancillary resources.",
+      "boundary": "Figs. 1–3, MAJ and UMA on a carry and two input bits. The explicit two-CNOT and Toffoli sequence gives the exact Boolean majority on the third wire and the two specified XOR records. The two-CNOT UMA composed with the MAJ circuit recovers both kept bits and gives the correct sum bit for every input. Arbitrary width, linear cost and adder variants. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CuccaroRipple04.maj_carry": {
+              "coverage": "restricted",
+              "note": "The explicit two-CNOT and Toffoli sequence gives the exact Boolean majority on the third wire and the two specified XOR records."
+            },
+            "QatlibQuantumCircuits.CuccaroRipple04.uma_restores_and_adds": {
+              "coverage": "restricted",
+              "note": "The two-CNOT UMA composed with the MAJ circuit recovers both kept bits and gives the correct sum bit for every input."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper composes and cleans the full ripple, establishes logical cost counts and compares ancillary resources.",
+      "boundary": "Arbitrary width, linear cost and adder variants. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The majority gadget writes the outgoing carry and its cleanup version restores the input carry and first addend while writing the sum. The paper composes and cleans the full ripple, establishes logical cost counts and compares ancillary resources.",
+      "boundary": "Figs. 1–3, MAJ and UMA on a carry and two input bits. The explicit two-CNOT and Toffoli sequence gives the exact Boolean majority on the third wire and the two specified XOR records. The two-CNOT UMA composed with the MAJ circuit recovers both kept bits and gives the correct sum bit for every input. Arbitrary width, linear cost and adder variants. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CuccaroRipple04.maj_carry": {
+              "coverage": "restricted",
+              "note": "The explicit two-CNOT and Toffoli sequence gives the exact Boolean majority on the third wire and the two specified XOR records."
+            },
+            "QatlibQuantumCircuits.CuccaroRipple04.uma_restores_and_adds": {
+              "coverage": "restricted",
+              "note": "The two-CNOT UMA composed with the MAJ circuit recovers both kept bits and gives the correct sum bit for every input."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper composes and cleans the full ripple, establishes logical cost counts and compares ancillary resources.",
+      "boundary": "Arbitrary width, linear cost and adder variants. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

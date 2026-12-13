@@ -1,0 +1,140 @@
+{
+  "id": "ArithSurvey24",
+  "cite_key": "ArithSurvey24",
+  "title": "A Comprehensive Study of Quantum Arithmetic Circuits",
+  "authors": [
+    "Siyi Wang",
+    "Xiufan Li",
+    "Wei Jie Bryan Lee",
+    "Suman Deb",
+    "Eugene Lim",
+    "Anupam Chattopadhyay"
+  ],
+  "year": "2024",
+  "arxiv_id": "2406.03867",
+  "doi": "10.1098/rsta.2023.0392",
+  "summary": "Reviews quantum arithmetic designs and their resource metrics.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2406.03867v1",
+    "version": "v1",
+    "sha256": "0eb63c9970e0e2779cd16546c41bd6690a4b68fe8b5dc172a69991f21408802e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3, QFT evaluation metrics and Fig. 7",
+      "statement": "A standard full quantum Fourier transform has a triangular pattern of controlled phases, with equal counts for a transform and its inverse.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Arithmetic circuit implementations and resource comparisons",
+      "statement": "The source compares arithmetic based on multiple gate libraries and models and discusses implementations of addition, subtraction, multiplication and division.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ArithSurvey24.two_block_phase_count",
+      "claims": [
+        "c001"
+      ],
+      "note": "Summing one phase per wire pair gives exactly n(n-1) for the forward and inverse blocks combined."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ArithSurvey24.phase_count_succ",
+      "claims": [
+        "c001"
+      ],
+      "note": "Adding a wire adds exactly one pair for each prior wire."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A standard full quantum Fourier transform has a triangular pattern of controlled phases, with equal counts for a transform and its inverse. The source compares arithmetic based on multiple gate libraries and models and discusses implementations of addition, subtraction, multiplication and division.",
+      "boundary": "§3, QFT evaluation metrics and Fig. 7. Summing one phase per wire pair gives exactly n(n-1) for the forward and inverse blocks combined. Adding a wire adds exactly one pair for each prior wire. Arithmetic circuit implementations and resource comparisons. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ArithSurvey24.phase_count_succ",
+          "coverage": "restricted",
+          "note": "Adding a wire adds exactly one pair for each prior wire."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ArithSurvey24.two_block_phase_count",
+          "coverage": "restricted",
+          "note": "Summing one phase per wire pair gives exactly n(n-1) for the forward and inverse blocks combined."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "A standard full quantum Fourier transform has a triangular pattern of controlled phases, with equal counts for a transform and its inverse. The source compares arithmetic based on multiple gate libraries and models and discusses implementations of addition, subtraction, multiplication and division.",
+      "boundary": "§3, QFT evaluation metrics and Fig. 7. Summing one phase per wire pair gives exactly n(n-1) for the forward and inverse blocks combined. Adding a wire adds exactly one pair for each prior wire. Arithmetic circuit implementations and resource comparisons. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ArithSurvey24.phase_count_succ",
+          "coverage": "restricted",
+          "note": "Adding a wire adds exactly one pair for each prior wire."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ArithSurvey24.two_block_phase_count",
+          "coverage": "restricted",
+          "note": "Summing one phase per wire pair gives exactly n(n-1) for the forward and inverse blocks combined."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A standard full quantum Fourier transform has a triangular pattern of controlled phases, with equal counts for a transform and its inverse. The source compares arithmetic based on multiple gate libraries and models and discusses implementations of addition, subtraction, multiplication and division.",
+      "boundary": "§3, QFT evaluation metrics and Fig. 7. Summing one phase per wire pair gives exactly n(n-1) for the forward and inverse blocks combined. Adding a wire adds exactly one pair for each prior wire. Arithmetic circuit implementations and resource comparisons. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ArithSurvey24.phase_count_succ",
+          "coverage": "restricted",
+          "note": "Adding a wire adds exactly one pair for each prior wire."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ArithSurvey24.two_block_phase_count",
+          "coverage": "restricted",
+          "note": "Summing one phase per wire pair gives exactly n(n-1) for the forward and inverse blocks combined."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "A standard full quantum Fourier transform has a triangular pattern of controlled phases, with equal counts for a transform and its inverse. The source compares arithmetic based on multiple gate libraries and models and discusses implementations of addition, subtraction, multiplication and division.",
+      "boundary": "§3, QFT evaluation metrics and Fig. 7. Summing one phase per wire pair gives exactly n(n-1) for the forward and inverse blocks combined. Adding a wire adds exactly one pair for each prior wire. Arithmetic circuit implementations and resource comparisons. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ArithSurvey24.phase_count_succ",
+          "coverage": "restricted",
+          "note": "Adding a wire adds exactly one pair for each prior wire."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ArithSurvey24.two_block_phase_count",
+          "coverage": "restricted",
+          "note": "Summing one phase per wire pair gives exactly n(n-1) for the forward and inverse blocks combined."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9e0a0bcc7ac87a717da471a7f507d8ceadfa4e62"
+  }
+}
