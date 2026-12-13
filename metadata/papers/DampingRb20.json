@@ -1,0 +1,111 @@
+{
+  "id": "DampingRb20",
+  "cite_key": "DampingRb20",
+  "title": "Combining $T_1$ and $T_2$ estimation with randomized benchmarking and bounding the diamond distance",
+  "authors": [
+    "Hillary Dawkins",
+    "Joel Wallman",
+    "Joseph Emerson"
+  ],
+  "year": "2020",
+  "arxiv_id": "2008.09197",
+  "doi": "10.1103/physreva.102.022220",
+  "summary": "Combines damping estimates and randomized benchmarking to bound qubit channel errors.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2008.09197v1",
+    "version": "v1",
+    "sha256": "5961407d440bafd843cff0728c9fea60cbf9c24a65207dc1500bb2f831bd70cf"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (6), transverse damping",
+      "statement": "The total transverse rate equals one half the relaxation rate plus the pure dephasing rate.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sections IV–VII, generalized fitting and norm bounds",
+      "statement": "The source gives extraction methods robust to some state preparation and measurement errors, derives bounds and discusses experimental settings.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DampingRb20.transverse_decay_factor",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exponentiating the stated sum gives the exact product of relaxation and pure dephasing factors at any time."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.DampingRb20.transverse_le_relaxation",
+      "claims": [
+        "c001"
+      ],
+      "note": "For nonnegative time and pure dephasing the half-relaxation factor is an upper bound for the product. The open-system perturbation and diamond-norm derivations remain open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The total transverse rate equals one half the relaxation rate plus the pure dephasing rate. The source gives extraction methods robust to some state preparation and measurement errors, derives bounds and discusses experimental settings.",
+      "boundary": "Eq. (6), transverse damping. Exponentiating the stated sum gives the exact product of relaxation and pure dephasing factors at any time. For nonnegative time and pure dephasing the half-relaxation factor is an upper bound for the product. The open-system perturbation and diamond-norm derivations remain open. Sections IV–VII, generalized fitting and norm bounds. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DampingRb20.transverse_decay_factor",
+          "coverage": "restricted",
+          "note": "Exponentiating the stated sum gives the exact product of relaxation and pure dephasing factors at any time."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DampingRb20.transverse_le_relaxation",
+          "coverage": "restricted",
+          "note": "For nonnegative time and pure dephasing the half-relaxation factor is an upper bound for the product. The open-system perturbation and diamond-norm derivations remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source gives extraction methods robust to some state preparation and measurement errors, derives bounds and discusses experimental settings.",
+      "boundary": "Sections IV–VII, generalized fitting and norm bounds. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The total transverse rate equals one half the relaxation rate plus the pure dephasing rate. The source gives extraction methods robust to some state preparation and measurement errors, derives bounds and discusses experimental settings.",
+      "boundary": "Eq. (6), transverse damping. Exponentiating the stated sum gives the exact product of relaxation and pure dephasing factors at any time. For nonnegative time and pure dephasing the half-relaxation factor is an upper bound for the product. The open-system perturbation and diamond-norm derivations remain open. Sections IV–VII, generalized fitting and norm bounds. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DampingRb20.transverse_decay_factor",
+          "coverage": "restricted",
+          "note": "Exponentiating the stated sum gives the exact product of relaxation and pure dephasing factors at any time."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DampingRb20.transverse_le_relaxation",
+          "coverage": "restricted",
+          "note": "For nonnegative time and pure dephasing the half-relaxation factor is an upper bound for the product. The open-system perturbation and diamond-norm derivations remain open."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source gives extraction methods robust to some state preparation and measurement errors, derives bounds and discusses experimental settings.",
+      "boundary": "Sections IV–VII, generalized fitting and norm bounds. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "132e8f5d49a7a7245258bfa8feb68a06b3633bc2"
+  }
+}

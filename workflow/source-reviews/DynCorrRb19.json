@@ -1,0 +1,81 @@
+{
+  "paper_id": "DynCorrRb19",
+  "source_sha256": "1ac0b6305bcd3e8eb762bfd67350ef89a47610427f3e661b2757e3204ee89590",
+  "library_commit": "132e8f5d49a7a7245258bfa8feb68a06b3633bc2",
+  "consumer": "verification/Batch36Consumer.lean",
+  "source_version": "1909.10727v1",
+  "dimensions": {
+    "math": {
+      "target": "An error shared by all the steps multiplies the sequence's intrinsic walk and its norm statistics. The paper derives and measures how error correlations, composite gates and averaging costs affect measured benchmarking outcomes.",
+      "boundary": "§II, Eq. (1) and Fig. 1(e), common-error walk. For every finite collection of real module steps, a shared perturbation scales the intrinsic walk exactly. The squared norm has the exact shared-error-squared factor. Correlation inference, pulse-dependent axes and physical noise ensembles remain open. Sections III–V, correlated errors and experimental suppression. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DynCorrRb19.shared_walk": {
+              "coverage": "restricted",
+              "note": "For every finite collection of real module steps, a shared perturbation scales the intrinsic walk exactly."
+            },
+            "QatlibQuantumCircuits.DynCorrRb19.shared_walk_squared_norm": {
+              "coverage": "restricted",
+              "note": "The squared norm has the exact shared-error-squared factor. Correlation inference, pulse-dependent axes and physical noise ensembles remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper derives and measures how error correlations, composite gates and averaging costs affect measured benchmarking outcomes.",
+      "boundary": "Sections III–V, correlated errors and experimental suppression. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "An error shared by all the steps multiplies the sequence's intrinsic walk and its norm statistics. The paper derives and measures how error correlations, composite gates and averaging costs affect measured benchmarking outcomes.",
+      "boundary": "§II, Eq. (1) and Fig. 1(e), common-error walk. For every finite collection of real module steps, a shared perturbation scales the intrinsic walk exactly. The squared norm has the exact shared-error-squared factor. Correlation inference, pulse-dependent axes and physical noise ensembles remain open. Sections III–V, correlated errors and experimental suppression. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DynCorrRb19.shared_walk": {
+              "coverage": "restricted",
+              "note": "For every finite collection of real module steps, a shared perturbation scales the intrinsic walk exactly."
+            },
+            "QatlibQuantumCircuits.DynCorrRb19.shared_walk_squared_norm": {
+              "coverage": "restricted",
+              "note": "The squared norm has the exact shared-error-squared factor. Correlation inference, pulse-dependent axes and physical noise ensembles remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper derives and measures how error correlations, composite gates and averaging costs affect measured benchmarking outcomes.",
+      "boundary": "Sections III–V, correlated errors and experimental suppression. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

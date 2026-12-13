@@ -1,0 +1,73 @@
+{
+  "paper_id": "FixedLength24",
+  "source_sha256": "72d6f735b6d735aca337f27ba5dbede2c8ad28dc015c57563b1fb9651d9eb52b",
+  "library_commit": "132e8f5d49a7a7245258bfa8feb68a06b3633bc2",
+  "consumer": "verification/Batch36Consumer.lean",
+  "source_version": "2405.05215v1",
+  "dimensions": {
+    "math": {
+      "target": "Conjugating a variable diagonal rotation by fixed X quarter turns implements the corresponding variable Y rotation. The source constructs fixed-length circuits, studies their distributions and compares higher-qubit experimental fit and resource behavior.",
+      "boundary": "§III and Figure 2, one-qubit native conjugation. The two unnormalized exact X quarter-turn matrices transform the complex diagonal rotation into the real-pattern Y rotation with the factor two clearing the common normalization. Haar sampling and multi-qubit synthesis remain open. Sections III–V, native gates, sequence lengths and comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FixedLength24.quarter_conjugation": {
+              "coverage": "restricted",
+              "note": "The two unnormalized exact X quarter-turn matrices transform the complex diagonal rotation into the real-pattern Y rotation with the factor two clearing the common normalization. Haar sampling and multi-qubit synthesis remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source constructs fixed-length circuits, studies their distributions and compares higher-qubit experimental fit and resource behavior.",
+      "boundary": "Sections III–V, native gates, sequence lengths and comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Conjugating a variable diagonal rotation by fixed X quarter turns implements the corresponding variable Y rotation. The source constructs fixed-length circuits, studies their distributions and compares higher-qubit experimental fit and resource behavior.",
+      "boundary": "§III and Figure 2, one-qubit native conjugation. The two unnormalized exact X quarter-turn matrices transform the complex diagonal rotation into the real-pattern Y rotation with the factor two clearing the common normalization. Haar sampling and multi-qubit synthesis remain open. Sections III–V, native gates, sequence lengths and comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FixedLength24.quarter_conjugation": {
+              "coverage": "restricted",
+              "note": "The two unnormalized exact X quarter-turn matrices transform the complex diagonal rotation into the real-pattern Y rotation with the factor two clearing the common normalization. Haar sampling and multi-qubit synthesis remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source constructs fixed-length circuits, studies their distributions and compares higher-qubit experimental fit and resource behavior.",
+      "boundary": "Sections III–V, native gates, sequence lengths and comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "DesignRb21",
+  "source_sha256": "1553ce444c3b5a80872aaa97420a1b4bc46d832b4d965c0d4ae14fc06eb2c68c",
+  "library_commit": "132e8f5d49a7a7245258bfa8feb68a06b3633bc2",
+  "consumer": "verification/Batch36Consumer.lean",
+  "source_version": "2102.12617v3",
+  "dimensions": {
+    "math": {
+      "target": "The higher-order fidelity averages the chosen power of the circuit-conditioned expectation over random circuits. The source constructs exact multiqubit designs, derives higher-order decay information and analyzes gate, sampling and circuit costs.",
+      "boundary": "Eq. (33), higher-order conditional readout. For arbitrary finite readout weights, the expected product of independent copies gives exactly the power of the single-copy expectation. An outer finite circuit average preserves that conditional identity. Constructing the unitary design, spectral decomposition and full gate protocol remains open. Main results, exact circuits and higher-order benchmarking resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DesignRb21.independent_copy_moment": {
+              "coverage": "restricted",
+              "note": "For arbitrary finite readout weights, the expected product of independent copies gives exactly the power of the single-copy expectation."
+            },
+            "QatlibQuantumCircuits.DesignRb21.averaged_copy_moment": {
+              "coverage": "restricted",
+              "note": "An outer finite circuit average preserves that conditional identity. Constructing the unitary design, spectral decomposition and full gate protocol remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source constructs exact multiqubit designs, derives higher-order decay information and analyzes gate, sampling and circuit costs.",
+      "boundary": "Main results, exact circuits and higher-order benchmarking resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The higher-order fidelity averages the chosen power of the circuit-conditioned expectation over random circuits. The source constructs exact multiqubit designs, derives higher-order decay information and analyzes gate, sampling and circuit costs.",
+      "boundary": "Eq. (33), higher-order conditional readout. For arbitrary finite readout weights, the expected product of independent copies gives exactly the power of the single-copy expectation. An outer finite circuit average preserves that conditional identity. Constructing the unitary design, spectral decomposition and full gate protocol remains open. Main results, exact circuits and higher-order benchmarking resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DesignRb21.independent_copy_moment": {
+              "coverage": "restricted",
+              "note": "For arbitrary finite readout weights, the expected product of independent copies gives exactly the power of the single-copy expectation."
+            },
+            "QatlibQuantumCircuits.DesignRb21.averaged_copy_moment": {
+              "coverage": "restricted",
+              "note": "An outer finite circuit average preserves that conditional identity. Constructing the unitary design, spectral decomposition and full gate protocol remains open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source constructs exact multiqubit designs, derives higher-order decay information and analyzes gate, sampling and circuit costs.",
+      "boundary": "Main results, exact circuits and higher-order benchmarking resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "paper_id": "AtomRb15",
+  "source_sha256": "29e3392a8e33684104145063c1143c2f2a0a0580eaf8a575dc7b378ed0e2be3c",
+  "library_commit": "132e8f5d49a7a7245258bfa8feb68a06b3633bc2",
+  "consumer": "verification/Batch36Consumer.lean",
+  "source_version": "1501.02041v3",
+  "dimensions": {
+    "math": {
+      "target": "The off-resonant coupling has special detunings at which a nominal addressed rotation produces an exact return in the simplified neighbor model. The paper characterizes optical addressing, measured gate fidelities, crosstalk and finite experiment settings.",
+      "boundary": "Figure 4 and the detuning discussion around Eq. (2). The family of marked detunings gives exactly four times the positive integer index in the generalized Rabi frequency ratio. The transition sine at the nominal resonant quarter turn vanishes for that detuning family. The fully averaged physical crosstalk and experimental fit remain open. Figures 2–5, addressed operations and experiment. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AtomRb15.detuned_frequency_ratio": {
+              "coverage": "restricted",
+              "note": "The family of marked detunings gives exactly four times the positive integer index in the generalized Rabi frequency ratio."
+            },
+            "QatlibQuantumCircuits.AtomRb15.quarter_transition_zero": {
+              "coverage": "restricted",
+              "note": "The transition sine at the nominal resonant quarter turn vanishes for that detuning family. The fully averaged physical crosstalk and experimental fit remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source studies a finite array and gate set and does not prove an asymptotic performance or scaling theorem.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "The off-resonant coupling has special detunings at which a nominal addressed rotation produces an exact return in the simplified neighbor model. The paper characterizes optical addressing, measured gate fidelities, crosstalk and finite experiment settings.",
+      "boundary": "Figure 4 and the detuning discussion around Eq. (2). The family of marked detunings gives exactly four times the positive integer index in the generalized Rabi frequency ratio. The transition sine at the nominal resonant quarter turn vanishes for that detuning family. The fully averaged physical crosstalk and experimental fit remain open. Figures 2–5, addressed operations and experiment. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AtomRb15.detuned_frequency_ratio": {
+              "coverage": "restricted",
+              "note": "The family of marked detunings gives exactly four times the positive integer index in the generalized Rabi frequency ratio."
+            },
+            "QatlibQuantumCircuits.AtomRb15.quarter_transition_zero": {
+              "coverage": "restricted",
+              "note": "The transition sine at the nominal resonant quarter turn vanishes for that detuning family. The fully averaged physical crosstalk and experimental fit remain open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper characterizes optical addressing, measured gate fidelities, crosstalk and finite experiment settings.",
+      "boundary": "Figures 2–5, addressed operations and experiment. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
