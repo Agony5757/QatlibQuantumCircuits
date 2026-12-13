@@ -1,0 +1,81 @@
+{
+  "paper_id": "QramIntro23",
+  "source_sha256": "f1c6064fb92fddaa6320255d8653f16ad1c9f5a015bbb31301416024652059fc",
+  "library_commit": "d81028a636f1f8eadfe7180dbe6572a565bf1157",
+  "consumer": "verification/Batch41Consumer.lean",
+  "source_version": "2305.01178v1",
+  "dimensions": {
+    "math": {
+      "target": "A binary address is sent from most significant to least significant bit and each bit selects a direction in the tree. The survey contrasts logical routing, widths, depths and practical implementation costs across several memory designs.",
+      "boundary": "Fig. 3 and bucket-brigade address-loading discussion. A finite list of address bits gives a leaf index in the exact range of a full tree of that depth. At fixed address width equal leaf indices force all selected directions to agree. Memory architectures, circuits and resource comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QramIntro23.route_in_bounds": {
+              "coverage": "restricted",
+              "note": "A finite list of address bits gives a leaf index in the exact range of a full tree of that depth."
+            },
+            "QatlibQuantumCircuits.QramIntro23.route_injective_same_width": {
+              "coverage": "restricted",
+              "note": "At fixed address width equal leaf indices force all selected directions to agree."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The survey contrasts logical routing, widths, depths and practical implementation costs across several memory designs.",
+      "boundary": "Memory architectures, circuits and resource comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A binary address is sent from most significant to least significant bit and each bit selects a direction in the tree. The survey contrasts logical routing, widths, depths and practical implementation costs across several memory designs.",
+      "boundary": "Fig. 3 and bucket-brigade address-loading discussion. A finite list of address bits gives a leaf index in the exact range of a full tree of that depth. At fixed address width equal leaf indices force all selected directions to agree. Memory architectures, circuits and resource comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QramIntro23.route_in_bounds": {
+              "coverage": "restricted",
+              "note": "A finite list of address bits gives a leaf index in the exact range of a full tree of that depth."
+            },
+            "QatlibQuantumCircuits.QramIntro23.route_injective_same_width": {
+              "coverage": "restricted",
+              "note": "At fixed address width equal leaf indices force all selected directions to agree."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The survey contrasts logical routing, widths, depths and practical implementation costs across several memory designs.",
+      "boundary": "Memory architectures, circuits and resource comparisons. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

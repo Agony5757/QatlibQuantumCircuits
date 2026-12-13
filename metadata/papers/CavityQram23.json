@@ -1,0 +1,111 @@
+{
+  "id": "CavityQram23",
+  "cite_key": "CavityQram23",
+  "title": "Quantum random access memory architectures using superconducting cavities",
+  "authors": [
+    "D. K. Weiss",
+    "Shruti Puri",
+    "S. M. Girvin"
+  ],
+  "year": "2023",
+  "arxiv_id": "2310.08288",
+  "doi": "10.1103/prxquantum.5.020312",
+  "summary": "Designs quantum random-access memories using superconducting single- and dual-rail cavities.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2310.08288v3",
+    "version": "v3",
+    "sha256": "32df18afb237cc3636b6d94062606d2e34d1e1361b09b3c80470d0f4ca2748c5"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Fig. 2(g), logical controlled swap and dual-rail Fock encoding",
+      "statement": "The logical two-bit swap on encoded words applies matching physical swaps independently to their two rails.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Cavity hardware, erasure detection and query scaling",
+      "statement": "The source compares physical gate sequences, loss detection and postselection, and estimates fidelity, depth and hardware overhead.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CavityQram23.swap_encoded",
+      "claims": [
+        "c001"
+      ],
+      "note": "For either control value and both logical bits the pair of occupancy swaps is exactly the logical controlled exchange."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CavityQram23.encoded_and_vacuum",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two encoded states pass the one-occupied-rail check and the post-loss vacuum fails it."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The logical two-bit swap on encoded words applies matching physical swaps independently to their two rails. The source compares physical gate sequences, loss detection and postselection, and estimates fidelity, depth and hardware overhead.",
+      "boundary": "Fig. 2(g), logical controlled swap and dual-rail Fock encoding. For either control value and both logical bits the pair of occupancy swaps is exactly the logical controlled exchange. The two encoded states pass the one-occupied-rail check and the post-loss vacuum fails it. Cavity hardware, erasure detection and query scaling. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CavityQram23.encoded_and_vacuum",
+          "coverage": "restricted",
+          "note": "The two encoded states pass the one-occupied-rail check and the post-loss vacuum fails it."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CavityQram23.swap_encoded",
+          "coverage": "restricted",
+          "note": "For either control value and both logical bits the pair of occupancy swaps is exactly the logical controlled exchange."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source compares physical gate sequences, loss detection and postselection, and estimates fidelity, depth and hardware overhead.",
+      "boundary": "Cavity hardware, erasure detection and query scaling. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The logical two-bit swap on encoded words applies matching physical swaps independently to their two rails. The source compares physical gate sequences, loss detection and postselection, and estimates fidelity, depth and hardware overhead.",
+      "boundary": "Fig. 2(g), logical controlled swap and dual-rail Fock encoding. For either control value and both logical bits the pair of occupancy swaps is exactly the logical controlled exchange. The two encoded states pass the one-occupied-rail check and the post-loss vacuum fails it. Cavity hardware, erasure detection and query scaling. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CavityQram23.encoded_and_vacuum",
+          "coverage": "restricted",
+          "note": "The two encoded states pass the one-occupied-rail check and the post-loss vacuum fails it."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CavityQram23.swap_encoded",
+          "coverage": "restricted",
+          "note": "For either control value and both logical bits the pair of occupancy swaps is exactly the logical controlled exchange."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source compares physical gate sequences, loss detection and postselection, and estimates fidelity, depth and hardware overhead.",
+      "boundary": "Cavity hardware, erasure detection and query scaling. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d81028a636f1f8eadfe7180dbe6572a565bf1157"
+  }
+}

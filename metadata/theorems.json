@@ -319,6 +319,38 @@
     "statement": "theorem chord_trace_complement : ∀ (e₁ e₂ : ℂ),\n  Complex.normSq e₁ = 1 → Complex.normSq e₂ = 1 → Complex.normSq (e₁ - e₂) / 4 = 1 - Complex.normSq (e₁ + e₂) / 4",
     "statement_sha256": "2da3142b86fa50679674bcfd384adf2abbf408fe824dfea1b4f30195bf0a91ee"
   },
+  "QatlibQuantumCircuits.ApproxAdder16.basis_fidelity": {
+    "file": "QatlibQuantumCircuits/Papers/ApproxAdder16/ReducedFidelity.lean",
+    "module": "QatlibQuantumCircuits.Papers.ApproxAdder16.ReducedFidelity",
+    "note": "For a basis-state target, the trace fidelity is the sum of squared\namplitudes for that output across all residual labels.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ApproxAdder16"
+      }
+    ],
+    "statement": "theorem basis_fidelity : ∀ {R : Type u_1} {X : Type u_2} [inst : Fintype R] (ψ : R → X → ℂ) (x : X),\n  (QatlibQuantumCircuits.ApproxAdder16.reduced ψ x x).re = ∑ r, Complex.normSq (ψ r x)",
+    "statement_sha256": "01ae381a4f66568376c529558cc7b02ede244df20355dc8c6643a750f27beab6"
+  },
+  "QatlibQuantumCircuits.ApproxAdder16.branch_phases_preserve_fidelity": {
+    "file": "QatlibQuantumCircuits/Papers/ApproxAdder16/ReducedFidelity.lean",
+    "module": "QatlibQuantumCircuits.Papers.ApproxAdder16.ReducedFidelity",
+    "note": "Unit-magnitude branch phases, including a global phase, preserve\nthis basis-target fidelity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ApproxAdder16"
+      }
+    ],
+    "statement": "theorem branch_phases_preserve_fidelity : ∀ {R : Type u_1} {X : Type u_2} [inst : Fintype R] (ψ : R → X → ℂ) (phase : R → ℂ),\n  (∀ (r : R), Complex.normSq (phase r) = 1) →\n    ∀ (x : X),\n      (QatlibQuantumCircuits.ApproxAdder16.reduced (fun r y => phase r * ψ r y) x x).re =\n        (QatlibQuantumCircuits.ApproxAdder16.reduced ψ x x).re",
+    "statement_sha256": "2c9e20180309c49b9b831a96d83abf45d189f94b9bc01b2c776783d7a4d00f46"
+  },
   "QatlibQuantumCircuits.ApproxDiag24.omit_one": {
     "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/PhaseOmission.lean",
     "module": "QatlibQuantumCircuits.Papers.ApproxDiag24.PhaseOmission",
@@ -884,6 +916,70 @@
     ],
     "statement": "theorem successor_injective : ∀ {V : Type u_1} [inst : PartialOrder V] {G : SimpleGraph V} {active : Set V} {successor : V → V},\n  QatlibQuantumCircuits.CausalOpt24.CausalConditions G active successor → Set.InjOn successor active",
     "statement_sha256": "b7bfa7cc7b49dc80d9312f2eb60eed5d972fc1b442d57ba264fd7f0069822151"
+  },
+  "QatlibQuantumCircuits.CavityQram23.encoded_and_vacuum": {
+    "file": "QatlibQuantumCircuits/Papers/CavityQram23/DualRailSwap.lean",
+    "module": "QatlibQuantumCircuits.Papers.CavityQram23.DualRailSwap",
+    "note": "A single loss of the occupied rail produces vacuum outside the\nencoded subspace, while the encoded states satisfy the occupancy test.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CavityQram23"
+      }
+    ],
+    "statement": "theorem encoded_and_vacuum : ∀ (bit : Bool),\n  QatlibQuantumCircuits.CavityQram23.valid (QatlibQuantumCircuits.CavityQram23.encode bit) = true ∧\n    QatlibQuantumCircuits.CavityQram23.valid (false, false) = false",
+    "statement_sha256": "fae620b815e7ffb5916f1d54ed3f471121ec8162b4fc118d85504cc82f032171"
+  },
+  "QatlibQuantumCircuits.CavityQram23.swap_encoded": {
+    "file": "QatlibQuantumCircuits/Papers/CavityQram23/DualRailSwap.lean",
+    "module": "QatlibQuantumCircuits.Papers.CavityQram23.DualRailSwap",
+    "note": "Executing the controlled swap on each rail gives the same encoded\nresults as the logical controlled swap.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CavityQram23"
+      }
+    ],
+    "statement": "theorem swap_encoded : ∀ (active a b : Bool),\n  QatlibQuantumCircuits.CavityQram23.swapRails active (QatlibQuantumCircuits.CavityQram23.encode a)\n      (QatlibQuantumCircuits.CavityQram23.encode b) =\n    if active = true then (QatlibQuantumCircuits.CavityQram23.encode b, QatlibQuantumCircuits.CavityQram23.encode a)\n    else (QatlibQuantumCircuits.CavityQram23.encode a, QatlibQuantumCircuits.CavityQram23.encode b)",
+    "statement_sha256": "9031788992ac804f07c660dd04dec12f1d01d34ba9e93957019bb2d11595de61"
+  },
+  "QatlibQuantumCircuits.CayleySynth12.reaches_translate": {
+    "file": "QatlibQuantumCircuits/Papers/CayleySynth12/WordReachability.lean",
+    "module": "QatlibQuantumCircuits.Papers.CayleySynth12.WordReachability",
+    "note": "A common left translation preserves length-limited synthesis.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CayleySynth12"
+      }
+    ],
+    "statement": "theorem reaches_translate : ∀ {G : Type u_1} [inst : Group G] (S : Set G) (n : ℕ) (a u v : G),\n  QatlibQuantumCircuits.CayleySynth12.reaches S n (a * u) (a * v) ↔ QatlibQuantumCircuits.CayleySynth12.reaches S n u v",
+    "statement_sha256": "1627fe6d6952d07c5e5bc0f7cb4304a88351ab4777334f52a21be2d841445390"
+  },
+  "QatlibQuantumCircuits.CayleySynth12.reaches_triangle": {
+    "file": "QatlibQuantumCircuits/Papers/CayleySynth12/WordReachability.lean",
+    "module": "QatlibQuantumCircuits.Papers.CayleySynth12.WordReachability",
+    "note": "Concatenating two implementation words costs at most the sum of\ntheir length bounds.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CayleySynth12"
+      }
+    ],
+    "statement": "theorem reaches_triangle : ∀ {G : Type u_1} [inst : Group G] {S : Set G} {m n : ℕ} {u v w : G},\n  QatlibQuantumCircuits.CayleySynth12.reaches S m u v →\n    QatlibQuantumCircuits.CayleySynth12.reaches S n v w → QatlibQuantumCircuits.CayleySynth12.reaches S (m + n) u w",
+    "statement_sha256": "e156ab5e57e51ba700eefba5b82bfceed25d08b3877f9262104205c914025b4e"
   },
   "QatlibQuantumCircuits.ChannelSk13.conjugation_error_le": {
     "file": "QatlibQuantumCircuits/Papers/ChannelSk13/DilationError.lean",
@@ -3982,6 +4078,38 @@
     "statement": "theorem controlled_dephase : ∀ {C : Type u_1} {X : Type u_2} [inst : Fintype C] [inst_1 : DecidableEq C] [inst_2 : Fintype X] (U : C → Matrix X X ℂ)\n  (ρ : Matrix (C × X) (C × X) ℂ),\n  QatlibQuantumCircuits.HybridBridge25.dephase\n      (QatlibQuantumCircuits.NonUnitary21.controlled U * ρ *\n        (QatlibQuantumCircuits.NonUnitary21.controlled U).conjTranspose) =\n    QatlibQuantumCircuits.NonUnitary21.controlled U * QatlibQuantumCircuits.HybridBridge25.dephase ρ *\n      (QatlibQuantumCircuits.NonUnitary21.controlled U).conjTranspose",
     "statement_sha256": "bbe424f7f5ffa3ee30d564fac311d848bb97f7c29836eb27cf369e1cad121da2"
   },
+  "QatlibQuantumCircuits.HybridQram23.absent_branch": {
+    "file": "QatlibQuantumCircuits/Papers/HybridQram23/BranchSchedule.lean",
+    "module": "QatlibQuantumCircuits.Papers.HybridQram23.BranchSchedule",
+    "note": "With no scheduled occurrence of the selected branch, the data bus\nis preserved.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HybridQram23"
+      }
+    ],
+    "statement": "theorem absent_branch : ∀ {H : Type u_1} {L : Type u_2} [inst : DecidableEq H] (memory : H → L → Bool) (selected : H) (i : L) (stages : List H)\n  (bus : Bool), selected ∉ stages → QatlibQuantumCircuits.HybridQram23.runStages memory selected i stages bus = bus",
+    "statement_sha256": "e1a9eedae62d999236d9bc408a7d870af5b42d543df1e4f89e0522f1fd90c04f"
+  },
+  "QatlibQuantumCircuits.HybridQram23.present_branch_once": {
+    "file": "QatlibQuantumCircuits/Papers/HybridQram23/BranchSchedule.lean",
+    "module": "QatlibQuantumCircuits.Papers.HybridQram23.BranchSchedule",
+    "note": "A schedule with no repeat loads each present high-address branch\nexactly once, recovering the full lookup on covered branches.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HybridQram23"
+      }
+    ],
+    "statement": "theorem present_branch_once : ∀ {H : Type u_1} {L : Type u_2} [inst : DecidableEq H] (memory : H → L → Bool) (selected : H) (i : L) (stages : List H)\n  (bus : Bool),\n  stages.Nodup →\n    selected ∈ stages →\n      QatlibQuantumCircuits.HybridQram23.runStages memory selected i stages bus = (bus ^^ memory selected i)",
+    "statement_sha256": "aa2cae9abf4d8c60aa72ec84603801caa11f6f01b3296867a9f258fd40e288d2"
+  },
   "QatlibQuantumCircuits.HybridRb20.epc_from_three_samples": {
     "file": "QatlibQuantumCircuits/Papers/HybridRb20/EpcDifferences.lean",
     "module": "QatlibQuantumCircuits.Papers.HybridRb20.EpcDifferences",
@@ -5758,6 +5886,38 @@
     "statement": "theorem entangled_ket_fixed_iff : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (A B : Matrix V V ℂ),\n  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) B A).mulVec (Matrix.vec 1) = Matrix.vec 1 ↔ A * B.transpose = 1",
     "statement_sha256": "505e05a186d195e82c567ad871d8b8857659d03758f545a042d9abca80e72ac6"
   },
+  "QatlibQuantumCircuits.NtcAdder08.chain_eq_remote": {
+    "file": "QatlibQuantumCircuits/Papers/NtcAdder08/RemoteCnot.lean",
+    "module": "QatlibQuantumCircuits.Papers.NtcAdder08.RemoteCnot",
+    "note": "Two adjacent pairs implement a CNOT from the first wire to the\nthird and restore the intermediate bit, including arbitrary initial data.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NtcAdder08"
+      }
+    ],
+    "statement": "theorem chain_eq_remote : ∀ (a b c : Bool), QatlibQuantumCircuits.NtcAdder08.chain (a, b, c) = (a, b, c ^^ a)",
+    "statement_sha256": "b91687305cb564f6d0b3189af95a217e733aaa2f2f13fea83bfe7f5b68fbaf5f"
+  },
+  "QatlibQuantumCircuits.NtcAdder08.chain_involutive": {
+    "file": "QatlibQuantumCircuits/Papers/NtcAdder08/RemoteCnot.lean",
+    "module": "QatlibQuantumCircuits.Papers.NtcAdder08.RemoteCnot",
+    "note": "The logical remote operation is reversible using the same word.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NtcAdder08"
+      }
+    ],
+    "statement": "theorem chain_involutive : ∀ (a b c : Bool), QatlibQuantumCircuits.NtcAdder08.chain (QatlibQuantumCircuits.NtcAdder08.chain (a, b, c)) = (a, b, c)",
+    "statement_sha256": "1edd81378b3a2295e41797c64cd2b868bfa5ad63d7ae560db3f91fb754a24cf0"
+  },
   "QatlibQuantumCircuits.OneQubitZx15.move_correction_through_word": {
     "file": "QatlibQuantumCircuits/Papers/OneQubitZx15/PauliThroughWord.lean",
     "module": "QatlibQuantumCircuits.Papers.OneQubitZx15.PauliThroughWord",
@@ -5837,6 +5997,38 @@
     ],
     "statement": "theorem spider_cut : ∀ (n m : ℕ) (phase : ℂ),\n  QatlibQuantumCircuits.Zx.green n m phase =\n    QatlibQuantumCircuits.OptCut24.branch n m phase false + QatlibQuantumCircuits.OptCut24.branch n m phase true",
     "statement_sha256": "307eaa6ccdbe6e9878e067c813feca7e41acd9c6b9b9f040b998fd1394b781bb"
+  },
+  "QatlibQuantumCircuits.OptToffoli24.balanced_capacity": {
+    "file": "QatlibQuantumCircuits/Papers/OptToffoli24/DependencyCone.lean",
+    "module": "QatlibQuantumCircuits.Papers.OptToffoli24.DependencyCone",
+    "note": "Balanced binary composition reaches the depth capacity exactly.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OptToffoli24"
+      }
+    ],
+    "statement": "theorem balanced_capacity : ∀ (d : ℕ),\n  (QatlibQuantumCircuits.OptToffoli24.balanced d).depth = d ∧\n    (QatlibQuantumCircuits.OptToffoli24.balanced d).inputs = 2 ^ d",
+    "statement_sha256": "90920edf52d7ea2fbb6ea380de8bf8917d61fe8dfbd3759f7c83167b6345fc5f"
+  },
+  "QatlibQuantumCircuits.OptToffoli24.inputs_le_two_pow_depth": {
+    "file": "QatlibQuantumCircuits/Papers/OptToffoli24/DependencyCone.lean",
+    "module": "QatlibQuantumCircuits.Papers.OptToffoli24.DependencyCone",
+    "note": "A depth-d binary combine tree has at most 2^d input occurrences.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OptToffoli24"
+      }
+    ],
+    "statement": "theorem inputs_le_two_pow_depth : ∀ (tree : QatlibQuantumCircuits.OptToffoli24.Cone), tree.inputs ≤ 2 ^ tree.depth",
+    "statement_sha256": "afbcfecbdc82c8c03a76a0707e54cb7d89d02bcaecf3b96a5d2595d68cba5022"
   },
   "QatlibQuantumCircuits.OptimalDepth21.lightCone_card": {
     "file": "QatlibQuantumCircuits/Papers/OptimalDepth21/LightConeCount.lean",
@@ -6526,6 +6718,38 @@
     "statement": "theorem positive_phase_integral : ∫ (angle : ℝ) in -Real.pi..Real.pi, Complex.exp (↑angle * Complex.I) = 0",
     "statement_sha256": "d74b212a42c18c73663fb6c792cbab47a31d778c3987fe768c9160519d197060"
   },
+  "QatlibQuantumCircuits.PolyQram24.eval_selector": {
+    "file": "QatlibQuantumCircuits/Papers/PolyQram24/AddressPolynomial.lean",
+    "module": "QatlibQuantumCircuits.Papers.PolyQram24.AddressPolynomial",
+    "note": "A Boolean input evaluates to a nonzero encoded address exactly at\nthe matching word, including the empty word.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PolyQram24"
+      }
+    ],
+    "statement": "theorem eval_selector : ∀ {I : Type u_1} [inst : Fintype I] (b x : I → Bool),\n  QatlibQuantumCircuits.PolyQram24.addressEval b x = if b = x then 1 else 0",
+    "statement_sha256": "edd6b985aeca918ed8409f3049de0dfeb79bb8d4c5bc06b8e34d98b991b3d1ad"
+  },
+  "QatlibQuantumCircuits.PolyQram24.evaluate_table": {
+    "file": "QatlibQuantumCircuits/Papers/PolyQram24/AddressPolynomial.lean",
+    "module": "QatlibQuantumCircuits.Papers.PolyQram24.AddressPolynomial",
+    "note": "Summing data-weighted encodings evaluates exactly to the entry at\nthe queried Boolean address.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PolyQram24"
+      }
+    ],
+    "statement": "theorem evaluate_table : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (table : (I → Bool) → ZMod 2) (x : I → Bool),\n  ∑ b, table b * QatlibQuantumCircuits.PolyQram24.addressEval b x = table x",
+    "statement_sha256": "d1a4b20eb92cfcf7f2ada9b6635208b3c2cf86c7a2ac049757ebf0804aea1059"
+  },
   "QatlibQuantumCircuits.PracticalRL24.bounded_reduction": {
     "file": "QatlibQuantumCircuits/Papers/PracticalRL24/CurriculumWitness.lean",
     "module": "QatlibQuantumCircuits.Papers.PracticalRL24.CurriculumWitness",
@@ -6829,6 +7053,38 @@
     ],
     "statement": "theorem uniform_attenuation_rescales : ∀ {P : Type u_1} [inst : Fintype P] (weight ideal : P → ℝ) {decay : ℝ},\n  decay ≠ 0 → (∑ p, weight p * (decay * ideal p)) / decay = ∑ p, weight p * ideal p",
     "statement_sha256": "8b3cf446f3d333ae16396c833996ee309ac6391a53ed07b6bca1bb3f9c4c2ba8"
+  },
+  "QatlibQuantumCircuits.QramIntro23.route_in_bounds": {
+    "file": "QatlibQuantumCircuits/Papers/QramIntro23/AddressPath.lean",
+    "module": "QatlibQuantumCircuits.Papers.QramIntro23.AddressPath",
+    "note": "An address of width n reaches a leaf in the range of a full tree of depth n.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QramIntro23"
+      }
+    ],
+    "statement": "theorem route_in_bounds : ∀ (bits : List Bool), QatlibQuantumCircuits.QramIntro23.routeIndex bits < 2 ^ bits.length",
+    "statement_sha256": "de36023c1670ee8b9b759974ee179869f8fbbf7b9ec72ceec7bf5823be07ed14"
+  },
+  "QatlibQuantumCircuits.QramIntro23.route_injective_same_width": {
+    "file": "QatlibQuantumCircuits/Papers/QramIntro23/AddressPath.lean",
+    "module": "QatlibQuantumCircuits.Papers.QramIntro23.AddressPath",
+    "note": "Distinct directions at a fixed width specify distinct leaf indices.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QramIntro23"
+      }
+    ],
+    "statement": "theorem route_injective_same_width : ∀ (left right : List Bool),\n  left.length = right.length →\n    QatlibQuantumCircuits.QramIntro23.routeIndex left = QatlibQuantumCircuits.QramIntro23.routeIndex right →\n      left = right",
+    "statement_sha256": "6888790441e4e9e608b1f4d3d66595c08e7df3d235779c5df5964fcc1674f668"
   },
   "QatlibQuantumCircuits.QramRepair23.yield_increment": {
     "file": "QatlibQuantumCircuits/Papers/QramRepair23/BinomialYield.lean",

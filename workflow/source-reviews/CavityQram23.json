@@ -1,0 +1,81 @@
+{
+  "paper_id": "CavityQram23",
+  "source_sha256": "32df18afb237cc3636b6d94062606d2e34d1e1361b09b3c80470d0f4ca2748c5",
+  "library_commit": "d81028a636f1f8eadfe7180dbe6572a565bf1157",
+  "consumer": "verification/Batch41Consumer.lean",
+  "source_version": "2310.08288v3",
+  "dimensions": {
+    "math": {
+      "target": "The logical two-bit swap on encoded words applies matching physical swaps independently to their two rails. The source compares physical gate sequences, loss detection and postselection, and estimates fidelity, depth and hardware overhead.",
+      "boundary": "Fig. 2(g), logical controlled swap and dual-rail Fock encoding. For either control value and both logical bits the pair of occupancy swaps is exactly the logical controlled exchange. The two encoded states pass the one-occupied-rail check and the post-loss vacuum fails it. Cavity hardware, erasure detection and query scaling. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CavityQram23.swap_encoded": {
+              "coverage": "restricted",
+              "note": "For either control value and both logical bits the pair of occupancy swaps is exactly the logical controlled exchange."
+            },
+            "QatlibQuantumCircuits.CavityQram23.encoded_and_vacuum": {
+              "coverage": "restricted",
+              "note": "The two encoded states pass the one-occupied-rail check and the post-loss vacuum fails it."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source compares physical gate sequences, loss detection and postselection, and estimates fidelity, depth and hardware overhead.",
+      "boundary": "Cavity hardware, erasure detection and query scaling. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The logical two-bit swap on encoded words applies matching physical swaps independently to their two rails. The source compares physical gate sequences, loss detection and postselection, and estimates fidelity, depth and hardware overhead.",
+      "boundary": "Fig. 2(g), logical controlled swap and dual-rail Fock encoding. For either control value and both logical bits the pair of occupancy swaps is exactly the logical controlled exchange. The two encoded states pass the one-occupied-rail check and the post-loss vacuum fails it. Cavity hardware, erasure detection and query scaling. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CavityQram23.swap_encoded": {
+              "coverage": "restricted",
+              "note": "For either control value and both logical bits the pair of occupancy swaps is exactly the logical controlled exchange."
+            },
+            "QatlibQuantumCircuits.CavityQram23.encoded_and_vacuum": {
+              "coverage": "restricted",
+              "note": "The two encoded states pass the one-occupied-rail check and the post-loss vacuum fails it."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source compares physical gate sequences, loss detection and postselection, and estimates fidelity, depth and hardware overhead.",
+      "boundary": "Cavity hardware, erasure detection and query scaling. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

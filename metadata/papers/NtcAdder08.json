@@ -1,0 +1,110 @@
+{
+  "id": "NtcAdder08",
+  "cite_key": "NtcAdder08",
+  "title": "On the Effect of Quantum Interaction Distance on Quantum Addition Circuits",
+  "authors": [
+    "Byung-Soo Choi",
+    "Rodney Van Meter"
+  ],
+  "year": "2008",
+  "arxiv_id": "0809.4317",
+  "doi": "10.1145/2000502.2000504",
+  "summary": "Studies how interaction range affects quantum addition and nearest-neighbor circuit complexity.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0809.4317v5",
+    "version": "v5",
+    "sha256": "d5b6db326882f03e8c00a66c5caae49f2b7fa3c5006d892b1f83d97da8b3e472"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.2, Eq. (1), three-wire nearest-neighbor implementation",
+      "statement": "The four-gate adjacent CNOT chain acts as a direct CNOT across the intermediate wire.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Semantics, circuit layout and resource comparisons",
+      "statement": "The source analyzes other long-distance methods and interaction constraints and derives depth and resource comparisons for adders.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.NtcAdder08.chain_eq_remote",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact basis permutation agrees with the remote CNOT for every possible input and preserves the middle wire."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.NtcAdder08.chain_involutive",
+      "claims": [
+        "c001"
+      ],
+      "note": "The resulting nearest-neighbor word is its own inverse on basis labels."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The four-gate adjacent CNOT chain acts as a direct CNOT across the intermediate wire. The source analyzes other long-distance methods and interaction constraints and derives depth and resource comparisons for adders.",
+      "boundary": "§2.2, Eq. (1), three-wire nearest-neighbor implementation. The exact basis permutation agrees with the remote CNOT for every possible input and preserves the middle wire. The resulting nearest-neighbor word is its own inverse on basis labels. Semantics, circuit layout and resource comparisons. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NtcAdder08.chain_eq_remote",
+          "coverage": "restricted",
+          "note": "The exact basis permutation agrees with the remote CNOT for every possible input and preserves the middle wire."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NtcAdder08.chain_involutive",
+          "coverage": "restricted",
+          "note": "The resulting nearest-neighbor word is its own inverse on basis labels."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source analyzes other long-distance methods and interaction constraints and derives depth and resource comparisons for adders.",
+      "boundary": "Semantics, circuit layout and resource comparisons. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The four-gate adjacent CNOT chain acts as a direct CNOT across the intermediate wire. The source analyzes other long-distance methods and interaction constraints and derives depth and resource comparisons for adders.",
+      "boundary": "§2.2, Eq. (1), three-wire nearest-neighbor implementation. The exact basis permutation agrees with the remote CNOT for every possible input and preserves the middle wire. The resulting nearest-neighbor word is its own inverse on basis labels. Semantics, circuit layout and resource comparisons. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NtcAdder08.chain_eq_remote",
+          "coverage": "restricted",
+          "note": "The exact basis permutation agrees with the remote CNOT for every possible input and preserves the middle wire."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NtcAdder08.chain_involutive",
+          "coverage": "restricted",
+          "note": "The resulting nearest-neighbor word is its own inverse on basis labels."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source analyzes other long-distance methods and interaction constraints and derives depth and resource comparisons for adders.",
+      "boundary": "Semantics, circuit layout and resource comparisons. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d81028a636f1f8eadfe7180dbe6572a565bf1157"
+  }
+}

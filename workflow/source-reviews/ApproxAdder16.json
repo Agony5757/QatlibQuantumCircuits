@@ -1,0 +1,81 @@
+{
+  "paper_id": "ApproxAdder16",
+  "source_sha256": "251af326936e53f869de7e0a5e846401427b60f4abdd047bdbd052bceb106959",
+  "library_commit": "d81028a636f1f8eadfe7180dbe6572a565bf1157",
+  "consumer": "verification/Batch41Consumer.lean",
+  "source_version": "1611.07851v2",
+  "dimensions": {
+    "math": {
+      "target": "The objective is a trace fidelity between an ideal pure output and the output after tracing away residual registers. The work compares gate resources, optimization outcomes and measured fidelity for experimental adders.",
+      "boundary": "Eq. (7), trace fidelity and ignored residual registers. When the ideal target is a basis vector and the joint output is pure, the trace fidelity is exactly the sum of squared target amplitudes over residual labels. Multiplying residual branches by unit-magnitude phases preserves this basis fidelity; the case of a common global phase follows. Genetic search, full output fidelity and measured implementation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxAdder16.basis_fidelity": {
+              "coverage": "restricted",
+              "note": "When the ideal target is a basis vector and the joint output is pure, the trace fidelity is exactly the sum of squared target amplitudes over residual labels."
+            },
+            "QatlibQuantumCircuits.ApproxAdder16.branch_phases_preserve_fidelity": {
+              "coverage": "restricted",
+              "note": "Multiplying residual branches by unit-magnitude phases preserves this basis fidelity; the case of a common global phase follows."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The work compares gate resources, optimization outcomes and measured fidelity for experimental adders.",
+      "boundary": "Genetic search, full output fidelity and measured implementation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The objective is a trace fidelity between an ideal pure output and the output after tracing away residual registers. The work compares gate resources, optimization outcomes and measured fidelity for experimental adders.",
+      "boundary": "Eq. (7), trace fidelity and ignored residual registers. When the ideal target is a basis vector and the joint output is pure, the trace fidelity is exactly the sum of squared target amplitudes over residual labels. Multiplying residual branches by unit-magnitude phases preserves this basis fidelity; the case of a common global phase follows. Genetic search, full output fidelity and measured implementation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxAdder16.basis_fidelity": {
+              "coverage": "restricted",
+              "note": "When the ideal target is a basis vector and the joint output is pure, the trace fidelity is exactly the sum of squared target amplitudes over residual labels."
+            },
+            "QatlibQuantumCircuits.ApproxAdder16.branch_phases_preserve_fidelity": {
+              "coverage": "restricted",
+              "note": "Multiplying residual branches by unit-magnitude phases preserves this basis fidelity; the case of a common global phase follows."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The work compares gate resources, optimization outcomes and measured fidelity for experimental adders.",
+      "boundary": "Genetic search, full output fidelity and measured implementation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

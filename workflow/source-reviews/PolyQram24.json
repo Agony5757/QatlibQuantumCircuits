@@ -1,0 +1,81 @@
+{
+  "paper_id": "PolyQram24",
+  "source_sha256": "aa4ac56d905e5997d61b18a889595718e5299efd684b4d60ca849a58cc09ff86",
+  "library_commit": "d81028a636f1f8eadfe7180dbe6572a565bf1157",
+  "consumer": "verification/Batch41Consumer.lean",
+  "source_version": "2408.16794v2",
+  "dimensions": {
+    "math": {
+      "target": "A product of Boolean address factors is one at the matching address and zero at every other address modulo two. The paper derives weight and circuit representations and compares T depth, complexity and qubit requirements for different data.",
+      "boundary": "§2, Eqs. (4)–(5) and Lemma 1, address evaluation. The exact finite product evaluates to the Kronecker selector in the two-element ring. The sum with an arbitrary two-element table coefficient at each address recovers exactly the queried coefficient. Polynomial expansion, address circuits and T resource estimates. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.PolyQram24.eval_selector": {
+              "coverage": "restricted",
+              "note": "The exact finite product evaluates to the Kronecker selector in the two-element ring."
+            },
+            "QatlibQuantumCircuits.PolyQram24.evaluate_table": {
+              "coverage": "restricted",
+              "note": "The sum with an arbitrary two-element table coefficient at each address recovers exactly the queried coefficient."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper derives weight and circuit representations and compares T depth, complexity and qubit requirements for different data.",
+      "boundary": "Polynomial expansion, address circuits and T resource estimates. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A product of Boolean address factors is one at the matching address and zero at every other address modulo two. The paper derives weight and circuit representations and compares T depth, complexity and qubit requirements for different data.",
+      "boundary": "§2, Eqs. (4)–(5) and Lemma 1, address evaluation. The exact finite product evaluates to the Kronecker selector in the two-element ring. The sum with an arbitrary two-element table coefficient at each address recovers exactly the queried coefficient. Polynomial expansion, address circuits and T resource estimates. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.PolyQram24.eval_selector": {
+              "coverage": "restricted",
+              "note": "The exact finite product evaluates to the Kronecker selector in the two-element ring."
+            },
+            "QatlibQuantumCircuits.PolyQram24.evaluate_table": {
+              "coverage": "restricted",
+              "note": "The sum with an arbitrary two-element table coefficient at each address recovers exactly the queried coefficient."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper derives weight and circuit representations and compares T depth, complexity and qubit requirements for different data.",
+      "boundary": "Polynomial expansion, address circuits and T resource estimates. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
