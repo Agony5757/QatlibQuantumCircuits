@@ -581,6 +581,25 @@
     "title": "From randomized benchmarking experiments to gateset circuit fidelity: how to interpret randomized benchmarking decay parameters",
     "year": "2018"
   },
+  "CircuitReuse24": {
+    "arxiv_id": "2407.15582",
+    "authors": [
+      "Zhuo Chen",
+      "Guoding Liu",
+      "Xiongfeng Ma"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.22331/q-2025-01-23-1606",
+    "file": "metadata/papers/CircuitReuse24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CircuitReuse24.VarianceOptimum"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Optimizing Circuit Reusing and its Application in Randomized Benchmarking",
+    "year": "2024"
+  },
   "CliffAgent24": {
     "arxiv_id": "2404.14865",
     "authors": [
@@ -1482,6 +1501,25 @@
     "title": "Quantum Circuit Optimization Based on Dynamic Grouping and ZX-Calculus for Reducing 2-Qubit Gate Count",
     "year": "2025"
   },
+  "DynamicRb24": {
+    "arxiv_id": "2408.07677",
+    "authors": [
+      "Liran Shirizly",
+      "Luke C. G. Govia",
+      "David C. McKay"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.111.012611",
+    "file": "metadata/papers/DynamicRb24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.DynamicRb24.IdealReset"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized Benchmarking Protocol for Dynamic Circuits",
+    "year": "2024"
+  },
   "DynamicalZx26": {
     "arxiv_id": "2606.02542",
     "authors": [
@@ -2004,6 +2042,27 @@
     "title": "Approaching the theoretical limit in quantum gate decomposition",
     "year": "2022"
   },
+  "GeneralRb20": {
+    "arxiv_id": "2010.07974",
+    "authors": [
+      "Jonas Helsen",
+      "Ingo Roth",
+      "Emilio Onorati",
+      "Albert H. Werner",
+      "Jens Eisert"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/prxquantum.3.020357",
+    "file": "metadata/papers/GeneralRb20.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.GeneralRb20.ScalarModes"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A general framework for randomized benchmarking",
+    "year": "2020"
+  },
   "GenericZx18": {
     "arxiv_id": "1805.05296",
     "authors": [
@@ -2238,6 +2297,26 @@
     "title": "The ZX-Calculus is Canonical in the Heisenberg Picture for Stabilizer Quantum Mechanics",
     "year": "2023"
   },
+  "HermPhase22": {
+    "arxiv_id": "2208.04100",
+    "authors": [
+      "Yanwu Gu",
+      "Yunheng Ma",
+      "Nicolo Forcellini",
+      "Dong E. Liu"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevlett.130.250601",
+    "file": "metadata/papers/HermPhase22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.HermPhase22.RadialCorrection"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Noise-resilient phase estimation with randomized compiling",
+    "year": "2022"
+  },
   "HoloZx26": {
     "arxiv_id": "2601.04467",
     "authors": [
@@ -2275,6 +2354,31 @@
     "theorems": 2,
     "title": "HOPPS: Hardware-Aware Optimal Phase Polynomial Synthesis with Blockwise Optimization for Quantum Circuits",
     "year": "2025"
+  },
+  "HwRc24": {
+    "arxiv_id": "2406.13967",
+    "authors": [
+      "Neelay Fruitwala",
+      "Akel Hashim",
+      "Abhi D. Rajagopala",
+      "Yilun Xu",
+      "Jordan Hines",
+      "Ravi K. Naik",
+      "Irfan Siddiqi",
+      "Katherine Klymko",
+      "Gang Huang",
+      "Kasra Nowrouzi"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/HwRc24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.HwRc24.VirtualPhase"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Hardware-Efficient Randomized Compiling",
+    "year": "2024"
   },
   "HybridBridge25": {
     "arxiv_id": "2511.22523",
@@ -2931,6 +3035,33 @@
     "title": "Multi-controlled Phase Gate Synthesis with ZX-calculus applied to Neutral Atom Hardware",
     "year": "2024"
   },
+  "MultiQubitRb12": {
+    "arxiv_id": "1203.3733",
+    "authors": [
+      "J. P. Gaebler",
+      "A. M. Meier",
+      "T. R. Tan",
+      "R. Bowler",
+      "Y. Lin",
+      "D. Hanneke",
+      "J. D. Jost",
+      "J. P. Home",
+      "E. Knill",
+      "D. Leibfried",
+      "D. J. Wineland"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevlett.108.260503",
+    "file": "metadata/papers/MultiQubitRb12.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.MultiQubitRb12.InterleavedRate"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized Benchmarking of Multi-Qubit Gates",
+    "year": "2012"
+  },
   "MultiQudit15": {
     "arxiv_id": "1506.04394",
     "authors": [
@@ -2983,6 +3114,26 @@
     "theorems": 2,
     "title": "Making Neural Networks More Suitable for Approximate Clifford+T Circuit Synthesis",
     "year": "2025"
+  },
+  "NistGates18": {
+    "arxiv_id": "1811.01920",
+    "authors": [
+      "Kristine Boone",
+      "Arnaud Carignan-Dugas",
+      "Joel J. Wallman",
+      "Joseph Emerson"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.99.032329",
+    "file": "metadata/papers/NistGates18.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.NistGates18.DepthRecurrence"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized Benchmarking under Different Gatesets",
+    "year": "2018"
   },
   "NmrRb08": {
     "arxiv_id": "0808.3973",
@@ -4643,6 +4794,24 @@
     "supplemental_results": 0,
     "theorems": 4,
     "title": "Trading inverses for an irrep in the Solovay-Kitaev theorem",
+    "year": "2018"
+  },
+  "SmallPauli18": {
+    "arxiv_id": "1807.04973",
+    "authors": [
+      "Zhenyu Cai",
+      "Simon Benjamin"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1038/s41598-019-46722-7",
+    "file": "metadata/papers/SmallPauli18.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SmallPauli18.SignCancellation"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Constructing Smaller Pauli Twirling Sets for Arbitrary Error Channels",
     "year": "2018"
   },
   "SolidQubit08": {

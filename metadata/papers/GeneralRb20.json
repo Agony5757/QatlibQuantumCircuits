@@ -1,0 +1,113 @@
+{
+  "id": "GeneralRb20",
+  "cite_key": "GeneralRb20",
+  "title": "A general framework for randomized benchmarking",
+  "authors": [
+    "Jonas Helsen",
+    "Ingo Roth",
+    "Emilio Onorati",
+    "Albert H. Werner",
+    "Jens Eisert"
+  ],
+  "year": "2020",
+  "arxiv_id": "2010.07974",
+  "doi": "10.1103/prxquantum.3.020357",
+  "summary": "Derives a fitting framework and statistical methods for randomized benchmarking.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2010.07974v2",
+    "version": "v2",
+    "sha256": "25c4246e7d69c7ecb88f2187d1b8f32962c0feeb2db5e97e4992f5ed091e3de0"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§VI–VIII, scalar specialization of the matrix-exponential fit",
+      "statement": "Randomized benchmarking signals can have a linear combination of matrix-exponential contributions, with scalar exponentials as a special case.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§§VI–VIII, representations and statistically stable recovery",
+      "statement": "General matrix modes arise from reference representations, with separate constraints for recovering their rates from experimental data and managing sample cost.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.GeneralRb20.two_mode_recurrence",
+      "claims": [
+        "c001"
+      ],
+      "note": "For any commutative ring and depth, a signal with two scalar rates satisfies the recurrence from their characteristic polynomial, including coincident rates."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.GeneralRb20.isolate_first_mode",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact shift filter at the second rate leaves the first component with the explicit rate-difference factor."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Randomized benchmarking signals can have a linear combination of matrix-exponential contributions, with scalar exponentials as a special case. General matrix modes arise from reference representations, with separate constraints for recovering their rates from experimental data and managing sample cost.",
+      "boundary": "§§VI–VIII, scalar specialization of the matrix-exponential fit. For any commutative ring and depth, a signal with two scalar rates satisfies the recurrence from their characteristic polynomial, including coincident rates. The exact shift filter at the second rate leaves the first component with the explicit rate-difference factor. §§VI–VIII, representations and statistically stable recovery. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GeneralRb20.isolate_first_mode",
+          "coverage": "restricted",
+          "note": "The exact shift filter at the second rate leaves the first component with the explicit rate-difference factor."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GeneralRb20.two_mode_recurrence",
+          "coverage": "restricted",
+          "note": "For any commutative ring and depth, a signal with two scalar rates satisfies the recurrence from their characteristic polynomial, including coincident rates."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Randomized benchmarking signals can have a linear combination of matrix-exponential contributions, with scalar exponentials as a special case. General matrix modes arise from reference representations, with separate constraints for recovering their rates from experimental data and managing sample cost.",
+      "boundary": "§§VI–VIII, scalar specialization of the matrix-exponential fit. For any commutative ring and depth, a signal with two scalar rates satisfies the recurrence from their characteristic polynomial, including coincident rates. The exact shift filter at the second rate leaves the first component with the explicit rate-difference factor. §§VI–VIII, representations and statistically stable recovery. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GeneralRb20.isolate_first_mode",
+          "coverage": "restricted",
+          "note": "The exact shift filter at the second rate leaves the first component with the explicit rate-difference factor."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GeneralRb20.two_mode_recurrence",
+          "coverage": "restricted",
+          "note": "For any commutative ring and depth, a signal with two scalar rates satisfies the recurrence from their characteristic polynomial, including coincident rates."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "General matrix modes arise from reference representations, with separate constraints for recovering their rates from experimental data and managing sample cost.",
+      "boundary": "§§VI–VIII, representations and statistically stable recovery. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "General matrix modes arise from reference representations, with separate constraints for recovering their rates from experimental data and managing sample cost.",
+      "boundary": "§§VI–VIII, representations and statistically stable recovery. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "abb78fb9040f1f1d6341bd910f60be47750f811a"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "GeneralRb20",
+  "source_sha256": "25c4246e7d69c7ecb88f2187d1b8f32962c0feeb2db5e97e4992f5ed091e3de0",
+  "library_commit": "abb78fb9040f1f1d6341bd910f60be47750f811a",
+  "consumer": "verification/Batch38Consumer.lean",
+  "source_version": "2010.07974v2",
+  "dimensions": {
+    "math": {
+      "target": "Randomized benchmarking signals can have a linear combination of matrix-exponential contributions, with scalar exponentials as a special case. General matrix modes arise from reference representations, with separate constraints for recovering their rates from experimental data and managing sample cost.",
+      "boundary": "§§VI–VIII, scalar specialization of the matrix-exponential fit. For any commutative ring and depth, a signal with two scalar rates satisfies the recurrence from their characteristic polynomial, including coincident rates. The exact shift filter at the second rate leaves the first component with the explicit rate-difference factor. §§VI–VIII, representations and statistically stable recovery. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GeneralRb20.two_mode_recurrence": {
+              "coverage": "restricted",
+              "note": "For any commutative ring and depth, a signal with two scalar rates satisfies the recurrence from their characteristic polynomial, including coincident rates."
+            },
+            "QatlibQuantumCircuits.GeneralRb20.isolate_first_mode": {
+              "coverage": "restricted",
+              "note": "The exact shift filter at the second rate leaves the first component with the explicit rate-difference factor."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Randomized benchmarking signals can have a linear combination of matrix-exponential contributions, with scalar exponentials as a special case. General matrix modes arise from reference representations, with separate constraints for recovering their rates from experimental data and managing sample cost.",
+      "boundary": "§§VI–VIII, scalar specialization of the matrix-exponential fit. For any commutative ring and depth, a signal with two scalar rates satisfies the recurrence from their characteristic polynomial, including coincident rates. The exact shift filter at the second rate leaves the first component with the explicit rate-difference factor. §§VI–VIII, representations and statistically stable recovery. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GeneralRb20.two_mode_recurrence": {
+              "coverage": "restricted",
+              "note": "For any commutative ring and depth, a signal with two scalar rates satisfies the recurrence from their characteristic polynomial, including coincident rates."
+            },
+            "QatlibQuantumCircuits.GeneralRb20.isolate_first_mode": {
+              "coverage": "restricted",
+              "note": "The exact shift filter at the second rate leaves the first component with the explicit rate-difference factor."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "General matrix modes arise from reference representations, with separate constraints for recovering their rates from experimental data and managing sample cost.",
+      "boundary": "§§VI–VIII, representations and statistically stable recovery. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "General matrix modes arise from reference representations, with separate constraints for recovering their rates from experimental data and managing sample cost.",
+      "boundary": "§§VI–VIII, representations and statistically stable recovery. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

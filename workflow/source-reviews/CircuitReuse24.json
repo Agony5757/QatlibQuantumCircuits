@@ -1,0 +1,81 @@
+{
+  "paper_id": "CircuitReuse24",
+  "source_sha256": "173464f750fa53ac152aa76db26061c4c7f941e1859cbdc51f2f023fc3431677",
+  "library_commit": "abb78fb9040f1f1d6341bd910f60be47750f811a",
+  "consumer": "verification/Batch38Consumer.lean",
+  "source_version": "2407.15582v3",
+  "dimensions": {
+    "math": {
+      "target": "In the affine reuse cost model the optimum balances inverse-repeat variance against the per-repeat cost. The source analyzes the integer choice, speedup, and evaluation of the reuse protocol on circuits at fixed experiment cost.",
+      "boundary": "Eqs. (8)–(9), fixed-budget continuous optimum. Any positive candidate with the balance identity gives the exact squared-distance variance gap, with explicit denominator conditions. For positive coefficients and budget, every positive real reuse count has variance at least that of the square-root reuse count. Eq. (11) and applications, integer counts and benchmarking. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CircuitReuse24.variance_gap": {
+              "coverage": "restricted",
+              "note": "Any positive candidate with the balance identity gives the exact squared-distance variance gap, with explicit denominator conditions."
+            },
+            "QatlibQuantumCircuits.CircuitReuse24.square_root_minimizes": {
+              "coverage": "restricted",
+              "note": "For positive coefficients and budget, every positive real reuse count has variance at least that of the square-root reuse count."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source analyzes the integer choice, speedup, and evaluation of the reuse protocol on circuits at fixed experiment cost.",
+      "boundary": "Eq. (11) and applications, integer counts and benchmarking. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source analyzes the integer choice, speedup, and evaluation of the reuse protocol on circuits at fixed experiment cost.",
+      "boundary": "Eq. (11) and applications, integer counts and benchmarking. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "In the affine reuse cost model the optimum balances inverse-repeat variance against the per-repeat cost. The source analyzes the integer choice, speedup, and evaluation of the reuse protocol on circuits at fixed experiment cost.",
+      "boundary": "Eqs. (8)–(9), fixed-budget continuous optimum. Any positive candidate with the balance identity gives the exact squared-distance variance gap, with explicit denominator conditions. For positive coefficients and budget, every positive real reuse count has variance at least that of the square-root reuse count. Eq. (11) and applications, integer counts and benchmarking. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CircuitReuse24.variance_gap": {
+              "coverage": "restricted",
+              "note": "Any positive candidate with the balance identity gives the exact squared-distance variance gap, with explicit denominator conditions."
+            },
+            "QatlibQuantumCircuits.CircuitReuse24.square_root_minimizes": {
+              "coverage": "restricted",
+              "note": "For positive coefficients and budget, every positive real reuse count has variance at least that of the square-root reuse count."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

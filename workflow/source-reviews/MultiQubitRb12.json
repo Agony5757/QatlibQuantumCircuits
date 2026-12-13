@@ -1,0 +1,81 @@
+{
+  "paper_id": "MultiQubitRb12",
+  "source_sha256": "c9fb9719bea4f2d4e6e2fe3de006ecbdda9bcd26a4238872505ecfeb967aa816",
+  "library_commit": "abb78fb9040f1f1d6341bd910f60be47750f811a",
+  "consumer": "verification/Batch38Consumer.lean",
+  "source_version": "1203.3733v2",
+  "dimensions": {
+    "math": {
+      "target": "Independent depolarizing factors multiply, so the target error can be isolated by comparing the interleaved and reference decay factors. The source analyzes actual multi-qubit benchmarking sequences, target gate fidelity and uncertainty, with resource comparisons.",
+      "boundary": "Eqs. (3)–(4), independent two-qubit depolarizing errors. Multiplication of the two exact two-qubit depolarization factors yields the expanded combined rate, including the product correction. When the reference factor is nonzero, the source rate-ratio expression exactly recovers the target parameter. Sections III–VIII, multi-qubit protocol and experimental estimates. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.MultiQubitRb12.combine_error": {
+              "coverage": "restricted",
+              "note": "Multiplication of the two exact two-qubit depolarization factors yields the expanded combined rate, including the product correction."
+            },
+            "QatlibQuantumCircuits.MultiQubitRb12.recover_gate": {
+              "coverage": "restricted",
+              "note": "When the reference factor is nonzero, the source rate-ratio expression exactly recovers the target parameter."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source analyzes actual multi-qubit benchmarking sequences, target gate fidelity and uncertainty, with resource comparisons.",
+      "boundary": "Sections III–VIII, multi-qubit protocol and experimental estimates. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Independent depolarizing factors multiply, so the target error can be isolated by comparing the interleaved and reference decay factors. The source analyzes actual multi-qubit benchmarking sequences, target gate fidelity and uncertainty, with resource comparisons.",
+      "boundary": "Eqs. (3)–(4), independent two-qubit depolarizing errors. Multiplication of the two exact two-qubit depolarization factors yields the expanded combined rate, including the product correction. When the reference factor is nonzero, the source rate-ratio expression exactly recovers the target parameter. Sections III–VIII, multi-qubit protocol and experimental estimates. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.MultiQubitRb12.combine_error": {
+              "coverage": "restricted",
+              "note": "Multiplication of the two exact two-qubit depolarization factors yields the expanded combined rate, including the product correction."
+            },
+            "QatlibQuantumCircuits.MultiQubitRb12.recover_gate": {
+              "coverage": "restricted",
+              "note": "When the reference factor is nonzero, the source rate-ratio expression exactly recovers the target parameter."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source analyzes actual multi-qubit benchmarking sequences, target gate fidelity and uncertainty, with resource comparisons.",
+      "boundary": "Sections III–VIII, multi-qubit protocol and experimental estimates. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
