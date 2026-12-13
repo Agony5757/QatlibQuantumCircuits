@@ -1,0 +1,113 @@
+{
+  "id": "MinimumQram23",
+  "cite_key": "MinimumQram23",
+  "title": "Quantum algorithm for finding minimum values in a Quantum Random Access Memory",
+  "authors": [
+    "Anton S. Albino",
+    "Lucas Q. Galvão",
+    "Ethan Hansen",
+    "Mauro Q. Nooblath Neto",
+    "Clebson Cruz"
+  ],
+  "year": "2023",
+  "arxiv_id": "2301.05122",
+  "doi": "10.1007/s13538-025-01924-5",
+  "summary": "Searches for a minimum using QRAM and successive Grover prefix oracles.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2301.05122v1",
+    "version": "v1",
+    "sha256": "35f7308c8cb0a346a8576b505620ccd5f05c0a7b99d52c4966a87a4438a6f412"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Grover iterations with a prefix oracle, Figs. 3–7",
+      "statement": "The oracle marks prefix-matching words and the search step amplifies their amplitudes.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Full minimum search, resources and success analysis",
+      "statement": "The paper builds a changing prefix oracle and analyzes the cost of minimum search and its empirical behavior.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.MinimumQram23.marked_amplitude",
+      "claims": [
+        "c001"
+      ],
+      "note": "For an exact two-subspace Grover step the marked amplitude is the initial marked amplitude times three minus four times its square."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.MinimumQram23.marked_probability",
+      "claims": [
+        "c001"
+      ],
+      "note": "If the initial marked mass is p between zero and one, the one-step probability is exactly p times the square of three minus four p."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The oracle marks prefix-matching words and the search step amplifies their amplitudes. The paper builds a changing prefix oracle and analyzes the cost of minimum search and its empirical behavior.",
+      "boundary": "Grover iterations with a prefix oracle, Figs. 3–7. For an exact two-subspace Grover step the marked amplitude is the initial marked amplitude times three minus four times its square. If the initial marked mass is p between zero and one, the one-step probability is exactly p times the square of three minus four p. Full minimum search, resources and success analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MinimumQram23.marked_amplitude",
+          "coverage": "restricted",
+          "note": "For an exact two-subspace Grover step the marked amplitude is the initial marked amplitude times three minus four times its square."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MinimumQram23.marked_probability",
+          "coverage": "restricted",
+          "note": "If the initial marked mass is p between zero and one, the one-step probability is exactly p times the square of three minus four p."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper builds a changing prefix oracle and analyzes the cost of minimum search and its empirical behavior.",
+      "boundary": "Full minimum search, resources and success analysis. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The oracle marks prefix-matching words and the search step amplifies their amplitudes. The paper builds a changing prefix oracle and analyzes the cost of minimum search and its empirical behavior.",
+      "boundary": "Grover iterations with a prefix oracle, Figs. 3–7. For an exact two-subspace Grover step the marked amplitude is the initial marked amplitude times three minus four times its square. If the initial marked mass is p between zero and one, the one-step probability is exactly p times the square of three minus four p. Full minimum search, resources and success analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.MinimumQram23.marked_amplitude",
+          "coverage": "restricted",
+          "note": "For an exact two-subspace Grover step the marked amplitude is the initial marked amplitude times three minus four times its square."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.MinimumQram23.marked_probability",
+          "coverage": "restricted",
+          "note": "If the initial marked mass is p between zero and one, the one-step probability is exactly p times the square of three minus four p."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper builds a changing prefix oracle and analyzes the cost of minimum search and its empirical behavior.",
+      "boundary": "Full minimum search, resources and success analysis. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "261ebc915fe6b2043c8023ed88c42938a94202e9"
+  }
+}

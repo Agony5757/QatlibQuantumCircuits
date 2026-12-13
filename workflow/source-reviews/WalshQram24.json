@@ -1,0 +1,81 @@
+{
+  "paper_id": "WalshQram24",
+  "source_sha256": "cd1a15f3b2c2c6532dce37642479253a746f83b67f5c84df14d4bc156292b229",
+  "library_commit": "261ebc915fe6b2043c8023ed88c42938a94202e9",
+  "consumer": "verification/Batch46Consumer.lean",
+  "source_version": "2405.20225v2",
+  "dimensions": {
+    "math": {
+      "target": "A Walsh-sign basis turns the XOR contribution of looked-up bit data into its corresponding phase. The source constructs exact and approximate phase circuits and analyzes sparsity, ancillae, gate count and T depth.",
+      "boundary": "Exact XOR lookup and Boolean Walsh characters. The finite product character of the XOR of two output words is the product of the respective characters. Every such character squares to one, for any finite mask and any Boolean word. Walsh transform synthesis, approximation and resource estimates. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.WalshQram24.character_xor": {
+              "coverage": "restricted",
+              "note": "The finite product character of the XOR of two output words is the product of the respective characters."
+            },
+            "QatlibQuantumCircuits.WalshQram24.character_sq": {
+              "coverage": "restricted",
+              "note": "Every such character squares to one, for any finite mask and any Boolean word."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source constructs exact and approximate phase circuits and analyzes sparsity, ancillae, gate count and T depth.",
+      "boundary": "Walsh transform synthesis, approximation and resource estimates. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A Walsh-sign basis turns the XOR contribution of looked-up bit data into its corresponding phase. The source constructs exact and approximate phase circuits and analyzes sparsity, ancillae, gate count and T depth.",
+      "boundary": "Exact XOR lookup and Boolean Walsh characters. The finite product character of the XOR of two output words is the product of the respective characters. Every such character squares to one, for any finite mask and any Boolean word. Walsh transform synthesis, approximation and resource estimates. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.WalshQram24.character_xor": {
+              "coverage": "restricted",
+              "note": "The finite product character of the XOR of two output words is the product of the respective characters."
+            },
+            "QatlibQuantumCircuits.WalshQram24.character_sq": {
+              "coverage": "restricted",
+              "note": "Every such character squares to one, for any finite mask and any Boolean word."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source constructs exact and approximate phase circuits and analyzes sparsity, ancillae, gate count and T depth.",
+      "boundary": "Walsh transform synthesis, approximation and resource estimates. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

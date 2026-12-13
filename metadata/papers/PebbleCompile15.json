@@ -1,0 +1,145 @@
+{
+  "id": "PebbleCompile15",
+  "cite_key": "PebbleCompile15",
+  "title": "Reversible circuit compilation with space constraints",
+  "authors": [
+    "Alex Parent",
+    "Martin Roetteler",
+    "Krysta M. Svore"
+  ],
+  "year": "2015",
+  "arxiv_id": "1510.00377",
+  "summary": "Compiles circuits reversibly using dependencies and space-bounded pebbling.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1510.00377v1",
+    "version": "v1",
+    "sha256": "219a6c499b8865dbf9a57ce3d8003701d66745ee64f307a5e3aab86dfa6b1eab"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Reversible pebble games, toggling a live dependency node",
+      "statement": "Values are placed and uncomputed only when their predecessor values are available.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Full compilation, optimization and memory–time comparison",
+      "statement": "The paper develops a compiler and different pebbling strategies, measuring circuit space and time improvements.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.PebbleCompile15.other_live",
+      "claims": [
+        "c001"
+      ],
+      "note": "The finite live set is unchanged at every node except the toggled one."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.PebbleCompile15.legal_reverse",
+      "claims": [
+        "c001"
+      ],
+      "note": "When a node is excluded from its own prerequisite set, predecessor availability is equivalent before and after its move."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.PebbleCompile15.toggle_twice",
+      "claims": [
+        "c001"
+      ],
+      "note": "Repeating the move exactly restores the original live set."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Values are placed and uncomputed only when their predecessor values are available. The paper develops a compiler and different pebbling strategies, measuring circuit space and time improvements.",
+      "boundary": "Reversible pebble games, toggling a live dependency node. The finite live set is unchanged at every node except the toggled one. When a node is excluded from its own prerequisite set, predecessor availability is equivalent before and after its move. Repeating the move exactly restores the original live set. Full compilation, optimization and memory–time comparison. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PebbleCompile15.legal_reverse",
+          "coverage": "restricted",
+          "note": "When a node is excluded from its own prerequisite set, predecessor availability is equivalent before and after its move."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PebbleCompile15.other_live",
+          "coverage": "restricted",
+          "note": "The finite live set is unchanged at every node except the toggled one."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PebbleCompile15.toggle_twice",
+          "coverage": "restricted",
+          "note": "Repeating the move exactly restores the original live set."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper develops a compiler and different pebbling strategies, measuring circuit space and time improvements.",
+      "boundary": "Full compilation, optimization and memory–time comparison. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Values are placed and uncomputed only when their predecessor values are available. The paper develops a compiler and different pebbling strategies, measuring circuit space and time improvements.",
+      "boundary": "Reversible pebble games, toggling a live dependency node. The finite live set is unchanged at every node except the toggled one. When a node is excluded from its own prerequisite set, predecessor availability is equivalent before and after its move. Repeating the move exactly restores the original live set. Full compilation, optimization and memory–time comparison. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PebbleCompile15.legal_reverse",
+          "coverage": "restricted",
+          "note": "When a node is excluded from its own prerequisite set, predecessor availability is equivalent before and after its move."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PebbleCompile15.other_live",
+          "coverage": "restricted",
+          "note": "The finite live set is unchanged at every node except the toggled one."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PebbleCompile15.toggle_twice",
+          "coverage": "restricted",
+          "note": "Repeating the move exactly restores the original live set."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Values are placed and uncomputed only when their predecessor values are available. The paper develops a compiler and different pebbling strategies, measuring circuit space and time improvements.",
+      "boundary": "Reversible pebble games, toggling a live dependency node. The finite live set is unchanged at every node except the toggled one. When a node is excluded from its own prerequisite set, predecessor availability is equivalent before and after its move. Repeating the move exactly restores the original live set. Full compilation, optimization and memory–time comparison. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PebbleCompile15.legal_reverse",
+          "coverage": "restricted",
+          "note": "When a node is excluded from its own prerequisite set, predecessor availability is equivalent before and after its move."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PebbleCompile15.other_live",
+          "coverage": "restricted",
+          "note": "The finite live set is unchanged at every node except the toggled one."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PebbleCompile15.toggle_twice",
+          "coverage": "restricted",
+          "note": "Repeating the move exactly restores the original live set."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "261ebc915fe6b2043c8023ed88c42938a94202e9"
+  }
+}

@@ -1547,6 +1547,26 @@
     "title": "A meet-in-the-middle algorithm for fast synthesis of depth-optimal quantum circuits",
     "year": "2013"
   },
+  "DepthSynth12": {
+    "arxiv_id": "1208.5425",
+    "authors": [
+      "Mona Arabzadeh",
+      "Morteza Saheb Zamani",
+      "Mehdi Sedighi",
+      "Mehdi Saeedi"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1007/s11128-012-0482-8",
+    "file": "metadata/papers/DepthSynth12.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.DepthSynth12.XorRestoration"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Depth-Optimized Reversible Circuit Synthesis",
+    "year": "2012"
+  },
   "DesignRb21": {
     "arxiv_id": "2102.12617",
     "authors": [
@@ -2632,6 +2652,27 @@
     "title": "A Generic Normal Form for ZX-Diagrams and Application to the Rational Angle Completeness",
     "year": "2018"
   },
+  "GeneticAuto17": {
+    "arxiv_id": "1709.07409",
+    "authors": [
+      "L. Lamata",
+      "U. Alvarez-Rodriguez",
+      "J. D. Martín-Guerrero",
+      "M. Sanz",
+      "E. Solano"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1088/2058-9565/aae22b",
+    "file": "metadata/papers/GeneticAuto17.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.GeneticAuto17.CodePhase"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Quantum autoencoders via quantum adders with genetic algorithms",
+    "year": "2017"
+  },
   "GeneticMut25": {
     "arxiv_id": "2504.06413",
     "authors": [
@@ -3509,6 +3550,27 @@
     "theorems": 1,
     "title": "Towards a Minimal Stabilizer ZX-calculus",
     "year": "2020"
+  },
+  "MinimumQram23": {
+    "arxiv_id": "2301.05122",
+    "authors": [
+      "Anton S. Albino",
+      "Lucas Q. Galvão",
+      "Ethan Hansen",
+      "Mauro Q. Nooblath Neto",
+      "Clebson Cruz"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1007/s13538-025-01924-5",
+    "file": "metadata/papers/MinimumQram23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.MinimumQram23.GroverRound"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Quantum algorithm for finding minimum values in a Quantum Random Access Memory",
+    "year": "2023"
   },
   "MirrorRb23": {
     "arxiv_id": "2108.10431",
@@ -4432,6 +4494,24 @@
     "title": "Noise Correlations as a Resource in Pauli-Twirled Circuits",
     "year": "2026"
   },
+  "PebbleCompile15": {
+    "arxiv_id": "1510.00377",
+    "authors": [
+      "Alex Parent",
+      "Martin Roetteler",
+      "Krysta M. Svore"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/PebbleCompile15.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.PebbleCompile15.ReversibleMove"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Reversible circuit compilation with space constraints",
+    "year": "2015"
+  },
   "Perceptron22": {
     "arxiv_id": "2209.09496",
     "authors": [
@@ -4698,6 +4778,25 @@
     "theorems": 2,
     "title": "Using Universal Frame Randomization and Randomized Compilation to Mitigate Errors in Quantum Optimization",
     "year": "2025"
+  },
+  "QdcNetwork22": {
+    "arxiv_id": "2207.14336",
+    "authors": [
+      "Junyu Liu",
+      "Connor T. Hann",
+      "Liang Jiang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.108.032610",
+    "file": "metadata/papers/QdcNetwork22.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QdcNetwork22.WeightedCosts"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Data centers with quantum random access memory and quantum networks",
+    "year": "2022"
   },
   "Qfast21": {
     "arxiv_id": "2103.07093",
@@ -5597,6 +5696,25 @@
     "title": "Demonstration of Robust Quantum Gate Tomography via Randomized Benchmarking",
     "year": "2015"
   },
+  "RotationSynth13": {
+    "arxiv_id": "1302.5382",
+    "authors": [
+      "Afshin Abdollahi",
+      "Mehdi Saeedi",
+      "Massoud Pedram"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.26421/QIC13.9-10-3",
+    "file": "metadata/papers/RotationSynth13.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RotationSynth13.RotationComposition"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Reversible Logic Synthesis by Quantum Rotation Gates",
+    "year": "2013"
+  },
   "RoutedPhase20": {
     "arxiv_id": "2004.06052",
     "authors": [
@@ -5632,6 +5750,23 @@
     "theorems": 2,
     "title": "Ultrafast quantum random access memory utilizing single Rydberg atoms in a Bose-Einstein condensate",
     "year": "2013"
+  },
+  "RydbergRoute26": {
+    "arxiv_id": "2609.11333",
+    "authors": [
+      "Avirup Chakraborty",
+      "Shrabana Chakrabarti"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/RydbergRoute26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RydbergRoute26.PolarizedPhase"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Quantum Random Access Memory Implementation Using Photon-Photon Interaction in Rydberg Atomic Ensemble",
+    "year": "2026"
   },
   "SatOracle21": {
     "arxiv_id": "2101.05430",
@@ -6737,6 +6872,23 @@
     "theorems": 2,
     "title": "Quantum random access memory via quantum walk",
     "year": "2020"
+  },
+  "WalshQram24": {
+    "arxiv_id": "2405.20225",
+    "authors": [
+      "Ákos Nagy",
+      "Cindy Zhang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/WalshQram24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.WalshQram24.XorCharacters"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Novel oracle constructions for quantum random access memory",
+    "year": "2024"
   },
   "WelchDiag14": {
     "arxiv_id": "1412.5608",

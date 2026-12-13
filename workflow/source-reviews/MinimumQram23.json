@@ -1,0 +1,81 @@
+{
+  "paper_id": "MinimumQram23",
+  "source_sha256": "35f7308c8cb0a346a8576b505620ccd5f05c0a7b99d52c4966a87a4438a6f412",
+  "library_commit": "261ebc915fe6b2043c8023ed88c42938a94202e9",
+  "consumer": "verification/Batch46Consumer.lean",
+  "source_version": "2301.05122v1",
+  "dimensions": {
+    "math": {
+      "target": "The oracle marks prefix-matching words and the search step amplifies their amplitudes. The paper builds a changing prefix oracle and analyzes the cost of minimum search and its empirical behavior.",
+      "boundary": "Grover iterations with a prefix oracle, Figs. 3–7. For an exact two-subspace Grover step the marked amplitude is the initial marked amplitude times three minus four times its square. If the initial marked mass is p between zero and one, the one-step probability is exactly p times the square of three minus four p. Full minimum search, resources and success analysis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.MinimumQram23.marked_amplitude": {
+              "coverage": "restricted",
+              "note": "For an exact two-subspace Grover step the marked amplitude is the initial marked amplitude times three minus four times its square."
+            },
+            "QatlibQuantumCircuits.MinimumQram23.marked_probability": {
+              "coverage": "restricted",
+              "note": "If the initial marked mass is p between zero and one, the one-step probability is exactly p times the square of three minus four p."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper builds a changing prefix oracle and analyzes the cost of minimum search and its empirical behavior.",
+      "boundary": "Full minimum search, resources and success analysis. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The oracle marks prefix-matching words and the search step amplifies their amplitudes. The paper builds a changing prefix oracle and analyzes the cost of minimum search and its empirical behavior.",
+      "boundary": "Grover iterations with a prefix oracle, Figs. 3–7. For an exact two-subspace Grover step the marked amplitude is the initial marked amplitude times three minus four times its square. If the initial marked mass is p between zero and one, the one-step probability is exactly p times the square of three minus four p. Full minimum search, resources and success analysis. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.MinimumQram23.marked_amplitude": {
+              "coverage": "restricted",
+              "note": "For an exact two-subspace Grover step the marked amplitude is the initial marked amplitude times three minus four times its square."
+            },
+            "QatlibQuantumCircuits.MinimumQram23.marked_probability": {
+              "coverage": "restricted",
+              "note": "If the initial marked mass is p between zero and one, the one-step probability is exactly p times the square of three minus four p."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper builds a changing prefix oracle and analyzes the cost of minimum search and its empirical behavior.",
+      "boundary": "Full minimum search, resources and success analysis. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

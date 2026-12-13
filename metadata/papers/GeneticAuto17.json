@@ -1,0 +1,111 @@
+{
+  "id": "GeneticAuto17",
+  "cite_key": "GeneticAuto17",
+  "title": "Quantum autoencoders via quantum adders with genetic algorithms",
+  "authors": [
+    "L. Lamata",
+    "U. Alvarez-Rodriguez",
+    "J. D. Martín-Guerrero",
+    "M. Sanz",
+    "E. Solano"
+  ],
+  "year": "2017",
+  "arxiv_id": "1709.07409",
+  "doi": "10.1088/2058-9565/aae22b",
+  "summary": "Studies quantum autoencoders based on approximate quantum addition and genetic optimization.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1709.07409v2",
+    "version": "v2",
+    "sha256": "e6064100ba3ae9ee56014aec4d5fca5bb94d0fae53006654267747877bd5bb3c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (1) and §III, two-codeword controlled-phase example",
+      "statement": "Encoding the two indicated codewords places their distinguishing bit in one output, so a phase on that output gives the desired phase after decoding.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Full addition-based and genetic encoders, fidelity and devices",
+      "statement": "The source explores approximate encoding over broader subspaces and discusses hardware implementations and gate resources.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.GeneticAuto17.code_labels",
+      "claims": [
+        "c001"
+      ],
+      "note": "On the selected codewords the basis permutation has the adder outputs, with both retained memory bits zero."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.GeneticAuto17.decode_code_phase",
+      "claims": [
+        "c001"
+      ],
+      "note": "Inverse decoding restores either original label while retaining an arbitrary complex phase multiplier applied to the compressed one branch."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Encoding the two indicated codewords places their distinguishing bit in one output, so a phase on that output gives the desired phase after decoding. The source explores approximate encoding over broader subspaces and discusses hardware implementations and gate resources.",
+      "boundary": "Eq. (1) and §III, two-codeword controlled-phase example. On the selected codewords the basis permutation has the adder outputs, with both retained memory bits zero. Inverse decoding restores either original label while retaining an arbitrary complex phase multiplier applied to the compressed one branch. Full addition-based and genetic encoders, fidelity and devices. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GeneticAuto17.code_labels",
+          "coverage": "restricted",
+          "note": "On the selected codewords the basis permutation has the adder outputs, with both retained memory bits zero."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GeneticAuto17.decode_code_phase",
+          "coverage": "restricted",
+          "note": "Inverse decoding restores either original label while retaining an arbitrary complex phase multiplier applied to the compressed one branch."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source analyzes fixed-size autoencoders, numerical fidelity and experiments without establishing an asymptotic target."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Encoding the two indicated codewords places their distinguishing bit in one output, so a phase on that output gives the desired phase after decoding. The source explores approximate encoding over broader subspaces and discusses hardware implementations and gate resources.",
+      "boundary": "Eq. (1) and §III, two-codeword controlled-phase example. On the selected codewords the basis permutation has the adder outputs, with both retained memory bits zero. Inverse decoding restores either original label while retaining an arbitrary complex phase multiplier applied to the compressed one branch. Full addition-based and genetic encoders, fidelity and devices. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GeneticAuto17.code_labels",
+          "coverage": "restricted",
+          "note": "On the selected codewords the basis permutation has the adder outputs, with both retained memory bits zero."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.GeneticAuto17.decode_code_phase",
+          "coverage": "restricted",
+          "note": "Inverse decoding restores either original label while retaining an arbitrary complex phase multiplier applied to the compressed one branch."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source explores approximate encoding over broader subspaces and discusses hardware implementations and gate resources.",
+      "boundary": "Full addition-based and genetic encoders, fidelity and devices. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "261ebc915fe6b2043c8023ed88c42938a94202e9"
+  }
+}

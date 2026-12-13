@@ -1,0 +1,111 @@
+{
+  "id": "QdcNetwork22",
+  "cite_key": "QdcNetwork22",
+  "title": "Data centers with quantum random access memory and quantum networks",
+  "authors": [
+    "Junyu Liu",
+    "Connor T. Hann",
+    "Liang Jiang"
+  ],
+  "year": "2022",
+  "arxiv_id": "2207.14336",
+  "doi": "10.1103/physreva.108.032610",
+  "summary": "Studies quantum data centers based on shared QRAM and quantum networks.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2207.14336v3",
+    "version": "v3",
+    "sha256": "cf5f3606a9698b3ffda6102fb3be5116999cda07d6701a99831d56756d1dfe99"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Appendix A, Eq. (A3), linear cost model",
+      "statement": "A linear architecture objective weights query time, hardware and privacy consumption with fixed positive coefficients.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Network, QDC use and performance",
+      "statement": "The source models quantum access networks, query scheduling and error-corrected cost, and analyzes several application-specific tradeoffs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.QdcNetwork22.resource_dominance",
+      "claims": [
+        "c001"
+      ],
+      "note": "Coordinatewise improvement gives no larger weighted cost under any nonnegative coefficients."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.QdcNetwork22.time_saving_cutover",
+      "claims": [
+        "c001"
+      ],
+      "note": "The sign of a cost change is exactly the comparison of weighted time saving with the combined increases in the two other contributions."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A linear architecture objective weights query time, hardware and privacy consumption with fixed positive coefficients. The source models quantum access networks, query scheduling and error-corrected cost, and analyzes several application-specific tradeoffs.",
+      "boundary": "Appendix A, Eq. (A3), linear cost model. Coordinatewise improvement gives no larger weighted cost under any nonnegative coefficients. The sign of a cost change is exactly the comparison of weighted time saving with the combined increases in the two other contributions. Network, QDC use and performance. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QdcNetwork22.resource_dominance",
+          "coverage": "restricted",
+          "note": "Coordinatewise improvement gives no larger weighted cost under any nonnegative coefficients."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QdcNetwork22.time_saving_cutover",
+          "coverage": "restricted",
+          "note": "The sign of a cost change is exactly the comparison of weighted time saving with the combined increases in the two other contributions."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source models quantum access networks, query scheduling and error-corrected cost, and analyzes several application-specific tradeoffs.",
+      "boundary": "Network, QDC use and performance. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The source models quantum access networks, query scheduling and error-corrected cost, and analyzes several application-specific tradeoffs.",
+      "boundary": "Network, QDC use and performance. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "A linear architecture objective weights query time, hardware and privacy consumption with fixed positive coefficients. The source models quantum access networks, query scheduling and error-corrected cost, and analyzes several application-specific tradeoffs.",
+      "boundary": "Appendix A, Eq. (A3), linear cost model. Coordinatewise improvement gives no larger weighted cost under any nonnegative coefficients. The sign of a cost change is exactly the comparison of weighted time saving with the combined increases in the two other contributions. Network, QDC use and performance. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QdcNetwork22.resource_dominance",
+          "coverage": "restricted",
+          "note": "Coordinatewise improvement gives no larger weighted cost under any nonnegative coefficients."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QdcNetwork22.time_saving_cutover",
+          "coverage": "restricted",
+          "note": "The sign of a cost change is exactly the comparison of weighted time saving with the combined increases in the two other contributions."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "261ebc915fe6b2043c8023ed88c42938a94202e9"
+  }
+}

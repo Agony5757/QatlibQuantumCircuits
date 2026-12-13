@@ -1,0 +1,81 @@
+{
+  "paper_id": "DepthSynth12",
+  "source_sha256": "0dac73ebb7a99171c000726423f28f6f0a344199ae44885446876f143376d4d0",
+  "library_commit": "261ebc915fe6b2043c8023ed88c42938a94202e9",
+  "consumer": "verification/Batch46Consumer.lean",
+  "source_version": "1208.5425v1",
+  "dimensions": {
+    "math": {
+      "target": "Disjoint subcircuits can run independently, and XORing an even number of inactive outputs cancels the repeated input bits. The work groups cycles and implements the storage and restoration gates, comparing depth and ancilla usage.",
+      "boundary": "Output restoring block and Theorem 2, independent disjoint subcircuits. Any number of pairs of repeated inactive output bits disappears under XOR, leaving the active bit. Any two disjoint-support permutations give the same basis output in either evaluation order. Synthesis, layout and resource estimates. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthSynth12.inactive_pairs_cancel": {
+              "coverage": "restricted",
+              "note": "Any number of pairs of repeated inactive output bits disappears under XOR, leaving the active bit."
+            },
+            "QatlibQuantumCircuits.DepthSynth12.disjoint_order": {
+              "coverage": "restricted",
+              "note": "Any two disjoint-support permutations give the same basis output in either evaluation order."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The work groups cycles and implements the storage and restoration gates, comparing depth and ancilla usage.",
+      "boundary": "Synthesis, layout and resource estimates. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Disjoint subcircuits can run independently, and XORing an even number of inactive outputs cancels the repeated input bits. The work groups cycles and implements the storage and restoration gates, comparing depth and ancilla usage.",
+      "boundary": "Output restoring block and Theorem 2, independent disjoint subcircuits. Any number of pairs of repeated inactive output bits disappears under XOR, leaving the active bit. Any two disjoint-support permutations give the same basis output in either evaluation order. Synthesis, layout and resource estimates. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthSynth12.inactive_pairs_cancel": {
+              "coverage": "restricted",
+              "note": "Any number of pairs of repeated inactive output bits disappears under XOR, leaving the active bit."
+            },
+            "QatlibQuantumCircuits.DepthSynth12.disjoint_order": {
+              "coverage": "restricted",
+              "note": "Any two disjoint-support permutations give the same basis output in either evaluation order."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The work groups cycles and implements the storage and restoration gates, comparing depth and ancilla usage.",
+      "boundary": "Synthesis, layout and resource estimates. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
