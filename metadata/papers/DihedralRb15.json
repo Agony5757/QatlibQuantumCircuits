@@ -1,0 +1,113 @@
+{
+  "id": "DihedralRb15",
+  "cite_key": "DihedralRb15",
+  "title": "Scalable randomized benchmarking of non-Clifford gates",
+  "authors": [
+    "Andrew W. Cross",
+    "Easwar Magesan",
+    "Lev S. Bishop",
+    "John A. Smolin",
+    "Jay M. Gambetta"
+  ],
+  "year": "2015",
+  "arxiv_id": "1510.02720",
+  "doi": "10.1038/npjqi.2016.12",
+  "summary": "Uses CNOT-dihedral gate groups to benchmark non-Clifford phase gates efficiently.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1510.02720v1",
+    "version": "v1",
+    "sha256": "a05b5f7eff3217b514fb7c4ccbe603c3e7a7d5d107b56f7d05246fc7ae49c658"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Lemma 1, the affine permutation subgroup",
+      "statement": "The permutation subgroup acts by a binary invertible linear transformation and a binary translation.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Lemmas 2–5 and protocol, CNOT-dihedral synthesis and twirl",
+      "statement": "The source characterizes the complete finite group, canonical gate decompositions, and benchmarking and sampling efficiency.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.DihedralRb15.affine_permutation_product",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact product of arbitrary affine binary linear-equivalence actions composes the linear transformations and transports the inner translation."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.DihedralRb15.affine_permutation_inverse",
+      "claims": [
+        "c001"
+      ],
+      "note": "The inverse has the inverse linear transformation and opposite transported translation. Identifying the full gate-generated subgroup and its diagonal phases remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The permutation subgroup acts by a binary invertible linear transformation and a binary translation. The source characterizes the complete finite group, canonical gate decompositions, and benchmarking and sampling efficiency.",
+      "boundary": "Lemma 1, the affine permutation subgroup. The exact product of arbitrary affine binary linear-equivalence actions composes the linear transformations and transports the inner translation. The inverse has the inverse linear transformation and opposite transported translation. Identifying the full gate-generated subgroup and its diagonal phases remains open. Lemmas 2–5 and protocol, CNOT-dihedral synthesis and twirl. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DihedralRb15.affine_permutation_inverse",
+          "coverage": "restricted",
+          "note": "The inverse has the inverse linear transformation and opposite transported translation. Identifying the full gate-generated subgroup and its diagonal phases remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DihedralRb15.affine_permutation_product",
+          "coverage": "restricted",
+          "note": "The exact product of arbitrary affine binary linear-equivalence actions composes the linear transformations and transports the inner translation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source characterizes the complete finite group, canonical gate decompositions, and benchmarking and sampling efficiency.",
+      "boundary": "Lemmas 2–5 and protocol, CNOT-dihedral synthesis and twirl. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The permutation subgroup acts by a binary invertible linear transformation and a binary translation. The source characterizes the complete finite group, canonical gate decompositions, and benchmarking and sampling efficiency.",
+      "boundary": "Lemma 1, the affine permutation subgroup. The exact product of arbitrary affine binary linear-equivalence actions composes the linear transformations and transports the inner translation. The inverse has the inverse linear transformation and opposite transported translation. Identifying the full gate-generated subgroup and its diagonal phases remains open. Lemmas 2–5 and protocol, CNOT-dihedral synthesis and twirl. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.DihedralRb15.affine_permutation_inverse",
+          "coverage": "restricted",
+          "note": "The inverse has the inverse linear transformation and opposite transported translation. Identifying the full gate-generated subgroup and its diagonal phases remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.DihedralRb15.affine_permutation_product",
+          "coverage": "restricted",
+          "note": "The exact product of arbitrary affine binary linear-equivalence actions composes the linear transformations and transports the inner translation."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source characterizes the complete finite group, canonical gate decompositions, and benchmarking and sampling efficiency.",
+      "boundary": "Lemmas 2–5 and protocol, CNOT-dihedral synthesis and twirl. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d48ca2ebf4b4abbca03001a6ca2aef2404ac2d66"
+  }
+}

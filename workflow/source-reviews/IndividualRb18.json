@@ -1,0 +1,95 @@
+{
+  "paper_id": "IndividualRb18",
+  "source_sha256": "a5838d83315629d2d7e5b074f9679589a4bd701222fcf21b573c5a61428e2384",
+  "library_commit": "d48ca2ebf4b4abbca03001a6ca2aef2404ac2d66",
+  "consumer": "verification/Batch34Consumer.lean",
+  "source_version": "1811.11775v2",
+  "dimensions": {
+    "math": {
+      "target": "When the target and twirled noise share a mode, the product of their eigenvalues is raised to the sequence length. The study analyzes suitable symmetry groups, fitting and practical gate overhead for single- and multi-qubit examples.",
+      "boundary": "Eq. (7), common-mode phase and decay. For common eigenvectors of arbitrary complex linear maps, the composed depth power has the stated coefficient. Multiplying the modal product by the conjugate of the unit-modulus target phase recovers the noise factor exactly. Protocol and appendices, approximate diagonality, statistical inference and applications. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.IndividualRb18.common_mode_depth": {
+              "coverage": "restricted",
+              "note": "For common eigenvectors of arbitrary complex linear maps, the composed depth power has the stated coefficient."
+            },
+            "QatlibQuantumCircuits.IndividualRb18.isolate_decay": {
+              "coverage": "restricted",
+              "note": "Multiplying the modal product by the conjugate of the unit-modulus target phase recovers the noise factor exactly."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "When the target and twirled noise share a mode, the product of their eigenvalues is raised to the sequence length. The study analyzes suitable symmetry groups, fitting and practical gate overhead for single- and multi-qubit examples.",
+      "boundary": "Eq. (7), common-mode phase and decay. For common eigenvectors of arbitrary complex linear maps, the composed depth power has the stated coefficient. Multiplying the modal product by the conjugate of the unit-modulus target phase recovers the noise factor exactly. Protocol and appendices, approximate diagonality, statistical inference and applications. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.IndividualRb18.common_mode_depth": {
+              "coverage": "restricted",
+              "note": "For common eigenvectors of arbitrary complex linear maps, the composed depth power has the stated coefficient."
+            },
+            "QatlibQuantumCircuits.IndividualRb18.isolate_decay": {
+              "coverage": "restricted",
+              "note": "Multiplying the modal product by the conjugate of the unit-modulus target phase recovers the noise factor exactly."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "When the target and twirled noise share a mode, the product of their eigenvalues is raised to the sequence length. The study analyzes suitable symmetry groups, fitting and practical gate overhead for single- and multi-qubit examples.",
+      "boundary": "Eq. (7), common-mode phase and decay. For common eigenvectors of arbitrary complex linear maps, the composed depth power has the stated coefficient. Multiplying the modal product by the conjugate of the unit-modulus target phase recovers the noise factor exactly. Protocol and appendices, approximate diagonality, statistical inference and applications. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.IndividualRb18.common_mode_depth": {
+              "coverage": "restricted",
+              "note": "For common eigenvectors of arbitrary complex linear maps, the composed depth power has the stated coefficient."
+            },
+            "QatlibQuantumCircuits.IndividualRb18.isolate_decay": {
+              "coverage": "restricted",
+              "note": "Multiplying the modal product by the conjugate of the unit-modulus target phase recovers the noise factor exactly."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The study analyzes suitable symmetry groups, fitting and practical gate overhead for single- and multi-qubit examples.",
+      "boundary": "Protocol and appendices, approximate diagonality, statistical inference and applications. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

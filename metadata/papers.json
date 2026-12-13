@@ -106,6 +106,27 @@
     "title": "Representing and Implementing Matrices Using Algebraic ZX-calculus",
     "year": "2023"
   },
+  "AnalogueRb19": {
+    "arxiv_id": "1909.01295",
+    "authors": [
+      "Ellen Derbyshire",
+      "Jorge Yago Malo",
+      "Andrew Daley",
+      "Elham Kashefi",
+      "Petros Wallden"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1088/2058-9565/ab7eec",
+    "file": "metadata/papers/AnalogueRb19.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.AnalogueRb19.TimingPhase"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized Benchmarking in the Analogue Setting",
+    "year": "2019"
+  },
   "AnalyticZx24": {
     "arxiv_id": "2201.13250",
     "authors": [
@@ -1128,6 +1149,27 @@
     "title": "Quantum circuit synthesis with diffusion models",
     "year": "2024"
   },
+  "DihedralRb15": {
+    "arxiv_id": "1510.02720",
+    "authors": [
+      "Andrew W. Cross",
+      "Easwar Magesan",
+      "Lev S. Bishop",
+      "John A. Smolin",
+      "Jay M. Gambetta"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1038/npjqi.2016.12",
+    "file": "metadata/papers/DihedralRb15.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.DihedralRb15.AffinePermutations"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Scalable randomized benchmarking of non-Clifford gates",
+    "year": "2015"
+  },
   "DirtyT18": {
     "arxiv_id": "1812.00954",
     "authors": [
@@ -2077,6 +2119,25 @@
     "title": "Hybrid Reward-Driven Reinforcement Learning for Efficient Quantum Circuit Synthesis",
     "year": "2026"
   },
+  "IndividualRb18": {
+    "arxiv_id": "1811.11775",
+    "authors": [
+      "E. Onorati",
+      "A. H. Werner",
+      "J. Eisert"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevlett.123.060501",
+    "file": "metadata/papers/IndividualRb18.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.IndividualRb18.IsolatedMode"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized benchmarking for individual quantum gates",
+    "year": "2018"
+  },
   "InvFreeSk21": {
     "arxiv_id": "2112.02040",
     "authors": [
@@ -2289,6 +2350,25 @@
     "title": "Efficient Synthesis of Linear Reversible Circuits",
     "year": "2003"
   },
+  "LogicalRb17": {
+    "arxiv_id": "1702.03688",
+    "authors": [
+      "Joshua Combes",
+      "Christopher Granade",
+      "Christopher Ferrie",
+      "Steven T. Flammia"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/LogicalRb17.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.LogicalRb17.ThreeBitLogical"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Logical Randomized Benchmarking",
+    "year": "2017"
+  },
   "Manjushri26": {
     "arxiv_id": "2601.22372",
     "authors": [
@@ -2481,6 +2561,26 @@
     "theorems": 2,
     "title": "Low-depth Quantum Circuit Decomposition of Multi-controlled Gates",
     "year": "2024"
+  },
+  "MultiLayerCb24": {
+    "arxiv_id": "2412.09332",
+    "authors": [
+      "Alessio Calzona",
+      "Miha Papič",
+      "Pedro Figueroa-Romero",
+      "Adrian Auer"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/4hbl-hpl3",
+    "file": "metadata/papers/MultiLayerCb24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.MultiLayerCb24.ClosedPauliOrbit"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Multi-Layer Cycle Benchmarking for high-accuracy error characterization",
+    "year": "2026"
   },
   "MultiMode25": {
     "arxiv_id": "2502.13302",
@@ -2910,6 +3010,35 @@
     "theorems": 2,
     "title": "On the CNOT-complexity of CNOT-PHASE circuits",
     "year": "2018"
+  },
+  "ParityDetect26": {
+    "arxiv_id": "2604.02809",
+    "authors": [
+      "Yao-Yao Jiang",
+      "Tang Su",
+      "Yuxiang Liu",
+      "Yi-Ming Guo",
+      "Yidong Song",
+      "Yu-Long Li",
+      "Yanjie Zeng",
+      "Guang-Ming Xue",
+      "Wei-Jie Sun",
+      "Mei-Ling Li",
+      "Yi-Rong Jin",
+      "Junhua Wang",
+      "Xuegang Li",
+      "Hai-Feng Yu"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/ParityDetect26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ParityDetect26.ChargeDispersion"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Characterizing charge-parity detection based on an offset-charge-tunable transmon qubit via randomized benchmarking",
+    "year": "2026"
   },
   "ParityNet21": {
     "arxiv_id": "2104.00934",
@@ -4241,6 +4370,25 @@
     "title": "Completeness and the ZX-calculus",
     "year": "2016"
   },
+  "StabilizerRb21": {
+    "arxiv_id": "2102.13044",
+    "authors": [
+      "Ellen Derbyshire",
+      "Rawad Mezher",
+      "Theodoros Kapourniotis",
+      "Elham Kashefi"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/StabilizerRb21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.StabilizerRb21.GroupVerification"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Randomized Benchmarking with Stabilizer Verification and Gate Synthesis",
+    "year": "2021"
+  },
   "StabilizerZx14": {
     "arxiv_id": "1307.7025",
     "authors": [
@@ -4409,6 +4557,27 @@
     "theorems": 1,
     "title": "Quantum Circuit Synthesis and Compilation Optimization: Overview and Prospects",
     "year": "2025"
+  },
+  "SyntheticRb24": {
+    "arxiv_id": "2412.18578",
+    "authors": [
+      "Yale Fan",
+      "Riley Murray",
+      "Thaddeus D. Ladd",
+      "Kevin Young",
+      "Robin Blume-Kohout"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1088/2058-9565/ae8b56",
+    "file": "metadata/papers/SyntheticRb24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SyntheticRb24.WeightedCircuits"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Randomized Benchmarking with Synthetic Quantum Circuits",
+    "year": "2026"
   },
   "TCount20": {
     "arxiv_id": "1903.10477",

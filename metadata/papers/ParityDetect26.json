@@ -1,0 +1,119 @@
+{
+  "id": "ParityDetect26",
+  "cite_key": "ParityDetect26",
+  "title": "Characterizing charge-parity detection based on an offset-charge-tunable transmon qubit via randomized benchmarking",
+  "authors": [
+    "Yao-Yao Jiang",
+    "Tang Su",
+    "Yuxiang Liu",
+    "Yi-Ming Guo",
+    "Yidong Song",
+    "Yu-Long Li",
+    "Yanjie Zeng",
+    "Guang-Ming Xue",
+    "Wei-Jie Sun",
+    "Mei-Ling Li",
+    "Yi-Rong Jin",
+    "Junhua Wang",
+    "Xuegang Li",
+    "Hai-Feng Yu"
+  ],
+  "year": "2026",
+  "arxiv_id": "2604.02809",
+  "summary": "Characterizes charge-parity-dependent transmon detection with Ramsey and echo sequences and randomized benchmarking.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2604.02809v1",
+    "version": "v1",
+    "sha256": "96b62f7c938cc0ce760c1f5a9e8cf3c67c4cafd007a2e2c93db40d642e63dbbd"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (1) and Fig. 1(c), charge dispersion",
+      "statement": "The two parity dispersions pass through the same degeneracy point and differ by a half-period in the charge coordinate.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Figures 2–9 and appendices, detection experiments and error model",
+      "statement": "The paper studies charge-parity fidelity, noise spectra, gate and readout error and experimental timing and resource settings.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ParityDetect26.opposite_charge_dispersion",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two parity labels have exactly opposite cosine terms for every real charge."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ParityDetect26.central_charge_degeneracy",
+      "claims": [
+        "c001"
+      ],
+      "note": "Both terms are exactly zero at one quarter of the scaled charge unit. Modeling transmon levels, echo pulses and the full family of degeneracies remains open."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The two parity dispersions pass through the same degeneracy point and differ by a half-period in the charge coordinate. The paper studies charge-parity fidelity, noise spectra, gate and readout error and experimental timing and resource settings.",
+      "boundary": "Eq. (1) and Fig. 1(c), charge dispersion. The two parity labels have exactly opposite cosine terms for every real charge. Both terms are exactly zero at one quarter of the scaled charge unit. Modeling transmon levels, echo pulses and the full family of degeneracies remains open. Figures 2–9 and appendices, detection experiments and error model. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParityDetect26.central_charge_degeneracy",
+          "coverage": "restricted",
+          "note": "Both terms are exactly zero at one quarter of the scaled charge unit. Modeling transmon levels, echo pulses and the full family of degeneracies remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParityDetect26.opposite_charge_dispersion",
+          "coverage": "restricted",
+          "note": "The two parity labels have exactly opposite cosine terms for every real charge."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper analyzes a fixed detector and finite protocols. It has no asymptotic gate or sample-complexity objective."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The two parity dispersions pass through the same degeneracy point and differ by a half-period in the charge coordinate. The paper studies charge-parity fidelity, noise spectra, gate and readout error and experimental timing and resource settings.",
+      "boundary": "Eq. (1) and Fig. 1(c), charge dispersion. The two parity labels have exactly opposite cosine terms for every real charge. Both terms are exactly zero at one quarter of the scaled charge unit. Modeling transmon levels, echo pulses and the full family of degeneracies remains open. Figures 2–9 and appendices, detection experiments and error model. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParityDetect26.central_charge_degeneracy",
+          "coverage": "restricted",
+          "note": "Both terms are exactly zero at one quarter of the scaled charge unit. Modeling transmon levels, echo pulses and the full family of degeneracies remains open."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParityDetect26.opposite_charge_dispersion",
+          "coverage": "restricted",
+          "note": "The two parity labels have exactly opposite cosine terms for every real charge."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper studies charge-parity fidelity, noise spectra, gate and readout error and experimental timing and resource settings.",
+      "boundary": "Figures 2–9 and appendices, detection experiments and error model. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d48ca2ebf4b4abbca03001a6ca2aef2404ac2d66"
+  }
+}
