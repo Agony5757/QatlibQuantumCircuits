@@ -6,6 +6,7 @@ public import QatlibQuantumCircuits.Concepts.Zx.GreenSpider
 public import QatlibQuantumCircuits.Papers.AbInitio22.HillClimb
 public import QatlibQuantumCircuits.Papers.AcceleratedRb14.SingleShotMixture
 public import QatlibQuantumCircuits.Papers.AdaptiveComp22.FidelityGap
+public import QatlibQuantumCircuits.Papers.AdaptiveQprc23.OneBitInverse
 public import QatlibQuantumCircuits.Papers.AdvEquiv21.UnitaryMiter
 public import QatlibQuantumCircuits.Papers.AlgZx21.AlgebraicFusion
 public import QatlibQuantumCircuits.Papers.AlgebraicZx23.RowSwitch
@@ -21,6 +22,7 @@ public import QatlibQuantumCircuits.Papers.AtomRb15.DetunedReturn
 public import QatlibQuantumCircuits.Papers.AutoCorrect12.BathProjection
 public import QatlibQuantumCircuits.Papers.BalancedPauli25.RestrictedSigns
 public import QatlibQuantumCircuits.Papers.Barrier24.HybridInduction
+public import QatlibQuantumCircuits.Papers.BayesianRb18.TwoShotLikelihood
 public import QatlibQuantumCircuits.Papers.BeamSynth26.SuffixLength
 public import QatlibQuantumCircuits.Papers.BinaryDepth14.LayerDepth
 public import QatlibQuantumCircuits.Papers.BlindRb25.EqualRateMemory
@@ -31,6 +33,7 @@ public import QatlibQuantumCircuits.Papers.CartanQsd08.SquareFactor
 public import QatlibQuantumCircuits.Papers.CartanRec25.CartanSquare
 public import QatlibQuantumCircuits.Papers.CausalOpt24.InducedCausalFlow
 public import QatlibQuantumCircuits.Papers.ChannelSk13.DilationError
+public import QatlibQuantumCircuits.Papers.CharGates11.PrefixCoordinates
 public import QatlibQuantumCircuits.Papers.CharRb19.WeightedTrace
 public import QatlibQuantumCircuits.Papers.CharacterRb21.OrderTwoProjectors
 public import QatlibQuantumCircuits.Papers.CircuitRb18.CenteredFidelity
@@ -110,6 +113,7 @@ public import QatlibQuantumCircuits.Papers.FockZx24.LadderCoefficients
 public import QatlibQuantumCircuits.Papers.FullRandom26.BinomialRecord
 public import QatlibQuantumCircuits.Papers.GateDepRb18.ResidualProduct
 public import QatlibQuantumCircuits.Papers.GateLimit21.BlockDefect
+public import QatlibQuantumCircuits.Papers.GaugeRb17.DepolarizingContrast
 public import QatlibQuantumCircuits.Papers.GeneralRb20.ScalarModes
 public import QatlibQuantumCircuits.Papers.GenericZx18.ControlledState
 public import QatlibQuantumCircuits.Papers.GeneticMut25.WordEdits
@@ -121,6 +125,7 @@ public import QatlibQuantumCircuits.Papers.GraphZx20.LocalComplement
 public import QatlibQuantumCircuits.Papers.GraphicalCss23.CssOrthogonality
 public import QatlibQuantumCircuits.Papers.GreedyCnot22.RowElimination
 public import QatlibQuantumCircuits.Papers.GroverEquiv24.BooleanMiter
+public import QatlibQuantumCircuits.Papers.GroverRc25.MixtureDistance
 public import QatlibQuantumCircuits.Papers.HOpt23.RankTelescope
 public import QatlibQuantumCircuits.Papers.HeisenbergZx23.TerminalRewrite
 public import QatlibQuantumCircuits.Papers.HermPhase22.RadialCorrection
@@ -131,6 +136,7 @@ public import QatlibQuantumCircuits.Papers.HybridBridge25.CoherentBranchRetentio
 public import QatlibQuantumCircuits.Papers.HybridRb20.EpcDifferences
 public import QatlibQuantumCircuits.Papers.HybridReward25.RewardDecay
 public import QatlibQuantumCircuits.Papers.IndividualRb18.IsolatedMode
+public import QatlibQuantumCircuits.Papers.InfidelityRb18.RankOneBounds
 public import QatlibQuantumCircuits.Papers.InvFreeSk21.PauliTwirl
 public import QatlibQuantumCircuits.Papers.IsingBraid25.UnitarityDefect
 public import QatlibQuantumCircuits.Papers.IsingRb17.IndependentSites
@@ -189,7 +195,9 @@ public import QatlibQuantumCircuits.Papers.ParityNet21.RowCost
 public import QatlibQuantumCircuits.Papers.ParityPhase20.PullbackSupport
 public import QatlibQuantumCircuits.Papers.PartialEquiv22.PartialGram
 public import QatlibQuantumCircuits.Papers.PartialRb22.ThreeDecayModes
+public import QatlibQuantumCircuits.Papers.PassiveBoson24.FockDimension
 public import QatlibQuantumCircuits.Papers.PathEquiv24.SubpathRegroup
+public import QatlibQuantumCircuits.Papers.PauliCorr26.TwoLayerEigenvalue
 public import QatlibQuantumCircuits.Papers.Perceptron22.ThresholdOracle
 public import QatlibQuantumCircuits.Papers.PhaseFreeCss22.SubspaceState
 public import QatlibQuantumCircuits.Papers.PhaseGrid26.ExactGridFusion

@@ -1,0 +1,112 @@
+{
+  "id": "PassiveBoson24",
+  "cite_key": "PassiveBoson24",
+  "title": "Bosonic randomized benchmarking with passive transformations",
+  "authors": [
+    "Mirko Arienzo",
+    "Dmitry Grinko",
+    "Martin Kliesch",
+    "Markus Heinrich"
+  ],
+  "year": "2024",
+  "arxiv_id": "2408.11111",
+  "doi": "10.1103/prxquantum.6.020305",
+  "summary": "Builds randomized benchmarking from passive transformations and fixed-particle bosonic representations.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2408.11111v2",
+    "version": "v2",
+    "sha256": "f3f62be9b6db663d28e0334855c63206bf0ed110348750e9ae049d6c0c139c56"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II A, fixed-number Fock-sector dimension",
+      "statement": "The occupation basis in a fixed number sector has a binomial number of labels.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Filtering, noise and protocol theory",
+      "statement": "The source analyzes the passive optical representation, benchmarking filters, observed decays, and the sampling and optical resources needed for the protocol.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.PassiveBoson24.occupation_count",
+      "claims": [
+        "c001"
+      ],
+      "note": "Finite multisets of mode labels give the exact basis cardinality, with zero modes and zero particles covered by natural-number binomial conventions."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.PassiveBoson24.occupation_pascal",
+      "claims": [
+        "c001"
+      ],
+      "note": "The same cardinality decomposes by a Pascal recurrence at positive particle count and at least two modes."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The occupation basis in a fixed number sector has a binomial number of labels. The source analyzes the passive optical representation, benchmarking filters, observed decays, and the sampling and optical resources needed for the protocol.",
+      "boundary": "§II A, fixed-number Fock-sector dimension. Finite multisets of mode labels give the exact basis cardinality, with zero modes and zero particles covered by natural-number binomial conventions. The same cardinality decomposes by a Pascal recurrence at positive particle count and at least two modes. Filtering, noise and protocol theory. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PassiveBoson24.occupation_count",
+          "coverage": "restricted",
+          "note": "Finite multisets of mode labels give the exact basis cardinality, with zero modes and zero particles covered by natural-number binomial conventions."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PassiveBoson24.occupation_pascal",
+          "coverage": "restricted",
+          "note": "The same cardinality decomposes by a Pascal recurrence at positive particle count and at least two modes."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source analyzes the passive optical representation, benchmarking filters, observed decays, and the sampling and optical resources needed for the protocol.",
+      "boundary": "Filtering, noise and protocol theory. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The source analyzes the passive optical representation, benchmarking filters, observed decays, and the sampling and optical resources needed for the protocol.",
+      "boundary": "Filtering, noise and protocol theory. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The occupation basis in a fixed number sector has a binomial number of labels. The source analyzes the passive optical representation, benchmarking filters, observed decays, and the sampling and optical resources needed for the protocol.",
+      "boundary": "§II A, fixed-number Fock-sector dimension. Finite multisets of mode labels give the exact basis cardinality, with zero modes and zero particles covered by natural-number binomial conventions. The same cardinality decomposes by a Pascal recurrence at positive particle count and at least two modes. Filtering, noise and protocol theory. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PassiveBoson24.occupation_count",
+          "coverage": "restricted",
+          "note": "Finite multisets of mode labels give the exact basis cardinality, with zero modes and zero particles covered by natural-number binomial conventions."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PassiveBoson24.occupation_pascal",
+          "coverage": "restricted",
+          "note": "The same cardinality decomposes by a Pascal recurrence at positive particle count and at least two modes."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "daa18679101ecfb0467707a17bad1e3c29688d05"
+  }
+}

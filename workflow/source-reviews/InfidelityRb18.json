@@ -1,0 +1,74 @@
+{
+  "paper_id": "InfidelityRb18",
+  "source_sha256": "202649a52c9cad59eeb923e3159e639766a958f747ff06201ed616e785f4f2c8",
+  "library_commit": "daa18679101ecfb0467707a17bad1e3c29688d05",
+  "consumer": "verification/Batch39Consumer.lean",
+  "source_version": "1805.10622v2",
+  "dimensions": {
+    "math": {
+      "target": "The rank-one normalized fidelity factor has a sharp upper bound, and the two scalars can be ordered in either direction. The source connects the transfer-matrix formulas to perturbative gate-dependent noise, actual implementations and representative examples.",
+      "boundary": "§5, Eqs. (17)–(19), rank-one upper bound and comparisons. The upper bound follows for real projections of squared norm at most one from the exact square in the upper difference. Two explicit unit projection vectors realize strict orders in opposite directions for the same overlap rate. General noise and physical gate sets. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.InfidelityRb18.fidelity_upper": {
+              "coverage": "restricted",
+              "note": "The upper bound follows for real projections of squared norm at most one from the exact square in the upper difference."
+            },
+            "QatlibQuantumCircuits.InfidelityRb18.opposite_comparisons": {
+              "coverage": "restricted",
+              "note": "Two explicit unit projection vectors realize strict orders in opposite directions for the same overlap rate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The rank-one normalized fidelity factor has a sharp upper bound, and the two scalars can be ordered in either direction. The source connects the transfer-matrix formulas to perturbative gate-dependent noise, actual implementations and representative examples.",
+      "boundary": "§5, Eqs. (17)–(19), rank-one upper bound and comparisons. The upper bound follows for real projections of squared norm at most one from the exact square in the upper difference. Two explicit unit projection vectors realize strict orders in opposite directions for the same overlap rate. General noise and physical gate sets. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.InfidelityRb18.fidelity_upper": {
+              "coverage": "restricted",
+              "note": "The upper bound follows for real projections of squared norm at most one from the exact square in the upper difference."
+            },
+            "QatlibQuantumCircuits.InfidelityRb18.opposite_comparisons": {
+              "coverage": "restricted",
+              "note": "Two explicit unit projection vectors realize strict orders in opposite directions for the same overlap rate."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source connects the transfer-matrix formulas to perturbative gate-dependent noise, actual implementations and representative examples.",
+      "boundary": "General noise and physical gate sets. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "reason": "The paper's comparison concerns error and fidelity, with no separate implementation-resource target.",
+      "claims": {}
+    }
+  }
+}

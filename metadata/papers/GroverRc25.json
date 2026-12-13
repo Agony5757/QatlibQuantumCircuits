@@ -1,0 +1,97 @@
+{
+  "id": "GroverRc25",
+  "cite_key": "GroverRc25",
+  "title": "Implementation and verification of coherent error suppression using randomized compiling for Grover's algorithm on a trapped-ion device",
+  "authors": [
+    "Masatoshi Ishii",
+    "Hammam Qassim",
+    "Tomochika Kurita",
+    "Joseph Emerson",
+    "Kazunori Maruyama",
+    "Hirotaka Oshima",
+    "Shintaro Sato"
+  ],
+  "year": "2025",
+  "arxiv_id": "2503.05344",
+  "summary": "Uses randomized compiling and error detection to improve trapped-ion Grover circuit outputs.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2503.05344v4",
+    "version": "v4",
+    "sha256": "4f9e781b184f357312dc22b0101c9633d7c702fbd83352a4ed8dedc46bb8fe80"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§2.1–2.2, ideal distribution and randomized output averages",
+      "statement": "Randomized implementations preserve a common ideal circuit and the experiment evaluates observed distributions by total variation distance to that ideal.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Quantum circuits, randomized errors and trapped-ion results",
+      "statement": "The source implements Grover oracles and randomized and post-selected circuits, analyzes error behavior, and compares hardware and shot costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.GroverRc25.mixture_variation_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "For arbitrary finite output and randomization sets, a normalized nonnegative mixture has total variation bounded by the corresponding average per-circuit variation."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Randomized implementations preserve a common ideal circuit and the experiment evaluates observed distributions by total variation distance to that ideal. The source implements Grover oracles and randomized and post-selected circuits, analyzes error behavior, and compares hardware and shot costs.",
+      "boundary": "§§2.1–2.2, ideal distribution and randomized output averages. For arbitrary finite output and randomization sets, a normalized nonnegative mixture has total variation bounded by the corresponding average per-circuit variation. Quantum circuits, randomized errors and trapped-ion results. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GroverRc25.mixture_variation_le",
+          "coverage": "restricted",
+          "note": "For arbitrary finite output and randomization sets, a normalized nonnegative mixture has total variation bounded by the corresponding average per-circuit variation."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source implements Grover oracles and randomized and post-selected circuits, analyzes error behavior, and compares hardware and shot costs.",
+      "boundary": "Quantum circuits, randomized errors and trapped-ion results. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Randomized implementations preserve a common ideal circuit and the experiment evaluates observed distributions by total variation distance to that ideal. The source implements Grover oracles and randomized and post-selected circuits, analyzes error behavior, and compares hardware and shot costs.",
+      "boundary": "§§2.1–2.2, ideal distribution and randomized output averages. For arbitrary finite output and randomization sets, a normalized nonnegative mixture has total variation bounded by the corresponding average per-circuit variation. Quantum circuits, randomized errors and trapped-ion results. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GroverRc25.mixture_variation_le",
+          "coverage": "restricted",
+          "note": "For arbitrary finite output and randomization sets, a normalized nonnegative mixture has total variation bounded by the corresponding average per-circuit variation."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source implements Grover oracles and randomized and post-selected circuits, analyzes error behavior, and compares hardware and shot costs.",
+      "boundary": "Quantum circuits, randomized errors and trapped-ion results. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "daa18679101ecfb0467707a17bad1e3c29688d05"
+  }
+}

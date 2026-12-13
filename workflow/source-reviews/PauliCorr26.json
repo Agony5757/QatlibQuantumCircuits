@@ -1,0 +1,81 @@
+{
+  "paper_id": "PauliCorr26",
+  "source_sha256": "5f09c74850d12248bcd6085c8d75903d66095549cca5b1482d2c7ea5d694b707",
+  "library_commit": "daa18679101ecfb0467707a17bad1e3c29688d05",
+  "consumer": "verification/Batch39Consumer.lean",
+  "source_version": "2603.12054v2",
+  "dimensions": {
+    "math": {
+      "target": "After twirling, any anticommuting Pauli component contributes a cosine eigenvalue factor and a commuting component contributes one. The source analyzes general Gaussian covariance effects, perturbative bath dynamics and the circuit overhead and performance of the method.",
+      "boundary": "§II B, Eqs. (9) and (15), Pauli eigenvalue products. The exact eigenvalue branching follows from the probability-weighted signs and the double-angle identity. With two anticommuting layers and a uniformly sampled common two-point angle, the difference from independent angle samples is the explicit squared cosine contrast. Gaussian correlations, quantum bath, circuits and cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.PauliCorr26.factor_eq": {
+              "coverage": "restricted",
+              "note": "The exact eigenvalue branching follows from the probability-weighted signs and the double-angle identity."
+            },
+            "QatlibQuantumCircuits.PauliCorr26.shared_angle_gap": {
+              "coverage": "restricted",
+              "note": "With two anticommuting layers and a uniformly sampled common two-point angle, the difference from independent angle samples is the explicit squared cosine contrast."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source analyzes general Gaussian covariance effects, perturbative bath dynamics and the circuit overhead and performance of the method.",
+      "boundary": "Gaussian correlations, quantum bath, circuits and cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "After twirling, any anticommuting Pauli component contributes a cosine eigenvalue factor and a commuting component contributes one. The source analyzes general Gaussian covariance effects, perturbative bath dynamics and the circuit overhead and performance of the method.",
+      "boundary": "§II B, Eqs. (9) and (15), Pauli eigenvalue products. The exact eigenvalue branching follows from the probability-weighted signs and the double-angle identity. With two anticommuting layers and a uniformly sampled common two-point angle, the difference from independent angle samples is the explicit squared cosine contrast. Gaussian correlations, quantum bath, circuits and cost. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.PauliCorr26.factor_eq": {
+              "coverage": "restricted",
+              "note": "The exact eigenvalue branching follows from the probability-weighted signs and the double-angle identity."
+            },
+            "QatlibQuantumCircuits.PauliCorr26.shared_angle_gap": {
+              "coverage": "restricted",
+              "note": "With two anticommuting layers and a uniformly sampled common two-point angle, the difference from independent angle samples is the explicit squared cosine contrast."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source analyzes general Gaussian covariance effects, perturbative bath dynamics and the circuit overhead and performance of the method.",
+      "boundary": "Gaussian correlations, quantum bath, circuits and cost. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

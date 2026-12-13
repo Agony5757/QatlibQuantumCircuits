@@ -1,0 +1,81 @@
+{
+  "paper_id": "BayesianRb18",
+  "source_sha256": "46a88919f478ef5535e793b577feafa55d444737383821ebf90d71f0839ebf43",
+  "library_commit": "daa18679101ecfb0467707a17bad1e3c29688d05",
+  "consumer": "verification/Batch39Consumer.lean",
+  "source_version": "1802.00401v1",
+  "dimensions": {
+    "math": {
+      "target": "When a randomized sequence is measured multiple times, the likelihood depends on the survival distribution beyond its first moment. The paper uses priors, tying functions and distributions to estimate gate fidelities and studies the information provided by different shot and sequence allocations.",
+      "boundary": "§4, Eqs. (7)–(9), likelihood for a random circuit measured twice. The finite survival-distribution average of the conditional two-shot one-success probability is twice the first-minus-second moment. For normalized finite weights the difference between shared-sequence and independent-sequence double success is the exact centered variance. Hierarchical inference, RB experiments and resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.BayesianRb18.one_of_two_likelihood": {
+              "coverage": "restricted",
+              "note": "The finite survival-distribution average of the conditional two-shot one-success probability is twice the first-minus-second moment."
+            },
+            "QatlibQuantumCircuits.BayesianRb18.repeated_success_gap": {
+              "coverage": "restricted",
+              "note": "For normalized finite weights the difference between shared-sequence and independent-sequence double success is the exact centered variance."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper uses priors, tying functions and distributions to estimate gate fidelities and studies the information provided by different shot and sequence allocations.",
+      "boundary": "Hierarchical inference, RB experiments and resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The paper uses priors, tying functions and distributions to estimate gate fidelities and studies the information provided by different shot and sequence allocations.",
+      "boundary": "Hierarchical inference, RB experiments and resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "When a randomized sequence is measured multiple times, the likelihood depends on the survival distribution beyond its first moment. The paper uses priors, tying functions and distributions to estimate gate fidelities and studies the information provided by different shot and sequence allocations.",
+      "boundary": "§4, Eqs. (7)–(9), likelihood for a random circuit measured twice. The finite survival-distribution average of the conditional two-shot one-success probability is twice the first-minus-second moment. For normalized finite weights the difference between shared-sequence and independent-sequence double success is the exact centered variance. Hierarchical inference, RB experiments and resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.BayesianRb18.one_of_two_likelihood": {
+              "coverage": "restricted",
+              "note": "The finite survival-distribution average of the conditional two-shot one-success probability is twice the first-minus-second moment."
+            },
+            "QatlibQuantumCircuits.BayesianRb18.repeated_success_gap": {
+              "coverage": "restricted",
+              "note": "For normalized finite weights the difference between shared-sequence and independent-sequence double success is the exact centered variance."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

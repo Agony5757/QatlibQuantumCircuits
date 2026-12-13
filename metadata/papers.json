@@ -54,6 +54,31 @@
     "title": "Efficient quantum gate decomposition via adaptive circuit compression",
     "year": "2022"
   },
+  "AdaptiveQprc23": {
+    "arxiv_id": "2312.14139",
+    "authors": [
+      "Akel Hashim",
+      "Arnaud Carignan-Dugas",
+      "Larry Chen",
+      "Christian Juenger",
+      "Neelay Fruitwala",
+      "Yilun Xu",
+      "Gang Huang",
+      "Joel J. Wallman",
+      "Irfan Siddiqi"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/prxquantum.6.010307",
+    "file": "metadata/papers/AdaptiveQprc23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.AdaptiveQprc23.OneBitInverse"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Quasi-Probabilistic Readout Correction of Mid-Circuit Measurements for Adaptive Feedback via Measurement Randomized Compiling",
+    "year": "2023"
+  },
   "AdvEquiv21": {
     "arxiv_id": "2004.08420",
     "authors": [
@@ -336,6 +361,26 @@
     "title": "Verification of Quantum Circuits through Discrete-Time Barrier Certificates",
     "year": "2024"
   },
+  "BayesianRb18": {
+    "arxiv_id": "1802.00401",
+    "authors": [
+      "Ian Hincks",
+      "Joel J. Wallman",
+      "Chris Ferrie",
+      "Chris Granade",
+      "David G. Cory"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/BayesianRb18.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.BayesianRb18.TwoShotLikelihood"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Bayesian Inference for Randomized Benchmarking Protocols",
+    "year": "2018"
+  },
   "BeamSynth26": {
     "arxiv_id": "2602.15146",
     "authors": [
@@ -521,6 +566,25 @@
     "theorems": 1,
     "title": "Solovay-Kitaev Decomposition Strategy for Single-Qubit Channels",
     "year": "2013"
+  },
+  "CharGates11": {
+    "arxiv_id": "1109.6887",
+    "authors": [
+      "Easwar Magesan",
+      "Jay M. Gambetta",
+      "Joseph Emerson"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.85.042311",
+    "file": "metadata/papers/CharGates11.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CharGates11.PrefixCoordinates"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Characterizing Quantum Gates via Randomized Benchmarking",
+    "year": "2011"
   },
   "CharRb19": {
     "arxiv_id": "1806.02048",
@@ -2042,6 +2106,27 @@
     "title": "Approaching the theoretical limit in quantum gate decomposition",
     "year": "2022"
   },
+  "GaugeRb17": {
+    "arxiv_id": "1702.01853",
+    "authors": [
+      "Timothy Proctor",
+      "Kenneth Rudinger",
+      "Kevin Young",
+      "Mohan Sarovar",
+      "Robin Blume-Kohout"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physrevlett.119.130502",
+    "file": "metadata/papers/GaugeRb17.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.GaugeRb17.DepolarizingContrast"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "What randomized benchmarking actually measures",
+    "year": "2017"
+  },
   "GeneralRb20": {
     "arxiv_id": "2010.07974",
     "authors": [
@@ -2260,6 +2345,28 @@
     "title": "Towards Equivalence Checking of Classical Circuits Using Quantum Computing",
     "year": "2024"
   },
+  "GroverRc25": {
+    "arxiv_id": "2503.05344",
+    "authors": [
+      "Masatoshi Ishii",
+      "Hammam Qassim",
+      "Tomochika Kurita",
+      "Joseph Emerson",
+      "Kazunori Maruyama",
+      "Hirotaka Oshima",
+      "Shintaro Sato"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/GroverRc25.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.GroverRc25.MixtureDistance"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Implementation and verification of coherent error suppression using randomized compiling for Grover's algorithm on a trapped-ion device",
+    "year": "2025"
+  },
   "HOpt23": {
     "arxiv_id": "2302.07040",
     "authors": [
@@ -2453,6 +2560,24 @@
     "supplemental_results": 0,
     "theorems": 2,
     "title": "Randomized benchmarking for individual quantum gates",
+    "year": "2018"
+  },
+  "InfidelityRb18": {
+    "arxiv_id": "1805.10622",
+    "authors": [
+      "Jiaan Qi",
+      "Hui Khoon Ng"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1142/s021974991950031x",
+    "file": "metadata/papers/InfidelityRb18.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.InfidelityRb18.RankOneBounds"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Comparing randomized benchmarking figure with average infidelity of quantum gate-set",
     "year": "2018"
   },
   "InvFreeSk21": {
@@ -3577,6 +3702,26 @@
     "title": "Partial randomized benchmarking",
     "year": "2022"
   },
+  "PassiveBoson24": {
+    "arxiv_id": "2408.11111",
+    "authors": [
+      "Mirko Arienzo",
+      "Dmitry Grinko",
+      "Martin Kliesch",
+      "Markus Heinrich"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/prxquantum.6.020305",
+    "file": "metadata/papers/PassiveBoson24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.PassiveBoson24.FockDimension"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Bosonic randomized benchmarking with passive transformations",
+    "year": "2024"
+  },
   "PathEquiv24": {
     "arxiv_id": "2411.12297",
     "authors": [
@@ -3597,6 +3742,27 @@
     "theorems": 2,
     "title": "Quantum Indistinguishable Obfuscation via Quantum Circuit Equivalence",
     "year": "2024"
+  },
+  "PauliCorr26": {
+    "arxiv_id": "2603.12054",
+    "authors": [
+      "Antoine Brillant",
+      "Rohan N Rajmohan",
+      "Peter Groszkowski",
+      "Alireza Seif",
+      "Jens Koch",
+      "Aashish Clerk"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/PauliCorr26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.PauliCorr26.TwoLayerEigenvalue"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Noise Correlations as a Resource in Pauli-Twirled Circuits",
+    "year": "2026"
   },
   "Perceptron22": {
     "arxiv_id": "2209.09496",

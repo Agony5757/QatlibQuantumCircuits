@@ -1,0 +1,117 @@
+{
+  "id": "AdaptiveQprc23",
+  "cite_key": "AdaptiveQprc23",
+  "title": "Quasi-Probabilistic Readout Correction of Mid-Circuit Measurements for Adaptive Feedback via Measurement Randomized Compiling",
+  "authors": [
+    "Akel Hashim",
+    "Arnaud Carignan-Dugas",
+    "Larry Chen",
+    "Christian Juenger",
+    "Neelay Fruitwala",
+    "Yilun Xu",
+    "Gang Huang",
+    "Joel J. Wallman",
+    "Irfan Siddiqi"
+  ],
+  "year": "2023",
+  "arxiv_id": "2312.14139",
+  "doi": "10.1103/prxquantum.6.010307",
+  "summary": "Uses measurement randomized compiling and quasi-probabilities for readout and adaptive feedback.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2312.14139v5",
+    "version": "v5",
+    "sha256": "c90f8409c6e76a1b971c379edbf9cdc46e0014db6aff16f2cc47ee35678b8f63"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III, Eqs. (9)–(11), one-bit XOR readout inversion",
+      "statement": "The noisy distribution is an XOR convolution and corrections apply an inverse quasi-probability kernel.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Multi-bit inverse, adaptive feedback and sampling",
+      "statement": "The protocol estimates, approximately inverts and samples more general readout kernels and demonstrates them in dynamic circuits.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.AdaptiveQprc23.correct_readout",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact specialization of the source's first-order kernel inverts one-bit readout when its contrast is nonzero."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.AdaptiveQprc23.balanced_readout",
+      "claims": [
+        "c001"
+      ],
+      "note": "At zero contrast both noisy outputs contain half the same input sum, so input differences are lost."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The noisy distribution is an XOR convolution and corrections apply an inverse quasi-probability kernel. The protocol estimates, approximately inverts and samples more general readout kernels and demonstrates them in dynamic circuits.",
+      "boundary": "§III, Eqs. (9)–(11), one-bit XOR readout inversion. The exact specialization of the source's first-order kernel inverts one-bit readout when its contrast is nonzero. At zero contrast both noisy outputs contain half the same input sum, so input differences are lost. Multi-bit inverse, adaptive feedback and sampling. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AdaptiveQprc23.balanced_readout",
+          "coverage": "restricted",
+          "note": "At zero contrast both noisy outputs contain half the same input sum, so input differences are lost."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AdaptiveQprc23.correct_readout",
+          "coverage": "restricted",
+          "note": "The exact specialization of the source's first-order kernel inverts one-bit readout when its contrast is nonzero."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The protocol estimates, approximately inverts and samples more general readout kernels and demonstrates them in dynamic circuits.",
+      "boundary": "Multi-bit inverse, adaptive feedback and sampling. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The noisy distribution is an XOR convolution and corrections apply an inverse quasi-probability kernel. The protocol estimates, approximately inverts and samples more general readout kernels and demonstrates them in dynamic circuits.",
+      "boundary": "§III, Eqs. (9)–(11), one-bit XOR readout inversion. The exact specialization of the source's first-order kernel inverts one-bit readout when its contrast is nonzero. At zero contrast both noisy outputs contain half the same input sum, so input differences are lost. Multi-bit inverse, adaptive feedback and sampling. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AdaptiveQprc23.balanced_readout",
+          "coverage": "restricted",
+          "note": "At zero contrast both noisy outputs contain half the same input sum, so input differences are lost."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AdaptiveQprc23.correct_readout",
+          "coverage": "restricted",
+          "note": "The exact specialization of the source's first-order kernel inverts one-bit readout when its contrast is nonzero."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The protocol estimates, approximately inverts and samples more general readout kernels and demonstrates them in dynamic circuits.",
+      "boundary": "Multi-bit inverse, adaptive feedback and sampling. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "daa18679101ecfb0467707a17bad1e3c29688d05"
+  }
+}

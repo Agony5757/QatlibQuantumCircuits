@@ -1,0 +1,89 @@
+{
+  "paper_id": "GaugeRb17",
+  "source_sha256": "cec41ad70840dafb59292f762511fb784f26d2e100516c4507fb0ed3e9f8da7b",
+  "library_commit": "daa18679101ecfb0467707a17bad1e3c29688d05",
+  "consumer": "verification/Batch39Consumer.lean",
+  "source_version": "1702.01853v4",
+  "dimensions": {
+    "math": {
+      "target": "The appendix gives an average-infidelity formula under an invertible Pauli scaling and claims strict decrease at nonidentity depolarizing rates. The source studies the dominant transfer eigenvalue, small-error behavior, CPTP constraints and finite-sequence experiments.",
+      "boundary": "Appendix, allowed depolarizing parameter and Eqs. (20)–(24). For any nonzero real frame scale the scalar formula gives the exact difference as the depolarizing rate times a square divided by six times the scale. For a positive nonidentity scale the strict decrease holds exactly for a positive depolarizing rate. Full depolarization is in the source's stated range and makes both infidelities equal for every scale. Main text and appendix, operational RB decay and complete positivity. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GaugeRb17.infidelity_gap": {
+              "coverage": "restricted",
+              "note": "For any nonzero real frame scale the scalar formula gives the exact difference as the depolarizing rate times a square divided by six times the scale."
+            },
+            "QatlibQuantumCircuits.GaugeRb17.strict_decrease_iff": {
+              "coverage": "restricted",
+              "note": "For a positive nonidentity scale the strict decrease holds exactly for a positive depolarizing rate."
+            },
+            "QatlibQuantumCircuits.GaugeRb17.zero_rate_equal": {
+              "coverage": "restricted",
+              "note": "Full depolarization is in the source's stated range and makes both infidelities equal for every scale."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source studies the dominant transfer eigenvalue, small-error behavior, CPTP constraints and finite-sequence experiments.",
+      "boundary": "Main text and appendix, operational RB decay and complete positivity. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The appendix gives an average-infidelity formula under an invertible Pauli scaling and claims strict decrease at nonidentity depolarizing rates. The source studies the dominant transfer eigenvalue, small-error behavior, CPTP constraints and finite-sequence experiments.",
+      "boundary": "Appendix, allowed depolarizing parameter and Eqs. (20)–(24). For any nonzero real frame scale the scalar formula gives the exact difference as the depolarizing rate times a square divided by six times the scale. For a positive nonidentity scale the strict decrease holds exactly for a positive depolarizing rate. Full depolarization is in the source's stated range and makes both infidelities equal for every scale. Main text and appendix, operational RB decay and complete positivity. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.GaugeRb17.infidelity_gap": {
+              "coverage": "restricted",
+              "note": "For any nonzero real frame scale the scalar formula gives the exact difference as the depolarizing rate times a square divided by six times the scale."
+            },
+            "QatlibQuantumCircuits.GaugeRb17.strict_decrease_iff": {
+              "coverage": "restricted",
+              "note": "For a positive nonidentity scale the strict decrease holds exactly for a positive depolarizing rate."
+            },
+            "QatlibQuantumCircuits.GaugeRb17.zero_rate_equal": {
+              "coverage": "restricted",
+              "note": "Full depolarization is in the source's stated range and makes both infidelities equal for every scale."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source studies the dominant transfer eigenvalue, small-error behavior, CPTP constraints and finite-sequence experiments.",
+      "boundary": "Main text and appendix, operational RB decay and complete positivity. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

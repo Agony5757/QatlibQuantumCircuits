@@ -95,6 +95,38 @@
     "statement": "theorem frobeniusFidelity_le : ∀ (dimension : ℝ) (overlap : ℂ),\n  0 < dimension →\n    QatlibQuantumCircuits.AdaptiveComp22.frobeniusFidelity dimension overlap ≤\n      QatlibQuantumCircuits.AdaptiveComp22.averageFidelity dimension overlap",
     "statement_sha256": "5851d9b3cb6402e3e1162632380f06c95b0731ba40c3c69132f74abb62657283"
   },
+  "QatlibQuantumCircuits.AdaptiveQprc23.balanced_readout": {
+    "file": "QatlibQuantumCircuits/Papers/AdaptiveQprc23/OneBitInverse.lean",
+    "module": "QatlibQuantumCircuits.Papers.AdaptiveQprc23.OneBitInverse",
+    "note": "Balanced bit noise erases the distinction between the two inputs.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AdaptiveQprc23"
+      }
+    ],
+    "statement": "theorem balanced_readout : ∀ (a b : ℝ), QatlibQuantumCircuits.AdaptiveQprc23.xorMix (1 / 2, 1 / 2) (a, b) = ((a + b) / 2, (a + b) / 2)",
+    "statement_sha256": "ebf4854516aa370aa011d49a9ebebc74a361e73dc6b19a1f74267bfc2803621a"
+  },
+  "QatlibQuantumCircuits.AdaptiveQprc23.correct_readout": {
+    "file": "QatlibQuantumCircuits/Papers/AdaptiveQprc23/OneBitInverse.lean",
+    "module": "QatlibQuantumCircuits.Papers.AdaptiveQprc23.OneBitInverse",
+    "note": "In one bit, the kernel exactly recovers both original coordinates\nwhen the readout has nonzero bit contrast.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AdaptiveQprc23"
+      }
+    ],
+    "statement": "theorem correct_readout : ∀ (p a b : ℝ),\n  2 * p - 1 ≠ 0 →\n    QatlibQuantumCircuits.AdaptiveQprc23.xorMix (QatlibQuantumCircuits.AdaptiveQprc23.correction p)\n        (QatlibQuantumCircuits.AdaptiveQprc23.xorMix (p, 1 - p) (a, b)) =\n      (a, b)",
+    "statement_sha256": "29437ed41d8e855540303e95d3316f3c62eb248927fc143feb975bddda19a7ab"
+  },
   "QatlibQuantumCircuits.AdvEquiv21.adjoint_miter_iff": {
     "file": "QatlibQuantumCircuits/Papers/AdvEquiv21/UnitaryMiter.lean",
     "module": "QatlibQuantumCircuits.Papers.AdvEquiv21.UnitaryMiter",
@@ -495,6 +527,38 @@
     "statement": "theorem hybrid_barrier_safe : ∀ {State : Type u_1} (step : ℕ → State → State) (trace : ℕ → State),\n  (∀ (t : ℕ), trace (t + 1) = step t (trace t)) →\n    ∀ (isUnsafe : State → Prop) (barrier : ℕ → State → ℝ) (k : ℕ),\n      0 < k →\n        ∀ (ε γ d : ℝ),\n          0 ≤ ε →\n            0 ≤ γ →\n              ↑k * (ε + γ) < d →\n                barrier 0 (trace 0) ≤ 0 →\n                  (∀ (t : ℕ) (z : State), isUnsafe z → d ≤ barrier t z) →\n                    (∀ (t : ℕ) (z : State), barrier t (step t z) - barrier t z ≤ ε) →\n                      (∀ (t : ℕ) (z : State), barrier (t + 1) z - barrier t z ≤ γ) →\n                        (∀ (q : ℕ), barrier (k * (q + 1)) (trace (k * (q + 1))) ≤ barrier (k * q) (trace (k * q))) →\n                          ∀ (t : ℕ), ¬isUnsafe (trace t)",
     "statement_sha256": "f533b35475aaeac69a23da7237b19424c228b2506271987d9237c61605232db5"
   },
+  "QatlibQuantumCircuits.BayesianRb18.one_of_two_likelihood": {
+    "file": "QatlibQuantumCircuits/Papers/BayesianRb18/TwoShotLikelihood.lean",
+    "module": "QatlibQuantumCircuits.Papers.BayesianRb18.TwoShotLikelihood",
+    "note": "The two-shot likelihood of one success is twice the difference between\nthe first and second moments of the randomized circuit survival.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BayesianRb18"
+      }
+    ],
+    "statement": "theorem one_of_two_likelihood : ∀ {S : Type u_1} [inst : Fintype S] (w q : S → ℝ),\n  ∑ s, w s * (2 * q s * (1 - q s)) = 2 * (∑ s, w s * q s - ∑ s, w s * q s ^ 2)",
+    "statement_sha256": "39c3576b21e61c96b4d8f0ed4ed363a34879727d18d44c1b93d7fddbbdebfc9d"
+  },
+  "QatlibQuantumCircuits.BayesianRb18.repeated_success_gap": {
+    "file": "QatlibQuantumCircuits/Papers/BayesianRb18/TwoShotLikelihood.lean",
+    "module": "QatlibQuantumCircuits.Papers.BayesianRb18.TwoShotLikelihood",
+    "note": "The difference between two successes for a shared randomized circuit\nand for independent circuits is precisely its survival variance.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BayesianRb18"
+      }
+    ],
+    "statement": "theorem repeated_success_gap : ∀ {S : Type u_1} [inst : Fintype S] (w q : S → ℝ),\n  ∑ s, w s = 1 → ∑ s, w s * q s ^ 2 - (∑ s, w s * q s) ^ 2 = ∑ s, w s * (q s - ∑ t, w t * q t) ^ 2",
+    "statement_sha256": "3694e116cfa68d2be1ce11bf4b4f284201e9acbac41561d5b5ef30fe32b8a302"
+  },
   "QatlibQuantumCircuits.BeamSynth26.completes_iff": {
     "file": "QatlibQuantumCircuits/Papers/BeamSynth26/SuffixLength.lean",
     "module": "QatlibQuantumCircuits.Papers.BeamSynth26.SuffixLength",
@@ -804,6 +868,38 @@
     ],
     "statement": "theorem conjugation_error_le : ∀ {A : Type u_1} [inst : NormedRing A] [inst_1 : StarRing A] [NormedStarGroup A] (u v state : A),\n  ‖u‖ ≤ 1 → ‖v‖ ≤ 1 → ‖state‖ ≤ 1 → ‖u * state * star u - v * state * star v‖ ≤ 2 * ‖u - v‖",
     "statement_sha256": "d19f658ac24e8279e34ae45f61bc1a7fa195dd4afa5ade460078d35986fd68f1"
+  },
+  "QatlibQuantumCircuits.CharGates11.increments_prefixes": {
+    "file": "QatlibQuantumCircuits/Papers/CharGates11/PrefixCoordinates.lean",
+    "module": "QatlibQuantumCircuits.Papers.CharGates11.PrefixCoordinates",
+    "note": "Every finite word is recovered exactly from its prefix labels.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CharGates11"
+      }
+    ],
+    "statement": "theorem increments_prefixes : ∀ {G : Type u_1} [inst : Group G] (prior : G) (gates : List G),\n  QatlibQuantumCircuits.CharGates11.increments prior (QatlibQuantumCircuits.CharGates11.prefixes prior gates) = gates",
+    "statement_sha256": "c1445a8da2c3a77b19e45ae9ac857397804e072714d17b3ca34253d7eaf8f31b"
+  },
+  "QatlibQuantumCircuits.CharGates11.prefixes_increments": {
+    "file": "QatlibQuantumCircuits/Papers/CharGates11/PrefixCoordinates.lean",
+    "module": "QatlibQuantumCircuits.Papers.CharGates11.PrefixCoordinates",
+    "note": "All finite prefix labels are possible, giving the reverse direction\nof the reindexing used in the exact finite average.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CharGates11"
+      }
+    ],
+    "statement": "theorem prefixes_increments : ∀ {G : Type u_1} [inst : Group G] (prior : G) (labels : List G),\n  QatlibQuantumCircuits.CharGates11.prefixes prior (QatlibQuantumCircuits.CharGates11.increments prior labels) = labels",
+    "statement_sha256": "1ae47c3d0e285914c5e1c70beea16449495c77e7b8da4bb6dbcfe1da830afaa1"
   },
   "QatlibQuantumCircuits.CharRb19.sector_trace_sum": {
     "file": "QatlibQuantumCircuits/Papers/CharRb19/WeightedTrace.lean",
@@ -3134,6 +3230,54 @@
     "statement": "theorem scalar_blocks_zero_defect : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (unitary : Matrix ι ι ℂ),\n  unitary * unitary.conjTranspose = 1 →\n    ∀ (a b : ℂ) (first : ι),\n      have cross := a • unitary * (b • unitary).conjTranspose;\n      cross - cross first first • 1 = 0",
     "statement_sha256": "b99664beccb714548934483a2f28eea35656e41e77a72139802874b12052f05d"
   },
+  "QatlibQuantumCircuits.GaugeRb17.infidelity_gap": {
+    "file": "QatlibQuantumCircuits/Papers/GaugeRb17/DepolarizingContrast.lean",
+    "module": "QatlibQuantumCircuits.Papers.GaugeRb17.DepolarizingContrast",
+    "note": "The exact change relative to the identity scaling separates the\ndepolarization rate from the square of the frame change.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GaugeRb17"
+      }
+    ],
+    "statement": "theorem infidelity_gap : ∀ (rate scale : ℝ),\n  scale ≠ 0 →\n    QatlibQuantumCircuits.GaugeRb17.scaledInfidelity rate 1 -\n        QatlibQuantumCircuits.GaugeRb17.scaledInfidelity rate scale =\n      rate * (scale - 1) ^ 2 / (6 * scale)",
+    "statement_sha256": "e5dc473528d6a380f18c3fc6c8b546bc67243da1d366213dfe1e7a3d56ed96ce"
+  },
+  "QatlibQuantumCircuits.GaugeRb17.strict_decrease_iff": {
+    "file": "QatlibQuantumCircuits/Papers/GaugeRb17/DepolarizingContrast.lean",
+    "module": "QatlibQuantumCircuits.Papers.GaugeRb17.DepolarizingContrast",
+    "note": "The strict decrease for a nontrivial positive scaling holds exactly\nwhen the depolarization rate is positive.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GaugeRb17"
+      }
+    ],
+    "statement": "theorem strict_decrease_iff : ∀ (rate scale : ℝ),\n  0 < scale →\n    scale ≠ 1 →\n      (QatlibQuantumCircuits.GaugeRb17.scaledInfidelity rate scale <\n          QatlibQuantumCircuits.GaugeRb17.scaledInfidelity rate 1 ↔\n        0 < rate)",
+    "statement_sha256": "993917c607445181ba277b72819ef09ca1a45e9f4c8f933ba387ce80b031ec14"
+  },
+  "QatlibQuantumCircuits.GaugeRb17.zero_rate_equal": {
+    "file": "QatlibQuantumCircuits/Papers/GaugeRb17/DepolarizingContrast.lean",
+    "module": "QatlibQuantumCircuits.Papers.GaugeRb17.DepolarizingContrast",
+    "note": "At allowed rate zero the rescaling cannot produce a strict decrease.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GaugeRb17"
+      }
+    ],
+    "statement": "theorem zero_rate_equal : ∀ (scale : ℝ),\n  QatlibQuantumCircuits.GaugeRb17.scaledInfidelity 0 scale = QatlibQuantumCircuits.GaugeRb17.scaledInfidelity 0 1",
+    "statement_sha256": "ba441747f896e6812b5eaa1ee859eddfc3c3d8b5cbb733206c8a8ac616d96bdf"
+  },
   "QatlibQuantumCircuits.GeneralRb20.isolate_first_mode": {
     "file": "QatlibQuantumCircuits/Papers/GeneralRb20/ScalarModes.lean",
     "module": "QatlibQuantumCircuits.Papers.GeneralRb20.ScalarModes",
@@ -3518,6 +3662,22 @@
     "statement": "theorem miter_true_iff : ∀ {Input : Type u_1} {Output : Type u_2} [inst : Fintype Output] (left right : Input → Output → Bool) (x : Input),\n  QatlibQuantumCircuits.GroverEquiv24.miter left right x = true ↔ ∃ wire, left x wire ≠ right x wire",
     "statement_sha256": "66bd1f2c36d9f81e7e63d26bdd149c93443d834a68f4761fd1714fe886c7392a"
   },
+  "QatlibQuantumCircuits.GroverRc25.mixture_variation_le": {
+    "file": "QatlibQuantumCircuits/Papers/GroverRc25/MixtureDistance.lean",
+    "module": "QatlibQuantumCircuits.Papers.GroverRc25.MixtureDistance",
+    "note": "Averaging randomized output distributions cannot increase their average\ntotal variation from a common ideal output.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GroverRc25"
+      }
+    ],
+    "statement": "theorem mixture_variation_le : ∀ {X : Type u_1} {S : Type u_2} [inst : Fintype X] [inst_1 : Fintype S] (w : S → ℝ) (p : S → X → ℝ) (q : X → ℝ),\n  (∀ (s : S), 0 ≤ w s) →\n    ∑ s, w s = 1 →\n      QatlibQuantumCircuits.GroverRc25.variation (fun x => ∑ s, w s * p s x) q ≤\n        ∑ s, w s * QatlibQuantumCircuits.GroverRc25.variation (p s) q",
+    "statement_sha256": "c8d5982f930a28182287b12854336e24e45a49eb5121618a03f69874b944e472"
+  },
   "QatlibQuantumCircuits.HOpt23.count_eq_initial_rank": {
     "file": "QatlibQuantumCircuits/Papers/HOpt23/RankTelescope.lean",
     "module": "QatlibQuantumCircuits.Papers.HOpt23.RankTelescope",
@@ -3821,6 +3981,38 @@
     ],
     "statement": "theorem isolate_decay : ∀ (phase decay : ℂ), star phase * phase = 1 → star phase * (phase * decay) = decay",
     "statement_sha256": "992939b1731f6fb13262f90578a11a5412bbf3448a0250711b7e63a25427d016"
+  },
+  "QatlibQuantumCircuits.InfidelityRb18.fidelity_upper": {
+    "file": "QatlibQuantumCircuits/Papers/InfidelityRb18/RankOneBounds.lean",
+    "module": "QatlibQuantumCircuits.Papers.InfidelityRb18.RankOneBounds",
+    "note": "A unit overlap pair and a projected unit vector give the upper\nRayleigh bound on the normalized fidelity factor.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "InfidelityRb18"
+      }
+    ],
+    "statement": "theorem fidelity_upper : ∀ (β s x y : ℝ),\n  0 ≤ β →\n    s ^ 2 = 1 - β ^ 2 → x ^ 2 + y ^ 2 ≤ 1 → QatlibQuantumCircuits.InfidelityRb18.fidelityFactor β s x y ≤ (1 + β) / 2",
+    "statement_sha256": "b87d5ef788c6012a388e6e1e9c76232886c6e86426c0a01744a1445d3d7857bc"
+  },
+  "QatlibQuantumCircuits.InfidelityRb18.opposite_comparisons": {
+    "file": "QatlibQuantumCircuits/Papers/InfidelityRb18/RankOneBounds.lean",
+    "module": "QatlibQuantumCircuits.Papers.InfidelityRb18.RankOneBounds",
+    "note": "Keeping the same normalized decay rate can allow fidelity factors\nstrictly above and strictly below it in the two-coordinate model.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "InfidelityRb18"
+      }
+    ],
+    "statement": "theorem opposite_comparisons : QatlibQuantumCircuits.InfidelityRb18.fidelityFactor (3 / 5) (4 / 5) 0 1 < 3 / 5 ∧\n  3 / 5 < QatlibQuantumCircuits.InfidelityRb18.fidelityFactor (3 / 5) (4 / 5) (4 / 5) (3 / 5)",
+    "statement_sha256": "8f5746472cbc747d6887560a4ea4116ff3836f78c21e9d3c947892ece4079862"
   },
   "QatlibQuantumCircuits.InvFreeSk21.pauli_twirl": {
     "file": "QatlibQuantumCircuits/Papers/InvFreeSk21/PauliTwirl.lean",
@@ -5806,6 +5998,38 @@
     "statement": "theorem uniform_mode : ∀ (m₁ m₂ : ℝ), (QatlibQuantumCircuits.PartialRb22.iteration m₁ m₂).mulVec ![1, 1, 1] = ![1, 1, 1]",
     "statement_sha256": "eee6e65b7d18d16b647c64fd38af9f3049d3de7af8352a0d78ef480267d65aaf"
   },
+  "QatlibQuantumCircuits.PassiveBoson24.occupation_count": {
+    "file": "QatlibQuantumCircuits/Papers/PassiveBoson24/FockDimension.lean",
+    "module": "QatlibQuantumCircuits.Papers.PassiveBoson24.FockDimension",
+    "note": "Counting the occupation basis gives the fixed-number Fock dimension.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PassiveBoson24"
+      }
+    ],
+    "statement": "theorem occupation_count : ∀ (m n : ℕ), Fintype.card (QatlibQuantumCircuits.PassiveBoson24.Occupations m n) = (n + m - 1).choose n",
+    "statement_sha256": "8efd82161c37db579aba142cec35702cff2f39ccb5936512437dc5df1814b435"
+  },
+  "QatlibQuantumCircuits.PassiveBoson24.occupation_pascal": {
+    "file": "QatlibQuantumCircuits/Papers/PassiveBoson24/FockDimension.lean",
+    "module": "QatlibQuantumCircuits.Papers.PassiveBoson24.FockDimension",
+    "note": "Increasing the modes at positive particle count gives Pascal's\nrecurrence for the fixed-number basis size.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PassiveBoson24"
+      }
+    ],
+    "statement": "theorem occupation_pascal : ∀ (m n : ℕ),\n  Fintype.card (QatlibQuantumCircuits.PassiveBoson24.Occupations (m + 2) (n + 1)) =\n    Fintype.card (QatlibQuantumCircuits.PassiveBoson24.Occupations (m + 1) (n + 1)) +\n      Fintype.card (QatlibQuantumCircuits.PassiveBoson24.Occupations (m + 2) n)",
+    "statement_sha256": "c134a920185b7007f6e6994b75927ad33ca1d55ea0cc3abb42f6fe416aa52fc7"
+  },
   "QatlibQuantumCircuits.PathEquiv24.contextual_amplitudes_equal": {
     "file": "QatlibQuantumCircuits/Papers/PathEquiv24/SubpathRegroup.lean",
     "module": "QatlibQuantumCircuits.Papers.PathEquiv24.SubpathRegroup",
@@ -5837,6 +6061,38 @@
     ],
     "statement": "theorem continue_subpaths : ∀ {P : Type u_1} {Y : Type u_2} [inst : Fintype P] [inst_1 : Fintype Y] [inst_2 : DecidableEq Y] (output : P → Y)\n  (weight : P → ℂ) (continuation : Y → ℂ),\n  ∑ label, continuation label * QatlibQuantumCircuits.PathEquiv24.subpathAmplitude output weight label =\n    ∑ p, continuation (output p) * weight p",
     "statement_sha256": "eabd5b43aabb596b9091d448b0075701331cbee3c9271dc69edee0a87760d5f1"
+  },
+  "QatlibQuantumCircuits.PauliCorr26.factor_eq": {
+    "file": "QatlibQuantumCircuits/Papers/PauliCorr26/TwoLayerEigenvalue.lean",
+    "module": "QatlibQuantumCircuits.Papers.PauliCorr26.TwoLayerEigenvalue",
+    "note": "Commuting and anticommuting components have exactly the eigenvalues\nused in the product formula.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PauliCorr26"
+      }
+    ],
+    "statement": "theorem factor_eq : ∀ (anticommutes : Bool) (θ : ℝ),\n  QatlibQuantumCircuits.PauliCorr26.pauliFactor anticommutes θ = if anticommutes = true then Real.cos (2 * θ) else 1",
+    "statement_sha256": "1422baf860ec4e4e889afff4a314e93673c3a27629fb52afd29421d437cb518b"
+  },
+  "QatlibQuantumCircuits.PauliCorr26.shared_angle_gap": {
+    "file": "QatlibQuantumCircuits/Papers/PauliCorr26/TwoLayerEigenvalue.lean",
+    "module": "QatlibQuantumCircuits.Papers.PauliCorr26.TwoLayerEigenvalue",
+    "note": "With the same uniform two-point angle at both anticommuting layers, the\neigenvalue exceeds the independently averaged value by a squared contrast.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PauliCorr26"
+      }
+    ],
+    "statement": "theorem shared_angle_gap : ∀ (θ φ : ℝ),\n  (QatlibQuantumCircuits.PauliCorr26.pauliFactor true θ ^ 2 +\n          QatlibQuantumCircuits.PauliCorr26.pauliFactor true φ ^ 2) /\n        2 -\n      ((QatlibQuantumCircuits.PauliCorr26.pauliFactor true θ + QatlibQuantumCircuits.PauliCorr26.pauliFactor true φ) /\n          2) ^\n        2 =\n    (Real.cos (2 * θ) - Real.cos (2 * φ)) ^ 2 / 4",
+    "statement_sha256": "63e1319870373287df713402ea789b72b863790670b2e77965de2617aa6fe1aa"
   },
   "QatlibQuantumCircuits.Perceptron22.oracle_clean": {
     "file": "QatlibQuantumCircuits/Papers/Perceptron22/ThresholdOracle.lean",

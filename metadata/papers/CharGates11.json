@@ -1,0 +1,111 @@
+{
+  "id": "CharGates11",
+  "cite_key": "CharGates11",
+  "title": "Characterizing Quantum Gates via Randomized Benchmarking",
+  "authors": [
+    "Easwar Magesan",
+    "Jay M. Gambetta",
+    "Joseph Emerson"
+  ],
+  "year": "2011",
+  "arxiv_id": "1109.6887",
+  "doi": "10.1103/physreva.85.042311",
+  "summary": "Models randomized benchmarking with time- and gate-dependent noise and derives fitting curves.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1109.6887v2",
+    "version": "v2",
+    "sha256": "44314b1615f5b1865f92c2cd9cd7864dd2e2df97b1067fa43520653243cc58d1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (3.13)–(3.15), Clifford prefix reindexing",
+      "statement": "Finite Clifford words have equivalent prefix coordinates that can be used in the sequence average.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§III, full perturbative twirl and sampled benchmarking",
+      "statement": "The source analyzes first and higher order noise, builds fitting models and investigates the resources needed to test decay and error.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CharGates11.increments_prefixes",
+      "claims": [
+        "c001"
+      ],
+      "note": "For every finite list in any group the adjacent quotient map inverts left prefix multiplication."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CharGates11.prefixes_increments",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every finite prefix list is attained by its recovered increments, giving the reverse reindexing."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Finite Clifford words have equivalent prefix coordinates that can be used in the sequence average. The source analyzes first and higher order noise, builds fitting models and investigates the resources needed to test decay and error.",
+      "boundary": "Eqs. (3.13)–(3.15), Clifford prefix reindexing. For every finite list in any group the adjacent quotient map inverts left prefix multiplication. Every finite prefix list is attained by its recovered increments, giving the reverse reindexing. §III, full perturbative twirl and sampled benchmarking. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CharGates11.increments_prefixes",
+          "coverage": "restricted",
+          "note": "For every finite list in any group the adjacent quotient map inverts left prefix multiplication."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CharGates11.prefixes_increments",
+          "coverage": "restricted",
+          "note": "Every finite prefix list is attained by its recovered increments, giving the reverse reindexing."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source analyzes first and higher order noise, builds fitting models and investigates the resources needed to test decay and error.",
+      "boundary": "§III, full perturbative twirl and sampled benchmarking. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Finite Clifford words have equivalent prefix coordinates that can be used in the sequence average. The source analyzes first and higher order noise, builds fitting models and investigates the resources needed to test decay and error.",
+      "boundary": "Eqs. (3.13)–(3.15), Clifford prefix reindexing. For every finite list in any group the adjacent quotient map inverts left prefix multiplication. Every finite prefix list is attained by its recovered increments, giving the reverse reindexing. §III, full perturbative twirl and sampled benchmarking. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CharGates11.increments_prefixes",
+          "coverage": "restricted",
+          "note": "For every finite list in any group the adjacent quotient map inverts left prefix multiplication."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CharGates11.prefixes_increments",
+          "coverage": "restricted",
+          "note": "Every finite prefix list is attained by its recovered increments, giving the reverse reindexing."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source analyzes first and higher order noise, builds fitting models and investigates the resources needed to test decay and error.",
+      "boundary": "§III, full perturbative twirl and sampled benchmarking. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "daa18679101ecfb0467707a17bad1e3c29688d05"
+  }
+}
