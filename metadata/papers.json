@@ -843,6 +843,31 @@
     "title": "Experimental realization of the bucket-brigade quantum random access memory",
     "year": "2025"
   },
+  "Canopus26": {
+    "arxiv_id": "2511.04608",
+    "authors": [
+      "Zhaohui Yang",
+      "Kai Zhang",
+      "Xinyang Tian",
+      "Xiangyu Ren",
+      "Yingjian Liu",
+      "Yunfeng Li",
+      "Dawei Ding",
+      "Jianxin Chen",
+      "Yuan Xie"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1109/isca66397.2026.00162",
+    "file": "metadata/papers/Canopus26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.Canopus26.WireCost"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Unifying Qubit Routing Across Diverse Quantum ISAs via Canonical Representation",
+    "year": "2026"
+  },
   "CartanQsd08": {
     "arxiv_id": "0806.4015",
     "authors": [
@@ -1557,6 +1582,25 @@
     "theorems": 2,
     "title": "Simulated Randomized Benchmarking of a Dynamically Corrected Cross-Resonance Gate",
     "year": "2020"
+  },
+  "CubeSwitch07": {
+    "arxiv_id": "0706.3821",
+    "authors": [
+      "C. Facer",
+      "J. Twamley",
+      "J. D. Cresser"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/physreva.77.012334",
+    "file": "metadata/papers/CubeSwitch07.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CubeSwitch07.AntipodalTransfer"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Quantum switching networks for perfect qubit routing",
+    "year": "2007"
   },
   "CubicSk23": {
     "arxiv_id": "2306.13158",
@@ -3207,6 +3251,23 @@
     "title": "Optimal Hadamard gate count for Clifford$+T$ synthesis of Pauli rotations sequences",
     "year": "2024"
   },
+  "HeavyRouting23": {
+    "arxiv_id": "2306.05385",
+    "authors": [
+      "Joris Kattemölle",
+      "Seenivasan Hariharan"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/HeavyRouting23.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.HeavyRouting23.RelayGate"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Line-graph qubit routing: from kagome to heavy-hex and more",
+    "year": "2023"
+  },
   "HeisenbergZx23": {
     "arxiv_id": "2301.05717",
     "authors": [
@@ -3653,6 +3714,23 @@
     "title": "Quantum adders: on the structural link between the ripple-carry and carry-lookahead techniques",
     "year": "2025"
   },
+  "LatticeDepth13": {
+    "arxiv_id": "1205.0036",
+    "authors": [
+      "David Rosenbaum"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.4230/LIPIcs.TQC.2013.294",
+    "file": "metadata/papers/LatticeDepth13.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.LatticeDepth13.LightconeBox"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Optimal Quantum Circuits for Nearest-Neighbor Architectures",
+    "year": "2013"
+  },
   "LeakageModel25": {
     "arxiv_id": "2502.00154",
     "authors": [
@@ -3746,6 +3824,25 @@
     "theorems": 2,
     "title": "Efficient Synthesis of Linear Reversible Circuits",
     "year": "2003"
+  },
+  "LinearSynth11": {
+    "arxiv_id": "1110.6412",
+    "authors": [
+      "Mehdi Saeedi",
+      "Robert Wille",
+      "Rolf Drechsler"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1007/s11128-010-0201-2",
+    "file": "metadata/papers/LinearSynth11.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.LinearSynth11.LineCost"
+    ],
+    "supplemental_results": 0,
+    "theorems": 4,
+    "title": "Synthesis of Quantum Circuits for Linear Nearest Neighbor Architectures",
+    "year": "2012"
   },
   "LocalAdder13": {
     "arxiv_id": "1304.0432",
@@ -4001,6 +4098,28 @@
     "theorems": 1,
     "title": "ZX-calculus is Complete for Finite-Dimensional Hilbert Spaces",
     "year": "2025"
+  },
+  "Mlqm24": {
+    "arxiv_id": "2412.03249",
+    "authors": [
+      "Wenjie Sun",
+      "Xiaoyu Li",
+      "Lianhui Yu",
+      "Zhigang Wang",
+      "Geng Chen",
+      "Guowu Yang"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1016/j.future.2025.107906",
+    "file": "metadata/papers/Mlqm24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.Mlqm24.RelabelBlock"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "MLQM: Machine Learning Approach for Accelerating Optimal Qubit Mapping",
+    "year": "2024"
   },
   "ModelCount24": {
     "arxiv_id": "2403.18813",
@@ -6378,6 +6497,23 @@
     "title": "Architecture-Aware Synthesis of Phase Polynomials for NISQ Devices",
     "year": "2023"
   },
+  "RoutingRl19": {
+    "arxiv_id": "1812.11619",
+    "authors": [
+      "Steven Herbert",
+      "Akash Sengupta"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/RoutingRl19.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.RoutingRl19.BellmanUpdate"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Using Reinforcement Learning to find Efficient Qubit Routing Policies for Deployment in Near-term Quantum Computers",
+    "year": "2019"
+  },
   "RydbergMemory13": {
     "arxiv_id": "1307.0963",
     "authors": [
@@ -7022,6 +7158,28 @@
     "theorems": 2,
     "title": "The ZX calculus is a language for surface code lattice surgery",
     "year": "2020"
+  },
+  "SwapLightcone24": {
+    "arxiv_id": "2402.00478",
+    "authors": [
+      "Matthew Steinberg",
+      "Medina Bandic",
+      "Sacha Szkudlarek",
+      "Carmen G. Almudever",
+      "Aritra Sarkar",
+      "Sebastian Feld"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1038/s41534-024-00909-7",
+    "file": "metadata/papers/SwapLightcone24.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SwapLightcone24.LaplacianLabels"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Lightcone Bounds for Quantum Circuit Mapping via Uncomplexity",
+    "year": "2024"
   },
   "SwapQueue21": {
     "arxiv_id": "2106.13998",

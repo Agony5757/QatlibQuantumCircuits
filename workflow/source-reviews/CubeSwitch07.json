@@ -1,0 +1,81 @@
+{
+  "paper_id": "CubeSwitch07",
+  "source_sha256": "79959a7f4b5acb80085e05388977a878dd1c91b1ba8c6decd7f63be53281b1d8",
+  "library_commit": "62345374b3e88dd19326ba3d440693a302bd5624",
+  "consumer": "verification/Batch53Consumer.lean",
+  "source_version": "0706.3821v1",
+  "dimensions": {
+    "math": {
+      "target": "At the antipodal switching point the tensor product of bit flips maps the state to the opposite vertex. The paper constructs the hypercube switching model and analyzes transport time and physical couplings.",
+      "boundary": "§III, Eqs. (3)–(4), product kernel of the antipodal permutation. Given the one-site switching kernel, the tensor product sends every input to its unique antipode with one factor minus i per coordinate. Any mismatch at an output coordinate makes its total amplitude exactly zero. Specific Hamiltonian dynamics, controllable routes and implementation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CubeSwitch07.antipodal_amplitude": {
+              "coverage": "restricted",
+              "note": "Given the one-site switching kernel, the tensor product sends every input to its unique antipode with one factor minus i per coordinate."
+            },
+            "QatlibQuantumCircuits.CubeSwitch07.off_antipodal_zero": {
+              "coverage": "restricted",
+              "note": "Any mismatch at an output coordinate makes its total amplitude exactly zero."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper constructs the hypercube switching model and analyzes transport time and physical couplings.",
+      "boundary": "Specific Hamiltonian dynamics, controllable routes and implementation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "At the antipodal switching point the tensor product of bit flips maps the state to the opposite vertex. The paper constructs the hypercube switching model and analyzes transport time and physical couplings.",
+      "boundary": "§III, Eqs. (3)–(4), product kernel of the antipodal permutation. Given the one-site switching kernel, the tensor product sends every input to its unique antipode with one factor minus i per coordinate. Any mismatch at an output coordinate makes its total amplitude exactly zero. Specific Hamiltonian dynamics, controllable routes and implementation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CubeSwitch07.antipodal_amplitude": {
+              "coverage": "restricted",
+              "note": "Given the one-site switching kernel, the tensor product sends every input to its unique antipode with one factor minus i per coordinate."
+            },
+            "QatlibQuantumCircuits.CubeSwitch07.off_antipodal_zero": {
+              "coverage": "restricted",
+              "note": "Any mismatch at an output coordinate makes its total amplitude exactly zero."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper constructs the hypercube switching model and analyzes transport time and physical couplings.",
+      "boundary": "Specific Hamiltonian dynamics, controllable routes and implementation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

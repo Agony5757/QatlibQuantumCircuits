@@ -1,0 +1,130 @@
+{
+  "id": "Canopus26",
+  "cite_key": "Canopus26",
+  "title": "Unifying Qubit Routing Across Diverse Quantum ISAs via Canonical Representation",
+  "authors": [
+    "Zhaohui Yang",
+    "Kai Zhang",
+    "Xinyang Tian",
+    "Xiangyu Ren",
+    "Yingjian Liu",
+    "Yunfeng Li",
+    "Dawei Ding",
+    "Jianxin Chen",
+    "Yuan Xie"
+  ],
+  "year": "2026",
+  "arxiv_id": "2511.04608",
+  "doi": "10.1109/isca66397.2026.00162",
+  "summary": "Uses canonical gate coordinates for routing across different instruction sets and accounts for gate duration.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2511.04608v5",
+    "version": "v5",
+    "sha256": "79878fad66f3aa222690709fa2649162411162505f8e681c41dd087285a2dd5a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III C, Algorithms 1–2, wire duration and absorption",
+      "statement": "A two-wire gate starts when both wires are available, and absorption updates the duration by the difference from the base gate cost.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Canonical invariants, commutation and full compiler evaluation",
+      "statement": "The source builds the actual synthesis and routing framework and reports its scalability and compiled performance.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.Canopus26.earliest_completion",
+      "claims": [
+        "c001"
+      ],
+      "note": "For arbitrary real durations the maximum availability gives the earliest compatible completion of a gate of fixed cost."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Canopus26.absorption_cheaper_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "The scalar mirror update wins over a separate SWAP exactly when the mirrored cost is below the sum of the original synthesis cost and separate SWAP cost."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A two-wire gate starts when both wires are available, and absorption updates the duration by the difference from the base gate cost. The source builds the actual synthesis and routing framework and reports its scalability and compiled performance.",
+      "boundary": "§III C, Algorithms 1–2, wire duration and absorption. For arbitrary real durations the maximum availability gives the earliest compatible completion of a gate of fixed cost. The scalar mirror update wins over a separate SWAP exactly when the mirrored cost is below the sum of the original synthesis cost and separate SWAP cost. Canonical invariants, commutation and full compiler evaluation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Canopus26.absorption_cheaper_iff",
+          "coverage": "restricted",
+          "note": "The scalar mirror update wins over a separate SWAP exactly when the mirrored cost is below the sum of the original synthesis cost and separate SWAP cost."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Canopus26.earliest_completion",
+          "coverage": "restricted",
+          "note": "For arbitrary real durations the maximum availability gives the earliest compatible completion of a gate of fixed cost."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source builds the actual synthesis and routing framework and reports its scalability and compiled performance.",
+      "boundary": "Canonical invariants, commutation and full compiler evaluation. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A two-wire gate starts when both wires are available, and absorption updates the duration by the difference from the base gate cost. The source builds the actual synthesis and routing framework and reports its scalability and compiled performance.",
+      "boundary": "§III C, Algorithms 1–2, wire duration and absorption. For arbitrary real durations the maximum availability gives the earliest compatible completion of a gate of fixed cost. The scalar mirror update wins over a separate SWAP exactly when the mirrored cost is below the sum of the original synthesis cost and separate SWAP cost. Canonical invariants, commutation and full compiler evaluation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Canopus26.absorption_cheaper_iff",
+          "coverage": "restricted",
+          "note": "The scalar mirror update wins over a separate SWAP exactly when the mirrored cost is below the sum of the original synthesis cost and separate SWAP cost."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Canopus26.earliest_completion",
+          "coverage": "restricted",
+          "note": "For arbitrary real durations the maximum availability gives the earliest compatible completion of a gate of fixed cost."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "A two-wire gate starts when both wires are available, and absorption updates the duration by the difference from the base gate cost. The source builds the actual synthesis and routing framework and reports its scalability and compiled performance.",
+      "boundary": "§III C, Algorithms 1–2, wire duration and absorption. For arbitrary real durations the maximum availability gives the earliest compatible completion of a gate of fixed cost. The scalar mirror update wins over a separate SWAP exactly when the mirrored cost is below the sum of the original synthesis cost and separate SWAP cost. Canonical invariants, commutation and full compiler evaluation. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Canopus26.absorption_cheaper_iff",
+          "coverage": "restricted",
+          "note": "The scalar mirror update wins over a separate SWAP exactly when the mirrored cost is below the sum of the original synthesis cost and separate SWAP cost."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Canopus26.earliest_completion",
+          "coverage": "restricted",
+          "note": "For arbitrary real durations the maximum availability gives the earliest compatible completion of a gate of fixed cost."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "62345374b3e88dd19326ba3d440693a302bd5624"
+  }
+}

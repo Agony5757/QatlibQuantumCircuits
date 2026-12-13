@@ -1317,6 +1317,38 @@
     "statement": "theorem query_twice : ∀ {A : Type u_1} (data : A → Bool) (input : A × Bool),\n  (QatlibQuantumCircuits.BucketQram25.query data) ((QatlibQuantumCircuits.BucketQram25.query data) input) = input",
     "statement_sha256": "dc8b83665628510bdad9129ea66360e58f9a83c427df945be63b12f2769a365a"
   },
+  "QatlibQuantumCircuits.Canopus26.absorption_cheaper_iff": {
+    "file": "QatlibQuantumCircuits/Papers/Canopus26/WireCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.Canopus26.WireCost",
+    "note": "The scalar mirror update wins over a separate SWAP exactly when the mirrored cost is below\nthe sum of the original synthesis cost and separate SWAP cost.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Canopus26"
+      }
+    ],
+    "statement": "theorem absorption_cheaper_iff : ∀ (wireA wireB base mirrored swap : ℝ),\n  QatlibQuantumCircuits.Canopus26.completion wireA wireB (mirrored - base) <\n      QatlibQuantumCircuits.Canopus26.completion wireA wireB swap ↔\n    mirrored < base + swap",
+    "statement_sha256": "d324f93905db9132cd5464bd8e17459b6ae01133350d787cf3604e301b55a02e"
+  },
+  "QatlibQuantumCircuits.Canopus26.earliest_completion": {
+    "file": "QatlibQuantumCircuits/Papers/Canopus26/WireCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.Canopus26.WireCost",
+    "note": "For arbitrary real durations the maximum availability gives the earliest compatible\ncompletion of a gate of fixed cost.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Canopus26"
+      }
+    ],
+    "statement": "theorem earliest_completion : ∀ (wireA wireB cost start : ℝ),\n  wireA ≤ start → wireB ≤ start → QatlibQuantumCircuits.Canopus26.completion wireA wireB cost ≤ start + cost",
+    "statement_sha256": "eff7217926902d8db0b0b9bce6a4d20cd2fcd1f25344bc4cdce9d864cfafc10b"
+  },
   "QatlibQuantumCircuits.CartanQsd08.factor_square": {
     "file": "QatlibQuantumCircuits/Papers/CartanQsd08/SquareFactor.lean",
     "module": "QatlibQuantumCircuits.Papers.CartanQsd08.SquareFactor",
@@ -2461,6 +2493,38 @@
     ],
     "statement": "theorem echo_flips_error : ∀ {A : Type u_1} [inst : Ring A] (echo ideal err : A),\n  echo * echo = 1 → echo * ideal = ideal * echo → echo * err = -(err * echo) → echo * (ideal + err) * echo = ideal - err",
     "statement_sha256": "07d37cdc880d8bf9bc990e392ac4f1bdb1d6434b4886545b77e4cf72fb6ce835"
+  },
+  "QatlibQuantumCircuits.CubeSwitch07.antipodal_amplitude": {
+    "file": "QatlibQuantumCircuits/Papers/CubeSwitch07/AntipodalTransfer.lean",
+    "module": "QatlibQuantumCircuits.Papers.CubeSwitch07.AntipodalTransfer",
+    "note": "Given the one-site switching kernel, the tensor product sends every input to its unique\nantipode with one factor minus i per coordinate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CubeSwitch07"
+      }
+    ],
+    "statement": "theorem antipodal_amplitude : ∀ (n : ℕ) (src : Fin n → Bool), (QatlibQuantumCircuits.CubeSwitch07.transfer n src fun i => !src i) = (-Complex.I) ^ n",
+    "statement_sha256": "5bb2ea4cdfaab25c63e5c3ce00ac52a5108ecf16e9430bfa7a29194173b3c97c"
+  },
+  "QatlibQuantumCircuits.CubeSwitch07.off_antipodal_zero": {
+    "file": "QatlibQuantumCircuits/Papers/CubeSwitch07/AntipodalTransfer.lean",
+    "module": "QatlibQuantumCircuits.Papers.CubeSwitch07.AntipodalTransfer",
+    "note": "Any mismatch at an output coordinate makes its total amplitude exactly zero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CubeSwitch07"
+      }
+    ],
+    "statement": "theorem off_antipodal_zero : ∀ (n : ℕ) (src dst : Fin n → Bool) (i : Fin n),\n  dst i ≠ !src i → QatlibQuantumCircuits.CubeSwitch07.transfer n src dst = 0",
+    "statement_sha256": "95faaee27e36cf1a5a0f75101b662fbec5e5946386280cb742304fbcae8b168d"
   },
   "QatlibQuantumCircuits.CubicSk23.higherCommutatorWord_length": {
     "file": "QatlibQuantumCircuits/Papers/CubicSk23/ShortCommutator.lean",
@@ -5054,6 +5118,38 @@
     "statement": "theorem rank_certificate : ∀ (rank charge : ℕ → ℕ) (steps : ℕ),\n  (∀ i < steps, rank i = charge i + rank (i + 1)) → ∑ i ∈ Finset.range steps, charge i + rank steps = rank 0",
     "statement_sha256": "36b902630834e7e4e2c387accd4cc0a3e7949aee1a5d89b325b8069c24d8f4aa"
   },
+  "QatlibQuantumCircuits.HeavyRouting23.relay_action": {
+    "file": "QatlibQuantumCircuits/Papers/HeavyRouting23/RelayGate.lean",
+    "module": "QatlibQuantumCircuits.Papers.HeavyRouting23.RelayGate",
+    "note": "For arbitrary local gate payload and arbitrary junction state, the three operations apply\nthe edge-node transform and preserve the junction.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HeavyRouting23"
+      }
+    ],
+    "statement": "theorem relay_action : ∀ {A : Type u_1} (gate : A × A → A × A) (left mid right : A),\n  QatlibQuantumCircuits.HeavyRouting23.relay gate (left, mid, right) =\n    ((gate (left, right)).1, mid, (gate (left, right)).2)",
+    "statement_sha256": "ccbcf9bf58c2a082872cb27cd19f5151d5735bd4e7391d69f66582e2740b7b4c"
+  },
+  "QatlibQuantumCircuits.HeavyRouting23.swapOverhead_exact": {
+    "file": "QatlibQuantumCircuits/Papers/HeavyRouting23/RelayGate.lean",
+    "module": "QatlibQuantumCircuits.Papers.HeavyRouting23.RelayGate",
+    "note": "Replacing each binary tag by the two-SWAP relay contributes exactly twice the binary\ninteraction count in the modeled schedule.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "HeavyRouting23"
+      }
+    ],
+    "statement": "theorem swapOverhead_exact : ∀ (gates : List Bool), QatlibQuantumCircuits.HeavyRouting23.swapOverhead gates = 2 * (List.filter id gates).length",
+    "statement_sha256": "435c92d32598b872a9d917e0976f6da760a4e94684592ed38eb55b36bf305354"
+  },
   "QatlibQuantumCircuits.HeisenbergZx23.existsUnique_terminal_descendant": {
     "file": "QatlibQuantumCircuits/Papers/HeisenbergZx23/TerminalRewrite.lean",
     "module": "QatlibQuantumCircuits.Papers.HeisenbergZx23.TerminalRewrite",
@@ -5774,6 +5870,22 @@
     "statement": "theorem restore_ladder : ∀ (previous : Bool) (wires : List (Bool × Bool)),\n  QatlibQuantumCircuits.LadderLink25.restore previous (QatlibQuantumCircuits.LadderLink25.ladder previous wires) = wires",
     "statement_sha256": "59722955fdc349096d172d10a29a1e57a2ff615a09e5e61e4f894b54c7fb9b24"
   },
+  "QatlibQuantumCircuits.LatticeDepth13.box_card_bound": {
+    "file": "QatlibQuantumCircuits/Papers/LatticeDepth13/LightconeBox.lean",
+    "module": "QatlibQuantumCircuits.Papers.LatticeDepth13.LightconeBox",
+    "note": "Injecting the finite support into a product of coordinate intervals bounds its size by the\nwidth raised to the dimension.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LatticeDepth13"
+      }
+    ],
+    "statement": "theorem box_card_bound : ∀ (dimension radius : ℕ) (center : Fin dimension → ℤ) (points : Finset (Fin dimension → ℤ)),\n  (∀ y ∈ points, ∀ (i : Fin dimension), center i - ↑radius ≤ y i) →\n    (∀ y ∈ points, ∀ (i : Fin dimension), y i ≤ center i + ↑radius) → points.card ≤ (2 * radius + 1) ^ dimension",
+    "statement_sha256": "3e8635941fb20c65519f1110cc4575df601cb31d9ccd30601fba746740b64cd1"
+  },
   "QatlibQuantumCircuits.LeakageModel25.postselected_survival": {
     "file": "QatlibQuantumCircuits/Papers/LeakageModel25/RetainedPopulation.lean",
     "module": "QatlibQuantumCircuits.Papers.LeakageModel25.RetainedPopulation",
@@ -5965,6 +6077,70 @@
     ],
     "statement": "theorem synthesize_reverse : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V))\n  (A : Matrix V V (ZMod 2)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A = 1 →\n    QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse = A",
     "statement_sha256": "7345663b4ab944fd7bef1f3fd0ac27f7aebe5dff8aaa4f0510c506fb3dadf3c0"
+  },
+  "QatlibQuantumCircuits.LinearSynth11.nearestCost_round_trip": {
+    "file": "QatlibQuantumCircuits/Papers/LinearSynth11/LineCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.LinearSynth11.LineCost",
+    "note": "Twice that count gives the reported forward-and-return scalar accounting.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LinearSynth11"
+      }
+    ],
+    "statement": "theorem nearestCost_round_trip : ∀ (control target : ℕ),\n  control < target → 2 * QatlibQuantumCircuits.LinearSynth11.nearestCost control target = 2 * (target - (control + 1))",
+    "statement_sha256": "10728a7f7661070bfa889fab9c2a7ce855d5eb04a6192e65af548fd7b121e103"
+  },
+  "QatlibQuantumCircuits.LinearSynth11.nearestCost_symm": {
+    "file": "QatlibQuantumCircuits/Papers/LinearSynth11/LineCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.LinearSynth11.LineCost",
+    "note": "The intervening-wire count is symmetric in the two distinct line indices.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LinearSynth11"
+      }
+    ],
+    "statement": "theorem nearestCost_symm : ∀ (control target : ℕ),\n  QatlibQuantumCircuits.LinearSynth11.nearestCost control target =\n    QatlibQuantumCircuits.LinearSynth11.nearestCost target control",
+    "statement_sha256": "3f2da8a573e4a99961dadd63519448017cffc0162bb3ba0ad9766f35d3a10eee"
+  },
+  "QatlibQuantumCircuits.LinearSynth11.printed_adjacent_difference": {
+    "file": "QatlibQuantumCircuits/Papers/LinearSynth11/LineCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.LinearSynth11.LineCost",
+    "note": "The printed signed expression in §2 distinguishes two orientations of the same adjacent pair.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LinearSynth11"
+      }
+    ],
+    "statement": "theorem printed_adjacent_difference : (0 - 1 - 1).natAbs = 2 ∧ (1 - 0 - 1).natAbs = 0",
+    "statement_sha256": "580d86b84242bc5683af3d5655a863194bdef5f30e49e4fc1365a73f472560b4"
+  },
+  "QatlibQuantumCircuits.LinearSynth11.zero_nearestCost_iff": {
+    "file": "QatlibQuantumCircuits/Papers/LinearSynth11/LineCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.LinearSynth11.LineCost",
+    "note": "For distinct lines, that count vanishes exactly for adjacency in either order.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LinearSynth11"
+      }
+    ],
+    "statement": "theorem zero_nearestCost_iff : ∀ (control target : ℕ),\n  control ≠ target →\n    (QatlibQuantumCircuits.LinearSynth11.nearestCost control target = 0 ↔ control + 1 = target ∨ target + 1 = control)",
+    "statement_sha256": "a3fa9a5647ea2d4988d05f76843dcce01d08c011849810b2b159357ad54ecb47"
   },
   "QatlibQuantumCircuits.LocalAdder13.savings": {
     "file": "QatlibQuantumCircuits/Papers/LocalAdder13/LeadingDepth.lean",
@@ -6477,6 +6653,38 @@
     ],
     "statement": "theorem mixed_unary_fusion : ∀ {R : Type u_1} [inst : Semiring R] (inputs middle outputs : ℕ) (first second : ℕ → R),\n  QatlibQuantumCircuits.MixedZx25.unary middle outputs second *\n      QatlibQuantumCircuits.MixedZx25.unary inputs middle first =\n    QatlibQuantumCircuits.MixedZx25.unary inputs outputs fun k => if k < middle then second k * first k else 0",
     "statement_sha256": "6a0acbf25fd56f2755599a36be4e86e34dfdf2c363b3d6e030b0252123c6187d"
+  },
+  "QatlibQuantumCircuits.Mlqm24.reindex_shared_wire": {
+    "file": "QatlibQuantumCircuits/Papers/Mlqm24/RelabelBlock.lean",
+    "module": "QatlibQuantumCircuits.Papers.Mlqm24.RelabelBlock",
+    "note": "Wire sharing of two gates is invariant under the bijection of used labels.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Mlqm24"
+      }
+    ],
+    "statement": "theorem reindex_shared_wire : ∀ {A : Type u_1} {B : Type u_2} (index : A ≃ B) (a b c d : A),\n  index a = index c ∨ index a = index d ∨ index b = index c ∨ index b = index d ↔ a = c ∨ a = d ∨ b = c ∨ b = d",
+    "statement_sha256": "b00440d2eb74a1f9c7f73d78852b630ccc1ccfaabaa971a96660509fc4c7b0bf"
+  },
+  "QatlibQuantumCircuits.Mlqm24.restore_block": {
+    "file": "QatlibQuantumCircuits/Papers/Mlqm24/RelabelBlock.lean",
+    "module": "QatlibQuantumCircuits.Papers.Mlqm24.RelabelBlock",
+    "note": "Applying the inverse bijection restores every ordered gate pair in an arbitrary block.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Mlqm24"
+      }
+    ],
+    "statement": "theorem restore_block : ∀ {A : Type u_1} {B : Type u_2} (index : A ≃ B) (gates : List (A × A)),\n  QatlibQuantumCircuits.Mlqm24.relabel index.symm (QatlibQuantumCircuits.Mlqm24.relabel index gates) = gates",
+    "statement_sha256": "b3d269e7006dabcb04eeb19731e71bb65747513ee216f787509cd7e972523d7b"
   },
   "QatlibQuantumCircuits.ModelCount24.phase_equiv_iff_pauli_conjugates": {
     "file": "QatlibQuantumCircuits/Papers/ModelCount24/PauliCentralizer.lean",
@@ -10414,6 +10622,38 @@
     "statement": "theorem transpose_parity : ∀ {V : Type u_1} [inst : DecidableEq V] (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  g.parity.transpose = { control := g.target, target := g.control, distinct := ⋯ }.parity",
     "statement_sha256": "7c70364ec9d5249562606d6132dbedb0245d42e4bd8ea7cc1de04b6f0b396d7b"
   },
+  "QatlibQuantumCircuits.RoutingRl19.update_contract": {
+    "file": "QatlibQuantumCircuits/Papers/RoutingRl19/BellmanUpdate.lean",
+    "module": "QatlibQuantumCircuits.Papers.RoutingRl19.BellmanUpdate",
+    "note": "If the rate is at most one, the absolute error has the same nonnegative factor.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RoutingRl19"
+      }
+    ],
+    "statement": "theorem update_contract : ∀ (alpha gamma reward next current : ℝ),\n  alpha ≤ 1 →\n    |QatlibQuantumCircuits.RoutingRl19.update alpha gamma reward next current - (reward + gamma * next)| =\n      (1 - alpha) * |current - (reward + gamma * next)|",
+    "statement_sha256": "d790b7c4c7fbfc56a3496667c975d9f81ed057300684600fc36129a99b8b56c3"
+  },
+  "QatlibQuantumCircuits.RoutingRl19.update_error": {
+    "file": "QatlibQuantumCircuits/Papers/RoutingRl19/BellmanUpdate.lean",
+    "module": "QatlibQuantumCircuits.Papers.RoutingRl19.BellmanUpdate",
+    "note": "The signed error from the stated target is exactly scaled by one minus the learning rate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RoutingRl19"
+      }
+    ],
+    "statement": "theorem update_error : ∀ (alpha gamma reward next current : ℝ),\n  QatlibQuantumCircuits.RoutingRl19.update alpha gamma reward next current - (reward + gamma * next) =\n    (1 - alpha) * (current - (reward + gamma * next))",
+    "statement_sha256": "2bca7da4e7b7007469d26bc41003a9548217357d551fa70e6ac9d9d40b6fd7b3"
+  },
   "QatlibQuantumCircuits.RydbergMemory13.balanced_coupling": {
     "file": "QatlibQuantumCircuits/Papers/RydbergMemory13/PopulationBalance.lean",
     "module": "QatlibQuantumCircuits.Papers.RydbergMemory13.PopulationBalance",
@@ -11533,6 +11773,38 @@
     ],
     "statement": "theorem split_after_merge : QatlibQuantumCircuits.SurgeryZx20.smoothSplit * QatlibQuantumCircuits.SurgeryZx20.smoothSplit.conjTranspose =\n  Matrix.diagonal fun label => if label.1 = label.2 then 1 else 0",
     "statement_sha256": "8be3250a519d494b35a3dc3995db8565918cfefbc6b7e89f1fbd083a27b1759d"
+  },
+  "QatlibQuantumCircuits.SwapLightcone24.laplacian_relabel": {
+    "file": "QatlibQuantumCircuits/Papers/SwapLightcone24/LaplacianLabels.lean",
+    "module": "QatlibQuantumCircuits.Papers.SwapLightcone24.LaplacianLabels",
+    "note": "The weighted degree term and every matrix entry are transported under arbitrary finite\nrelabeling.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SwapLightcone24"
+      }
+    ],
+    "statement": "theorem laplacian_relabel : ∀ {V : Type u_1} {W : Type u_2} {R : Type u_3} [inst : Fintype V] [inst_1 : Fintype W] [inst_2 : DecidableEq V]\n  [inst_3 : DecidableEq W] [inst_4 : AddCommGroup R] (index : W ≃ V) (edge : V → V → R) (i j : W),\n  QatlibQuantumCircuits.SwapLightcone24.laplacian (fun a b => edge (index a) (index b)) i j =\n    QatlibQuantumCircuits.SwapLightcone24.laplacian edge (index i) (index j)",
+    "statement_sha256": "df480f8a31bf27fe2beba3f47bde2b59fe98d197ea037ba08c98abd3f083e8f4"
+  },
+  "QatlibQuantumCircuits.SwapLightcone24.trace_relabel": {
+    "file": "QatlibQuantumCircuits/Papers/SwapLightcone24/LaplacianLabels.lean",
+    "module": "QatlibQuantumCircuits.Papers.SwapLightcone24.LaplacianLabels",
+    "note": "The sum of the diagonal Laplacian entries is preserved under the same reindexing.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SwapLightcone24"
+      }
+    ],
+    "statement": "theorem trace_relabel : ∀ {V : Type u_1} {W : Type u_2} {R : Type u_3} [inst : Fintype V] [inst_1 : Fintype W] [inst_2 : DecidableEq V]\n  [inst_3 : DecidableEq W] [inst_4 : AddCommGroup R] (index : W ≃ V) (edge : V → V → R),\n  ∑ i, QatlibQuantumCircuits.SwapLightcone24.laplacian (fun a b => edge (index a) (index b)) i i =\n    ∑ j, QatlibQuantumCircuits.SwapLightcone24.laplacian edge j j",
+    "statement_sha256": "5f3b58d86e03f59ff92d27651bec94ecf986d8d1ffea2734703780ae0a7147c4"
   },
   "QatlibQuantumCircuits.SwapQueue21.fullWeight_closed": {
     "file": "QatlibQuantumCircuits/Papers/SwapQueue21/FiniteCapacity.lean",

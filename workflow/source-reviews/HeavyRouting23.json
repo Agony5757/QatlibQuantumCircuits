@@ -1,0 +1,95 @@
+{
+  "paper_id": "HeavyRouting23",
+  "source_sha256": "ae4e8f2fb2d5c6e45d1c0891ea6a916c7c21d42231f8c47550b29393a77b597d",
+  "library_commit": "62345374b3e88dd19326ba3d440693a302bd5624",
+  "consumer": "verification/Batch53Consumer.lean",
+  "source_version": "2306.05385v1",
+  "dimensions": {
+    "math": {
+      "target": "A shared junction permits the two-qubit operation between edge nodes using a pair of SWAPs. The source embeds line-graph circuits onto heavy graphs, studies recognition and compares optimized routing and hardware layouts.",
+      "boundary": "Eq. (1) and Theorem 1, elementary line-graph relay. For arbitrary local gate payload and arbitrary junction state, the three operations apply the edge-node transform and preserve the junction. Replacing each binary tag by the two-SWAP relay contributes exactly twice the binary interaction count in the modeled schedule. General graph recognition, coherent compilation and depth. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HeavyRouting23.relay_action": {
+              "coverage": "restricted",
+              "note": "For arbitrary local gate payload and arbitrary junction state, the three operations apply the edge-node transform and preserve the junction."
+            },
+            "QatlibQuantumCircuits.HeavyRouting23.swapOverhead_exact": {
+              "coverage": "restricted",
+              "note": "Replacing each binary tag by the two-SWAP relay contributes exactly twice the binary interaction count in the modeled schedule."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source embeds line-graph circuits onto heavy graphs, studies recognition and compares optimized routing and hardware layouts.",
+      "boundary": "General graph recognition, coherent compilation and depth. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "A shared junction permits the two-qubit operation between edge nodes using a pair of SWAPs. The source embeds line-graph circuits onto heavy graphs, studies recognition and compares optimized routing and hardware layouts.",
+      "boundary": "Eq. (1) and Theorem 1, elementary line-graph relay. For arbitrary local gate payload and arbitrary junction state, the three operations apply the edge-node transform and preserve the junction. Replacing each binary tag by the two-SWAP relay contributes exactly twice the binary interaction count in the modeled schedule. General graph recognition, coherent compilation and depth. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HeavyRouting23.relay_action": {
+              "coverage": "restricted",
+              "note": "For arbitrary local gate payload and arbitrary junction state, the three operations apply the edge-node transform and preserve the junction."
+            },
+            "QatlibQuantumCircuits.HeavyRouting23.swapOverhead_exact": {
+              "coverage": "restricted",
+              "note": "Replacing each binary tag by the two-SWAP relay contributes exactly twice the binary interaction count in the modeled schedule."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "A shared junction permits the two-qubit operation between edge nodes using a pair of SWAPs. The source embeds line-graph circuits onto heavy graphs, studies recognition and compares optimized routing and hardware layouts.",
+      "boundary": "Eq. (1) and Theorem 1, elementary line-graph relay. For arbitrary local gate payload and arbitrary junction state, the three operations apply the edge-node transform and preserve the junction. Replacing each binary tag by the two-SWAP relay contributes exactly twice the binary interaction count in the modeled schedule. General graph recognition, coherent compilation and depth. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.HeavyRouting23.relay_action": {
+              "coverage": "restricted",
+              "note": "For arbitrary local gate payload and arbitrary junction state, the three operations apply the edge-node transform and preserve the junction."
+            },
+            "QatlibQuantumCircuits.HeavyRouting23.swapOverhead_exact": {
+              "coverage": "restricted",
+              "note": "Replacing each binary tag by the two-SWAP relay contributes exactly twice the binary interaction count in the modeled schedule."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

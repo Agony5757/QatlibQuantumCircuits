@@ -1,0 +1,114 @@
+{
+  "id": "SwapLightcone24",
+  "cite_key": "SwapLightcone24",
+  "title": "Lightcone Bounds for Quantum Circuit Mapping via Uncomplexity",
+  "authors": [
+    "Matthew Steinberg",
+    "Medina Bandic",
+    "Sacha Szkudlarek",
+    "Carmen G. Almudever",
+    "Aritra Sarkar",
+    "Sebastian Feld"
+  ],
+  "year": "2024",
+  "arxiv_id": "2402.00478",
+  "doi": "10.1038/s41534-024-00909-7",
+  "summary": "Uses graph-derived state representations and information measures to bound SWAP costs in quantum circuit mapping.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2402.00478v2",
+    "version": "v2",
+    "sha256": "7db4b555eac801e845b46b2670f74125e51cabde21585bce83e49cfb13f38a7d"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III and Appendix A, combinatorial Laplacian and relabeling",
+      "statement": "Changing wire labels acts on the graph Laplacian by the simultaneous relabeling of row and column indices.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Information-theoretic cost, lightcone bounds and benchmarking",
+      "statement": "The source relates its graph encoding to states and uses their information measures for circuit-mapping resource estimates.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.SwapLightcone24.laplacian_relabel",
+      "claims": [
+        "c001"
+      ],
+      "note": "The weighted degree term and every matrix entry are transported under arbitrary finite relabeling."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.SwapLightcone24.trace_relabel",
+      "claims": [
+        "c001"
+      ],
+      "note": "The sum of the diagonal Laplacian entries is preserved under the same reindexing."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Changing wire labels acts on the graph Laplacian by the simultaneous relabeling of row and column indices. The source relates its graph encoding to states and uses their information measures for circuit-mapping resource estimates.",
+      "boundary": "§III and Appendix A, combinatorial Laplacian and relabeling. The weighted degree term and every matrix entry are transported under arbitrary finite relabeling. The sum of the diagonal Laplacian entries is preserved under the same reindexing. Information-theoretic cost, lightcone bounds and benchmarking. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SwapLightcone24.laplacian_relabel",
+          "coverage": "restricted",
+          "note": "The weighted degree term and every matrix entry are transported under arbitrary finite relabeling."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SwapLightcone24.trace_relabel",
+          "coverage": "restricted",
+          "note": "The sum of the diagonal Laplacian entries is preserved under the same reindexing."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source relates its graph encoding to states and uses their information measures for circuit-mapping resource estimates.",
+      "boundary": "Information-theoretic cost, lightcone bounds and benchmarking. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Changing wire labels acts on the graph Laplacian by the simultaneous relabeling of row and column indices. The source relates its graph encoding to states and uses their information measures for circuit-mapping resource estimates.",
+      "boundary": "§III and Appendix A, combinatorial Laplacian and relabeling. The weighted degree term and every matrix entry are transported under arbitrary finite relabeling. The sum of the diagonal Laplacian entries is preserved under the same reindexing. Information-theoretic cost, lightcone bounds and benchmarking. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.SwapLightcone24.laplacian_relabel",
+          "coverage": "restricted",
+          "note": "The weighted degree term and every matrix entry are transported under arbitrary finite relabeling."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.SwapLightcone24.trace_relabel",
+          "coverage": "restricted",
+          "note": "The sum of the diagonal Laplacian entries is preserved under the same reindexing."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source relates its graph encoding to states and uses their information measures for circuit-mapping resource estimates.",
+      "boundary": "Information-theoretic cost, lightcone bounds and benchmarking. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "62345374b3e88dd19326ba3d440693a302bd5624"
+  }
+}
