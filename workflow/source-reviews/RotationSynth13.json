@@ -1,0 +1,81 @@
+{
+  "paper_id": "RotationSynth13",
+  "source_sha256": "7d615e93a034a0da62559856d9b51f81346066dbe69b3a723c754446ee54f03c",
+  "library_commit": "261ebc915fe6b2043c8023ed88c42938a94202e9",
+  "consumer": "verification/Batch46Consumer.lean",
+  "source_version": "1302.5382v2",
+  "dimensions": {
+    "math": {
+      "target": "The synthesis uses specific X and Y rotations as primitives, including a pi rotation inducing a bit flip with phase. The source synthesizes multi-control operations using rotations and analyzes circuit size and depth for several reversible functions.",
+      "boundary": "Eqs. (1)–(2), single-qubit rotation convention. Two real-component Y rotations compose by adding the angles for arbitrary input amplitudes. A pi X rotation exchanges arbitrary complex components with the explicit minus-i factor on both outputs. Decision diagrams, gate sequences and depth–cost claims. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RotationSynth13.y_rotation_add": {
+              "coverage": "restricted",
+              "note": "Two real-component Y rotations compose by adding the angles for arbitrary input amplitudes."
+            },
+            "QatlibQuantumCircuits.RotationSynth13.x_rotation_pi": {
+              "coverage": "restricted",
+              "note": "A pi X rotation exchanges arbitrary complex components with the explicit minus-i factor on both outputs."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source synthesizes multi-control operations using rotations and analyzes circuit size and depth for several reversible functions.",
+      "boundary": "Decision diagrams, gate sequences and depth–cost claims. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The synthesis uses specific X and Y rotations as primitives, including a pi rotation inducing a bit flip with phase. The source synthesizes multi-control operations using rotations and analyzes circuit size and depth for several reversible functions.",
+      "boundary": "Eqs. (1)–(2), single-qubit rotation convention. Two real-component Y rotations compose by adding the angles for arbitrary input amplitudes. A pi X rotation exchanges arbitrary complex components with the explicit minus-i factor on both outputs. Decision diagrams, gate sequences and depth–cost claims. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RotationSynth13.y_rotation_add": {
+              "coverage": "restricted",
+              "note": "Two real-component Y rotations compose by adding the angles for arbitrary input amplitudes."
+            },
+            "QatlibQuantumCircuits.RotationSynth13.x_rotation_pi": {
+              "coverage": "restricted",
+              "note": "A pi X rotation exchanges arbitrary complex components with the explicit minus-i factor on both outputs."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source synthesizes multi-control operations using rotations and analyzes circuit size and depth for several reversible functions.",
+      "boundary": "Decision diagrams, gate sequences and depth–cost claims. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "QdcNetwork22",
+  "source_sha256": "cf5f3606a9698b3ffda6102fb3be5116999cda07d6701a99831d56756d1dfe99",
+  "library_commit": "261ebc915fe6b2043c8023ed88c42938a94202e9",
+  "consumer": "verification/Batch46Consumer.lean",
+  "source_version": "2207.14336v3",
+  "dimensions": {
+    "math": {
+      "target": "A linear architecture objective weights query time, hardware and privacy consumption with fixed positive coefficients. The source models quantum access networks, query scheduling and error-corrected cost, and analyzes several application-specific tradeoffs.",
+      "boundary": "Appendix A, Eq. (A3), linear cost model. Coordinatewise improvement gives no larger weighted cost under any nonnegative coefficients. The sign of a cost change is exactly the comparison of weighted time saving with the combined increases in the two other contributions. Network, QDC use and performance. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QdcNetwork22.resource_dominance": {
+              "coverage": "restricted",
+              "note": "Coordinatewise improvement gives no larger weighted cost under any nonnegative coefficients."
+            },
+            "QatlibQuantumCircuits.QdcNetwork22.time_saving_cutover": {
+              "coverage": "restricted",
+              "note": "The sign of a cost change is exactly the comparison of weighted time saving with the combined increases in the two other contributions."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source models quantum access networks, query scheduling and error-corrected cost, and analyzes several application-specific tradeoffs.",
+      "boundary": "Network, QDC use and performance. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source models quantum access networks, query scheduling and error-corrected cost, and analyzes several application-specific tradeoffs.",
+      "boundary": "Network, QDC use and performance. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "A linear architecture objective weights query time, hardware and privacy consumption with fixed positive coefficients. The source models quantum access networks, query scheduling and error-corrected cost, and analyzes several application-specific tradeoffs.",
+      "boundary": "Appendix A, Eq. (A3), linear cost model. Coordinatewise improvement gives no larger weighted cost under any nonnegative coefficients. The sign of a cost change is exactly the comparison of weighted time saving with the combined increases in the two other contributions. Network, QDC use and performance. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QdcNetwork22.resource_dominance": {
+              "coverage": "restricted",
+              "note": "Coordinatewise improvement gives no larger weighted cost under any nonnegative coefficients."
+            },
+            "QatlibQuantumCircuits.QdcNetwork22.time_saving_cutover": {
+              "coverage": "restricted",
+              "note": "The sign of a cost change is exactly the comparison of weighted time saving with the combined increases in the two other contributions."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

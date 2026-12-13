@@ -1,0 +1,89 @@
+{
+  "paper_id": "RydbergRoute26",
+  "source_sha256": "9fd62557dc45c92711272d534898da2096a5bc7703ac395e9fbd98fd9da516e8",
+  "library_commit": "261ebc915fe6b2043c8023ed88c42938a94202e9",
+  "consumer": "verification/Batch46Consumer.lean",
+  "source_version": "2609.11333v1",
+  "dimensions": {
+    "math": {
+      "target": "The chosen exchange of the linear tuning gives opposite sign patterns on the two polarizations. The source derives phase interactions with atomic fields, analyzes optical loss and latency, and proposes a scalable query architecture.",
+      "boundary": "Eqs. (11)–(13), two-port polarization phase. The first listed phase tuning evaluates to minus one on the left mode and plus one on the right mode. Flipping the linear phase gives the reverse tabulated sign assignment. The two amplitude sign patterns compose to the common factor minus one on both modes, so the tabulated reverse is an inverse up to global phase in this two-mode model. Optical interactions, routing and physical efficiency. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RydbergRoute26.tuned_factors": {
+              "coverage": "restricted",
+              "note": "The first listed phase tuning evaluates to minus one on the left mode and plus one on the right mode."
+            },
+            "QatlibQuantumCircuits.RydbergRoute26.opposite_tuned_factors": {
+              "coverage": "restricted",
+              "note": "Flipping the linear phase gives the reverse tabulated sign assignment."
+            },
+            "QatlibQuantumCircuits.RydbergRoute26.paired_routing_phase": {
+              "coverage": "restricted",
+              "note": "The two amplitude sign patterns compose to the common factor minus one on both modes, so the tabulated reverse is an inverse up to global phase in this two-mode model."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source derives phase interactions with atomic fields, analyzes optical loss and latency, and proposes a scalable query architecture.",
+      "boundary": "Optical interactions, routing and physical efficiency. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The chosen exchange of the linear tuning gives opposite sign patterns on the two polarizations. The source derives phase interactions with atomic fields, analyzes optical loss and latency, and proposes a scalable query architecture.",
+      "boundary": "Eqs. (11)–(13), two-port polarization phase. The first listed phase tuning evaluates to minus one on the left mode and plus one on the right mode. Flipping the linear phase gives the reverse tabulated sign assignment. The two amplitude sign patterns compose to the common factor minus one on both modes, so the tabulated reverse is an inverse up to global phase in this two-mode model. Optical interactions, routing and physical efficiency. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RydbergRoute26.tuned_factors": {
+              "coverage": "restricted",
+              "note": "The first listed phase tuning evaluates to minus one on the left mode and plus one on the right mode."
+            },
+            "QatlibQuantumCircuits.RydbergRoute26.opposite_tuned_factors": {
+              "coverage": "restricted",
+              "note": "Flipping the linear phase gives the reverse tabulated sign assignment."
+            },
+            "QatlibQuantumCircuits.RydbergRoute26.paired_routing_phase": {
+              "coverage": "restricted",
+              "note": "The two amplitude sign patterns compose to the common factor minus one on both modes, so the tabulated reverse is an inverse up to global phase in this two-mode model."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source derives phase interactions with atomic fields, analyzes optical loss and latency, and proposes a scalable query architecture.",
+      "boundary": "Optical interactions, routing and physical efficiency. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

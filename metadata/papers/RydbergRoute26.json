@@ -1,0 +1,126 @@
+{
+  "id": "RydbergRoute26",
+  "cite_key": "RydbergRoute26",
+  "title": "Quantum Random Access Memory Implementation Using Photon-Photon Interaction in Rydberg Atomic Ensemble",
+  "authors": [
+    "Avirup Chakraborty",
+    "Shrabana Chakrabarti"
+  ],
+  "year": "2026",
+  "arxiv_id": "2609.11333",
+  "summary": "Proposes phase-directed QRAM based on photon interactions in a Rydberg ensemble.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2609.11333v1",
+    "version": "v1",
+    "sha256": "9fd62557dc45c92711272d534898da2096a5bc7703ac395e9fbd98fd9da516e8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (11)–(13), two-port polarization phase",
+      "statement": "The chosen exchange of the linear tuning gives opposite sign patterns on the two polarizations.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Optical interactions, routing and physical efficiency",
+      "statement": "The source derives phase interactions with atomic fields, analyzes optical loss and latency, and proposes a scalable query architecture.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RydbergRoute26.tuned_factors",
+      "claims": [
+        "c001"
+      ],
+      "note": "The first listed phase tuning evaluates to minus one on the left mode and plus one on the right mode."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RydbergRoute26.opposite_tuned_factors",
+      "claims": [
+        "c001"
+      ],
+      "note": "Flipping the linear phase gives the reverse tabulated sign assignment."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RydbergRoute26.paired_routing_phase",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two amplitude sign patterns compose to the common factor minus one on both modes, so the tabulated reverse is an inverse up to global phase in this two-mode model."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The chosen exchange of the linear tuning gives opposite sign patterns on the two polarizations. The source derives phase interactions with atomic fields, analyzes optical loss and latency, and proposes a scalable query architecture.",
+      "boundary": "Eqs. (11)–(13), two-port polarization phase. The first listed phase tuning evaluates to minus one on the left mode and plus one on the right mode. Flipping the linear phase gives the reverse tabulated sign assignment. The two amplitude sign patterns compose to the common factor minus one on both modes, so the tabulated reverse is an inverse up to global phase in this two-mode model. Optical interactions, routing and physical efficiency. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RydbergRoute26.opposite_tuned_factors",
+          "coverage": "restricted",
+          "note": "Flipping the linear phase gives the reverse tabulated sign assignment."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RydbergRoute26.paired_routing_phase",
+          "coverage": "restricted",
+          "note": "The two amplitude sign patterns compose to the common factor minus one on both modes, so the tabulated reverse is an inverse up to global phase in this two-mode model."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RydbergRoute26.tuned_factors",
+          "coverage": "restricted",
+          "note": "The first listed phase tuning evaluates to minus one on the left mode and plus one on the right mode."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source derives phase interactions with atomic fields, analyzes optical loss and latency, and proposes a scalable query architecture.",
+      "boundary": "Optical interactions, routing and physical efficiency. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The chosen exchange of the linear tuning gives opposite sign patterns on the two polarizations. The source derives phase interactions with atomic fields, analyzes optical loss and latency, and proposes a scalable query architecture.",
+      "boundary": "Eqs. (11)–(13), two-port polarization phase. The first listed phase tuning evaluates to minus one on the left mode and plus one on the right mode. Flipping the linear phase gives the reverse tabulated sign assignment. The two amplitude sign patterns compose to the common factor minus one on both modes, so the tabulated reverse is an inverse up to global phase in this two-mode model. Optical interactions, routing and physical efficiency. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RydbergRoute26.opposite_tuned_factors",
+          "coverage": "restricted",
+          "note": "Flipping the linear phase gives the reverse tabulated sign assignment."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RydbergRoute26.paired_routing_phase",
+          "coverage": "restricted",
+          "note": "The two amplitude sign patterns compose to the common factor minus one on both modes, so the tabulated reverse is an inverse up to global phase in this two-mode model."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RydbergRoute26.tuned_factors",
+          "coverage": "restricted",
+          "note": "The first listed phase tuning evaluates to minus one on the left mode and plus one on the right mode."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source derives phase interactions with atomic fields, analyzes optical loss and latency, and proposes a scalable query architecture.",
+      "boundary": "Optical interactions, routing and physical efficiency. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "261ebc915fe6b2043c8023ed88c42938a94202e9"
+  }
+}

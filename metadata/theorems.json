@@ -2414,6 +2414,38 @@
     "statement": "theorem split_iff : ∀ {G : Type u_1} [inst : Group G] (layers : Set G) (d e : ℕ) (U : G),\n  U ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers (d + e) ↔\n    ∃ V ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers d,\n      ∃ W ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers e, V⁻¹ * U = W",
     "statement_sha256": "87b668aff35edec97e3fd03d3619621654136e4ef11acd404efa4dc4d78b21c8"
   },
+  "QatlibQuantumCircuits.DepthSynth12.disjoint_order": {
+    "file": "QatlibQuantumCircuits/Papers/DepthSynth12/XorRestoration.lean",
+    "module": "QatlibQuantumCircuits.Papers.DepthSynth12.XorRestoration",
+    "note": "Independent permutation pieces may run in either order when their\nsupports are disjoint.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DepthSynth12"
+      }
+    ],
+    "statement": "theorem disjoint_order : ∀ {I : Type u_1} (f g : Equiv.Perm I), f.Disjoint g → ∀ (x : I), f (g x) = g (f x)",
+    "statement_sha256": "69d984032207b4ba06b3ba5c2a49369686c989d5e924aa67b7e6cf5149f2fb0e"
+  },
+  "QatlibQuantumCircuits.DepthSynth12.inactive_pairs_cancel": {
+    "file": "QatlibQuantumCircuits/Papers/DepthSynth12/XorRestoration.lean",
+    "module": "QatlibQuantumCircuits.Papers.DepthSynth12.XorRestoration",
+    "note": "Inactive registers holding the common input cancel in pairs, leaving\nthe active output on the result wire.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DepthSynth12"
+      }
+    ],
+    "statement": "theorem inactive_pairs_cancel : ∀ (pairs : ℕ) (input active : Bool),\n  QatlibQuantumCircuits.DepthSynth12.restore (List.replicate (2 * pairs) input ++ [active]) = active",
+    "statement_sha256": "0b5c836b8c413cccd370c8bc1cdaa5d0a6c3779bebb745c30824b0551d02f4fd"
+  },
   "QatlibQuantumCircuits.DesignRb21.averaged_copy_moment": {
     "file": "QatlibQuantumCircuits/Papers/DesignRb21/IndependentCopies.lean",
     "module": "QatlibQuantumCircuits.Papers.DesignRb21.IndependentCopies",
@@ -4062,6 +4094,38 @@
     "statement": "theorem controlled_sum : ∀ {R : Type u_1} {V : Type u_2} [inst : Ring R] (first second : V → R) (bit : Bool) (i : V),\n  QatlibQuantumCircuits.GenericZx18.controlled (fun j => first j + second j) bit i =\n    QatlibQuantumCircuits.GenericZx18.controlled first bit i +\n        QatlibQuantumCircuits.GenericZx18.controlled second bit i -\n      QatlibQuantumCircuits.GenericZx18.controlled (fun x => 0) bit i",
     "statement_sha256": "b5f636831cfd0c8646d42622aaf40d91c99b28624238df14855aa6ee806311a9"
   },
+  "QatlibQuantumCircuits.GeneticAuto17.code_labels": {
+    "file": "QatlibQuantumCircuits/Papers/GeneticAuto17/CodePhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.GeneticAuto17.CodePhase",
+    "note": "Both code words have the same memory bits and the compressed bit\nstores which of the two code words was encoded.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GeneticAuto17"
+      }
+    ],
+    "statement": "theorem code_labels : ∀ (b : Bool),\n  QatlibQuantumCircuits.GeneticAuto17.codeEncoder (QatlibQuantumCircuits.GeneticAuto17.sourceLabel b) =\n    (false, false, b)",
+    "statement_sha256": "bc46444ff337ec0a1ed0916ce2922d0b8ef6988bdf27d6b9e6cd63c31b569c8e"
+  },
+  "QatlibQuantumCircuits.GeneticAuto17.decode_code_phase": {
+    "file": "QatlibQuantumCircuits/Papers/GeneticAuto17/CodePhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.GeneticAuto17.CodePhase",
+    "note": "A phase on the compressed one branch produces the desired logical\nphase on the code and inverse decoding restores its original three labels.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GeneticAuto17"
+      }
+    ],
+    "statement": "theorem decode_code_phase : ∀ (b : Bool) (phase amplitude : ℂ),\n  ((Equiv.symm QatlibQuantumCircuits.GeneticAuto17.codeEncoder)\n        (QatlibQuantumCircuits.GeneticAuto17.codeEncoder (QatlibQuantumCircuits.GeneticAuto17.sourceLabel b)),\n      (if\n            (QatlibQuantumCircuits.GeneticAuto17.codeEncoder (QatlibQuantumCircuits.GeneticAuto17.sourceLabel b)).2.2 =\n              true then\n          phase\n        else 1) *\n        amplitude) =\n    (QatlibQuantumCircuits.GeneticAuto17.sourceLabel b, (if b = true then phase else 1) * amplitude)",
+    "statement_sha256": "057d1026be224f1d4631da286e8dbf4a666d82bd49ee8e39f2fdc10489b2caaf"
+  },
   "QatlibQuantumCircuits.GeneticMut25.edit_lengths": {
     "file": "QatlibQuantumCircuits/Papers/GeneticMut25/WordEdits.lean",
     "module": "QatlibQuantumCircuits.Papers.GeneticMut25.WordEdits",
@@ -5630,6 +5694,38 @@
     "statement": "theorem green_periodic : ∀ (n m : ℕ) (angle : ℝ),\n  QatlibQuantumCircuits.Zx.green n m (Complex.exp (↑(angle + 2 * Real.pi) * Complex.I)) =\n    QatlibQuantumCircuits.Zx.green n m (Complex.exp (↑angle * Complex.I))",
     "statement_sha256": "b439a4ff2100d85b14670ef69dadd7529988f496ca2409eed92cce7a6755925c"
   },
+  "QatlibQuantumCircuits.MinimumQram23.marked_amplitude": {
+    "file": "QatlibQuantumCircuits/Papers/MinimumQram23/GroverRound.lean",
+    "module": "QatlibQuantumCircuits.Papers.MinimumQram23.GroverRound",
+    "note": "The signed target amplitude after one round in the uniform\ntwo-subspace model in terms of its initial amplitudes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MinimumQram23"
+      }
+    ],
+    "statement": "theorem marked_amplitude : ∀ (s c : ℝ), s ^ 2 + c ^ 2 = 1 → (QatlibQuantumCircuits.MinimumQram23.step s c s c).1 = s * (3 - 4 * s ^ 2)",
+    "statement_sha256": "6dcbee6e699b8f6898fae4c50309895829ada5d3d70291e3b3029e393f1f7ca2"
+  },
+  "QatlibQuantumCircuits.MinimumQram23.marked_probability": {
+    "file": "QatlibQuantumCircuits/Papers/MinimumQram23/GroverRound.lean",
+    "module": "QatlibQuantumCircuits.Papers.MinimumQram23.GroverRound",
+    "note": "With initial marked mass p the one-round measured mass is\np times the square of three minus four p.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MinimumQram23"
+      }
+    ],
+    "statement": "theorem marked_probability : ∀ (p : ℝ),\n  0 ≤ p → p ≤ 1 → (QatlibQuantumCircuits.MinimumQram23.step √p √(1 - p) √p √(1 - p)).1 ^ 2 = p * (3 - 4 * p) ^ 2",
+    "statement_sha256": "9b39e422445ceb701312c8c97c6b8ff7f3e6ffbdcad9f36dfd61a57cd09e26e2"
+  },
   "QatlibQuantumCircuits.MirrorRb23.projector_depth": {
     "file": "QatlibQuantumCircuits/Papers/MirrorRb23/TwoBlockDepth.lean",
     "module": "QatlibQuantumCircuits.Papers.MirrorRb23.TwoBlockDepth",
@@ -7166,6 +7262,54 @@
     "statement": "theorem shared_angle_gap : ∀ (θ φ : ℝ),\n  (QatlibQuantumCircuits.PauliCorr26.pauliFactor true θ ^ 2 +\n          QatlibQuantumCircuits.PauliCorr26.pauliFactor true φ ^ 2) /\n        2 -\n      ((QatlibQuantumCircuits.PauliCorr26.pauliFactor true θ + QatlibQuantumCircuits.PauliCorr26.pauliFactor true φ) /\n          2) ^\n        2 =\n    (Real.cos (2 * θ) - Real.cos (2 * φ)) ^ 2 / 4",
     "statement_sha256": "63e1319870373287df713402ea789b72b863790670b2e77965de2617aa6fe1aa"
   },
+  "QatlibQuantumCircuits.PebbleCompile15.legal_reverse": {
+    "file": "QatlibQuantumCircuits/Papers/PebbleCompile15/ReversibleMove.lean",
+    "module": "QatlibQuantumCircuits.Papers.PebbleCompile15.ReversibleMove",
+    "note": "A step can be undone whenever its prerequisites exclude the toggled\nnode, since all prerequisite indicators are preserved.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PebbleCompile15"
+      }
+    ],
+    "statement": "theorem legal_reverse : ∀ {V : Type u_1} [inst : DecidableEq V] (pre live : Finset V),\n  ∀ node ∉ pre, pre ⊆ QatlibQuantumCircuits.PebbleCompile15.toggle node live ↔ pre ⊆ live",
+    "statement_sha256": "50e89da12ace2081e16427485fcdceec2f83bcd9affbe28265f48867ca7d6a05"
+  },
+  "QatlibQuantumCircuits.PebbleCompile15.other_live": {
+    "file": "QatlibQuantumCircuits/Papers/PebbleCompile15/ReversibleMove.lean",
+    "module": "QatlibQuantumCircuits.Papers.PebbleCompile15.ReversibleMove",
+    "note": "Toggling leaves all other live-node indicators unchanged.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PebbleCompile15"
+      }
+    ],
+    "statement": "theorem other_live : ∀ {V : Type u_1} [inst : DecidableEq V] (node other : V) (live : Finset V),\n  other ≠ node → (other ∈ QatlibQuantumCircuits.PebbleCompile15.toggle node live ↔ other ∈ live)",
+    "statement_sha256": "d17afd0bbbb5deda26a746e5bd663c81614e3e5f5f392882add43af81a9e8927"
+  },
+  "QatlibQuantumCircuits.PebbleCompile15.toggle_twice": {
+    "file": "QatlibQuantumCircuits/Papers/PebbleCompile15/ReversibleMove.lean",
+    "module": "QatlibQuantumCircuits.Papers.PebbleCompile15.ReversibleMove",
+    "note": "Reversing the move restores the exact original live set.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "PebbleCompile15"
+      }
+    ],
+    "statement": "theorem toggle_twice : ∀ {V : Type u_1} [inst : DecidableEq V] (node : V) (live : Finset V),\n  QatlibQuantumCircuits.PebbleCompile15.toggle node (QatlibQuantumCircuits.PebbleCompile15.toggle node live) = live",
+    "statement_sha256": "e2fb95704bc8a31c4ce3930738b4b3d3aaf6704021450d99e44151a044f7ca87"
+  },
   "QatlibQuantumCircuits.Perceptron22.oracle_clean": {
     "file": "QatlibQuantumCircuits/Papers/Perceptron22/ThresholdOracle.lean",
     "module": "QatlibQuantumCircuits.Papers.Perceptron22.ThresholdOracle",
@@ -7645,6 +7789,38 @@
     ],
     "statement": "theorem expected_ising_energy : ∀ {X : Type u_1} {V : Type u_2} {E : Type u_3} [inst : Fintype X] [inst_1 : Fintype V] [inst_2 : Fintype E] (p : X → ℝ)\n  (spin : X → V → ℝ) (source target : E → V) (coupling : E → ℝ) (field : V → ℝ),\n  ∑ x, p x * (-∑ e, coupling e * (spin x (source e) * spin x (target e)) - ∑ v, field v * spin x v) =\n    -∑ e, coupling e * ∑ x, p x * (spin x (source e) * spin x (target e)) - ∑ v, field v * ∑ x, p x * spin x v",
     "statement_sha256": "a458f6a0f2bf16ecb90bf7065bf67de29d93b166608fab35ad3870e8c87c5054"
+  },
+  "QatlibQuantumCircuits.QdcNetwork22.resource_dominance": {
+    "file": "QatlibQuantumCircuits/Papers/QdcNetwork22/WeightedCosts.lean",
+    "module": "QatlibQuantumCircuits.Papers.QdcNetwork22.WeightedCosts",
+    "note": "An architecture improving all three resource coordinates has no\nlarger linear cost for any nonnegative weights.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QdcNetwork22"
+      }
+    ],
+    "statement": "theorem resource_dominance : ∀ (wt ws wp t s p t' s' p' : ℝ),\n  0 ≤ wt →\n    0 ≤ ws →\n      0 ≤ wp →\n        t ≤ t' →\n          s ≤ s' →\n            p ≤ p' →\n              QatlibQuantumCircuits.QdcNetwork22.cost wt ws wp t s p ≤\n                QatlibQuantumCircuits.QdcNetwork22.cost wt ws wp t' s' p'",
+    "statement_sha256": "2f1109597040fd28b8398a235cf5d457beaa06359b20e4992db9abd8bfe3ec30"
+  },
+  "QatlibQuantumCircuits.QdcNetwork22.time_saving_cutover": {
+    "file": "QatlibQuantumCircuits/Papers/QdcNetwork22/WeightedCosts.lean",
+    "module": "QatlibQuantumCircuits.Papers.QdcNetwork22.WeightedCosts",
+    "note": "A proposed change lowers weighted total cost exactly when the\nweighted time saving exceeds its combined other cost increases.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QdcNetwork22"
+      }
+    ],
+    "statement": "theorem time_saving_cutover : ∀ (wt ws wp time space privacy save extraSpace extraPrivacy : ℝ),\n  QatlibQuantumCircuits.QdcNetwork22.cost wt ws wp (time - save) (space + extraSpace) (privacy + extraPrivacy) <\n      QatlibQuantumCircuits.QdcNetwork22.cost wt ws wp time space privacy ↔\n    ws * extraSpace + wp * extraPrivacy < wt * save",
+    "statement_sha256": "d5e244f7df8019933232f4a8b8a614074305b23ef4b4e8edcaa49338e2d8a3ad"
   },
   "QatlibQuantumCircuits.Qfast21.exists_aligning_phase": {
     "file": "QatlibQuantumCircuits/Papers/Qfast21/PhaseAlignment.lean",
@@ -8990,6 +9166,38 @@
     "statement": "theorem target_overlap : ∀ {V : Type u_1} [inst : Fintype V] (E C₁ C₅ C₆ : Matrix V V ℝ),\n  ((((1 + √3) / 3) • C₁ + (1 / 3) • C₅ + ((1 - √3) / 3) • C₆).transpose * E).trace =\n    (1 + √3) / 3 * (C₁.transpose * E).trace + 1 / 3 * (C₅.transpose * E).trace + (1 - √3) / 3 * (C₆.transpose * E).trace",
     "statement_sha256": "545aab6a4f21033ee0dbb1263c1da9032cc72d4fcdd3e866376b214102b32000"
   },
+  "QatlibQuantumCircuits.RotationSynth13.x_rotation_pi": {
+    "file": "QatlibQuantumCircuits/Papers/RotationSynth13/RotationComposition.lean",
+    "module": "QatlibQuantumCircuits.Papers.RotationSynth13.RotationComposition",
+    "note": "At angle pi, the X rotation flips the basis amplitudes with the\ncomplex factor that accompanies the rotation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RotationSynth13"
+      }
+    ],
+    "statement": "theorem x_rotation_pi : ∀ (a b : ℂ), QatlibQuantumCircuits.RotationSynth13.rotateX Real.pi (a, b) = (-Complex.I * b, -Complex.I * a)",
+    "statement_sha256": "a97f622f50c5e53395d6833e7cc8f1773aec448884e7b4d44b4799afc4a5f1fe"
+  },
+  "QatlibQuantumCircuits.RotationSynth13.y_rotation_add": {
+    "file": "QatlibQuantumCircuits/Papers/RotationSynth13/RotationComposition.lean",
+    "module": "QatlibQuantumCircuits.Papers.RotationSynth13.RotationComposition",
+    "note": "Sequential Y rotations compose by adding their full physical angles.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RotationSynth13"
+      }
+    ],
+    "statement": "theorem y_rotation_add : ∀ (a b : ℝ) (v : ℝ × ℝ),\n  QatlibQuantumCircuits.RotationSynth13.rotateY a (QatlibQuantumCircuits.RotationSynth13.rotateY b v) =\n    QatlibQuantumCircuits.RotationSynth13.rotateY (a + b) v",
+    "statement_sha256": "403dce7f466ea94ca5d65e1a9699ba187c2aa3d4afd6c0c9bd743f905553e5e9"
+  },
   "QatlibQuantumCircuits.RoutedPhase20.commute_gadget": {
     "file": "QatlibQuantumCircuits/Papers/RoutedPhase20/GadgetConjugation.lean",
     "module": "QatlibQuantumCircuits.Papers.RoutedPhase20.GadgetConjugation",
@@ -9053,6 +9261,54 @@
     ],
     "statement": "theorem coupling_le_half_total : ∀ (up down : ℝ), 0 ≤ up → 0 ≤ down → √(up * down) ≤ (up + down) / 2",
     "statement_sha256": "a4f66ee0c606f7ff033eceff3929dfa61d95f4ab598a8c9c867e7475152dd9ac"
+  },
+  "QatlibQuantumCircuits.RydbergRoute26.opposite_tuned_factors": {
+    "file": "QatlibQuantumCircuits/Papers/RydbergRoute26/PolarizedPhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.RydbergRoute26.PolarizedPhase",
+    "note": "The opposite linear tuning gives the polarization signs in Eq. (13).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RydbergRoute26"
+      }
+    ],
+    "statement": "theorem opposite_tuned_factors : QatlibQuantumCircuits.RydbergRoute26.amplitudeFactors (-Real.pi / 2) (Real.pi / 2) = (1, -1)",
+    "statement_sha256": "b5665c4f2dd1cc1c23a8293ae21b0187c4eb118a92cd7bc6e65c8097bb2ec8ed"
+  },
+  "QatlibQuantumCircuits.RydbergRoute26.paired_routing_phase": {
+    "file": "QatlibQuantumCircuits/Papers/RydbergRoute26/PolarizedPhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.RydbergRoute26.PolarizedPhase",
+    "note": "Applying the two tabulated sign patterns in sequence gives a common\nminus phase to both polarization modes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RydbergRoute26"
+      }
+    ],
+    "statement": "theorem paired_routing_phase : (QatlibQuantumCircuits.RydbergRoute26.amplitudeFactors (Real.pi / 2) (Real.pi / 2)).1 *\n      (QatlibQuantumCircuits.RydbergRoute26.amplitudeFactors (-Real.pi / 2) (Real.pi / 2)).1 =\n    -1 ∧\n  (QatlibQuantumCircuits.RydbergRoute26.amplitudeFactors (Real.pi / 2) (Real.pi / 2)).2 *\n      (QatlibQuantumCircuits.RydbergRoute26.amplitudeFactors (-Real.pi / 2) (Real.pi / 2)).2 =\n    -1",
+    "statement_sha256": "b71f2f62a336a483d84968ea581642762a2c08de9219c716e3de02a7fab7e535"
+  },
+  "QatlibQuantumCircuits.RydbergRoute26.tuned_factors": {
+    "file": "QatlibQuantumCircuits/Papers/RydbergRoute26/PolarizedPhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.RydbergRoute26.PolarizedPhase",
+    "note": "The half-pi tuning gives the two opposite polarization signs in Eq. (12).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RydbergRoute26"
+      }
+    ],
+    "statement": "theorem tuned_factors : QatlibQuantumCircuits.RydbergRoute26.amplitudeFactors (Real.pi / 2) (Real.pi / 2) = (-1, 1)",
+    "statement_sha256": "8ec5eb1ebfe27fc0e8896e5cc25a47942d4ba3d4d9479f0cbcf1d6d103b13ba4"
   },
   "QatlibQuantumCircuits.SatOracle21.loadFlags_twice": {
     "file": "QatlibQuantumCircuits/Papers/SatOracle21/ClauseRestoration.lean",
@@ -10877,6 +11133,38 @@
     ],
     "statement": "theorem step_involutive : ∀ (input : QatlibQuantumCircuits.WalkQram20.Node × Bool),\n  QatlibQuantumCircuits.WalkQram20.step (QatlibQuantumCircuits.WalkQram20.step input) = input",
     "statement_sha256": "dbffe26e5dd7249caa950fac73c743069884a11587a6430c5a7ffa8ae0adec0b"
+  },
+  "QatlibQuantumCircuits.WalshQram24.character_sq": {
+    "file": "QatlibQuantumCircuits/Papers/WalshQram24/XorCharacters.lean",
+    "module": "QatlibQuantumCircuits.Papers.WalshQram24.XorCharacters",
+    "note": "A lookup data word defines the phase under the corresponding mask\nand that phase is a sign whose square is one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WalshQram24"
+      }
+    ],
+    "statement": "theorem character_sq : ∀ {I : Type u_1} (mask : Finset I) (word : I → Bool), QatlibQuantumCircuits.WalshQram24.character mask word ^ 2 = 1",
+    "statement_sha256": "d5339d2732b4d470e4f9c0f4d77d95588c75fdcad008f19e8fd860078ad6ef7e"
+  },
+  "QatlibQuantumCircuits.WalshQram24.character_xor": {
+    "file": "QatlibQuantumCircuits/Papers/WalshQram24/XorCharacters.lean",
+    "module": "QatlibQuantumCircuits.Papers.WalshQram24.XorCharacters",
+    "note": "The Walsh sign of the XOR of two arbitrary output words is the\nproduct of their signs for the same mask.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WalshQram24"
+      }
+    ],
+    "statement": "theorem character_xor : ∀ {I : Type u_1} (mask : Finset I) (a b : I → Bool),\n  (QatlibQuantumCircuits.WalshQram24.character mask fun i => a i ^^ b i) =\n    QatlibQuantumCircuits.WalshQram24.character mask a * QatlibQuantumCircuits.WalshQram24.character mask b",
+    "statement_sha256": "435ff0580efacbc8f2990907442190fed211f9557d45c893a1d11ccc3c5eb99c"
   },
   "QatlibQuantumCircuits.WelchDiag14.entangle_adjacent": {
     "file": "QatlibQuantumCircuits/Papers/WelchDiag14/IntervalEntangler.lean",
