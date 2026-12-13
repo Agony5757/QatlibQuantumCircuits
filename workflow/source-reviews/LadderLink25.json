@@ -1,0 +1,81 @@
+{
+  "paper_id": "LadderLink25",
+  "source_sha256": "702dde99ca627f0cc7b575d7bb00a7de1dfa016619aad07abcafc23bc11eaffc",
+  "library_commit": "0956f1569695c9adadc474e2ac1b5bcc41b780bd",
+  "consumer": "verification/Batch49Consumer.lean",
+  "source_version": "2510.00840v1",
+  "dimensions": {
+    "math": {
+      "target": "The descending Toffoli schedule changes each target using its preceding untouched control and next unaffected wire. The paper compares the carry-lookahead schedule, its workspace and the resulting full adders.",
+      "boundary": "§§2.1 and 3.1, Fig. 2, Ladder2. Ascending restoration of affected wires undoes the descending schedule for arbitrary length and Boolean labels. Descending basis updates also undo the ascending schedule for arbitrary inputs. Alternative schedules and adder resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.LadderLink25.restore_ladder": {
+              "coverage": "restricted",
+              "note": "Ascending restoration of affected wires undoes the descending schedule for arbitrary length and Boolean labels."
+            },
+            "QatlibQuantumCircuits.LadderLink25.ladder_restore": {
+              "coverage": "restricted",
+              "note": "Descending basis updates also undo the ascending schedule for arbitrary inputs."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper compares the carry-lookahead schedule, its workspace and the resulting full adders.",
+      "boundary": "Alternative schedules and adder resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The descending Toffoli schedule changes each target using its preceding untouched control and next unaffected wire. The paper compares the carry-lookahead schedule, its workspace and the resulting full adders.",
+      "boundary": "§§2.1 and 3.1, Fig. 2, Ladder2. Ascending restoration of affected wires undoes the descending schedule for arbitrary length and Boolean labels. Descending basis updates also undo the ascending schedule for arbitrary inputs. Alternative schedules and adder resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.LadderLink25.restore_ladder": {
+              "coverage": "restricted",
+              "note": "Ascending restoration of affected wires undoes the descending schedule for arbitrary length and Boolean labels."
+            },
+            "QatlibQuantumCircuits.LadderLink25.ladder_restore": {
+              "coverage": "restricted",
+              "note": "Descending basis updates also undo the ascending schedule for arbitrary inputs."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper compares the carry-lookahead schedule, its workspace and the resulting full adders.",
+      "boundary": "Alternative schedules and adder resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

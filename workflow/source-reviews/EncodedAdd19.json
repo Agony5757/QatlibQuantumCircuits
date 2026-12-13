@@ -1,0 +1,89 @@
+{
+  "paper_id": "EncodedAdd19",
+  "source_sha256": "394ff45aaa93036ca4f1487496f144f97b58599706c107ee3c67b33a98194e2f",
+  "library_commit": "0956f1569695c9adadc474e2ac1b5bcc41b780bd",
+  "consumer": "verification/Batch49Consumer.lean",
+  "source_version": "1905.08488v1",
+  "dimensions": {
+    "math": {
+      "target": "Only the highest padding label can deviate when a modular offset is added with the encoded register wrap modulus. The source relates deviation to trace distance, composes encoded operations, and analyzes piecewise arithmetic networks and costs.",
+      "boundary": "§3, Definition 3.1 and Theorem 3.2, high padding-label bound. For every lower label and every valid offset and residue, there is no value or label error when the register holds the whole padding range. Any deviant in-range label is the largest label. The finite set of deviating padding labels has cardinality at most one. Trace distance and construction of approximate arithmetic circuits. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.EncodedAdd19.offTopLabel_good": {
+              "coverage": "restricted",
+              "note": "For every lower label and every valid offset and residue, there is no value or label error when the register holds the whole padding range."
+            },
+            "QatlibQuantumCircuits.EncodedAdd19.badLabel_eq_top": {
+              "coverage": "restricted",
+              "note": "Any deviant in-range label is the largest label."
+            },
+            "QatlibQuantumCircuits.EncodedAdd19.badLabels_card_le_one": {
+              "coverage": "restricted",
+              "note": "The finite set of deviating padding labels has cardinality at most one."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source relates deviation to trace distance, composes encoded operations, and analyzes piecewise arithmetic networks and costs.",
+      "boundary": "Trace distance and construction of approximate arithmetic circuits. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Only the highest padding label can deviate when a modular offset is added with the encoded register wrap modulus. The source relates deviation to trace distance, composes encoded operations, and analyzes piecewise arithmetic networks and costs.",
+      "boundary": "§3, Definition 3.1 and Theorem 3.2, high padding-label bound. For every lower label and every valid offset and residue, there is no value or label error when the register holds the whole padding range. Any deviant in-range label is the largest label. The finite set of deviating padding labels has cardinality at most one. Trace distance and construction of approximate arithmetic circuits. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.EncodedAdd19.offTopLabel_good": {
+              "coverage": "restricted",
+              "note": "For every lower label and every valid offset and residue, there is no value or label error when the register holds the whole padding range."
+            },
+            "QatlibQuantumCircuits.EncodedAdd19.badLabel_eq_top": {
+              "coverage": "restricted",
+              "note": "Any deviant in-range label is the largest label."
+            },
+            "QatlibQuantumCircuits.EncodedAdd19.badLabels_card_le_one": {
+              "coverage": "restricted",
+              "note": "The finite set of deviating padding labels has cardinality at most one."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source relates deviation to trace distance, composes encoded operations, and analyzes piecewise arithmetic networks and costs.",
+      "boundary": "Trace distance and construction of approximate arithmetic circuits. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

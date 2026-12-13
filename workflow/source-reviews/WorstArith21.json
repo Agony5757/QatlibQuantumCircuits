@@ -1,0 +1,81 @@
+{
+  "paper_id": "WorstArith21",
+  "source_sha256": "34a0d249c4475e5e4430b062c14b826c547e65611b7d1e98f5480c548d14705e",
+  "library_commit": "0956f1569695c9adadc474e2ac1b5bcc41b780bd",
+  "consumer": "verification/Batch49Consumer.lean",
+  "source_version": "2101.04764v1",
+  "dimensions": {
+    "math": {
+      "target": "The depth and T-depth of a parallel opening layer and a sequence of controlled adders give the stated hybrid multiplier costs. The source studies hardware and decomposition choices and compares worst-case depth and width metrics.",
+      "boundary": "§§IV C–E, Eqs. (10)–(12), hybrid multiplier resource accounting. The parallel layer depth plus the sum of controlled-adder depths reduces to the displayed formula. The resulting width and T-depth give an exact cubic width–T-depth product. Decomposed gates, hardware placement and full space-time comparison. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.WorstArith21.hybrid_depth": {
+              "coverage": "restricted",
+              "note": "The parallel layer depth plus the sum of controlled-adder depths reduces to the displayed formula."
+            },
+            "QatlibQuantumCircuits.WorstArith21.hybrid_KQT": {
+              "coverage": "restricted",
+              "note": "The resulting width and T-depth give an exact cubic width–T-depth product."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source studies hardware and decomposition choices and compares worst-case depth and width metrics.",
+      "boundary": "Decomposed gates, hardware placement and full space-time comparison. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source studies hardware and decomposition choices and compares worst-case depth and width metrics.",
+      "boundary": "Decomposed gates, hardware placement and full space-time comparison. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The depth and T-depth of a parallel opening layer and a sequence of controlled adders give the stated hybrid multiplier costs. The source studies hardware and decomposition choices and compares worst-case depth and width metrics.",
+      "boundary": "§§IV C–E, Eqs. (10)–(12), hybrid multiplier resource accounting. The parallel layer depth plus the sum of controlled-adder depths reduces to the displayed formula. The resulting width and T-depth give an exact cubic width–T-depth product. Decomposed gates, hardware placement and full space-time comparison. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.WorstArith21.hybrid_depth": {
+              "coverage": "restricted",
+              "note": "The parallel layer depth plus the sum of controlled-adder depths reduces to the displayed formula."
+            },
+            "QatlibQuantumCircuits.WorstArith21.hybrid_KQT": {
+              "coverage": "restricted",
+              "note": "The resulting width and T-depth give an exact cubic width–T-depth product."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

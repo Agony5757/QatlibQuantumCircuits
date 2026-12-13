@@ -1,0 +1,89 @@
+{
+  "paper_id": "QquintToff23",
+  "source_sha256": "7a9c702f3d7fcfeb89c1090249e9feb3d4cba8a17cded3c5668126826222ac44",
+  "library_commit": "0956f1569695c9adadc474e2ac1b5bcc41b780bd",
+  "consumer": "verification/Batch49Consumer.lean",
+  "source_version": "2212.12505v2",
+  "dimensions": {
+    "math": {
+      "target": "The controlled exchange marks four one-bits in level four, triggers the central gate only on the all-one input and is reversed. The source treats longer phase ladders and their cost and applies them to Grover iterations.",
+      "boundary": "§§II A and III C, Eq. (1) and Table I, five-bit controlled phase. For all four input bits the flag reaches level four exactly for the all-one basis label. The controlled exchange is involutive on every control and target label. For the single-bit encoding of the last ququint, the phase trigger holds exactly when each of the five input bits is one. General phase ladder and implementation costs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QquintToff23.flag_eq_aux_iff": {
+              "coverage": "restricted",
+              "note": "For all four input bits the flag reaches level four exactly for the all-one basis label."
+            },
+            "QatlibQuantumCircuits.QquintToff23.flag_uncompute": {
+              "coverage": "restricted",
+              "note": "The controlled exchange is involutive on every control and target label."
+            },
+            "QatlibQuantumCircuits.QquintToff23.five_bit_phase_label": {
+              "coverage": "restricted",
+              "note": "For the single-bit encoding of the last ququint, the phase trigger holds exactly when each of the five input bits is one."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source treats longer phase ladders and their cost and applies them to Grover iterations.",
+      "boundary": "General phase ladder and implementation costs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The controlled exchange marks four one-bits in level four, triggers the central gate only on the all-one input and is reversed. The source treats longer phase ladders and their cost and applies them to Grover iterations.",
+      "boundary": "§§II A and III C, Eq. (1) and Table I, five-bit controlled phase. For all four input bits the flag reaches level four exactly for the all-one basis label. The controlled exchange is involutive on every control and target label. For the single-bit encoding of the last ququint, the phase trigger holds exactly when each of the five input bits is one. General phase ladder and implementation costs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QquintToff23.flag_eq_aux_iff": {
+              "coverage": "restricted",
+              "note": "For all four input bits the flag reaches level four exactly for the all-one basis label."
+            },
+            "QatlibQuantumCircuits.QquintToff23.flag_uncompute": {
+              "coverage": "restricted",
+              "note": "The controlled exchange is involutive on every control and target label."
+            },
+            "QatlibQuantumCircuits.QquintToff23.five_bit_phase_label": {
+              "coverage": "restricted",
+              "note": "For the single-bit encoding of the last ququint, the phase trigger holds exactly when each of the five input bits is one."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source treats longer phase ladders and their cost and applies them to Grover iterations.",
+      "boundary": "General phase ladder and implementation costs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

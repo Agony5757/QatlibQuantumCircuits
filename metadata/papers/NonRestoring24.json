@@ -1,0 +1,111 @@
+{
+  "id": "NonRestoring24",
+  "cite_key": "NonRestoring24",
+  "title": "Boosting the Efficiency of Quantum Divider through Effective Design Space Exploration",
+  "authors": [
+    "Siyi Wang",
+    "Eugene Lim",
+    "Anupam Chattopadhyay"
+  ],
+  "year": "2024",
+  "arxiv_id": "2403.01206",
+  "doi": "10.1109/ISCAS58744.2024.10557991",
+  "summary": "Constructs non-restoring divider circuits from configurable adders and compares their resource tradeoffs.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2403.01206v1",
+    "version": "v1",
+    "sha256": "5d87d1c445a245bf17da46aba8ad99b88864d6aa4ad15b8e3406707cacf071b5"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§III, Algorithm 1, one signed remainder transition",
+      "statement": "The next remainder uses sign-dependent addition or subtraction after a left shift, and a final conditional addition normalizes the remainder.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Full quotient extraction, reversible networks and resource measurements",
+      "statement": "The source constructs complete divider designs and estimates Toffoli depth and count and qubit usage.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.NonRestoring24.step_in_range",
+      "claims": [
+        "c001"
+      ],
+      "note": "For an integer signed remainder in the half-open interval from minus the divisor to the divisor, a next bit preserves the interval."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.NonRestoring24.restore_step_eq_remainder",
+      "claims": [
+        "c001"
+      ],
+      "note": "Normalizing the next signed remainder gives the canonical Euclidean remainder of twice the prior normalized remainder plus the next bit."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The next remainder uses sign-dependent addition or subtraction after a left shift, and a final conditional addition normalizes the remainder. The source constructs complete divider designs and estimates Toffoli depth and count and qubit usage.",
+      "boundary": "§III, Algorithm 1, one signed remainder transition. For an integer signed remainder in the half-open interval from minus the divisor to the divisor, a next bit preserves the interval. Normalizing the next signed remainder gives the canonical Euclidean remainder of twice the prior normalized remainder plus the next bit. Full quotient extraction, reversible networks and resource measurements. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NonRestoring24.restore_step_eq_remainder",
+          "coverage": "restricted",
+          "note": "Normalizing the next signed remainder gives the canonical Euclidean remainder of twice the prior normalized remainder plus the next bit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NonRestoring24.step_in_range",
+          "coverage": "restricted",
+          "note": "For an integer signed remainder in the half-open interval from minus the divisor to the divisor, a next bit preserves the interval."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source constructs complete divider designs and estimates Toffoli depth and count and qubit usage.",
+      "boundary": "Full quotient extraction, reversible networks and resource measurements. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The next remainder uses sign-dependent addition or subtraction after a left shift, and a final conditional addition normalizes the remainder. The source constructs complete divider designs and estimates Toffoli depth and count and qubit usage.",
+      "boundary": "§III, Algorithm 1, one signed remainder transition. For an integer signed remainder in the half-open interval from minus the divisor to the divisor, a next bit preserves the interval. Normalizing the next signed remainder gives the canonical Euclidean remainder of twice the prior normalized remainder plus the next bit. Full quotient extraction, reversible networks and resource measurements. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.NonRestoring24.restore_step_eq_remainder",
+          "coverage": "restricted",
+          "note": "Normalizing the next signed remainder gives the canonical Euclidean remainder of twice the prior normalized remainder plus the next bit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.NonRestoring24.step_in_range",
+          "coverage": "restricted",
+          "note": "For an integer signed remainder in the half-open interval from minus the divisor to the divisor, a next bit preserves the interval."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source constructs complete divider designs and estimates Toffoli depth and count and qubit usage.",
+      "boundary": "Full quotient extraction, reversible networks and resource measurements. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0956f1569695c9adadc474e2ac1b5bcc41b780bd"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "ActiveQram18",
+  "cite_key": "ActiveQram18",
+  "title": "Note on (active-)QRAM-style data access as a quantum circuit",
+  "authors": [
+    "Tore Vincent Carstens",
+    "Dirk Oliver Theis"
+  ],
+  "year": "2018",
+  "arxiv_id": "1810.10759",
+  "summary": "Describes a parallel active QRAM tree with coherent down, run and up stages.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1810.10759v1",
+    "version": "v1",
+    "sha256": "54bbeaf51b76b4214d620f2426eae4198982c6614279077d460fe58ed861940e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.1.2, finite sum for address registers",
+      "statement": "The address register width is obtained by summing level widths weighted by powers of two.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Down–Run–Up circuit and full resource analysis",
+      "statement": "The source routes data through an active tree and compares its depth, width and auxiliary resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ActiveQram18.addressCount_succ",
+      "claims": [
+        "c001"
+      ],
+      "note": "Adding one level gives the recurrence equal to twice the previous sum plus the previous depth."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ActiveQram18.addressCount_exact",
+      "claims": [
+        "c001"
+      ],
+      "note": "The reported finite sum plus the depth plus one is exactly the number of leaves."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The address register width is obtained by summing level widths weighted by powers of two. The source routes data through an active tree and compares its depth, width and auxiliary resources.",
+      "boundary": "§2.1.2, finite sum for address registers. Adding one level gives the recurrence equal to twice the previous sum plus the previous depth. The reported finite sum plus the depth plus one is exactly the number of leaves. Down–Run–Up circuit and full resource analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ActiveQram18.addressCount_exact",
+          "coverage": "restricted",
+          "note": "The reported finite sum plus the depth plus one is exactly the number of leaves."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ActiveQram18.addressCount_succ",
+          "coverage": "restricted",
+          "note": "Adding one level gives the recurrence equal to twice the previous sum plus the previous depth."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "The address register width is obtained by summing level widths weighted by powers of two. The source routes data through an active tree and compares its depth, width and auxiliary resources.",
+      "boundary": "§2.1.2, finite sum for address registers. Adding one level gives the recurrence equal to twice the previous sum plus the previous depth. The reported finite sum plus the depth plus one is exactly the number of leaves. Down–Run–Up circuit and full resource analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ActiveQram18.addressCount_exact",
+          "coverage": "restricted",
+          "note": "The reported finite sum plus the depth plus one is exactly the number of leaves."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ActiveQram18.addressCount_succ",
+          "coverage": "restricted",
+          "note": "Adding one level gives the recurrence equal to twice the previous sum plus the previous depth."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The source routes data through an active tree and compares its depth, width and auxiliary resources.",
+      "boundary": "Down–Run–Up circuit and full resource analysis. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "The address register width is obtained by summing level widths weighted by powers of two. The source routes data through an active tree and compares its depth, width and auxiliary resources.",
+      "boundary": "§2.1.2, finite sum for address registers. Adding one level gives the recurrence equal to twice the previous sum plus the previous depth. The reported finite sum plus the depth plus one is exactly the number of leaves. Down–Run–Up circuit and full resource analysis. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ActiveQram18.addressCount_exact",
+          "coverage": "restricted",
+          "note": "The reported finite sum plus the depth plus one is exactly the number of leaves."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ActiveQram18.addressCount_succ",
+          "coverage": "restricted",
+          "note": "Adding one level gives the recurrence equal to twice the previous sum plus the previous depth."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0956f1569695c9adadc474e2ac1b5bcc41b780bd"
+  }
+}
