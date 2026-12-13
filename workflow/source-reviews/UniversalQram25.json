@@ -1,0 +1,81 @@
+{
+  "paper_id": "UniversalQram25",
+  "source_sha256": "0be580ad7d8ee3c9fc3fdcf9686eeb0c9a452df3f634f2658ebe3b52224ca423",
+  "library_commit": "c69b3a459734f9ceb7d4fc748c63a475daf94cc1",
+  "consumer": "verification/Batch43Consumer.lean",
+  "source_version": "2512.12999v3",
+  "dimensions": {
+    "math": {
+      "target": "The joint lookup comprises controlled flips of output bits in which the same address and memory registers remain the controls. The work derives a full lookup unitary and Hamiltonian, discusses locality and states assumptions needed for execution-time claims.",
+      "boundary": "Eq. (3), Lemma 2.3 and Corollary 2.4, basis cell factors. For arbitrary address and word index types with decidable equality any two cell basis actions commute, with no distinction between coincident and separate indices needed. Every cell action squares to the identity on the full symbolic address, output and memory record. Full universal unitary, commuting-projector Hamiltonian and routing. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.UniversalQram25.cells_commute": {
+              "coverage": "restricted",
+              "note": "For arbitrary address and word index types with decidable equality any two cell basis actions commute, with no distinction between coincident and separate indices needed."
+            },
+            "QatlibQuantumCircuits.UniversalQram25.cell_involutive": {
+              "coverage": "restricted",
+              "note": "Every cell action squares to the identity on the full symbolic address, output and memory record."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The work derives a full lookup unitary and Hamiltonian, discusses locality and states assumptions needed for execution-time claims.",
+      "boundary": "Full universal unitary, commuting-projector Hamiltonian and routing. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The joint lookup comprises controlled flips of output bits in which the same address and memory registers remain the controls. The work derives a full lookup unitary and Hamiltonian, discusses locality and states assumptions needed for execution-time claims.",
+      "boundary": "Eq. (3), Lemma 2.3 and Corollary 2.4, basis cell factors. For arbitrary address and word index types with decidable equality any two cell basis actions commute, with no distinction between coincident and separate indices needed. Every cell action squares to the identity on the full symbolic address, output and memory record. Full universal unitary, commuting-projector Hamiltonian and routing. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.UniversalQram25.cells_commute": {
+              "coverage": "restricted",
+              "note": "For arbitrary address and word index types with decidable equality any two cell basis actions commute, with no distinction between coincident and separate indices needed."
+            },
+            "QatlibQuantumCircuits.UniversalQram25.cell_involutive": {
+              "coverage": "restricted",
+              "note": "Every cell action squares to the identity on the full symbolic address, output and memory record."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The work derives a full lookup unitary and Hamiltonian, discusses locality and states assumptions needed for execution-time claims.",
+      "boundary": "Full universal unitary, commuting-projector Hamiltonian and routing. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

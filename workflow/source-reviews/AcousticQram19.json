@@ -1,0 +1,81 @@
+{
+  "paper_id": "AcousticQram19",
+  "source_sha256": "523e1478d38527338c79942bb336b3fbe6f7738833cb211621cb308a6798b60a",
+  "library_commit": "c69b3a459734f9ceb7d4fc748c63a475daf94cc1",
+  "consumer": "verification/Batch43Consumer.lean",
+  "source_version": "1906.11340v2",
+  "dimensions": {
+    "math": {
+      "target": "The exchange interaction swaps two modes at its full transfer angle and equally splits an initial excitation at half that angle. The source designs the hybrid acoustic architecture and analyzes its gates, coherence, errors and hardware trade-offs.",
+      "boundary": "cQAD coupling discussion and Fig. 2, single-excitation swap and beam splitter. In the complex two-mode amplitude model, pi over two sends the initial excitation to the other mode with the exchange phase. At pi over four the two squared amplitudes are both one half. Hamiltonian realization, multimode routing and physical costs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AcousticQram19.swap_angle": {
+              "coverage": "restricted",
+              "note": "In the complex two-mode amplitude model, pi over two sends the initial excitation to the other mode with the exchange phase."
+            },
+            "QatlibQuantumCircuits.AcousticQram19.balanced_angle": {
+              "coverage": "restricted",
+              "note": "At pi over four the two squared amplitudes are both one half."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source designs the hybrid acoustic architecture and analyzes its gates, coherence, errors and hardware trade-offs.",
+      "boundary": "Hamiltonian realization, multimode routing and physical costs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The exchange interaction swaps two modes at its full transfer angle and equally splits an initial excitation at half that angle. The source designs the hybrid acoustic architecture and analyzes its gates, coherence, errors and hardware trade-offs.",
+      "boundary": "cQAD coupling discussion and Fig. 2, single-excitation swap and beam splitter. In the complex two-mode amplitude model, pi over two sends the initial excitation to the other mode with the exchange phase. At pi over four the two squared amplitudes are both one half. Hamiltonian realization, multimode routing and physical costs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AcousticQram19.swap_angle": {
+              "coverage": "restricted",
+              "note": "In the complex two-mode amplitude model, pi over two sends the initial excitation to the other mode with the exchange phase."
+            },
+            "QatlibQuantumCircuits.AcousticQram19.balanced_angle": {
+              "coverage": "restricted",
+              "note": "At pi over four the two squared amplitudes are both one half."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source designs the hybrid acoustic architecture and analyzes its gates, coherence, errors and hardware trade-offs.",
+      "boundary": "Hamiltonian realization, multimode routing and physical costs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

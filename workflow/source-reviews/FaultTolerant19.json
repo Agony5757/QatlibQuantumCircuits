@@ -1,0 +1,95 @@
+{
+  "paper_id": "FaultTolerant19",
+  "source_sha256": "bf86d387bec99f41c54dd0f3a371f07d53185eae7d89dace3a52442b36f7061e",
+  "library_commit": "c69b3a459734f9ceb7d4fc748c63a475daf94cc1",
+  "consumer": "verification/Batch43Consumer.lean",
+  "source_version": "1902.01329v2",
+  "dimensions": {
+    "math": {
+      "target": "Sequential Toffoli conversion gives the displayed T-gate count and depends exponentially on address width. The source analyzes several circuits, implementation strategies and resource estimates after fault-tolerant mapping.",
+      "boundary": "§IV and Eq. (5), sequential bucket-brigade T counts. Seven times the stated Toffoli count equals the displayed T count for natural widths, with truncation handled explicitly. At positive width, one extra level doubles Toffoli count and adds exactly four. Construction, parallel-depth and error-corrected resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FaultTolerant19.sequential_t_count": {
+              "coverage": "restricted",
+              "note": "Seven times the stated Toffoli count equals the displayed T count for natural widths, with truncation handled explicitly."
+            },
+            "QatlibQuantumCircuits.FaultTolerant19.next_level_count": {
+              "coverage": "restricted",
+              "note": "At positive width, one extra level doubles Toffoli count and adds exactly four."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Sequential Toffoli conversion gives the displayed T-gate count and depends exponentially on address width. The source analyzes several circuits, implementation strategies and resource estimates after fault-tolerant mapping.",
+      "boundary": "§IV and Eq. (5), sequential bucket-brigade T counts. Seven times the stated Toffoli count equals the displayed T count for natural widths, with truncation handled explicitly. At positive width, one extra level doubles Toffoli count and adds exactly four. Construction, parallel-depth and error-corrected resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FaultTolerant19.sequential_t_count": {
+              "coverage": "restricted",
+              "note": "Seven times the stated Toffoli count equals the displayed T count for natural widths, with truncation handled explicitly."
+            },
+            "QatlibQuantumCircuits.FaultTolerant19.next_level_count": {
+              "coverage": "restricted",
+              "note": "At positive width, one extra level doubles Toffoli count and adds exactly four."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source analyzes several circuits, implementation strategies and resource estimates after fault-tolerant mapping.",
+      "boundary": "Construction, parallel-depth and error-corrected resources. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Sequential Toffoli conversion gives the displayed T-gate count and depends exponentially on address width. The source analyzes several circuits, implementation strategies and resource estimates after fault-tolerant mapping.",
+      "boundary": "§IV and Eq. (5), sequential bucket-brigade T counts. Seven times the stated Toffoli count equals the displayed T count for natural widths, with truncation handled explicitly. At positive width, one extra level doubles Toffoli count and adds exactly four. Construction, parallel-depth and error-corrected resources. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.FaultTolerant19.sequential_t_count": {
+              "coverage": "restricted",
+              "note": "Seven times the stated Toffoli count equals the displayed T count for natural widths, with truncation handled explicitly."
+            },
+            "QatlibQuantumCircuits.FaultTolerant19.next_level_count": {
+              "coverage": "restricted",
+              "note": "At positive width, one extra level doubles Toffoli count and adds exactly four."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

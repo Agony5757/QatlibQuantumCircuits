@@ -1,0 +1,94 @@
+{
+  "id": "OriginalQram07",
+  "cite_key": "OriginalQram07",
+  "title": "Quantum random access memory",
+  "authors": [
+    "Vittorio Giovannetti",
+    "Seth Lloyd",
+    "Lorenzo Maccone"
+  ],
+  "year": "2007",
+  "arxiv_id": "0708.1879",
+  "doi": "10.1103/physrevlett.100.160501",
+  "summary": "Introduces a bucket-brigade approach to quantum random access memory and compares it to fanout.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0708.1879v2",
+    "version": "v2",
+    "sha256": "d5100e93a31ad3c4ab7136b6638b75bc97ca18d2beb58c3a65260b4b72c86d82"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Fanout dephasing discussion near Fig. 1",
+      "statement": "Dephasing on k binary address lines can lead to a 2-to-the-negative-k fidelity factor in the equal-branch model.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Quantum routing and hardware resources",
+      "statement": "The source introduces an address-controlled routing tree and derives resource comparisons and noise mechanisms across two architectures.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.OriginalQram07.uniform_sector_factor",
+      "claims": [
+        "c001"
+      ],
+      "note": "For a uniform partition into 2^k sectors the sum of squared sector weights is exactly (1/2)^k, including k = 0."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Dephasing on k binary address lines can lead to a 2-to-the-negative-k fidelity factor in the equal-branch model. The source introduces an address-controlled routing tree and derives resource comparisons and noise mechanisms across two architectures.",
+      "boundary": "Fanout dephasing discussion near Fig. 1. For a uniform partition into 2^k sectors the sum of squared sector weights is exactly (1/2)^k, including k = 0. Quantum routing and hardware resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.OriginalQram07.uniform_sector_factor",
+          "coverage": "restricted",
+          "note": "For a uniform partition into 2^k sectors the sum of squared sector weights is exactly (1/2)^k, including k = 0."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source introduces an address-controlled routing tree and derives resource comparisons and noise mechanisms across two architectures.",
+      "boundary": "Quantum routing and hardware resources. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Dephasing on k binary address lines can lead to a 2-to-the-negative-k fidelity factor in the equal-branch model. The source introduces an address-controlled routing tree and derives resource comparisons and noise mechanisms across two architectures.",
+      "boundary": "Fanout dephasing discussion near Fig. 1. For a uniform partition into 2^k sectors the sum of squared sector weights is exactly (1/2)^k, including k = 0. Quantum routing and hardware resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.OriginalQram07.uniform_sector_factor",
+          "coverage": "restricted",
+          "note": "For a uniform partition into 2^k sectors the sum of squared sector weights is exactly (1/2)^k, including k = 0."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source introduces an address-controlled routing tree and derives resource comparisons and noise mechanisms across two architectures.",
+      "boundary": "Quantum routing and hardware resources. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c69b3a459734f9ceb7d4fc748c63a475daf94cc1"
+  }
+}

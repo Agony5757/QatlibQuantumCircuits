@@ -1,0 +1,112 @@
+{
+  "id": "PhononRouter24",
+  "cite_key": "PhononRouter24",
+  "title": "Quantum random access memory with transmon-controlled phonon routing",
+  "authors": [
+    "Zhaoyou Wang",
+    "Hong Qiao",
+    "Andrew N. Cleland",
+    "Liang Jiang"
+  ],
+  "year": "2024",
+  "arxiv_id": "2411.00719",
+  "doi": "10.1103/physrevlett.134.210601",
+  "summary": "Implements transmon-controlled routing of phonons in a QRAM architecture.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2411.00719v2",
+    "version": "v2",
+    "sha256": "0f815069c97111118a5042ef30c80d2389339f04768ac9b3792a73ad665daa0b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Fig. 1(b), two-port beam splitting and controlled phase",
+      "statement": "The router applies a sign to the left path between two identical beam splitters, switching the output port.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Hardware simulation, error detection and query protocol",
+      "statement": "The source models the conditional scatterer, plans router integration and quantifies errors, layout demands and experimental limits.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.PhononRouter24.unshifted_identity",
+      "claims": [
+        "c001"
+      ],
+      "note": "For normalized splitter scale the action on arbitrary two-port amplitudes is exactly the identity for the unshifted control."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.PhononRouter24.shifted_exchange",
+      "claims": [
+        "c001"
+      ],
+      "note": "The controlled path phase gives the exact two-port swap matrix in the paper's sign convention."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The router applies a sign to the left path between two identical beam splitters, switching the output port. The source models the conditional scatterer, plans router integration and quantifies errors, layout demands and experimental limits.",
+      "boundary": "Fig. 1(b), two-port beam splitting and controlled phase. For normalized splitter scale the action on arbitrary two-port amplitudes is exactly the identity for the unshifted control. The controlled path phase gives the exact two-port swap matrix in the paper's sign convention. Hardware simulation, error detection and query protocol. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PhononRouter24.shifted_exchange",
+          "coverage": "restricted",
+          "note": "The controlled path phase gives the exact two-port swap matrix in the paper's sign convention."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PhononRouter24.unshifted_identity",
+          "coverage": "restricted",
+          "note": "For normalized splitter scale the action on arbitrary two-port amplitudes is exactly the identity for the unshifted control."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source models the conditional scatterer, plans router integration and quantifies errors, layout demands and experimental limits.",
+      "boundary": "Hardware simulation, error detection and query protocol. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The router applies a sign to the left path between two identical beam splitters, switching the output port. The source models the conditional scatterer, plans router integration and quantifies errors, layout demands and experimental limits.",
+      "boundary": "Fig. 1(b), two-port beam splitting and controlled phase. For normalized splitter scale the action on arbitrary two-port amplitudes is exactly the identity for the unshifted control. The controlled path phase gives the exact two-port swap matrix in the paper's sign convention. Hardware simulation, error detection and query protocol. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.PhononRouter24.shifted_exchange",
+          "coverage": "restricted",
+          "note": "The controlled path phase gives the exact two-port swap matrix in the paper's sign convention."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.PhononRouter24.unshifted_identity",
+          "coverage": "restricted",
+          "note": "For normalized splitter scale the action on arbitrary two-port amplitudes is exactly the identity for the unshifted control."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source models the conditional scatterer, plans router integration and quantifies errors, layout demands and experimental limits.",
+      "boundary": "Hardware simulation, error detection and query protocol. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "c69b3a459734f9ceb7d4fc748c63a475daf94cc1"
+  }
+}

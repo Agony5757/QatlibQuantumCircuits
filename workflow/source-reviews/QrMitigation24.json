@@ -1,0 +1,95 @@
+{
+  "paper_id": "QrMitigation24",
+  "source_sha256": "980e80a39ef18e226e2dd72cd9954213aeb87f0e0d32836f3ac3a048e2f59788",
+  "library_commit": "c69b3a459734f9ceb7d4fc748c63a475daf94cc1",
+  "consumer": "verification/Batch43Consumer.lean",
+  "source_version": "2403.06340v2",
+  "dimensions": {
+    "math": {
+      "target": "Inserting inverses in digital folding changes the number of gates while preserving the ideal circuit action. The source proposes and evaluates extrapolation strategies, sampling methods and practical mitigation costs.",
+      "boundary": "§II, global and local circuit folds. For any group operation and fold degree the ideal global product is preserved. An explicitly folded local word has the original operation and exactly twice the fold degree plus one gate occurrences. Noise scaling, extrapolation and hardware validation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QrMitigation24.global_fold": {
+              "coverage": "restricted",
+              "note": "For any group operation and fold degree the ideal global product is preserved."
+            },
+            "QatlibQuantumCircuits.QrMitigation24.local_fold": {
+              "coverage": "restricted",
+              "note": "An explicitly folded local word has the original operation and exactly twice the fold degree plus one gate occurrences."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source proposes and evaluates extrapolation strategies, sampling methods and practical mitigation costs.",
+      "boundary": "Noise scaling, extrapolation and hardware validation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Inserting inverses in digital folding changes the number of gates while preserving the ideal circuit action. The source proposes and evaluates extrapolation strategies, sampling methods and practical mitigation costs.",
+      "boundary": "§II, global and local circuit folds. For any group operation and fold degree the ideal global product is preserved. An explicitly folded local word has the original operation and exactly twice the fold degree plus one gate occurrences. Noise scaling, extrapolation and hardware validation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QrMitigation24.global_fold": {
+              "coverage": "restricted",
+              "note": "For any group operation and fold degree the ideal global product is preserved."
+            },
+            "QatlibQuantumCircuits.QrMitigation24.local_fold": {
+              "coverage": "restricted",
+              "note": "An explicitly folded local word has the original operation and exactly twice the fold degree plus one gate occurrences."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Inserting inverses in digital folding changes the number of gates while preserving the ideal circuit action. The source proposes and evaluates extrapolation strategies, sampling methods and practical mitigation costs.",
+      "boundary": "§II, global and local circuit folds. For any group operation and fold degree the ideal global product is preserved. An explicitly folded local word has the original operation and exactly twice the fold degree plus one gate occurrences. Noise scaling, extrapolation and hardware validation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QrMitigation24.global_fold": {
+              "coverage": "restricted",
+              "note": "For any group operation and fold degree the ideal global product is preserved."
+            },
+            "QatlibQuantumCircuits.QrMitigation24.local_fold": {
+              "coverage": "restricted",
+              "note": "An explicitly folded local word has the original operation and exactly twice the fold degree plus one gate occurrences."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
