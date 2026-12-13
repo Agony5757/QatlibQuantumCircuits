@@ -1,0 +1,81 @@
+{
+  "paper_id": "RoutingRl19",
+  "source_sha256": "4d9018198e43a1ea33b6f6b6290bcdcdd5f390b963b013311f4ec3dc527938cd",
+  "library_commit": "62345374b3e88dd19326ba3d440693a302bd5624",
+  "consumer": "verification/Batch53Consumer.lean",
+  "source_version": "1812.11619v2",
+  "dimensions": {
+    "math": {
+      "target": "The deterministic Bellman step mixes the old value with a reward plus a discounted next-state value. The source describes action selection, training and experimental gate routing under connectivity constraints.",
+      "boundary": "§1, Eq. (1), fixed-target scalar update. The signed error from the stated target is exactly scaled by one minus the learning rate. If the rate is at most one, the absolute error has the same nonnegative factor. Combinatorial action generation and complete routing policy. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RoutingRl19.update_error": {
+              "coverage": "restricted",
+              "note": "The signed error from the stated target is exactly scaled by one minus the learning rate."
+            },
+            "QatlibQuantumCircuits.RoutingRl19.update_contract": {
+              "coverage": "restricted",
+              "note": "If the rate is at most one, the absolute error has the same nonnegative factor."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source describes action selection, training and experimental gate routing under connectivity constraints.",
+      "boundary": "Combinatorial action generation and complete routing policy. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The deterministic Bellman step mixes the old value with a reward plus a discounted next-state value. The source describes action selection, training and experimental gate routing under connectivity constraints.",
+      "boundary": "§1, Eq. (1), fixed-target scalar update. The signed error from the stated target is exactly scaled by one minus the learning rate. If the rate is at most one, the absolute error has the same nonnegative factor. Combinatorial action generation and complete routing policy. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.RoutingRl19.update_error": {
+              "coverage": "restricted",
+              "note": "The signed error from the stated target is exactly scaled by one minus the learning rate."
+            },
+            "QatlibQuantumCircuits.RoutingRl19.update_contract": {
+              "coverage": "restricted",
+              "note": "If the rate is at most one, the absolute error has the same nonnegative factor."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source describes action selection, training and experimental gate routing under connectivity constraints.",
+      "boundary": "Combinatorial action generation and complete routing policy. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "paper_id": "LinearSynth11",
+  "source_sha256": "b3fd0fbdd12c0112076c3e6d94ccb1e75b1b45469af822c31d891fcf8fe20b81",
+  "library_commit": "62345374b3e88dd19326ba3d440693a302bd5624",
+  "consumer": "verification/Batch53Consumer.lean",
+  "source_version": "1110.6412v2",
+  "dimensions": {
+    "math": {
+      "target": "The line-gap cost measures intervening wires and is doubled by a forward routing pass followed by restoration. The source studies circuit synthesis and optimization and compares the resulting gate costs.",
+      "boundary": "§3, nearest-neighbor cost and SWAP insertion. The intervening-wire count is symmetric in the two distinct line indices. For distinct lines, that count vanishes exactly for adjacency in either order. Twice that count gives the reported forward-and-return scalar accounting. The literal signed expression in the source gives unequal values for the two orientations of the same adjacent pair. Complete synthesis, templates and optimal mappings. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.LinearSynth11.nearestCost_symm": {
+              "coverage": "restricted",
+              "note": "The intervening-wire count is symmetric in the two distinct line indices."
+            },
+            "QatlibQuantumCircuits.LinearSynth11.zero_nearestCost_iff": {
+              "coverage": "restricted",
+              "note": "For distinct lines, that count vanishes exactly for adjacency in either order."
+            },
+            "QatlibQuantumCircuits.LinearSynth11.nearestCost_round_trip": {
+              "coverage": "restricted",
+              "note": "Twice that count gives the reported forward-and-return scalar accounting."
+            },
+            "QatlibQuantumCircuits.LinearSynth11.printed_adjacent_difference": {
+              "coverage": "restricted",
+              "note": "The literal signed expression in the source gives unequal values for the two orientations of the same adjacent pair."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source studies circuit synthesis and optimization and compares the resulting gate costs.",
+      "boundary": "Complete synthesis, templates and optimal mappings. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The line-gap cost measures intervening wires and is doubled by a forward routing pass followed by restoration. The source studies circuit synthesis and optimization and compares the resulting gate costs.",
+      "boundary": "§3, nearest-neighbor cost and SWAP insertion. The intervening-wire count is symmetric in the two distinct line indices. For distinct lines, that count vanishes exactly for adjacency in either order. Twice that count gives the reported forward-and-return scalar accounting. The literal signed expression in the source gives unequal values for the two orientations of the same adjacent pair. Complete synthesis, templates and optimal mappings. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.LinearSynth11.nearestCost_symm": {
+              "coverage": "restricted",
+              "note": "The intervening-wire count is symmetric in the two distinct line indices."
+            },
+            "QatlibQuantumCircuits.LinearSynth11.zero_nearestCost_iff": {
+              "coverage": "restricted",
+              "note": "For distinct lines, that count vanishes exactly for adjacency in either order."
+            },
+            "QatlibQuantumCircuits.LinearSynth11.nearestCost_round_trip": {
+              "coverage": "restricted",
+              "note": "Twice that count gives the reported forward-and-return scalar accounting."
+            },
+            "QatlibQuantumCircuits.LinearSynth11.printed_adjacent_difference": {
+              "coverage": "restricted",
+              "note": "The literal signed expression in the source gives unequal values for the two orientations of the same adjacent pair."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The line-gap cost measures intervening wires and is doubled by a forward routing pass followed by restoration. The source studies circuit synthesis and optimization and compares the resulting gate costs.",
+      "boundary": "§3, nearest-neighbor cost and SWAP insertion. The intervening-wire count is symmetric in the two distinct line indices. For distinct lines, that count vanishes exactly for adjacency in either order. Twice that count gives the reported forward-and-return scalar accounting. The literal signed expression in the source gives unequal values for the two orientations of the same adjacent pair. Complete synthesis, templates and optimal mappings. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.LinearSynth11.nearestCost_symm": {
+              "coverage": "restricted",
+              "note": "The intervening-wire count is symmetric in the two distinct line indices."
+            },
+            "QatlibQuantumCircuits.LinearSynth11.zero_nearestCost_iff": {
+              "coverage": "restricted",
+              "note": "For distinct lines, that count vanishes exactly for adjacency in either order."
+            },
+            "QatlibQuantumCircuits.LinearSynth11.nearestCost_round_trip": {
+              "coverage": "restricted",
+              "note": "Twice that count gives the reported forward-and-return scalar accounting."
+            },
+            "QatlibQuantumCircuits.LinearSynth11.printed_adjacent_difference": {
+              "coverage": "restricted",
+              "note": "The literal signed expression in the source gives unequal values for the two orientations of the same adjacent pair."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

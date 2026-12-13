@@ -1,0 +1,114 @@
+{
+  "id": "Mlqm24",
+  "cite_key": "Mlqm24",
+  "title": "MLQM: Machine Learning Approach for Accelerating Optimal Qubit Mapping",
+  "authors": [
+    "Wenjie Sun",
+    "Xiaoyu Li",
+    "Lianhui Yu",
+    "Zhigang Wang",
+    "Geng Chen",
+    "Guowu Yang"
+  ],
+  "year": "2024",
+  "arxiv_id": "2412.03249",
+  "doi": "10.1016/j.future.2025.107906",
+  "summary": "Uses gate-block augmentation and learning to reduce optimal qubit mapping search effort.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2412.03249v1",
+    "version": "v1",
+    "sha256": "385a75a40eb4dc4006e8268d5bdbafd88b9bd43cbe5bbccb533da47c43430268"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§3 and Algorithm 1, block wire reordering",
+      "statement": "Subcircuits are relabeled to index their used wires locally.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Feature learning, solver behavior and search resources",
+      "statement": "The source uses adaptive learning to guide solver depth and SWAP bounds and evaluates search improvements.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.Mlqm24.restore_block",
+      "claims": [
+        "c001"
+      ],
+      "note": "Applying the inverse bijection restores every ordered gate pair in an arbitrary block."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Mlqm24.reindex_shared_wire",
+      "claims": [
+        "c001"
+      ],
+      "note": "Wire sharing of two gates is invariant under the bijection of used labels."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Subcircuits are relabeled to index their used wires locally. The source uses adaptive learning to guide solver depth and SWAP bounds and evaluates search improvements.",
+      "boundary": "§3 and Algorithm 1, block wire reordering. Applying the inverse bijection restores every ordered gate pair in an arbitrary block. Wire sharing of two gates is invariant under the bijection of used labels. Feature learning, solver behavior and search resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Mlqm24.reindex_shared_wire",
+          "coverage": "restricted",
+          "note": "Wire sharing of two gates is invariant under the bijection of used labels."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Mlqm24.restore_block",
+          "coverage": "restricted",
+          "note": "Applying the inverse bijection restores every ordered gate pair in an arbitrary block."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source uses adaptive learning to guide solver depth and SWAP bounds and evaluates search improvements.",
+      "boundary": "Feature learning, solver behavior and search resources. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Subcircuits are relabeled to index their used wires locally. The source uses adaptive learning to guide solver depth and SWAP bounds and evaluates search improvements.",
+      "boundary": "§3 and Algorithm 1, block wire reordering. Applying the inverse bijection restores every ordered gate pair in an arbitrary block. Wire sharing of two gates is invariant under the bijection of used labels. Feature learning, solver behavior and search resources. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Mlqm24.reindex_shared_wire",
+          "coverage": "restricted",
+          "note": "Wire sharing of two gates is invariant under the bijection of used labels."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Mlqm24.restore_block",
+          "coverage": "restricted",
+          "note": "Applying the inverse bijection restores every ordered gate pair in an arbitrary block."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source uses adaptive learning to guide solver depth and SWAP bounds and evaluates search improvements.",
+      "boundary": "Feature learning, solver behavior and search resources. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "62345374b3e88dd19326ba3d440693a302bd5624"
+  }
+}

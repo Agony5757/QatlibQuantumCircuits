@@ -1,0 +1,73 @@
+{
+  "paper_id": "LatticeDepth13",
+  "source_sha256": "403190aa8a8894fe9efa825846fe5d38a9a64019d655faceee90673622abe59f",
+  "library_commit": "62345374b3e88dd19326ba3d440693a302bd5624",
+  "consumer": "verification/Batch53Consumer.lean",
+  "source_version": "1205.0036v3",
+  "dimensions": {
+    "math": {
+      "target": "Finite sets close to a specified lattice point are limited in size by the available coordinate range. The source connects locality to quantitative depth lower bounds and gives matching constructions and resource analyses.",
+      "boundary": "§7, Lemma 7.7 and Theorem 7.8, volume of nearby coordinates. Injecting the finite support into a product of coordinate intervals bounds its size by the width raised to the dimension. Sensitivity, approximation and optimal circuit constructions. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.LatticeDepth13.box_card_bound": {
+              "coverage": "restricted",
+              "note": "Injecting the finite support into a product of coordinate intervals bounds its size by the width raised to the dimension."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Finite sets close to a specified lattice point are limited in size by the available coordinate range. The source connects locality to quantitative depth lower bounds and gives matching constructions and resource analyses.",
+      "boundary": "§7, Lemma 7.7 and Theorem 7.8, volume of nearby coordinates. Injecting the finite support into a product of coordinate intervals bounds its size by the width raised to the dimension. Sensitivity, approximation and optimal circuit constructions. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.LatticeDepth13.box_card_bound": {
+              "coverage": "restricted",
+              "note": "Injecting the finite support into a product of coordinate intervals bounds its size by the width raised to the dimension."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source connects locality to quantitative depth lower bounds and gives matching constructions and resource analyses.",
+      "boundary": "Sensitivity, approximation and optimal circuit constructions. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source connects locality to quantitative depth lower bounds and gives matching constructions and resource analyses.",
+      "boundary": "Sensitivity, approximation and optimal circuit constructions. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
