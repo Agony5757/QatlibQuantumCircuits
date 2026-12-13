@@ -1,0 +1,110 @@
+{
+  "id": "AncFreeArith25",
+  "cite_key": "AncFreeArith25",
+  "title": "Ancilla-free Quantum Adder with Sublinear Depth",
+  "authors": [
+    "Maxime Remaud",
+    "Vivien Vandaele"
+  ],
+  "year": "2025",
+  "arxiv_id": "2501.16802",
+  "doi": "10.1007/978-3-031-97063-4_11",
+  "summary": "Reduces ladder depth in ancilla-free ripple-carry addition by scheduling smaller controlled gates.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2501.16802v2",
+    "version": "v2",
+    "sha256": "d6b71e410cf1db82478e693005712bedcc60446cf1fa9de98c996f46c73d6505"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.3.1, Eqs. (4) and (5), ladder factorization",
+      "statement": "The second ladder inverse on tail wires turns the first ladder into the fan-out of the preserved control.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Optimized layouts, adders and asymptotic costs",
+      "statement": "The source derives logarithmic ladders and polylogarithmic-depth adders and quantifies their gate resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.AncFreeArith25.inverse_ladder_action",
+      "claims": [
+        "c001"
+      ],
+      "note": "Prefix XOR recovers an arbitrary input tail when it starts from the original preceding bit."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.AncFreeArith25.fanout_via_ladders",
+      "claims": [
+        "c001"
+      ],
+      "note": "Initializing tail reconstruction at zero after the first ladder toggles every original tail bit by the first control."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The second ladder inverse on tail wires turns the first ladder into the fan-out of the preserved control. The source derives logarithmic ladders and polylogarithmic-depth adders and quantifies their gate resources.",
+      "boundary": "§2.3.1, Eqs. (4) and (5), ladder factorization. Prefix XOR recovers an arbitrary input tail when it starts from the original preceding bit. Initializing tail reconstruction at zero after the first ladder toggles every original tail bit by the first control. Optimized layouts, adders and asymptotic costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AncFreeArith25.fanout_via_ladders",
+          "coverage": "restricted",
+          "note": "Initializing tail reconstruction at zero after the first ladder toggles every original tail bit by the first control."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AncFreeArith25.inverse_ladder_action",
+          "coverage": "restricted",
+          "note": "Prefix XOR recovers an arbitrary input tail when it starts from the original preceding bit."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source derives logarithmic ladders and polylogarithmic-depth adders and quantifies their gate resources.",
+      "boundary": "Optimized layouts, adders and asymptotic costs. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The second ladder inverse on tail wires turns the first ladder into the fan-out of the preserved control. The source derives logarithmic ladders and polylogarithmic-depth adders and quantifies their gate resources.",
+      "boundary": "§2.3.1, Eqs. (4) and (5), ladder factorization. Prefix XOR recovers an arbitrary input tail when it starts from the original preceding bit. Initializing tail reconstruction at zero after the first ladder toggles every original tail bit by the first control. Optimized layouts, adders and asymptotic costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.AncFreeArith25.fanout_via_ladders",
+          "coverage": "restricted",
+          "note": "Initializing tail reconstruction at zero after the first ladder toggles every original tail bit by the first control."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.AncFreeArith25.inverse_ladder_action",
+          "coverage": "restricted",
+          "note": "Prefix XOR recovers an arbitrary input tail when it starts from the original preceding bit."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source derives logarithmic ladders and polylogarithmic-depth adders and quantifies their gate resources.",
+      "boundary": "Optimized layouts, adders and asymptotic costs. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0956f1569695c9adadc474e2ac1b5bcc41b780bd"
+  }
+}

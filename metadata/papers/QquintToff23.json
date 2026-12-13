@@ -1,0 +1,128 @@
+{
+  "id": "QquintToff23",
+  "cite_key": "QquintToff23",
+  "title": "Generalized Toffoli gate decomposition using ququints: Towards realizing Grover's algorithm with qudits",
+  "authors": [
+    "Anastasiia S. Nikolaeva",
+    "Evgeniy O. Kiktenko",
+    "Aleksey K. Fedorov"
+  ],
+  "year": "2023",
+  "arxiv_id": "2212.12505",
+  "doi": "10.3390/e25020387",
+  "summary": "Uses ququint levels to store two logical bits and a temporary flag in controlled-phase decompositions.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2212.12505v2",
+    "version": "v2",
+    "sha256": "7a9c702f3d7fcfeb89c1090249e9feb3d4cba8a17cded3c5668126826222ac44"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§§II A and III C, Eq. (1) and Table I, five-bit controlled phase",
+      "statement": "The controlled exchange marks four one-bits in level four, triggers the central gate only on the all-one input and is reversed.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "General phase ladder and implementation costs",
+      "statement": "The source treats longer phase ladders and their cost and applies them to Grover iterations.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.QquintToff23.flag_eq_aux_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "For all four input bits the flag reaches level four exactly for the all-one basis label."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.QquintToff23.flag_uncompute",
+      "claims": [
+        "c001"
+      ],
+      "note": "The controlled exchange is involutive on every control and target label."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.QquintToff23.five_bit_phase_label",
+      "claims": [
+        "c001"
+      ],
+      "note": "For the single-bit encoding of the last ququint, the phase trigger holds exactly when each of the five input bits is one."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "The controlled exchange marks four one-bits in level four, triggers the central gate only on the all-one input and is reversed. The source treats longer phase ladders and their cost and applies them to Grover iterations.",
+      "boundary": "§§II A and III C, Eq. (1) and Table I, five-bit controlled phase. For all four input bits the flag reaches level four exactly for the all-one basis label. The controlled exchange is involutive on every control and target label. For the single-bit encoding of the last ququint, the phase trigger holds exactly when each of the five input bits is one. General phase ladder and implementation costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QquintToff23.five_bit_phase_label",
+          "coverage": "restricted",
+          "note": "For the single-bit encoding of the last ququint, the phase trigger holds exactly when each of the five input bits is one."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QquintToff23.flag_eq_aux_iff",
+          "coverage": "restricted",
+          "note": "For all four input bits the flag reaches level four exactly for the all-one basis label."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QquintToff23.flag_uncompute",
+          "coverage": "restricted",
+          "note": "The controlled exchange is involutive on every control and target label."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source treats longer phase ladders and their cost and applies them to Grover iterations.",
+      "boundary": "General phase ladder and implementation costs. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "The controlled exchange marks four one-bits in level four, triggers the central gate only on the all-one input and is reversed. The source treats longer phase ladders and their cost and applies them to Grover iterations.",
+      "boundary": "§§II A and III C, Eq. (1) and Table I, five-bit controlled phase. For all four input bits the flag reaches level four exactly for the all-one basis label. The controlled exchange is involutive on every control and target label. For the single-bit encoding of the last ququint, the phase trigger holds exactly when each of the five input bits is one. General phase ladder and implementation costs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.QquintToff23.five_bit_phase_label",
+          "coverage": "restricted",
+          "note": "For the single-bit encoding of the last ququint, the phase trigger holds exactly when each of the five input bits is one."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QquintToff23.flag_eq_aux_iff",
+          "coverage": "restricted",
+          "note": "For all four input bits the flag reaches level four exactly for the all-one basis label."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.QquintToff23.flag_uncompute",
+          "coverage": "restricted",
+          "note": "The controlled exchange is involutive on every control and target label."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source treats longer phase ladders and their cost and applies them to Grover iterations.",
+      "boundary": "General phase ladder and implementation costs. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "0956f1569695c9adadc474e2ac1b5bcc41b780bd"
+  }
+}

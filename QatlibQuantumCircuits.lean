@@ -6,6 +6,7 @@ public import QatlibQuantumCircuits.Concepts.Zx.GreenSpider
 public import QatlibQuantumCircuits.Papers.AbInitio22.HillClimb
 public import QatlibQuantumCircuits.Papers.AcceleratedRb14.SingleShotMixture
 public import QatlibQuantumCircuits.Papers.AcousticQram19.ResonantTransfer
+public import QatlibQuantumCircuits.Papers.ActiveQram18.AddressCount
 public import QatlibQuantumCircuits.Papers.AdaptiveComp22.FidelityGap
 public import QatlibQuantumCircuits.Papers.AdaptiveQprc23.OneBitInverse
 public import QatlibQuantumCircuits.Papers.AdaptiveQrom20.BoundAggregation
@@ -15,6 +16,7 @@ public import QatlibQuantumCircuits.Papers.AlgZx21.AlgebraicFusion
 public import QatlibQuantumCircuits.Papers.AlgebraicZx23.RowSwitch
 public import QatlibQuantumCircuits.Papers.AnalogueRb19.TimingPhase
 public import QatlibQuantumCircuits.Papers.AnalyticZx24.SpiderDerivative
+public import QatlibQuantumCircuits.Papers.AncFreeArith25.FanoutLadder
 public import QatlibQuantumCircuits.Papers.AncillaBudget22.AncillaBudget
 public import QatlibQuantumCircuits.Papers.AncillaCT12.ControlledError
 public import QatlibQuantumCircuits.Papers.AncillaFree25.SpectralGap
@@ -31,6 +33,7 @@ public import QatlibQuantumCircuits.Papers.BandedAdder23.PhaseTail
 public import QatlibQuantumCircuits.Papers.Barrier24.HybridInduction
 public import QatlibQuantumCircuits.Papers.BayesianRb18.TwoShotLikelihood
 public import QatlibQuantumCircuits.Papers.BeamSynth26.SuffixLength
+public import QatlibQuantumCircuits.Papers.BiasQram25.UniformComponent
 public import QatlibQuantumCircuits.Papers.BinaryDepth14.LayerDepth
 public import QatlibQuantumCircuits.Papers.BlindRb25.EqualRateMemory
 public import QatlibQuantumCircuits.Papers.BlockZxz15.XGroup
@@ -109,6 +112,7 @@ public import QatlibQuantumCircuits.Papers.DynamicRb24.IdealReset
 public import QatlibQuantumCircuits.Papers.DynamicalZx26.EncodedProducts
 public import QatlibQuantumCircuits.Papers.EigenLogic17.SpectralInterpolation
 public import QatlibQuantumCircuits.Papers.ElementaryZx22.ElementaryRows
+public import QatlibQuantumCircuits.Papers.EncodedAdd19.CosetPadding
 public import QatlibQuantumCircuits.Papers.EnergySk20.TimeBound
 public import QatlibQuantumCircuits.Papers.ErrorCraft24.SignedOuterPair
 public import QatlibQuantumCircuits.Papers.ExactCT14.HadamardReduction
@@ -176,6 +180,7 @@ public import QatlibQuantumCircuits.Papers.IteratedRb15.CoherentCoefficient
 public import QatlibQuantumCircuits.Papers.Kindergarten21.BellYanking
 public import QatlibQuantumCircuits.Papers.KnillRb07.RandomPauliReadout
 public import QatlibQuantumCircuits.Papers.KostantRb26.DiagonalImmanant
+public import QatlibQuantumCircuits.Papers.LadderLink25.Ladder2
 public import QatlibQuantumCircuits.Papers.LeakageModel25.RetainedPopulation
 public import QatlibQuantumCircuits.Papers.LeakageRb15.TwoPopulations
 public import QatlibQuantumCircuits.Papers.LearnSynth23.PhaseAnchor
@@ -217,6 +222,7 @@ public import QatlibQuantumCircuits.Papers.NoisyCnot24.PathCost
 public import QatlibQuantumCircuits.Papers.NoisyEquiv21.KrausTrace
 public import QatlibQuantumCircuits.Papers.NoisyNetwork22.CornerCoherence
 public import QatlibQuantumCircuits.Papers.NonCliffRL25.CurriculumReturn
+public import QatlibQuantumCircuits.Papers.NonRestoring24.SignedRemainder
 public import QatlibQuantumCircuits.Papers.NonUnitary21.DeferredMeasurement
 public import QatlibQuantumCircuits.Papers.NonlocalEq22.EntangledTransfer
 public import QatlibQuantumCircuits.Papers.NtcAdder08.RemoteCnot
@@ -260,6 +266,7 @@ public import QatlibQuantumCircuits.Papers.QdcNetwork22.WeightedCosts
 public import QatlibQuantumCircuits.Papers.Qfast21.PhaseAlignment
 public import QatlibQuantumCircuits.Papers.QiteRc22.RescaledObservable
 public import QatlibQuantumCircuits.Papers.QmlReuse18.ReuseSeries
+public import QatlibQuantumCircuits.Papers.QquintToff23.FlagPhase
 public import QatlibQuantumCircuits.Papers.QrMitigation24.IdealFolding
 public import QatlibQuantumCircuits.Papers.QramArch08.RouterCounts
 public import QatlibQuantumCircuits.Papers.QramFilter25.OutputBranches
@@ -374,6 +381,7 @@ public import QatlibQuantumCircuits.Papers.WalkQram20.LocalChirality
 public import QatlibQuantumCircuits.Papers.WalshQram24.XorCharacters
 public import QatlibQuantumCircuits.Papers.WelchDiag14.IntervalEntangler
 public import QatlibQuantumCircuits.Papers.WorkingZx20.HadamardColor
+public import QatlibQuantumCircuits.Papers.WorstArith21.HybridCosts
 public import QatlibQuantumCircuits.Papers.XebTensor22.LinearBenchmark
 public import QatlibQuantumCircuits.Papers.XySynthesis23.EnergyBlocks
 public import QatlibQuantumCircuits.Papers.YCalc18.RealEncoding

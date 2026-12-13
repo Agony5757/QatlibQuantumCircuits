@@ -95,6 +95,38 @@
     "statement": "theorem swap_angle : QatlibQuantumCircuits.AcousticQram19.oneExcitation (Real.pi / 2) = (0, -Complex.I)",
     "statement_sha256": "45dd278fc691e25df00d1f6c82a7fe619b1e3ee6aaf3fb393069e4435a3a02ad"
   },
+  "QatlibQuantumCircuits.ActiveQram18.addressCount_exact": {
+    "file": "QatlibQuantumCircuits/Papers/ActiveQram18/AddressCount.lean",
+    "module": "QatlibQuantumCircuits.Papers.ActiveQram18.AddressCount",
+    "note": "The reported finite sum plus the depth plus one is exactly the number of leaves.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ActiveQram18"
+      }
+    ],
+    "statement": "theorem addressCount_exact : ∀ (n : ℕ), QatlibQuantumCircuits.ActiveQram18.addressCount n + n + 1 = 2 ^ n",
+    "statement_sha256": "eca614f431e8e1717abb7ea2f4e021a6bb15546da0dc942849c233ac54248e6e"
+  },
+  "QatlibQuantumCircuits.ActiveQram18.addressCount_succ": {
+    "file": "QatlibQuantumCircuits/Papers/ActiveQram18/AddressCount.lean",
+    "module": "QatlibQuantumCircuits.Papers.ActiveQram18.AddressCount",
+    "note": "Adding one level gives the recurrence equal to twice the previous sum plus the previous\ndepth.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ActiveQram18"
+      }
+    ],
+    "statement": "theorem addressCount_succ : ∀ (n : ℕ),\n  QatlibQuantumCircuits.ActiveQram18.addressCount (n + 1) = n + 2 * QatlibQuantumCircuits.ActiveQram18.addressCount n",
+    "statement_sha256": "d6c4689311afb337238a6b8ed7ae8bbdbefdf06e75a449f8684a6f22d0c0545e"
+  },
   "QatlibQuantumCircuits.AdaptiveComp22.fidelity_gap": {
     "file": "QatlibQuantumCircuits/Papers/AdaptiveComp22/FidelityGap.lean",
     "module": "QatlibQuantumCircuits.Papers.AdaptiveComp22.FidelityGap",
@@ -350,6 +382,38 @@
     ],
     "statement": "theorem phase_hasDerivAt : ∀ {f : ℝ → ℝ} {df point : ℝ},\n  HasDerivAt f df point →\n    HasDerivAt (fun t => Complex.exp (Complex.I * ↑(f t))) (↑df * (Complex.I * Complex.exp (Complex.I * ↑(f point))))\n      point",
     "statement_sha256": "fd33cf06d64d6a7d29507ce4e79cb16f07ec4f2d7cdfbb454bcf4bdcf1e930f6"
+  },
+  "QatlibQuantumCircuits.AncFreeArith25.fanout_via_ladders": {
+    "file": "QatlibQuantumCircuits/Papers/AncFreeArith25/FanoutLadder.lean",
+    "module": "QatlibQuantumCircuits.Papers.AncFreeArith25.FanoutLadder",
+    "note": "Initializing tail reconstruction at zero after the first ladder toggles every original\ntail bit by the first control.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AncFreeArith25"
+      }
+    ],
+    "statement": "theorem fanout_via_ladders : ∀ (control : Bool) (bits : List Bool),\n  QatlibQuantumCircuits.AncFreeArith25.accumulate false\n      (QatlibQuantumCircuits.AncFreeArith25.differences control bits) =\n    List.map (fun bit => control ^^ bit) bits",
+    "statement_sha256": "e0288200f25cb9e93760c8a298a0d2d6c7c9afb760aded20c7c6795d0451c7c0"
+  },
+  "QatlibQuantumCircuits.AncFreeArith25.inverse_ladder_action": {
+    "file": "QatlibQuantumCircuits/Papers/AncFreeArith25/FanoutLadder.lean",
+    "module": "QatlibQuantumCircuits.Papers.AncFreeArith25.FanoutLadder",
+    "note": "Prefix XOR recovers an arbitrary input tail when it starts from the original preceding\nbit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AncFreeArith25"
+      }
+    ],
+    "statement": "theorem inverse_ladder_action : ∀ (previous : Bool) (bits : List Bool),\n  QatlibQuantumCircuits.AncFreeArith25.accumulate previous\n      (QatlibQuantumCircuits.AncFreeArith25.differences previous bits) =\n    bits",
+    "statement_sha256": "a4ede53689e2545d3fee4e26fea3929ccbb9a571c0208dab19a079b4a6f43022"
   },
   "QatlibQuantumCircuits.AncillaBudget22.preparationBudget_antitone": {
     "file": "QatlibQuantumCircuits/Papers/AncillaBudget22/AncillaBudget.lean",
@@ -814,6 +878,38 @@
     ],
     "statement": "theorem leastSuffix_iff : ∀ {Gate : Type u_1} {G : Type u_2} [inst : Group G] (gate : Gate → G) (initial : List Gate) (target : G) (steps : ℕ),\n  IsLeast\n      {n | ∃ suffix, suffix.length = n ∧ QatlibQuantumCircuits.BeamSynth26.evaluate gate (initial ++ suffix) = target}\n      steps ↔\n    IsLeast\n      {n |\n        ∃ suffix,\n          suffix.length = n ∧\n            QatlibQuantumCircuits.BeamSynth26.evaluate gate suffix =\n              (QatlibQuantumCircuits.BeamSynth26.evaluate gate initial)⁻¹ * target}\n      steps",
     "statement_sha256": "8fcc63a3fef502667fc729c22a2a98a54dc140371d4b24d993d10dc7e7781345"
+  },
+  "QatlibQuantumCircuits.BiasQram25.complement_spectral_weights": {
+    "file": "QatlibQuantumCircuits/Papers/BiasQram25/UniformComponent.lean",
+    "module": "QatlibQuantumCircuits.Papers.BiasQram25.UniformComponent",
+    "note": "The two displayed scalar spectral weights coincide under exchanging the two Boolean\nvalues.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BiasQram25"
+      }
+    ],
+    "statement": "theorem complement_spectral_weights : ∀ (n p : ℝ),\n  (1 - 2 * (1 - p)) ^ 2 = (1 - 2 * p) ^ 2 ∧ (1 - (1 - 2 * (1 - p)) ^ 2) / (n - 1) = (1 - (1 - 2 * p) ^ 2) / (n - 1)",
+    "statement_sha256": "e9b19c0b2feec9e7c7443934ab2bc79fdb810408df4cff9ee1a39cec252595ef"
+  },
+  "QatlibQuantumCircuits.BiasQram25.signMean_eq_bias": {
+    "file": "QatlibQuantumCircuits/Papers/BiasQram25/UniformComponent.lean",
+    "module": "QatlibQuantumCircuits.Papers.BiasQram25.UniformComponent",
+    "note": "For any nonempty finite address collection the normalized sum of signs is one minus twice\nthe fraction of ones.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BiasQram25"
+      }
+    ],
+    "statement": "theorem signMean_eq_bias : ∀ {α : Type u_1} (addresses : Finset α) (data : α → Bool),\n  ↑addresses.card ≠ 0 →\n    QatlibQuantumCircuits.BiasQram25.signMean addresses data =\n      1 - 2 * ↑{a ∈ addresses | data a = true}.card / ↑addresses.card",
+    "statement_sha256": "1bea23a346cb2d4956377128f77021886177c0a242efba237f642ae1b935b80b"
   },
   "QatlibQuantumCircuits.BinaryCircuit.Cnot.distinct": {
     "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Cnot.lean",
@@ -3246,6 +3342,54 @@
     "statement": "theorem row_add_apply : ∀ {I : Type u_1} {J : Type u_2} {R : Type u_3} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Semiring R]\n  (target source : I) (scalar : R) (matrix : Matrix I J R) (i : I) (j : J),\n  (QatlibQuantumCircuits.ElementaryZx22.rowAdd target source scalar * matrix) i j =\n    if i = target then matrix i j + scalar * matrix source j else matrix i j",
     "statement_sha256": "85be6bbc7a8dd85cbffa600217fcf47914a7722d5cfec3d1c7eb5082316e6298"
   },
+  "QatlibQuantumCircuits.EncodedAdd19.badLabel_eq_top": {
+    "file": "QatlibQuantumCircuits/Papers/EncodedAdd19/CosetPadding.lean",
+    "module": "QatlibQuantumCircuits.Papers.EncodedAdd19.CosetPadding",
+    "note": "Any deviant in-range label is the largest label.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "EncodedAdd19"
+      }
+    ],
+    "statement": "theorem badLabel_eq_top : ∀ (registerWidth modulus g k labels label : ℕ),\n  g < modulus →\n    k < modulus →\n      label < labels →\n        labels * modulus ≤ registerWidth →\n          QatlibQuantumCircuits.EncodedAdd19.encodedAdd registerWidth modulus g k label % modulus ≠ (g + k) % modulus ∨\n              labels ≤ QatlibQuantumCircuits.EncodedAdd19.encodedAdd registerWidth modulus g k label / modulus →\n            label = labels - 1",
+    "statement_sha256": "ee681783be986f1d99620d7a365c1a48fdb806345ae2eb2641ddad3fdca58f1c"
+  },
+  "QatlibQuantumCircuits.EncodedAdd19.badLabels_card_le_one": {
+    "file": "QatlibQuantumCircuits/Papers/EncodedAdd19/CosetPadding.lean",
+    "module": "QatlibQuantumCircuits.Papers.EncodedAdd19.CosetPadding",
+    "note": "The finite set of deviating padding labels has cardinality at most one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "EncodedAdd19"
+      }
+    ],
+    "statement": "theorem badLabels_card_le_one : ∀ (registerWidth modulus g k labels : ℕ),\n  g < modulus →\n    k < modulus →\n      labels * modulus ≤ registerWidth →\n        {label ∈ Finset.range labels |\n              QatlibQuantumCircuits.EncodedAdd19.encodedAdd registerWidth modulus g k label % modulus ≠\n                  (g + k) % modulus ∨\n                labels ≤ QatlibQuantumCircuits.EncodedAdd19.encodedAdd registerWidth modulus g k label / modulus}.card ≤\n          1",
+    "statement_sha256": "f612f98d5d56be29419edda8f04b9e73816e644aae1767107196562776b276b8"
+  },
+  "QatlibQuantumCircuits.EncodedAdd19.offTopLabel_good": {
+    "file": "QatlibQuantumCircuits/Papers/EncodedAdd19/CosetPadding.lean",
+    "module": "QatlibQuantumCircuits.Papers.EncodedAdd19.CosetPadding",
+    "note": "For every lower label and every valid offset and residue, there is no value or label error\nwhen the register holds the whole padding range.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "EncodedAdd19"
+      }
+    ],
+    "statement": "theorem offTopLabel_good : ∀ (registerWidth modulus g k labels label : ℕ),\n  g < modulus →\n    k < modulus →\n      label + 1 < labels →\n        labels * modulus ≤ registerWidth →\n          QatlibQuantumCircuits.EncodedAdd19.encodedAdd registerWidth modulus g k label % modulus = (g + k) % modulus ∧\n            QatlibQuantumCircuits.EncodedAdd19.encodedAdd registerWidth modulus g k label / modulus < labels",
+    "statement_sha256": "b0d9c991d8770f9e810259723a83d871b263947cbb7d947ec83861e27fba55d1"
+  },
   "QatlibQuantumCircuits.EnergySk20.time_lower_bound": {
     "file": "QatlibQuantumCircuits/Papers/EnergySk20/TimeBound.lean",
     "module": "QatlibQuantumCircuits.Papers.EnergySk20.TimeBound",
@@ -5246,6 +5390,38 @@
     "statement": "theorem diagonal_immanant : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (character : Equiv.Perm I → ℂ) (diagonal : I → ℂ),\n  QatlibQuantumCircuits.KostantRb26.immanant character (Matrix.diagonal diagonal) = character 1 * ∏ i, diagonal i",
     "statement_sha256": "813707f5e02b82527f8c98bd726dce0a544f2bca9d44d6821ac84a6279504f4c"
   },
+  "QatlibQuantumCircuits.LadderLink25.ladder_restore": {
+    "file": "QatlibQuantumCircuits/Papers/LadderLink25/Ladder2.lean",
+    "module": "QatlibQuantumCircuits.Papers.LadderLink25.Ladder2",
+    "note": "Descending basis updates also undo the ascending schedule for arbitrary inputs.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LadderLink25"
+      }
+    ],
+    "statement": "theorem ladder_restore : ∀ (previous : Bool) (wires : List (Bool × Bool)),\n  QatlibQuantumCircuits.LadderLink25.ladder previous (QatlibQuantumCircuits.LadderLink25.restore previous wires) = wires",
+    "statement_sha256": "7fb14ef1d8485ae9fbb3e1825807928cd5e93006a84abc206395760a9c619309"
+  },
+  "QatlibQuantumCircuits.LadderLink25.restore_ladder": {
+    "file": "QatlibQuantumCircuits/Papers/LadderLink25/Ladder2.lean",
+    "module": "QatlibQuantumCircuits.Papers.LadderLink25.Ladder2",
+    "note": "Ascending restoration of affected wires undoes the descending schedule for arbitrary\nlength and Boolean labels.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "LadderLink25"
+      }
+    ],
+    "statement": "theorem restore_ladder : ∀ (previous : Bool) (wires : List (Bool × Bool)),\n  QatlibQuantumCircuits.LadderLink25.restore previous (QatlibQuantumCircuits.LadderLink25.ladder previous wires) = wires",
+    "statement_sha256": "59722955fdc349096d172d10a29a1e57a2ff615a09e5e61e4f894b54c7fb9b24"
+  },
   "QatlibQuantumCircuits.LeakageModel25.postselected_survival": {
     "file": "QatlibQuantumCircuits/Papers/LeakageModel25/RetainedPopulation.lean",
     "module": "QatlibQuantumCircuits.Papers.LeakageModel25.RetainedPopulation",
@@ -6734,6 +6910,38 @@
     "statement": "theorem success_outscores_failure : ∀ (cap won lost : ℕ),\n  won < cap →\n    lost < cap →\n      QatlibQuantumCircuits.NonCliffRL25.episodeReturn cap lost false <\n        QatlibQuantumCircuits.NonCliffRL25.episodeReturn cap won true",
     "statement_sha256": "c9834523db96df130e7fe60130e1b1b03dd9a1d04302eed82f27d99196002092"
   },
+  "QatlibQuantumCircuits.NonRestoring24.restore_step_eq_remainder": {
+    "file": "QatlibQuantumCircuits/Papers/NonRestoring24/SignedRemainder.lean",
+    "module": "QatlibQuantumCircuits.Papers.NonRestoring24.SignedRemainder",
+    "note": "Normalizing the next signed remainder gives the canonical Euclidean remainder of twice the\nprior normalized remainder plus the next bit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonRestoring24"
+      }
+    ],
+    "statement": "theorem restore_step_eq_remainder : ∀ (divisor remainder : ℤ) (bit : Bool),\n  -divisor ≤ remainder →\n    remainder < divisor →\n      QatlibQuantumCircuits.NonRestoring24.restore divisor\n          (QatlibQuantumCircuits.NonRestoring24.step divisor remainder bit) =\n        (2 * QatlibQuantumCircuits.NonRestoring24.restore divisor remainder + ↑bit.toNat) % divisor",
+    "statement_sha256": "835a64e47f5eee89a6dc5a997054a6e5698717e5047f4e13da330ac869dac282"
+  },
+  "QatlibQuantumCircuits.NonRestoring24.step_in_range": {
+    "file": "QatlibQuantumCircuits/Papers/NonRestoring24/SignedRemainder.lean",
+    "module": "QatlibQuantumCircuits.Papers.NonRestoring24.SignedRemainder",
+    "note": "For an integer signed remainder in the half-open interval from minus the divisor to the\ndivisor, a next bit preserves the interval.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonRestoring24"
+      }
+    ],
+    "statement": "theorem step_in_range : ∀ (divisor remainder : ℤ) (bit : Bool),\n  -divisor ≤ remainder →\n    remainder < divisor →\n      -divisor ≤ QatlibQuantumCircuits.NonRestoring24.step divisor remainder bit ∧\n        QatlibQuantumCircuits.NonRestoring24.step divisor remainder bit < divisor",
+    "statement_sha256": "e316cf15d574a3f2005b9a4b006c9e2cc11a836ca1041b81f4d164a9673b4e20"
+  },
   "QatlibQuantumCircuits.NonUnitary21.deferred_control_eq_branches": {
     "file": "QatlibQuantumCircuits/Papers/NonUnitary21/DeferredMeasurement.lean",
     "module": "QatlibQuantumCircuits.Papers.NonUnitary21.DeferredMeasurement",
@@ -8157,6 +8365,54 @@
     ],
     "statement": "theorem stopping_mean : ∀ (r : ℝ), 0 ≤ r → r < 1 → ∑' (n : ℕ), (1 - r) * (↑n * r ^ n) = r / (1 - r)",
     "statement_sha256": "5cd3800267609ee3f98a82a91e561d22fa8c181b37e37d3336d7c9e9eeda085d"
+  },
+  "QatlibQuantumCircuits.QquintToff23.five_bit_phase_label": {
+    "file": "QatlibQuantumCircuits/Papers/QquintToff23/FlagPhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.QquintToff23.FlagPhase",
+    "note": "With the last logical bit in levels zero and one, the central CZ flips exactly the all-one label.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QquintToff23"
+      }
+    ],
+    "statement": "theorem five_bit_phase_label : ∀ (a b c d e : Bool),\n  QatlibQuantumCircuits.QquintToff23.flag (QatlibQuantumCircuits.QquintToff23.encode a b)\n          (QatlibQuantumCircuits.QquintToff23.encode c d) =\n        4 ∧\n      e = true ↔\n    (a && b && c && d && e) = true",
+    "statement_sha256": "88e9da72e984992db8ba1e15828d9159f9d693d6d0b72ddcdac3daf268e2a76d"
+  },
+  "QatlibQuantumCircuits.QquintToff23.flag_eq_aux_iff": {
+    "file": "QatlibQuantumCircuits/Papers/QquintToff23/FlagPhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.QquintToff23.FlagPhase",
+    "note": "For all four input bits the flag reaches level four exactly for the all-one basis label.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QquintToff23"
+      }
+    ],
+    "statement": "theorem flag_eq_aux_iff : ∀ (a b c d : Bool),\n  QatlibQuantumCircuits.QquintToff23.flag (QatlibQuantumCircuits.QquintToff23.encode a b)\n        (QatlibQuantumCircuits.QquintToff23.encode c d) =\n      4 ↔\n    (a && b && c && d) = true",
+    "statement_sha256": "46093599559095a4090044513839a4e10cf0dc7b21c9f50b53815b7020006e34"
+  },
+  "QatlibQuantumCircuits.QquintToff23.flag_uncompute": {
+    "file": "QatlibQuantumCircuits/Papers/QquintToff23/FlagPhase.lean",
+    "module": "QatlibQuantumCircuits.Papers.QquintToff23.FlagPhase",
+    "note": "The controlled exchange is involutive on every control and target label.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QquintToff23"
+      }
+    ],
+    "statement": "theorem flag_uncompute : ∀ (control target : Fin 5),\n  QatlibQuantumCircuits.QquintToff23.flag control (QatlibQuantumCircuits.QquintToff23.flag control target) = target",
+    "statement_sha256": "6fd8393afcc3377a9027d009b470a368a1f205ef755222bbce47fb550b5bfd06"
   },
   "QatlibQuantumCircuits.QrMitigation24.global_fold": {
     "file": "QatlibQuantumCircuits/Papers/QrMitigation24/IdealFolding.lean",
@@ -11725,6 +11981,38 @@
     ],
     "statement": "theorem hadamard_squared : QatlibQuantumCircuits.WorkingZx20.hadamard * QatlibQuantumCircuits.WorkingZx20.hadamard = 1",
     "statement_sha256": "65d7b98f1fc59b193863e54070e65e339b4e5c64b01094d09192ac746d36c940"
+  },
+  "QatlibQuantumCircuits.WorstArith21.hybrid_KQT": {
+    "file": "QatlibQuantumCircuits/Papers/WorstArith21/HybridCosts.lean",
+    "module": "QatlibQuantumCircuits.Papers.WorstArith21.HybridCosts",
+    "note": "Width times T-depth for the hybrid design of Eqs. (11) and (12).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WorstArith21"
+      }
+    ],
+    "statement": "theorem hybrid_KQT : ∀ (n : ℤ), (4 * n + 1 + 4) * (3 + (n - 1) * (3 * n + 2)) = 12 * n ^ 3 + 11 * n ^ 2 - n + 5",
+    "statement_sha256": "f7fb5539a5af4c1fa24916dd48a5610b28246b57941d0113548db291a6022355"
+  },
+  "QatlibQuantumCircuits.WorstArith21.hybrid_depth": {
+    "file": "QatlibQuantumCircuits/Papers/WorstArith21/HybridCosts.lean",
+    "module": "QatlibQuantumCircuits.Papers.WorstArith21.HybridCosts",
+    "note": "Depth from the first parallel layer followed by the sequential controlled adders.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WorstArith21"
+      }
+    ],
+    "statement": "theorem hybrid_depth : ∀ (n : ℤ), 10 + (n - 1) * (7 * (3 * n + 2) + (2 * n - 3)) = 10 + 7 * (3 * n ^ 2 - n - 2) + (2 * n - 3) * (n - 1)",
+    "statement_sha256": "635e5ce86ad691d82b1c95d04b3fbd2e104e2816e114c134b0361aa4214ebe50"
   },
   "QatlibQuantumCircuits.XebTensor22.append_shifted_xeb": {
     "file": "QatlibQuantumCircuits/Papers/XebTensor22/LinearBenchmark.lean",
