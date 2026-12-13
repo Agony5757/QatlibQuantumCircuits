@@ -1,0 +1,81 @@
+{
+  "paper_id": "TernaryMap20",
+  "source_sha256": "46236b4a422ab28deeb1f3549a1608f645acdf9508104264a749adb82a8912df",
+  "library_commit": "42ce41a1a63b1e80260c4be7f3cf9cfc7dc2984b",
+  "consumer": "verification/Batch54Consumer.lean",
+  "source_version": "1910.10746v2",
+  "dimensions": {
+    "math": {
+      "target": "The complete ternary tree has one qubit per internal node and a leaf count equal to twice that node count plus one. The source proves a Majorana representation and weight optimality and analyzes applications to reduced-state learning.",
+      "boundary": "§2, Eqs. (2)–(4), complete ternary tree count. For every height, the sum of the internal levels satisfies the exact leaf-count equation. The full internal-node count equals the source's geometric closed form. Majorana realization, optimal weights and reduced states. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TernaryMap20.leaves_internal_nodes": {
+              "coverage": "restricted",
+              "note": "For every height, the sum of the internal levels satisfies the exact leaf-count equation."
+            },
+            "QatlibQuantumCircuits.TernaryMap20.internal_nodes_closed": {
+              "coverage": "restricted",
+              "note": "The full internal-node count equals the source's geometric closed form."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source proves a Majorana representation and weight optimality and analyzes applications to reduced-state learning.",
+      "boundary": "Majorana realization, optimal weights and reduced states. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source proves a Majorana representation and weight optimality and analyzes applications to reduced-state learning.",
+      "boundary": "Majorana realization, optimal weights and reduced states. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The complete ternary tree has one qubit per internal node and a leaf count equal to twice that node count plus one. The source proves a Majorana representation and weight optimality and analyzes applications to reduced-state learning.",
+      "boundary": "§2, Eqs. (2)–(4), complete ternary tree count. For every height, the sum of the internal levels satisfies the exact leaf-count equation. The full internal-node count equals the source's geometric closed form. Majorana realization, optimal weights and reduced states. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.TernaryMap20.leaves_internal_nodes": {
+              "coverage": "restricted",
+              "note": "For every height, the sum of the internal levels satisfies the exact leaf-count equation."
+            },
+            "QatlibQuantumCircuits.TernaryMap20.internal_nodes_closed": {
+              "coverage": "restricted",
+              "note": "The full internal-node count equals the source's geometric closed form."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "CommuteMap19",
+  "source_sha256": "78ed360718e5f674952108948c7968a7bc5468239d14f0ce09f5cf2ce6714881",
+  "library_commit": "42ce41a1a63b1e80260c4be7f3cf9cfc7dc2984b",
+  "consumer": "verification/Batch54Consumer.lean",
+  "source_version": "1907.02686v2",
+  "dimensions": {
+    "math": {
+      "target": "Two CNOTs with a common control or a common target commute. The source checks other commutation and gate replacements and compares exact and heuristic routing costs.",
+      "boundary": "Fig. 4(b,d), two CNOT commutation rules. For every Boolean basis label the common-control pair has the same resulting label in both orders. For arbitrary Boolean labels, the two independent controls toggle a shared target in either order with the same result. Commutation dependencies, mapped circuits and resource search. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CommuteMap19.shared_control": {
+              "coverage": "restricted",
+              "note": "For every Boolean basis label the common-control pair has the same resulting label in both orders."
+            },
+            "QatlibQuantumCircuits.CommuteMap19.shared_target": {
+              "coverage": "restricted",
+              "note": "For arbitrary Boolean labels, the two independent controls toggle a shared target in either order with the same result."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source checks other commutation and gate replacements and compares exact and heuristic routing costs.",
+      "boundary": "Commutation dependencies, mapped circuits and resource search. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Two CNOTs with a common control or a common target commute. The source checks other commutation and gate replacements and compares exact and heuristic routing costs.",
+      "boundary": "Fig. 4(b,d), two CNOT commutation rules. For every Boolean basis label the common-control pair has the same resulting label in both orders. For arbitrary Boolean labels, the two independent controls toggle a shared target in either order with the same result. Commutation dependencies, mapped circuits and resource search. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CommuteMap19.shared_control": {
+              "coverage": "restricted",
+              "note": "For every Boolean basis label the common-control pair has the same resulting label in both orders."
+            },
+            "QatlibQuantumCircuits.CommuteMap19.shared_target": {
+              "coverage": "restricted",
+              "note": "For arbitrary Boolean labels, the two independent controls toggle a shared target in either order with the same result."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source checks other commutation and gate replacements and compares exact and heuristic routing costs.",
+      "boundary": "Commutation dependencies, mapped circuits and resource search. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

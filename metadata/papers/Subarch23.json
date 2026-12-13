@@ -1,0 +1,124 @@
+{
+  "id": "Subarch23",
+  "cite_key": "Subarch23",
+  "title": "On Optimal Subarchitectures for Quantum Circuit Mapping",
+  "authors": [
+    "Tom Peham",
+    "Lukas Burgholzer",
+    "Robert Wille"
+  ],
+  "year": "2023",
+  "arxiv_id": "2210.09321",
+  "doi": "10.1145/3593594",
+  "summary": "Characterizes which hardware subarchitectures suffice for optimal circuit mapping.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2210.09321v2",
+    "version": "v2",
+    "sha256": "8cc0d02dd3d3807129b93b0e64fdac9a9e95d8b16c98d8d36aaeb26598bda800"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§4, Definition 1, subarchitecture routes",
+      "statement": "A route in a subarchitecture can be reproduced in the containing graph and the larger graph may offer a shorter route.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Characterization of optimal architecture families and search",
+      "statement": "The source relates graph comparisons to optimal compilations and estimates subarchitecture construction cost.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.Subarch23.route_length",
+      "claims": [
+        "c001"
+      ],
+      "note": "Every concrete finite walk maps along a subarchitecture graph embedding without changing its length."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Subarch23.containing_distance_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "The distance in the containing graph is bounded above by any such subarchitecture walk length."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A route in a subarchitecture can be reproduced in the containing graph and the larger graph may offer a shorter route. The source relates graph comparisons to optimal compilations and estimates subarchitecture construction cost.",
+      "boundary": "§4, Definition 1, subarchitecture routes. Every concrete finite walk maps along a subarchitecture graph embedding without changing its length. The distance in the containing graph is bounded above by any such subarchitecture walk length. Characterization of optimal architecture families and search. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Subarch23.containing_distance_le",
+          "coverage": "restricted",
+          "note": "The distance in the containing graph is bounded above by any such subarchitecture walk length."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Subarch23.route_length",
+          "coverage": "restricted",
+          "note": "Every concrete finite walk maps along a subarchitecture graph embedding without changing its length."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source relates graph comparisons to optimal compilations and estimates subarchitecture construction cost.",
+      "boundary": "Characterization of optimal architecture families and search. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "A route in a subarchitecture can be reproduced in the containing graph and the larger graph may offer a shorter route. The source relates graph comparisons to optimal compilations and estimates subarchitecture construction cost.",
+      "boundary": "§4, Definition 1, subarchitecture routes. Every concrete finite walk maps along a subarchitecture graph embedding without changing its length. The distance in the containing graph is bounded above by any such subarchitecture walk length. Characterization of optimal architecture families and search. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Subarch23.containing_distance_le",
+          "coverage": "restricted",
+          "note": "The distance in the containing graph is bounded above by any such subarchitecture walk length."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Subarch23.route_length",
+          "coverage": "restricted",
+          "note": "Every concrete finite walk maps along a subarchitecture graph embedding without changing its length."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "A route in a subarchitecture can be reproduced in the containing graph and the larger graph may offer a shorter route. The source relates graph comparisons to optimal compilations and estimates subarchitecture construction cost.",
+      "boundary": "§4, Definition 1, subarchitecture routes. Every concrete finite walk maps along a subarchitecture graph embedding without changing its length. The distance in the containing graph is bounded above by any such subarchitecture walk length. Characterization of optimal architecture families and search. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Subarch23.containing_distance_le",
+          "coverage": "restricted",
+          "note": "The distance in the containing graph is bounded above by any such subarchitecture walk length."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Subarch23.route_length",
+          "coverage": "restricted",
+          "note": "Every concrete finite walk maps along a subarchitecture graph embedding without changing its length."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "42ce41a1a63b1e80260c4be7f3cf9cfc7dc2984b"
+  }
+}

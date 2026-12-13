@@ -1,0 +1,81 @@
+{
+  "paper_id": "Placement08",
+  "source_sha256": "b39c04d403cf01321499361ca4ff45eef0db4cbe91ec3ad8b4c44fe66836580d",
+  "library_commit": "42ce41a1a63b1e80260c4be7f3cf9cfc7dc2984b",
+  "consumer": "verification/Batch54Consumer.lean",
+  "source_version": "quant-ph/0703256v2",
+  "dimensions": {
+    "math": {
+      "target": "A gate operating time is the product of its duration factor and the coupling weight of the assigned hardware pair. The source considers scheduling and dynamic placement with physical constraints and switching costs.",
+      "boundary": "§2, Definition 3, placement-dependent gate operating time. A uniform scaling of gate durations scales the entire serialized cost exactly. For nonnegative gate duration factors, increasing each coupling time cannot decrease the serialized cost. Dynamic placements, interaction graphs and search complexity. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.Placement08.duration_rescale": {
+              "coverage": "restricted",
+              "note": "A uniform scaling of gate durations scales the entire serialized cost exactly."
+            },
+            "QatlibQuantumCircuits.Placement08.coupling_monotone": {
+              "coverage": "restricted",
+              "note": "For nonnegative gate duration factors, increasing each coupling time cannot decrease the serialized cost."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The source considers scheduling and dynamic placement with physical constraints and switching costs.",
+      "boundary": "Dynamic placements, interaction graphs and search complexity. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The source considers scheduling and dynamic placement with physical constraints and switching costs.",
+      "boundary": "Dynamic placements, interaction graphs and search complexity. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "A gate operating time is the product of its duration factor and the coupling weight of the assigned hardware pair. The source considers scheduling and dynamic placement with physical constraints and switching costs.",
+      "boundary": "§2, Definition 3, placement-dependent gate operating time. A uniform scaling of gate durations scales the entire serialized cost exactly. For nonnegative gate duration factors, increasing each coupling time cannot decrease the serialized cost. Dynamic placements, interaction graphs and search complexity. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.Placement08.duration_rescale": {
+              "coverage": "restricted",
+              "note": "A uniform scaling of gate durations scales the entire serialized cost exactly."
+            },
+            "QatlibQuantumCircuits.Placement08.coupling_monotone": {
+              "coverage": "restricted",
+              "note": "For nonnegative gate duration factors, increasing each coupling time cannot decrease the serialized cost."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

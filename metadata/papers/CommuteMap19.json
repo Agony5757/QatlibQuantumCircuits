@@ -1,0 +1,112 @@
+{
+  "id": "CommuteMap19",
+  "cite_key": "CommuteMap19",
+  "title": "Optimization of Quantum Circuit Mapping using Gate Transformation and Commutation",
+  "authors": [
+    "Toshinari Itoko",
+    "Rudy Raymond",
+    "Takashi Imamichi",
+    "Atsushi Matsuo"
+  ],
+  "year": "2019",
+  "arxiv_id": "1907.02686",
+  "doi": "10.1016/j.vlsi.2019.10.004",
+  "summary": "Combines gate commutation with transformation for mapping circuits onto hardware coupling graphs.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1907.02686v2",
+    "version": "v2",
+    "sha256": "78ed360718e5f674952108948c7968a7bc5468239d14f0ce09f5cf2ce6714881"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Fig. 4(b,d), two CNOT commutation rules",
+      "statement": "Two CNOTs with a common control or a common target commute.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Commutation dependencies, mapped circuits and resource search",
+      "statement": "The source checks other commutation and gate replacements and compares exact and heuristic routing costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CommuteMap19.shared_control",
+      "claims": [
+        "c001"
+      ],
+      "note": "For every Boolean basis label the common-control pair has the same resulting label in both orders."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CommuteMap19.shared_target",
+      "claims": [
+        "c001"
+      ],
+      "note": "For arbitrary Boolean labels, the two independent controls toggle a shared target in either order with the same result."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Two CNOTs with a common control or a common target commute. The source checks other commutation and gate replacements and compares exact and heuristic routing costs.",
+      "boundary": "Fig. 4(b,d), two CNOT commutation rules. For every Boolean basis label the common-control pair has the same resulting label in both orders. For arbitrary Boolean labels, the two independent controls toggle a shared target in either order with the same result. Commutation dependencies, mapped circuits and resource search. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CommuteMap19.shared_control",
+          "coverage": "restricted",
+          "note": "For every Boolean basis label the common-control pair has the same resulting label in both orders."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CommuteMap19.shared_target",
+          "coverage": "restricted",
+          "note": "For arbitrary Boolean labels, the two independent controls toggle a shared target in either order with the same result."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source checks other commutation and gate replacements and compares exact and heuristic routing costs.",
+      "boundary": "Commutation dependencies, mapped circuits and resource search. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Two CNOTs with a common control or a common target commute. The source checks other commutation and gate replacements and compares exact and heuristic routing costs.",
+      "boundary": "Fig. 4(b,d), two CNOT commutation rules. For every Boolean basis label the common-control pair has the same resulting label in both orders. For arbitrary Boolean labels, the two independent controls toggle a shared target in either order with the same result. Commutation dependencies, mapped circuits and resource search. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CommuteMap19.shared_control",
+          "coverage": "restricted",
+          "note": "For every Boolean basis label the common-control pair has the same resulting label in both orders."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CommuteMap19.shared_target",
+          "coverage": "restricted",
+          "note": "For arbitrary Boolean labels, the two independent controls toggle a shared target in either order with the same result."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The source checks other commutation and gate replacements and compares exact and heuristic routing costs.",
+      "boundary": "Commutation dependencies, mapped circuits and resource search. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "42ce41a1a63b1e80260c4be7f3cf9cfc7dc2984b"
+  }
+}

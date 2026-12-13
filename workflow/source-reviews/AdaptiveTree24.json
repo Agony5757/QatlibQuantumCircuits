@@ -1,0 +1,95 @@
+{
+  "paper_id": "AdaptiveTree24",
+  "source_sha256": "316dbc65177bf0678478b771aa9786033ce0f631fbdbea580693c2df9446f29f",
+  "library_commit": "42ce41a1a63b1e80260c4be7f3cf9cfc7dc2984b",
+  "consumer": "verification/Batch54Consumer.lean",
+  "source_version": "2409.02010v2",
+  "dimensions": {
+    "math": {
+      "target": "The relevant weight counts nonidentity factors after the Pauli labels have been multiplied. The paper designs the tree search and evaluates gate- and depth-level improvement.",
+      "boundary": "§II B.3 and Algorithm 1, Pauli string product support. The local phase-free Pauli product is the identity label precisely when its factors agree. For arbitrary finite wire sets, the full product weight is the number of differing local labels. Adaptive tree search and end-to-end Hamiltonian compilation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AdaptiveTree24.equals_identity_iff": {
+              "coverage": "restricted",
+              "note": "The local phase-free Pauli product is the identity label precisely when its factors agree."
+            },
+            "QatlibQuantumCircuits.AdaptiveTree24.product_weight": {
+              "coverage": "restricted",
+              "note": "For arbitrary finite wire sets, the full product weight is the number of differing local labels."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper designs the tree search and evaluates gate- and depth-level improvement.",
+      "boundary": "Adaptive tree search and end-to-end Hamiltonian compilation. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The relevant weight counts nonidentity factors after the Pauli labels have been multiplied. The paper designs the tree search and evaluates gate- and depth-level improvement.",
+      "boundary": "§II B.3 and Algorithm 1, Pauli string product support. The local phase-free Pauli product is the identity label precisely when its factors agree. For arbitrary finite wire sets, the full product weight is the number of differing local labels. Adaptive tree search and end-to-end Hamiltonian compilation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AdaptiveTree24.equals_identity_iff": {
+              "coverage": "restricted",
+              "note": "The local phase-free Pauli product is the identity label precisely when its factors agree."
+            },
+            "QatlibQuantumCircuits.AdaptiveTree24.product_weight": {
+              "coverage": "restricted",
+              "note": "For arbitrary finite wire sets, the full product weight is the number of differing local labels."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The relevant weight counts nonidentity factors after the Pauli labels have been multiplied. The paper designs the tree search and evaluates gate- and depth-level improvement.",
+      "boundary": "§II B.3 and Algorithm 1, Pauli string product support. The local phase-free Pauli product is the identity label precisely when its factors agree. For arbitrary finite wire sets, the full product weight is the number of differing local labels. Adaptive tree search and end-to-end Hamiltonian compilation. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AdaptiveTree24.equals_identity_iff": {
+              "coverage": "restricted",
+              "note": "The local phase-free Pauli product is the identity label precisely when its factors agree."
+            },
+            "QatlibQuantumCircuits.AdaptiveTree24.product_weight": {
+              "coverage": "restricted",
+              "note": "For arbitrary finite wire sets, the full product weight is the number of differing local labels."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

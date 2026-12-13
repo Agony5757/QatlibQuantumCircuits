@@ -1,0 +1,113 @@
+{
+  "id": "VariAware21",
+  "cite_key": "VariAware21",
+  "title": "A Variation-Aware Quantum Circuit Mapping Approach Based on Multi-agent Cooperation",
+  "authors": [
+    "Pengcheng Zhu",
+    "Weiping Ding",
+    "Lihua Wei",
+    "Zhijin Guan",
+    "Shiguang Feng"
+  ],
+  "year": "2021",
+  "arxiv_id": "2111.09033",
+  "doi": "10.1109/TC.2023.3242208",
+  "summary": "Routes gates using direction-specific errors and cooperation among search agents.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2111.09033v3",
+    "version": "v3",
+    "sha256": "bfd6a8d8274d449e0b08790f7d6d0db26b66d61617e1624c9edf2f475135b3d8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§IV B–C, Eqs. (3) and (6), fidelity products",
+      "statement": "A SWAP fidelity multiplies the forward and reverse CNOT fidelities, and the potential circuit fidelity is estimated from maximum gate error.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Multi-agent search and complete circuit performance",
+      "statement": "The source constructs cooperation and variation-aware routing, and benchmarks the induced circuits.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.VariAware21.direction_gap",
+      "claims": [
+        "c001"
+      ],
+      "note": "The difference between opposite directions in the three-CNOT model is the error gap times the two direction-success factors."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.VariAware21.fidelity_floor",
+      "claims": [
+        "c001"
+      ],
+      "note": "A worst-error input bound yields the exact finite power lower bound on a list of gate fidelities."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A SWAP fidelity multiplies the forward and reverse CNOT fidelities, and the potential circuit fidelity is estimated from maximum gate error. The source constructs cooperation and variation-aware routing, and benchmarks the induced circuits.",
+      "boundary": "§IV B–C, Eqs. (3) and (6), fidelity products. The difference between opposite directions in the three-CNOT model is the error gap times the two direction-success factors. A worst-error input bound yields the exact finite power lower bound on a list of gate fidelities. Multi-agent search and complete circuit performance. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.VariAware21.direction_gap",
+          "coverage": "restricted",
+          "note": "The difference between opposite directions in the three-CNOT model is the error gap times the two direction-success factors."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.VariAware21.fidelity_floor",
+          "coverage": "restricted",
+          "note": "A worst-error input bound yields the exact finite power lower bound on a list of gate fidelities."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The source constructs cooperation and variation-aware routing, and benchmarks the induced circuits.",
+      "boundary": "Multi-agent search and complete circuit performance. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The source constructs cooperation and variation-aware routing, and benchmarks the induced circuits.",
+      "boundary": "Multi-agent search and complete circuit performance. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "A SWAP fidelity multiplies the forward and reverse CNOT fidelities, and the potential circuit fidelity is estimated from maximum gate error. The source constructs cooperation and variation-aware routing, and benchmarks the induced circuits.",
+      "boundary": "§IV B–C, Eqs. (3) and (6), fidelity products. The difference between opposite directions in the three-CNOT model is the error gap times the two direction-success factors. A worst-error input bound yields the exact finite power lower bound on a list of gate fidelities. Multi-agent search and complete circuit performance. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.VariAware21.direction_gap",
+          "coverage": "restricted",
+          "note": "The difference between opposite directions in the three-CNOT model is the error gap times the two direction-success factors."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.VariAware21.fidelity_floor",
+          "coverage": "restricted",
+          "note": "A worst-error input bound yields the exact finite power lower bound on a list of gate fidelities."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "42ce41a1a63b1e80260c4be7f3cf9cfc7dc2984b"
+  }
+}

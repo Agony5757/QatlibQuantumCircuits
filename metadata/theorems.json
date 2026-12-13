@@ -223,6 +223,38 @@
     "statement": "theorem sqrt_dominates : ∀ (x : ℝ), 0 ≤ x → x ≤ 1 → √x + x / 2 ≤ 3 / 2 * √x",
     "statement_sha256": "9df9d68470856dc58a5628eac9834db0db7776378a4e961584fb5f93c53d5e44"
   },
+  "QatlibQuantumCircuits.AdaptiveTree24.equals_identity_iff": {
+    "file": "QatlibQuantumCircuits/Papers/AdaptiveTree24/PauliSupport.lean",
+    "module": "QatlibQuantumCircuits.Papers.AdaptiveTree24.PauliSupport",
+    "note": "The local phase-free Pauli product is the identity label precisely when its factors agree.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AdaptiveTree24"
+      }
+    ],
+    "statement": "theorem equals_identity_iff : ∀ (a b : Bool × Bool), QatlibQuantumCircuits.AdaptiveTree24.multiplyLabel a b = (false, false) ↔ a = b",
+    "statement_sha256": "3db9bd28ad1d00e1fb9ccfc536718105360ae59ef92a02f92592a3f20fb0545b"
+  },
+  "QatlibQuantumCircuits.AdaptiveTree24.product_weight": {
+    "file": "QatlibQuantumCircuits/Papers/AdaptiveTree24/PauliSupport.lean",
+    "module": "QatlibQuantumCircuits.Papers.AdaptiveTree24.PauliSupport",
+    "note": "For arbitrary finite wire sets, the full product weight is the number of differing local\nlabels.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AdaptiveTree24"
+      }
+    ],
+    "statement": "theorem product_weight : ∀ {Q : Type u_1} (wires : Finset Q) (a b : Q → Bool × Bool),\n  (QatlibQuantumCircuits.AdaptiveTree24.weight wires fun q =>\n      QatlibQuantumCircuits.AdaptiveTree24.multiplyLabel (a q) (b q)) =\n    {q ∈ wires | a q ≠ b q}.card",
+    "statement_sha256": "a395ab9802a2dfbfe0f72529ce5c72f6baaeb5820ed1bd0e9616a7fd43129dac"
+  },
   "QatlibQuantumCircuits.AdderAutoenc18.decode_identity": {
     "file": "QatlibQuantumCircuits/Papers/AdderAutoenc18/RetainedDecode.lean",
     "module": "QatlibQuantumCircuits.Papers.AdderAutoenc18.RetainedDecode",
@@ -2165,6 +2197,38 @@
     "statement": "theorem expectation_overlap_bound : ∀ {ι : Type u_1} [inst : Fintype ι] (target candidate : ι → ℝ),\n  ∑ i, candidate i ^ 2 ≤ ∑ i, target i ^ 2 →\n    ∑ i, target i * candidate i ≤ ∑ i, target i ^ 2 ∧\n      (∑ i, target i * candidate i = ∑ i, target i ^ 2 → candidate = target)",
     "statement_sha256": "34e3bbf07e0d9ee5f61bcfa9b932e7a98ffbc111cba7f546bb431bfcb04e247e"
   },
+  "QatlibQuantumCircuits.CommuteMap19.shared_control": {
+    "file": "QatlibQuantumCircuits/Papers/CommuteMap19/SharedCnot.lean",
+    "module": "QatlibQuantumCircuits.Papers.CommuteMap19.SharedCnot",
+    "note": "For every Boolean basis label the common-control pair has the same resulting label in both\norders.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CommuteMap19"
+      }
+    ],
+    "statement": "theorem shared_control : ∀ (a b c : Bool),\n  have p := QatlibQuantumCircuits.CommuteMap19.firstPair a b c;\n  have q := QatlibQuantumCircuits.CommuteMap19.firstThird a b c;\n  QatlibQuantumCircuits.CommuteMap19.firstThird p.1 p.2.1 p.2.2 =\n    QatlibQuantumCircuits.CommuteMap19.firstPair q.1 q.2.1 q.2.2",
+    "statement_sha256": "6a705270707b09be9acdd2b2fbec8b48b63e984dddc048aa7c533878bb8517bb"
+  },
+  "QatlibQuantumCircuits.CommuteMap19.shared_target": {
+    "file": "QatlibQuantumCircuits/Papers/CommuteMap19/SharedCnot.lean",
+    "module": "QatlibQuantumCircuits.Papers.CommuteMap19.SharedCnot",
+    "note": "For arbitrary Boolean labels, the two independent controls toggle a shared target in\neither order with the same result.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CommuteMap19"
+      }
+    ],
+    "statement": "theorem shared_target : ∀ (a b c : Bool),\n  have p := QatlibQuantumCircuits.CommuteMap19.firstThird a b c;\n  have q := QatlibQuantumCircuits.CommuteMap19.secondThird a b c;\n  QatlibQuantumCircuits.CommuteMap19.secondThird p.1 p.2.1 p.2.2 =\n    QatlibQuantumCircuits.CommuteMap19.firstThird q.1 q.2.1 q.2.2",
+    "statement_sha256": "72e3d833324e9e72d39fe72b7824751f617f003ac37b4b75db5d05a547e8522d"
+  },
   "QatlibQuantumCircuits.CompactRb21.contraction_powers_distance": {
     "file": "QatlibQuantumCircuits/Papers/CompactRb21/NearbyPowers.lean",
     "module": "QatlibQuantumCircuits.Papers.CompactRb21.NearbyPowers",
@@ -3389,6 +3453,38 @@
     ],
     "statement": "theorem mixture_quadratic_gap : ∀ {I : Type u_1} [inst : Fintype I] (weight rate : I → ℝ),\n  ∑ i, weight i = 1 →\n    ∑ i, weight i * rate i ^ 2 - (∑ i, weight i * rate i) ^ 2 = ∑ i, weight i * (rate i - ∑ j, weight j * rate j) ^ 2",
     "statement_sha256": "54f51be30b7fd7899a3623689fb91619811e3e0af368fc251d7c9ade8f02af3c"
+  },
+  "QatlibQuantumCircuits.Duostra24.arrival_length_lower": {
+    "file": "QatlibQuantumCircuits/Papers/Duostra24/OccupiedPath.lean",
+    "module": "QatlibQuantumCircuits.Papers.Duostra24.OccupiedPath",
+    "note": "Even with arbitrary finite occupation constraints the completion time is at least the\nstarting time plus the length times the swap duration.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Duostra24"
+      }
+    ],
+    "statement": "theorem arrival_length_lower : ∀ (swapTime : ℕ) (occupied : List ℕ) (start : ℕ),\n  start + occupied.length * swapTime ≤ QatlibQuantumCircuits.Duostra24.arrival swapTime occupied start",
+    "statement_sha256": "86944a9ff5722bd3ce5abc04d0ca786648df219062a7ba05592ef3e6f1fc0651"
+  },
+  "QatlibQuantumCircuits.Duostra24.arrival_unblocked": {
+    "file": "QatlibQuantumCircuits/Papers/Duostra24/OccupiedPath.lean",
+    "module": "QatlibQuantumCircuits.Papers.Duostra24.OccupiedPath",
+    "note": "When all vertices are initially available, that lower bound is exact.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Duostra24"
+      }
+    ],
+    "statement": "theorem arrival_unblocked : ∀ (swapTime : ℕ) (occupied : List ℕ) (start : ℕ),\n  (∀ now ∈ occupied, now ≤ start) →\n    QatlibQuantumCircuits.Duostra24.arrival swapTime occupied start = start + occupied.length * swapTime",
+    "statement_sha256": "dd259af99472b5099a07ec85449feba3aa40647d2238160f48cd2b983fc98e3b"
   },
   "QatlibQuantumCircuits.DynCorrRb19.shared_walk": {
     "file": "QatlibQuantumCircuits/Papers/DynCorrRb19/SharedWalk.lean",
@@ -7038,6 +7134,38 @@
     "statement": "theorem rotation_sign : ∀ (c s : ℂ), Matrix.diagonal ![1, -1] * !![c, -s; s, c] * Matrix.diagonal ![1, -1] = !![c, s; -s, c]",
     "statement_sha256": "7dae5a61fdb8cab161cb2dd36f0fce598b8c8a9d4b404b23d83b1c137205f742"
   },
+  "QatlibQuantumCircuits.Muqut19.blocked_not_active": {
+    "file": "QatlibQuantumCircuits/Papers/Muqut19/ActivationConstraints.lean",
+    "module": "QatlibQuantumCircuits.Papers.Muqut19.ActivationConstraints",
+    "note": "The binary inequality used for compatibility rules out an activation when the\nblocked-interaction indicator is one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Muqut19"
+      }
+    ],
+    "statement": "theorem blocked_not_active : ∀ (active blocked : Bool), active.toNat + blocked.toNat ≤ 1 → blocked = true → active = false",
+    "statement_sha256": "b6ca92485b136297e92be9324b99adf1bd0f64c862f74ee0cc029156584b7e8f"
+  },
+  "QatlibQuantumCircuits.Muqut19.one_activation_per_cycle": {
+    "file": "QatlibQuantumCircuits/Papers/Muqut19/ActivationConstraints.lean",
+    "module": "QatlibQuantumCircuits.Papers.Muqut19.ActivationConstraints",
+    "note": "Among any finite set of levels with at most one active bit, any two active candidates in\nthe same cycle coincide.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Muqut19"
+      }
+    ],
+    "statement": "theorem one_activation_per_cycle : ∀ {L : Type u_1} (levels : Finset L) (active : L → Bool),\n  {i ∈ levels | active i = true}.card ≤ 1 →\n    ∀ (i j : L), i ∈ levels → j ∈ levels → active i = true → active j = true → i = j",
+    "statement_sha256": "61f5ea5d02a83fbe9f321b60031898892887a6ff0e214d0a289030a3d23a6628"
+  },
   "QatlibQuantumCircuits.NativeQram23.correct_after": {
     "file": "QatlibQuantumCircuits/Papers/NativeQram23/SwapPhases.lean",
     "module": "QatlibQuantumCircuits.Papers.NativeQram23.SwapPhases",
@@ -8621,6 +8749,38 @@
     ],
     "statement": "theorem pivot_second_endpoint : ∀ {V : Type u_1} (graph : SimpleGraph V) {u v w : V},\n  graph.Adj u v → w ≠ v → ((QatlibQuantumCircuits.GraphZx20.pivot graph u v).Adj v w ↔ w = u ∨ graph.Adj u w)",
     "statement_sha256": "59a06bd82a3aa11c21bac614092a8c9a3fc0a9ce01838323d61b0b9151d9b595"
+  },
+  "QatlibQuantumCircuits.Placement08.coupling_monotone": {
+    "file": "QatlibQuantumCircuits/Papers/Placement08/CouplingTime.lean",
+    "module": "QatlibQuantumCircuits.Papers.Placement08.CouplingTime",
+    "note": "For nonnegative gate duration factors, increasing each coupling time cannot decrease the\nserialized cost.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Placement08"
+      }
+    ],
+    "statement": "theorem coupling_monotone : ∀ {P : Type u_1} (before after : P → P → ℝ) (gates : List (P × P × ℝ)),\n  (∀ (a b : P), before a b ≤ after a b) →\n    (∀ g ∈ gates, 0 ≤ g.2.2) →\n      QatlibQuantumCircuits.Placement08.serializedTime before gates ≤\n        QatlibQuantumCircuits.Placement08.serializedTime after gates",
+    "statement_sha256": "72fdad596fbc5075c4b95e531371655d351b3b531c4562a8e549051597dd81e8"
+  },
+  "QatlibQuantumCircuits.Placement08.duration_rescale": {
+    "file": "QatlibQuantumCircuits/Papers/Placement08/CouplingTime.lean",
+    "module": "QatlibQuantumCircuits.Papers.Placement08.CouplingTime",
+    "note": "A uniform scaling of gate durations scales the entire serialized cost exactly.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Placement08"
+      }
+    ],
+    "statement": "theorem duration_rescale : ∀ {P : Type u_1} (coupling : P → P → ℝ) (gates : List (P × P × ℝ)) (scale : ℝ),\n  QatlibQuantumCircuits.Placement08.serializedTime coupling\n      (List.map\n        (fun x =>\n          match x with\n          | (a, b, duration) => (a, b, scale * duration))\n        gates) =\n    scale * QatlibQuantumCircuits.Placement08.serializedTime coupling gates",
+    "statement_sha256": "3f85aad6d467adb16f822300877d5916bac4530388f55bab0bdd89392d1fb0ba"
   },
   "QatlibQuantumCircuits.PlateauZx22.negative_phase_integral": {
     "file": "QatlibQuantumCircuits/Papers/PlateauZx22/PhaseMoments.lean",
@@ -11726,6 +11886,38 @@
     "statement": "theorem rotation_weights : ∀ (θ : ℝ), 0 ≤ Real.cos θ ^ 2 ∧ 0 ≤ Real.sin θ ^ 2 ∧ Real.cos θ ^ 2 + Real.sin θ ^ 2 = 1",
     "statement_sha256": "fcc85e8f858a033f10a6dc82d9558b084aa29d1af896207491d332ba3c59ad24"
   },
+  "QatlibQuantumCircuits.Subarch23.containing_distance_le": {
+    "file": "QatlibQuantumCircuits/Papers/Subarch23/EmbeddedRoutes.lean",
+    "module": "QatlibQuantumCircuits.Papers.Subarch23.EmbeddedRoutes",
+    "note": "The distance in the containing graph is bounded above by any such subarchitecture walk\nlength.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Subarch23"
+      }
+    ],
+    "statement": "theorem containing_distance_le : ∀ {A : Type u_1} {B : Type u_2} {source : SimpleGraph A} {target : SimpleGraph B} (incl : source ↪g target) {a b : A}\n  (route : source.Walk a b), target.dist (incl a) (incl b) ≤ route.length",
+    "statement_sha256": "c28bc0aa6bed2fd785e94c458b4183fabfef399e6f31db669819ed5cb4e2f465"
+  },
+  "QatlibQuantumCircuits.Subarch23.route_length": {
+    "file": "QatlibQuantumCircuits/Papers/Subarch23/EmbeddedRoutes.lean",
+    "module": "QatlibQuantumCircuits.Papers.Subarch23.EmbeddedRoutes",
+    "note": "Every concrete finite walk maps along a subarchitecture graph embedding without changing\nits length.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "Subarch23"
+      }
+    ],
+    "statement": "theorem route_length : ∀ {A : Type u_1} {B : Type u_2} {source : SimpleGraph A} {target : SimpleGraph B} (incl : source ↪g target) {a b : A}\n  (route : source.Walk a b), (SimpleGraph.Walk.map incl.toHom route).length = route.length",
+    "statement_sha256": "d0b23119c1f169f539b828996e116c67aa3aaec7925a26db96daeb8f5184ca20"
+  },
   "QatlibQuantumCircuits.Superconduct21.variation_mixture_le": {
     "file": "QatlibQuantumCircuits/Papers/Superconduct21/VariationMixtures.lean",
     "module": "QatlibQuantumCircuits.Papers.Superconduct21.VariationMixtures",
@@ -12109,6 +12301,38 @@
     ],
     "statement": "theorem compress_tensor : ∀ {H : Type u_1} {K : Type u_2} {I : Type u_3} {J : Type u_4} {O : Type u_5} {P : Type u_6} [inst : Fintype H]\n  [inst_1 : Fintype K] (U : Matrix H H ℂ) (V : Matrix K K ℂ) (L : Matrix H O ℂ) (R : Matrix H I ℂ) (L' : Matrix K P ℂ)\n  (R' : Matrix K J ℂ),\n  Qatlib.Concepts.Execution.WorkspaceCP.compress (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) L L')\n      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) U V) (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) R R') =\n    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Qatlib.Concepts.Execution.WorkspaceCP.compress L U R)\n      (Qatlib.Concepts.Execution.WorkspaceCP.compress L' V R')",
     "statement_sha256": "ee48bc7fb274a2b5458387ad72f49e1495f3e4ce437f45b7a1beba16690e3ae4"
+  },
+  "QatlibQuantumCircuits.TernaryMap20.internal_nodes_closed": {
+    "file": "QatlibQuantumCircuits/Papers/TernaryMap20/CompleteTreeCount.lean",
+    "module": "QatlibQuantumCircuits.Papers.TernaryMap20.CompleteTreeCount",
+    "note": "The full internal-node count equals the source's geometric closed form.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TernaryMap20"
+      }
+    ],
+    "statement": "theorem internal_nodes_closed : ∀ (height : ℕ), QatlibQuantumCircuits.TernaryMap20.internalNodes height = (3 ^ height - 1) / 2",
+    "statement_sha256": "221e649d3e572a2b870eef9b9914209f62401b845d11ee74f1784f69b019cfc8"
+  },
+  "QatlibQuantumCircuits.TernaryMap20.leaves_internal_nodes": {
+    "file": "QatlibQuantumCircuits/Papers/TernaryMap20/CompleteTreeCount.lean",
+    "module": "QatlibQuantumCircuits.Papers.TernaryMap20.CompleteTreeCount",
+    "note": "For every height, the sum of the internal levels satisfies the exact leaf-count equation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TernaryMap20"
+      }
+    ],
+    "statement": "theorem leaves_internal_nodes : ∀ (height : ℕ), 2 * QatlibQuantumCircuits.TernaryMap20.internalNodes height + 1 = 3 ^ height",
+    "statement_sha256": "b44dc4060dcfc78370f795d86a54e82bebffa2896b80419bb56d6114c5ee8b4b"
   },
   "QatlibQuantumCircuits.TimeBin14.blockade_matched": {
     "file": "QatlibQuantumCircuits/Papers/TimeBin14/ImpedanceMatch.lean",
@@ -12685,6 +12909,38 @@
     ],
     "statement": "theorem lambda_one : QatlibQuantumCircuits.UniversalZx17.lambdaBox 1 = 1",
     "statement_sha256": "3de695226f7d3caed8c5a921735c2d5f6ba79484e0e9f29c1ba588d68d78787d"
+  },
+  "QatlibQuantumCircuits.VariAware21.direction_gap": {
+    "file": "QatlibQuantumCircuits/Papers/VariAware21/ErrorProduct.lean",
+    "module": "QatlibQuantumCircuits.Papers.VariAware21.ErrorProduct",
+    "note": "The difference between opposite directions in the three-CNOT model is the error gap times\nthe two direction-success factors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "VariAware21"
+      }
+    ],
+    "statement": "theorem direction_gap : ∀ (a b : ℝ),\n  QatlibQuantumCircuits.VariAware21.swapFidelity a b - QatlibQuantumCircuits.VariAware21.swapFidelity b a =\n    (1 - a) * (1 - b) * (b - a)",
+    "statement_sha256": "5ea88b136d98f9dcca42afe720fbb5646e935f0d436bbbe868b0524e6691a902"
+  },
+  "QatlibQuantumCircuits.VariAware21.fidelity_floor": {
+    "file": "QatlibQuantumCircuits/Papers/VariAware21/ErrorProduct.lean",
+    "module": "QatlibQuantumCircuits.Papers.VariAware21.ErrorProduct",
+    "note": "A worst-error input bound yields the exact finite power lower bound on a list of gate\nfidelities.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "VariAware21"
+      }
+    ],
+    "statement": "theorem fidelity_floor : ∀ (errors : List ℝ),\n  ∀ maxError ≤ 1,\n    (∀ e ∈ errors, e ≤ maxError) → (1 - maxError) ^ errors.length ≤ (List.map (fun e => 1 - e) errors).prod",
+    "statement_sha256": "b9a48c82571c2454999d2570eb129f0c83ac5da55ca813be9eea669cba1dd07f"
   },
   "QatlibQuantumCircuits.VariantsUrb24.centered_purity": {
     "file": "QatlibQuantumCircuits/Papers/VariantsUrb24/CenteredPurity.lean",
