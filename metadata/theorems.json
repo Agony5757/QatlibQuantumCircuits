@@ -159,6 +159,38 @@
     "statement": "theorem correct_readout : ∀ (p a b : ℝ),\n  2 * p - 1 ≠ 0 →\n    QatlibQuantumCircuits.AdaptiveQprc23.xorMix (QatlibQuantumCircuits.AdaptiveQprc23.correction p)\n        (QatlibQuantumCircuits.AdaptiveQprc23.xorMix (p, 1 - p) (a, b)) =\n      (a, b)",
     "statement_sha256": "29437ed41d8e855540303e95d3316f3c62eb248927fc143feb975bddda19a7ab"
   },
+  "QatlibQuantumCircuits.AdderAutoenc18.decode_identity": {
+    "file": "QatlibQuantumCircuits/Papers/AdderAutoenc18/RetainedDecode.lean",
+    "module": "QatlibQuantumCircuits.Papers.AdderAutoenc18.RetainedDecode",
+    "note": "Without an intervening modification, full-state decoding recovers\nevery input, including arbitrary superpositions.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AdderAutoenc18"
+      }
+    ],
+    "statement": "theorem decode_identity : ∀ {K : Type u_1} {V : Type u_2} {W : Type u_3} [inst : Semiring K] [inst_1 : AddCommMonoid V] [inst_2 : AddCommMonoid W]\n  [inst_3 : Module K V] [inst_4 : Module K W] (encoder : V ≃ₗ[K] W) (input : V),\n  QatlibQuantumCircuits.AdderAutoenc18.decodeAfter encoder LinearMap.id input = input",
+    "statement_sha256": "870ef96772bf9db7476a36dd4eab7b31bbe2a251872eee6f7bd2dce022f90361"
+  },
+  "QatlibQuantumCircuits.AdderAutoenc18.retained_state_fixed_iff": {
+    "file": "QatlibQuantumCircuits/Papers/AdderAutoenc18/RetainedDecode.lean",
+    "module": "QatlibQuantumCircuits.Papers.AdderAutoenc18.RetainedDecode",
+    "note": "An intervening linear operation followed by decoding preserves a\nparticular input precisely when it fixes that input's joint encoded state.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AdderAutoenc18"
+      }
+    ],
+    "statement": "theorem retained_state_fixed_iff : ∀ {K : Type u_1} {V : Type u_2} {W : Type u_3} [inst : Semiring K] [inst_1 : AddCommMonoid V] [inst_2 : AddCommMonoid W]\n  [inst_3 : Module K V] [inst_4 : Module K W] (encoder : V ≃ₗ[K] W) (operation : W →ₗ[K] W) (input : V),\n  QatlibQuantumCircuits.AdderAutoenc18.decodeAfter encoder operation input = input ↔\n    operation (encoder input) = encoder input",
+    "statement_sha256": "702afea7b0748db62a9f92b562561cdcb54fd005bdd993dc7961a4b3f4980bad"
+  },
   "QatlibQuantumCircuits.AdvEquiv21.adjoint_miter_iff": {
     "file": "QatlibQuantumCircuits/Papers/AdvEquiv21/UnitaryMiter.lean",
     "module": "QatlibQuantumCircuits.Papers.AdvEquiv21.UnitaryMiter",
@@ -949,6 +981,22 @@
     "statement": "theorem wrong_path_factor : ∀ (s : ℝ) (n : ℕ), ∏ k ∈ Finset.range n, s ^ k - ∏ k ∈ Finset.range (n + 1), s ^ k = s ^ (n * (n - 1) / 2) * (1 - s ^ n)",
     "statement_sha256": "e42e5b9182b8c59d9e39f1e2bdaf4c23324b39bb769a1f1b4f00e7298cec3c05"
   },
+  "QatlibQuantumCircuits.BucketPrepare20.child_probability_split": {
+    "file": "QatlibQuantumCircuits/Papers/BucketPrepare20/ProbabilitySplit.lean",
+    "module": "QatlibQuantumCircuits.Papers.BucketPrepare20.ProbabilitySplit",
+    "note": "A positive parent mass equals the sum of its two child masses.\nApplying the branch amplitude fractions yields exactly the target child\nprobabilities, including when one of them is zero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BucketPrepare20"
+      }
+    ],
+    "statement": "theorem child_probability_split : ∀ (left right : ℝ),\n  0 ≤ left →\n    0 ≤ right →\n      0 < left + right →\n        (√(left + right) * √(left / (left + right))) ^ 2 = left ∧\n          (√(left + right) * √(right / (left + right))) ^ 2 = right",
+    "statement_sha256": "e4498281284badd617a7588e9f099ec5ed1e8a1a89900708bc29773d94e04d5d"
+  },
   "QatlibQuantumCircuits.BucketQram25.lookup_basis": {
     "file": "QatlibQuantumCircuits/Papers/BucketQram25/LookupBasis.lean",
     "module": "QatlibQuantumCircuits.Papers.BucketQram25.LookupBasis",
@@ -1060,6 +1108,38 @@
     ],
     "statement": "theorem successor_injective : ∀ {V : Type u_1} [inst : PartialOrder V] {G : SimpleGraph V} {active : Set V} {successor : V → V},\n  QatlibQuantumCircuits.CausalOpt24.CausalConditions G active successor → Set.InjOn successor active",
     "statement_sha256": "b7bfa7cc7b49dc80d9312f2eb60eed5d972fc1b442d57ba264fd7f0069822151"
+  },
+  "QatlibQuantumCircuits.CausalQram23.margin_factor": {
+    "file": "QatlibQuantumCircuits/Papers/CausalQram23/OutsideCone.lean",
+    "module": "QatlibQuantumCircuits.Papers.CausalQram23.OutsideCone",
+    "note": "Increasing the distance by a fixed amount multiplies the\nenvelope by the exponential of the additional decay.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CausalQram23"
+      }
+    ],
+    "statement": "theorem margin_factor : ∀ (scale decay speed distance time extra : ℝ),\n  QatlibQuantumCircuits.CausalQram23.envelope scale decay speed (distance + extra) time =\n    QatlibQuantumCircuits.CausalQram23.envelope scale decay speed distance time * Real.exp (-decay * extra)",
+    "statement_sha256": "1affe92e2473de7cf7d0c6c367fe07c6c918a6209faed017f31c3840dc91e072"
+  },
+  "QatlibQuantumCircuits.CausalQram23.outside_cone_bound": {
+    "file": "QatlibQuantumCircuits/Papers/CausalQram23/OutsideCone.lean",
+    "module": "QatlibQuantumCircuits.Papers.CausalQram23.OutsideCone",
+    "note": "At any nonnegative distance beyond the velocity cone, the envelope\nis bounded by its corresponding exponential margin.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CausalQram23"
+      }
+    ],
+    "statement": "theorem outside_cone_bound : ∀ (scale decay speed distance time margin : ℝ),\n  0 ≤ scale →\n    0 ≤ decay →\n      speed * |time| + margin ≤ distance →\n        QatlibQuantumCircuits.CausalQram23.envelope scale decay speed distance time ≤ scale * Real.exp (-decay * margin)",
+    "statement_sha256": "c54a366bf5b208070adb3b0d2f8101b6dbb2a8ec807a4eec7d6a4e12dcc17871"
   },
   "QatlibQuantumCircuits.CavityQram23.encoded_and_vacuum": {
     "file": "QatlibQuantumCircuits/Papers/CavityQram23/DualRailSwap.lean",
@@ -1805,6 +1885,38 @@
     "paper_links": [],
     "statement": "theorem wire_permutation_square_eq_one : ∀ {n : ℕ} (e : Qatlib.Concepts.CircuitLang.WireReg.Wire n ≃ Qatlib.Concepts.CircuitLang.WireReg.Wire n),\n  e.symm = e →\n    Qatlib.Concepts.CircuitLang.WirePerm.WirePermGate e * Qatlib.Concepts.CircuitLang.WirePerm.WirePermGate e = 1",
     "statement_sha256": "58f6d7c5c2d81398cdc9758c3adb821eab078a629000d8a023f81a9feb18d990"
+  },
+  "QatlibQuantumCircuits.ContQram20.rotation_preserves_mass": {
+    "file": "QatlibQuantumCircuits/Papers/ContQram20/LoadingRotation.lean",
+    "module": "QatlibQuantumCircuits.Papers.ContQram20.LoadingRotation",
+    "note": "On the source parameter range, applying the loading rotation\npreserves the full squared amplitude on its two real coordinates.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ContQram20"
+      }
+    ],
+    "statement": "theorem rotation_preserves_mass : ∀ (q a b : ℝ),\n  1 ≤ q →\n    (QatlibQuantumCircuits.ContQram20.rotate q a b).1 ^ 2 + (QatlibQuantumCircuits.ContQram20.rotate q a b).2 ^ 2 =\n      a ^ 2 + b ^ 2",
+    "statement_sha256": "9925081f491ff862c43eb2c34be61313e5191b080c062b94a77d3ad60c7f7a0e"
+  },
+  "QatlibQuantumCircuits.ContQram20.second_branch_weight": {
+    "file": "QatlibQuantumCircuits/Papers/ContQram20/LoadingRotation.lean",
+    "module": "QatlibQuantumCircuits.Papers.ContQram20.LoadingRotation",
+    "note": "The clean first basis input has explicit squared amplitude in the\nsecond coordinate, whose sign is fixed by the source rotation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ContQram20"
+      }
+    ],
+    "statement": "theorem second_branch_weight : ∀ (q : ℝ), 0 < q → (QatlibQuantumCircuits.ContQram20.rotate q 1 0).2 ^ 2 = 1 / q",
+    "statement_sha256": "86718db9750e9ae7bb01c577d64f25d6aaf6b0a9a5ac981cf1c76209d97b561b"
   },
   "QatlibQuantumCircuits.ControlledS21.cs_square_cz": {
     "file": "QatlibQuantumCircuits/Papers/ControlledS21/ConditionalPhase.lean",
@@ -6622,6 +6734,38 @@
     "statement": "theorem zero_target : ∀ {G : Type u_1} [inst : AddGroup G] (a b : G),\n  QatlibQuantumCircuits.OutplaceMbqc09.addIntoTarget (a, b, 0) = (a, b, a + b)",
     "statement_sha256": "47e577d3ed2bae88f802a281bf445e6494f496323f63ce2069cfebea3970bdfe"
   },
+  "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_linear": {
+    "file": "QatlibQuantumCircuits/Papers/ParallelQuery20/DepthComparison.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParallelQuery20.DepthComparison",
+    "note": "The reported parallel depth has exactly the claimed linear form.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParallelQuery20"
+      }
+    ],
+    "statement": "theorem parallel_depth_linear : ∀ (q : ℕ), QatlibQuantumCircuits.ParallelQuery20.parallelDepth q = 14 * q + 10",
+    "statement_sha256": "7dc3abfda0471aedcb21500b4f8b0197d7d0d718806ce0cf628b07159c2f16d7"
+  },
+  "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_lt": {
+    "file": "QatlibQuantumCircuits/Papers/ParallelQuery20/DepthComparison.lean",
+    "module": "QatlibQuantumCircuits.Papers.ParallelQuery20.DepthComparison",
+    "note": "At each width of at least two the given parallel expression is\nstrictly smaller than the sequential one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ParallelQuery20"
+      }
+    ],
+    "statement": "theorem parallel_depth_lt : ∀ (q : ℕ),\n  2 ≤ q →\n    QatlibQuantumCircuits.ParallelQuery20.parallelDepth q < QatlibQuantumCircuits.ParallelQuery20.sequentialDepth q",
+    "statement_sha256": "4a65c4de877b9c6baf25bbeba6c0b1e5cc3657f2b31a594456f2a98c83d15f2e"
+  },
   "QatlibQuantumCircuits.ParallelSynth16.claw_iff": {
     "file": "QatlibQuantumCircuits/Papers/ParallelSynth16/ExactClaw.lean",
     "module": "QatlibQuantumCircuits.Papers.ParallelSynth16.ExactClaw",
@@ -7742,6 +7886,38 @@
     "statement": "theorem yield_without_spares : ∀ (n : ℕ) (p : ℝ), QatlibQuantumCircuits.QramRepair23.repairYield n 0 p = (1 - p) ^ n",
     "statement_sha256": "4c381e811797c36b44c009ddbbb864e7e8a0c716111861abc5da599ba3b74c03"
   },
+  "QatlibQuantumCircuits.QromPredecode22.matches_split": {
+    "file": "QatlibQuantumCircuits/Papers/QromPredecode22/AddressGroups.lean",
+    "module": "QatlibQuantumCircuits.Papers.QromPredecode22.AddressGroups",
+    "note": "Independent high and low address addressMatch combine to the exact\noriginal condition for any two index sets.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QromPredecode22"
+      }
+    ],
+    "statement": "theorem matches_split : ∀ {I : Type u_1} {J : Type u_2} (input pattern : I ⊕ J → Bool),\n  QatlibQuantumCircuits.QromPredecode22.addressMatch input pattern =\n    (QatlibQuantumCircuits.QromPredecode22.addressMatch (input ∘ Sum.inl) (pattern ∘ Sum.inl) &&\n      QatlibQuantumCircuits.QromPredecode22.addressMatch (input ∘ Sum.inr) (pattern ∘ Sum.inr))",
+    "statement_sha256": "ac8c2d781e05a623f203fd155cc37de6c2574554a0e8210e2e532c99acf2dcd1"
+  },
+  "QatlibQuantumCircuits.QromPredecode22.mismatched_high_disables": {
+    "file": "QatlibQuantumCircuits/Papers/QromPredecode22/AddressGroups.lean",
+    "module": "QatlibQuantumCircuits.Papers.QromPredecode22.AddressGroups",
+    "note": "With a mismatched high group the combined control cannot trigger.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QromPredecode22"
+      }
+    ],
+    "statement": "theorem mismatched_high_disables : ∀ {I : Type u_1} {J : Type u_2} (input pattern : I ⊕ J → Bool),\n  QatlibQuantumCircuits.QromPredecode22.addressMatch (input ∘ Sum.inl) (pattern ∘ Sum.inl) = false →\n    QatlibQuantumCircuits.QromPredecode22.addressMatch input pattern = false",
+    "statement_sha256": "9a797c18b9c0cc93d516058b760d2494a6f840b0478600a11c75094597fd99ae"
+  },
   "QatlibQuantumCircuits.Qsyn24.equivalence_iff": {
     "file": "QatlibQuantumCircuits/Papers/Qsyn24/ComposeInverse.lean",
     "module": "QatlibQuantumCircuits.Papers.Qsyn24.ComposeInverse",
@@ -8686,6 +8862,38 @@
     "statement": "theorem reward_order_iff : ∀ {first second : ℕ → ℕ} {m n : ℕ},\n  first 0 = second 0 →\n    (∑ i ∈ Finset.range m, (↑(first i) - ↑(first (i + 1))) ≤ ∑ i ∈ Finset.range n, (↑(second i) - ↑(second (i + 1))) ↔\n      second n ≤ first m)",
     "statement_sha256": "ad347bb64942cb7a433206eab0137f3c97ca4de425de643c4a57d0a661bb1fd9"
   },
+  "QatlibQuantumCircuits.RobustMemory12.complementary_flips": {
+    "file": "QatlibQuantumCircuits/Papers/RobustMemory12/UniformFlips.lean",
+    "module": "QatlibQuantumCircuits.Papers.RobustMemory12.UniformFlips",
+    "note": "Complementary addresses together require exactly one flip per level.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RobustMemory12"
+      }
+    ],
+    "statement": "theorem complementary_flips : ∀ {I : Type u_1} [inst : Fintype I] (address : I → Bool),\n  (QatlibQuantumCircuits.RobustMemory12.flips address +\n      QatlibQuantumCircuits.RobustMemory12.flips fun i => !address i) =\n    Fintype.card I",
+    "statement_sha256": "985511551561d928d0f56a5da94107e99469d09b3c375953a958264f0610aa6b"
+  },
+  "QatlibQuantumCircuits.RobustMemory12.doubled_uniform_total": {
+    "file": "QatlibQuantumCircuits/Papers/RobustMemory12/UniformFlips.lean",
+    "module": "QatlibQuantumCircuits.Papers.RobustMemory12.UniformFlips",
+    "note": "Across every equally weighted address, the exact doubled flip total\nis the number of widths times the number of addresses.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RobustMemory12"
+      }
+    ],
+    "statement": "theorem doubled_uniform_total : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I],\n  ∑ a, QatlibQuantumCircuits.RobustMemory12.flips a + ∑ a, QatlibQuantumCircuits.RobustMemory12.flips a =\n    Fintype.card (I → Bool) * Fintype.card I",
+    "statement_sha256": "de783887965b68baab788892b003edc67e394d2109141fb6d0040fcf52dab656"
+  },
   "QatlibQuantumCircuits.RobustQram20.expected_good_power": {
     "file": "QatlibQuantumCircuits/Papers/RobustQram20/GoodBranches.lean",
     "module": "QatlibQuantumCircuits.Papers.RobustQram20.GoodBranches",
@@ -8813,6 +9021,38 @@
     ],
     "statement": "theorem transpose_parity : ∀ {V : Type u_1} [inst : DecidableEq V] (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  g.parity.transpose = { control := g.target, target := g.control, distinct := ⋯ }.parity",
     "statement_sha256": "7c70364ec9d5249562606d6132dbedb0245d42e4bd8ea7cc1de04b6f0b396d7b"
+  },
+  "QatlibQuantumCircuits.RydbergMemory13.balanced_coupling": {
+    "file": "QatlibQuantumCircuits/Papers/RydbergMemory13/PopulationBalance.lean",
+    "module": "QatlibQuantumCircuits.Papers.RydbergMemory13.PopulationBalance",
+    "note": "Equal populations attain the bound exactly.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RydbergMemory13"
+      }
+    ],
+    "statement": "theorem balanced_coupling : ∀ (n : ℝ), 0 ≤ n → √(n / 2 * (n / 2)) = n / 2",
+    "statement_sha256": "cca3ff76b7c4d021c5bfa473df89f7a187d6695ad8e5d95c372e5179ca9e008c"
+  },
+  "QatlibQuantumCircuits.RydbergMemory13.coupling_le_half_total": {
+    "file": "QatlibQuantumCircuits/Papers/RydbergMemory13/PopulationBalance.lean",
+    "module": "QatlibQuantumCircuits.Papers.RydbergMemory13.PopulationBalance",
+    "note": "The collective factor is the square root of the product of nonnegative\npopulations. At fixed total the balanced partition maximizes it.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "RydbergMemory13"
+      }
+    ],
+    "statement": "theorem coupling_le_half_total : ∀ (up down : ℝ), 0 ≤ up → 0 ≤ down → √(up * down) ≤ (up + down) / 2",
+    "statement_sha256": "a4f66ee0c606f7ff033eceff3929dfa61d95f4ab598a8c9c867e7475152dd9ac"
   },
   "QatlibQuantumCircuits.SatOracle21.loadFlags_twice": {
     "file": "QatlibQuantumCircuits/Papers/SatOracle21/ClauseRestoration.lean",

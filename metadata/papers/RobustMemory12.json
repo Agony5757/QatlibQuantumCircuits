@@ -1,0 +1,126 @@
+{
+  "id": "RobustMemory12",
+  "cite_key": "RobustMemory12",
+  "title": "A Robust Quantum Random Access Memory",
+  "authors": [
+    "Fang-Yu Hong",
+    "Yang Xiang",
+    "Zhi-Yan Zhu",
+    "Li-zhen Jiang",
+    "Liang-neng Wu"
+  ],
+  "year": "2012",
+  "arxiv_id": "1201.2250",
+  "doi": "10.1103/physreva.86.010306",
+  "summary": "Proposes an address routing design in which a node initially in its left state flips only for address bit one.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/1201.2250v1",
+    "version": "v1",
+    "sha256": "aafd807241f41c042bfef8235e010695e53e0139be7a3ac7db1905443c96050e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Fig. 1 and average node manipulations",
+      "statement": "For uniformly selected binary addresses, the average number of flipped nodes is one half of the address width.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Physical architecture, robustness and resource estimate",
+      "statement": "The paper designs a controlled atomic routing mechanism and compares assumed error and implementation costs.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.RobustMemory12.complementary_flips",
+      "claims": [
+        "c001"
+      ],
+      "note": "An arbitrary finite address and its complement together have exactly one flip per address index."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.RobustMemory12.doubled_uniform_total",
+      "claims": [
+        "c001"
+      ],
+      "note": "The exact doubled total over all Boolean address words equals their count times the address width, giving the stated mean under uniform weighting."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "For uniformly selected binary addresses, the average number of flipped nodes is one half of the address width. The paper designs a controlled atomic routing mechanism and compares assumed error and implementation costs.",
+      "boundary": "Fig. 1 and average node manipulations. An arbitrary finite address and its complement together have exactly one flip per address index. The exact doubled total over all Boolean address words equals their count times the address width, giving the stated mean under uniform weighting. Physical architecture, robustness and resource estimate. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RobustMemory12.complementary_flips",
+          "coverage": "restricted",
+          "note": "An arbitrary finite address and its complement together have exactly one flip per address index."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RobustMemory12.doubled_uniform_total",
+          "coverage": "restricted",
+          "note": "The exact doubled total over all Boolean address words equals their count times the address width, giving the stated mean under uniform weighting."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "The paper designs a controlled atomic routing mechanism and compares assumed error and implementation costs.",
+      "boundary": "Physical architecture, robustness and resource estimate. The stated source obligation remains open."
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "For uniformly selected binary addresses, the average number of flipped nodes is one half of the address width. The paper designs a controlled atomic routing mechanism and compares assumed error and implementation costs.",
+      "boundary": "Fig. 1 and average node manipulations. An arbitrary finite address and its complement together have exactly one flip per address index. The exact doubled total over all Boolean address words equals their count times the address width, giving the stated mean under uniform weighting. Physical architecture, robustness and resource estimate. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RobustMemory12.complementary_flips",
+          "coverage": "restricted",
+          "note": "An arbitrary finite address and its complement together have exactly one flip per address index."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RobustMemory12.doubled_uniform_total",
+          "coverage": "restricted",
+          "note": "The exact doubled total over all Boolean address words equals their count times the address width, giving the stated mean under uniform weighting."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "For uniformly selected binary addresses, the average number of flipped nodes is one half of the address width. The paper designs a controlled atomic routing mechanism and compares assumed error and implementation costs.",
+      "boundary": "Fig. 1 and average node manipulations. An arbitrary finite address and its complement together have exactly one flip per address index. The exact doubled total over all Boolean address words equals their count times the address width, giving the stated mean under uniform weighting. Physical architecture, robustness and resource estimate. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.RobustMemory12.complementary_flips",
+          "coverage": "restricted",
+          "note": "An arbitrary finite address and its complement together have exactly one flip per address index."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.RobustMemory12.doubled_uniform_total",
+          "coverage": "restricted",
+          "note": "The exact doubled total over all Boolean address words equals their count times the address width, giving the stated mean under uniform weighting."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e88e683ac1c19e880f9f7cb78b089c916a6274be"
+  }
+}

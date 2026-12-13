@@ -1,0 +1,74 @@
+{
+  "paper_id": "AdderAutoenc18",
+  "source_sha256": "8d87cca8b31744207a7e329f49a4d5bf58cf8d98a1b63b2ffb447255f180d295",
+  "library_commit": "e88e683ac1c19e880f9f7cb78b089c916a6274be",
+  "consumer": "verification/Batch45Consumer.lean",
+  "source_version": "1807.10643v2",
+  "dimensions": {
+    "math": {
+      "target": "Keeping the full output of a reversible addition-based encoding permits decoding by the inverse after optional encoded operations. The source implements a basis-state basis adder on hardware and evaluates encoding, decoding, final-state fidelity and experimental requirements.",
+      "boundary": "Fig. 2, reversible decoder with the jointly retained outputs. An arbitrary invertible linear encoding and its inverse recover every input if the intervening operation is the identity. More generally, decoded recovery holds on an input exactly when its full retained encoded state is fixed by the intervening linear operation. Specific circuits, approximate fidelity and experimental costs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AdderAutoenc18.decode_identity": {
+              "coverage": "restricted",
+              "note": "An arbitrary invertible linear encoding and its inverse recover every input if the intervening operation is the identity."
+            },
+            "QatlibQuantumCircuits.AdderAutoenc18.retained_state_fixed_iff": {
+              "coverage": "restricted",
+              "note": "More generally, decoded recovery holds on an input exactly when its full retained encoded state is fixed by the intervening linear operation."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source reports fixed small autoencoder circuits and experiments without an asymptotic correctness or complexity target.",
+      "claims": {}
+    },
+    "circuit": {
+      "target": "Keeping the full output of a reversible addition-based encoding permits decoding by the inverse after optional encoded operations. The source implements a basis-state basis adder on hardware and evaluates encoding, decoding, final-state fidelity and experimental requirements.",
+      "boundary": "Fig. 2, reversible decoder with the jointly retained outputs. An arbitrary invertible linear encoding and its inverse recover every input if the intervening operation is the identity. More generally, decoded recovery holds on an input exactly when its full retained encoded state is fixed by the intervening linear operation. Specific circuits, approximate fidelity and experimental costs. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.AdderAutoenc18.decode_identity": {
+              "coverage": "restricted",
+              "note": "An arbitrary invertible linear encoding and its inverse recover every input if the intervening operation is the identity."
+            },
+            "QatlibQuantumCircuits.AdderAutoenc18.retained_state_fixed_iff": {
+              "coverage": "restricted",
+              "note": "More generally, decoded recovery holds on an input exactly when its full retained encoded state is fixed by the intervening linear operation."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The source implements a basis-state basis adder on hardware and evaluates encoding, decoding, final-state fidelity and experimental requirements.",
+      "boundary": "Specific circuits, approximate fidelity and experimental costs. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "ParallelQuery20",
+  "cite_key": "ParallelQuery20",
+  "title": "Parallelising the Queries in Bucket Brigade Quantum RAM",
+  "authors": [
+    "Alexandru Paler",
+    "Oumarou Oumarou",
+    "Robert Basmadjian"
+  ],
+  "year": "2020",
+  "arxiv_id": "2002.09340",
+  "doi": "10.1103/physreva.102.032608",
+  "summary": "Parallelizes operations within bucket-brigade query circuits.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2002.09340v2",
+    "version": "v2",
+    "sha256": "34d16d7fce0df1426ae7a3de486d0b135a94cd0d5074ee58fe52f63c44b6875e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Fig. 3 and Eq. (3), comparison of depth formulas",
+      "statement": "Reorganizing the circuit into parallel layers yields the displayed linear depth formula against an exponential sequential formula.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Full parallel gate scheduling and physical resource tradeoffs",
+      "statement": "The source compiles parallel Clifford+T schedules, compares width and T counts and discusses error-corrected resources.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_linear",
+      "claims": [
+        "c001"
+      ],
+      "note": "Adding the displayed fanout, retrieval and fanin depth terms yields fourteen times width plus ten exactly."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_lt",
+      "claims": [
+        "c001"
+      ],
+      "note": "The two displayed numeric expressions are strictly ordered for every address width at least two."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Reorganizing the circuit into parallel layers yields the displayed linear depth formula against an exponential sequential formula. The source compiles parallel Clifford+T schedules, compares width and T counts and discusses error-corrected resources.",
+      "boundary": "Fig. 3 and Eq. (3), comparison of depth formulas. Adding the displayed fanout, retrieval and fanin depth terms yields fourteen times width plus ten exactly. The two displayed numeric expressions are strictly ordered for every address width at least two. Full parallel gate scheduling and physical resource tradeoffs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_linear",
+          "coverage": "restricted",
+          "note": "Adding the displayed fanout, retrieval and fanin depth terms yields fourteen times width plus ten exactly."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_lt",
+          "coverage": "restricted",
+          "note": "The two displayed numeric expressions are strictly ordered for every address width at least two."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Reorganizing the circuit into parallel layers yields the displayed linear depth formula against an exponential sequential formula. The source compiles parallel Clifford+T schedules, compares width and T counts and discusses error-corrected resources.",
+      "boundary": "Fig. 3 and Eq. (3), comparison of depth formulas. Adding the displayed fanout, retrieval and fanin depth terms yields fourteen times width plus ten exactly. The two displayed numeric expressions are strictly ordered for every address width at least two. Full parallel gate scheduling and physical resource tradeoffs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_linear",
+          "coverage": "restricted",
+          "note": "Adding the displayed fanout, retrieval and fanin depth terms yields fourteen times width plus ten exactly."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_lt",
+          "coverage": "restricted",
+          "note": "The two displayed numeric expressions are strictly ordered for every address width at least two."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "C",
+      "target": "Reorganizing the circuit into parallel layers yields the displayed linear depth formula against an exponential sequential formula. The source compiles parallel Clifford+T schedules, compares width and T counts and discusses error-corrected resources.",
+      "boundary": "Fig. 3 and Eq. (3), comparison of depth formulas. Adding the displayed fanout, retrieval and fanin depth terms yields fourteen times width plus ten exactly. The two displayed numeric expressions are strictly ordered for every address width at least two. Full parallel gate scheduling and physical resource tradeoffs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_linear",
+          "coverage": "restricted",
+          "note": "Adding the displayed fanout, retrieval and fanin depth terms yields fourteen times width plus ten exactly."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_lt",
+          "coverage": "restricted",
+          "note": "The two displayed numeric expressions are strictly ordered for every address width at least two."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Reorganizing the circuit into parallel layers yields the displayed linear depth formula against an exponential sequential formula. The source compiles parallel Clifford+T schedules, compares width and T counts and discusses error-corrected resources.",
+      "boundary": "Fig. 3 and Eq. (3), comparison of depth formulas. Adding the displayed fanout, retrieval and fanin depth terms yields fourteen times width plus ten exactly. The two displayed numeric expressions are strictly ordered for every address width at least two. Full parallel gate scheduling and physical resource tradeoffs. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_linear",
+          "coverage": "restricted",
+          "note": "Adding the displayed fanout, retrieval and fanin depth terms yields fourteen times width plus ten exactly."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ParallelQuery20.parallel_depth_lt",
+          "coverage": "restricted",
+          "note": "The two displayed numeric expressions are strictly ordered for every address width at least two."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e88e683ac1c19e880f9f7cb78b089c916a6274be"
+  }
+}

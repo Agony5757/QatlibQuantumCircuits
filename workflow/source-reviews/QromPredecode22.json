@@ -1,0 +1,81 @@
+{
+  "paper_id": "QromPredecode22",
+  "source_sha256": "09d258a01b92407d4cf54b078d48828bafcae705b581cb0b170500d1d0828238",
+  "library_commit": "e88e683ac1c19e880f9f7cb78b089c916a6274be",
+  "consumer": "verification/Batch45Consumer.lean",
+  "source_version": "2204.03097v1",
+  "dimensions": {
+    "math": {
+      "target": "Computing address checks in groups gives the same selective enable as a full address check. The paper synthesizes the predecoder, studies Toffoli reductions and compares circuit depth, fidelity and auxiliary hardware costs.",
+      "boundary": "§3.2, high and low address pre-decoding. For arbitrary disjoint high and low wire index types the full Boolean compare equals the conjunction of the groups. A false high match disables the full activation for every remaining input. Predecoder construction, storage and circuit resource comparison. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QromPredecode22.matches_split": {
+              "coverage": "restricted",
+              "note": "For arbitrary disjoint high and low wire index types the full Boolean compare equals the conjunction of the groups."
+            },
+            "QatlibQuantumCircuits.QromPredecode22.mismatched_high_disables": {
+              "coverage": "restricted",
+              "note": "A false high match disables the full activation for every remaining input."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The paper synthesizes the predecoder, studies Toffoli reductions and compares circuit depth, fidelity and auxiliary hardware costs.",
+      "boundary": "Predecoder construction, storage and circuit resource comparison. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Computing address checks in groups gives the same selective enable as a full address check. The paper synthesizes the predecoder, studies Toffoli reductions and compares circuit depth, fidelity and auxiliary hardware costs.",
+      "boundary": "§3.2, high and low address pre-decoding. For arbitrary disjoint high and low wire index types the full Boolean compare equals the conjunction of the groups. A false high match disables the full activation for every remaining input. Predecoder construction, storage and circuit resource comparison. The stated source obligation remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.QromPredecode22.matches_split": {
+              "coverage": "restricted",
+              "note": "For arbitrary disjoint high and low wire index types the full Boolean compare equals the conjunction of the groups."
+            },
+            "QatlibQuantumCircuits.QromPredecode22.mismatched_high_disables": {
+              "coverage": "restricted",
+              "note": "A false high match disables the full activation for every remaining input."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "The paper synthesizes the predecoder, studies Toffoli reductions and compares circuit depth, fidelity and auxiliary hardware costs.",
+      "boundary": "Predecoder construction, storage and circuit resource comparison. The stated source obligation remains open.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "CausalQram23",
+  "cite_key": "CausalQram23",
+  "title": "Fundamental causal bounds of quantum random access memories",
+  "authors": [
+    "Yunfei Wang",
+    "Yuri Alexeev",
+    "Liang Jiang",
+    "Frederic T. Chong",
+    "Junyu Liu"
+  ],
+  "year": "2023",
+  "arxiv_id": "2307.13460",
+  "doi": "10.1038/s41534-024-00848-3",
+  "summary": "Analyzes physical causality limits on the speed and size of quantum memories.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2307.13460v1",
+    "version": "v1",
+    "sha256": "6e174606dd3dfbd3dc5b5b2998eab999b3b7410a0aeca13781b50e4045981ce8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Proposition III.1, Eq. (5), scalar exponential envelope",
+      "statement": "A Lieb–Robinson commutator bound decays exponentially in distance beyond a velocity-dependent time cone.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Physical Hamiltonian, causal velocity and memory architecture",
+      "statement": "The paper derives an operator bound and connects the resulting velocity to physical memory sizes, gate delays and architectures.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCircuits.CausalQram23.outside_cone_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Given the source's scalar envelope shape and nonnegative prefactor and decay, the envelope outside the cone is at most the exponential of the stated margin."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CausalQram23.margin_factor",
+      "claims": [
+        "c001"
+      ],
+      "note": "An additional propagation distance changes the modeled envelope by exactly the corresponding exponential factor."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "A Lieb–Robinson commutator bound decays exponentially in distance beyond a velocity-dependent time cone. The paper derives an operator bound and connects the resulting velocity to physical memory sizes, gate delays and architectures.",
+      "boundary": "Proposition III.1, Eq. (5), scalar exponential envelope. Given the source's scalar envelope shape and nonnegative prefactor and decay, the envelope outside the cone is at most the exponential of the stated margin. An additional propagation distance changes the modeled envelope by exactly the corresponding exponential factor. Physical Hamiltonian, causal velocity and memory architecture. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CausalQram23.margin_factor",
+          "coverage": "restricted",
+          "note": "An additional propagation distance changes the modeled envelope by exactly the corresponding exponential factor."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CausalQram23.outside_cone_bound",
+          "coverage": "restricted",
+          "note": "Given the source's scalar envelope shape and nonnegative prefactor and decay, the envelope outside the cone is at most the exponential of the stated margin."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "A Lieb–Robinson commutator bound decays exponentially in distance beyond a velocity-dependent time cone. The paper derives an operator bound and connects the resulting velocity to physical memory sizes, gate delays and architectures.",
+      "boundary": "Proposition III.1, Eq. (5), scalar exponential envelope. Given the source's scalar envelope shape and nonnegative prefactor and decay, the envelope outside the cone is at most the exponential of the stated margin. An additional propagation distance changes the modeled envelope by exactly the corresponding exponential factor. Physical Hamiltonian, causal velocity and memory architecture. The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CausalQram23.margin_factor",
+          "coverage": "restricted",
+          "note": "An additional propagation distance changes the modeled envelope by exactly the corresponding exponential factor."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CausalQram23.outside_cone_bound",
+          "coverage": "restricted",
+          "note": "Given the source's scalar envelope shape and nonnegative prefactor and decay, the envelope outside the cone is at most the exponential of the stated margin."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "The paper derives an operator bound and connects the resulting velocity to physical memory sizes, gate delays and architectures.",
+      "boundary": "Physical Hamiltonian, causal velocity and memory architecture. The stated source obligation remains open."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "The paper derives an operator bound and connects the resulting velocity to physical memory sizes, gate delays and architectures.",
+      "boundary": "Physical Hamiltonian, causal velocity and memory architecture. The stated source obligation remains open."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e88e683ac1c19e880f9f7cb78b089c916a6274be"
+  }
+}
