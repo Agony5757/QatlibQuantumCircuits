@@ -2,7 +2,7 @@
   "id": "BinaryCircuit",
   "level": "Concepts",
   "title": "Binary circuit parity",
-  "summary": "Binary row operations and parity semantics for CNOT circuits.",
+  "summary": "Binary row operations, reversible CNOT execution on complex amplitudes, and exact gate counts.",
   "domains": [
     "execution-resource"
   ],
@@ -10,6 +10,10 @@
     {
       "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Cnot",
       "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Cnot.lean"
+    },
+    {
+      "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Execution",
+      "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Execution.lean"
     }
   ]
 }

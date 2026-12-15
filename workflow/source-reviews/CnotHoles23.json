@@ -1,13 +1,13 @@
 {
   "paper_id": "CnotHoles23",
   "source_sha256": "34a62206d179a49620191e1259eb394f733eeb8cb9d8f7534dddeda03b3b6c0c",
-  "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f",
+  "library_commit": "0fc05b705ccad906a8ded0b83b93961ad63be2b2",
   "consumer": "verification/Batch01Consumer.lean",
   "source_version": "2308.16496v1",
   "dimensions": {
     "math": {
       "target": "Parity semantics, temporal-wire composition and equivalence under comb resynthesis.",
-      "boundary": "§2.1, Fig. 3; §2.3, Algorithm 2 and Definition 2.1: Proves equality of the full amplitude action for arbitrary hole operations in a fixed legal order with common logical wire labels. Equal parity matrices imply equal complex amplitude actions of ordered CNOT blocks. A bijection of hole names transports the plugging map. This treats the fixed legal order and common logical wire register. Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports. §3, Algorithms 3–4: The stated source obligation remains open.",
+      "boundary": "§2.1, Fig. 3; §2.3, Algorithm 2 and Definition 2.1: Proves equality of the full amplitude action for arbitrary hole operations in a fixed legal order with common logical wire labels. Equal parity matrices imply equal complex amplitude actions of ordered CNOT blocks. A bijection of hole names transports the plugging map. This treats the fixed legal order and common logical wire register. Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports. §3, Algorithms 3–4: The stated source obligation remains open. Reading all amplitudes through the Boolean interpreter equals the inverse-image action on binary labels. The compiled evaluator realizes the amplitude semantics for a given ordered comb and the same choice of hole operations. Parity-equal blocks can be replaced between corresponding ordered holes. The proof assumes matching hole order and wire labels. It does not construct a cut or a reconnection.",
       "claims": {
         "c001": {
           "core": true,
@@ -28,6 +28,18 @@
             "QatlibQuantumCircuits.CnotHoles23.reorder_cnot": {
               "coverage": "restricted",
               "note": "Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.compiled_block_eq": {
+              "coverage": "restricted",
+              "note": "Reading all amplitudes through the Boolean interpreter equals the inverse-image action on binary labels."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.runPlug_eq": {
+              "coverage": "restricted",
+              "note": "The compiled evaluator realizes the amplitude semantics for a given ordered comb and the same choice of hole operations."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.replace_compiled": {
+              "coverage": "restricted",
+              "note": "Parity-equal blocks can be replaced between corresponding ordered holes. The proof assumes matching hole order and wire labels. It does not construct a cut or a reconnection."
             }
           }
         },
@@ -40,7 +52,7 @@
     },
     "circuit": {
       "target": "General hole plugging and topology-constrained RowCol.",
-      "boundary": "§2.1, Fig. 3; §2.3, Algorithm 2 and Definition 2.1: Proves equality of the full amplitude action for arbitrary hole operations in a fixed legal order with common logical wire labels. Equal parity matrices imply equal complex amplitude actions of ordered CNOT blocks. A bijection of hole names transports the plugging map. This treats the fixed legal order and common logical wire register. Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports. §3, Algorithms 3–4: The stated source obligation remains open.",
+      "boundary": "§2.1, Fig. 3; §2.3, Algorithm 2 and Definition 2.1: Proves equality of the full amplitude action for arbitrary hole operations in a fixed legal order with common logical wire labels. Equal parity matrices imply equal complex amplitude actions of ordered CNOT blocks. A bijection of hole names transports the plugging map. This treats the fixed legal order and common logical wire register. Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports. §3, Algorithms 3–4: The stated source obligation remains open. Reading all amplitudes through the Boolean interpreter equals the inverse-image action on binary labels. The compiled evaluator realizes the amplitude semantics for a given ordered comb and the same choice of hole operations. Parity-equal blocks can be replaced between corresponding ordered holes. The proof assumes matching hole order and wire labels. It does not construct a cut or a reconnection.",
       "claims": {
         "c001": {
           "core": true,
@@ -61,6 +73,18 @@
             "QatlibQuantumCircuits.CnotHoles23.reorder_cnot": {
               "coverage": "restricted",
               "note": "Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.compiled_block_eq": {
+              "coverage": "restricted",
+              "note": "Reading all amplitudes through the Boolean interpreter equals the inverse-image action on binary labels."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.runPlug_eq": {
+              "coverage": "restricted",
+              "note": "The compiled evaluator realizes the amplitude semantics for a given ordered comb and the same choice of hole operations."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.replace_compiled": {
+              "coverage": "restricted",
+              "note": "Parity-equal blocks can be replaced between corresponding ordered holes. The proof assumes matching hole order and wire labels. It does not construct a cut or a reconnection."
             }
           }
         },
