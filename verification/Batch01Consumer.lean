@@ -2,11 +2,11 @@ module
 
 import QatlibQuantumCircuits.Papers.AncillaCT12.ControlledError
 import QatlibQuantumCircuits.Papers.ApproxDiag24.PhaseOmission
-import QatlibQuantumCircuits.Papers.CnotHoles23.OrderedPlugging
+import QatlibQuantumCircuits.Papers.CnotHoles23.CompiledPlugging
 import QatlibQuantumCircuits.Papers.DepthOpt12.MeetInMiddle
 import QatlibQuantumCircuits.Papers.ExactCT14.HadamardReduction
-import QatlibQuantumCircuits.Papers.GraphCnot23.KeyQubits
-import QatlibQuantumCircuits.Papers.GreedyCnot22.RowElimination
+import QatlibQuantumCircuits.Papers.GraphCnot23.CompiledEdge
+import QatlibQuantumCircuits.Papers.GreedyCnot22.CompiledReverse
 import QatlibQuantumCircuits.Papers.Hopps25.PhaseExtraction
 
 open QatlibQuantumCircuits
@@ -102,3 +102,56 @@ example (z : ℂ) :
 example {z γ : ℂ} {ε : ℝ} (hz : ‖z‖ = 1) (hγ : ‖γ‖ ≤ 1) (hε : ‖z - γ‖ ≤ ε) :
     ‖z - γ‖ ^ 2 + (1 - ‖γ‖ ^ 2) ≤ ε ^ 2 + 2 * ε := by
   simpa using AncillaCT12.controlled_error (β := 1) hz hγ (by simp) hε
+
+namespace QatlibQuantumCircuits.Verification.Batch01
+open Qatlib.Foundations.PureStateMath
+open Qatlib.Foundations.QueryWordCore.Circuit
+open Qatlib.Concepts.GateKit
+open Qatlib.Concepts.CircuitLang.QueryWords
+
+/-- A graph-constrained first step and the rest of its elimination certificate determine a
+single compiled circuit. Replacing a block with that parity also preserves any following hole. -/
+theorem edge_reverse_plug {n : ℕ} {G : SimpleGraph (Fin n)} {a b : Fin n}
+    (edge : G.Adj a b) (A : Matrix (Fin n) (Fin n) (ZMod 2))
+    (tail block : List (Cnot (Fin n)))
+    (finish : circuitParity tail * A.updateRow b (A b + A a) = 1)
+    (original : circuitParity block = A)
+    (p : Unit → CnotHoles23.Amplitudes (Fin n) → CnotHoles23.Amplitudes (Fin n))
+    (r : Reg n) :
+    let g := GraphCnot23.edgeGate (Equiv.refl (Fin n)) edge
+    let word := ([g] ++ tail).reverse
+    Run 1 (compile word) (Ket r) = Ket (decode (A *ᵥ encode r)) ∧
+    twoQOf (gates word) = tail.length + 1 ∧
+    Denote 1 (compile word) = Denote 1 (compile block) ∧
+    CnotHoles23.runPlug p [.inl word, .inr ()] = CnotHoles23.runPlug p [.inl block, .inr ()] := by
+  let g := GraphCnot23.edgeGate (Equiv.refl (Fin n)) edge
+  let gs := [g] ++ tail
+  have hrow : circuitParity [g] * A = A.updateRow b (A b + A a) :=
+    (GraphCnot23.edge_execution (Equiv.refl (Fin n)) edge A r).1
+  have done : circuitParity gs * A = 1 := by
+    unfold gs
+    rw [circuitParity_append, mul_assoc, hrow, finish]
+  have reversed := GreedyCnot22.execute_reverse gs A done
+  have same : circuitParity gs.reverse = circuitParity block :=
+    (GreedyCnot22.reverse_synthesizes gs A done).trans original.symm
+  refine ⟨reversed.1 r, ?_, denote_eq same, CnotHoles23.replace_compiled ?_ p⟩
+  · simpa only [gs, List.length_append, List.length_singleton, Nat.add_comm] using reversed.2.2.2.2
+  · exact .cons same (.cons rfl .nil)
+
+/-- Sharing a control or a target is sufficient for a permutation of the two instructions. -/
+theorem swap_shared {n : ℕ} (g h : Cnot (Fin n))
+    (shared : g.control = h.control ∨ g.target = h.target) :
+    Denote 1 (compile [g,h]) = Denote 1 (compile [h,g]) := by
+  have cross : g.control ≠ h.target ∧ h.control ≠ g.target := by
+    rcases shared with c | t
+    · exact ⟨c.symm ▸ h.distinct, c ▸ g.distinct⟩
+    · exact ⟨t ▸ g.distinct, t.symm ▸ h.distinct⟩
+  apply denote_eq
+  simpa [circuitParity] using CnotHoles23.reorder_cnot h g cross.2 cross.1
+
+#print axioms edge_reverse_plug
+#print axioms swap_shared
+#print axioms CnotHoles23.runPlug_eq
+#print axioms GraphCnot23.edge_execution
+#print axioms GreedyCnot22.execute_reverse
+end QatlibQuantumCircuits.Verification.Batch01

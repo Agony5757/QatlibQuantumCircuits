@@ -1,6 +1,7 @@
 module
 
 public import QatlibQuantumCircuits.Concepts.BinaryCircuit.Cnot
+public import QatlibQuantumCircuits.Concepts.BinaryCircuit.Execution
 public import QatlibQuantumCircuits.Concepts.WirePermutation.Involutions
 public import QatlibQuantumCircuits.Concepts.Zx.GreenSpider
 public import QatlibQuantumCircuits.Papers.AbInitio22.HillClimb
@@ -68,6 +69,7 @@ public import QatlibQuantumCircuits.Papers.CliffordCoeff18.CliffordCoefficient
 public import QatlibQuantumCircuits.Papers.CliffordEq23.CnotPauliPropagation
 public import QatlibQuantumCircuits.Papers.CliffordSplit25.GreenPhasePartition
 public import QatlibQuantumCircuits.Papers.CliffordZx18.EighthRootReduction
+public import QatlibQuantumCircuits.Papers.CnotHoles23.CompiledPlugging
 public import QatlibQuantumCircuits.Papers.CnotHoles23.OrderedPlugging
 public import QatlibQuantumCircuits.Papers.CoherRouter25.AddressBranches
 public import QatlibQuantumCircuits.Papers.CoherentEuler22.PhaseOffsets
@@ -164,10 +166,12 @@ public import QatlibQuantumCircuits.Papers.GeneticAuto17.CodePhase
 public import QatlibQuantumCircuits.Papers.GeneticMut25.WordEdits
 public import QatlibQuantumCircuits.Papers.GhzCoding12.GhzBasis
 public import QatlibQuantumCircuits.Papers.GlobalGate25.CommutingCnot
+public import QatlibQuantumCircuits.Papers.GraphCnot23.CompiledEdge
 public import QatlibQuantumCircuits.Papers.GraphCnot23.KeyQubits
 public import QatlibQuantumCircuits.Papers.GraphCode24.CodewordOrthogonality
 public import QatlibQuantumCircuits.Papers.GraphZx20.LocalComplement
 public import QatlibQuantumCircuits.Papers.GraphicalCss23.CssOrthogonality
+public import QatlibQuantumCircuits.Papers.GreedyCnot22.CompiledReverse
 public import QatlibQuantumCircuits.Papers.GreedyCnot22.RowElimination
 public import QatlibQuantumCircuits.Papers.GridAdder10.InterleavedLayout
 public import QatlibQuantumCircuits.Papers.GroverEquiv24.BooleanMiter
