@@ -111,7 +111,10 @@ public import QatlibQuantumCircuits.Papers.DavioLayout25.Expansion
 public import QatlibQuantumCircuits.Papers.Ddmf08.EdgeNormalize
 public import QatlibQuantumCircuits.Papers.DecodeCnot22.IntegerSyndrome
 public import QatlibQuantumCircuits.Papers.DecoheredZx25.DecoheredEntries
+public import QatlibQuantumCircuits.Papers.DepthOpt12.BoundedSearch
 public import QatlibQuantumCircuits.Papers.DepthOpt12.MeetInMiddle
+public import QatlibQuantumCircuits.Papers.DepthOpt12.OddCap
+public import QatlibQuantumCircuits.Papers.DepthOpt12.TableCardinality
 public import QatlibQuantumCircuits.Papers.DepthSynth12.XorRestoration
 public import QatlibQuantumCircuits.Papers.DesignRb21.IndependentCopies
 public import QatlibQuantumCircuits.Papers.DesignTools23.WeightedPaths
