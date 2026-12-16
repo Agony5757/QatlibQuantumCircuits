@@ -1,0 +1,1034 @@
+{
+  "Qatlib.Concepts.CircuitImpl.GateSynthesis.clause14_primitive_budget_bounds": {
+    "module": "Qatlib.Concepts.Circuit.Synthesis.CircuitImpl.GateSynthesis.GateCounts",
+    "file": "Qatlib/Concepts/Circuit/Synthesis/CircuitImpl/GateSynthesis/GateCounts.lean",
+    "statement": "theorem clause14_primitive_budget_bounds : ∀ (n : ℕ),\n  1 ≤ n →\n    12 * 4 ^ n * n ^ 3 ≤ Qatlib.Concepts.CircuitImpl.GateSynthesis.section8PrimitiveBudget n ∧\n      Qatlib.Concepts.CircuitImpl.GateSynthesis.section8PrimitiveBudget n ≤ 7498 * 4 ^ n * n ^ 3",
+    "statement_sha256": "24a9ab873be677e4d38190eeaccbc3eba76f239d4788f674d794ee9b6380086c",
+    "note": "For `n ≥ 1`, the primitive budget lies between `12 * 4 ^ n * n ^ 3` and `7498 * 4 ^ n * n ^\n3`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CircuitImpl.Phi3Universal.Theorem1Universality.theorem1_phi3_universality": {
+    "module": "Qatlib.Concepts.Circuit.Synthesis.CircuitImpl.Phi3Universal.Theorem1Universality",
+    "file": "Qatlib/Concepts/Circuit/Synthesis/CircuitImpl/Phi3Universal/Theorem1Universality.lean",
+    "statement": "theorem theorem1_phi3_universality : Qatlib.Concepts.CircuitImpl.Phi3Universal.Phi3UniversalityTheorem1",
+    "statement_sha256": "adb27d513b4f57145cc8b0d52c530589ffa5e9b0f8ff439cba8ea0c11902fc7f",
+    "note": "The Φ₃ universality statement of [Yao, Theorem 1][Yao1993], packaged as\n`Phi3UniversalityTheorem1`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CircuitImpl.Phi3Universal.phi3UniversalityTheorem1": {
+    "module": "Qatlib.Concepts.Circuit.Synthesis.CircuitImpl.Phi3Universal.Phi3UniversalityTheorem1Quan",
+    "file": "Qatlib/Concepts/Circuit/Synthesis/CircuitImpl/Phi3Universal/Phi3UniversalityTheorem1Quan.lean",
+    "statement": "theorem phi3UniversalityTheorem1 : Qatlib.Concepts.CircuitImpl.Phi3Universal.Phi3UniversalityTheorem1",
+    "statement_sha256": "52ab79eee006bbc7160220b098aadb7493c8fbb59e206ec91fc6d5d31df878ec",
+    "note": "Every unitary on `n ≥ 1` qubits has an exact query-free three-wire implementation on the\nembedding with three added wires and at most `768*(n+1)^3*4^n` gates. This is a quantitative\nform of [Yao, Theorem 1][Yao1993].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CliffordTheory.TableauSim.clocks_le_stepPolynomial": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.CliffordTheory.TableauSim",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/CliffordTheory/TableauSim.lean",
+    "statement": "theorem clocks_le_stepPolynomial : ∀ {n m : ℕ},\n  m ≤ n →\n    Qatlib.Concepts.CliffordTheory.TableauSim.gateClock n m ≤\n        Qatlib.Concepts.CliffordTheory.TableauSim.stepPolynomial n ∧\n      Qatlib.Concepts.CliffordTheory.TableauSim.randomClock n m ≤\n          Qatlib.Concepts.CliffordTheory.TableauSim.stepPolynomial n ∧\n        Qatlib.Concepts.CliffordTheory.TableauSim.deterministicClock n ≤\n          Qatlib.Concepts.CliffordTheory.TableauSim.stepPolynomial n",
+    "statement_sha256": "2aac972d08475479ac8a229e17e503d67ac3d3775a64086e5e416cf3ebcf31a9",
+    "note": "When `m ≤ n`, each abstract gate or measurement clock is bounded by `stepPolynomial n`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CliffordTheory.TableauSim.deterministicStep_born": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.CliffordTheory.TableauSim",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/CliffordTheory/TableauSim.lean",
+    "statement": "theorem deterministicStep_born : ∀ {n m : ℕ} (s : Qatlib.Concepts.CliffordTheory.TableauSim.Machine n m)\n  (p : Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliElem n),\n  Qatlib.Concepts.PauliClifford.PauliAlgebra.IsHermitianPauli p →\n    ∀ (b : Bool),\n      Qatlib.Concepts.PauliClifford.PauliAlgebra.signedMeasuredPauli p b ∈\n          Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.generatedSubgroup\n            (Qatlib.Concepts.PauliClifford.PauliAlgebra.tableauGenerators s.tableau) →\n        ∀ (ψ : Qatlib.Foundations.PureStateMath.QState (Qatlib.Foundations.PureStateMath.Reg n)),\n          Qatlib.Foundations.PureStateMath.Normalized ψ →\n            ψ ∈ Qatlib.Concepts.PauliClifford.PauliAlgebra.codeSpace s.tableau →\n              (Qatlib.Concepts.PauliClifford.PauliAlgebra.pauliBranchProjector p b).mulVec ψ ∈\n                  Qatlib.Concepts.PauliClifford.PauliAlgebra.codeSpace\n                    (Qatlib.Concepts.CliffordTheory.TableauSim.deterministicStep s b).tableau ∧\n                Qatlib.Foundations.InstrumentCore.ProjectiveMeasurement.ProjectiveBranchMass\n                      (Qatlib.Concepts.PauliClifford.PauliAlgebra.pauliBranchProjector p true) b ψ =\n                    1 ∧\n                  Qatlib.Foundations.InstrumentCore.ProjectiveMeasurement.ProjectiveBranchMass\n                      (Qatlib.Concepts.PauliClifford.PauliAlgebra.pauliBranchProjector p true)\n                      (Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.otherOutcome b) ψ =\n                    0",
+    "statement_sha256": "79e80eb255a39197d2e959c738f7eaa89450adcfde9922bc4598a6f7fcc67e77",
+    "note": "A deterministic measurement branch remains in the unchanged tableau code space, with mass\none for the selected outcome and zero for the opposite outcome.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CliffordTheory.TableauSim.deterministic_born": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.CliffordTheory.TableauSim",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/CliffordTheory/TableauSim.lean",
+    "statement": "theorem deterministic_born : ∀ {n m : ℕ} (t : Qatlib.Concepts.PauliClifford.PauliAlgebra.Tableau n m)\n  (p : Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliElem n),\n  Qatlib.Concepts.PauliClifford.PauliAlgebra.IsHermitianPauli p →\n    ∀ (b : Bool),\n      Qatlib.Concepts.PauliClifford.PauliAlgebra.signedMeasuredPauli p b ∈\n          Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.generatedSubgroup\n            (Qatlib.Concepts.PauliClifford.PauliAlgebra.tableauGenerators t) →\n        ∀ (ψ : Qatlib.Foundations.PureStateMath.QState (Qatlib.Foundations.PureStateMath.Reg n)),\n          Qatlib.Foundations.PureStateMath.Normalized ψ →\n            ψ ∈ Qatlib.Concepts.PauliClifford.PauliAlgebra.codeSpace t →\n              Qatlib.Foundations.InstrumentCore.ProjectiveMeasurement.ProjectiveBranchMass\n                    (Qatlib.Concepts.PauliClifford.PauliAlgebra.pauliBranchProjector p true) b ψ =\n                  1 ∧\n                Qatlib.Foundations.InstrumentCore.ProjectiveMeasurement.ProjectiveBranchMass\n                    (Qatlib.Concepts.PauliClifford.PauliAlgebra.pauliBranchProjector p true)\n                    (Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.otherOutcome b) ψ =\n                  0",
+    "statement_sha256": "41494f201e16ebc8f33bbc45c4658fd64504bfde83432dc44b67c05f8738c9c4",
+    "note": "For a normalized code-space state, a stabilizer-determined Hermitian Pauli outcome has mass\none and the opposite outcome has mass zero.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CliffordTheory.TableauSim.liveSpace_le": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.CliffordTheory.TableauSim",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/CliffordTheory/TableauSim.lean",
+    "statement": "theorem liveSpace_le : ∀ {n m recordCount : ℕ},\n  m ≤ n →\n    Qatlib.Concepts.CliffordTheory.TableauSim.liveSpace n m recordCount ≤\n      Qatlib.Concepts.CliffordTheory.TableauSim.spacePolynomial n + recordCount",
+    "statement_sha256": "218d23fb4a5b90a80e642f8e160897015e6217937dda1b209a7a3855a0ed899a",
+    "note": "When `m ≤ n`, live space is bounded by `spacePolynomial n` plus the number of stored\noutcomes. This is a tableau space estimate in the setting of [AaronsonGottesman2004].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CliffordTheory.TableauSim.measureTableau_eq": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.CliffordTheory.TableauSim",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/CliffordTheory/TableauSim.lean",
+    "statement": "theorem measureTableau_eq : ∀ {n m : ℕ} (t : Qatlib.Concepts.PauliClifford.PauliAlgebra.Tableau n m) (a₀ : Fin m)\n  (p : Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliElem n) (b : Bool),\n  Qatlib.Concepts.CliffordTheory.TableauSim.measureTableau t a₀ p b =\n    Qatlib.Concepts.PauliClifford.PauliAlgebra.measuredTableau t a₀ p b",
+    "statement_sha256": "c5b6141f81f81042d239a3d9bef78faf8caa129eccdd3a58365dc2384206685e",
+    "note": "The explicit rowwise measurement update agrees with `measuredTableau`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.cluster_adaptive_euler_corrected_channel": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.AdaptiveEuler.ClusterAdaptiveEuler",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/AdaptiveEuler/ClusterAdaptiveEuler.lean",
+    "statement": "theorem cluster_adaptive_euler_corrected_channel : ∀ (ξ η ζ : ℝ) (r : ℕ) (X : Matrix (Fin 2 × Fin r) (Fin 2 × Fin r) ℂ),\n  ∃ J,\n    (∀\n        (ω :\n          Qatlib.Foundations.PureStateMath.Reg\n            (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ).length)\n        (ρ : Qatlib.Foundations.PureStateMath.Operator 2),\n        (J.branch ω) ρ =\n          (1 / 2) ^ 4 •\n            (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n                (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary\n                  (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ)))\n              ρ) ∧\n      ∑ ω, Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft (J.branch ω) X =\n        Qatlib.Foundations.PureStateMath.TensorGate\n              (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary\n                (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ))\n              1 *\n            X *\n          (Qatlib.Foundations.PureStateMath.TensorGate\n              (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary\n                (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ))\n              1).conjTranspose",
+    "statement_sha256": "22a5432922cba3a099f9ea761ed0f146b4e3e71923a343fa118db0d0e2d1eb86",
+    "note": "The four-step Euler word possesses a corrected instrument whose branches are one sixteenth\nof nominal unitary conjugation. Summing the branches tensored with the identity on any\nfinite reference system gives conjugation by the nominal unitary tensored with that identity\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.cluster_adaptive_euler_pattern": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.AdaptiveEuler.ClusterAdaptiveEuler",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/AdaptiveEuler/ClusterAdaptiveEuler.lean",
+    "statement": "theorem cluster_adaptive_euler_pattern : ∀ (ξ η ζ : ℝ)\n  (ω :\n    Qatlib.Foundations.PureStateMath.Reg\n      (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ).length),\n  (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveProgramLeafGen\n          (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ) ω).measurements =\n      4 ∧\n    (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveProgramLeafGen\n            (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ) ω).gates =\n        16 ∧\n      (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveProgramLeafGen\n              (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ) ω).queries =\n          0 ∧\n        Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary\n              (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveRealizedWord\n                (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ) (List.ofFn ω)) =\n            (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveFinalFrame\n                    (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ) (List.ofFn ω)).2.2 •\n              (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveFrameGate\n                  (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveFinalFrame\n                    (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ) (List.ofFn ω)) *\n                Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary\n                  (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ)) ∧\n          ∀\n            (v :\n              Qatlib.Foundations.PureStateMath.Reg\n                (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ).length)\n            (c i : Fin 2),\n            ((Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveProgramLeafGen\n                      (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ) ω).operator *\n                  Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceInitialFrame\n                    (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ).length)\n                ((Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceRegisterEquiv\n                    (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ).length)\n                  (v, Qatlib.Foundations.PureStateMath.boolEquivFin2.symm c))\n                i =\n              if v = ω then\n                (↑√2)⁻¹ ^ 4 *\n                  ((Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveFinalFrame\n                            (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ)\n                            (List.ofFn ω)).2.2 •\n                      (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveFrameGate\n                              (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveFinalFrame\n                                (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ)\n                                (List.ofFn ω)) *\n                            Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary\n                              (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveEulerWord ξ η ζ)).mulVec\n                        fun j => if i = j then 1 else 0)\n                    c\n              else 0",
+    "statement_sha256": "47fe3c1819a8afa20568b5638d0bde34ffaaeab4c732bcee45ec86d18066348e",
+    "note": "Every leaf of the four-step adaptive Euler program uses four measurements, sixteen gates,\nand no queries. Its realized sequence equals the nominal sequence with the final scalar\nPauli frame, and its amplitudes satisfy the stated history-supported branch formula\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.cluster_adaptive_instrument_branches": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.AdaptiveEuler.ClusterAdaptiveEuler",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/AdaptiveEuler/ClusterAdaptiveEuler.lean",
+    "statement": "theorem cluster_adaptive_instrument_branches : ∀ (zs : List ℂ),\n  (∀ z ∈ zs, ‖z‖ = 1) →\n    ∃ I,\n      (∀ (ω : Qatlib.Foundations.PureStateMath.Reg zs.length) (ρ : Qatlib.Foundations.PureStateMath.Operator 2),\n          (I.branch ω) ρ =\n            (1 / 2) ^ zs.length •\n              (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n                  (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveFrameGate\n                      (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveFinalFrame zs (List.ofFn ω)) *\n                    Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary zs))\n                ρ) ∧\n        (∀ (ρ : Qatlib.Foundations.PureStateMath.Operator 2),\n            Qatlib.Foundations.PureStateMath.IsDensityOperator ρ →\n              ∀ (ω : Qatlib.Foundations.PureStateMath.Reg zs.length),\n                Qatlib.Concepts.AdaptiveCP.BranchTrace.instrumentProb I ρ ω = (1 / 2) ^ zs.length) ∧\n          ∃ J,\n            (∀ (ω : Qatlib.Foundations.PureStateMath.Reg zs.length) (ρ : Qatlib.Foundations.PureStateMath.Operator 2),\n                (J.branch ω) ρ =\n                  (1 / 2) ^ zs.length •\n                    (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n                        (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary zs))\n                      ρ) ∧\n              ∀ (ρ : Qatlib.Foundations.PureStateMath.Operator 2),\n                J.forget.map ρ =\n                  (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n                      (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary zs))\n                    ρ",
+    "statement_sha256": "0411e18ac338d2b3faf654044e57aedfe673960e2c3a1e1489dedcb6f5363d7b",
+    "note": "A unit-modulus word possesses an instrument with uniform outcome probabilities and branches\ngiven by the nominal sequence followed by the outcome-dependent Pauli frame. A corrected\ninstrument has every branch equal to one half to the word length times nominal unitary\nconjugation, and forgetting outcomes gives that conjugation.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.cluster_adaptive_pauli_j_laws": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.AdaptiveEuler.ClusterAdaptiveEuler",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/AdaptiveEuler/ClusterAdaptiveEuler.lean",
+    "statement": "theorem cluster_adaptive_pauli_j_laws : (∀ (z : ℂ),\n    ‖z‖ = 1 →\n      Qatlib.Concepts.ClusterPatterns.WireComposition.pauliXChoice true *\n            Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ z =\n          Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ (-1 * z) ∧\n        Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ z *\n              Qatlib.Concepts.ClusterPatterns.WireComposition.pauliZChoice true =\n            Qatlib.Concepts.ClusterPatterns.WireComposition.pauliXChoice true *\n              Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ z ∧\n          Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ z *\n                Qatlib.Concepts.ClusterPatterns.WireComposition.pauliXChoice true =\n              z •\n                (Qatlib.Concepts.ClusterPatterns.WireComposition.pauliZChoice true *\n                  Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ (star z)) ∧\n            Qatlib.Concepts.ClusterPatterns.WireComposition.pauliZChoice true *\n                  Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ z =\n                z •\n                  (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ (star z) *\n                    Qatlib.Concepts.ClusterPatterns.WireComposition.pauliXChoice true) ∧\n              ∀ (b : Bool),\n                Qatlib.Concepts.ClusterPatterns.WireComposition.pauliXChoice b *\n                    Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ z =\n                  Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ ((if b = true then -1 else 1) * z)) ∧\n  ∀ (z : ℂ), ‖z‖ = 1 → ‖star z‖ = 1 ∧ ‖-1 * z‖ = 1",
+    "statement_sha256": "615efbc1a744ff5c9335c748d63eb6af5937aa1b2e7dc9915f4fc8b869a8b2cc",
+    "note": "Unit-modulus phases satisfy the stated Pauli transport identities for `clusterJ`. Complex\nconjugation and negation preserve their unit norm.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.cluster_adaptive_program_leaves_and_cost": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.AdaptiveEuler.ClusterAdaptiveEuler",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/AdaptiveEuler/ClusterAdaptiveEuler.lean",
+    "statement": "theorem cluster_adaptive_program_leaves_and_cost : ∀ (zs : List ℂ),\n  Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeafCount\n        (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveProgram zs) =\n      2 ^ zs.length ∧\n    (Qatlib.Concepts.ShadowModels.ShadowChannel.observedKrausLeaves 1\n          (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveProgram zs) =\n        List.ofFn fun i =>\n          Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveProgramLeafGen zs\n            ((Qatlib.Foundations.PureStateMath.bitVecEquiv zs.length).symm i)) ∧\n      ∀ (ω : Qatlib.Foundations.PureStateMath.Reg zs.length),\n        (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveProgramLeafGen zs ω).accepted = true ∧\n          (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveProgramLeafGen zs ω).queries = 0 ∧\n            (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveProgramLeafGen zs ω).measurements =\n                zs.length ∧\n              (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveProgramLeafGen zs ω).gates = 4 * zs.length ∧\n                (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveProgramLeafGen zs ω).outcomes.length =\n                  zs.length",
+    "statement_sha256": "36252ab67508fa31a86f6736fc4b08194795ebdea73bc5bbb67e9c0c89a78ecf",
+    "note": "The adaptive program has one accepted leaf per Boolean history, with no queries, one\nmeasurement per phase, four gates per phase, and one recorded outcome per phase\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.cluster_adaptive_raw_leaf_amplitude": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.AdaptiveEuler.ClusterAdaptiveEuler",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/AdaptiveEuler/ClusterAdaptiveEuler.lean",
+    "statement": "theorem cluster_adaptive_raw_leaf_amplitude : ∀ (zs : List ℂ),\n  (∀ z ∈ zs, ‖z‖ = 1) →\n    ∀ (ω v : Qatlib.Foundations.PureStateMath.Reg zs.length) (c i : Fin 2),\n      ((Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterAdaptiveProgramLeafGen zs ω).operator *\n            Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceInitialFrame zs.length)\n          ((Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceRegisterEquiv zs.length)\n            (v, Qatlib.Foundations.PureStateMath.boolEquivFin2.symm c))\n          i =\n        if v = ω then\n          (↑√2)⁻¹ ^ zs.length *\n            Matrix.mulVec\n              (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary\n                (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveRealizedWord zs (List.ofFn ω)))\n              (fun j => if i = j then 1 else 0) c\n        else 0",
+    "statement_sha256": "75b496f8048ce4d0ed7f2e3e335f80eedb842f670f3f4665fd89614035a4d342",
+    "note": "For unit-modulus nominal phases, a raw adaptive leaf has zero amplitude on other outcome\nhistories and amplitude `1 / √2` to the word length times the realized sequence on its own\nhistory [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.cluster_adaptive_word_transport": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.AdaptiveEuler.ClusterAdaptiveEuler",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/AdaptiveEuler/ClusterAdaptiveEuler.lean",
+    "statement": "theorem cluster_adaptive_word_transport : ∀ (zs : List ℂ),\n  (∀ z ∈ zs, ‖z‖ = 1) →\n    ∀ (msg : List Bool),\n      msg.length = zs.length →\n        (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveRealizedWord zs msg).length = zs.length ∧\n          (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveFinalFrame zs msg).1 =\n              (Qatlib.Concepts.ClusterPatterns.ChainFeedback.wireFeedbackBits msg).1 ∧\n            (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveFinalFrame zs msg).2.1 =\n                (Qatlib.Concepts.ClusterPatterns.ChainFeedback.wireFeedbackBits msg).2 ∧\n              ‖(Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveFinalFrame zs msg).2.2‖ = 1 ∧\n                (∀ w ∈ Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveRealizedWord zs msg, ‖w‖ = 1) ∧\n                  Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary\n                      (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveRealizedWord zs msg) =\n                    (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveFinalFrame zs msg).2.2 •\n                      (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveFrameGate\n                          (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.adaptiveFinalFrame zs msg) *\n                        Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary zs)",
+    "statement_sha256": "507a63f45e61cfbf8a3345f7330399fd3471ccf48cddf1c90185db60d46d7b4e",
+    "note": "For a unit-modulus word and an equally long outcome record, adaptive execution preserves\nlength, produces the wire feedback bits and a unit-modulus scalar, and realizes the nominal\nsequence up to its final scalar Pauli frame.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.ChainFeedback.cluster_chain_branch_instrument_forget": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.ChainFeedback.ClusterWireParityFeedback",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/ChainFeedback/ClusterWireParityFeedback.lean",
+    "statement": "theorem cluster_chain_branch_instrument_forget : ∀ (L : ℕ) (ρ : Qatlib.Foundations.PureStateMath.Operator 2),\n  ∃ I,\n    (∀\n        (h :\n          Qatlib.Concepts.ClusterPatterns.Preentangled.GraphHistory\n            (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L)),\n        (I.branch h) ρ =\n          Qatlib.Concepts.ClusterPatterns.Preentangled.graphActualBranch true\n            (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L) h ρ) ∧\n      (Qatlib.Foundations.PureStateMath.IsDensityOperator ρ →\n          ∀\n            (h :\n              Qatlib.Concepts.ClusterPatterns.Preentangled.GraphHistory\n                (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L)),\n            Qatlib.Concepts.AdaptiveCP.BranchTrace.instrumentProb I ρ h = (1 / 2) ^ L) ∧\n        ∑ h,\n            Qatlib.Concepts.ClusterPatterns.Preentangled.graphActualBranch true\n              (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L) h ρ =\n          Qatlib.Concepts.MbqcFlow.FlowDecision.networkLogicalMatrix\n                (List.ofFn (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L)) *\n              ρ *\n            Matrix.conjTranspose\n              (Qatlib.Concepts.MbqcFlow.FlowDecision.networkLogicalMatrix\n                (List.ofFn (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L)))",
+    "statement_sha256": "9b07cbce0abb84752dd85d6bcf89f1a75104f6197f50788d1a145697e84bb0e4",
+    "note": "For each input operator, an instrument realizes the chain branches at that input, with\nuniform probabilities on density operators. Summing the branches gives conjugation by the\nchain's logical matrix; see [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.ChainFeedback.cluster_chain_logical_matrix": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.ChainFeedback.ClusterWireParityFeedback",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/ChainFeedback/ClusterWireParityFeedback.lean",
+    "statement": "theorem cluster_chain_logical_matrix : (∀ (L : ℕ),\n    Qatlib.Concepts.MbqcFlow.FlowDecision.networkLogicalMatrix\n        (List.ofFn (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L)) =\n      Qatlib.Concepts.MbqcFlow.FlowDecision.networkWireGate 0 1 ^ L) ∧\n  ∀ (k : ℕ),\n    Qatlib.Concepts.MbqcFlow.FlowDecision.networkLogicalMatrix\n        (List.ofFn (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord (2 * k))) =\n      1",
+    "statement_sha256": "7d319e776e68d3d05c42334e47b1fefeaf3de87590f4ac23cb2a14542044b2f1",
+    "note": "The chain's logical matrix is the `L`th power of its phase-one wire gate, and every\neven-length chain has identity logical matrix; see [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.ChainFeedback.cluster_chain_odd_wire_identity_transport": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.ChainFeedback.ClusterWireParityFeedback",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/ChainFeedback/ClusterWireParityFeedback.lean",
+    "statement": "theorem cluster_chain_odd_wire_identity_transport : ∀ (k : ℕ) (ρ : Qatlib.Foundations.PureStateMath.Operator 2)\n  (h :\n    Qatlib.Concepts.ClusterPatterns.Preentangled.GraphHistory\n      (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord (2 * k))),\n  ∑ h',\n        Qatlib.Concepts.ClusterPatterns.Preentangled.graphActualBranch true\n          (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord (2 * k)) h' ρ =\n      ρ ∧\n    Qatlib.Concepts.ClusterPatterns.Preentangled.graphActualBranch true\n          (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord (2 * k)) h ρ =\n        (1 / 2) ^ (2 * k) • ρ ∧\n      (Qatlib.Concepts.ClusterPatterns.Preentangled.graphProgramLeaf true\n              (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord (2 * k)) h).accepted =\n          true ∧\n        (Qatlib.Concepts.ClusterPatterns.Preentangled.graphProgramLeaf true\n                (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord (2 * k)) h).queries =\n            0 ∧\n          (Qatlib.Concepts.ClusterPatterns.Preentangled.graphProgramLeaf true\n                  (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord (2 * k)) h).measurements =\n              2 * k ∧\n            (Qatlib.Concepts.ClusterPatterns.Preentangled.graphProgramLeaf true\n                    (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord (2 * k)) h).gates =\n                8 * k +\n                  Qatlib.Concepts.ClusterPatterns.PauliNetwork.frameCorrectionCost\n                    (Qatlib.Concepts.ClusterPatterns.Preentangled.graphFinalFrame\n                      (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord (2 * k)) h) ∧\n              (Qatlib.Concepts.ClusterPatterns.Preentangled.graphMessage\n                    (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord (2 * k)) h).length =\n                2 * k",
+    "statement_sha256": "e4f0e01e35c4784dd7829d1c1350a221abcc3b469990d7f9ddb4a65a1cfa27b6",
+    "note": "A chain with `2 * k` steps transports the input operator identically after summing outcomes,\nwith each branch scaled by `(1 / 2)^(2 * k)`. Its accepted leaves have zero queries, `2 * k`\nmeasurements, the stated gate count, and messages of length `2 * k`; see\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.ChainFeedback.cluster_chain_reference_transport": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.ChainFeedback.ClusterWireParityFeedback",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/ChainFeedback/ClusterWireParityFeedback.lean",
+    "statement": "theorem cluster_chain_reference_transport : (∀ (L R : ℕ) (X : Matrix (Fin 2 × Fin R) (Fin 2 × Fin R) ℂ),\n    ∑ h,\n        Qatlib.Concepts.ClusterPatterns.Preentangled.graphActualReference true\n          (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L) h R X =\n      Qatlib.Foundations.PureStateMath.TensorGate\n            (Qatlib.Concepts.MbqcFlow.FlowDecision.networkLogicalMatrix\n              (List.ofFn (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L)))\n            1 *\n          X *\n        (Qatlib.Foundations.PureStateMath.TensorGate\n            (Qatlib.Concepts.MbqcFlow.FlowDecision.networkLogicalMatrix\n              (List.ofFn (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L)))\n            1).conjTranspose) ∧\n  ∀ (k R : ℕ) (X : Matrix (Fin 2 × Fin R) (Fin 2 × Fin R) ℂ),\n    ∑ h,\n        Qatlib.Concepts.ClusterPatterns.Preentangled.graphActualReference true\n          (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord (2 * k)) h R X =\n      X",
+    "statement_sha256": "5ac01bbbe7e49bd517b3324e0798cac5840a4decabf686d1620f4e8821f22174",
+    "note": "Summing chain branches with a finite reference gives the logical unitary conjugation\ntensored with the identity; for an even number of steps it preserves the joint operator; see\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.ChainFeedback.cluster_chain_two_bit_parity_feedback": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.ChainFeedback.ClusterWireParityFeedback",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/ChainFeedback/ClusterWireParityFeedback.lean",
+    "statement": "theorem cluster_chain_two_bit_parity_feedback : ∀ (L : ℕ)\n  (h :\n    Qatlib.Concepts.ClusterPatterns.Preentangled.GraphHistory\n      (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L)),\n  Qatlib.Concepts.ClusterPatterns.Preentangled.graphMessage\n        (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L) h =\n      List.ofFn ↑h ∧\n    Qatlib.Concepts.ClusterPatterns.Preentangled.graphFinalFrame\n          (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L) h =\n        (fun x => (Qatlib.Concepts.ClusterPatterns.ChainFeedback.wireFeedbackBits (List.ofFn ↑h)).1, fun x =>\n          (Qatlib.Concepts.ClusterPatterns.ChainFeedback.wireFeedbackBits (List.ofFn ↑h)).2) ∧\n      Qatlib.Concepts.ClusterPatterns.PauliNetwork.frameCorrectionCost\n            (Qatlib.Concepts.ClusterPatterns.Preentangled.graphFinalFrame\n              (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L) h) ≤\n          2 ∧\n        Qatlib.Concepts.ClusterPatterns.PauliNetwork.pauliFrameGate 1\n            (Qatlib.Concepts.ClusterPatterns.Preentangled.graphFinalFrame\n              (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L) h) =\n          Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterWireByproductGate\n            (Qatlib.Concepts.ClusterPatterns.ChainFeedback.wireFeedbackBits (List.ofFn ↑h)).1\n            (Qatlib.Concepts.ClusterPatterns.ChainFeedback.wireFeedbackBits (List.ofFn ↑h)).2",
+    "statement_sha256": "47482dd542107911c4198dcfc3cb883e9acf5c153dbc6c22654affff0211a867",
+    "note": "The complete chain message determines a two-bit final Pauli frame, whose correction cost is\nat most two and whose gate is `clusterWireByproductGate`; see [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.ChainFeedback.cluster_chain_word_resource": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.ChainFeedback.ClusterWireParityFeedback",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/ChainFeedback/ClusterWireParityFeedback.lean",
+    "statement": "theorem cluster_chain_word_resource : Qatlib.Concepts.MbqcFlow.FlowDecision.networkLegal\n    (List.ofFn (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord 2)) ∧\n  (∀ (L : ℕ) (t : Fin L),\n      ↑(Qatlib.Concepts.ClusterPatterns.Preentangled.graphEdgeEndpoints\n                (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L) t).1 =\n          ↑t ∧\n        ↑(Qatlib.Concepts.ClusterPatterns.Preentangled.graphEdgeEndpoints\n                (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L) t).2 =\n          ↑t + 1) ∧\n    (∀ (L : ℕ),\n        ↑(Qatlib.Concepts.ClusterPatterns.Preentangled.graphLayoutFinal\n              (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L) 0) =\n          L) ∧\n      ∀ (L : ℕ),\n        Qatlib.Concepts.ClusterPatterns.Preentangled.graphWireCount\n            (Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterChainWord L) =\n          L",
+    "statement_sha256": "c31aa629ddd269f6bcc2a6e3e66dbfb5631e55afa5213086594f849991c6bb48",
+    "note": "The two-step chain is legal, and chains have consecutive path edges, output position `L`,\nand `L` wire-gate steps; see [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.ChainFeedback.cluster_square_root_x_actual_consumer": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.ChainFeedback.ClusterWireConsumers",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/ChainFeedback/ClusterWireConsumers.lean",
+    "statement": "theorem cluster_square_root_x_actual_consumer : Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ Complex.I *\n      Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ 1 =\n    (1 / 2) • !![1 + Complex.I, 1 - Complex.I; 1 - Complex.I, 1 + Complex.I] ∧\n  (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ Complex.I *\n          Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ 1) ^\n        2 =\n      Qatlib.Concepts.ClusterPatterns.WireComposition.pauliXChoice true ∧\n    ∑ o,\n        (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoActualBranchMap 1 Complex.I o.1 o.2)\n          (Qatlib.Foundations.PureStateMath.Reflection.outerProduct (Qatlib.Foundations.PureStateMath.Ket 0)) =\n      !![1 / 2, Complex.I / 2; -Complex.I / 2, 1 / 2]",
+    "statement_sha256": "58ccf777bce3157b77dfe6ce21768cc1f9f38e002a79ee7e1dfb1af4384f748c",
+    "note": "The two-step logical gate at phases one and the imaginary unit squares to Pauli-X, and its\nbranch sum sends the zero basis state to the displayed density matrix; see\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.ChainFeedback.cluster_square_root_x_bell_consumer": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.ChainFeedback.ClusterWireConsumers",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/ChainFeedback/ClusterWireConsumers.lean",
+    "statement": "theorem cluster_square_root_x_bell_consumer : Qatlib.Foundations.PureStateMath.Normalized Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterWireBellInput ∧\n  ∑ o,\n        Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n          (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoActualBranchMap 1 Complex.I o.1 o.2)\n          (Qatlib.Foundations.PureStateMath.Reflection.outerProduct\n            Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterWireBellInput) =\n      Qatlib.Foundations.PureStateMath.Reflection.outerProduct\n        (Qatlib.Foundations.PureStateMath.ApplyGate\n          (Qatlib.Foundations.PureStateMath.TensorGate\n            (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ Complex.I *\n              Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ 1)\n            1)\n          Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterWireBellInput) ∧\n    ∑ o,\n        Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n          (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoActualBranchMap 1 Complex.I o.1 o.2)\n          (Qatlib.Foundations.PureStateMath.Reflection.outerProduct\n            Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterWireBellInput) ≠\n      Qatlib.Foundations.PureStateMath.Reflection.outerProduct\n        Qatlib.Concepts.ClusterPatterns.ChainFeedback.clusterWireBellInput",
+    "statement_sha256": "ac42b1ba6a6f196320ac1a764f88cfb93425b985804da5ee4bca3913d577639a",
+    "note": "On the normalized Bell input, the two-step branch sum is conjugation by the logical square\nroot of Pauli-X on the first qubit, and it changes the joint density operator; see\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.ChainFeedback.cluster_two_identity_mixed_reference_consumer": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.ChainFeedback.ClusterWireConsumers",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/ChainFeedback/ClusterWireConsumers.lean",
+    "statement": "theorem cluster_two_identity_mixed_reference_consumer : Qatlib.Foundations.PureStateMath.IsDensityOperator ((1 / 2) • 1) ∧\n  ¬Qatlib.Foundations.PureStateMath.IsPureDensityOperator ((1 / 2) • 1) ∧\n    ∑ o, (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoActualBranchMap 1 1 o.1 o.2) ((1 / 2) • 1) =\n        (1 / 2) • 1 ∧\n      ∀ (r : ℕ) (ρ : Matrix (Fin 2 × Fin r) (Fin 2 × Fin r) ℂ),\n        ∑ o,\n            Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n              (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoActualBranchMap 1 1 o.1 o.2) ρ =\n          ρ",
+    "statement_sha256": "5f1bedde541683e7dde33f6aae6c6f7e8ef6395a6573fdf6a1425cce671d2730",
+    "note": "The maximally mixed qubit state is a density operator and is not pure. Summing the two-step\nbranches at phases one preserves it and preserves every joint operator with a finite\nreference; see [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.ClusterCompile.cluster_eigenvalue_equations": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.ClusterCompile.ClusterEigenvalueEquations",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/ClusterCompile/ClusterEigenvalueEquations.lean",
+    "statement": "theorem cluster_eigenvalue_equations : ∀ (n : ℕ) (edges : Finset (Fin n × Fin n)),\n  (∀ e ∈ edges, e.1 < e.2) →\n    Qatlib.Foundations.PureStateMath.Normalized (Qatlib.Concepts.MbqcFlow.FlowDecision.sourceResource edges) ∧\n      (∀ (v : Fin n),\n          Qatlib.Foundations.PureStateMath.ApplyGate (Qatlib.Concepts.MbqcFlow.FlowDecision.stabilizer edges v)\n              (Qatlib.Concepts.MbqcFlow.FlowDecision.sourceResource edges) =\n            (if Qatlib.Concepts.MbqcFlow.FlowDecision.incomingOdd edges v = true then -1 else 1) •\n              Qatlib.Concepts.MbqcFlow.FlowDecision.sourceResource edges) ∧\n        Qatlib.Foundations.QueryWordCore.Circuit.Run 1 (Qatlib.Concepts.MbqcFlow.FlowDecision.frameWord edges)\n              (Qatlib.Concepts.MbqcFlow.FlowDecision.sourceResource edges) =\n            Qatlib.Concepts.MbqcFlow.FlowDecision.czResource edges ∧\n          Qatlib.Foundations.PureStateMath.Normalized (Qatlib.Concepts.MbqcFlow.FlowDecision.czResource edges) ∧\n            ∀ (v : Fin n),\n              Qatlib.Foundations.PureStateMath.ApplyGate (Qatlib.Concepts.MbqcFlow.FlowDecision.stabilizer edges v)\n                  (Qatlib.Concepts.MbqcFlow.FlowDecision.czResource edges) =\n                Qatlib.Concepts.MbqcFlow.FlowDecision.czResource edges",
+    "statement_sha256": "4dd3526ef05fa77cb599c79f1661569c82c2b67d766ca9a757d914f3a750d5ec",
+    "note": "For ordered graph edges, the source and controlled-Z resources are normalized and satisfy\ntheir respective stabilizer equations, with `frameWord` converting the source resource to\nthe controlled-Z resource; see [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.ClusterCompile.cluster_stabilizer_eigenvalue": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.ClusterCompile.ClusterEigenvalueEquations",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/ClusterCompile/ClusterEigenvalueEquations.lean",
+    "statement": "theorem cluster_stabilizer_eigenvalue : ∀ (n : ℕ) (edges : Finset (Fin n × Fin n)),\n  (∀ e ∈ edges, e.1 < e.2) →\n    ∀ (v : Fin n),\n      Qatlib.Foundations.PureStateMath.ApplyGate (Qatlib.Concepts.MbqcFlow.FlowDecision.stabilizer edges v)\n          (Qatlib.Concepts.MbqcFlow.FlowDecision.sourceResource edges) =\n        (if Qatlib.Concepts.MbqcFlow.FlowDecision.incomingOdd edges v = true then -1 else 1) •\n          Qatlib.Concepts.MbqcFlow.FlowDecision.sourceResource edges",
+    "statement_sha256": "d213abcd612b9ddde66c21d61700642e19a69e8c5dc0e87e6dd1da305ff18bc8",
+    "note": "The source resource is an eigenvector of each graph stabilizer, with sign determined by the\nparity of incoming edges; see [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.ClusterCompile.isingClusterPulseCompilation": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.ClusterCompile.IsingClusterPulseCompilationQuan",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/ClusterCompile/IsingClusterPulseCompilationQuan.lean",
+    "statement": "theorem isingClusterPulseCompilation : Qatlib.Concepts.ClusterPatterns.ClusterCompile.IsingClusterPulseCompilation",
+    "statement_sha256": "bc73f1bc9683bf77036370673b680fcfd4c3382bb702b08242b7a436d4f1535b",
+    "note": "Ordered graph edges possess an Ising pulse compilation with the specified matrix\nfactorization, unitary circuit, exact gate count, zero queries, and state semantics; see\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.ClusterCompile.measurement_scheme_universal": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.ClusterCompile.Universality",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/ClusterCompile/Universality.lean",
+    "statement": "theorem measurement_scheme_universal : Qatlib.Concepts.ClusterPatterns.ClusterCompile.UniversalLocalGraphCompilation",
+    "statement_sha256": "18fd9382cc03e9d692e015acefb0df7d64ae89df2cef5645372490de04c322ef",
+    "note": "Every legal list of single-qubit and CNOT gates has a measurement-based graph compilation\nsatisfying `UniversalLocalGraphCompilation`; see [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.ClusterCompile.universalLocalGraphCompilation_answer": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.ClusterCompile.UniversalLocalGraphCompilationQuan",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/ClusterCompile/UniversalLocalGraphCompilationQuan.lean",
+    "statement": "theorem universalLocalGraphCompilation_answer : Qatlib.Concepts.ClusterPatterns.ClusterCompile.UniversalLocalGraphCompilation",
+    "statement_sha256": "ba1c411813123c07497db93042103ff3beb168a4900ee52e9821230d9a122d05",
+    "note": "Every legal local gate list satisfies `UniversalLocalGraphCompilation`, including branch\nsemantics with finite references and the stated circuit resource bounds; see\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.ClusterCompile.universality_per_circuit": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.ClusterCompile.Universality",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/ClusterCompile/Universality.lean",
+    "statement": "theorem universality_per_circuit : ∀ (n : ℕ) (gs : List (Qatlib.Concepts.GateVocabulary.LocalReflectionGates.ReflectionGate n)),\n  Qatlib.Concepts.GateVocabulary.LocalReflectionGates.reflectionLegal gs →\n    have G := Qatlib.Concepts.InstrumentCore.PatternCompile.mbqcGraphWord gs;\n    have a := (Qatlib.Concepts.InstrumentCore.PatternCompile.mbqcLocalCounts gs).1;\n    have b := (Qatlib.Concepts.InstrumentCore.PatternCompile.mbqcLocalCounts gs).2;\n    Qatlib.Concepts.MbqcFlow.FlowDecision.networkLegal (List.ofFn G) ∧\n      Qatlib.Concepts.MbqcFlow.FlowDecision.networkLogicalMatrix (List.ofFn G) =\n          Qatlib.Concepts.InstrumentCore.PatternCompile.mbqcLocalScalar gs •\n            Qatlib.Concepts.InstrumentCore.PatternCompile.mbqcLogicalMatrix gs ∧\n        ∀ (R : ℕ) (h : Qatlib.Concepts.ClusterPatterns.Preentangled.GraphHistory G)\n          (X : Matrix (Fin (2 ^ n) × Fin R) (Fin (2 ^ n) × Fin R) ℂ),\n          Qatlib.Concepts.ClusterPatterns.Preentangled.graphActualReference true G h R X =\n            (1 / 2) ^ (4 * a + 2 * b) •\n              (Qatlib.Foundations.PureStateMath.TensorGate\n                    (Qatlib.Concepts.InstrumentCore.PatternCompile.mbqcLogicalMatrix gs) 1 *\n                  X *\n                (Qatlib.Foundations.PureStateMath.TensorGate\n                    (Qatlib.Concepts.InstrumentCore.PatternCompile.mbqcLogicalMatrix gs) 1).conjTranspose)",
+    "statement_sha256": "f0473a568ee6798d88df12f70af115fd8fde0de014741407ab37b841cb9a12fd",
+    "note": "A legal reflection circuit has a legal graph-pattern compilation with the\nspecified logical and reference-system action. Compare\n[Raussendorf & Briegel, one-way computation][RaussendorfBriegel2001].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.CnotPatterns.universalAllPlusInputResource_answer": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.CnotPatterns.UniversalAllPlusInputResource",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/CnotPatterns/UniversalAllPlusInputResource.lean",
+    "statement": "theorem universalAllPlusInputResource_answer : Qatlib.Concepts.InstrumentCore.PatternCompile.UniversalAllPlusInputResource",
+    "statement_sha256": "9a717f091d1e1394c92738b34873fe83cbafa1b43bdea53c121bdfdd6bdfd5fa",
+    "note": "Every legal reflection program on a nonempty register satisfies the all-plus resource\nspecification, including classical-input independence, Pauli-frame branch formulas, resource\ncounts, and final Born probabilities, formalizing the full cluster-resource scheme of\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.PauliNetwork.deferred_pauli_actual_history_linear_branch": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.PauliNetwork.DeferredPauliNetwork",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/PauliNetwork/DeferredPauliNetwork.lean",
+    "statement": "theorem deferred_pauli_actual_history_linear_branch : ∀ (n : ℕ) (gs : List (Qatlib.Concepts.MbqcFlow.FlowDecision.ClusterNetworkGate n)) (hist : Fin gs.length → Bool × Bool)\n  (F : Qatlib.Concepts.ClusterPatterns.PauliNetwork.PauliFrame n),\n  Qatlib.Concepts.MbqcFlow.FlowDecision.networkLegal gs →\n    (∀ (ρ : Qatlib.Foundations.PureStateMath.Operator (2 ^ n)),\n        (Qatlib.Concepts.ClusterPatterns.PauliNetwork.deferredHistoryBranch gs hist F) ρ =\n          Qatlib.Concepts.ClusterPatterns.PauliNetwork.deferredHistoryCore gs hist F ρ) ∧\n      ∀ (ρ : Qatlib.Foundations.PureStateMath.Operator (2 ^ n)),\n        (Qatlib.Concepts.ClusterPatterns.PauliNetwork.deferredHistoryBranch gs hist F)\n            ((Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n                (Qatlib.Concepts.ClusterPatterns.PauliNetwork.pauliFrameGate n F))\n              ρ) =\n          if Qatlib.Concepts.MbqcFlow.FlowDecision.networkBranchValid gs hist then\n            2⁻¹ ^\n                ((Qatlib.Concepts.MbqcFlow.FlowDecision.networkCounts gs).1 +\n                  2 * (Qatlib.Concepts.MbqcFlow.FlowDecision.networkCounts gs).2) •\n              (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n                  (Qatlib.Concepts.ClusterPatterns.PauliNetwork.pauliFrameGate n\n                      (Qatlib.Concepts.ClusterPatterns.PauliNetwork.finalPauliFrame gs hist F) *\n                    Qatlib.Concepts.MbqcFlow.FlowDecision.networkLogicalMatrix gs))\n                ρ\n          else 0",
+    "statement_sha256": "dec1ab6651eee766b4224f2d561fca71840832220f7dec76df6ac207e3dd11ce",
+    "note": "For a legal network, the linear history map agrees with `deferredHistoryCore` and sends a\nframed input to conjugation by the final frame times the logical matrix, weighted by `2` to\nthe negative wire-plus-twice-CZ count on valid histories and zero otherwise. This gives the\nhistory frame identity for the measurement scheme of [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.PauliNetwork.deferred_pauli_actual_raw_step_frame_transport": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.PauliNetwork.DeferredPauliNetwork",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/PauliNetwork/DeferredPauliNetwork.lean",
+    "statement": "theorem deferred_pauli_actual_raw_step_frame_transport : ∀ (n : ℕ) (F : Qatlib.Concepts.ClusterPatterns.PauliNetwork.PauliFrame n)\n  (g : Qatlib.Concepts.MbqcFlow.FlowDecision.ClusterNetworkGate n) (o : Bool × Bool)\n  (ρ : Qatlib.Foundations.PureStateMath.Operator (2 ^ n)),\n  Qatlib.Concepts.MbqcFlow.FlowDecision.networkLegal [g] →\n    Qatlib.Concepts.ClusterPatterns.PauliNetwork.rawNetworkStepCore\n        (Qatlib.Concepts.ClusterPatterns.PauliNetwork.frameAdjustedGate F g) o\n        ((Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n            (Qatlib.Concepts.ClusterPatterns.PauliNetwork.pauliFrameGate n F))\n          ρ) =\n      if Qatlib.Concepts.MbqcFlow.FlowDecision.networkBranchValid [g] fun x => o then\n        2⁻¹ ^\n            ((Qatlib.Concepts.MbqcFlow.FlowDecision.networkCounts [g]).1 +\n              2 * (Qatlib.Concepts.MbqcFlow.FlowDecision.networkCounts [g]).2) •\n          (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n              (Qatlib.Concepts.ClusterPatterns.PauliNetwork.pauliFrameGate n\n                  (Qatlib.Concepts.ClusterPatterns.PauliNetwork.frameUpdate F g o) *\n                Qatlib.Concepts.MbqcFlow.FlowDecision.networkLogicalMatrix [g]))\n            ρ\n      else 0",
+    "statement_sha256": "8b5af10bee7c0413b67502f3f1c37e4380cc42927b1a99462fbb09f86262a267",
+    "note": "For one legal gate, the frame-adjusted raw branch transports the input frame to\n`frameUpdate` and implements the logical gate with weight one half for a wire or one quarter\nfor CZ; invalid outcomes give zero. This is the single-step frame identity for the\nmeasurement scheme of [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.PauliNetwork.deferred_pauli_corrected_history_entangled_reference": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.PauliNetwork.DeferredPauliNetworkConsumers",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/PauliNetwork/DeferredPauliNetworkConsumers.lean",
+    "statement": "theorem deferred_pauli_corrected_history_entangled_reference : ∀ (n : ℕ) (gs : List (Qatlib.Concepts.MbqcFlow.FlowDecision.ClusterNetworkGate n)) (hist : Fin gs.length → Bool × Bool),\n  Qatlib.Concepts.MbqcFlow.FlowDecision.networkLegal gs →\n    have F :=\n      Qatlib.Concepts.ClusterPatterns.PauliNetwork.finalPauliFrame gs hist\n        (Qatlib.Concepts.ClusterPatterns.PauliNetwork.zeroPauliFrame n);\n    have T :=\n      Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n          (Matrix.conjTranspose (Qatlib.Concepts.ClusterPatterns.PauliNetwork.pauliFrameGate n F)) ∘ₗ\n        Qatlib.Concepts.ClusterPatterns.PauliNetwork.deferredHistoryBranch gs hist\n          (Qatlib.Concepts.ClusterPatterns.PauliNetwork.zeroPauliFrame n);\n    ∀ (R : ℕ) (X : Matrix (Fin R × Fin (2 ^ n)) (Fin R × Fin (2 ^ n)) ℂ),\n      Qatlib.Concepts.AdaptiveCP.BranchTrace.ChannelAmplification T R X =\n        if Qatlib.Concepts.MbqcFlow.FlowDecision.networkBranchValid gs hist then\n          2⁻¹ ^\n                  ((Qatlib.Concepts.MbqcFlow.FlowDecision.networkCounts gs).1 +\n                    2 * (Qatlib.Concepts.MbqcFlow.FlowDecision.networkCounts gs).2) •\n                Qatlib.Foundations.PureStateMath.TensorGate 1\n                  (Qatlib.Concepts.MbqcFlow.FlowDecision.networkLogicalMatrix gs) *\n              X *\n            (Qatlib.Foundations.PureStateMath.TensorGate 1\n                (Qatlib.Concepts.MbqcFlow.FlowDecision.networkLogicalMatrix gs)).conjTranspose\n        else 0",
+    "statement_sha256": "9bb34426fa0db7f8051278933907018723322eb72421ccc82249f935e8d859fc",
+    "note": "For a legal network, amplification of a terminally corrected history branch to any finite\nreference register equals the weighted conjugation by identity on that register tensored\nwith the logical matrix for valid histories, and zero otherwise. This extends the branch\nidentity for the measurement scheme of [RaussendorfBriegel2000] to arbitrary reference\noperators.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.PauliNetwork.deferred_pauli_physical_branches_and_forget_consumer": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.PauliNetwork.DeferredPauliNetworkConsumers",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/PauliNetwork/DeferredPauliNetworkConsumers.lean",
+    "statement": "theorem deferred_pauli_physical_branches_and_forget_consumer : ∀ (n : ℕ) (gs : List (Qatlib.Concepts.MbqcFlow.FlowDecision.ClusterNetworkGate n)),\n  Qatlib.Concepts.MbqcFlow.FlowDecision.networkLegal gs →\n    (∀ (hist : Fin gs.length → Bool × Bool),\n        Qatlib.Concepts.AdaptiveCP.BranchTrace.CompletelyPositive\n          (Qatlib.Concepts.ClusterPatterns.PauliNetwork.deferredHistoryBranch gs hist\n            (Qatlib.Concepts.ClusterPatterns.PauliNetwork.zeroPauliFrame n))) ∧\n      ∀ (ρ : Qatlib.Foundations.PureStateMath.Operator (2 ^ n)),\n        ∑ hist,\n            (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n                (Matrix.conjTranspose\n                  (Qatlib.Concepts.ClusterPatterns.PauliNetwork.pauliFrameGate n\n                    (Qatlib.Concepts.ClusterPatterns.PauliNetwork.finalPauliFrame gs hist\n                      (Qatlib.Concepts.ClusterPatterns.PauliNetwork.zeroPauliFrame n)))))\n              ((Qatlib.Concepts.ClusterPatterns.PauliNetwork.deferredHistoryBranch gs hist\n                  (Qatlib.Concepts.ClusterPatterns.PauliNetwork.zeroPauliFrame n))\n                ρ) =\n          (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n              (Qatlib.Concepts.MbqcFlow.FlowDecision.networkLogicalMatrix gs))\n            ρ",
+    "statement_sha256": "d560de3dac2196187e4608c12e6b183c2ed15be2a8f01011de756356de04714c",
+    "note": "For a legal network, all zero-frame deferred history branches are completely positive, and\nsumming their terminally corrected outputs gives conjugation by the logical matrix on every\ninput operator. This recovers the logical action of the measurement scheme of\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.PlusResource.cluster_plus_resource_output_density": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.PlusResource",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/PlusResource.lean",
+    "statement": "theorem cluster_plus_resource_output_density : ∀ (φ : Qatlib.Foundations.PureStateMath.QState (Fin 2)),\n  ∑ i, ‖φ i‖ * ‖φ i‖ = 1 →\n    ∃ zs,\n      zs.length = 4 ∧\n        (∀ z ∈ zs, ‖z‖ = 1) ∧\n          (∀ (ω : Qatlib.Foundations.PureStateMath.Reg zs.length) (c c' : Fin 2),\n              ∑ v,\n                  Qatlib.Concepts.ClusterPatterns.PlusResource.clusterPlusOutputVector zs ω\n                      ((Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceRegisterEquiv zs.length)\n                        (v, Qatlib.Foundations.PureStateMath.boolEquivFin2.symm c)) *\n                    star\n                      (Qatlib.Concepts.ClusterPatterns.PlusResource.clusterPlusOutputVector zs ω\n                        ((Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceRegisterEquiv zs.length)\n                          (v, Qatlib.Foundations.PureStateMath.boolEquivFin2.symm c'))) =\n                (↑√2)⁻¹ ^ (2 * zs.length) * φ c * star (φ c')) ∧\n            ∀ (ω : Qatlib.Foundations.PureStateMath.Reg zs.length),\n              ∑ r,\n                  ‖Qatlib.Concepts.ClusterPatterns.PlusResource.clusterPlusOutputVector zs ω r‖ *\n                    ‖Qatlib.Concepts.ClusterPatterns.PlusResource.clusterPlusOutputVector zs ω r‖ =\n                (1 / 2) ^ zs.length",
+    "statement_sha256": "f62fe5cf9009d0418596fafa52e7be83d7eb77667820e1ec5bf93fc67ac1ae68",
+    "note": "Every normalized qubit vector has a four-step cluster preparation whose reduced branch\ndensity is its outer product scaled by `(1 / √2)^8` and whose branch mass is `1 / 16`. See\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.PlusResource.cluster_plus_resource_preparation": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.PlusResource",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/PlusResource.lean",
+    "statement": "theorem cluster_plus_resource_preparation : ∀ (φ : Qatlib.Foundations.PureStateMath.QState (Fin 2)),\n  ∑ i, ‖φ i‖ * ‖φ i‖ = 1 →\n    ∃ zs,\n      zs.length = 4 ∧\n        (∀ z ∈ zs, ‖z‖ = 1) ∧\n          Matrix.mulVec (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary zs)\n                Qatlib.Concepts.ClusterPatterns.PlusResource.clusterPlusState =\n              φ ∧\n            (∀ (ω v : Qatlib.Foundations.PureStateMath.Reg zs.length) (c : Fin 2),\n                Qatlib.Concepts.ClusterPatterns.PlusResource.clusterPlusOutputVector zs ω\n                    ((Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceRegisterEquiv zs.length)\n                      (v, Qatlib.Foundations.PureStateMath.boolEquivFin2.symm c)) =\n                  if v = ω then (↑√2)⁻¹ ^ zs.length * φ c else 0) ∧\n              ∀ (ω : Qatlib.Foundations.PureStateMath.Reg zs.length),\n                (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                        (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceProgram zs)\n                        (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceLeaf zs ω)).accepted =\n                    true ∧\n                  (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                          (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceProgram zs)\n                          (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceLeaf zs ω)).queries =\n                      0 ∧\n                    (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                            (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceProgram zs)\n                            (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceLeaf zs ω)).measurements =\n                        zs.length ∧\n                      (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                            (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceProgram zs)\n                            (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceLeaf zs ω)).gates =\n                        6 * zs.length - 1",
+    "statement_sha256": "ce6b4a9cb4b6a1d10b6ed0df6bef539f448dd94047f305c7800c42b16a2b8f1b",
+    "note": "Every normalized qubit vector has a four-step cluster preparation with exact branch\namplitudes, acceptance, and query, measurement, and gate counts. This realizes the\nplus-resource preparation scheme associated with [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.PlusResource.cluster_plus_word_surjectivity": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.PlusResource",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/PlusResource.lean",
+    "statement": "theorem cluster_plus_word_surjectivity : ∀ (φ : Qatlib.Foundations.PureStateMath.QState (Fin 2)),\n  ∑ i, ‖φ i‖ * ‖φ i‖ = 1 →\n    ∃ zs,\n      zs.length = 4 ∧\n        (∀ z ∈ zs, ‖z‖ = 1) ∧\n          Matrix.mulVec (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary zs)\n              Qatlib.Concepts.ClusterPatterns.PlusResource.clusterPlusState =\n            φ",
+    "statement_sha256": "3807c990346f8fe88521dcf62f989cbdb360cb4f78879190cb66eadb8da2f8df",
+    "note": "Every normalized qubit vector is the exact output of a four-step cluster word with\nunit-modulus parameters, as a resource-preparation instance of [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.Preentangled.cluster_plus_any_state": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.Preentangled.ClusterPlusResource",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/Preentangled/ClusterPlusResource.lean",
+    "statement": "theorem cluster_plus_any_state : ∀ (φ : Qatlib.Foundations.PureStateMath.QState (Fin 2)),\n  ∑ i, ‖φ i‖ * ‖φ i‖ = 1 →\n    ∃ zs,\n      zs.length = 4 ∧\n        (∀ z ∈ zs, ‖z‖ = 1) ∧\n          Matrix.mulVec (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary zs)\n              Qatlib.Concepts.ClusterPatterns.PlusResource.clusterPlusState =\n            φ",
+    "statement_sha256": "e7a2f59f60e5a2fb88eb9e13e6ab2beda1f3ab6238e5398ee1a9f82c0200a13f",
+    "note": "Every normalized qubit vector is reached exactly from the plus state by four cluster steps\nwith unit-modulus parameters. See [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.Preentangled.cluster_plus_full_scheme": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.Preentangled.ClusterPlusResource",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/Preentangled/ClusterPlusResource.lean",
+    "statement": "theorem cluster_plus_full_scheme : ∀ (φ : Qatlib.Foundations.PureStateMath.QState (Fin 2)),\n  ∑ i, ‖φ i‖ * ‖φ i‖ = 1 →\n    ∃ zs,\n      zs.length = 4 ∧\n        (∀ z ∈ zs, ‖z‖ = 1) ∧\n          Matrix.mulVec (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary zs)\n                Qatlib.Concepts.ClusterPatterns.PlusResource.clusterPlusState =\n              φ ∧\n            (∀ (ω v : Qatlib.Foundations.PureStateMath.Reg zs.length) (c : Fin 2),\n                Qatlib.Concepts.ClusterPatterns.PlusResource.clusterPlusOutputVector zs ω\n                    ((Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceRegisterEquiv zs.length)\n                      (v, Qatlib.Foundations.PureStateMath.boolEquivFin2.symm c)) =\n                  if v = ω then (↑√2)⁻¹ ^ zs.length * φ c else 0) ∧\n              ∀ (ω : Qatlib.Foundations.PureStateMath.Reg zs.length),\n                (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                        (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceProgram zs)\n                        (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceLeaf zs ω)).accepted =\n                    true ∧\n                  (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                          (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceProgram zs)\n                          (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceLeaf zs ω)).queries =\n                      0 ∧\n                    (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                            (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceProgram zs)\n                            (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceLeaf zs ω)).measurements =\n                        zs.length ∧\n                      (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                            (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceProgram zs)\n                            (Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceLeaf zs ω)).gates =\n                        6 * zs.length - 1",
+    "statement_sha256": "a124722a6278a1094f70e3cbca45a3e555ead9898bffac335b27ad8e07119f00",
+    "note": "Every normalized qubit vector has a four-step plus-resource preparation with explicit branch\namplitudes and exact acceptance and resource counts. See [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.Preentangled.cluster_plus_output_density": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.Preentangled.ClusterPlusResource",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/Preentangled/ClusterPlusResource.lean",
+    "statement": "theorem cluster_plus_output_density : ∀ (φ : Qatlib.Foundations.PureStateMath.QState (Fin 2)),\n  ∑ i, ‖φ i‖ * ‖φ i‖ = 1 →\n    ∃ zs,\n      zs.length = 4 ∧\n        (∀ z ∈ zs, ‖z‖ = 1) ∧\n          (∀ (ω : Qatlib.Foundations.PureStateMath.Reg zs.length) (c c' : Fin 2),\n              ∑ v,\n                  Qatlib.Concepts.ClusterPatterns.PlusResource.clusterPlusOutputVector zs ω\n                      ((Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceRegisterEquiv zs.length)\n                        (v, Qatlib.Foundations.PureStateMath.boolEquivFin2.symm c)) *\n                    star\n                      (Qatlib.Concepts.ClusterPatterns.PlusResource.clusterPlusOutputVector zs ω\n                        ((Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceRegisterEquiv zs.length)\n                          (v, Qatlib.Foundations.PureStateMath.boolEquivFin2.symm c'))) =\n                (↑√2)⁻¹ ^ (2 * zs.length) * φ c * star (φ c')) ∧\n            ∀ (ω : Qatlib.Foundations.PureStateMath.Reg zs.length),\n              ∑ r,\n                  ‖Qatlib.Concepts.ClusterPatterns.PlusResource.clusterPlusOutputVector zs ω r‖ *\n                    ‖Qatlib.Concepts.ClusterPatterns.PlusResource.clusterPlusOutputVector zs ω r‖ =\n                (1 / 2) ^ zs.length",
+    "statement_sha256": "6dc93d4e371f6b780ba8b6b45feb8d4c2f55614eba23eeec28d59ed873ffb4a3",
+    "note": "Every normalized qubit vector has a four-step plus-resource preparation with its outer\nproduct as the reduced branch density up to the prescribed scalar, and branch mass `1 / 16`.\nSee [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.Preentangled.preentangled_graph_actual_cp_instrument_and_forget": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.Preentangled.PreentangledGraphCompiler",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/Preentangled/PreentangledGraphCompiler.lean",
+    "statement": "theorem preentangled_graph_actual_cp_instrument_and_forget : ∀ (n L : ℕ) (gs : Qatlib.Concepts.ClusterPatterns.Preentangled.GraphWord n L),\n  Qatlib.Concepts.MbqcFlow.FlowDecision.networkLegal (List.ofFn gs) →\n    ∃ I,\n      (∀ (h : Qatlib.Concepts.ClusterPatterns.Preentangled.GraphHistory gs)\n          (ρ : Qatlib.Foundations.PureStateMath.Operator (2 ^ n)),\n          (I.branch h) ρ = Qatlib.Concepts.ClusterPatterns.Preentangled.graphActualBranch true gs h ρ) ∧\n        (∀ (ρ : Qatlib.Foundations.PureStateMath.Operator (2 ^ n)),\n            Qatlib.Foundations.PureStateMath.IsDensityOperator ρ →\n              ∀ (h : Qatlib.Concepts.ClusterPatterns.Preentangled.GraphHistory gs),\n                Qatlib.Concepts.AdaptiveCP.BranchTrace.instrumentProb I ρ h =\n                  (1 / 2) ^ Qatlib.Concepts.ClusterPatterns.Preentangled.graphWireCount gs) ∧\n          ∀ (R : ℕ) (X : Matrix (Fin (2 ^ n) × Fin R) (Fin (2 ^ n) × Fin R) ℂ),\n            ∑ h, Qatlib.Concepts.ClusterPatterns.Preentangled.graphActualReference true gs h R X =\n              Qatlib.Foundations.PureStateMath.TensorGate\n                    (Qatlib.Concepts.MbqcFlow.FlowDecision.networkLogicalMatrix (List.ofFn gs)) 1 *\n                  X *\n                (Qatlib.Foundations.PureStateMath.TensorGate\n                    (Qatlib.Concepts.MbqcFlow.FlowDecision.networkLogicalMatrix (List.ofFn gs)) 1).conjTranspose",
+    "statement_sha256": "88e8908cc40ce72d424c4a8856a1b438fc489e25332ab516b861b8a94eee7544",
+    "note": "The actual branches of a legal preentangled graph word form an instrument with uniform\nhistory probabilities, and summing its reference-extended branches gives the intended\nlogical unitary channel. See [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.Preentangled.preentangled_graph_actual_layout_and_history": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.Preentangled.PreentangledGraphLayout",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/Preentangled/PreentangledGraphLayout.lean",
+    "statement": "theorem preentangled_graph_actual_layout_and_history : ∀ (n L : ℕ) (gs : Qatlib.Concepts.ClusterPatterns.Preentangled.GraphWord n L),\n  Qatlib.Concepts.MbqcFlow.FlowDecision.networkLegal (List.ofFn gs) →\n    Qatlib.Concepts.Execution.WorkspaceCP.IsIsometry\n        (Qatlib.Concepts.ClusterPatterns.Preentangled.graphInputFrame n L) ∧\n      Function.Injective (Qatlib.Concepts.ClusterPatterns.Preentangled.graphLayoutFinal gs) ∧\n        (∀ (s : Fin L) (i : Fin n) (ζ : ℂ),\n            gs s = Sum.inl (i, ζ) →\n              ∀ (j : Fin n),\n                Qatlib.Concepts.ClusterPatterns.Preentangled.graphLayoutFinal gs j ≠\n                  Qatlib.Concepts.ClusterPatterns.Preentangled.graphLayoutBefore gs s i) ∧\n          (∀ (t : Fin L),\n              Function.Injective (Qatlib.Concepts.ClusterPatterns.Preentangled.graphLayoutBefore gs t) ∧\n                (∀ (i : Fin n), ↑(Qatlib.Concepts.ClusterPatterns.Preentangled.graphLayoutBefore gs t i) < n + ↑t) ∧\n                  (Qatlib.Concepts.ClusterPatterns.Preentangled.graphEdgeEndpoints gs t).1 ≠\n                    (Qatlib.Concepts.ClusterPatterns.Preentangled.graphEdgeEndpoints gs t).2) ∧\n            (∀ (s t : Fin L) (i : Fin n) (ζ : ℂ),\n                s < t →\n                  gs s = Sum.inl (i, ζ) →\n                    (Qatlib.Concepts.ClusterPatterns.Preentangled.graphEdgeEndpoints gs t).1 ≠\n                        Qatlib.Concepts.ClusterPatterns.Preentangled.graphLayoutBefore gs s i ∧\n                      (Qatlib.Concepts.ClusterPatterns.Preentangled.graphEdgeEndpoints gs t).2 ≠\n                          Qatlib.Concepts.ClusterPatterns.Preentangled.graphLayoutBefore gs s i ∧\n                        ∀ (j : Fin n),\n                          Qatlib.Concepts.ClusterPatterns.Preentangled.graphLayoutBefore gs t j ≠\n                            Qatlib.Concepts.ClusterPatterns.Preentangled.graphLayoutBefore gs s i) ∧\n              Fintype.card (Qatlib.Concepts.ClusterPatterns.Preentangled.GraphHistory gs) =\n                2 ^ Qatlib.Concepts.ClusterPatterns.Preentangled.graphWireCount gs",
+    "statement_sha256": "7b90f1b2b7e1b2be010d56cccaf663732bd0753835559c35ac7cfe0ebfd499ef",
+    "note": "A legal graph word has an isometric input embedding, injective layouts avoiding measured\nvertices, distinct edge endpoints, and exactly `2^(graphWireCount gs)` histories. See\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.Preentangled.preentangled_graph_actual_leaf_and_message_resources": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.Preentangled.PreentangledGraphConsumers",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/Preentangled/PreentangledGraphConsumers.lean",
+    "statement": "theorem preentangled_graph_actual_leaf_and_message_resources : ∀ (n L : ℕ) (gs : Qatlib.Concepts.ClusterPatterns.Preentangled.GraphWord n L)\n  (h : Qatlib.Concepts.ClusterPatterns.Preentangled.GraphHistory gs),\n  Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeafCount\n        (Qatlib.Concepts.ClusterPatterns.Preentangled.graphProgram true gs) =\n      2 ^ Qatlib.Concepts.ClusterPatterns.Preentangled.graphWireCount gs ∧\n    (Qatlib.Concepts.ClusterPatterns.Preentangled.graphProgramLeaf true gs h).accepted = true ∧\n      (Qatlib.Concepts.ClusterPatterns.Preentangled.graphProgramLeaf true gs h).queries = 0 ∧\n        (Qatlib.Concepts.ClusterPatterns.Preentangled.graphProgramLeaf true gs h).gates =\n            2 * L + 2 * Qatlib.Concepts.ClusterPatterns.Preentangled.graphWireCount gs +\n              Qatlib.Concepts.ClusterPatterns.PauliNetwork.frameCorrectionCost\n                (Qatlib.Concepts.ClusterPatterns.Preentangled.graphFinalFrame gs h) ∧\n          (Qatlib.Concepts.ClusterPatterns.Preentangled.graphProgramLeaf true gs h).measurements =\n              Qatlib.Concepts.ClusterPatterns.Preentangled.graphWireCount gs ∧\n            (Qatlib.Concepts.ClusterPatterns.Preentangled.graphMessage gs h).length =\n                Qatlib.Concepts.ClusterPatterns.Preentangled.graphWireCount gs ∧\n              Function.Injective (Qatlib.Concepts.ClusterPatterns.Preentangled.graphMessage gs) ∧\n                (Qatlib.Concepts.ClusterPatterns.Preentangled.graphFreshGates n L).length = L ∧\n                  (Qatlib.Concepts.ClusterPatterns.Preentangled.graphEdgeGates gs).length = L",
+    "statement_sha256": "0ac6b16f6070e58a19c0a74f6af6170a5ca8e9ae6e9ced1cbee265669c2dceb4",
+    "note": "A preentangled graph program has `2^(graphWireCount gs)` accepting, query-free leaves, with\nexact gate and measurement counts and injective measurement messages. See\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.Preentangled.preentangled_graph_actual_leaf_retiming": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.Preentangled.PreentangledGraphCompiler",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/Preentangled/PreentangledGraphCompiler.lean",
+    "statement": "theorem preentangled_graph_actual_leaf_retiming : ∀ (n L : ℕ) (gs : Qatlib.Concepts.ClusterPatterns.Preentangled.GraphWord n L),\n  Qatlib.Concepts.MbqcFlow.FlowDecision.networkLegal (List.ofFn gs) →\n    Qatlib.Concepts.AdversaryBounds.AdvDuality.observedWellFormed\n        (Qatlib.Concepts.ClusterPatterns.Preentangled.graphProgram false gs) ∧\n      Qatlib.Concepts.AdversaryBounds.AdvDuality.observedWellFormed\n          (Qatlib.Concepts.ClusterPatterns.Preentangled.graphProgram true gs) ∧\n        ∀ (h : Qatlib.Concepts.ClusterPatterns.Preentangled.GraphHistory gs),\n          (Qatlib.Concepts.ClusterPatterns.Preentangled.graphProgramLeaf false gs h).operator =\n              (Qatlib.Concepts.ClusterPatterns.Preentangled.graphProgramLeaf true gs h).operator ∧\n            Qatlib.Concepts.ClusterPatterns.Preentangled.graphHistoryIndex gs h <\n                (Qatlib.Concepts.ShadowModels.ShadowChannel.observedKrausLeaves 1\n                    (Qatlib.Concepts.ClusterPatterns.Preentangled.graphProgram true gs)).length ∧\n              Function.Injective (Qatlib.Concepts.ClusterPatterns.Preentangled.graphHistoryIndex gs)",
+    "statement_sha256": "47c5eadfd0e6dbc87fa9e3c14add2e1b6c2a2f8ac40323f9b3d43d028ba63073",
+    "note": "For a legal graph word, the sequential and preentangled programs are well formed and have\nequal operators for each history, with valid and injective history indices. See\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.Preentangled.preentangled_graph_actual_reference_branch": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.Preentangled.PreentangledGraphCompiler",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/Preentangled/PreentangledGraphCompiler.lean",
+    "statement": "theorem preentangled_graph_actual_reference_branch : ∀ (n L R : ℕ) (gs : Qatlib.Concepts.ClusterPatterns.Preentangled.GraphWord n L),\n  Qatlib.Concepts.MbqcFlow.FlowDecision.networkLegal (List.ofFn gs) →\n    ∀ (h : Qatlib.Concepts.ClusterPatterns.Preentangled.GraphHistory gs)\n      (X : Matrix (Fin (2 ^ n) × Fin R) (Fin (2 ^ n) × Fin R) ℂ),\n      Qatlib.Concepts.ClusterPatterns.Preentangled.graphActualReference true gs h R X =\n        (1 / 2) ^ Qatlib.Concepts.ClusterPatterns.Preentangled.graphWireCount gs •\n          (Qatlib.Foundations.PureStateMath.TensorGate\n                (Qatlib.Concepts.MbqcFlow.FlowDecision.networkLogicalMatrix (List.ofFn gs)) 1 *\n              X *\n            (Qatlib.Foundations.PureStateMath.TensorGate\n                (Qatlib.Concepts.MbqcFlow.FlowDecision.networkLogicalMatrix (List.ofFn gs)) 1).conjTranspose)",
+    "statement_sha256": "740ab98182044630436b8e1562da85b004e4eb738a980cc560ac667d45231a62",
+    "note": "Each history of a legal preentangled graph program acts on an arbitrary reference extension\nas the logical unitary conjugation scaled by `(1 / 2)^(graphWireCount gs)`. See\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.Preentangled.preentangled_graph_empty_word_reference_consumer": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.Preentangled.PreentangledGraphConsumers",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/Preentangled/PreentangledGraphConsumers.lean",
+    "statement": "theorem preentangled_graph_empty_word_reference_consumer : ∀ (n R : ℕ) (X : Matrix (Fin (2 ^ n) × Fin R) (Fin (2 ^ n) × Fin R) ℂ),\n  have gs := Fin.elim0;\n  ∀ (h : Qatlib.Concepts.ClusterPatterns.Preentangled.GraphHistory gs),\n    Qatlib.Concepts.ClusterPatterns.Preentangled.graphActualReference true gs h R X = X ∧\n      (Qatlib.Concepts.ClusterPatterns.Preentangled.graphProgramLeaf true gs h).gates = 0 ∧\n        Qatlib.Concepts.ClusterPatterns.Preentangled.graphMessage gs h = []",
+    "statement_sha256": "ef2a488966dbd2746708b51da542d77f92c9c2ad47aafa144374509b2bcf79e3",
+    "note": "The empty graph word preserves every input with an arbitrary reference system, uses no\ngates, and produces an empty message. See [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.Preentangled.preentangled_graph_five_vertex_bell_consumer": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.Preentangled.PreentangledGraphConsumers",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/Preentangled/PreentangledGraphConsumers.lean",
+    "statement": "theorem preentangled_graph_five_vertex_bell_consumer : Qatlib.Foundations.PureStateMath.IsDensityOperator Qatlib.Concepts.ClusterPatterns.Preentangled.graphBellInput ∧\n  Qatlib.Foundations.PureStateMath.IsDensityOperator Qatlib.Concepts.ClusterPatterns.Preentangled.graphBellOutput ∧\n    Qatlib.Concepts.MbqcFlow.FlowDecision.networkLegal\n        (List.ofFn Qatlib.Concepts.ClusterPatterns.Preentangled.graphBellWord) ∧\n      ∑ h,\n            Qatlib.Concepts.ClusterPatterns.Preentangled.graphActualBranch true\n              Qatlib.Concepts.ClusterPatterns.Preentangled.graphBellWord h\n              Qatlib.Concepts.ClusterPatterns.Preentangled.graphBellInput =\n          Qatlib.Concepts.ClusterPatterns.Preentangled.graphBellOutput ∧\n        ∀\n          (h :\n            Qatlib.Concepts.ClusterPatterns.Preentangled.GraphHistory\n              Qatlib.Concepts.ClusterPatterns.Preentangled.graphBellWord),\n          Qatlib.Concepts.ClusterPatterns.Preentangled.graphActualBranch true\n                Qatlib.Concepts.ClusterPatterns.Preentangled.graphBellWord h\n                Qatlib.Concepts.ClusterPatterns.Preentangled.graphBellInput =\n              (1 / 4) • Qatlib.Concepts.ClusterPatterns.Preentangled.graphBellOutput ∧\n            Qatlib.Concepts.ClusterPatterns.Preentangled.graphMessage\n                  Qatlib.Concepts.ClusterPatterns.Preentangled.graphBellWord h =\n                [↑h 0, ↑h 2] ∧\n              (Qatlib.Concepts.ClusterPatterns.Preentangled.graphProgramLeaf true\n                    Qatlib.Concepts.ClusterPatterns.Preentangled.graphBellWord h).gates =\n                (10 + if ↑h 0 = true then 1 else 0) + if (↑h 2 ^^ ↑h 0) = true then 1 else 0",
+    "statement_sha256": "477351d084187a0e7e8a2f65f47a1bd096a0d0d91b916b993bb87441ed2488b2",
+    "note": "The five-vertex Bell graph has valid input and output density operators, produces the Bell\noutput after forgetting outcomes, and has branches of weight one quarter with explicit\nmessages and feedback costs. See [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.Preentangled.preentangled_graph_physical_disjoint_commutation": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.Preentangled.PreentangledGraphLayout",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/Preentangled/PreentangledGraphLayout.lean",
+    "statement": "theorem preentangled_graph_physical_disjoint_commutation : ∀ (n L : ℕ) (u v a b q : Fin (n + L)) (ζ : ℂ) (o : Bool),\n  Qatlib.Concepts.MbqcFlow.FlowDecision.networkCzGate u v * Qatlib.Concepts.MbqcFlow.FlowDecision.networkCzGate a b =\n      Qatlib.Concepts.MbqcFlow.FlowDecision.networkCzGate a b *\n        Qatlib.Concepts.MbqcFlow.FlowDecision.networkCzGate u v ∧\n    (q ≠ u →\n      q ≠ v →\n        Qatlib.Concepts.MbqcFlow.FlowDecision.networkCzGate u v *\n              Qatlib.Concepts.ClusterPatterns.Preentangled.graphPhysicalH n L q =\n            Qatlib.Concepts.ClusterPatterns.Preentangled.graphPhysicalH n L q *\n              Qatlib.Concepts.MbqcFlow.FlowDecision.networkCzGate u v ∧\n          Qatlib.Concepts.MbqcFlow.FlowDecision.networkCzGate u v *\n                Qatlib.Concepts.ClusterPatterns.Preentangled.graphPhysicalPhase n L q ζ =\n              Qatlib.Concepts.ClusterPatterns.Preentangled.graphPhysicalPhase n L q ζ *\n                Qatlib.Concepts.MbqcFlow.FlowDecision.networkCzGate u v ∧\n            Qatlib.Concepts.MbqcFlow.FlowDecision.networkCzGate u v *\n                Qatlib.Concepts.ClusterPatterns.Preentangled.graphPhysicalProjector n L q o =\n              Qatlib.Concepts.ClusterPatterns.Preentangled.graphPhysicalProjector n L q o *\n                Qatlib.Concepts.MbqcFlow.FlowDecision.networkCzGate u v)",
+    "statement_sha256": "e2019b684ee001f29f3e1759620629cfe95aff817203bb963256d3017d18874e",
+    "note": "Physical CZ gates commute with one another and with Hadamards, phase gates, and outcome\nprojectors on disjoint vertices. See [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.QubitUniversal.arbitrary_rotation_measurement": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.QubitUniversal.ArbitraryRotation",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/QubitUniversal/ArbitraryRotation.lean",
+    "statement": "theorem arbitrary_rotation_measurement : ∀ U ∈ 𝐔[Bool],\n  (Qatlib.Concepts.InstrumentCore.PatternCompile.mbqcQubitWord U).length = 4 ∧\n    (∀ ζ ∈ Qatlib.Concepts.InstrumentCore.PatternCompile.mbqcQubitWord U, ‖ζ‖ = 1) ∧\n      ‖Qatlib.Concepts.InstrumentCore.PatternCompile.mbqcQubitScalar U‖ = 1 ∧\n        Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary\n            (Qatlib.Concepts.InstrumentCore.PatternCompile.mbqcQubitWord U) =\n          Qatlib.Concepts.InstrumentCore.PatternCompile.mbqcQubitScalar U •\n            Qatlib.Foundations.PureStateMath.BornBridge.relabelGate Qatlib.Foundations.PureStateMath.boolEquivFin2 U",
+    "statement_sha256": "2f3965f02819d2e023ae916b7988d22f1bbc7ee0bdfe99432351f09146e38504",
+    "note": "Every one-qubit unitary has the prescribed four-step cluster word with unit-modulus\nparameters and a unit-modulus scalar relating its matrix to the target unitary. See\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.QubitUniversal.su2_rotation_by_measurement": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.QubitUniversal.ArbitraryRotation",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/QubitUniversal/ArbitraryRotation.lean",
+    "statement": "theorem su2_rotation_by_measurement : ∀ U ∈ 𝐔[Bool],\n  U.det = 1 →\n    (Qatlib.Concepts.InstrumentCore.PatternCompile.mbqcQubitWord U).length = 4 ∧\n      Qatlib.Concepts.ClusterPatterns.AdaptiveEuler.clusterSequenceUnitary\n          (Qatlib.Concepts.InstrumentCore.PatternCompile.mbqcQubitWord U) =\n        Qatlib.Concepts.InstrumentCore.PatternCompile.mbqcQubitScalar U •\n          Qatlib.Foundations.PureStateMath.BornBridge.relabelGate Qatlib.Foundations.PureStateMath.boolEquivFin2 U",
+    "statement_sha256": "296749321f10c5b272ebd8016bc56de014d42fbd70e8720eab40ed8268bb2866",
+    "note": "For a determinant-one one-qubit unitary, the prescribed cluster word has length four and\nequals the relabeled unitary multiplied by `mbqcQubitScalar`. See [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.QubitUniversal.universalQubitCompilation_answer": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.QubitUniversal.UniversalQubitCompilationQuan",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/QubitUniversal/UniversalQubitCompilationQuan.lean",
+    "statement": "theorem universalQubitCompilation_answer : Qatlib.Concepts.ClusterPatterns.QubitUniversal.UniversalQubitCompilation",
+    "statement_sha256": "f3fbef5d78034febe8afc5e0843d7ba72559f84b75b8343f1bdb9a713f0c3281",
+    "note": "Every one-qubit unitary is compiled by its four-step cluster word with unit-modulus\nparameters and a unit-modulus overall scalar. See [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.ResourceCompile.clusterStabilizerResource": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.ResourceCompile.ClusterStabilizerResourceQuan",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/ResourceCompile/ClusterStabilizerResourceQuan.lean",
+    "statement": "theorem clusterStabilizerResource : Qatlib.Concepts.ClusterPatterns.ResourceCompile.ClusterStabilizerResource",
+    "statement_sha256": "073a7b30e3498efa65e20507d4cda39cadbc29dba77fc3a0bf140a993e1cfb4c",
+    "note": "Ordered graph resources are normalized, have the stated stabilizer eigenvalues, and are\ncarried from the source resource to the stabilized CZ resource by the frame word. See\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.cluster_cnot_actual_branch_and_reference_channel": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.CountedClusterCNOT",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/CountedClusterCNOT.lean",
+    "statement": "theorem cluster_cnot_actual_branch_and_reference_channel : ∀ (a b : Bool) (ρ : Qatlib.Foundations.PureStateMath.Operator 4),\n  (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTActualBranchMap a b) ρ =\n      (1 / 4) •\n        (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n            Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMat)\n          ρ ∧\n    ∀ (r : ℕ) (σ : Matrix (Fin 4 × Fin r) (Fin 4 × Fin r) ℂ),\n      Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n            (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTActualBranchMap a b) σ =\n          (1 / 4) •\n            (Qatlib.Foundations.PureStateMath.TensorGate Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMat\n                  1 *\n                σ *\n              (Qatlib.Foundations.PureStateMath.TensorGate\n                  Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMat 1).conjTranspose) ∧\n        ∑ o,\n            Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n              (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTActualBranchMap o.1 o.2) σ =\n          Qatlib.Foundations.PureStateMath.TensorGate Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMat 1 *\n              σ *\n            (Qatlib.Foundations.PureStateMath.TensorGate Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMat\n                1).conjTranspose",
+    "statement_sha256": "dd9dbcc827d7f0bd187b0093d0f7986f93c4c2f94746cc4bd8fdcc471d6b3233",
+    "note": "Each corrected CNOT branch is one quarter of CNOT conjugation on both logical inputs and\narbitrary reference extensions, and summing the extended branches gives the CNOT channel.\nSee [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.cluster_cnot_actual_leaf_frame": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.CountedClusterCNOT",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/CountedClusterCNOT.lean",
+    "statement": "theorem cluster_cnot_actual_leaf_frame : ∀ (a b : Bool) (i : Fin 4) (r : Fin 16),\n  ((Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n            Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTProgram\n            (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTLeaf a b)).operator *\n        Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTInitialFrame)\n      r i =\n    if\n        r =\n          Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCZRegisterEquiv\n            ((a, b),\n              (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportOutcomeEquiv.symm i).1 ^^\n                (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportOutcomeEquiv.symm i).2,\n              (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportOutcomeEquiv.symm i).2) then\n      1 / 2\n    else 0",
+    "statement_sha256": "67454279f7c8607167456833b11c16b96bd39695e62d9363d7423f1cb1919ec1",
+    "note": "The corrected leaf composed with the input frame maps each logical basis input to the\nintended CNOT output with amplitude one half and its fixed measurement outcomes. See\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.cluster_cnot_actual_program_and_feedback_cost": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.CountedClusterCNOT",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/CountedClusterCNOT.lean",
+    "statement": "theorem cluster_cnot_actual_program_and_feedback_cost : Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeafCount\n      Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawProgram =\n    4 ∧\n  Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeafCount\n        Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTProgram =\n      4 ∧\n    (Function.Bijective fun o => Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTLeaf o.1 o.2) ∧\n      (∀ (a b : Bool),\n          (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                  Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawProgram\n                  (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawLeaf a b)).accepted =\n              true ∧\n            (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                    Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawProgram\n                    (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawLeaf a b)).queries =\n                0 ∧\n              (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                      Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawProgram\n                      (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawLeaf a b)).gates =\n                  7 ∧\n                (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                        Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawProgram\n                        (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawLeaf a b)).measurements =\n                    2 ∧\n                  (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                        Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawProgram\n                        (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawLeaf a b)).outcomes =\n                    [(2, ↑(Qatlib.Foundations.PureStateMath.boolEquivFin2 a)),\n                      (2, ↑(Qatlib.Foundations.PureStateMath.boolEquivFin2 b))]) ∧\n        (∀ (a b : Bool),\n            (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                    Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTProgram\n                    (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTLeaf a b)).accepted =\n                true ∧\n              (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                      Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTProgram\n                      (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTLeaf a b)).queries =\n                  0 ∧\n                (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                        Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTProgram\n                        (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTLeaf a b)).gates =\n                    10 ∧\n                  (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                          Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTProgram\n                          (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTLeaf a b)).measurements =\n                      2 ∧\n                    (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                          Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTProgram\n                          (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTLeaf a b)).outcomes =\n                      [(2, ↑(Qatlib.Foundations.PureStateMath.boolEquivFin2 a)),\n                        (2, ↑(Qatlib.Foundations.PureStateMath.boolEquivFin2 b))]) ∧\n          (∀ (a b : Bool),\n              Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMessage a b = [a, b] ∧\n                (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMessage a b).length = 2) ∧\n            Function.Injective fun o => Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMessage o.1 o.2",
+    "statement_sha256": "d4e9e50086ecab1015f391928d876e3499de777485924a74d0ef25fe1e5ed81c",
+    "note": "The raw and corrected CNOT programs each have four accepting, query-free branches with two\nmeasurements and injective two-bit messages, using seven and ten gates respectively. See\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.cluster_cnot_basis_action_paper": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.ClusterCnot",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/ClusterCnot.lean",
+    "statement": "theorem cluster_cnot_basis_action_paper : ∀ (x y t c : Bool),\n  Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMat\n      (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportOutcomeEquiv (x, y))\n      (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportOutcomeEquiv (t, c)) =\n    if (x, y) = (t ^^ c, c) then 1 else 0",
+    "statement_sha256": "529754f1dd0cc244715163698a7b6bc0a7fab251212b6ff4922f6711bb303988",
+    "note": "The CNOT matrix sends a basis pair `(t, c)` to `(t XOR c, c)`, so the second bit controls\nthe first. See [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.cluster_cnot_branch_and_reference_channel": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.ClusterCnot",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/ClusterCnot.lean",
+    "statement": "theorem cluster_cnot_branch_and_reference_channel : ∀ (a b : Bool) (ρ : Qatlib.Foundations.PureStateMath.Operator 4),\n  (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTActualBranchMap a b) ρ =\n      (1 / 4) •\n        (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n            Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMat)\n          ρ ∧\n    ∀ (r : ℕ) (σ : Matrix (Fin 4 × Fin r) (Fin 4 × Fin r) ℂ),\n      Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n            (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTActualBranchMap a b) σ =\n          (1 / 4) •\n            (Qatlib.Foundations.PureStateMath.TensorGate Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMat\n                  1 *\n                σ *\n              (Qatlib.Foundations.PureStateMath.TensorGate\n                  Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMat 1).conjTranspose) ∧\n        ∑ o,\n            Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n              (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTActualBranchMap o.1 o.2) σ =\n          Qatlib.Foundations.PureStateMath.TensorGate Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMat 1 *\n              σ *\n            (Qatlib.Foundations.PureStateMath.TensorGate Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMat\n                1).conjTranspose",
+    "statement_sha256": "4bd7b29dadff1e2b8ec5e18d9179e762e9d3e6401489be8ad0b744d7e063c491",
+    "note": "Each corrected CNOT branch is one quarter of CNOT conjugation, including arbitrary reference\nextensions, and summing all reference-extended branches gives the CNOT channel. See\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.cluster_cnot_control_selects_flip_paper": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.ClusterCnot",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/ClusterCnot.lean",
+    "statement": "theorem cluster_cnot_control_selects_flip_paper : ∀ (t : Bool),\n  Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMat\n        (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportOutcomeEquiv (t, false))\n        (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportOutcomeEquiv (t, false)) =\n      1 ∧\n    Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMat\n        (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportOutcomeEquiv (!t, true))\n        (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportOutcomeEquiv (t, true)) =\n      1",
+    "statement_sha256": "45b455744c559f05eb3435bce6ba9a9951f00167a21dd495fada2db42ef1e5ed",
+    "note": "The CNOT matrix preserves the target when the control is false and flips it when the control\nis true. See [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.cluster_cnot_corrected_frame_paper": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.ClusterCnot",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/ClusterCnot.lean",
+    "statement": "theorem cluster_cnot_corrected_frame_paper : ∀ (a b t c : Bool),\n  Qatlib.Foundations.PureStateMath.ApplyGate\n      (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n          Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTProgram\n          (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTLeaf a b)).operator\n      (Qatlib.Foundations.PureStateMath.BornBridge.relabelState\n        Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCZRegisterEquiv\n        (Qatlib.Foundations.PureStateMath.Ket ((t, false), false, c))) =\n    Qatlib.Foundations.PureStateMath.BornBridge.relabelState\n      Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCZRegisterEquiv fun q =>\n      if q.1 = (a, b) then 1 / 2 * Qatlib.Foundations.PureStateMath.Ket (t ^^ c, c) q.2 else 0",
+    "statement_sha256": "9b008d9d1e4cb0dd14fb70167a15f0706d32ae06c1d3c1f4af97838db8e8e182",
+    "note": "A corrected CNOT branch is supported on its measured pair and outputs the basis pair `(t XOR\nc, c)` with amplitude one half. See [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.cluster_cnot_program_and_feedback_cost_paper": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.ClusterCnot",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/ClusterCnot.lean",
+    "statement": "theorem cluster_cnot_program_and_feedback_cost_paper : Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeafCount\n      Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawProgram =\n    4 ∧\n  Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeafCount\n        Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTProgram =\n      4 ∧\n    (Function.Bijective fun o => Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTLeaf o.1 o.2) ∧\n      (∀ (a b : Bool),\n          (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                  Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawProgram\n                  (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawLeaf a b)).accepted =\n              true ∧\n            (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                    Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawProgram\n                    (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawLeaf a b)).queries =\n                0 ∧\n              (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                      Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawProgram\n                      (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawLeaf a b)).gates =\n                  7 ∧\n                (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                        Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawProgram\n                        (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawLeaf a b)).measurements =\n                    2 ∧\n                  (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                        Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawProgram\n                        (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawLeaf a b)).outcomes =\n                    [(2, ↑(Qatlib.Foundations.PureStateMath.boolEquivFin2 a)),\n                      (2, ↑(Qatlib.Foundations.PureStateMath.boolEquivFin2 b))]) ∧\n        (∀ (a b : Bool),\n            (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                    Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTProgram\n                    (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTLeaf a b)).accepted =\n                true ∧\n              (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                      Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTProgram\n                      (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTLeaf a b)).queries =\n                  0 ∧\n                (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                        Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTProgram\n                        (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTLeaf a b)).gates =\n                    10 ∧\n                  (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                          Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTProgram\n                          (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTLeaf a b)).measurements =\n                      2 ∧\n                    (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                          Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTProgram\n                          (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTLeaf a b)).outcomes =\n                      [(2, ↑(Qatlib.Foundations.PureStateMath.boolEquivFin2 a)),\n                        (2, ↑(Qatlib.Foundations.PureStateMath.boolEquivFin2 b))]) ∧\n          (∀ (a b : Bool),\n              Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMessage a b = [a, b] ∧\n                (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMessage a b).length = 2) ∧\n            Function.Injective fun o => Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTMessage o.1 o.2",
+    "statement_sha256": "363aac4672df8466e8239c37ff2dd6ae2f6dd39c44e19b75b61939ba9b8a08b1",
+    "note": "The raw and corrected CNOT programs each have four accepting, query-free branches with two\nmeasurements and injective two-bit messages, using seven and ten gates respectively. See\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.cluster_cnot_raw_byproduct_frame_paper": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.ClusterCnot",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/ClusterCnot.lean",
+    "statement": "theorem cluster_cnot_raw_byproduct_frame_paper : ∀ (a b t c : Bool),\n  Qatlib.Foundations.PureStateMath.ApplyGate\n      (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n          Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawProgram\n          (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawLeaf a b)).operator\n      (Qatlib.Foundations.PureStateMath.BornBridge.relabelState\n        Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCZRegisterEquiv\n        (Qatlib.Foundations.PureStateMath.Ket ((t, false), false, c))) =\n    Qatlib.Foundations.PureStateMath.BornBridge.relabelState\n      Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCZRegisterEquiv fun q =>\n      if q.1 = (a, b) then\n        (if (a && t) = true then -1 else 1) / 2 * Qatlib.Foundations.PureStateMath.Ket (t ^^ c ^^ b, c) q.2\n      else 0",
+    "statement_sha256": "98a73296002b1803ecf409e3be8895fd1a2474b07d9165a5a06210d9dc216aa6",
+    "note": "A raw CNOT branch is supported on its measured pair and maps `(t, c)` to `(t XOR c XOR b,\nc)` with amplitude `(-1)^(a * t) / 2`. See [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.cluster_cnot_raw_leaf_display_frame": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.CountedClusterCNOT",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/CountedClusterCNOT.lean",
+    "statement": "theorem cluster_cnot_raw_leaf_display_frame : ∀ (a b : Bool) (i : Fin 4) (r : Fin 16),\n  ((Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n            Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawProgram\n            (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawLeaf a b)).operator *\n        Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTInitialFrame)\n      r i =\n    if\n        r =\n          Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCZRegisterEquiv\n            ((a, b),\n              (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportOutcomeEquiv.symm i).1 ^^\n                  (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportOutcomeEquiv.symm i).2 ^^\n                b,\n              (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportOutcomeEquiv.symm i).2) then\n      (if (a && (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportOutcomeEquiv.symm i).1) = true then -1 else 1) / 2\n    else 0",
+    "statement_sha256": "4a7233c376d7dce4e7a881433a5d5ce46b88015880e5aad2ef754f5556d81aeb",
+    "note": "The raw leaf composed with the input frame has one supported output basis index per input,\nwith the outcome-dependent target shift and phase displayed explicitly. See\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.cluster_cnot_resource_preparation_paper": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.ClusterCnot",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/ClusterCnot.lean",
+    "statement": "theorem cluster_cnot_resource_preparation_paper : Qatlib.Concepts.Execution.WorkspaceCP.IsIsometry\n    Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTInitialFrame ∧\n  Qatlib.Concepts.AdversaryBounds.AdvDuality.observedWellFormed\n      Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTRawProgram ∧\n    Qatlib.Concepts.AdversaryBounds.AdvDuality.observedWellFormed\n      Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCNOTProgram",
+    "statement_sha256": "a8b00890bcac009f33acfc868e86e2751e0d899b68a5d913891665b9ac3e154a",
+    "note": "The CNOT input frame is an isometry, and both the raw and corrected observed programs are\nwell formed. See [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.cluster_cz_actual_reference_channel": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.CountedClusterCZ",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/CountedClusterCZ.lean",
+    "statement": "theorem cluster_cz_actual_reference_channel : ∀ (r : ℕ) (ρ : Matrix (Fin 4 × Fin r) (Fin 4 × Fin r) ℂ) (a d : Bool),\n  Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n        (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCZActualBranchMap a d) ρ =\n      (1 / 4) •\n        (Qatlib.Foundations.PureStateMath.TensorGate Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCZ 1 * ρ *\n          (Qatlib.Foundations.PureStateMath.TensorGate Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCZ\n              1).conjTranspose) ∧\n    ∑ o,\n        Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n          (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCZActualBranchMap o.1 o.2) ρ =\n      Qatlib.Foundations.PureStateMath.TensorGate Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCZ 1 * ρ *\n        (Qatlib.Foundations.PureStateMath.TensorGate Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCZ\n            1).conjTranspose",
+    "statement_sha256": "a589b436cc161c1b014dae4ac391d1172e963647437758de97f1bdb2f7f3e46b",
+    "note": "Each physical CZ branch acts on an arbitrary reference extension as one quarter of CZ\nconjugation tensored with the identity, and summing the branches gives the full unitary\nchannel. See [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.cluster_preentangled_byproduct_transport": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.CountedClusterWire",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/CountedClusterWire.lean",
+    "statement": "theorem cluster_preentangled_byproduct_transport : ∀ (a : Bool),\n  Qatlib.Concepts.ClusterPatterns.WireComposition.clusterBobXbGate a *\n            Qatlib.Concepts.ClusterPatterns.WireComposition.clusterBobZcGate a *\n          Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCZbcGate *\n        Qatlib.Concepts.ClusterPatterns.WireComposition.clusterBobXbGate a =\n      Qatlib.Concepts.ClusterPatterns.WireComposition.clusterCZbcGate ∧\n    Qatlib.Concepts.ClusterPatterns.WireComposition.clusterBobXbGate a ∈ 𝐔[Fin 8] ∧\n      Qatlib.Concepts.ClusterPatterns.WireComposition.clusterBobZcGate a ∈ 𝐔[Fin 8]",
+    "statement_sha256": "726de24cf7fe25c9ae817907340c8272e944f69ed95b453fe7362122d5c3de46",
+    "note": "The relabeled conditional corrections satisfy the controlled-Z byproduct transport identity\nand are unitary. This gives the preentangled wire correction law used in\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.cluster_two_actual_leaf_frame": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.CountedClusterWire",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/CountedClusterWire.lean",
+    "statement": "theorem cluster_two_actual_leaf_frame : ∀ (ζ ξ : ℂ) (a b : Bool) (c i : Fin 2),\n  ‖ζ‖ = 1 →\n    ‖ξ‖ = 1 →\n      ((Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoProgram ζ ξ)\n                (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoLeaf ζ ξ a b)).operator *\n            Qatlib.Concepts.QuditTeleport.TeleportCore.teleportInitialFrame)\n          (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportRegisterEquiv\n            ((a, b), Qatlib.Foundations.PureStateMath.boolEquivFin2.symm c))\n          i =\n        1 / 2 *\n          (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ ξ *\n              Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ ζ)\n            c i",
+    "statement_sha256": "fbb6ca348b4f11152be0771a30c234b4c64c23780d6e145007150d22dbfc3d97",
+    "note": "For unit-modulus phases, the selected leaf composed with the input frame has entries equal\nto one half of `clusterJ ξ * clusterJ ζ` at its recorded outcomes. This realizes two-step\nwire propagation from [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.cluster_two_actual_program_cost": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.CountedClusterWire",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/CountedClusterWire.lean",
+    "statement": "theorem cluster_two_actual_program_cost : ∀ (ζ ξ : ℂ),\n  ‖ζ‖ = 1 →\n    ‖ξ‖ = 1 →\n      Qatlib.Concepts.AdversaryBounds.AdvDuality.observedWellFormed\n          (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoProgram ζ ξ) ∧\n        Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeafCount\n              (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoProgram ζ ξ) =\n            4 ∧\n          ∀ (a b : Bool),\n            (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                    (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoProgram ζ ξ)\n                    (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoLeaf ζ ξ a b)).accepted =\n                true ∧\n              (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                      (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoProgram ζ ξ)\n                      (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoLeaf ζ ξ a b)).queries =\n                  0 ∧\n                (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                        (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoProgram ζ ξ)\n                        (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoLeaf ζ ξ a b)).gates =\n                    11 ∧\n                  (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                          (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoProgram ζ ξ)\n                          (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoLeaf ζ ξ a b)).measurements =\n                      2 ∧\n                    (Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeaf 1\n                          (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoProgram ζ ξ)\n                          (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoLeaf ζ ξ a b)).outcomes =\n                      [(2, ↑(Qatlib.Foundations.PureStateMath.boolEquivFin2 a)),\n                        (2, ↑(Qatlib.Foundations.PureStateMath.boolEquivFin2 b))]",
+    "statement_sha256": "7d21cbe3bfe93fad5595e245a627a39f9dd0564858a0fadca4f1a692351633ea",
+    "note": "For unit-modulus phases, the two-step wire program is well formed with four leaves. Each\nleaf accepts, uses eleven gates and two measurements with no queries, and records the two\noutcomes, giving explicit costs for the propagation in [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.cluster_two_actual_reference_output": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.CountedClusterWire",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/CountedClusterWire.lean",
+    "statement": "theorem cluster_two_actual_reference_output : ∀ (ζ ξ : ℂ),\n  ‖ζ‖ = 1 →\n    ‖ξ‖ = 1 →\n      ∀ (r : ℕ) (ρ : Matrix (Fin 2 × Fin r) (Fin 2 × Fin r) ℂ) (a b : Bool),\n        Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n              (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoActualBranchMap ζ ξ a b) ρ =\n            (1 / 4) •\n              (Qatlib.Foundations.PureStateMath.TensorGate\n                    (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ ξ *\n                      Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ ζ)\n                    1 *\n                  ρ *\n                (Qatlib.Foundations.PureStateMath.TensorGate\n                    (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ ξ *\n                      Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ ζ)\n                    1).conjTranspose) ∧\n          ∑ o,\n              Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n                (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoActualBranchMap ζ ξ o.1 o.2) ρ =\n            Qatlib.Foundations.PureStateMath.TensorGate\n                  (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ ξ *\n                    Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ ζ)\n                  1 *\n                ρ *\n              (Qatlib.Foundations.PureStateMath.TensorGate\n                  (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ ξ *\n                    Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ ζ)\n                  1).conjTranspose",
+    "statement_sha256": "8fd340a49f88544a58a17c9848cf1bb759abb18c7d3949a5994f361ce68618ce",
+    "note": "For unit-modulus phases and any finite reference register, each extended wire branch is one\nquarter of conjugation by the composite wire operator tensored with the reference identity.\nSumming the four branches gives the full conjugation, expressing wire propagation as in\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.cluster_wire_classical_feedback_cost": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.CountedClusterWire",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/CountedClusterWire.lean",
+    "statement": "theorem cluster_wire_classical_feedback_cost : (∀ (b : Bool), (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterWireMessage b).length = 1) ∧\n  Function.Injective Qatlib.Concepts.ClusterPatterns.WireComposition.clusterWireMessage ∧\n    (∀ (a b : Bool), (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoMessage a b).length = 2) ∧\n      (Function.Injective fun o => Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoMessage o.1 o.2) ∧\n        ∀ (ζ ξ : ℂ),\n          Function.Bijective fun o => Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoLeaf ζ ξ o.1 o.2",
+    "statement_sha256": "4f32160ead465cdffa1d5eab62d033b9a513ab38b3101c8cbecc4339e7a29ad0",
+    "note": "One-step and two-step wire messages have lengths one and two and encode their outcomes\ninjectively; the two-step outcome map also indexes all leaves bijectively. These are the\nclassical feedback counts for wire propagation in [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.wire_byproduct_law": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.WireTeleportation",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/WireTeleportation.lean",
+    "statement": "theorem wire_byproduct_law : ∀ (ζ : ℂ) (hζ : ‖ζ‖ = 1) (ρ : Qatlib.Foundations.PureStateMath.Operator 2),\n  Qatlib.Foundations.PureStateMath.IsDensityOperator ρ →\n    ∀ (b : Bool),\n      Qatlib.Concepts.AdaptiveCP.BranchTrace.instrumentProb\n            (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterWireInstrument ζ hζ) ρ b =\n          1 / 2 ∧\n        ∀\n          (h :\n            0 <\n              Qatlib.Concepts.AdaptiveCP.BranchTrace.instrumentProb\n                (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterWireInstrument ζ hζ) ρ b),\n          (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterWireInstrument ζ hζ).conditionalState ρ b h =\n            (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n                (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterJ ζ))\n              ρ",
+    "statement_sha256": "1911b71f386d89559c9071c21cf6987f9808c0d8b7f6dcf0108a0431478facb1",
+    "note": "For a density operator and a unit-modulus phase, each wire outcome has probability one half\nand its corrected conditional state is conjugation by `clusterJ ζ`. This is the\noutcome-independent propagation law of [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.wire_classical_feedback_bits": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.WireTeleportation",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/WireTeleportation.lean",
+    "statement": "theorem wire_classical_feedback_bits : (∀ (b : Bool), (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterWireMessage b).length = 1) ∧\n  Function.Injective Qatlib.Concepts.ClusterPatterns.WireComposition.clusterWireMessage ∧\n    (∀ (a b : Bool), (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoMessage a b).length = 2) ∧\n      (Function.Injective fun o => Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoMessage o.1 o.2) ∧\n        ∀ (ζ ξ : ℂ),\n          Function.Bijective fun o => Qatlib.Concepts.ClusterPatterns.WireComposition.clusterTwoLeaf ζ ξ o.1 o.2",
+    "statement_sha256": "37385434ff7e1fba18cf8d46f9f3d20f7a8e6fcc45a1b45e7542763a32e7780c",
+    "note": "One-step and two-step feedback messages encode their outcomes injectively using one and two\nbits, respectively, and two-step outcomes index all circuit leaves bijectively. These counts\ndescribe classical feedback for wire propagation in [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ClusterPatterns.WireComposition.wire_teleportation_actual": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.ClusterPatterns.WireComposition.WireTeleportation",
+    "file": "Qatlib/Concepts/Circuit/Measurement/ClusterPatterns/WireComposition/WireTeleportation.lean",
+    "statement": "theorem wire_teleportation_actual : ∀ (ζ : ℂ) (hζ : ‖ζ‖ = 1),\n  (∀ (b : Bool),\n      Qatlib.Concepts.ClusterPatterns.WireComposition.clusterWireActualBranchMap ζ b =\n        (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterWireInstrument ζ hζ).branch b) ∧\n    Qatlib.Concepts.AdversaryBounds.AdvDuality.observedWellFormed\n        (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterWireProgram ζ) ∧\n      Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeafCount\n            (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterWireProgram ζ) =\n          2 ∧\n        Function.Bijective (Qatlib.Concepts.ClusterPatterns.WireComposition.clusterWireLeaf ζ)",
+    "statement_sha256": "60ee9c714b1a72861a79c126f5a94e42b8305d8b4aced0fdf3739ce2cff996a3",
+    "note": "For a unit-modulus phase, the actual wire branches equal the abstract instrument branches,\nand the program is well formed with two leaves indexed bijectively by Boolean outcomes. This\nformalizes one-step wire propagation from [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.InstrumentCore.PatternCompile.universalActualFinalReadout_answer": {
+    "module": "Qatlib.Concepts.Information.Instruments.InstrumentCore.PatternCompile.UniversalActualFinalReadoutQuan",
+    "file": "Qatlib/Concepts/Information/Instruments/InstrumentCore/PatternCompile/UniversalActualFinalReadoutQuan.lean",
+    "statement": "theorem universalActualFinalReadout_answer : Qatlib.Concepts.InstrumentCore.PatternCompile.UniversalActualFinalReadout",
+    "statement_sha256": "f0c31ad8f893d7688d285d0000d2a7b06ba14ae93204cfc88b340cd55bf00e0a",
+    "note": "Every legal graph word satisfies the actual final-readout specification, including\nwell-formedness, exact leaf resources, and agreement of acceptance probabilities with the\nlogical circuit on density inputs [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.InstrumentCore.PatternCompile.universalKnownUnitaryGraph_answer": {
+    "module": "Qatlib.Concepts.Information.Instruments.InstrumentCore.PatternCompile.UniversalKnownUnitaryGraphQuan",
+    "file": "Qatlib/Concepts/Information/Instruments/InstrumentCore/PatternCompile/UniversalKnownUnitaryGraphQuan.lean",
+    "statement": "theorem universalKnownUnitaryGraph_answer : Qatlib.Concepts.InstrumentCore.PatternCompile.UniversalKnownUnitaryGraph",
+    "statement_sha256": "76340e404869f00ee2d31e91ff74078b77e5d883f71d9c0f062cd53ff1adcadb",
+    "note": "Every known unitary on at least one qubit satisfies the bounded graph compilation,\nreference-branch, and decoded-readout contract `UniversalKnownUnitaryGraph`\n[RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.InstrumentCore.PatternCompile.universalRawFrameReadout_answer": {
+    "module": "Qatlib.Concepts.Information.Instruments.InstrumentCore.PatternCompile.UniversalRawFrameReadoutQuan",
+    "file": "Qatlib/Concepts/Information/Instruments/InstrumentCore/PatternCompile/UniversalRawFrameReadoutQuan.lean",
+    "statement": "theorem universalRawFrameReadout_answer : Qatlib.Concepts.InstrumentCore.PatternCompile.UniversalRawFrameReadout",
+    "statement_sha256": "52de413a3788155914ccef514b4aa6671c2045195f6e541e1bcd97f572f07951",
+    "note": "Legal graph words satisfy `UniversalRawFrameReadout`, including exact raw resources, uniform\nhistory probabilities, reference-system branch formulas, and correctness of classically\ndecoded event masses [RaussendorfBriegel2000].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.LocalCircuits.LocalGateCosts.bComplexity_eq_top": {
+    "module": "Qatlib.Concepts.Execution.Machines.LocalCircuits.LocalGateCosts.Costs",
+    "file": "Qatlib/Concepts/Execution/Machines/LocalCircuits/LocalGateCosts/Costs.lean",
+    "statement": "theorem bComplexity_eq_top : ∀ (g n k : ℕ) (u v : Fin k → Fin (2 ^ n) → ℂ),\n  (∀ (b : ℕ), ¬∃ U ∈ Qatlib.Concepts.LocalCircuits.LocalGateCosts.repBy g n b, ∀ (i : Fin k), U.mulVec (u i) = v i) →\n    Qatlib.Concepts.LocalCircuits.LocalGateCosts.bComplexity g n k u v = ⊤",
+    "statement_sha256": "de00e9150af6bd4b7cb7ea08d9af4134d6fa148495fc74ebffa444da5e3f81e0",
+    "note": "The local gate complexity is infinite if no finite gate word maps `u` to `v`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.LocalCircuits.LocalGateCosts.bComplexity_le_program": {
+    "module": "Qatlib.Concepts.Execution.Machines.LocalCircuits.LocalGateCosts.Costs",
+    "file": "Qatlib/Concepts/Execution/Machines/LocalCircuits/LocalGateCosts/Costs.lean",
+    "statement": "theorem bComplexity_le_program : ∀ (g n k b : ℕ) (u v : Fin k → Fin (2 ^ n) → ℂ),\n  ∀ U ∈ Qatlib.Concepts.LocalCircuits.LocalGateCosts.repBy g n b,\n    (∀ (i : Fin k), U.mulVec (u i) = v i) → Qatlib.Concepts.LocalCircuits.LocalGateCosts.bComplexity g n k u v ≤ ↑b",
+    "statement_sha256": "91e9315f0091b20ceaa2ff77fe8a3396b6e7e6ee5bc6c80432a3e530a0bd853c",
+    "note": "Any `b`-gate matrix mapping `u` to `v` bounds their local gate complexity by `b`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.LocalCircuits.LocalGateCosts.repBy_mul": {
+    "module": "Qatlib.Concepts.Execution.Machines.LocalCircuits.LocalGateCosts.Costs",
+    "file": "Qatlib/Concepts/Execution/Machines/LocalCircuits/LocalGateCosts/Costs.lean",
+    "statement": "theorem repBy_mul : ∀ {g n b c : ℕ} {U V : Matrix (Fin (2 ^ n)) (Fin (2 ^ n)) ℂ},\n  U ∈ Qatlib.Concepts.LocalCircuits.LocalGateCosts.repBy g n b →\n    V ∈ Qatlib.Concepts.LocalCircuits.LocalGateCosts.repBy g n c →\n      U * V ∈ Qatlib.Concepts.LocalCircuits.LocalGateCosts.repBy g n (b + c)",
+    "statement_sha256": "7050a8fb21374b54a6c04c949819e2aae7160786298b41382047ab7e449e100e",
+    "note": "Multiplying matrices represented by `b` and `c` local gates yields a representation with `b\n+ c` gates.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.LocalCircuits.LocalGateCosts.zero_width_flip_infinite": {
+    "module": "Qatlib.Concepts.Execution.Machines.LocalCircuits.LocalGateCosts.Costs",
+    "file": "Qatlib/Concepts/Execution/Machines/LocalCircuits/LocalGateCosts/Costs.lean",
+    "statement": "theorem zero_width_flip_infinite : (Qatlib.Concepts.LocalCircuits.LocalGateCosts.bComplexity 0 1 1\n    (Qatlib.Concepts.LocalCircuits.LocalGateCosts.basisFrame 1 1) fun x =>\n    Qatlib.Foundations.BornMetrics.FiniteStats.ket 1) =\n  ⊤",
+    "statement_sha256": "a56e8222dd0d2b2ff98e90ce23febc7f9085ee6235b36af90a2806259ee4be1c",
+    "note": "Mapping the one-qubit zero basis state to the one basis state has infinite cost when only\nzero-width gates are allowed.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.MatrixAccess.KnownFrameSynth.euler_angles_reconstruct": {
+    "module": "Qatlib.Concepts.Linear.Access.MatrixAccess.KnownFrameSynth.KnownQubitEuler",
+    "file": "Qatlib/Concepts/Linear/Access/MatrixAccess/KnownFrameSynth/KnownQubitEuler.lean",
+    "statement": "theorem euler_angles_reconstruct : ∀ (a b : ℂ),\n  Complex.normSq a + Complex.normSq b = 1 →\n    Qatlib.Concepts.MatrixAccess.KnownFrameSynth.qubitEulerPhase (a.arg + b.arg) *\n          Qatlib.Concepts.MatrixAccess.KnownFrameSynth.qubitEulerRotation (2 * Real.arccos ‖a‖) *\n        Qatlib.Concepts.MatrixAccess.KnownFrameSynth.qubitEulerPhase (a.arg - b.arg) =\n      Matrix.of fun i j =>\n        match i, j with\n        | false, false => a\n        | false, true => b\n        | true, false => -(starRingEnd ℂ) b\n        | true, true => (starRingEnd ℂ) a",
+    "statement_sha256": "e7f1b15954a50e39201345e256e697b0c2082bdd9478b474ad2e2d9b2d0a1072",
+    "note": "Reconstructs the special unitary matrix with first row (a, b) from argument-based phase\nangles and rotation angle 2 arccos ‖a‖, assuming ‖a‖² + ‖b‖² = 1.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.MbqcFlow.PreEntanglement.interleavedCzGate_eq": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.MbqcFlow.PreEntanglement",
+    "file": "Qatlib/Concepts/Circuit/Measurement/MbqcFlow/PreEntanglement.lean",
+    "statement": "theorem interleavedCzGate_eq : ∀ {n : ℕ} (G : Qatlib.Concepts.MbqcFlow.FlowDecision.MbqcGraph n) (O : Finset (Fin n)) (r : Fin n → Fin n)\n  (lam : Fin n → Qatlib.Concepts.MbqcFlow.FlowDecision.MbqcPlane) (a : Fin n → ℝ)\n  (corr : (Fin n → Bool) → Fin n → Qatlib.Foundations.PureStateMath.Operator 2) (s : Fin n → Bool),\n  Qatlib.Concepts.MbqcFlow.PreEntanglement.interleavedCzGate G O r lam a corr s =\n    Qatlib.Concepts.MbqcFlow.FlowDecision.mbqcInterleavedGate O r lam a corr s *\n      Qatlib.Foundations.PureStateMath.BornBridge.relabelGate (Qatlib.Foundations.PureStateMath.bitVecEquiv n)\n        (Qatlib.Concepts.MbqcFlow.FlowDecision.czMatrix G.edges)",
+    "statement_sha256": "89c82967181b24dfb87391fcdb36fec79103d6ddff8c6a556fafbb7f026f457c",
+    "note": "Sequential controlled-Z insertion equals `mbqcInterleavedGate` composed with the full graph\nentangler; compare [Browne et al., Proposition 1][BrowneEtAl2007].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.MbqcFlow.PreEntanglement.patternKraus_exchange": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.MbqcFlow.PreEntanglement",
+    "file": "Qatlib/Concepts/Circuit/Measurement/MbqcFlow/PreEntanglement.lean",
+    "statement": "theorem patternKraus_exchange : ∀ {n : ℕ} (G : Qatlib.Concepts.MbqcFlow.FlowDecision.MbqcGraph n) (I O : Finset (Fin n)) (r : Fin n → Fin n)\n  (lam : Fin n → Qatlib.Concepts.MbqcFlow.FlowDecision.MbqcPlane) (a : Fin n → ℝ)\n  (corr : (Fin n → Bool) → Fin n → Qatlib.Foundations.PureStateMath.Operator 2) (s z : Fin n → Bool),\n  Qatlib.Concepts.MbqcFlow.FlowDecision.mbqcOutputFrame O z *\n        Qatlib.Concepts.MbqcFlow.PreEntanglement.interleavedCzGate G O r lam a corr s *\n      Qatlib.Concepts.MbqcFlow.FlowDecision.mbqcInputFrame I =\n    Qatlib.Concepts.MbqcFlow.FlowDecision.mbqcPatternKraus G I O r lam a corr s z",
+    "statement_sha256": "2064fddab926926c146f04940f825bdf564c372ec71f4b8dcdf8fc14b5f66179",
+    "note": "Adding the input and output frames to the sequential controlled-Z execution gives the\ncorresponding pattern Kraus operator.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.MbqcFlow.PreEntanglement.seqPatternBranch_eq": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.MbqcFlow.PreEntanglement",
+    "file": "Qatlib/Concepts/Circuit/Measurement/MbqcFlow/PreEntanglement.lean",
+    "statement": "theorem seqPatternBranch_eq : ∀ {n : ℕ} (G : Qatlib.Concepts.MbqcFlow.FlowDecision.MbqcGraph n) (I O : Finset (Fin n)) (r : Fin n → Fin n)\n  (lam : Fin n → Qatlib.Concepts.MbqcFlow.FlowDecision.MbqcPlane) (a : Fin n → ℝ)\n  (corr : (Fin n → Bool) → Fin n → Qatlib.Foundations.PureStateMath.Operator 2) (s : Fin n → Bool)\n  (ρ : Qatlib.Foundations.PureStateMath.Operator (2 ^ I.card)),\n  Qatlib.Concepts.MbqcFlow.PreEntanglement.seqPatternBranch G I O r lam a corr s ρ =\n    Qatlib.Concepts.MbqcFlow.FlowDecision.mbqcPatternBranch G I O r lam a corr s ρ",
+    "statement_sha256": "2c58da9136f776d4ac57b27e4cb5a9b3d996507fcea8b22d9cad41bf26617baa",
+    "note": "Sequential execution and the pre-entangled pattern give the same branch output operator.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.MbqcFlow.PreEntanglement.teleWire_flow_determinism": {
+    "module": "Qatlib.Concepts.Circuit.Measurement.MbqcFlow.PreEntanglement",
+    "file": "Qatlib/Concepts/Circuit/Measurement/MbqcFlow/PreEntanglement.lean",
+    "statement": "theorem teleWire_flow_determinism : ∀ (a2 : Fin 2 → ℝ),\n  Qatlib.Concepts.MbqcFlow.FlowDecision.MbqcHasFlow Qatlib.Concepts.FiniteLocc.LOCCProgram.clause1GraphHasFlow\n      Qatlib.Concepts.MbqcFlow.PreEntanglement.teleWireInput Qatlib.Concepts.FiniteLocc.LOCCProgram.clause1OutputA ∧\n    Qatlib.Concepts.MbqcFlow.FlowDecision.MbqcStronglyDeterministic\n      Qatlib.Concepts.FiniteLocc.LOCCProgram.clause1GraphHasFlow Qatlib.Concepts.MbqcFlow.PreEntanglement.teleWireInput\n      Qatlib.Concepts.FiniteLocc.LOCCProgram.clause1OutputA\n      (fun x => Qatlib.Concepts.MbqcFlow.FlowDecision.MbqcPlane.XY) a2",
+    "statement_sha256": "052217643f791d4ba5a353850829f0a4a762efdf28813e6b6a017572a1845595",
+    "note": "The teleportation graph possesses a flow and its XY pattern is strongly deterministic.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliCliffordLawsProofs.pauliWordOp_mul": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.PauliCliffordLawsProofs",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/PauliCliffordLawsProofs.lean",
+    "statement": "theorem pauliWordOp_mul : ∀ (n : ℕ) (w v : Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliWord n),\n  Qatlib.Concepts.PauliClifford.PauliAlgebra.pauliWordOp n w *\n      Qatlib.Concepts.PauliClifford.PauliAlgebra.pauliWordOp n v =\n    Complex.I ^ ZMod.val (∑ i, Qatlib.Concepts.PauliClifford.PauliAlgebra.pauliMulPhase (w i) (v i)) •\n      Qatlib.Concepts.PauliClifford.PauliAlgebra.pauliWordOp n fun i =>\n        Qatlib.Concepts.PauliClifford.PauliAlgebra.pauliMul1 (w i) (v i)",
+    "statement_sha256": "0e978c3ed8e112ca7896adb1d911428789ceef7b480aacecb1444bf4888d7d3c",
+    "note": "Multiplication of Pauli word matrices is sitewise Pauli multiplication with the global phase\nobtained by summing the local multiplication phases.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.cliffordSymplecticMap_CNOT_x": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.StabilizerDesign",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/StabilizerDesign.lean",
+    "statement": "theorem cliffordSymplecticMap_CNOT_x : ∀ {n : ℕ} (c t : Fin n) (x z : Qatlib.Concepts.PauliClifford.ExactRank.BooleanVec n) (j : Fin n),\n  (Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordSymplecticMap\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate.CNOT c t) (x, z)).1\n      j =\n    if j = c then x j else if j = t then x j + x c else x j",
+    "statement_sha256": "a974c936eac8020b7f1f118ed44ec803175dfa0da61383a4060107f10cfb279a",
+    "note": "The X-coordinate update for CNOT preserves the control coordinate and adds it to the target\ncoordinate.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.cliffordSymplecticMap_CNOT_z": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.StabilizerDesign",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/StabilizerDesign.lean",
+    "statement": "theorem cliffordSymplecticMap_CNOT_z : ∀ {n : ℕ} (c t : Fin n) (x z : Qatlib.Concepts.PauliClifford.ExactRank.BooleanVec n) (j : Fin n),\n  (Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordSymplecticMap\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate.CNOT c t) (x, z)).2\n      j =\n    if j = c then z j + z t else if j = t then z j else z j",
+    "statement_sha256": "9a341dc6767895582353698449e1ca990c3b2015223626473cad85ec508dde12",
+    "note": "The Z-coordinate update for CNOT adds the target coordinate to the control coordinate and\npreserves the target coordinate.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.symplecticVec_cliffordActionCircuit": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.StabilizerDesign",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/StabilizerDesign.lean",
+    "statement": "theorem symplecticVec_cliffordActionCircuit : ∀ {n : ℕ} (gs : Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordCircuit n),\n  (∀ g ∈ gs, Qatlib.Concepts.PauliClifford.PauliAlgebra.legalGate g) →\n    ∀ (p : Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliElem n),\n      Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.symplecticVec\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordActionCircuit gs p).word =\n        Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordSymplecticCircuit gs\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.symplecticVec p.word)",
+    "statement_sha256": "4a7cd75bb88beaa75177e9bed768cee7b8bbf58d4ed273daf64e53bb517dca4b",
+    "note": "The binary symplectic vector of a legal Clifford circuit action is given by\n`cliffordSymplecticCircuit`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.unique_stabilizerState": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.StabilizerDesign",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/StabilizerDesign.lean",
+    "statement": "theorem unique_stabilizerState : ∀ {n m : ℕ} (t : Qatlib.Concepts.PauliClifford.PauliAlgebra.Tableau n m),\n  Qatlib.Concepts.PauliClifford.PauliAlgebra.ConsistentTableau t →\n    (Qatlib.Concepts.PauliClifford.PauliAlgebra.tableauGenerators t).length = n →\n      Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.IndependentGenerators\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.tableauGenerators t) →\n        ∀ (ψ₁ ψ₂ : Qatlib.Foundations.PureStateMath.QState (Qatlib.Foundations.PureStateMath.Reg n)),\n          ψ₁ ∈ Qatlib.Concepts.PauliClifford.PauliAlgebra.codeSpace t →\n            ψ₂ ∈ Qatlib.Concepts.PauliClifford.PauliAlgebra.codeSpace t →\n              Qatlib.Foundations.PureStateMath.Normalized ψ₁ →\n                Qatlib.Foundations.PureStateMath.Normalized ψ₂ → ∃ lam, lam ≠ 0 ∧ ψ₂ = lam • ψ₁",
+    "statement_sha256": "433e1a0a51356f06dac5af0850db3433d8afd2260d21ff69c076f0c18822c573",
+    "note": "For a consistent tableau with `n` independent generators, any two normalized code states\ndiffer by a nonzero complex scalar. See [Aaronson and Gottesman, Theorem\n1][AaronsonGottesman2004].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.Uword_conj": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.PauliCliffordLawsConsumers",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/PauliCliffordLawsConsumers.lean",
+    "statement": "theorem Uword_conj : ∀ {n : ℕ} (gs : List (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate n))\n  (p : Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliElem n),\n  (∀ g ∈ gs, Qatlib.Concepts.PauliClifford.PauliAlgebra.legalGate g) →\n    Qatlib.Concepts.PauliClifford.PauliAlgebra.Uword gs * Qatlib.Concepts.PauliClifford.PauliAlgebra.op p *\n        (Qatlib.Concepts.PauliClifford.PauliAlgebra.Uword gs).conjTranspose =\n      Qatlib.Concepts.PauliClifford.PauliAlgebra.op (Qatlib.Concepts.PauliClifford.PauliAlgebra.actionWord gs p)",
+    "statement_sha256": "09425af5f08c429c3ffdd1b1fcf91d956b561c434f0e1d8fd69779961103b70f",
+    "note": "Conjugation by the matrix of a legal Clifford gate list agrees with its accumulated Pauli\naction `actionWord` [DehaeneDeMoor2003].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.consistent_run": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.CliffordStabilizerRun",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/CliffordStabilizerRun.lean",
+    "statement": "theorem consistent_run : ∀ {n k : ℕ} (gates : List (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate n)),\n  (∀ g ∈ gates, Qatlib.Concepts.PauliClifford.PauliAlgebra.legalGate g) →\n    ∀ (t : Qatlib.Concepts.PauliClifford.PauliAlgebra.Tableau n k),\n      Qatlib.Concepts.PauliClifford.PauliAlgebra.ConsistentTableau t →\n        Qatlib.Concepts.PauliClifford.PauliAlgebra.ConsistentTableau\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.run gates t)",
+    "statement_sha256": "4166c3ddd128491ddcdc40f647486a0c6ac9e6b9adb523f1b4603f1427327ace",
+    "note": "A legal Clifford run preserves tableau consistency.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.run_decode": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.CliffordStabilizer",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/CliffordStabilizer.lean",
+    "statement": "theorem run_decode : ∀ {n m : ℕ} (gs : List (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate n)),\n  (∀ g ∈ gs, Qatlib.Concepts.PauliClifford.PauliAlgebra.legalGate g) →\n    ∀ (t : Qatlib.Concepts.PauliClifford.PauliAlgebra.Tableau n m) (a : Fin m),\n      (Qatlib.Concepts.PauliClifford.PauliAlgebra.run gs t a).decode =\n        Qatlib.Concepts.PauliClifford.PauliAlgebra.actionWord gs (t a).decode",
+    "statement_sha256": "e572aabb845029104dbc5e97e2d8d14c82ef98306675c9ace1ca7c2395c02a0d",
+    "note": "Running a list of legal Clifford gates on a tableau decodes rowwise to the Pauli action of\nthe gate list.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QPrograms.MeasureProg.progBranchCp": {
+    "module": "Qatlib.Concepts.Execution.Programs.QPrograms.MeasureProg",
+    "file": "Qatlib/Concepts/Execution/Programs/QPrograms/MeasureProg.lean",
+    "statement": "theorem progBranchCp : ∀ {O : Type} [inst : Fintype O] {D : ℕ} (policy : List O → Qatlib.Concepts.AdaptiveCP.BranchTrace.Instrument O D D)\n  (os : List O),\n  Qatlib.Concepts.AdaptiveCP.BranchTrace.CompletelyPositive (Qatlib.Concepts.QPrograms.MeasureProg.progBranch policy os)",
+    "statement_sha256": "ce21388ff0a81596681af9a2a81e5e645f865a3cf77a4926e29be2a755b769ea",
+    "note": "Every history branch map is completely positive.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QPrograms.MeasureProg.progProbZeroIff": {
+    "module": "Qatlib.Concepts.Execution.Programs.QPrograms.MeasureProg",
+    "file": "Qatlib/Concepts/Execution/Programs/QPrograms/MeasureProg.lean",
+    "statement": "theorem progProbZeroIff : ∀ {O : Type} [inst : Fintype O] {D : ℕ} (policy : List O → Qatlib.Concepts.AdaptiveCP.BranchTrace.Instrument O D D)\n  {ρ : Qatlib.Foundations.PureStateMath.Operator D},\n  Matrix.PosSemidef ρ →\n    ∀ (os : List O),\n      Qatlib.Concepts.QPrograms.MeasureProg.progProb policy ρ os = 0 ↔\n        Qatlib.Concepts.QPrograms.MeasureProg.progPost policy ρ os = 0",
+    "statement_sha256": "aa6a09b4b9d430e4ad2493c6f15fe35f4306974756f258eda5266e116b1e329e",
+    "note": "A zero-weight history has the zero operator as its unnormalized branch state, and\nconversely.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QPrograms.MeasureProg.sumHistProbOne": {
+    "module": "Qatlib.Concepts.Execution.Programs.QPrograms.MeasureProg",
+    "file": "Qatlib/Concepts/Execution/Programs/QPrograms/MeasureProg.lean",
+    "statement": "theorem sumHistProbOne : ∀ {O : Type} [inst : Fintype O] {D : ℕ} (policy : List O → Qatlib.Concepts.AdaptiveCP.BranchTrace.Instrument O D D)\n  (n : ℕ) {ρ : Qatlib.Foundations.PureStateMath.Operator D},\n  Qatlib.Foundations.PureStateMath.IsDensityOperator ρ →\n    ∑ xs, Qatlib.Concepts.QPrograms.MeasureProg.histProb policy ρ n xs = 1",
+    "statement_sha256": "b39246a57c78fd8cf81bb3764a40556d2eddadd2ef43a83d787c02498ba89efc",
+    "note": "On a density operator the weights of all length-`n` histories sum to one: the Born\nnormalization of the whole program.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QPrograms.ProdDist.pairWeightEq": {
+    "module": "Qatlib.Concepts.Execution.Programs.QPrograms.ProdDist",
+    "file": "Qatlib/Concepts/Execution/Programs/QPrograms/ProdDist.lean",
+    "statement": "theorem pairWeightEq : ∀ {O₁ O₂ : Type} [inst : Fintype O₁] [inst_1 : Fintype O₂] {D₁ D₂ : ℕ}\n  (policy₁ : List O₁ → Qatlib.Concepts.AdaptiveCP.BranchTrace.Instrument O₁ D₁ D₁)\n  (policy₂ : List O₂ → Qatlib.Concepts.AdaptiveCP.BranchTrace.Instrument O₂ D₂ D₂)\n  {ρ₁ : Qatlib.Foundations.PureStateMath.Operator D₁},\n  Matrix.PosSemidef ρ₁ →\n    ∀ {ρ₂ : Qatlib.Foundations.PureStateMath.Operator D₂},\n      Matrix.PosSemidef ρ₂ →\n        ∀ (os₁ : List O₁) (os₂ : List O₂),\n          Qatlib.Concepts.QPrograms.ProdDist.pairWeight policy₁ policy₂ ρ₁ ρ₂ os₁ os₂ =\n            Qatlib.Concepts.QPrograms.MeasureProg.progProb policy₁ ρ₁ os₁ *\n              Qatlib.Concepts.QPrograms.MeasureProg.progProb policy₂ ρ₂ os₂",
+    "statement_sha256": "df8625de57e23ab2b4a97e1adc4bfb6b51402afc4635791defef4f479ecfebb2",
+    "note": "The independence bridge of disjoint copies: the joint weight of two program histories on a\nproduct input is the product of the individual program weights, on positive semidefinite\ninputs.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QPrograms.QueryBilling.expQLeWorst": {
+    "module": "Qatlib.Concepts.Execution.Programs.QPrograms.QueryBilling",
+    "file": "Qatlib/Concepts/Execution/Programs/QPrograms/QueryBilling.lean",
+    "statement": "theorem expQLeWorst : ∀ {O : Type} [inst : Fintype O] {D : ℕ} (policy : List O → Qatlib.Concepts.AdaptiveCP.BranchTrace.Instrument O D D)\n  {ρ : Qatlib.Foundations.PureStateMath.Operator D},\n  Qatlib.Foundations.PureStateMath.IsDensityOperator ρ →\n    ∀ (cost : List O → ℕ) (n : ℕ),\n      Qatlib.Concepts.QPrograms.QueryBilling.expQ policy ρ cost n ≤\n        ↑(Qatlib.Concepts.QPrograms.QueryBilling.worstQ cost n)",
+    "statement_sha256": "84555d4adc3bc1377fc0fbe1935f3966ed66046f08fc310b237bf7a9ed94424c",
+    "note": "On a density input the expected query bill is at most the worst-case bill: every history\nweight lies in `[0, 1]` and rescales its trajectory bill, and zero-weight trajectories\ncontribute nothing.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QtmSimulation.Phi3Compilation.qtmCellPhi3Compilation": {
+    "module": "Qatlib.Concepts.Execution.Machines.QtmSimulation.Phi3Compilation.QtmCellPhi3CompilationQuan",
+    "file": "Qatlib/Concepts/Execution/Machines/QtmSimulation/Phi3Compilation/QtmCellPhi3CompilationQuan.lean",
+    "statement": "theorem qtmCellPhi3Compilation : Qatlib.Concepts.QtmSimulation.Phi3Compilation.QtmCellPhi3Compilation",
+    "statement_sha256": "7b3ebe5efe018b83e1e885b5f5aa4b26453f0ef165fe26e7d10f8d6a2dafb9ec",
+    "note": "Establish the zero-query Φ3 compilation contract for repeated QTM window rounds, including\nthe explicit gate-list bound and equality on all encoded states. This supplies the local\ncompilation component associated with [Yao, Theorem 2][Yao1993].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.UnbiasedBases.ThreeBasis.CSD.SolovayKitaev.norm_groupCommutator_sub_le": {
+    "module": "Qatlib.Concepts.Information.States.UnbiasedBases.ThreeBasis.SolovayKitaevStep",
+    "file": "Qatlib/Concepts/Information/States/UnbiasedBases/ThreeBasis/SolovayKitaevStep.lean",
+    "statement": "theorem norm_groupCommutator_sub_le : ∀ {E : Type u_1} [inst : NormedRing E] [inst_1 : StarRing E] [CStarRing E] {V W V' W' : E},\n  V ∈ unitary E →\n    W ∈ unitary E →\n      V' ∈ unitary E →\n        W' ∈ unitary E →\n          ∀ {a δ : ℝ},\n            ‖V - 1‖ ≤ a →\n              ‖W - 1‖ ≤ a →\n                ‖V' - 1‖ ≤ a →\n                  ‖W' - 1‖ ≤ a →\n                    ‖V - V'‖ ≤ δ →\n                      ‖W - W'‖ ≤ δ → ‖V * W * star V * star W - V' * W' * star V' * star W'‖ ≤ 4 * a * δ * (1 + a)",
+    "statement_sha256": "7ef6abc9dbb59b5be266ef222fa0c2e6790eeb5f2e0d953f1c0a5ee2908cc9cb",
+    "note": "If four unitary factors are within `a` of the identity and corresponding factors differ by\nat most `δ`, their group commutators differ by at most `4 * a * δ * (1 + a)`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.UnbiasedBases.ThreeBasis.MiddleWindowFixedWord.htc_segment_approximation_ancilla_and_length": {
+    "module": "Qatlib.Concepts.Information.States.UnbiasedBases.ThreeBasis.MiddleWindowFixedWord",
+    "file": "Qatlib/Concepts/Information/States/UnbiasedBases/ThreeBasis/MiddleWindowFixedWord.lean",
+    "statement": "theorem htc_segment_approximation_ancilla_and_length : ∀ (w : ℕ) (a c : Fin w) (e : ℕ) (neg : Bool) (k : ℕ),\n  4 ≤ e →\n    1 ≤ k →\n      (∀ g ∈ Qatlib.Concepts.UnbiasedBases.ThreeBasis.MiddleWindowFixedWord.htcWord w a c e neg k,\n          Qatlib.Concepts.UnbiasedBases.ThreeBasis.MiddleWindowFixedWord.isHTC g) ∧\n        Qatlib.Concepts.GateVocabulary.LocalReflectionGates.reflectionLegal\n            (Qatlib.Concepts.UnbiasedBases.ThreeBasis.MiddleWindowFixedWord.htcWord w a c e neg k) ∧\n          Qatlib.Foundations.QueryWordCore.Circuit.QueryCount\n                (Qatlib.Concepts.GateVocabulary.LocalReflectionGates.reflectionCompile\n                  (Qatlib.Concepts.UnbiasedBases.ThreeBasis.MiddleWindowFixedWord.htcWord w a c e neg k)) =\n              0 ∧\n            Qatlib.Concepts.MatrixAccess.RitzPipeline.approxUpToPhase\n                (Qatlib.Concepts.GateVocabulary.LocalReflectionGates.reflectionProgramMatrix\n                    (Qatlib.Concepts.UnbiasedBases.ThreeBasis.MiddleWindowFixedWord.htcWord w a c e neg k) *\n                  Qatlib.Concepts.MatrixAccess.RitzPipeline.cleanEmbed w (w + 1))\n                (Qatlib.Concepts.MatrixAccess.RitzPipeline.cleanEmbed w (w + 1) *\n                  Qatlib.Concepts.PhaseErrorBound.PhaseErrorSum.localGateMatrix\n                    (Qatlib.Concepts.PhaseErrorBound.PhaseErrorSum.LocalQFTGate.cp a c e neg))\n                (Qatlib.Concepts.MatrixAccess.RitzPipeline.tolerance k) ∧\n              Qatlib.Concepts.MatrixAccess.RitzPipeline.ancillaRestored w\n                  (Qatlib.Concepts.GateVocabulary.LocalReflectionGates.reflectionProgramMatrix\n                      (Qatlib.Concepts.UnbiasedBases.ThreeBasis.MiddleWindowFixedWord.htcWord w a c e neg k) *\n                    Qatlib.Concepts.MatrixAccess.RitzPipeline.cleanEmbed w (w + 1))\n                  (Qatlib.Concepts.MatrixAccess.RitzPipeline.tolerance k) ∧\n                (Qatlib.Concepts.UnbiasedBases.ThreeBasis.MiddleWindowFixedWord.htcWord w a c e neg k).length ≤\n                  (210 + 112 * Qatlib.Concepts.UnbiasedBases.ThreeBasis.MiddleWindowFixedWord.htCoefficient) *\n                    Qatlib.Concepts.MatrixAccess.RitzPipeline.requestSize w\n                        (Qatlib.Concepts.PhaseErrorBound.PhaseErrorSum.LocalQFTGate.cp a c e neg) k ^\n                      4",
+    "statement_sha256": "c8534f8d2a8dbb5f09b8ffb48b9a4465a212bfba71e235512e5620d3586a10e3",
+    "note": "The H, T, and CNOT synthesis word satisfies the gate restriction, legality, zero-query,\napproximation, ancilla restoration, and explicit quartic length guarantees.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.UnbiasedBases.ThreeBasis.QuantumInfo.SU2.exists_commutator_of_det_one": {
+    "module": "Qatlib.Concepts.Information.States.UnbiasedBases.ThreeBasis.CommutatorDecomposition",
+    "file": "Qatlib/Concepts/Information/States/UnbiasedBases/ThreeBasis/CommutatorDecomposition.lean",
+    "statement": "theorem exists_commutator_of_det_one : ∀ {U : Matrix (Fin 2) (Fin 2) ℂ},\n  U ∈ unitary (Matrix (Fin 2) (Fin 2) ℂ) →\n    U.det = 1 →\n      ∃ V W,\n        V ∈ unitary (Matrix (Fin 2) (Fin 2) ℂ) ∧\n          W ∈ unitary (Matrix (Fin 2) (Fin 2) ℂ) ∧\n            V.det = 1 ∧ W.det = 1 ∧ U = V * W * star V * star W ∧ ‖V - 1‖ ≤ √2 * √‖U - 1‖ ∧ ‖W - 1‖ ≤ √2 * √‖U - 1‖",
+    "statement_sha256": "79327fb486aa828ff92e3186517e2ee990741dc2164ccd0d97bd3f128aae74f1",
+    "note": "Every determinant-one unitary matrix of size two is exactly `V * W * star V * star W` for\ndeterminant-one unitary V and W, each within √2 times the square root of the target's\ndistance from the identity. This gives the SU(2) balanced commutator construction used in\n[DawsonNielsen2006].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.UnbiasedBases.ThreeBasis.QuantumInfo.SU2.exists_word_approx_polylog": {
+    "module": "Qatlib.Concepts.Information.States.UnbiasedBases.ThreeBasis.SolovayKitaevCount",
+    "file": "Qatlib/Concepts/Information/States/UnbiasedBases/ThreeBasis/SolovayKitaevCount.lean",
+    "statement": "theorem exists_word_approx_polylog : ∃ K e,\n  0 < K ∧\n    0 < e ∧\n      ∀ (ε : ℝ),\n        0 < ε →\n          ε ≤ e →\n            ∀ U ∈ Qatlib.Concepts.UnbiasedBases.ThreeBasis.su2Set,\n              ∃ u,\n                ‖U - Qatlib.Concepts.UnbiasedBases.ThreeBasis.QuantumInfo.SU2.ctEval u‖ ≤ ε ∧\n                  ↑u.length ≤ K * Real.log ε⁻¹ ^ Qatlib.Concepts.UnbiasedBases.ThreeBasis.QuantumInfo.SU2.skExponent",
+    "statement_sha256": "a3d3f4fb69b58385749ebddfb1cc81cfb5f0d0cd43691d1795c61edf9fb27c3d",
+    "note": "There are positive constants `K` and `e` such that every `U ∈ su2Set` and `0 < ε ≤ e`\npossess a Clifford–T word with error at most `ε` and length at most `K * (log ε⁻¹) ^\nskExponent`, as in [DawsonNielsen2006].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.UniformBqp.Phi3Compile.finiteBasisPhi3Padding": {
+    "module": "Qatlib.Concepts.Query.Classes.UniformBqp.Phi3Compile.FiniteBasisPhi3PaddingQuan",
+    "file": "Qatlib/Concepts/Query/Classes/UniformBqp/Phi3Compile/FiniteBasisPhi3PaddingQuan.lean",
+    "statement": "theorem finiteBasisPhi3Padding : Qatlib.Concepts.UniformBqp.Phi3Compile.FiniteBasisPhi3Padding",
+    "statement_sha256": "ff77a9e00c76fa42bd0c78ca2882fbe4afde1babcd28d4014aa795d562d27207",
+    "note": "Finite basis encoding, unitary padding, and exact Phi3 synthesis satisfy\n`FiniteBasisPhi3Padding`, including preservation of normalized embedded states and the\nstated word-length budget [Yao1993].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.UniformBqp.Phi3Compile.qtmPhi3WindowSimulation": {
+    "module": "Qatlib.Concepts.Query.Classes.UniformBqp.Phi3Compile.QtmPhi3WindowSimulationQuan",
+    "file": "Qatlib/Concepts/Query/Classes/UniformBqp/Phi3Compile/QtmPhi3WindowSimulationQuan.lean",
+    "statement": "theorem qtmPhi3WindowSimulation : Qatlib.Concepts.UniformBqp.Phi3Compile.QtmPhi3WindowSimulation",
+    "statement_sha256": "09d966e9e52f39513e6cc14dbfef889bb430b8cf10b0a46dd0d45043e3bcf541",
+    "note": "Every finite local QTM with the stated cell-code capacity and positive input and time bounds\nhas the exact bounded Phi3 window simulation specified by `QtmPhi3WindowSimulation`\n[Yao1993].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.BornMetrics.FiniteStats.vPrefix_mono": {
+    "module": "Qatlib.Foundations.Information.Statistics.BornMetrics.FiniteStats.MetricCore",
+    "file": "Qatlib/Foundations/Information/Statistics/BornMetrics/FiniteStats/MetricCore.lean",
+    "statement": "theorem vPrefix_mono : ∀ {n l L : ℕ} (hl : l ≤ n),\n  l ≤ L →\n    ∀ (hLn : L ≤ n) (u v : Fin (2 ^ n) → ℂ),\n      Qatlib.Foundations.BornMetrics.FiniteStats.vPrefix n l hl u v ≤\n        Qatlib.Foundations.BornMetrics.FiniteStats.vPrefix n L hLn u v",
+    "statement_sha256": "c23db93f778b9e431b33d997142ec641c3b53c3fbb95d94f2e2a915b3ac2461f",
+    "note": "Measurement distance on a shorter prefix is at most measurement distance on a longer prefix;\nsee [Knill, Lemma 2.1][Knill1995].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.StandardDefs.WindowSim.gUnitExistence": {
+    "module": "Qatlib.Foundations.Execution.Machines.StandardDefs.WindowSim.GUnitExistenceQuan",
+    "file": "Qatlib/Foundations/Execution/Machines/StandardDefs/WindowSim/GUnitExistenceQuan.lean",
+    "statement": "theorem gUnitExistence : Qatlib.Foundations.StandardDefs.WindowSim.GUnitExistence",
+    "statement_sha256": "daadff95ebc766f0840086347ae83649ade68217cc548e26abcba181f60e15f6",
+    "note": "For every finite local QTM, there exists a unitary three-cell window matrix satisfying\n`GUnitFixesH` and `GUnitSteps`, giving the G-unit existence conclusion of [Yao, Lemma\n2][Yao1993].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.StandardDefs.WindowSim.oneRoundWindowSimulation": {
+    "module": "Qatlib.Foundations.Execution.Machines.StandardDefs.WindowSim.OneRoundWindowSimulationQuan",
+    "file": "Qatlib/Foundations/Execution/Machines/StandardDefs/WindowSim/OneRoundWindowSimulationQuan.lean",
+    "statement": "theorem oneRoundWindowSimulation : Qatlib.Foundations.StandardDefs.WindowSim.OneRoundWindowSimulation",
+    "statement_sha256": "b60a4b4259115d5efc6a03cf7e6f8277e098927097d8856f9878581afd0e168d",
+    "note": "Every local machine and gate satisfying `GUnitFixesH` and `GUnitSteps` satisfy the one-round\nwindow simulation contract. See [Yao1993].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.StandardDefs.WindowSim.theorem2QtmCircuitSimulation": {
+    "module": "Qatlib.Foundations.Execution.Machines.StandardDefs.WindowSim.Theorem2QtmCircuitSimulationQuan",
+    "file": "Qatlib/Foundations/Execution/Machines/StandardDefs/WindowSim/Theorem2QtmCircuitSimulationQuan.lean",
+    "statement": "theorem theorem2QtmCircuitSimulation : Qatlib.Foundations.StandardDefs.WindowSim.Theorem2QtmCircuitSimulation",
+    "statement_sha256": "f8ddb3eec7866404b543d7aaaa1a8745cc4f7aa136e5ea5b76be03e44b54b465",
+    "note": "For positive input length `n ≤ t`, a unitary circuit with no queries and at most `2 * t * t`\ngates simulates `t` machine steps from every initialized input and matches encoded\nconfiguration Born probabilities. See [Yao1993].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.diag_zero_construction": {
+    "module": "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.GeneralDecomposition",
+    "file": "Qatlib/Papers/SolovayKitaev05/MainResults/HermitianDecomposition/GeneralDecomposition.lean",
+    "statement": "theorem diag_zero_construction : ∀ {d : ℕ} [inst : NeZero d] (A : Matrix (ZMod d) (ZMod d) ℂ),\n  A.IsHermitian → (∀ (i : ZMod d), A i i = 0) → ∃ F G, F.IsHermitian ∧ G.IsHermitian ∧ F * G - G * F = Complex.I • A",
+    "statement_sha256": "134c4abeea3f1cfb0786d8c2e1768c14b5e15925bd9d49dcad85e412263cfabf",
+    "note": "Every Hermitian matrix with zero diagonal is, after multiplication by `I`, a commutator of\ntwo Hermitian matrices.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.exists_hermitian_commutator_of_trace_zero": {
+    "module": "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.GeneralDecomposition",
+    "file": "Qatlib/Papers/SolovayKitaev05/MainResults/HermitianDecomposition/GeneralDecomposition.lean",
+    "statement": "theorem exists_hermitian_commutator_of_trace_zero : ∀ {d : ℕ} [inst : NeZero d] (H : Matrix (ZMod d) (ZMod d) ℂ),\n  H.IsHermitian → H.trace = 0 → ∃ F G, F.IsHermitian ∧ G.IsHermitian ∧ F * G - G * F = Complex.I • H",
+    "statement_sha256": "aeab4e895e748910bbf61a6840642915e87b4d907dde5287391173c1f29479f7",
+    "note": "Every trace-zero Hermitian matrix on `ZMod d` is, after multiplication by `I`, a commutator\nof two Hermitian matrices, giving the algebraic decomposition used in [DawsonNielsen2006].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.fourierMat_entry_norm": {
+    "module": "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.GeneralDecomposition",
+    "file": "Qatlib/Papers/SolovayKitaev05/MainResults/HermitianDecomposition/GeneralDecomposition.lean",
+    "statement": "theorem fourierMat_entry_norm : ∀ {d : ℕ} [inst : NeZero d] (i j : ZMod d),\n  ‖Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.fourierMat i j‖ = 1",
+    "statement_sha256": "ae42cef8ff390aa742602958d87b1b196bfd68820ea3fb82ea0cf1203790ef94",
+    "note": "Every entry of the unnormalized Fourier matrix has complex norm one.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.fourierMat_orth": {
+    "module": "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.GeneralDecomposition",
+    "file": "Qatlib/Papers/SolovayKitaev05/MainResults/HermitianDecomposition/GeneralDecomposition.lean",
+    "statement": "theorem fourierMat_orth : ∀ {d : ℕ} [inst : NeZero d],\n  Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.fourierMat.conjTranspose *\n      Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.fourierMat =\n    ↑d • 1",
+    "statement_sha256": "ef8d7fc6a7e56a24bdf43536cb9ab952dd8b1443e93bd7f174b493a5d2013452",
+    "note": "The conjugate transpose of the unnormalized Fourier matrix multiplied by the matrix equals\n`d` times the identity.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.fourierMat_orth'": {
+    "module": "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.GeneralDecomposition",
+    "file": "Qatlib/Papers/SolovayKitaev05/MainResults/HermitianDecomposition/GeneralDecomposition.lean",
+    "statement": "theorem fourierMat_orth' : ∀ {d : ℕ} [inst : NeZero d],\n  Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.fourierMat *\n      Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.fourierMat.conjTranspose =\n    ↑d • 1",
+    "statement_sha256": "df4e4765c841175073c30b61221b0fe4cf25349a9abc9e317e6467c127aeeed2",
+    "note": "The unnormalized Fourier matrix multiplied by its conjugate transpose equals `d` times the\nidentity.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.fourier_diag_conj": {
+    "module": "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.GeneralDecomposition",
+    "file": "Qatlib/Papers/SolovayKitaev05/MainResults/HermitianDecomposition/GeneralDecomposition.lean",
+    "statement": "theorem fourier_diag_conj : ∀ {d : ℕ} [inst : NeZero d] (lam : ZMod d → ℝ) (i : ZMod d),\n  ((Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.fourierMat * Matrix.diagonal fun j => ↑(lam j)) *\n        Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.fourierMat.conjTranspose)\n      i i =\n    ∑ j, ↑(lam j)",
+    "statement_sha256": "bafc560077bb11f646c8ade26009f840c2426ed2985df488976a206917eff492",
+    "note": "Every diagonal entry of the Fourier conjugation of a real diagonal matrix equals the sum of\nits diagonal values.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.gval_star": {
+    "module": "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.GeneralDecomposition",
+    "file": "Qatlib/Papers/SolovayKitaev05/MainResults/HermitianDecomposition/GeneralDecomposition.lean",
+    "statement": "theorem gval_star : ∀ {d : ℕ} (k : ZMod d),\n  star ↑(Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.gval k) =\n    ↑(Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.gval k)",
+    "statement_sha256": "5b0c0f8fc9129766dbfbff8bbccc295efeaba656ec39fbe849633a8cca51ded4",
+    "note": "The complex cast of `gval k` is fixed by complex conjugation.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.gval_sub_ne_zero": {
+    "module": "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.GeneralDecomposition",
+    "file": "Qatlib/Papers/SolovayKitaev05/MainResults/HermitianDecomposition/GeneralDecomposition.lean",
+    "statement": "theorem gval_sub_ne_zero : ∀ {d : ℕ} [NeZero d] {i j : ZMod d},\n  i ≠ j →\n    ↑(Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.gval j) -\n        ↑(Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.gval i) ≠\n      0",
+    "statement_sha256": "d8fb22fe041c3e46e5afe555676cd8b0bdc8d230d03a190c651fab485518e260",
+    "note": "Distinct residue labels have distinct complex casts of their `gval` values.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.mul_conj_entry": {
+    "module": "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.GeneralDecomposition",
+    "file": "Qatlib/Papers/SolovayKitaev05/MainResults/HermitianDecomposition/GeneralDecomposition.lean",
+    "statement": "theorem mul_conj_entry : ∀ {d : ℕ} [inst : NeZero d] (i j : ZMod d),\n  Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.fourierMat i j *\n      star (Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.fourierMat i j) =\n    1",
+    "statement_sha256": "a045a0f2a82b5a77de2ecbd0ea4a732d1b5f856baa17e21973bcf6d1d885ad73",
+    "note": "Each Fourier matrix entry multiplied by its complex conjugate equals one.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.stdAddChar_conj": {
+    "module": "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.GeneralDecomposition",
+    "file": "Qatlib/Papers/SolovayKitaev05/MainResults/HermitianDecomposition/GeneralDecomposition.lean",
+    "statement": "theorem stdAddChar_conj : ∀ {d : ℕ} [inst : NeZero d] (a : ZMod d), (starRingEnd ℂ) (ZMod.stdAddChar a) = ZMod.stdAddChar (-a)",
+    "statement_sha256": "e2d9536a1e302532c6fc1068a595b50084f631c1d818debebbb37061c01963f9",
+    "note": "Complex conjugation of the standard additive character at `a` equals its value at `-a`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.matrix_exp_reflection": {
+    "module": "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.SourceSparseDilation",
+    "file": "Qatlib/Papers/SparseUnitary09/MainResults/Dilation/SourceSparseDilation.lean",
+    "statement": "theorem matrix_exp_reflection : ∀ {κ : Type u_2} [inst : Fintype κ] [inst_1 : DecidableEq κ] (S : Matrix κ κ ℂ),\n  S * S = 1 → ∀ (t : ℂ), NormedSpace.exp (t • S) = Complex.cosh t • 1 + Complex.sinh t • S",
+    "statement_sha256": "af9a73993500865143d3b143d4f8e0c56436e58f5dfcdfb6e36d57da492addb5",
+    "note": "For an involution `S` (`S² = 1`), `exp(t·S) = cosh t·1 + sinh t·S`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.sparse_unitary_dilation_main": {
+    "module": "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.SourceSparseDilation",
+    "file": "Qatlib/Papers/SparseUnitary09/MainResults/Dilation/SourceSparseDilation.lean",
+    "statement": "theorem sparse_unitary_dilation_main : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] [Nonempty ι],\n  ∀ U ∈ 𝐔[ι],\n    (Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U).IsHermitian ∧\n      Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U *\n            Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U =\n          1 ∧\n        ‖Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U‖ = 1 ∧\n          (∀ (θ : ℝ),\n              NormedSpace.exp\n                  ((Complex.I * -↑θ) • Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U) =\n                ↑(Real.cos θ) • 1 -\n                  (Complex.I * ↑(Real.sin θ)) • Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U) ∧\n            NormedSpace.exp\n                  ((Complex.I * -↑(Real.pi / 2)) •\n                    Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U) =\n                -Complex.I • Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U ∧\n              ∀ (ψ : ι → ℂ),\n                (NormedSpace.exp\n                        ((Complex.I * -↑(Real.pi / 2)) •\n                          Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U)).mulVec\n                    (Qatlib.Papers.SparseUnitary09.MainResults.Dilation.anc1 ψ) =\n                  -Complex.I • Qatlib.Papers.SparseUnitary09.MainResults.Dilation.anc0 (U.mulVec ψ)",
+    "statement_sha256": "66f0fc189d30c3a7453912c6979ff8d5806469cb1809ff6f5e1b0b239f5ebd56",
+    "note": "Paper arXiv:0904.2211v2, Section I, p. 1 (main construction). For every finite\nunitary `U`: the dilation `H = [[0,U],[U†,0]]` is Hermitian, satisfies `H² = 1` and\n`‖H‖ = 1`, its evolution obeys Eq.(2), Eq.(3), and — the implementation reduction of\nEq.(4) — evolving any ancilla-`|1⟩` input `|1⟩|ψ⟩` for time `π/2` produces\n`−i|0⟩(U|ψ⟩)`.\n\nThe paper's efficiency clause (\"`poly(log N, d, ‖Ht‖, 1/ε)` gates\") is the standard\nsparse-Hamiltonian-simulation cost of `H` for time `π/2` ([1,3] of the paper, reused\nat the concept layer, e.g. `Qatlib.Concepts.LcuQsvtApprox.SparseWalkFrame`),\nplus the single initial NOT gate on the ancilla; the dilation is `d`-sparse whenever\n`U` is `d`-sparse per row/column, since its rows are `U`- or `U†`-rows.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation_exp": {
+    "module": "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.SourceSparseDilation",
+    "file": "Qatlib/Papers/SparseUnitary09/MainResults/Dilation/SourceSparseDilation.lean",
+    "statement": "theorem unitaryDilation_exp : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι],\n  ∀ U ∈ 𝐔[ι],\n    ∀ (θ : ℝ),\n      NormedSpace.exp ((Complex.I * -↑θ) • Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U) =\n        ↑(Real.cos θ) • 1 -\n          (Complex.I * ↑(Real.sin θ)) • Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U",
+    "statement_sha256": "938a8380530df54e728f804f727b4160c40c5624bc00e8161744d920cfa3868c",
+    "note": "Paper arXiv:0904.2211v2, Eq.(2), p. 1: `e^{−iθH} = cos θ·1 − i·sin θ·H`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation_exp_pi_half": {
+    "module": "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.SourceSparseDilation",
+    "file": "Qatlib/Papers/SparseUnitary09/MainResults/Dilation/SourceSparseDilation.lean",
+    "statement": "theorem unitaryDilation_exp_pi_half : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι],\n  ∀ U ∈ 𝐔[ι],\n    NormedSpace.exp\n        ((Complex.I * -↑(Real.pi / 2)) • Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U) =\n      -Complex.I • Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U",
+    "statement_sha256": "099741eff22592a55ba84913ab2b95fb27dfd0854525007de575cb211d225179",
+    "note": "Paper arXiv:0904.2211v2, Eq.(3), p. 1: `e^{−i(π/2)H} = −i·H`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation_isHermitian": {
+    "module": "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.SourceSparseDilation",
+    "file": "Qatlib/Papers/SparseUnitary09/MainResults/Dilation/SourceSparseDilation.lean",
+    "statement": "theorem unitaryDilation_isHermitian : ∀ {ι : Type u_2} [_scopeInst0 : Fintype ι] [_scopeInst1 : DecidableEq ι] (U : Matrix ι ι ℂ),\n  (Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U).IsHermitian",
+    "statement_sha256": "ab337000144a0649ef4b7eb413495abe00baa691dc5ba3dc040b0fce23f0d9a7",
+    "note": "Paper arXiv:0904.2211v2, p. 1: `H` is Hermitian (`H = H†`), for any `U`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation_mulVec_anc1": {
+    "module": "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.SourceSparseDilation",
+    "file": "Qatlib/Papers/SparseUnitary09/MainResults/Dilation/SourceSparseDilation.lean",
+    "statement": "theorem unitaryDilation_mulVec_anc1 : ∀ {ι : Type u_3} [_scopeInst0 : Fintype ι] [_scopeInst1 : DecidableEq ι] (U : Matrix ι ι ℂ) (ψ : ι → ℂ),\n  (Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U).mulVec\n      (Qatlib.Papers.SparseUnitary09.MainResults.Dilation.anc1 ψ) =\n    Qatlib.Papers.SparseUnitary09.MainResults.Dilation.anc0 (U.mulVec ψ)",
+    "statement_sha256": "8a2b848e57fe8aa7687a305414c565be5e02a4544f76b81dd9ddf5e218ee0b3f",
+    "note": "`H·(|1⟩|ψ⟩) = |0⟩(U|ψ⟩)` for the dilation `H`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation_mul_self": {
+    "module": "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.SourceSparseDilation",
+    "file": "Qatlib/Papers/SparseUnitary09/MainResults/Dilation/SourceSparseDilation.lean",
+    "statement": "theorem unitaryDilation_mul_self : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι],\n  ∀ U ∈ 𝐔[ι],\n    Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U *\n        Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U =\n      1",
+    "statement_sha256": "99844403f12ca665e5647eb789c8710bb6c992a872135282a28e8084c5f3e1b5",
+    "note": "Paper arXiv:0904.2211v2, p. 1: `H² = 1` when `U` is unitary.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation_norm_eq_one": {
+    "module": "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.SourceSparseDilation",
+    "file": "Qatlib/Papers/SparseUnitary09/MainResults/Dilation/SourceSparseDilation.lean",
+    "statement": "theorem unitaryDilation_norm_eq_one : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] [Nonempty ι],\n  ∀ U ∈ 𝐔[ι], ‖Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U‖ = 1",
+    "statement_sha256": "9f330ddeb1edf26dce0a56ff7d6732ba731c6005f6c7982236d4cf61ca838a68",
+    "note": "Paper arXiv:0904.2211v2, p. 1: `‖H‖ = 1` when `U` is unitary and `N ≥ 1`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation_phase_kickback": {
+    "module": "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.SourceSparseDilation",
+    "file": "Qatlib/Papers/SparseUnitary09/MainResults/Dilation/SourceSparseDilation.lean",
+    "statement": "theorem unitaryDilation_phase_kickback : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι],\n  ∀ U ∈ 𝐔[ι],\n    ∀ (ψ : ι → ℂ),\n      (NormedSpace.exp\n              ((Complex.I * -↑(Real.pi / 2)) •\n                Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U)).mulVec\n          (Qatlib.Papers.SparseUnitary09.MainResults.Dilation.anc1 ψ) =\n        -Complex.I • Qatlib.Papers.SparseUnitary09.MainResults.Dilation.anc0 (U.mulVec ψ)",
+    "statement_sha256": "5f681e7211754746db65b43a8420cc19c84d49ed693e02069cdc23cf913b414d",
+    "note": "Paper arXiv:0904.2211v2, Eq.(4), p. 1: `e^{−iHπ/2}|1⟩|ψ⟩ = −i|0⟩U|ψ⟩`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitary_dilation_evolution_implements_with_ancilla_flip": {
+    "module": "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.SourceSparseDilation",
+    "file": "Qatlib/Papers/SparseUnitary09/MainResults/Dilation/SourceSparseDilation.lean",
+    "statement": "theorem unitary_dilation_evolution_implements_with_ancilla_flip : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι],\n  ∀ U ∈ 𝐔[ι],\n    ∀ (ψ : ι → ℂ),\n      ∃ φ,\n        φ = -Complex.I ∧\n          (NormedSpace.exp\n                  ((Complex.I * -↑(Real.pi / 2)) •\n                    Qatlib.Papers.SparseUnitary09.MainResults.Dilation.unitaryDilation U)).mulVec\n              (Qatlib.Papers.SparseUnitary09.MainResults.Dilation.anc1 ψ) =\n            φ • Qatlib.Papers.SparseUnitary09.MainResults.Dilation.anc0 (U.mulVec ψ)",
+    "statement_sha256": "ad30e9018c95fd98e007efc76c9363df11220857bc2be9ec098045be1d248300",
+    "note": "Paper arXiv:0904.2211v2, Section I, p. 1: the phase-kickback reduction implements\n`U` (up to the global phase `−i`) on the ancilla-`|1⟩` sector. This is the formal\n\"sparse unitary is efficiently implementable\" step: evolve under the sparse\nHamiltonian `H` for time `π/2`, then the ancilla carries `|1⟩ → |0⟩`. The gate cost is\nexactly that of the time-`π/2` simulation of `H` plus one NOT gate.",
+    "note_source": "docstring"
+  }
+}

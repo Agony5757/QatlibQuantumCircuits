@@ -1,0 +1,30 @@
+{
+  "Qatlib.Papers.MeasureOnly00.TeleportBound.Clause1Endpoint.correctionUnitary": {
+    "note": "For every Clause1Endpoint object and every Boolean pair o, twice the conjugate transpose of the corresponding eq9BranchKraus operator belongs to the unitary group on Fin 2.",
+    "statement_sha256": "e9fd4d9fde7496832b3aae1c72c8517cc3aa0fab4aff7ee09db74d33d166f7c3"
+  },
+  "Qatlib.Papers.MeasureOnly00.TeleportBound.Clause1Endpoint.ortho": {
+    "note": "Every Clause1Endpoint object satisfies the predicate eq9OrthoPairsB for its parameters u, v, p, and q.",
+    "statement_sha256": "2ad2b0d024b8ad3798ef32761ba611b122326b1b256abebfce53536b6d22a263"
+  },
+  "Qatlib.Papers.MeasureOnly00.TeleportBound.Clause1Endpoint.restores": {
+    "note": "For every Clause1Endpoint object, Boolean pair o, and operator ρ on dimension 2, multiplying ρ on the left and right by twice the conjugate transpose of the eq9BranchKraus operator and its conjugate transpose, respectively, yields one quarter of ρ.",
+    "statement_sha256": "952e98e7d6699631d68464ae445a90bac1d1e1e99b67d19d57b454b4975b796f"
+  },
+  "Qatlib.Papers.QCircApprox95.MainResults.frameProb_isProbability": {
+    "note": "For natural numbers M and k with k at most M, frameProb M k hk is a probability measure.",
+    "statement_sha256": "ce699ee436bdff8f59230987f283b05f9161f0dfb19fe9a579e5cd140d8c53ea"
+  },
+  "Qatlib.Papers.SolovayKitaev05.MainResults.SKTheorem.InstructionSet.inv_mem": {
+    "note": "For every instruction set, the adjoint of each generator is also one of its generators.",
+    "statement_sha256": "cc569991ccc0ce0949284c74bb2a9b85ff986636ed2d8c4778a670b95f2b2b20"
+  },
+  "Qatlib.Papers.SolovayKitaev05.MainResults.SKTheorem.InstructionSet.mem_su": {
+    "note": "For every instruction set, each generator is a unitary complex d-by-d matrix and has determinant one.",
+    "statement_sha256": "238b7b17d5949dd9c25a231a2063df24474618fe961641885e9b3d2bec39acd0"
+  },
+  "Qatlib.Papers.SolovayKitaev05.MainResults.SKTheorem.InstructionSet.universal": {
+    "note": "For every instruction set, each determinant-one unitary matrix U can be approximated within any positive ε by a product of generators.",
+    "statement_sha256": "b861222a2307998bd248a5573b51e633686c0746f09565fb783fcc143c31f590"
+  }
+}

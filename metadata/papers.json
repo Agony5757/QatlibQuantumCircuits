@@ -1199,6 +1199,28 @@
     "title": "Synthesis of unitaries with Clifford+T circuits",
     "year": "2013"
   },
+  "Clifford3Des15": {
+    "arxiv_id": "1510.02769",
+    "authors": [
+      "Zak Webb"
+    ],
+    "cited_by": [],
+    "claims": 12,
+    "file": "metadata/papers/Clifford3Des15.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.Clifford3Des15.MainResults.Core",
+      "QatlibQuantumCircuits.Papers.Clifford3Des15.MainResults.Mixing",
+      "QatlibQuantumCircuits.Papers.Clifford3Des15.MainResults.MixingAndDesign",
+      "QatlibQuantumCircuits.Papers.Clifford3Des15.MainResults.NonDesign",
+      "QatlibQuantumCircuits.Papers.Clifford3Des15.MainResults.Propositions",
+      "QatlibQuantumCircuits.Papers.Clifford3Des15.MainResults.Tensor",
+      "QatlibQuantumCircuits.Papers.Clifford3Des15.MainResults.Vocabulary"
+    ],
+    "supplemental_results": 7,
+    "theorems": 68,
+    "title": "The Clifford group forms a unitary 3-design",
+    "year": "2015"
+  },
   "CliffordCoeff18": {
     "arxiv_id": "1801.07993",
     "authors": [
@@ -1234,6 +1256,26 @@
     "theorems": 2,
     "title": "Fast equivalence checking of quantum circuits of Clifford gates",
     "year": "2023"
+  },
+  "CliffordGroup03": {
+    "arxiv_id": "quant-ph/0304125",
+    "authors": [
+      "Jeroen Dehaene",
+      "Bart De Moor"
+    ],
+    "cited_by": [],
+    "claims": 9,
+    "file": "metadata/papers/CliffordGroup03.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.CliffordGroup03.MainResults.CliffordBinary",
+      "QatlibQuantumCircuits.Papers.CliffordGroup03.MainResults.Definitions",
+      "QatlibQuantumCircuits.Papers.CliffordGroup03.MainResults.Lemma1",
+      "QatlibQuantumCircuits.Papers.CliffordGroup03.MainResults.SourceStructures"
+    ],
+    "supplemental_results": 8,
+    "theorems": 26,
+    "title": "The Clifford group, stabilizer states, and linear and quadratic operations over GF(2)",
+    "year": "2003"
   },
   "CliffordSplit25": {
     "arxiv_id": "2504.16004",
@@ -2385,6 +2427,46 @@
     "theorems": 3,
     "title": "Interpolation Methods for Binary and Multivalued Logical Quantum Gate Synthesis",
     "year": "2018"
+  },
+  "ElemGates95": {
+    "arxiv_id": "quant-ph/9503016",
+    "authors": [
+      "Adriano Barenco",
+      "Charles H. Bennett",
+      "Richard Cleve",
+      "David P. DiVincenzo",
+      "Norman Margolus",
+      "Peter Shor",
+      "Tycho Sleator",
+      "John Smolin",
+      "Harald Weinfurter"
+    ],
+    "cited_by": [
+      "QCircApprox95",
+      "QLogicSynth04"
+    ],
+    "claims": 31,
+    "file": "metadata/papers/ElemGates95.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ElemGates95.BorrowedAnd.Section7.BorrowedNetworks",
+      "QatlibQuantumCircuits.Papers.ElemGates95.BorrowedAnd.Section7.FourBlockActual",
+      "QatlibQuantumCircuits.Papers.ElemGates95.Cor74Slice",
+      "QatlibQuantumCircuits.Papers.ElemGates95.MultiControl.GrayBase",
+      "QatlibQuantumCircuits.Papers.ElemGates95.MultiControl.Section7.GrayOrdering",
+      "QatlibQuantumCircuits.Papers.ElemGates95.MultiControl.Section7.GrayParity",
+      "QatlibQuantumCircuits.Papers.ElemGates95.MultiControl.Section7.LowerBound",
+      "QatlibQuantumCircuits.Papers.ElemGates95.MultiControl.Section7.LowerBoundBridge",
+      "QatlibQuantumCircuits.Papers.ElemGates95.MultiControl.Section7.MultibitNetworks",
+      "QatlibQuantumCircuits.Papers.ElemGates95.MultiControl.Section7.RecursiveConstruction",
+      "QatlibQuantumCircuits.Papers.ElemGates95.QubitControl.Section4",
+      "QatlibQuantumCircuits.Papers.ElemGates95.QubitControl.Section5",
+      "QatlibQuantumCircuits.Papers.ElemGates95.ThreeQubit",
+      "QatlibQuantumCircuits.Papers.ElemGates95.Universality"
+    ],
+    "supplemental_results": 1,
+    "theorems": 143,
+    "title": "Elementary gates for quantum computation",
+    "year": "1995"
   },
   "ElementaryZx22": {
     "arxiv_id": "2007.13739",
@@ -4047,6 +4129,50 @@
     "title": "Resources for Measurement-Based Quantum Carry-Lookahead Adder",
     "year": "2009"
   },
+  "MeasFlowDet07": {
+    "arxiv_id": "quant-ph/0702212",
+    "authors": [
+      "D. E. Browne",
+      "E. Kashefi",
+      "M. Mhalla",
+      "S. Perdrix"
+    ],
+    "cited_by": [],
+    "claims": 6,
+    "file": "metadata/papers/MeasFlowDet07.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.MeasFlowDet07.MainResults.ConjugateBorn",
+      "QatlibQuantumCircuits.Papers.MeasFlowDet07.MainResults.GFlowAlgebra",
+      "QatlibQuantumCircuits.Papers.MeasFlowDet07.MainResults.PlaneAnachronical",
+      "QatlibQuantumCircuits.Papers.MeasFlowDet07.MainResults.PlaneLemma"
+    ],
+    "supplemental_results": 12,
+    "theorems": 73,
+    "title": "Generalized Flow and Determinism in Measurement-based Quantum Computation",
+    "year": "2007"
+  },
+  "MeasureOnly00": {
+    "arxiv_id": "quant-ph/0010033",
+    "authors": [
+      "Robert Raussendorf",
+      "Hans J. Briegel"
+    ],
+    "cited_by": [],
+    "claims": 8,
+    "file": "metadata/papers/MeasureOnly00.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.MeasureOnly00.TeleportBound.MeasurementComposition",
+      "QatlibQuantumCircuits.Papers.MeasureOnly00.TeleportBound.MeasurementCompositionDefs",
+      "QatlibQuantumCircuits.Papers.MeasureOnly00.TeleportBound.MeasurementEndpoint",
+      "QatlibQuantumCircuits.Papers.MeasureOnly00.TeleportBound.MeasurementPatterns",
+      "QatlibQuantumCircuits.Papers.MeasureOnly00.TeleportBound.MeasurementPatternsDefs",
+      "QatlibQuantumCircuits.Papers.MeasureOnly00.TeleportBound.MessageBudget"
+    ],
+    "supplemental_results": 9,
+    "theorems": 91,
+    "title": "Quantum computing via measurements only",
+    "year": "2000"
+  },
   "MeierRb18": {
     "arxiv_id": "1811.10040",
     "authors": [
@@ -4786,6 +4912,30 @@
     "title": "A one-query lower bound for unitary synthesis and breaking quantum cryptography",
     "year": "2023"
   },
+  "OneWayDanos05": {
+    "arxiv_id": "quant-ph/0506062",
+    "authors": [
+      "Vincent Danos",
+      "Elham Kashefi"
+    ],
+    "cited_by": [],
+    "claims": 6,
+    "file": "metadata/papers/OneWayDanos05.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.OneWayDanos05.MainResults.BiFlowAdjunction",
+      "QatlibQuantumCircuits.Papers.OneWayDanos05.MainResults.ClosureUniversality",
+      "QatlibQuantumCircuits.Papers.OneWayDanos05.MainResults.FlowDeterminism",
+      "QatlibQuantumCircuits.Papers.OneWayDanos05.MainResults.FlowFrame",
+      "QatlibQuantumCircuits.Papers.OneWayDanos05.MainResults.FlowRewrite",
+      "QatlibQuantumCircuits.Papers.OneWayDanos05.MainResults.PaperCorrection",
+      "QatlibQuantumCircuits.Papers.OneWayDanos05.MainResults.PatternDeterminism",
+      "QatlibQuantumCircuits.Papers.OneWayDanos05.MainResults.StronglyDeterministicUnitaryEmbedding"
+    ],
+    "supplemental_results": 6,
+    "theorems": 57,
+    "title": "Determinism in the one-way model",
+    "year": "2005"
+  },
   "OptCut24": {
     "arxiv_id": "2403.10964",
     "authors": [
@@ -5486,6 +5636,65 @@
     "title": "Quantum circuit synthesis of Bell and GHZ states using projective simulation in the NISQ era",
     "year": "2021"
   },
+  "QCircApprox95": {
+    "arxiv_id": "quant-ph/9508006",
+    "authors": [
+      "E. Knill"
+    ],
+    "cited_by": [
+      "QLogicSynth04"
+    ],
+    "claims": 25,
+    "file": "metadata/papers/QCircApprox95.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QCircApprox95.MainResults.Corrections",
+      "QatlibQuantumCircuits.Papers.QCircApprox95.MainResults.DecisionFractions",
+      "QatlibQuantumCircuits.Papers.QCircApprox95.MainResults.DecisionProblems",
+      "QatlibQuantumCircuits.Papers.QCircApprox95.MainResults.DimensionArithmetic",
+      "QatlibQuantumCircuits.Papers.QCircApprox95.MainResults.ExactRepresentation",
+      "QatlibQuantumCircuits.Papers.QCircApprox95.MainResults.GateCostBounds",
+      "QatlibQuantumCircuits.Papers.QCircApprox95.MainResults.GateWordCover",
+      "QatlibQuantumCircuits.Papers.QCircApprox95.MainResults.GramExtension",
+      "QatlibQuantumCircuits.Papers.QCircApprox95.MainResults.HaarFrames",
+      "QatlibQuantumCircuits.Papers.QCircApprox95.MainResults.MeasureBounds",
+      "QatlibQuantumCircuits.Papers.QCircApprox95.MainResults.MetricInequalities",
+      "QatlibQuantumCircuits.Papers.QCircApprox95.MainResults.PhaseConjugation",
+      "QatlibQuantumCircuits.Papers.QCircApprox95.MainResults.ProblemCounting",
+      "QatlibQuantumCircuits.Papers.QCircApprox95.MainResults.QuantitativeNet",
+      "QatlibQuantumCircuits.Papers.QCircApprox95.MainResults.Unitary",
+      "QatlibQuantumCircuits.Papers.QCircApprox95.MainResults.WordPerturbation"
+    ],
+    "supplemental_results": 46,
+    "theorems": 88,
+    "title": "Approximation by Quantum Circuits",
+    "year": "1995"
+  },
+  "QCircuitYao93": {
+    "authors": [
+      "Andrew Chi-Chih Yao"
+    ],
+    "cited_by": [],
+    "claims": 10,
+    "file": "metadata/papers/QCircuitYao93.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QCircuitYao93.QtmSimulation.Corollary2PolynomialCircuits",
+      "QatlibQuantumCircuits.Papers.QCircuitYao93.QtmSimulation.LanguageCorollary",
+      "QatlibQuantumCircuits.Papers.QCircuitYao93.QtmSimulation.Lemma1Orthogonality",
+      "QatlibQuantumCircuits.Papers.QCircuitYao93.QtmSimulation.Lemma2GUnit",
+      "QatlibQuantumCircuits.Papers.QCircuitYao93.QtmSimulation.PolynomialPhi3",
+      "QatlibQuantumCircuits.Papers.QCircuitYao93.QtmSimulation.Section6OneRound",
+      "QatlibQuantumCircuits.Papers.QCircuitYao93.QtmSimulation.Theorem2Simulation",
+      "QatlibQuantumCircuits.Papers.QCircuitYao93.QtmSimulation.ThreeCellRationalSweep",
+      "QatlibQuantumCircuits.Papers.QCircuitYao93.QtmUniversality",
+      "QatlibQuantumCircuits.Papers.QCircuitYao93.QuantumComm.GramAcceptance",
+      "QatlibQuantumCircuits.Papers.QCircuitYao93.QuantumComm.LogLogBound",
+      "QatlibQuantumCircuits.Papers.QCircuitYao93.QuantumComm.ProtocolLowerBound"
+    ],
+    "supplemental_results": 3,
+    "theorems": 58,
+    "title": "Quantum Circuit Complexity",
+    "year": "1993"
+  },
   "QFlowNet26": {
     "arxiv_id": "2603.03045",
     "authors": [
@@ -5503,6 +5712,29 @@
     "theorems": 2,
     "title": "QFlowNet: Fast, Diverse, and Efficient Unitary Synthesis with Generative Flow Networks",
     "year": "2026"
+  },
+  "QLogicSynth04": {
+    "arxiv_id": "quant-ph/0406176",
+    "authors": [
+      "Vivek V. Shende",
+      "Stephen S. Bullock",
+      "Igor L. Markov"
+    ],
+    "cited_by": [],
+    "claims": 8,
+    "file": "metadata/papers/QLogicSynth04.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.QLogicSynth04.MainResults.CnotRecurrence",
+      "QatlibQuantumCircuits.Papers.QLogicSynth04.MainResults.MultiplexorAlgebra",
+      "QatlibQuantumCircuits.Papers.QLogicSynth04.MainResults.MultiplexorEuler",
+      "QatlibQuantumCircuits.Papers.QLogicSynth04.MainResults.QubitRotations",
+      "QatlibQuantumCircuits.Papers.QLogicSynth04.MainResults.ShannonDecomposition",
+      "QatlibQuantumCircuits.Papers.QLogicSynth04.MainResults.StatePrep"
+    ],
+    "supplemental_results": 9,
+    "theorems": 35,
+    "title": "Synthesis of Quantum Logic Circuits",
+    "year": "2004"
   },
   "QaoaFrames25": {
     "arxiv_id": "2508.14142",
@@ -6394,6 +6626,27 @@
     "title": "Randomized benchmarking of a remote CNOT gate via a meter-scale microwave link",
     "year": "2025"
   },
+  "ResonantGates16": {
+    "arxiv_id": "1603.03996",
+    "authors": [
+      "Guang Hao Low",
+      "Theodore J. Yoder",
+      "Isaac L. Chuang"
+    ],
+    "cited_by": [],
+    "claims": 17,
+    "file": "metadata/papers/ResonantGates16.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.ResonantGates16.MainResults.Forward",
+      "QatlibQuantumCircuits.Papers.ResonantGates16.MainResults.OptimalCompilation",
+      "QatlibQuantumCircuits.Papers.ResonantGates16.MainResults.ResonantRefute",
+      "QatlibQuantumCircuits.Papers.ResonantGates16.MainResults.SourceModel"
+    ],
+    "supplemental_results": 7,
+    "theorems": 53,
+    "title": "The methodology of resonant equiangular composite quantum gates",
+    "year": "2016"
+  },
   "RestrictedRb18": {
     "arxiv_id": "1801.04042",
     "authors": [
@@ -6656,6 +6909,33 @@
     "supplemental_results": 0,
     "theorems": 3,
     "title": "Quantum Random Access Memory Implementation Using Photon-Photon Interaction in Rydberg Atomic Ensemble",
+    "year": "2026"
+  },
+  "SU2Fourier26": {
+    "arxiv_id": "2603.02021",
+    "authors": [
+      "Gevorg Mnatsakanyan"
+    ],
+    "cited_by": [],
+    "claims": 9,
+    "file": "metadata/papers/SU2Fourier26.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.SU2Fourier26.MainResults.C001BaxterTheorem",
+      "QatlibQuantumCircuits.Papers.SU2Fourier26.MainResults.C003QuantitativeBaxter",
+      "QatlibQuantumCircuits.Papers.SU2Fourier26.MainResults.C004DecayEstimate",
+      "QatlibQuantumCircuits.Papers.SU2Fourier26.MainResults.C005WienerLemma",
+      "QatlibQuantumCircuits.Papers.SU2Fourier26.MainResults.C006OuterRatio",
+      "QatlibQuantumCircuits.Papers.SU2Fourier26.MainResults.C007LUFactorization",
+      "QatlibQuantumCircuits.Papers.SU2Fourier26.MainResults.C008TruncatedInvertible",
+      "QatlibQuantumCircuits.Papers.SU2Fourier26.MainResults.C009TruncatedNLFT",
+      "QatlibQuantumCircuits.Papers.SU2Fourier26.MainResults.C010NormalizedRatio",
+      "QatlibQuantumCircuits.Papers.SU2Fourier26.MainResults.SourceSetup.SourceBeurlingWeight",
+      "QatlibQuantumCircuits.Papers.SU2Fourier26.MainResults.SourceSetup.SourceCoefficientOps",
+      "QatlibQuantumCircuits.Papers.SU2Fourier26.MainResults.SourceSetup.SourceNLFTModel"
+    ],
+    "supplemental_results": 11,
+    "theorems": 44,
+    "title": "$\\ell^1$ mapping properties, smoothness and decay for $SU(2)$-valued nonlinear Fourier transform",
     "year": "2026"
   },
   "SatOracle21": {
@@ -6933,6 +7213,33 @@
     "title": "Randomized benchmarking and process tomography for gate errors in a solid-state qubit",
     "year": "2008"
   },
+  "SolovayKitaev05": {
+    "arxiv_id": "quant-ph/0505030",
+    "authors": [
+      "Christopher M. Dawson",
+      "Michael A. Nielsen"
+    ],
+    "cited_by": [],
+    "claims": 6,
+    "file": "metadata/papers/SolovayKitaev05.json",
+    "modules": [
+      "Qatlib.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.GeneralDecomposition",
+      "QatlibQuantumCircuits.Papers.SolovayKitaev05.MainResults.BalancedCommutator",
+      "QatlibQuantumCircuits.Papers.SolovayKitaev05.MainResults.CommutatorDirection",
+      "QatlibQuantumCircuits.Papers.SolovayKitaev05.MainResults.CommutatorPerturbation",
+      "QatlibQuantumCircuits.Papers.SolovayKitaev05.MainResults.CostRecurrence",
+      "QatlibQuantumCircuits.Papers.SolovayKitaev05.MainResults.ExponentialCommutator",
+      "QatlibQuantumCircuits.Papers.SolovayKitaev05.MainResults.FixedGateSynthesis",
+      "QatlibQuantumCircuits.Papers.SolovayKitaev05.MainResults.FixedGateSynthesisDefs",
+      "QatlibQuantumCircuits.Papers.SolovayKitaev05.MainResults.HermitianDecomposition.Basic",
+      "QatlibQuantumCircuits.Papers.SolovayKitaev05.MainResults.LengthTimeScaling",
+      "QatlibQuantumCircuits.Papers.SolovayKitaev05.MainResults.SKTheorem"
+    ],
+    "supplemental_results": 26,
+    "theorems": 95,
+    "title": "The Solovay-Kitaev algorithm",
+    "year": "2005"
+  },
   "SparseMixed24": {
     "arxiv_id": "2403.19172",
     "authors": [
@@ -6950,6 +7257,26 @@
     "theorems": 1,
     "title": "Quantum circuit synthesis for the preparation of arbitrary and highly sparse mixed quantum states",
     "year": "2026"
+  },
+  "SparseUnitary09": {
+    "arxiv_id": "0904.2211",
+    "authors": [
+      "Stephen P. Jordan",
+      "Pawel Wocjan"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/SparseUnitary09.json",
+    "modules": [
+      "Qatlib.Papers.SparseUnitary09.MainResults.Dilation.SourceSparseDilation",
+      "QatlibQuantumCircuits.Papers.SparseUnitary09.MainResults.ContainedModels.SourceContainedModels",
+      "QatlibQuantumCircuits.Papers.SparseUnitary09.MainResults.Model.SourceSparseModelGates",
+      "QatlibQuantumCircuits.Papers.SparseUnitary09.MainResults.Model.SourceSparseUnitaryModel"
+    ],
+    "supplemental_results": 23,
+    "theorems": 41,
+    "title": "Efficient quantum circuits for arbitrary sparse unitaries",
+    "year": "2009"
   },
   "SpiderNest21": {
     "arxiv_id": "1910.06818",
@@ -7128,6 +7455,30 @@
     "title": "Stab-QRAM: A Clifford-Only Quantum Oracle for Affine Boolean Data",
     "year": "2026"
   },
+  "StabRank21": {
+    "arxiv_id": "2106.03214",
+    "authors": [
+      "Shir Peleg",
+      "Amir Shpilka",
+      "Ben Lee Volk"
+    ],
+    "cited_by": [],
+    "claims": 7,
+    "file": "metadata/papers/StabRank21.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.StabRank21.ExactRank.MagicStateAmplitudeDefs",
+      "QatlibQuantumCircuits.Papers.StabRank21.ExactRank.Theorem11ExactStabilizerRankLowe",
+      "QatlibQuantumCircuits.Papers.StabRank21.ExactRank.Theorem11ExactStabilizerRankStat",
+      "QatlibQuantumCircuits.Papers.StabRank21.MainResults.Corollary26SmallWeight",
+      "QatlibQuantumCircuits.Papers.StabRank21.MainResults.Lemma31Collision",
+      "QatlibQuantumCircuits.Papers.StabRank21.MainResults.Section4Model",
+      "QatlibQuantumCircuits.Papers.StabRank21.MainResults.Theorem11ExactRank"
+    ],
+    "supplemental_results": 8,
+    "theorems": 12,
+    "title": "Lower Bounds on Stabilizer Rank",
+    "year": "2021"
+  },
   "StabThesis16": {
     "arxiv_id": "1602.08954",
     "authors": [
@@ -7162,6 +7513,29 @@
     "theorems": 3,
     "title": "Randomized Benchmarking with Stabilizer Verification and Gate Synthesis",
     "year": "2021"
+  },
+  "StabilizerSim04": {
+    "arxiv_id": "quant-ph/0406196",
+    "authors": [
+      "Scott Aaronson",
+      "Daniel Gottesman"
+    ],
+    "cited_by": [],
+    "claims": 15,
+    "doi": "10.1103/PhysRevA.70.052328",
+    "file": "metadata/papers/StabilizerSim04.json",
+    "modules": [
+      "QatlibQuantumCircuits.Papers.StabilizerSim04.MainResults.Basic",
+      "QatlibQuantumCircuits.Papers.StabilizerSim04.MainResults.CanonicalLemmas",
+      "QatlibQuantumCircuits.Papers.StabilizerSim04.MainResults.GeneratorTransport",
+      "QatlibQuantumCircuits.Papers.StabilizerSim04.MainResults.Lemma6Counterexample",
+      "QatlibQuantumCircuits.Papers.StabilizerSim04.MainResults.MeasurementRowsum",
+      "QatlibQuantumCircuits.Papers.StabilizerSim04.MainResults.StructuralLemmas"
+    ],
+    "supplemental_results": 15,
+    "theorems": 89,
+    "title": "Improved Simulation of Stabilizer Circuits",
+    "year": "2004"
   },
   "StabilizerZx14": {
     "arxiv_id": "1307.7025",

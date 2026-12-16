@@ -22,6 +22,12 @@ def main():
         for row in read(Path("workflow/batch-roster.json"))["papers"]
     }
     paper_paths = {p.as_posix() for p in Path("metadata/papers").glob("*.json")}
+    # Historical transfers have their own checked identity and evidence map.
+    from verify_transfer import historical_papers
+    transferred = historical_papers()
+    if not transferred <= paper_paths:
+        raise SystemExit("Missing transferred Paper record")
+    paper_paths -= transferred
     central_index = read(args.reference / "metadata/papers.json")
     seen = set()
     seen_paths = set()
