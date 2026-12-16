@@ -1,13 +1,12 @@
 {
   "paper_id": "DepthOpt12",
   "source_sha256": "b9224111682cd16035c7658be05e1b47004bc1123ca74eca113f6016b6e2b3ea",
-  "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f",
-  "consumer": "verification/Batch01Consumer.lean",
+  "library_commit": "248b3ac9662d12e220d176227f185c36202968d0",
   "source_version": "1206.0758v3",
   "dimensions": {
     "math": {
       "target": "Exact depth-split intersection and resource-dependent circuit normal forms.",
-      "boundary": "§3, Lemma 1: Proves the balanced intersection over any group, with allowed complete layers and exact depth. Proves factorization for any split d+e by a list split and inverse-prefix cancellation. Inverting and reversing the complete layers preserves membership in the depth set, under the source's closure hypothesis. §§6.3–6.4, Theorems 1–2 and Lemma 2: The stated source obligation remains open.",
+      "boundary": "§3, Lemma 1: Proves the balanced intersection over any group, with allowed complete layers and exact depth. Proves factorization for any split d+e by a list split and inverse-prefix cancellation. Inverting and reversing the complete layers preserves membership in the depth set, under the source's closure hypothesis. §§6.3–6.4, Theorems 1–2 and Lemma 2: The stated source obligation remains open. The distinct depth-d table bound holds for all finite alphabets and includes depth zero.",
       "claims": {
         "c001": {
           "core": true,
@@ -31,12 +30,26 @@
           "core": true,
           "extent": "open",
           "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.word_count": {
+              "coverage": "partial_support",
+              "note": "Before deduplication, the number of words is exactly the alphabet length to the power d."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.table_cardinality": {
+              "coverage": "generalization",
+              "note": "For any group, the table realizes exactly the depth-d products and its size is at most the d-th power of the alphabet cardinality."
+            }
+          }
         }
       }
     },
     "circuit": {
       "target": "Depth-optimal circuit synthesis, exact split correctness and ancillary circuit transformations.",
-      "boundary": "§3, Lemma 1: Proves the balanced intersection over any group, with allowed complete layers and exact depth. Proves factorization for any split d+e by a list split and inverse-prefix cancellation. Inverting and reversing the complete layers preserves membership in the depth set, under the source's closure hypothesis. §3 and §5, meet-in-the-middle enumeration and implementation: The stated source obligation remains open. §§6.3–6.4, Theorems 1–2 and Lemma 2: The stated source obligation remains open.",
+      "boundary": "§3, Lemma 1: Proves the balanced intersection over any group, with allowed complete layers and exact depth. Proves factorization for any split d+e by a list split and inverse-prefix cancellation. Inverting and reversing the complete layers preserves membership in the depth set, under the source's closure hypothesis. §3 and §5. Exact single-depth tables and half-depth arithmetic are checked. The printed outer loop has a counterexample. The corrected traversal is supplemental. No sorted runtime or optimized circuit reconstruction cost is certified. §§6.3–6.4, Theorems 1–2 and Lemma 2: The stated source obligation remains open.",
       "claims": {
         "c001": {
           "core": true,
@@ -58,8 +71,25 @@
         },
         "c002": {
           "core": true,
-          "extent": "open",
-          "evidence": {}
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.mem_words": {
+              "coverage": "partial_support",
+              "note": "The word table is exact for any length, including zero."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.depth_iff_word": {
+              "coverage": "partial_support",
+              "note": "Relates an exact-depth product set to its retained words."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.mem_matchesAt": {
+              "coverage": "partial_support",
+              "note": "The two words meet the exact inverse-prefix collision condition."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.matchesAt_empty": {
+              "coverage": "partial_support",
+              "note": "The finite table misses exactly the targets impossible at that depth. This does not validate the outer loop."
+            }
+          }
         },
         "c003": {
           "core": true,
@@ -70,29 +100,97 @@
     },
     "asymptotic": {
       "target": "Search complexity in the number of enumerated parallel layers.",
-      "boundary": "§3 and §5, meet-in-the-middle enumeration and implementation: The stated source obligation remains open.",
+      "boundary": "§3 and §5. Exact single-depth tables and half-depth arithmetic are checked. The printed outer loop has a counterexample. The corrected traversal is supplemental. No sorted runtime or optimized circuit reconstruction cost is certified.",
       "claims": {
         "c002": {
           "core": true,
-          "extent": "open",
-          "evidence": {}
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.half_table_bound": {
+              "coverage": "partial_support",
+              "note": "For every admissible length, both tables require depth at most the ceiling of half the cap."
+            }
+          }
         }
       }
     },
     "resource": {
       "target": "Minimum depth, enumeration work, weighted gate costs, T-depth and ancilla budgets.",
-      "boundary": "§3 and §5, meet-in-the-middle enumeration and implementation: The stated source obligation remains open. §§6.3–6.4, Theorems 1–2 and Lemma 2: The stated source obligation remains open.",
+      "boundary": "§3 and §5. Exact single-depth tables and half-depth arithmetic are checked. The printed outer loop has a counterexample. The corrected traversal is supplemental. No sorted runtime or optimized circuit reconstruction cost is certified. §§6.3–6.4, Theorems 1–2 and Lemma 2: The stated source obligation remains open. The distinct depth-d table bound holds for all finite alphabets and includes depth zero.",
       "claims": {
         "c002": {
           "core": true,
-          "extent": "open",
-          "evidence": {}
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.half_table_bound": {
+              "coverage": "partial_support",
+              "note": "For every admissible length, both tables require depth at most the ceiling of half the cap."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.matchesAt_empty": {
+              "coverage": "partial_support",
+              "note": "The finite table misses exactly the targets impossible at that depth. This does not validate the outer loop."
+            }
+          }
         },
         "c003": {
           "core": true,
           "extent": "open",
           "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.word_count": {
+              "coverage": "partial_support",
+              "note": "Before deduplication, the number of words is exactly the alphabet length to the power d."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.table_cardinality": {
+              "coverage": "generalization",
+              "note": "For any group, the table realizes exactly the depth-d products and its size is at most the d-th power of the alphabet cardinality."
+            }
+          }
         }
+      }
+    }
+  },
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§3, Lemma 1, exact depth split": [
+        "c001"
+      ],
+      "§3, MITM-factor and §5 implementation": [
+        "c002"
+      ],
+      "§3, size of the layer-product table in the runtime argument": [
+        "c004"
+      ],
+      "§§6.3–6.4, weighted cost, normal form and T-depth": [
+        "c003"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Check order using V inverse times U equals W. Inversion closure is used for the translated-set form. The displayed final sum of the two depths in the proof should equal l, as follows by adding floor and ceiling.",
+        "errata": [
+          "e003"
+        ]
+      },
+      "c002": {
+        "test": "Compare the two depths in each iteration with the budget, including the first and last iterations. Both boundary findings have compiled evidence. The correction is separate.",
+        "errata": [
+          "e001",
+          "e002"
+        ]
+      },
+      "c003": {
+        "test": "Check the ancillary denominator at zero ancillas and the phase count at zero T gates. Neither test establishes the full controlled-gate construction or the normal form. No conclusion about optimality is inferred.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Enumerate all words before removing duplicate products. Check empty alphabets at depth zero, positive depths and coinciding products. The finite image bound does not require faithfulness.",
+        "errata": []
       }
     }
   }

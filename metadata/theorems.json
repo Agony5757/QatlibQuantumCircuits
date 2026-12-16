@@ -18353,6 +18353,38 @@
     "statement": "theorem balanced_iff : ∀ {G : Type u_1} [inst : Group G] {layers : Set G},\n  (∀ g ∈ layers, g⁻¹ ∈ layers) →\n    ∀ (l : ℕ) (U : G),\n      U ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers l ↔\n        ((fun V => V * U) '' QatlibQuantumCircuits.DepthOpt12.depthSet layers (l / 2) ∩\n            QatlibQuantumCircuits.DepthOpt12.depthSet layers (l - l / 2)).Nonempty",
     "statement_sha256": "dc9155436b204631ad9f526de9bd31ed6fa8ce22f7f336278760d947af9c3981"
   },
+  "QatlibQuantumCircuits.DepthOpt12.depth_iff_word": {
+    "file": "QatlibQuantumCircuits/Papers/DepthOpt12/BoundedSearch.lean",
+    "module": "QatlibQuantumCircuits.Papers.DepthOpt12.BoundedSearch",
+    "note": "A table entry with its actual word is equivalent to the exact-depth predicate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DepthOpt12"
+      }
+    ],
+    "statement": "theorem depth_iff_word : ∀ {G : Type u_1} [inst : Group G] (layers : List G) (d : ℕ) (U : G),\n  U ∈ QatlibQuantumCircuits.DepthOpt12.depthSet (QatlibQuantumCircuits.DepthOpt12.allowed layers) d ↔\n    ∃ w ∈ QatlibQuantumCircuits.DepthOpt12.words layers d, w.prod = U",
+    "statement_sha256": "56dc5a668648400f9377940d834d06a985feb0c6f4bedcf052ea5c632a290fd4"
+  },
+  "QatlibQuantumCircuits.DepthOpt12.half_table_bound": {
+    "file": "QatlibQuantumCircuits/Papers/DepthOpt12/BoundedSearch.lean",
+    "module": "QatlibQuantumCircuits.Papers.DepthOpt12.BoundedSearch",
+    "note": "Neither table contains words longer than the ceiling of half the search cap.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DepthOpt12"
+      }
+    ],
+    "statement": "theorem half_table_bound : ∀ {d cap : ℕ}, d ≤ cap → d / 2 ≤ (cap + 1) / 2 ∧ d - d / 2 ≤ (cap + 1) / 2",
+    "statement_sha256": "dd270758f435cbf85c1eb276ef89a5d5ea67ce9e791b8cf00959266d89557a56"
+  },
   "QatlibQuantumCircuits.DepthOpt12.inv_mem_depthSet": {
     "file": "QatlibQuantumCircuits/Papers/DepthOpt12/MeetInMiddle.lean",
     "module": "QatlibQuantumCircuits.Papers.DepthOpt12.MeetInMiddle",
@@ -18369,6 +18401,114 @@
     "statement": "theorem inv_mem_depthSet : ∀ {G : Type u_1} [inst : Group G] {layers : Set G},\n  (∀ g ∈ layers, g⁻¹ ∈ layers) →\n    ∀ {d : ℕ} {U : G},\n      U ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers d → U⁻¹ ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers d",
     "statement_sha256": "55439254e8d80482aa083724903a41a3120159b24695822a2fc175a6cfcee43f"
   },
+  "QatlibQuantumCircuits.DepthOpt12.matchesAt_empty": {
+    "file": "QatlibQuantumCircuits/Papers/DepthOpt12/BoundedSearch.lean",
+    "module": "QatlibQuantumCircuits.Papers.DepthOpt12.BoundedSearch",
+    "note": "The executable table at depth `d` is empty exactly when that depth is impossible.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DepthOpt12"
+      }
+    ],
+    "statement": "theorem matchesAt_empty : ∀ {G : Type u_1} [inst : Group G] [inst_1 : DecidableEq G] (layers : List G) (U : G) (d : ℕ),\n  QatlibQuantumCircuits.DepthOpt12.matchesAt layers U d = [] ↔\n    U ∉ QatlibQuantumCircuits.DepthOpt12.depthSet (QatlibQuantumCircuits.DepthOpt12.allowed layers) d",
+    "statement_sha256": "850b83febae262d86ed4ad936e8de76adb432880f06a3fedc6a81d8a38b92b91"
+  },
+  "QatlibQuantumCircuits.DepthOpt12.mem_matchesAt": {
+    "file": "QatlibQuantumCircuits/Papers/DepthOpt12/BoundedSearch.lean",
+    "module": "QatlibQuantumCircuits.Papers.DepthOpt12.BoundedSearch",
+    "note": "A collision consists of two admissible halves with the stated inverse translation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DepthOpt12"
+      }
+    ],
+    "statement": "theorem mem_matchesAt : ∀ {G : Type u_1} [inst : Group G] [inst_1 : DecidableEq G] (layers : List G) (U : G) (d : ℕ) (a b : List G),\n  (a, b) ∈ QatlibQuantumCircuits.DepthOpt12.matchesAt layers U d ↔\n    a ∈ QatlibQuantumCircuits.DepthOpt12.words layers (d / 2) ∧\n      b ∈ QatlibQuantumCircuits.DepthOpt12.words layers (d - d / 2) ∧ a.prod⁻¹ * U = b.prod",
+    "statement_sha256": "0192d20843465f5da52d442dea7434b11be9aea085dfb5c561be761fc3c41eb3"
+  },
+  "QatlibQuantumCircuits.DepthOpt12.mem_words": {
+    "file": "QatlibQuantumCircuits/Papers/DepthOpt12/BoundedSearch.lean",
+    "module": "QatlibQuantumCircuits.Papers.DepthOpt12.BoundedSearch",
+    "note": "Enumeration records the layers in product order, including the empty product.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DepthOpt12"
+      }
+    ],
+    "statement": "theorem mem_words : ∀ {G : Type u_1} [Group G] (layers : List G) (d : ℕ) (w : List G),\n  w ∈ QatlibQuantumCircuits.DepthOpt12.words layers d ↔ w.length = d ∧ ∀ g ∈ w, g ∈ layers",
+    "statement_sha256": "f0fab814e0f01ab1c720325a8b3cd8ac17fcfabc7b5cdea2db6ce8c19097569f"
+  },
+  "QatlibQuantumCircuits.DepthOpt12.odd_cap_hit": {
+    "file": "QatlibQuantumCircuits/Papers/DepthOpt12/OddCap.lean",
+    "module": "QatlibQuantumCircuits.Papers.DepthOpt12.OddCap",
+    "note": "An order-four generator and its inverse exhibit the extra even-depth hit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "DepthOpt12",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem odd_cap_hit : ∀ {G : Type u_1} [inst : Group G] (s : G),\n  s * s ≠ 1 →\n    s * s * (s * s) = 1 →\n      have L := QatlibQuantumCircuits.DepthOpt12.allowed [1, s, s⁻¹];\n      (∀ g ∈ L, g⁻¹ ∈ L) ∧\n        QatlibQuantumCircuits.DepthOpt12.printedHit L (s * s) 1 ∧\n          (∀ d ≤ 1, s * s ∉ QatlibQuantumCircuits.DepthOpt12.depthSet L d) ∧\n            s * s ∈ QatlibQuantumCircuits.DepthOpt12.depthSet L 2",
+    "statement_sha256": "28c7b536256fc60891fd6a2502a9874484d50341add6a5df6f5b850cd1c84cfb"
+  },
+  "QatlibQuantumCircuits.DepthOpt12.phase_budget": {
+    "file": "QatlibQuantumCircuits/Papers/DepthOpt12/OddCap.lean",
+    "module": "QatlibQuantumCircuits.Papers.DepthOpt12.OddCap",
+    "note": "The extra hit is Pauli Z, which is infeasible at depth one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "DepthOpt12",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem phase_budget : have layers := [1, QatlibQuantumCircuits.DepthOpt12.sLayer, QatlibQuantumCircuits.DepthOpt12.sLayer⁻¹];\nhave target := QatlibQuantumCircuits.DepthOpt12.sLayer * QatlibQuantumCircuits.DepthOpt12.sLayer;\n↑target = Qatlib.Foundations.PureStateMath.PauliZ ∧\n  (∀ g ∈ QatlibQuantumCircuits.DepthOpt12.allowed layers, g⁻¹ ∈ QatlibQuantumCircuits.DepthOpt12.allowed layers) ∧\n    QatlibQuantumCircuits.DepthOpt12.printedHit (QatlibQuantumCircuits.DepthOpt12.allowed layers) target 1 ∧\n      (∀ d ≤ 1,\n          target ∉ QatlibQuantumCircuits.DepthOpt12.depthSet (QatlibQuantumCircuits.DepthOpt12.allowed layers) d) ∧\n        target ∈ QatlibQuantumCircuits.DepthOpt12.depthSet (QatlibQuantumCircuits.DepthOpt12.allowed layers) 2",
+    "statement_sha256": "3b830e3ea1aedecc02b9524a08788f400421d3ed7e3c4367a5188ea4db672b81"
+  },
+  "QatlibQuantumCircuits.DepthOpt12.search_none": {
+    "file": "QatlibQuantumCircuits/Papers/DepthOpt12/BoundedSearch.lean",
+    "module": "QatlibQuantumCircuits.Papers.DepthOpt12.BoundedSearch",
+    "note": "Failure excludes every feasible length through the cap, including depth zero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "DepthOpt12",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem search_none : ∀ {G : Type u_1} [inst : Group G] [inst_1 : DecidableEq G] (layers : List G) (U : G) (cap : ℕ),\n  QatlibQuantumCircuits.DepthOpt12.search layers U cap = none ↔\n    ∀ d ≤ cap, U ∉ QatlibQuantumCircuits.DepthOpt12.depthSet (QatlibQuantumCircuits.DepthOpt12.allowed layers) d",
+    "statement_sha256": "7d0bf8f77bfa8d939507bdb82d5787e57ad9089b101c057fe3bfd02ef68e38d1"
+  },
+  "QatlibQuantumCircuits.DepthOpt12.search_optimal": {
+    "file": "QatlibQuantumCircuits/Papers/DepthOpt12/BoundedSearch.lean",
+    "module": "QatlibQuantumCircuits.Papers.DepthOpt12.BoundedSearch",
+    "note": "Every result reconstructs a minimum-depth word of the allowed layers.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "DepthOpt12",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem search_optimal : ∀ {G : Type u_1} [inst : Group G] [inst_1 : DecidableEq G] {layers : List G} {U : G} {cap : ℕ} {w : List G},\n  QatlibQuantumCircuits.DepthOpt12.search layers U cap = some w →\n    QatlibQuantumCircuits.DepthOpt12.optimal layers U cap w",
+    "statement_sha256": "a972c47b72d81228a2bc46b6a7accb8e8a63570aa1ee5c8e5eec32c568849ee2"
+  },
   "QatlibQuantumCircuits.DepthOpt12.split_iff": {
     "file": "QatlibQuantumCircuits/Papers/DepthOpt12/MeetInMiddle.lean",
     "module": "QatlibQuantumCircuits.Papers.DepthOpt12.MeetInMiddle",
@@ -18384,6 +18524,53 @@
     ],
     "statement": "theorem split_iff : ∀ {G : Type u_1} [inst : Group G] (layers : Set G) (d e : ℕ) (U : G),\n  U ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers (d + e) ↔\n    ∃ V ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers d,\n      ∃ W ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers e, V⁻¹ * U = W",
     "statement_sha256": "87b668aff35edec97e3fd03d3619621654136e4ef11acd404efa4dc4d78b21c8"
+  },
+  "QatlibQuantumCircuits.DepthOpt12.table_cardinality": {
+    "file": "QatlibQuantumCircuits/Papers/DepthOpt12/TableCardinality.lean",
+    "module": "QatlibQuantumCircuits.Papers.DepthOpt12.TableCardinality",
+    "note": "There is a finite table representing exactly the depth-d products of the given\nparallel layers, and its cardinality is at most the d-th power of the alphabet size.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "DepthOpt12"
+      }
+    ],
+    "statement": "theorem table_cardinality : ∀ {G : Type u_1} [inst : Group G] (V : Finset G) (d : ℕ),\n  ∃ S, (∀ (U : G), U ∈ S ↔ U ∈ QatlibQuantumCircuits.DepthOpt12.depthSet (↑V) d) ∧ S.card ≤ V.card ^ d",
+    "statement_sha256": "1a87a677b2f560fc08285956da45ebe31a073d1dd142b04f28e70d841ce0f75d"
+  },
+  "QatlibQuantumCircuits.DepthOpt12.word_count": {
+    "file": "QatlibQuantumCircuits/Papers/DepthOpt12/TableCardinality.lean",
+    "module": "QatlibQuantumCircuits.Papers.DepthOpt12.TableCardinality",
+    "note": "Count ordered words before identifying equal products, including the depth-zero word.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "DepthOpt12"
+      }
+    ],
+    "statement": "theorem word_count : ∀ {G : Type u_1} (layers : List G) (d : ℕ), (QatlibQuantumCircuits.DepthOpt12.words layers d).length = layers.length ^ d",
+    "statement_sha256": "2a15b1f469c26989a1689ec5885489e734ad4acf6b3d392fc4a0439c9a26a630"
+  },
+  "QatlibQuantumCircuits.DepthOpt12.zero_cap": {
+    "file": "QatlibQuantumCircuits/Papers/DepthOpt12/OddCap.lean",
+    "module": "QatlibQuantumCircuits.Papers.DepthOpt12.OddCap",
+    "note": "Zero iterations omit even the empty circuit for the identity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "DepthOpt12",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem zero_cap : ∀ {G : Type u_1} [inst : Group G] (layers : Set G),\n  ¬QatlibQuantumCircuits.DepthOpt12.printedHit layers 1 0 ∧ 1 ∈ QatlibQuantumCircuits.DepthOpt12.depthSet layers 0",
+    "statement_sha256": "28b95dcba7c484067514263daa73508cc966923c4cf4f599816433b10ed1a56e"
   },
   "QatlibQuantumCircuits.DepthSynth12.disjoint_order": {
     "file": "QatlibQuantumCircuits/Papers/DepthSynth12/XorRestoration.lean",
