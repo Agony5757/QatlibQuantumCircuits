@@ -5,7 +5,7 @@ public import Mathlib.Data.Matrix.Mul
 public import Mathlib.LinearAlgebra.Matrix.Notation
 public import Mathlib.LinearAlgebra.Matrix.Trace
 import Mathlib.Tactic.FinCases
-public import Qatlib.Papers.DmiNoiseBatt25.MainResults.BitFlipLedger
+public import Qatlib.Foundations.Information.Channels.ChannelTheory.BitFlip
 import Mathlib.Tactic.Ring
 
 /-! # The spin-orbit bit-flip model

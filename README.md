@@ -8,6 +8,8 @@ The [original 830-work intake](workflow/intake.json) preserves all batch numbers
 
 Build this domain library independently. Qatlib provides common definitions, algorithm interfaces and Zoo papers. Domain-specific results and their evidence live here. Consult Metadata for references without installing other domain repositories. [Optional certificates](https://github.com/quantum-atlas-ai/qatlib-certificates) are available separately.
 
+The [version lock](workflow/baseline.json) pairs [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10) with [Metadata v2026.12.10](https://github.com/quantum-atlas-ai/qatlib-metadata/releases/tag/v2026.12.10), schema v4. SpinOrbit20 imports the shared bit-flip definition directly. Its optical parameter is the flip probability. The shared channel takes the complementary probability. See the [consumer](verification/SpinOrbitBitFlipConsumer.lean).
+
 ## Using a result
 
 Install [elan](https://github.com/leanprover/elan) and work in the repository root. Use the pinned [Lean toolchain](lean-toolchain) and [Lake manifest](lake-manifest.json). The only direct package dependency is [Qatlib](https://github.com/quantum-atlas-ai/qatlib).
