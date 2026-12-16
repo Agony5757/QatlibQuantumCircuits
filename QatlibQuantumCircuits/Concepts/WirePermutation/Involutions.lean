@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Concepts.CircuitLang.WirePerm
+public import Qatlib.Concepts.Circuit.Words.CircuitLang.WirePerm
 
 /-!
 # WirePermutation

@@ -1075,6 +1075,15 @@
     "statement": "theorem parity_sq : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (g : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  g.parity * g.parity = 1",
     "statement_sha256": "b3ad16a78d1cbeeb0cf3f61bd3bdae54e05253e2963564f01cbfb100dd959a2f"
   },
+  "QatlibQuantumCircuits.BinaryCircuit.bit_xor": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Execution.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Execution",
+    "note": "Binary vector addition is XOR on the Boolean register.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem bit_xor : ∀ (a b : Bool),\n  QatlibQuantumCircuits.BinaryCircuit.bit (a ^^ b) =\n    QatlibQuantumCircuits.BinaryCircuit.bit a + QatlibQuantumCircuits.BinaryCircuit.bit b",
+    "statement_sha256": "a27c032d71360280edc17e74b6a364ec49de0477ec6998c483365e8595c1e8cd"
+  },
   "QatlibQuantumCircuits.BinaryCircuit.circuitParity_append": {
     "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Cnot.lean",
     "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Cnot",
@@ -1092,6 +1101,114 @@
     "paper_links": [],
     "statement": "theorem circuitParity_rev_mul : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse * QatlibQuantumCircuits.BinaryCircuit.circuitParity gs =\n    1",
     "statement_sha256": "c27527809f60d27af6386e446d0aff7128e2e548acb68f94b664829decca4f23"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.decode_encode": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Execution.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Execution",
+    "note": "All Boolean labels survive conversion to binary columns.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem decode_encode : ∀ {n : ℕ} (r : Qatlib.Foundations.PureStateMath.Reg n),\n  QatlibQuantumCircuits.BinaryCircuit.decode (QatlibQuantumCircuits.BinaryCircuit.encode r) = r",
+    "statement_sha256": "45440251a14f3c0085a40427aee0edafa3d8ec8e9b65664832cae9e4d5101214"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.denote_eq": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Execution.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Execution",
+    "note": "Equal binary matrices suffice for equality of the complete complex operators.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem denote_eq : ∀ {n : ℕ} {gs hs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot (Fin n))},\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs = QatlibQuantumCircuits.BinaryCircuit.circuitParity hs →\n    Qatlib.Concepts.CircuitLang.QueryWords.Denote 1 (QatlibQuantumCircuits.BinaryCircuit.compile gs) =\n      Qatlib.Concepts.CircuitLang.QueryWords.Denote 1 (QatlibQuantumCircuits.BinaryCircuit.compile hs)",
+    "statement_sha256": "6dc9654426fe5f074a46d6ff1415d7330c52943de4343c02b45945a67252ddff"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.denote_then": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Execution.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Execution",
+    "note": "Composition of the translated words preserves the reversed matrix product.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem denote_then : ∀ {n : ℕ} (gs hs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot (Fin n))),\n  Qatlib.Concepts.CircuitLang.QueryWords.Denote 1 (QatlibQuantumCircuits.BinaryCircuit.compile (gs ++ hs)) =\n    Qatlib.Concepts.CircuitLang.QueryWords.Denote 1 (QatlibQuantumCircuits.BinaryCircuit.compile hs) *\n      Qatlib.Concepts.CircuitLang.QueryWords.Denote 1 (QatlibQuantumCircuits.BinaryCircuit.compile gs)",
+    "statement_sha256": "9d4455741a30f4c554eb405deafeafdbe95986d1716e7b2f0991bbd62af53984"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.encode_decode": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Execution.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Execution",
+    "note": "Every binary column is represented, including at zero width.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem encode_decode : ∀ {n : ℕ} (x : Fin n → ZMod 2),\n  QatlibQuantumCircuits.BinaryCircuit.encode (QatlibQuantumCircuits.BinaryCircuit.decode x) = x",
+    "statement_sha256": "553a27c68cf8863fa619d3721058f42faa5572fa4d04e5d9ba59ad3aefe00ff0"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.encode_fold": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Execution.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Execution",
+    "note": "The public walk construction and the elimination matrix implement the same bit update.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem encode_fold : ∀ {n : ℕ} (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot (Fin n))) (r : Qatlib.Foundations.PureStateMath.Reg n),\n  (QatlibQuantumCircuits.BinaryCircuit.circuitParity gs).mulVec (QatlibQuantumCircuits.BinaryCircuit.encode r) =\n    QatlibQuantumCircuits.BinaryCircuit.encode\n      (Qatlib.Concepts.WalkSearch.FrameSpectral.cnotFold (QatlibQuantumCircuits.BinaryCircuit.pairs gs) r)",
+    "statement_sha256": "a14e6e2e15fe76034c7b804f2bb1800a30c5aca0ff6b5c64a9a7f7d7dcff7ff3"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.entry": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Execution.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Execution",
+    "note": "Matrix entries are the computational-basis permutation entries.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem entry : ∀ {n : ℕ} (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot (Fin n))) (i j : Qatlib.Foundations.PureStateMath.Reg n),\n  Qatlib.Concepts.CircuitLang.QueryWords.Denote 1 (QatlibQuantumCircuits.BinaryCircuit.compile gs) i j =\n    if i = QatlibQuantumCircuits.BinaryCircuit.permute gs j then 1 else 0",
+    "statement_sha256": "f0da08f0e13a6a27c1a2813b12f4c59d86e52ab4d85de0057cff275fd2a0baee"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.execute": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Execution.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Execution",
+    "note": "Basis-state semantics of an arbitrary CNOT list in the original execution order.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem execute : ∀ {n : ℕ} (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot (Fin n))) (r : Qatlib.Foundations.PureStateMath.Reg n),\n  Qatlib.Foundations.QueryWordCore.Circuit.Run 1 (QatlibQuantumCircuits.BinaryCircuit.compile gs)\n      (Qatlib.Foundations.PureStateMath.Ket r) =\n    Qatlib.Foundations.PureStateMath.Ket (QatlibQuantumCircuits.BinaryCircuit.permute gs r)",
+    "statement_sha256": "6c5855addbbff49b4e4d95b89b4ff10084eb5497e7c0286468a46b8f09da7166"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.execute_amplitudes": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Execution.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Execution",
+    "note": "All complex amplitudes transform by inverse image, including unnormalised states.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem execute_amplitudes : ∀ {n : ℕ} (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot (Fin n)))\n  (ψ : Qatlib.Foundations.PureStateMath.QState (Qatlib.Foundations.PureStateMath.Reg n))\n  (i : Qatlib.Foundations.PureStateMath.Reg n),\n  Qatlib.Foundations.QueryWordCore.Circuit.Run 1 (QatlibQuantumCircuits.BinaryCircuit.compile gs) ψ i =\n    ψ (QatlibQuantumCircuits.BinaryCircuit.permute gs.reverse i)",
+    "statement_sha256": "320c489bc3650e3b3b5b60e43e91ec85cb882104f7d734864d5035347f545aa5"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.legal": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Execution.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Execution",
+    "note": "Every gate in the translated program satisfies its support condition.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem legal : ∀ {n : ℕ} (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot (Fin n))),\n  Qatlib.Concepts.GateVocabulary.LocalReflectionGates.reflectionLegal (QatlibQuantumCircuits.BinaryCircuit.gates gs)",
+    "statement_sha256": "cc47f670807606dc95cce4b25dbe64f8fd569c30b05516bceff82a77858f88cd"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.legal_pairs": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Execution.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Execution",
+    "note": "No pair can alias its two endpoints.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem legal_pairs : ∀ {n : ℕ} (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot (Fin n))),\n  ∀ p ∈ QatlibQuantumCircuits.BinaryCircuit.pairs gs, p.1 ≠ p.2",
+    "statement_sha256": "da66f436b8799a23594ef07a3b3c0a292f8f7bd46129cc108560c8367f8ab8f1"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.resources": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Execution.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Execution",
+    "note": "Compile without oracles or ancillas and charge one explicit two-wire gate per instruction.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem resources : ∀ {n : ℕ} (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot (Fin n))),\n  Qatlib.Foundations.QueryWordCore.Circuit.IsUnitaryCircuit (QatlibQuantumCircuits.BinaryCircuit.compile gs) ∧\n    Qatlib.Foundations.QueryWordCore.Circuit.QueryCount (QatlibQuantumCircuits.BinaryCircuit.compile gs) = 0 ∧\n      Qatlib.Foundations.QueryWordCore.Circuit.GateCount (QatlibQuantumCircuits.BinaryCircuit.compile gs) = gs.length ∧\n        Qatlib.Concepts.GateKit.twoQOf (QatlibQuantumCircuits.BinaryCircuit.gates gs) = gs.length",
+    "statement_sha256": "2daf21d9e51a494c6e8d163d118baab8b934ec5d4624f3b0ca2534a53186461b"
+  },
+  "QatlibQuantumCircuits.BinaryCircuit.reverse_permute": {
+    "file": "QatlibQuantumCircuits/Concepts/BinaryCircuit/Execution.lean",
+    "module": "QatlibQuantumCircuits.Concepts.BinaryCircuit.Execution",
+    "note": "Reversing the gate word computes the preimage of a basis label.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem reverse_permute : ∀ {n : ℕ} (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot (Fin n))) (r : Qatlib.Foundations.PureStateMath.Reg n),\n  QatlibQuantumCircuits.BinaryCircuit.permute gs.reverse (QatlibQuantumCircuits.BinaryCircuit.permute gs r) = r",
+    "statement_sha256": "19c58862f3f1e2284fbd1429c7092151ed6d748111975fb13591b4436caf7785"
   },
   "QatlibQuantumCircuits.BinaryDepth14.occupancy_le_depth": {
     "file": "QatlibQuantumCircuits/Papers/BinaryDepth14/LayerDepth.lean",
@@ -1989,6 +2106,22 @@
     "statement": "theorem blockAction_eq : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]\n  {gs hs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)},\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs = QatlibQuantumCircuits.BinaryCircuit.circuitParity hs →\n    QatlibQuantumCircuits.CnotHoles23.blockAction gs = QatlibQuantumCircuits.CnotHoles23.blockAction hs",
     "statement_sha256": "a7d45b909764b7adb95fa19159c9fb4813170046590d66d9bfba8bcee7bc6d93"
   },
+  "QatlibQuantumCircuits.CnotHoles23.compiled_block_eq": {
+    "file": "QatlibQuantumCircuits/Papers/CnotHoles23/CompiledPlugging.lean",
+    "module": "QatlibQuantumCircuits.Papers.CnotHoles23.CompiledPlugging",
+    "note": "Inverse-image semantics follows from the public circuit action on every amplitude.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CnotHoles23"
+      }
+    ],
+    "statement": "theorem compiled_block_eq : ∀ {n : ℕ} (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot (Fin n))),\n  QatlibQuantumCircuits.CnotHoles23.compiledBlock gs = QatlibQuantumCircuits.CnotHoles23.blockAction gs",
+    "statement_sha256": "e96b10c3d583c67b3a08efee2f6798ce6a9c300e5a5aaf29c0021762c6c4c90b"
+  },
   "QatlibQuantumCircuits.CnotHoles23.plug_eq": {
     "file": "QatlibQuantumCircuits/Papers/CnotHoles23/OrderedPlugging.lean",
     "module": "QatlibQuantumCircuits.Papers.CnotHoles23.OrderedPlugging",
@@ -2036,6 +2169,38 @@
     ],
     "statement": "theorem reorder_cnot : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (g h : QatlibQuantumCircuits.BinaryCircuit.Cnot V),\n  g.control ≠ h.target → h.control ≠ g.target → g.parity * h.parity = h.parity * g.parity",
     "statement_sha256": "2d5efb5f91968077d3b4a8eecf583851c774de43368b5fcd8d2eed1b350dfca9"
+  },
+  "QatlibQuantumCircuits.CnotHoles23.replace_compiled": {
+    "file": "QatlibQuantumCircuits/Papers/CnotHoles23/CompiledPlugging.lean",
+    "module": "QatlibQuantumCircuits.Papers.CnotHoles23.CompiledPlugging",
+    "note": "Local parity replacements preserve the action on arbitrary input amplitudes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CnotHoles23"
+      }
+    ],
+    "statement": "theorem replace_compiled : ∀ {n : ℕ} {H : Type u_1} {xs ys : QatlibQuantumCircuits.CnotHoles23.OrderedComb (Fin n) H},\n  List.Forall₂ QatlibQuantumCircuits.CnotHoles23.SameEntry xs ys →\n    ∀\n      (p :\n        H →\n          QatlibQuantumCircuits.CnotHoles23.Amplitudes (Fin n) → QatlibQuantumCircuits.CnotHoles23.Amplitudes (Fin n)),\n      QatlibQuantumCircuits.CnotHoles23.runPlug p xs = QatlibQuantumCircuits.CnotHoles23.runPlug p ys",
+    "statement_sha256": "43c685e477d25edb11610dc7fc405b649df1c6c3781abedd8ca756df33d438a0"
+  },
+  "QatlibQuantumCircuits.CnotHoles23.runPlug_eq": {
+    "file": "QatlibQuantumCircuits/Papers/CnotHoles23/CompiledPlugging.lean",
+    "module": "QatlibQuantumCircuits.Papers.CnotHoles23.CompiledPlugging",
+    "note": "Evaluation with compiled blocks agrees with the abstract ordered comb.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "CnotHoles23"
+      }
+    ],
+    "statement": "theorem runPlug_eq : ∀ {n : ℕ} {H : Type u_1}\n  (p : H → QatlibQuantumCircuits.CnotHoles23.Amplitudes (Fin n) → QatlibQuantumCircuits.CnotHoles23.Amplitudes (Fin n))\n  (xs : QatlibQuantumCircuits.CnotHoles23.OrderedComb (Fin n) H),\n  QatlibQuantumCircuits.CnotHoles23.runPlug p xs = QatlibQuantumCircuits.CnotHoles23.plug p xs",
+    "statement_sha256": "06b139afb369093a4b054a6fd5c58d1b079b042dcb1ba3cb527bfb027e933fc9"
   },
   "QatlibQuantumCircuits.CoherRouter25.route_involutive": {
     "file": "QatlibQuantumCircuits/Papers/CoherRouter25/AddressBranches.lean",
@@ -4910,6 +5075,22 @@
     "statement": "theorem edge_cnot_elimination : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} {control target : V}\n  (edge : G.Adj control target) (A : Matrix V V (ZMod 2)),\n  have g := { control := control, target := target, distinct := ⋯ };\n  g.parity * A = A.updateRow target (A target + A control) ∧\n    A * g.parity = A.updateCol control fun i => A i control + A i target",
     "statement_sha256": "3455aa3a368d8bc814b4ac61bc9127cc2e2237518b1065c8b79152b7ca87e2d2"
   },
+  "QatlibQuantumCircuits.GraphCnot23.edge_execution": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/CompiledEdge.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.CompiledEdge",
+    "note": "The same edge supplies the binary row update, its quantum action, and its cost.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem edge_execution : ∀ {V : Type u_1} {n : ℕ} {G : SimpleGraph V} {a b : V} (e : V ≃ Fin n) (edge : G.Adj a b)\n  (A : Matrix (Fin n) (Fin n) (ZMod 2)) (r : Qatlib.Foundations.PureStateMath.Reg n),\n  have g := QatlibQuantumCircuits.GraphCnot23.edgeGate e edge;\n  have B := A.updateRow (e b) (A (e b) + A (e a));\n  have gs := [g];\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A = B ∧\n    Qatlib.Foundations.QueryWordCore.Circuit.Run 1 (QatlibQuantumCircuits.BinaryCircuit.compile gs)\n          (Qatlib.Foundations.PureStateMath.Ket\n            (QatlibQuantumCircuits.BinaryCircuit.decode (A.mulVec (QatlibQuantumCircuits.BinaryCircuit.encode r)))) =\n        Qatlib.Foundations.PureStateMath.Ket\n          (QatlibQuantumCircuits.BinaryCircuit.decode (B.mulVec (QatlibQuantumCircuits.BinaryCircuit.encode r))) ∧\n      Qatlib.Foundations.QueryWordCore.Circuit.QueryCount (QatlibQuantumCircuits.BinaryCircuit.compile gs) = 0 ∧\n        Qatlib.Foundations.QueryWordCore.Circuit.GateCount (QatlibQuantumCircuits.BinaryCircuit.compile gs) = 1 ∧\n          Qatlib.Concepts.GateKit.twoQOf (QatlibQuantumCircuits.BinaryCircuit.gates gs) = 1",
+    "statement_sha256": "139bbcaa563c4f01d869bdb9cdb3a3bb1f10f0ca9a55ff0f14c640f166c8b52a"
+  },
   "QatlibQuantumCircuits.GraphCnot23.two_key_qubits": {
     "file": "QatlibQuantumCircuits/Papers/GraphCnot23/KeyQubits.lean",
     "module": "QatlibQuantumCircuits.Papers.GraphCnot23.KeyQubits",
@@ -5069,6 +5250,22 @@
     ],
     "statement": "theorem distinct_prefix_bound : ∀ (k : ℕ), ∑ j ∈ Finset.range k, (j + 2) * 2 ^ (k - 1 - j) + (k + 3) = 3 * 2 ^ k",
     "statement_sha256": "d4fe587310a0f2f15013c3aa047fc76dac584797b96a4853c83a61499b3d4c28"
+  },
+  "QatlibQuantumCircuits.GreedyCnot22.execute_reverse": {
+    "file": "QatlibQuantumCircuits/Papers/GreedyCnot22/CompiledReverse.lean",
+    "module": "QatlibQuantumCircuits.Papers.GreedyCnot22.CompiledReverse",
+    "note": "Reversing the elimination list synthesizes the requested basis map with the same gate count.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GreedyCnot22"
+      }
+    ],
+    "statement": "theorem execute_reverse : ∀ {n : ℕ} (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot (Fin n))) (A : Matrix (Fin n) (Fin n) (ZMod 2)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A = 1 →\n    (∀ (r : Qatlib.Foundations.PureStateMath.Reg n),\n        Qatlib.Foundations.QueryWordCore.Circuit.Run 1 (QatlibQuantumCircuits.BinaryCircuit.compile gs.reverse)\n            (Qatlib.Foundations.PureStateMath.Ket r) =\n          Qatlib.Foundations.PureStateMath.Ket\n            (QatlibQuantumCircuits.BinaryCircuit.decode (A.mulVec (QatlibQuantumCircuits.BinaryCircuit.encode r)))) ∧\n      Qatlib.Foundations.QueryWordCore.Circuit.IsUnitaryCircuit\n          (QatlibQuantumCircuits.BinaryCircuit.compile gs.reverse) ∧\n        Qatlib.Foundations.QueryWordCore.Circuit.QueryCount (QatlibQuantumCircuits.BinaryCircuit.compile gs.reverse) =\n            0 ∧\n          Qatlib.Foundations.QueryWordCore.Circuit.GateCount (QatlibQuantumCircuits.BinaryCircuit.compile gs.reverse) =\n              gs.length ∧\n            Qatlib.Concepts.GateKit.twoQOf (QatlibQuantumCircuits.BinaryCircuit.gates gs.reverse) = gs.length",
+    "statement_sha256": "86bd7d8487901ba2cec1abe214fad5eea3d7888deb8cad5ab458c42a2501f477"
   },
   "QatlibQuantumCircuits.GreedyCnot22.greedy_step": {
     "file": "QatlibQuantumCircuits/Papers/GreedyCnot22/RowElimination.lean",

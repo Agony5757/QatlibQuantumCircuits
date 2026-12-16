@@ -77,6 +77,13 @@
         "c003"
       ],
       "note": "Proves the exact finite weighted row-operation sum for the distinct-prefix phase (and hence its 3·2^k bound). The count of duplicate-row steps and the synthesis recurrence remain open."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.GreedyCnot22.execute_reverse",
+      "claims": [
+        "c001"
+      ],
+      "note": "Given a trace reducing the binary input to the identity, its reversal implements the input on basis states. It is unitary, makes no queries and has one two-qubit gate per supplied instruction. This gives no selector or termination bound."
     }
   ],
   "supplemental_results": [],
@@ -86,8 +93,13 @@
     "math": {
       "rank": "C",
       "target": "Selector correctness, triangular elimination and synthesis of invertible binary matrices.",
-      "boundary": "§3.1, Algorithm 1, Synthesis: Earlier-to-later row addition preserves unit lower triangular form and zeros every matching coefficient, including common ones. The reversed trace implements the initial operator whenever the forward trace reduces it to identity. §§3.1–3.2, SelectRowOperation and Algorithm 2; §4: The stated source obligation remains open.",
+      "boundary": "§3.1, Algorithm 1, Synthesis: Earlier-to-later row addition preserves unit lower triangular form and zeros every matching coefficient, including common ones. The reversed trace implements the initial operator whenever the forward trace reduces it to identity. §§3.1–3.2, SelectRowOperation and Algorithm 2; §4: The stated source obligation remains open. Given a trace reducing the binary input to the identity, its reversal implements the input on basis states. It is unitary, makes no queries and has one two-qubit gate per supplied instruction. This gives no selector or termination bound.",
       "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GreedyCnot22.execute_reverse",
+          "coverage": "partial_support",
+          "note": "Given a trace reducing the binary input to the identity, its reversal implements the input on basis states. It is unitary, makes no queries and has one two-qubit gate per supplied instruction. This gives no selector or termination bound."
+        },
         {
           "fqn": "QatlibQuantumCircuits.GreedyCnot22.greedy_step",
           "coverage": "full",
@@ -115,8 +127,13 @@
     "circuit": {
       "rank": "C",
       "target": "Implementation by the reverse CNOT trace and synthesis of both triangular factors.",
-      "boundary": "§3.1, Algorithm 1, Synthesis: Earlier-to-later row addition preserves unit lower triangular form and zeros every matching coefficient, including common ones. The reversed trace implements the initial operator whenever the forward trace reduces it to identity. §§3.1–3.2, SelectRowOperation and Algorithm 2; §4: The stated source obligation remains open.",
+      "boundary": "§3.1, Algorithm 1, Synthesis: Earlier-to-later row addition preserves unit lower triangular form and zeros every matching coefficient, including common ones. The reversed trace implements the initial operator whenever the forward trace reduces it to identity. §§3.1–3.2, SelectRowOperation and Algorithm 2; §4: The stated source obligation remains open. Given a trace reducing the binary input to the identity, its reversal implements the input on basis states. It is unitary, makes no queries and has one two-qubit gate per supplied instruction. This gives no selector or termination bound.",
       "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.GreedyCnot22.execute_reverse",
+          "coverage": "partial_support",
+          "note": "Given a trace reducing the binary input to the identity, its reversal implements the input on basis states. It is unitary, makes no queries and has one two-qubit gate per supplied instruction. This gives no selector or termination bound."
+        },
         {
           "fqn": "QatlibQuantumCircuits.GreedyCnot22.greedy_step",
           "coverage": "full",
@@ -144,6 +161,6 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f"
+    "library_commit": "0fc05b705ccad906a8ded0b83b93961ad63be2b2"
   }
 }
