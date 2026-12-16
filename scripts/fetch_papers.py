@@ -24,10 +24,34 @@ def read(name):
     return json.loads((ROOT / "workflow" / name).read_text())
 
 
+def read_metadata():
+    index = ROOT / "metadata/papers.json"
+    yield from json.loads(index.read_text(encoding="utf-8")).values()
+    for path in (ROOT / "metadata/papers").glob("*.json"):
+        yield json.loads(path.read_text(encoding="utf-8"))
+
+
+def verify_reassigned(moved, records):
+    """Prevent a historical citation from becoming a second implementation batch."""
+    arxiv = {r["arxiv_id"] for r in moved}
+    ids = {r["qatlas_id"] for r in moved}
+    dois = {r["doi"].casefold().rstrip(".") for r in moved if r["doi"]}
+    for rec in records:
+        work = re.sub(r"v[0-9]+$", "", rec.get("arxiv_id") or "")
+        doi = re.sub(r"^(?:https?://(?:dx[.])?doi[.]org/|doi: *)", "",
+                     (rec.get("doi") or "").strip().casefold()).rstrip(".")
+        if work in arxiv or rec.get("qatlas_id") in ids or doi in dois:
+            raise ValueError(f"Transferred work belongs to another domain: {work or doi}")
+
+
 def validate():
     intake = read("intake.json")
     roster = read("batch-roster.json")
     rows = intake["papers"]
+    identities = [(r["assigned_field"], r["field_ordinal"], r["completion_batch"], r["arxiv_id"], r["qatlas_id"])
+                  for r in rows]
+    if hashlib.sha256(json.dumps(identities).encode()).hexdigest() != "5e1b5e8e38e65b48300108c60faa58e2969285436b0c2c4d0345dbcbf2d22404":
+        raise ValueError("Historical identities or numbering changed")
     if len(rows) != intake["works"]:
         raise ValueError("Intake count differs from the frozen manifest")
     by_field = defaultdict(list)
@@ -52,6 +76,26 @@ def validate():
             raise ValueError(f"Mixed or invalid batch {batch['number']}")
         if batch["number"] != members[0]["completion_batch"] or batch["ordinals"] != [r["field_ordinal"] for r in members]:
             raise ValueError(f"Roster positions differ for batch {batch['number']}")
+
+    # Preserve the historical manifest and close its transferred slots before selecting sources.
+    archived = set(range(66, 79))
+    moved = [r for r in rows if r["assigned_field"] == "A25"]
+    if (len(moved) != 103 or intake["final_batch"] != 105 or
+            {r["completion_batch"] for r in moved} != archived):
+        raise ValueError("Expected A25 in historical batches 66–78")
+    if any(r["assigned_field"] != "A25" for b in archived for r in by_batch[b]):
+        raise ValueError("An archived batch contains another field")
+    if any(r["batch"] in archived or r["field"] == "A25" for r in roster["papers"]):
+        raise ValueError("A25 source locks belong to QatlibQuantumErrorCorrection")
+    verify_reassigned(moved, read_metadata())
+    for number in archived:
+        del by_batch[number]
+    rows = [r for r in rows if r["assigned_field"] != "A25"]
+    intake = {**intake, "works": len(rows), "papers": rows,
+              "fields": {k: v for k, v in intake["fields"].items() if k != "A25"},
+              "batches": [b for b in batches if b["number"] not in archived],
+              "archived_batches": sorted(archived)}
+
     locked_by_batch = defaultdict(list)
     registered = {r["arxiv_id"]: r for r in rows}
     locks = roster["papers"]
@@ -147,6 +191,8 @@ def main():
         if args.latest and not locked:
             parser.error("there are no frozen batches")
         batch = max(locked) if args.latest else args.batch
+        if batch in intake["archived_batches"]:
+            parser.error(f"Archived A25 batch. Use QatlibQuantumErrorCorrection batch {batch + 27}")
         rows = locked.get(batch)
         if batch not in batches:
             parser.error(f"unknown paper batch {batch}")
