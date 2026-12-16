@@ -14,9 +14,8 @@ to the set of products even when many different words have the same action.
 
 namespace QatlibQuantumCircuits.DepthOpt12
 
-variable {G : Type*} [Group G]
+variable {G : Type*}
 
-omit [Group G] in
 private theorem count_extensions (letters : List G) (ws : List (List G)) :
     (letters.flatMap fun g => ws.map (g :: ·)).length = letters.length * ws.length := by
   induction letters with
@@ -32,6 +31,8 @@ theorem word_count (layers : List G) (d : ℕ) :
   | zero => simp [words]
   | succ d ih =>
     rw [words, count_extensions, ih, pow_succ, Nat.mul_comm]
+
+variable [Group G]
 
 /-- There is a finite table representing exactly the depth-d products of the given
 parallel layers, and its cardinality is at most the d-th power of the alphabet size. -/
