@@ -4,6 +4,8 @@
 
 This library covers gate synthesis, connectivity constraints and correctness of circuit transformations. The [paper index](metadata/papers.json) contains 432 records. Some cover selected results only. Each record describes its scope and open obligations.
 
+We formalize original research papers. Reviews, surveys, tutorials, lecture notes and textbooks help locate primary sources. They remain available for citation and do not count as new formalization targets.
+
 The [original 830-work intake](workflow/intake.json) preserves all batch numbers. This repository now reviews 727 candidates. Batches 66–78 are archived. [Quantum Error Correction](https://github.com/quantum-atlas-ai/QatlibQuantumErrorCorrection/issues/1) owns their 103 A25 works, in batches 93–105. Batch 105 here audits the remaining 727.
 
 Build this domain library independently. Qatlib provides common definitions, algorithm interfaces and Zoo papers. Domain-specific results and their evidence live here. Consult Metadata for references without installing other domain repositories. [Optional certificates](https://github.com/quantum-atlas-ai/qatlib-certificates) are available separately.

@@ -4,6 +4,8 @@
 
 本仓研究量子门综合、线路连通性和电路变换的正确性。 [论文索引](metadata/papers.json)有 432 条登记。部分论文只覆盖选定结论，范围与缺口见各篇记录。
 
+新增形式化只面向原始研究论文。综述、调查文章、教程、讲义和教科书用于查找原始出处，保留引用和历史记录，不作为新的形式化目标。
+
 本仓负责 727 篇候选。[原 830 篇清册](workflow/intake.json)保留历史批号。第 66–78 批仅供追溯，其中 A25 的 103 篇改由[量子纠错仓](https://github.com/quantum-atlas-ai/QatlibQuantumErrorCorrection/issues/1)第 93–105 批负责。本仓第 105 批验收其余 727 篇。
 
 各领域仓独立构建。Qatlib 提供通用定义、算法接口与 Zoo 论文。这里保留领域论文的原文主张和证明。跨论文引用可在 Metadata 查询，其他领域仓无需安装。[可选计算证书](https://github.com/quantum-atlas-ai/qatlib-certificates)按需领取。
