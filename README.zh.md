@@ -1,6 +1,6 @@
 # 量子电路与编译
 
-[English](README.md) · [规划 #1](../../issues/1) · [台账 #112](../../issues/112) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+[English](README.md) · [规划 #1](https://github.com/quantum-atlas-ai/QatlibQuantumCircuits/issues/1) · [台账 #112](https://github.com/quantum-atlas-ai/QatlibQuantumCircuits/issues/112) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
 本仓研究量子门综合、线路连通性和电路变换的正确性。 [论文索引](metadata/papers.json)有 432 条登记。部分论文只覆盖选定结论，范围与缺口见各篇记录。
 

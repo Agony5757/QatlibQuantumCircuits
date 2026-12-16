@@ -1,6 +1,6 @@
 # Quantum circuits and compilation
 
-[简体中文](README.zh.md) · [Plan #1](../../issues/1) · [Ledger #112](../../issues/112) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+[简体中文](README.zh.md) · [Plan #1](https://github.com/quantum-atlas-ai/QatlibQuantumCircuits/issues/1) · [Ledger #112](https://github.com/quantum-atlas-ai/QatlibQuantumCircuits/issues/112) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
 This library covers gate synthesis, connectivity constraints and correctness of circuit transformations. The [paper index](metadata/papers.json) contains 432 records. Some cover selected results only. Each record describes its scope and open obligations.
 
