@@ -1,20 +1,32 @@
-# 量子电路与编译
+<div align="center">
 
-[English](README.md) · [规划 #1](https://github.com/quantum-atlas-ai/QatlibQuantumCircuits/issues/1) · [台账 #112](https://github.com/quantum-atlas-ai/QatlibQuantumCircuits/issues/112) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+# Qatlib · 量子电路与编译
 
-本仓研究量子门综合、线路连通性和电路变换的正确性。 [论文索引](metadata/papers.json)有 432 条登记。部分论文只覆盖选定结论，范围与缺口见各篇记录。
+[English](README.md) · [论文库](https://quantum-atlas-ai.github.io/qatlib/papers.html?repo=QatlibQuantumCircuits) · [论文勘误](https://quantum-atlas-ai.github.io/qatlib/papers.html?repo=QatlibQuantumCircuits&tab=errata) · [依赖与编译](https://quantum-atlas-ai.github.io/qatlib/papers.html?tab=build) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
-新增形式化只面向原始研究论文。综述、调查文章、教程、讲义和教科书用于查找原始出处，保留引用和历史记录，不作为新的形式化目标。
+</div>
 
-本仓负责 727 篇候选。[原 830 篇清册](workflow/intake.json)保留历史批号。第 66–78 批仅供追溯，其中 A25 的 103 篇改由[量子纠错仓](https://github.com/quantum-atlas-ai/QatlibQuantumErrorCorrection/issues/1)第 93–105 批负责。本仓第 105 批验收其余 727 篇。
+近似实现一个相位门，再把它变成受控门，误差会有多大？本库研究量子门综合、硬件连通性约束和电路变换的正确性。
 
-各领域仓独立构建。Qatlib 提供通用定义、算法接口与 Zoo 论文。这里保留领域论文的原文主张和证明。跨论文引用可在 Metadata 查询，其他领域仓无需安装。[可选计算证书](https://github.com/quantum-atlas-ai/qatlib-certificates)按需领取。
+[论文索引](metadata/papers.json)将原文版次、Lean 声明和证明范围关联起来。复用结论前，请核对定理的前提与尚未覆盖的情形。
 
-[版本锁](workflow/baseline.json)固定 [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10) 和 [Metadata v2026.12.10](https://github.com/quantum-atlas-ai/qatlib-metadata/releases/tag/v2026.12.10)，数据格式仍为 v4。SpinOrbit20 直接导入共享的比特翻转定义。光学模型使用翻转概率，共享通道接收其互补概率。见[普通消费者](verification/SpinOrbitBitFlipConsumer.lean)。
+## 使用本库
 
-## 实际调用
+安装 [elan](https://github.com/leanprover/elan) 后，在仓库根目录执行命令。[工具链](lean-toolchain)固定为 Lean 4.35.0，唯一直接的 [Lake 依赖](lakefile.toml)是 [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10)。无需下载其他领域仓。
 
-安装 [elan](https://github.com/leanprover/elan)，在仓库根目录按 [lean-toolchain](lean-toolchain) 和 [Lake 锁文件](lake-manifest.json) 构建指定模块。当前直接依赖只有 [Qatlib](https://github.com/quantum-atlas-ai/qatlib)。
+在给定范数约束下，若辅助比特处于零态的振幅与目标单位相位相差至多 ε，受控制备的输出误差平方就不超过 ε² + 2ε。
+
+```lean
+import QatlibQuantumCircuits.Papers.AncillaCT12.ControlledError
+
+#check QatlibQuantumCircuits.AncillaCT12.controlled_error
+```
+
+[定理源码](QatlibQuantumCircuits/Papers/AncillaCT12/ControlledError.lean) · [调用示例](verification/Batch01Consumer.lean)
+
+[比特翻转示例](verification/SpinOrbitBitFlipConsumer.lean)还展示了如何换算参数。光学模型传入翻转概率，主库的共享通道传入比特保持不变的概率。
+
+只构建此模块时，先查看依赖，再获取所需缓存，最后运行 Lake。
 
 ```sh
 python3 -B scripts/check.py plan --target QatlibQuantumCircuits.Papers.AncillaCT12.ControlledError
@@ -22,28 +34,29 @@ python3 -B scripts/check.py cache --target QatlibQuantumCircuits.Papers.AncillaC
 lake build +QatlibQuantumCircuits.Papers.AncillaCT12.ControlledError
 ```
 
-```lean
-import QatlibQuantumCircuits.Papers.AncillaCT12.ControlledError
-```
+## 论文与勘误
 
-[消费者示例](verification/Batch01Consumer.lean) · 用 AncillaCT12 的前提，把复相位近似误差 ε 转为受控误差平方上界 ε² + 2ε。
+本库只对原始研究论文中的结果开展形式化。综述、调查文章、教程、讲义和教材用于了解背景、追溯原始出处。
 
-## 固定版论文
+每篇[论文记录](metadata/papers)的 `errata` 字段保留核查结论，区分已确认、仅记录和核查无误。发现疑点时，请[提交问题](https://github.com/quantum-atlas-ai/QatlibQuantumCircuits/issues/new)，注明原文版次、页码或公式编号，并附上依据。
 
-[原文清单](workflow/batch-roster.json)记录本例所选范围。需要 Python 3.11 以上版本。先从仓库根目录列单，再按相同选择批量下载并核对 SHA-256。 指定批次时改用 `--batch N`。
+### 获取原文
+
+使用 Python 3.11 或更高版本，先列出[原文清单](workflow/batch-roster.json)中默认选取的条目，再下载对应版次。下载程序会核对每个文件的 SHA-256 摘要。
 
 ```sh
 python3 -m venv ../QatlibQuantumCircuits-paper-tools
 . ../QatlibQuantumCircuits-paper-tools/bin/activate
 python -m pip install 'qatlas-cli==0.34.0'
-python -B scripts/fetch_papers.py --check
-python -B scripts/fetch_papers.py --list --latest
-python -B scripts/fetch_papers.py --download ../QatlibQuantumCircuits-papers --latest
+python -B scripts/fetch_papers.py --list
+python -B scripts/fetch_papers.py --download ../QatlibQuantumCircuits-papers
 ```
 
-## 完整验收
+## 验证
 
-首次构建还需准备锁定的上游。以下命令用于整仓验证，完整门禁见 [GitHub Actions](.github/workflows/verify.yml)。
+[版本记录](workflow/baseline.json)将 [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10) 与 [Metadata v2026.12.10](https://github.com/quantum-atlas-ai/qatlib-metadata/releases/tag/v2026.12.10) 配对。[Lake 清单](lake-manifest.json)锁定间接依赖。全部检查见[验证工作流](.github/workflows/verify.yml)。
+
+如需验证整个库，依次运行静态检查、构建、公理审计和上面的调用示例。
 
 ```sh
 python3 -B scripts/check.py lint
@@ -53,4 +66,4 @@ python3 -B scripts/check.py audit
 lake --no-build lean verification/Batch01Consumer.lean
 ```
 
-[工具与上游版本](workflow/baseline.json) · [Metadata v4](metadata/manifest.json) · [Qatlib](https://github.com/quantum-atlas-ai/qatlib)
+[Qatlib](https://github.com/quantum-atlas-ai/qatlib) · [Metadata v4](metadata/manifest.json) · [可选计算证书](https://github.com/quantum-atlas-ai/qatlib-certificates)
