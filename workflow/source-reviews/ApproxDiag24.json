@@ -1,25 +1,336 @@
 {
   "paper_id": "ApproxDiag24",
   "source_sha256": "f9b5cef82337dd810e933d338d370ddcfad602af99ccc92ae8d5510f01400553",
-  "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f",
-  "consumer": "verification/Batch01Consumer.lean",
+  "library_commit": "3f54705fbdf0441054bc3539cf6ee5c973ee3ec3",
   "source_version": "2412.01869v1",
   "dimensions": {
     "math": {
-      "target": "The diagonal distance, omitted phase contribution and error estimates for a selected subset.",
-      "boundary": "§3.2, Eq. (2); §3.3.1, single omitted phase: Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real. §3.3 and §4, Algorithms 1–6: The stated source obligation remains open.",
+      "target": "Walsh representation, angle calibration, the specified errors and importance, weighted selection, path rules and finite-data consistency.",
+      "boundary": "Coefficient statements, literal complex squares, half-Euclidean distance and normalized diagonal error are distinguished. The ranking counterexample applies at arbitrarily small angles.",
       "claims": {
         "c001": {
           "core": true,
-          "extent": "restricted",
+          "extent": "full",
           "evidence": {
             "QatlibQuantumCircuits.ApproxDiag24.omit_one": {
-              "coverage": "restricted",
-              "note": "Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real."
+              "coverage": "full",
+              "note": "Each affected coordinate of a multiplicative phase contributes its squared half-chord."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.single_sum": {
+              "coverage": "full",
+              "note": "The half-Euclidean squared distance for one Walsh coefficient is the dimension times sin²(u/2), with both sign branches covered."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.omit_walsh": {
+              "coverage": "full",
+              "note": "On setting one coefficient to zero the normalized error is exactly |sin(u/2)|. The result includes the constant mode."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.normalized": {
+              "coverage": "equivalent",
+              "note": "The dimension factor is explicit. The norm is on diagonal entries with complex magnitudes as indicated by the Euclidean terminology."
             }
           }
         },
         "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.coefficient_formula": {
+              "coverage": "full",
+              "note": "The normalized transform uses all 2ⁿ sign rows including the constant."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.inversion": {
+              "coverage": "full",
+              "note": "Every real diagonal phase vector is recovered from that transform."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.recover": {
+              "coverage": "full",
+              "note": "The reverse identity establishes uniqueness for fixed real representatives."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.parseval": {
+              "coverage": "full",
+              "note": "The unnormalized transform multiplies squared energy by the number of input labels."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c007": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.factor": {
+              "coverage": "full",
+              "note": "Exponentiating the full sum gives the product of all character contributions."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.selected_product": {
+              "coverage": "full",
+              "note": "Multiplication over a finite set yields exactly the selected spectrum, independent of enumeration order."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.execute": {
+              "coverage": "full",
+              "note": "Under a realized nonzero table, one scalar and the calibrated physical word have precisely this action on every amplitude."
+            }
+          }
+        },
+        "c008": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.fixed_site": {
+              "coverage": "restricted",
+              "note": "For any fixed rotation wire, arbitrary CNOT networks can compute, expose and undo every nonzero row there. No preservation of CNOT cost is asserted. Restricting all CNOT targets as well would exclude rows."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.move_site": {
+              "coverage": "full",
+              "note": "Two directed CNOTs move a linear form between distinct wires before a rotation."
+            }
+          }
+        },
+        "c009": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c010": {
+          "core": false,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.utility_saving": {
+              "coverage": "restricted",
+              "note": "Strict gain from additional savings requires a positive denominator."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.utility_error": {
+              "coverage": "restricted",
+              "note": "At fixed positive savings and positive errors, smaller error gives larger utility. Zero savings and exact synthesis need separate conventions."
+            }
+          }
+        },
+        "c011": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c012": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.FiveWire.table_one": {
+              "coverage": "full",
+              "note": "All ordered pairs of the 32 printed entries have identical strict comparison for absolute coefficient and reported error."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.FiveWire.all_single": {
+              "coverage": "full",
+              "note": "The rational sine polynomial and a complex exponential remainder bound the discrepancy in each row by 0.00006."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.FiveWire.extremes": {
+              "coverage": "full",
+              "note": "The reported absolute angles lie in the principal range and the extreme errors are bounded by the displayed endpoints."
+            }
+          }
+        },
+        "c013": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c014": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.FiveWire.matching_ids": {
+              "coverage": "full",
+              "note": "The first two reported sets remove the first three rows by magnitude, together with the fourth or fifth."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.FiveWire.first_beats_second": {
+              "coverage": "full",
+              "note": "For the printed coefficients, the first loss is strictly less than the second for every bijection between indices and binary masks."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.FiveWire.second_beats_rest": {
+              "coverage": "full",
+              "note": "Every other four-element subset has strictly larger loss, including sets not printed among the twenty."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.FiveWire.all_four": {
+              "coverage": "full",
+              "note": "All twenty printed errors differ by less than one last-place unit from the exact values obtained from the printed coefficients."
+            }
+          }
+        },
+        "c015": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.one_gate": {
+              "coverage": "full",
+              "note": "Two parities in one target subcube are one legal directed control apart exactly when they differ in one coordinate."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.cost_lower": {
+              "coverage": "full",
+              "note": "Any sequence of control toggles must have length at least the number of differing coordinates."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.shortest": {
+              "coverage": "full",
+              "note": "The coordinate list of the differing support achieves that cost without a self-control."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.fan_matrix": {
+              "coverage": "full",
+              "note": "The actual CNOT matrix has the prescribed target row, with all other rows fixed."
+            }
+          }
+        },
+        "c016": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c017": {
+          "core": false,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.logistic_strict": {
+              "coverage": "restricted",
+              "note": "Strict order preservation holds for positive adjustment."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.amplified": {
+              "coverage": "restricted",
+              "note": "The midpoint derivative is greater than one exactly above adjustment four. The paper does not impose this sufficient slope range."
+            }
+          }
+        },
+        "c018": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.Path.direct_best": {
+              "coverage": "full",
+              "note": "A successful greedy step takes a true maximizer among the fresh active neighbors and appends exactly one vertex."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.Path.selection": {
+              "coverage": "full",
+              "note": "Starting below the cap, the full scan either fills the requested length or stops with no eligible neighbor."
+            }
+          }
+        },
+        "c019": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c020": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.Path.rotate": {
+              "coverage": "full",
+              "note": "The prefix through the pivot, reversed suffix and fresh neighbor have a valid edge at each junction. The resulting path is simple with the old start, the new endpoint and one extra vertex."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.Path.rotation_legal": {
+              "coverage": "full",
+              "note": "Every rotation candidate satisfying those hypotheses has the required growth certificate."
+            }
+          }
+        },
+        "c021": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c022": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.own_score": {
+              "coverage": "full",
+              "note": "Increasing only the candidate’s own weight strictly increases its score."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.closer": {
+              "coverage": "full",
+              "note": "Nonnegative weights and a nonnegative coefficient guarantee monotonicity under shorter distances to unused vertices."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.visited": {
+              "coverage": "full",
+              "note": "The visited-vertex convention sets the entire score to zero."
+            }
+          }
+        },
+        "c023": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c024": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c026": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c028": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c029": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.Bench.width": {
+              "coverage": "full",
+              "note": "The forty printed records pair by the same saving percentage. Error strictly decreases between each pair of consecutive tabulated widths at all ten percentages."
+            }
+          }
+        },
+        "c030": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c031": {
+          "core": false,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.Bench.means": {
+              "coverage": "full",
+              "note": "Exact equal-weight mean seconds in the stated error window are computed for all four displayed widths."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.Bench.rounded": {
+              "coverage": "restricted",
+              "note": "The four times agree after nearest two-decimal rounding. The extra 14-wire timing in the prose cannot be checked from Table 3."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Precisions in approximate diagonal synthesis and empirical behavior as width and budget vary.",
+      "boundary": "The finite alphabet suffices for a counting bound. Its description length and precision regime are explicit. The empirical scaling remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c032": {
           "core": true,
           "extent": "open",
           "evidence": {}
@@ -27,16 +338,28 @@
       }
     },
     "circuit": {
-      "target": "Phase-gadget path synthesis of approximate diagonal unitaries.",
-      "boundary": "§3.2, Eq. (2); §3.3.1, single omitted phase: Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real. §3.3 and §4, Algorithms 1–6: The stated source obligation remains open. §5, tables and comparison with exact synthesis: The stated source obligation remains open.",
+      "target": "Diagonal circuit semantics, common-target ordering, selected spectra, physical approximation and algorithmic correctness.",
+      "boundary": "A separate scalar gate preserves the constant mode. The repaired path implementation remains in a fixed-target subcube. The exact construction changes targets. No extra quantum register is assumed.",
       "claims": {
         "c001": {
           "core": true,
-          "extent": "restricted",
+          "extent": "full",
           "evidence": {
             "QatlibQuantumCircuits.ApproxDiag24.omit_one": {
-              "coverage": "restricted",
-              "note": "Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real."
+              "coverage": "full",
+              "note": "Each affected coordinate of a multiplicative phase contributes its squared half-chord."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.single_sum": {
+              "coverage": "full",
+              "note": "The half-Euclidean squared distance for one Walsh coefficient is the dimension times sin²(u/2), with both sign branches covered."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.omit_walsh": {
+              "coverage": "full",
+              "note": "On setting one coefficient to zero the normalized error is exactly |sin(u/2)|. The result includes the constant mode."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.normalized": {
+              "coverage": "equivalent",
+              "note": "The dimension factor is explicit. The norm is on diagonal entries with complex magnitudes as indicated by the Euclidean terminology."
             }
           }
         },
@@ -49,14 +372,106 @@
           "core": true,
           "extent": "open",
           "evidence": {}
-        }
-      }
-    },
-    "asymptotic": {
-      "target": "Scale of the exact-synthesis baseline and reported growth in synthesis work.",
-      "boundary": "§5, tables and comparison with exact synthesis: The stated source obligation remains open.",
-      "claims": {
-        "c003": {
+        },
+        "c006": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c007": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.factor": {
+              "coverage": "full",
+              "note": "Exponentiating the full sum gives the product of all character contributions."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.selected_product": {
+              "coverage": "full",
+              "note": "Multiplication over a finite set yields exactly the selected spectrum, independent of enumeration order."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.execute": {
+              "coverage": "full",
+              "note": "Under a realized nonzero table, one scalar and the calibrated physical word have precisely this action on every amplitude."
+            }
+          }
+        },
+        "c008": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.fixed_site": {
+              "coverage": "restricted",
+              "note": "For any fixed rotation wire, arbitrary CNOT networks can compute, expose and undo every nonzero row there. No preservation of CNOT cost is asserted. Restricting all CNOT targets as well would exclude rows."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.move_site": {
+              "coverage": "full",
+              "note": "Two directed CNOTs move a linear form between distinct wires before a rotation."
+            }
+          }
+        },
+        "c011": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c013": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c015": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.one_gate": {
+              "coverage": "full",
+              "note": "Two parities in one target subcube are one legal directed control apart exactly when they differ in one coordinate."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.cost_lower": {
+              "coverage": "full",
+              "note": "Any sequence of control toggles must have length at least the number of differing coordinates."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.shortest": {
+              "coverage": "full",
+              "note": "The coordinate list of the differing support achieves that cost without a self-control."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.fan_matrix": {
+              "coverage": "full",
+              "note": "The actual CNOT matrix has the prescribed target row, with all other rows fixed."
+            }
+          }
+        },
+        "c025": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.Literal.count_at_cap": {
+              "coverage": "full",
+              "note": "A list of C transitions after the sentinel and first phase emits C CNOTs and C+1 rotations."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.Literal.actual_cost": {
+              "coverage": "full",
+              "note": "The physical word also includes one initial X, is unitary with zero queries, and has exactly 2C+2 gates."
+            }
+          }
+        },
+        "c026": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c027": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c028": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c032": {
           "core": true,
           "extent": "open",
           "evidence": {}
@@ -64,8 +479,8 @@
       }
     },
     "resource": {
-      "target": "CNOT budget, gate savings and runtime/error tradeoff.",
-      "boundary": "§3.3 and §4, Algorithms 1–6: The stated source obligation remains open. §5, tables and comparison with exact synthesis: The stated source obligation remains open.",
+      "target": "CNOT and rotation costs, true budget enforcement, exact baselines, utility and measurements.",
+      "boundary": "The C+2 loop count does not by itself guarantee feasibility or restored parity. Finite decimal checks do not reproduce hardware trials.",
       "claims": {
         "c002": {
           "core": true,
@@ -76,8 +491,420 @@
           "core": true,
           "extent": "open",
           "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c010": {
+          "core": false,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.utility_saving": {
+              "coverage": "restricted",
+              "note": "Strict gain from additional savings requires a positive denominator."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.utility_error": {
+              "coverage": "restricted",
+              "note": "At fixed positive savings and positive errors, smaller error gives larger utility. Zero savings and exact synthesis need separate conventions."
+            }
+          }
+        },
+        "c013": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c015": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.one_gate": {
+              "coverage": "full",
+              "note": "Two parities in one target subcube are one legal directed control apart exactly when they differ in one coordinate."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.cost_lower": {
+              "coverage": "full",
+              "note": "Any sequence of control toggles must have length at least the number of differing coordinates."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.shortest": {
+              "coverage": "full",
+              "note": "The coordinate list of the differing support achieves that cost without a self-control."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.fan_matrix": {
+              "coverage": "full",
+              "note": "The actual CNOT matrix has the prescribed target row, with all other rows fixed."
+            }
+          }
+        },
+        "c016": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c018": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.Path.direct_best": {
+              "coverage": "full",
+              "note": "A successful greedy step takes a true maximizer among the fresh active neighbors and appends exactly one vertex."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.Path.selection": {
+              "coverage": "full",
+              "note": "Starting below the cap, the full scan either fills the requested length or stops with no eligible neighbor."
+            }
+          }
+        },
+        "c019": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c020": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.Path.rotate": {
+              "coverage": "full",
+              "note": "The prefix through the pivot, reversed suffix and fresh neighbor have a valid edge at each junction. The resulting path is simple with the old start, the new endpoint and one extra vertex."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.Path.rotation_legal": {
+              "coverage": "full",
+              "note": "Every rotation candidate satisfying those hypotheses has the required growth certificate."
+            }
+          }
+        },
+        "c021": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c023": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c024": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c025": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.Literal.count_at_cap": {
+              "coverage": "full",
+              "note": "A list of C transitions after the sentinel and first phase emits C CNOTs and C+1 rotations."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.Literal.actual_cost": {
+              "coverage": "full",
+              "note": "The physical word also includes one initial X, is unitary with zero queries, and has exactly 2C+2 gates."
+            }
+          }
+        },
+        "c026": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c027": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c028": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c029": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.Bench.width": {
+              "coverage": "full",
+              "note": "The forty printed records pair by the same saving percentage. Error strictly decreases between each pair of consecutive tabulated widths at all ten percentages."
+            }
+          }
+        },
+        "c030": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c031": {
+          "core": false,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.ApproxDiag24.Bench.means": {
+              "coverage": "full",
+              "note": "Exact equal-weight mean seconds in the stated error window are computed for all four displayed widths."
+            },
+            "QatlibQuantumCircuits.ApproxDiag24.Bench.rounded": {
+              "coverage": "restricted",
+              "note": "The four times agree after nearest two-decimal rounding. The extra 14-wire timing in the prose cannot be checked from Table 3."
+            }
+          }
+        },
+        "c032": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
         }
       }
     }
+  },
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§§2.1–2.2 and 3.1, size model, Walsh factorization and common target": [
+        "c004",
+        "c005",
+        "c006",
+        "c007",
+        "c008"
+      ],
+      "Abstract and §§1, 3.2–3.3, metric and single and joint omissions": [
+        "c001",
+        "c009",
+        "c010",
+        "c011",
+        "c012",
+        "c013",
+        "c014"
+      ],
+      "§§4.1.1–4.1.4, adjacency, weights, extensions and fallback": [
+        "c015",
+        "c016",
+        "c017",
+        "c018",
+        "c019",
+        "c020",
+        "c021",
+        "c022",
+        "c023"
+      ],
+      "§4.1.5 and §4.2, full path and hardware program": [
+        "c002",
+        "c024",
+        "c025",
+        "c026",
+        "c028"
+      ],
+      "Abstract and §§5–6, saving baseline and numerical results": [
+        "c003",
+        "c027",
+        "c029",
+        "c030",
+        "c031",
+        "c032"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Compute one deletion with an arbitrary unit-modulus base and separately with a symmetric sign character. Verify the explicit dimension factor and the normalized half-chord.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Test control flow on a trapped cube path, followed by the actual X-prefixed physical circuit. The printed synthesis fails even if a path of exactly the required length is supplied.",
+        "errata": [
+          "e016",
+          "e017",
+          "e018"
+        ]
+      },
+      "c003": {
+        "test": "Recalculate all printed rows and runtimes using exact rational arithmetic. There are no seeds, per-run outcomes or width-14 timing rows for a reproduction.",
+        "errata": [
+          "e021",
+          "e022",
+          "e023"
+        ]
+      },
+      "c004": {
+        "test": "Compare the covering number for a finite alphabet and the exact family with continuously parameterized rotations. A description budget and its relation to n are required for the precision-dependent lower bound.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c005": {
+        "test": "Pair each Boolean input with a single-bit translation to prove orthogonality. Include the zero frequency and verify both inverse identities.",
+        "errata": [
+          "e003"
+        ]
+      },
+      "c006": {
+        "test": "Evaluate both values of the parity bit at coefficient π. The desired two phases agree. The half-coefficient gate has different entries even after multiplying by a scalar.",
+        "errata": [
+          "e002"
+        ]
+      },
+      "c007": {
+        "test": "Expand both the full and a restricted sum and compare termwise with the physical execution. The constant is represented by a scalar with an explicit one-wire realization for a nonempty register.",
+        "errata": [
+          "e003"
+        ]
+      },
+      "c008": {
+        "test": "For a target outside the desired support, move the exposed row with two CNOTs. Contrast with the invariant forbidding this when all targets are the same. The shared target assumption may change CNOT costs.",
+        "errata": [
+          "e004"
+        ]
+      },
+      "c009": {
+        "test": "Substitute the two-entry diagonal (1,i) and its negative. The raw complex sum cancels and the half-Euclidean square is two. A dimension normalization is needed for the stated unit cap.",
+        "errata": [
+          "e005"
+        ]
+      },
+      "c010": {
+        "test": "Compare positive savings at two positive error levels. Zero saving is a strictness counterexample, and zero error leaves the usual ratio undefined.",
+        "errata": [
+          "e006"
+        ]
+      },
+      "c011": {
+        "test": "Compare π with 2π and prove the strictly increasing statement on absolute principal coefficients only.",
+        "errata": [
+          "e007"
+        ]
+      },
+      "c012": {
+        "test": "Check the ordering of all 32 entries and bound sine by an explicit degree-eleven polynomial and the exponential remainder. Keep the half-last-unit exception as an input precision issue.",
+        "errata": [
+          "e009"
+        ]
+      },
+      "c013": {
+        "test": "Analyze two distinct four-row omissions for all 0<u≤1/20. A fourth-order sign correlation reverses the strict importance ranking even in arbitrarily small positive error windows. The positive theorem handles omissions through three with magnitudes bounded by π/2.",
+        "errata": [
+          "e008"
+        ]
+      },
+      "c014": {
+        "test": "Use the exact printed coefficients. Separate the first two four-term choices from every competing subset by a squared-energy lower bound and a sharpened sine inequality. Verify each of the twenty reported errors independently within 0.0001.",
+        "errata": [
+          "e009"
+        ]
+      },
+      "c015": {
+        "test": "Show that a transition must toggle every differing coordinate, and use the XOR support to attain the lower bound. Check the one-coordinate case in both directions.",
+        "errata": [
+          "e004"
+        ]
+      },
+      "c016": {
+        "test": "Check a rank beyond the array, zero scale, ties and a negative signed cutoff compared with rescaled magnitudes. Repair by using one common positive scale and a validated order statistic.",
+        "errata": [
+          "e010"
+        ]
+      },
+      "c017": {
+        "test": "Differentiate at the critical point for arbitrary γ. At γ=0 the curve collapses. At γ=4 the derivative is one. The strict order and amplification tests differ.",
+        "errata": [
+          "e011"
+        ]
+      },
+      "c018": {
+        "test": "Use all admissible neighbors before testing emptiness. Every successful step adds exactly one vertex and a bounded recursion proves the stopping alternative.",
+        "errata": []
+      },
+      "c019": {
+        "test": "Process an inactive neighbor before an active one. At the first empty partial list the inner loop can break while an active option exists. The prose version is separately proved.",
+        "errata": [
+          "e012"
+        ]
+      },
+      "c020": {
+        "test": "Keep the pivot, reverse the whole nonempty suffix and link its new endpoints to the pivot and fresh candidate. Check simplicity, both ends, all old vertices and the exact length.",
+        "errata": []
+      },
+      "c021": {
+        "test": "At index one of the five-vertex cube example, compare the half-open Python slices and the full retained prefix. The first edge of the printed path has distance two. An unchanged maximum also selects the last positive candidate.",
+        "errata": [
+          "e013",
+          "e014"
+        ]
+      },
+      "c022": {
+        "test": "Hold unused weights fixed and increase the candidate’s own importance. Prove termwise distance monotonicity for nonnegative weights. The score includes inactive yet unvisited vertices.",
+        "errata": [
+          "e015"
+        ]
+      },
+      "c023": {
+        "test": "Use two strictly decreasing positive scores with fixed comparison value zero. In a separate cube example the last vertex has no unvisited neighbor at all.",
+        "errata": [
+          "e014",
+          "e015",
+          "e016"
+        ]
+      },
+      "c024": {
+        "test": "Check overlong requests, a successful greedy step at the cap followed by an unconditional append, and the case where the first relaxation cannot progress.",
+        "errata": [
+          "e012",
+          "e013",
+          "e016",
+          "e017"
+        ]
+      },
+      "c025": {
+        "test": "Represent each vertex after the first phase by a directed CNOT and one rotation. Count the emitted chronological query-free unitary word including the initial bit flip.",
+        "errata": []
+      },
+      "c026": {
+        "test": "Run from the zero basis input. Every diagonal target has a nonzero amplitude there. The one initial X leaves zero amplitude at that label after every possible CNOT and Rz suffix.",
+        "errata": [
+          "e018"
+        ]
+      },
+      "c027": {
+        "test": "Close one reflected tour per target. Check the result through actual physical execution and prove the matching worst-case lower bound on the single-sign diagonal. A nominal 2ⁿ comparison should not be read as necessity.",
+        "errata": [
+          "e019",
+          "e022"
+        ]
+      },
+      "c028": {
+        "test": "Test a four-wire subcube with budget four. Including the unique positive adjacent row makes reaching a larger coefficient cost at least six. An initially zero-weight neighbor instead leads to a strictly better feasible word.",
+        "errata": [
+          "e008",
+          "e018",
+          "e020"
+        ]
+      },
+      "c029": {
+        "test": "Compare all ten paired reductions at widths 8, 10, 12 and 15 using the four-decimal integers. Each of the thirty adjacent comparisons is strict.",
+        "errata": []
+      },
+      "c030": {
+        "test": "Filter the forty rows by the stated error window. Compute the extrema and equal-weight mean over the 23 remaining rows and inspect the 15-wire 25 and 30 percent entries and the 12-wire 5 percent ratio.",
+        "errata": [
+          "e021",
+          "e022"
+        ]
+      },
+      "c031": {
+        "test": "Compute exact means over the same window for each displayed width and compare with the stated rounding. The additional 14-wire number has no displayed source column.",
+        "errata": [
+          "e023"
+        ]
+      },
+      "c032": {
+        "test": "The rows support several descriptive trends. No recorded number of dead ends, experimental noise model or device measurements identifies the proposed causal mechanism.",
+        "errata": [
+          "e023"
+        ]
+      }
+    },
+    "exclusions": [
+      "Prior synthesis techniques and future circuit-depth or utility research are background. The precision-sensitive lower bound is included because §2.1 explicitly extends a comparison to diagonal synthesis.",
+      "All real-angle comparisons are mathematical. The finite Boolean support decision is distinct from a floating-point optimizer. No timing or performance guarantee is inferred from proof execution.",
+      "The data check uses only the reported decimal coefficients and equal weighting of displayed eligible rows. It does not reconstruct missing digits, trial weights or hardware behavior."
+    ]
   }
 }

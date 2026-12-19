@@ -10,7 +10,7 @@
   ],
   "year": "2024",
   "arxiv_id": "2412.01869",
-  "summary": "Selects approximate diagonal-unitary phase gadgets under CNOT budgets using an angle-based importance heuristic.",
+  "summary": "Approximate diagonal synthesis by selecting and routing Walsh phases. The review separates printed formulas from normalized chord error and closed tours. It proves the small-angle ranking boundary, the displayed five-wire rankings, and a sharp CNOT baseline without ancillas.",
   "source": {
     "kind": "paper",
     "url": "https://arxiv.org/pdf/2412.01869v1",
@@ -46,6 +46,267 @@
         "circuit",
         "resource"
       ]
+    },
+    {
+      "id": "c004",
+      "locator": "§2.1, p. 2, approximate diagonal synthesis lower bound",
+      "statement": "A similar argument gives an Ω(2ⁿ log(1/ε)/n) elementary-gate size lower bound for approximate n-qubit diagonal synthesis.",
+      "aspects": [
+        "math",
+        "resource",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§2.2, Eq. (1), §3.1 and Algorithm 5 line 1",
+      "statement": "All real diagonal phases on binary inputs have a Walsh expansion in the 2ⁿ sign characters. Dividing the Hadamard transform by 2ⁿ recovers their coefficients.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "§2.2, p. 2, association of a gadget to one monomial",
+      "statement": "With the printed parity phase action, the gadget parameterized by one half the Walsh coefficient contributes the indicated Fourier monomial to the unitary.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "§§2.2–3.1, decomposition into 2ⁿ monomials",
+      "statement": "The exponential of a Walsh expansion factors as a product of diagonal phase contributions. A selected subset gives the phases of its restricted expansion independently of order.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c008",
+      "locator": "§3.1, p. 3, common target assumption",
+      "statement": "One can take the target qubit to be the same for the different parity gadgets without loss of generality.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c009",
+      "locator": "§3.2, p. 3, Eq. (2) and the preceding bounds",
+      "statement": "The displayed distance on diagonal unitaries is a real error between zero and one and separates distinct diagonals.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c010",
+      "locator": "§3.2, p. 3, utility ratio",
+      "statement": "The ratio of the proportion of gates saved to the error improves as the saved proportion rises or the error decreases.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c011",
+      "locator": "§3.3.1, pp. 3–4, single omitted phase",
+      "statement": "The absolute rotation angle orders single-omission importance, with bigger angles producing greater errors.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c012",
+      "locator": "§3.3.1, Table 1, p. 4",
+      "statement": "For the reported five-wire instance the displayed absolute angles and errors for removing one phase are ordered together, with errors small near zero.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c013",
+      "locator": "§1, p. 2, first contribution and §3.3.2, superposition hypothesis",
+      "statement": "Among all subsets with a prescribed number of gadgets, retaining those of largest phase importance minimizes the joint diagonal error.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c014",
+      "locator": "§3.3.2, Table 2, p. 4, four discarded phases",
+      "statement": "In the displayed comparison the lowest error is obtained by removing the four least important entries, and the next lowest by removing the three least important entries and the fifth.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c015",
+      "locator": "§4 and §4.1, graph on phases",
+      "statement": "For a common target the cancellation between consecutive parity gadgets gives an undirected adjacency criterion for retaining only one CNOT between rotations.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c016",
+      "locator": "§4.1.1, Algorithm 1, lines 1–6",
+      "statement": "The standardization and the (C+2)-th largest coefficient used to set the logistic center provide a defined importance threshold for the requested budget.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c017",
+      "locator": "§4.1.1, Algorithm 1, lines 7–8",
+      "statement": "The logistic adjustment preserves the order of phase importance and amplifies differences near the critical point.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c018",
+      "locator": "§4.1.2, admissible neighbors and greedy rule in the prose",
+      "statement": "Selecting a highest-weight active neighbor appends a fresh adjacent vertex. Repeating this rule reaches the length cap or a state with no active neighbor.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c019",
+      "locator": "§4.1.2, Algorithm 2, lines 1–10",
+      "statement": "The printed inner loop implements the stated greedy selection of the best active unvisited neighbor and returns the capped extended path.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c020",
+      "locator": "§4.1.3, path extension in the prose",
+      "statement": "A chord to the tail and a fresh neighbor of the chord successor give a valid one-vertex extension by reversing the suffix. The previous vertices are retained.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c021",
+      "locator": "§4.1.3, Algorithm 3, lines 1–13",
+      "statement": "The printed extension routine implements that rotation, selecting a maximum-importance admissible new vertex, and exits unchanged when none exists.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c022",
+      "locator": "§4.1.4, Eq. (3), distance-weighted fallback score",
+      "statement": "A candidate gains score from its own importance and from greater proximity to important unused vertices, with visited candidates excluded.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c023",
+      "locator": "§4.1.4, Algorithm 4, lines 1–11",
+      "statement": "The printed dead-end routine appends a highest-scoring unvisited neighbor when active selection and extension fail.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c024",
+      "locator": "§4.1.5, Algorithm 5, lines 3–11",
+      "statement": "The integrated search starting at zero and using a sequence of relaxation values terminates with a valid path of C+2 vertices for the requested CNOT limit.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c025",
+      "locator": "§4.2, Algorithm 6, lines 3–6, loop count",
+      "statement": "Given a path of exactly C+2 vertices, one rotation at the first noninitial vertex and a CNOT followed by a rotation for every subsequent vertex use C CNOTs and C+1 rotations.",
+      "aspects": [
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c026",
+      "locator": "§4.2, Algorithm 6, lines 1–6, semantic claim",
+      "statement": "The circuit beginning with X on the target and proceeding along the computed path implements the diagonal unitary obtained from the selected Walsh coefficients.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c027",
+      "locator": "Abstract and §4, exact baseline and CNOT savings",
+      "statement": "An exact algorithm requires 2ⁿ CNOT gates as the comparison baseline for n-qubit diagonal unitaries.",
+      "aspects": [
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c028",
+      "locator": "§§1 and 4, optimization objective",
+      "statement": "The phase-weighted path procedure minimizes the diagonal error for the specified CNOT budget.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c029",
+      "locator": "§§5.1–5.2, Table 3, Fig. 1 and discussion of width",
+      "statement": "At every fixed reported saving percentage the displayed errors fall as the width increases through the four tabulated values.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c030",
+      "locator": "Abstract, §§1, 5.2 and 6, Table 3 examples, Fig. 2 and utility statistics",
+      "statement": "The printed ratios and examples of CNOT savings, their stated range and mean near 3.2 in the 0–12 percent error regime agree with the tabulated data.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c031",
+      "locator": "§5.3, Table 3, abstract and conclusion",
+      "statement": "The stated average times in the range of interest, including the 12- and 15-wire values, agree with the displayed times.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c032",
+      "locator": "§§5.2–5.3 and conclusion, explanations of the trends",
+      "statement": "Fewer dead ends explain lower error, higher utility and the observed timing behavior. Resource savings improve physical fidelity for the tested circuits.",
+      "aspects": [
+        "asymptotic",
+        "circuit",
+        "resource"
+      ]
     }
   ],
   "theorem_bindings": [
@@ -55,49 +316,3266 @@
         "c001"
       ],
       "note": "Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Bench.example_fifteen",
+      "claims": [],
+      "supplemental": "s014"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Bench.means",
+      "claims": [
+        "c031"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Bench.ratios",
+      "claims": [],
+      "supplemental": "s014"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Bench.rounded",
+      "claims": [
+        "c031"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Bench.twelve_endpoint",
+      "claims": [],
+      "supplemental": "s014"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Bench.width",
+      "claims": [
+        "c029"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Detour.after_first",
+      "claims": [],
+      "supplemental": "s011"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Detour.better",
+      "claims": [],
+      "supplemental": "s011"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Detour.excluded",
+      "claims": [],
+      "supplemental": "s011"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Detour.local_choice",
+      "claims": [],
+      "supplemental": "s011"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Detour.route",
+      "claims": [],
+      "supplemental": "s011"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Detour.via_c",
+      "claims": [],
+      "supplemental": "s011"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.all_four",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.all_single",
+      "claims": [
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.alternate_fifth",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.approximate",
+      "claims": [
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.beyond_half_unit",
+      "claims": [
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.endpoints",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.energy_scaled",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.exchange",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.extremes",
+      "claims": [
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.first_beats_second",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.high_check",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.interval",
+      "claims": [
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.l1",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.lower",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.magnitudes",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.matching_ids",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.missing_small",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.partial_im",
+      "claims": [
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.printed_energy",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.ranking",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.rational_check",
+      "claims": [
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.rounded_gap",
+      "claims": [
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.second_beats_rest",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.table_one",
+      "claims": [
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.third_bound",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.top_total",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.upper",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.arbitrarily_small",
+      "claims": [],
+      "note": "The competing subsets both keep the constant. Their errors can be\narbitrarily small even when measured before dimension normalization.",
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.axes_sum",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.better_phase",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.constant",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.even_dependence",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.greedy_phase",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.half_sin",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.magnitude",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.odd_dependence",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.pair_zero",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.precise_rank",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.principal_input",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.reversal",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.selected_larger",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.sizes",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.strict_improvement",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.tilt_bounds",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.top",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.triple_coefficient",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.window",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Grid.alphabet_size",
+      "claims": [],
+      "note": "The word alphabet is finite, with one further symbol for padding.\nFor precision ε = 2 to the power −(k+5), the bound is linear in k.",
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Grid.continuous_failure",
+      "claims": [],
+      "note": "No two-variable worst-case lower bound of this form holds with exact\nreal rotations. The same synthesis witnesses every positive precision.",
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Grid.cover_count",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Grid.exception_count",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Grid.exceptional",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Grid.exponent",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Grid.finite_size",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Grid.gap",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Grid.good",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Grid.one_value",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Grid.precision_bound",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Grid.precision_index",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Grid.read_mark",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Grid.separation",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Grid.separation_scale",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Literal.actual_cost",
+      "claims": [
+        "c025"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Literal.count_at_cap",
+      "claims": [
+        "c025"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Literal.flip",
+      "claims": [],
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Literal.not_diagonal",
+      "claims": [],
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Literal.per_vertex",
+      "claims": [
+        "c025"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Literal.zero_amplitude",
+      "claims": [],
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Moments.c_add",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Moments.c_eq",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Moments.c_zero",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Moments.cancel",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Moments.correlation",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Moments.insert_mode",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Moments.s_add",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Moments.s_eq",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Moments.s_zero",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Moments.skip",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Moments.support",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Moments.take",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Neighbor.symm",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.NoEven.not_sum",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.NoEven.subset",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.Grows.entries",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.Grows.finish",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.Grows.fresh",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.Grows.keeps",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.Grows.length",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.Grows.start",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.Outcome.allowed",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.Outcome.keeps",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.Outcome.start",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.Outcome.stopped",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.Outcome.upper",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.Outcome.valid",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.Progress.prefer",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.adjusted_progress",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.append_legal",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.best_exists",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.choose_best",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.choose_none",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.choose_progress",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.direct_best",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.direct_none",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.pick_best",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.pick_none",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.prefer_none",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.preferred",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.relax",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.rotate",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.rotation_legal",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.rounds_sound",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.run_outcome",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.selection",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.snoc",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.stuck",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.vertex_cap",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.Reaches.extend",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.no_neighbor",
+      "claims": [],
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.no_progress",
+      "claims": [],
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.overshoot",
+      "claims": [],
+      "note": "With C=0 a successful relaxed step reaches the cap two. A further\nappend is still possible and overshoots that cap.",
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.pivot_lost",
+      "claims": [],
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.premature",
+      "claims": [],
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.repair",
+      "claims": [],
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.start",
+      "claims": [],
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.trapped_valid",
+      "claims": [],
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.unrealizable_cap",
+      "claims": [],
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.StepAt.keeps",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.StepAt.symm",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.accepts",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.accumulate",
+      "claims": [
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.active_cap",
+      "claims": [],
+      "supplemental": "s015"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.add_chi",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.add_self_mask",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.afford_iff",
+      "claims": [],
+      "supplemental": "s011"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.all_closed",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.all_length",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.all_tied",
+      "claims": [],
+      "supplemental": "s015"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.all_visit",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.amplified",
+      "claims": [
+        "c017"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.any_site",
+      "claims": [
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.approximation",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.atCost_iff",
+      "claims": [],
+      "supplemental": "s011"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.atom_other",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.atom_self",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.balanced",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.baseline_gap",
+      "claims": [],
+      "supplemental": "s014"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.below_baseline",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.best_energy",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.best_support",
+      "claims": [],
+      "supplemental": "s011"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.binary",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.broad_sine",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.budget_iff",
+      "claims": [],
+      "supplemental": "s011"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.budget_path",
+      "claims": [],
+      "note": "Lookup of a checked rotation word and uniform interpretation on an\narbitrary amplitude vector. The choice of each real maximum is abstract.",
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.build",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.cancel_mask",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.central_sine",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.chain_charge",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.charge_lower",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.charge_prefix",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.cheapest",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.check_iff",
+      "claims": [],
+      "supplemental": "s011"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.chi_add",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.chi_cases",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.chi_comm",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.chi_sq",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.chi_zero",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.chord",
+      "claims": [
+        "c001",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.chord_sq",
+      "claims": [
+        "c001",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.chord_sum",
+      "claims": [
+        "c001",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.circuit_cost",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.cis_phase",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.clear_support",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.close_requires_full",
+      "claims": [],
+      "supplemental": "s013"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.closed",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.closed_fan",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.closer",
+      "claims": [
+        "c022"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.coefficient_formula",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.common_target",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.compute",
+      "claims": [
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.constant_part",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.correct_diag",
+      "claims": [
+        "c001",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.cosine_sum",
+      "claims": [
+        "c001",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.cost_lower",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.cross",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.current_move",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.current_start",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.cutoff",
+      "claims": [],
+      "supplemental": "s015"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.cutoff_range",
+      "claims": [],
+      "supplemental": "s015"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.cycle_controls",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.cycle_length",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.cycle_reaches",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.deleted",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.deleted_energy",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.delta_append",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.delta_cons",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.delta_nil",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.delta_off",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.delta_one",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.delta_reverse",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.dimension_factor",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.distance_self",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.distance_symm",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.distance_triangle",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.distinct_sum",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.empty_affordable",
+      "claims": [],
+      "supplemental": "s011"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.error_comm",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.error_eq_zero",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.error_le_one",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.error_nonneg",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.euclidean_sq",
+      "claims": [
+        "c001"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.exact_synthesis",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.execute",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.factor",
+      "claims": [
+        "c001",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.fan_append",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.fan_identity",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.fan_length",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.fan_matrix",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.fan_one",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.fan_visit",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.fifth_radian",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.fixed_site",
+      "claims": [
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.fixed_sum_impossible",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.flat",
+      "claims": [],
+      "supplemental": "s015"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.follows",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.four_lower",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.full_lower",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.full_spectrum",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.full_width",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.gate_angle",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.gray_controls",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.gray_count",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.gray_last",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.gray_length",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.gray_reaches",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.gray_ready",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.guaranteed",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.guide_count",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.guide_end",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.guide_gates",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.guide_realizes",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.guide_records",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.guided",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.implementation_data",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.importance_abs",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.importance_even",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.inactive_contribution",
+      "claims": [],
+      "note": "The formula sums all unused vertices, including those below threshold.",
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.inversion",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.larger_product",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.larger_sum",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.largest_exists",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.largest_iff",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.last_seen",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.logistic_range",
+      "claims": [],
+      "supplemental": "s015"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.logistic_strict",
+      "claims": [
+        "c017"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.loss_bound",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.loss_cos",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.loss_sq",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.lower_error",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.mask_card",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.midpoint",
+      "claims": [],
+      "supplemental": "s015"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.midpoint_slope",
+      "claims": [
+        "c017"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.missing_target",
+      "claims": [],
+      "note": "A single accumulation target cannot by itself reach a different basis row.",
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.mixed_units",
+      "claims": [],
+      "note": "The raw signed cutoff and a cutoff in normalized magnitude need not\nclassify the same row as active, even for positive adjustments.",
+      "supplemental": "s015"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.move_delta",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.move_length",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.move_off",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.move_site",
+      "claims": [
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.narrow_sine",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.necessary_full",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.no_correlation",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.no_saving",
+      "claims": [],
+      "supplemental": "s013"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.nominal",
+      "claims": [],
+      "note": "A literal five percent saving from 256 CNOTs is not an integral count.",
+      "supplemental": "s014"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.normalized",
+      "claims": [
+        "c001"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.normalized_support",
+      "claims": [
+        "c001"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.omit_walsh",
+      "claims": [
+        "c001"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.one_gate",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.ones_delta",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.open_orbit",
+      "claims": [],
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.opposite",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.optimal_charge",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.orthogonal",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.own_score",
+      "claims": [
+        "c022"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.pair_unit",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.parseval",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.parseval_bilinear",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.periodic_failure",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.phase_add",
+      "claims": [
+        "c001",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.phase_energy",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.phase_l1",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.phase_neg",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.phase_norm",
+      "claims": [
+        "c001",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.phase_pi",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.phase_real",
+      "claims": [
+        "c001",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.phase_sum",
+      "claims": [
+        "c001",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.phase_triangle",
+      "claims": [],
+      "supplemental": "s013"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.phase_zero",
+      "claims": [
+        "c001",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.placed_phase",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.principal",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.principal_strict",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.printed_zero",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.product_error",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.projection",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.proximity",
+      "claims": [
+        "c022"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.radians",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.reaches_exact",
+      "claims": [],
+      "supplemental": "s011"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.realization_action",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.records_block",
+      "claims": [
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.recover",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.relative_angle",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.required",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.retained_energy",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.route_delta",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.route_length",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.route_off",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.route_valid",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.row_one",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.same_bit",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.same_site",
+      "claims": [
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.scalar_local",
+      "claims": [
+        "c007"
+      ],
+      "note": "The charged scalar can be applied to any one wire of a nonempty register."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.scalar_unitary",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.scale",
+      "claims": [],
+      "supplemental": "s015"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.selected",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.selected_product",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.series_single",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.series_sub",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.sharp",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.sharp_approx",
+      "claims": [],
+      "supplemental": "s013"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.shortest",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.sign_rule",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.sign_sum",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.signed_absent",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.signed_add",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.signed_bit",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.signed_congr",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.signed_const",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.signed_scale",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.signed_terms",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.signed_triangle",
+      "claims": [],
+      "supplemental": "s013"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.single",
+      "claims": [
+        "c001"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.single_sum",
+      "claims": [
+        "c001"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.small_error",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.solve_delta",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.spike_character",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.spike_lower",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.sq_error",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.squared",
+      "claims": [
+        "c001",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.stable",
+      "claims": [],
+      "supplemental": "s013"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.stale_choice",
+      "claims": [],
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.stay_out",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.strict_gap",
+      "claims": [],
+      "supplemental": "s014"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.sum_nonneg",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.support_delta",
+      "claims": [
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.supported_tail",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.target_bound",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.template_iff",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.three_ranking",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.threshold",
+      "claims": [
+        "c017"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.tiny_lower",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.too_large",
+      "claims": [],
+      "supplemental": "s015"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.twice",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.two_waypoints",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.unit_diag",
+      "claims": [
+        "c001",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.untouched",
+      "claims": [],
+      "supplemental": "s012"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.up_to_three",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.utility_boundary",
+      "claims": [],
+      "supplemental": "s014"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.utility_error",
+      "claims": [
+        "c010"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.utility_saving",
+      "claims": [
+        "c010"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.valid_ranking",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.visited",
+      "claims": [
+        "c022"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.waypoint",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.ApproxDiag24.wrong_half",
+      "claims": [],
+      "note": "A scalar does not repair the printed half-coefficient parity gate.",
+      "supplemental": "s002"
     }
   ],
-  "supplemental_results": [],
-  "errata": [],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The printed complex squares can cancel. Root mean square half-chord error separates diagonals, is symmetric and lies in [0,1].",
+      "aspects": [
+        "math"
+      ],
+      "scope": "Exact relation to the half-Euclidean distance by division by the square root of the dimension."
+    },
+    {
+      "id": "s002",
+      "statement": "A Walsh coefficient u uses a symmetric rotation of −2u radians. A relative gate also needs the common scalar exp(iu).",
+      "aspects": [
+        "math",
+        "circuit"
+      ],
+      "scope": "Radians and the underlying physical rotation in turns are related explicitly. The half-coefficient counterexample is separate."
+    },
+    {
+      "id": "s003",
+      "statement": "Inside the principal interval, single-omission importance increases strictly with absolute coefficient. It is not globally monotone.",
+      "aspects": [
+        "math",
+        "circuit"
+      ],
+      "scope": "The chord formula is periodic, with an explicit reversal at π and 2π."
+    },
+    {
+      "id": "s004",
+      "statement": "Keeping largest magnitudes minimizes the omitted energy and the resulting certified upper bound, even with ties.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "scope": "The squared normalized loss is at most a quarter of the omitted energy. The real unwrapped mean square is exactly the omitted energy."
+    },
+    {
+      "id": "s005",
+      "statement": "In the absence of nonempty even zero-XOR subfamilies, the mean cosine factors. Ranking is valid through three omissions when all magnitudes are at most π/2.",
+      "aspects": [
+        "math",
+        "circuit"
+      ],
+      "scope": "Both omitted sets in a comparison must satisfy the no-even-relation condition. This is automatic for three or fewer distinct rows."
+    },
+    {
+      "id": "s006",
+      "statement": "A strict four-omission reversal exists on three wires for every positive error window.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "scope": "The eight coefficients are nonzero, both choices retain the constant, and the same strict reversal holds before and after dimension normalization."
+    },
+    {
+      "id": "s007",
+      "statement": "A finite padded alphabet has a precision-dependent counting bound, while an unrestricted real rotation gate model does not.",
+      "aspects": [
+        "math",
+        "resource",
+        "asymptotic"
+      ],
+      "scope": "For at most 2ⁿ choices per slot including padding, covering all diagonals at normalized error ε≤1/512 requires 5nL≥2ⁿ log₂(1/ε). Target phases can be placed independently on a finite grid. No gate-synthesis runtime is asserted."
+    },
+    {
+      "id": "s008",
+      "statement": "With a common target, a prescribed compatible itinerary has minimum transition cost equal to the sum of Hamming distances including the return.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "scope": "Ordering is fixed in this minimum. The chronological implementation executes the labelled rotations on that target and restores the register."
+    },
+    {
+      "id": "s009",
+      "statement": "Guarded maximization, retained-pivot rotation, early exit and repeated relaxation give a budget-safe partial spectrum implementation.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "scope": "The weight and fallback scores use ideal real comparisons. The search starts at a data coordinate after the sentinel, stays in its subcube, and checks the entire cost before accepting a change."
+    },
+    {
+      "id": "s010",
+      "statement": "Defective inner stopping, pivot loss, stale maxima, trapped histories, excessive caps and the unpaired initial X each have explicit obstructions.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "scope": "Counterexamples refer to the printed loops. A corrected itinerary is charged independently."
+    },
+    {
+      "id": "s011",
+      "statement": "Closed-table feasibility is decided by finite Boolean tests and every budget admits a true error minimizer among retained supports. A greedy first choice can be strictly worse.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "scope": "The finite support optimum uses real comparison. Available angles are the retained Walsh coefficients. The four-wire obstruction uses a shared target and budget four."
+    },
+    {
+      "id": "s012",
+      "statement": "A closed reflected construction on n≥1 wires uses 2ⁿ−2 CNOTs, 2ⁿ−1 symmetric phase gates and a scalar. The CNOT count is sharp for exact synthesis.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "scope": "Ancilla-free CNOTs and arbitrary single-wire diagonal phases, with an allowed scalar. The matching example flips the sign of only the zero label. The proof detects missing parities without fixing phase representatives."
+    },
+    {
+      "id": "s013",
+      "statement": "Below normalized error 2⁻ⁿ the same exact worst-case CNOT count is necessary even if all rotation angles are optimized anew.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "scope": "The approximating operator is diagonal, with no extra qubits. This is a worst-case obstruction, independent of random-input average behavior."
+    },
+    {
+      "id": "s014",
+      "statement": "Table 3 gives 23 rows in the low-error window, a mean ratio in (2.978,2.979) and extrema 500/217 and 50/13.",
+      "aspects": [
+        "math",
+        "resource"
+      ],
+      "scope": "Equal row weights. Numerical substitutions and nominal saving ratios are checked separately from any missing experiment logs."
+    },
+    {
+      "id": "s015",
+      "statement": "Rank cutoffs require an in-range positive index and a common normalization. The slope at the midpoint is γ/4.",
+      "aspects": [
+        "math"
+      ],
+      "scope": "A positive scale preserves the order. Strict activity can select fewer than the cutoff rank because tied values at the threshold are excluded."
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c004"
+      ],
+      "classification": "boundary",
+      "summary": "The precision-dependent lower bound needs a gate-description model.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The stated order follows for a finite padded alphabet of at most 2ⁿ choices per slot. If arbitrary exact real rotations and the scalar are allowed as in the construction, the same (2ⁿ−2)+2ⁿ gates suffice at every precision. A uniform lower bound growing with log(1/ε) at that rate cannot apply to this continuous model."
+      },
+      "source": {
+        "locator": "§2.1, last two sentences on approximate synthesis",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=2"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Grid.continuous_failure",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/SizeBound.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c006"
+      ],
+      "classification": "counterexample",
+      "summary": "A half-coefficient relative parity phase does not implement the Walsh character contribution.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "For coefficient u the signs require exp(iu), exp(−iu). The parity phase must use −2u with common factor exp(iu). At u=π no scalar fixes the printed u/2 rule. The later exponential also omits i. This affects the interpretation of α as an Rz angle versus an exponent coefficient."
+      },
+      "source": {
+        "locator": "§2.2, gadget definition and final two paragraphs",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=2"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.wrong_half",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/AngleConvention.lean"
+        }
+      ]
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c005",
+        "c007"
+      ],
+      "classification": "typo",
+      "summary": "The displayed target parameter lists and the binary mask example mix index ranges.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "A k-bit mask has positions 0 through k−1. The Walsh transform acts on 2ᵏ entries including index zero. The constant may be removed up to global phase, but Eq. (2) is sensitive to that phase. Table 1 also contains index zero."
+      },
+      "source": {
+        "locator": "§§2.2–3.1, mask and diagonal parameter vectors",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=3"
+        ]
+      }
+    },
+    {
+      "id": "e004",
+      "claims": [
+        "c008",
+        "c015"
+      ],
+      "classification": "boundary",
+      "summary": "A common rotation site and a common target for every CNOT are different restrictions.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "With all CNOTs targeting wire t, its input coefficient stays one. A different basis row cannot occur there. More general compute and uncompute networks can expose any nonzero parity on a prescribed rotation site, at a possible cost increase. The zero row is contributed by a scalar."
+      },
+      "source": {
+        "locator": "§3.1, last sentence and §4.1, the graph on phases",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=3"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.common_target",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Fan.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.missing_target",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Site.lean"
+        }
+      ]
+    },
+    {
+      "id": "e005",
+      "claims": [
+        "c009"
+      ],
+      "classification": "counterexample",
+      "summary": "The displayed complex squares can cancel, while inserting absolute values alone still gives dimension-dependent diameter.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "For diagonals (1,i) and (−1,−i) the printed squared sum vanishes. The half-Euclidean distance is √2. The half-chord root mean square is one. The latter divides the Euclidean expression by the square root of the number of entries."
+      },
+      "source": {
+        "locator": "§3.2, Eq. (2) and the requirement that error not exceed one",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=3"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.pair_unit",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Printed.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.printed_zero",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Printed.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.dimension_factor",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Printed.lean"
+        }
+      ]
+    },
+    {
+      "id": "e006",
+      "claims": [
+        "c010"
+      ],
+      "classification": "boundary",
+      "summary": "Utility as a ratio requires positive error, and strict improvement as error falls requires positive savings.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "At zero saving both positive error levels have utility zero. At zero error ordinary division has no defined real ratio. The monotonicity statements require the indicated positivity conditions."
+      },
+      "source": {
+        "locator": "§3.2, utility paragraph after Eq. (2)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=3"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.utility_boundary",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Utility.lean"
+        }
+      ]
+    },
+    {
+      "id": "e007",
+      "claims": [
+        "c011"
+      ],
+      "classification": "counterexample",
+      "summary": "Absolute angle does not order importance on all real inputs.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The normalized omission error is |sin(u/2)| for Walsh coefficient u. It is one at π and zero at 2π. A principal range on the coefficients or reduction modulo a period is needed."
+      },
+      "source": {
+        "locator": "§3.3.1, pp. 3–4",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=4"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.periodic_failure",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Importance.lean"
+        }
+      ]
+    },
+    {
+      "id": "e008",
+      "claims": [
+        "c013",
+        "c028"
+      ],
+      "classification": "counterexample",
+      "summary": "Even strict importance ordering at arbitrarily small positive angles need not minimize the error after four omissions.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "On three wires take u in (0,1/20]. The three unit masks have coefficient u, mask 110 has 2u−u⁴/16 and all other masks have 2u. Omitting the four smallest discards 110. Swapping it for 111 gives a fourth-order sine term and strictly smaller error. Both choices retain the constant. This persists with all input phases inside the principal range and both error conventions arbitrarily small."
+      },
+      "source": {
+        "locator": "§1, first contribution and §3.3.2",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=4"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.sizes",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Selection.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.precise_rank",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Selection.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.strict_improvement",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Selection.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.FourRows.arbitrarily_small",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/SmallAngles.lean"
+        }
+      ]
+    },
+    {
+      "id": "e009",
+      "claims": [
+        "c012",
+        "c014"
+      ],
+      "classification": "boundary",
+      "summary": "The printed angles do not recover every printed error by nearest four-decimal rounding.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "At index 12 the difference from the sine formula applied to the displayed angle exceeds half a last-place unit. Across all single omissions it stays below 0.00006. This is consistent with independent rounding of the two input columns. The exact four-omission ranking uses the printed coefficients only."
+      },
+      "source": {
+        "locator": "§3.3, Tables 1 and 2",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=4"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.beyond_half_unit",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/TableOne.lean"
+        }
+      ]
+    },
+    {
+      "id": "e010",
+      "claims": [
+        "c016"
+      ],
+      "classification": "counterexample",
+      "summary": "The order statistic may be out of range, and the indicated signed cutoff is compared with a normalized absolute value.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "A list of size m has no (C+2)-th entry when C+2 exceeds m. An all-zero list needs a scaling convention. Even with positive scale, the same magnitude can pass a raw signed cutoff and fail the corresponding normalized cutoff. Compute the cutoff in the same units and check its index."
+      },
+      "source": {
+        "locator": "§4.1.1, Algorithm 1 lines 3–8",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=5"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.too_large",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Threshold.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.mixed_units",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Weight.lean"
+        }
+      ]
+    },
+    {
+      "id": "e011",
+      "claims": [
+        "c017"
+      ],
+      "classification": "boundary",
+      "summary": "Local amplification by the logistic map depends on the adjustment coefficient.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The derivative at the critical point is γ/4. It exceeds one precisely for γ>4. A positive γ suffices only for strict ordering. At zero the entire curve is constant."
+      },
+      "source": {
+        "locator": "§4.1.1, Algorithm 1 lines 7–8",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=5"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.flat",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Weight.lean"
+        }
+      ]
+    },
+    {
+      "id": "e012",
+      "claims": [
+        "c019",
+        "c024"
+      ],
+      "classification": "counterexample",
+      "summary": "The candidate check inside the neighbor loop can break before examining an active neighbor.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "From 000, enumerate 100 of weight 1/4 before 010 of weight 3/4 with zero relaxation. The first partial candidate list is empty while the full one is not. Breaking the inner loop leaves the outer test unchanged. Line 4 also uses an undefined i. Scan all neighbors against the supplied scores before testing emptiness."
+      },
+      "source": {
+        "locator": "§4.1.2, Algorithm 2 lines 3–10",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=5"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.premature",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/DeadEnd.lean"
+        }
+      ]
+    },
+    {
+      "id": "e013",
+      "claims": [
+        "c021",
+        "c024"
+      ],
+      "classification": "counterexample",
+      "summary": "The half-open slice in Algorithm 3 omits the pivot before the reversed suffix.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Rotate 000,100,110,111,101 at 100 and append 010. The printed slice starts 000,101, a two-bit jump, and loses 100. The prose keeps the pivot and gives a valid six-vertex path. NextNodeI should also be used for the selected candidate, and a missing candidate needs an explicit guard."
+      },
+      "source": {
+        "locator": "§4.1.3, Algorithm 3 lines 5–13",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=6"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.start",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/SliceError.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.pivot_lost",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/SliceError.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.repair",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/SliceError.lean"
+        }
+      ]
+    },
+    {
+      "id": "e014",
+      "claims": [
+        "c021",
+        "c023"
+      ],
+      "classification": "counterexample",
+      "summary": "Neither candidate loop updates its maximum when replacing the incumbent.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "With a threshold fixed at zero, scores in strictly decreasing positive order select the last candidate. In Algorithm 4 the local score must also be initialized separately for each candidate. Recompute the maximum over all eligible vertices and retain its own pivot if applicable."
+      },
+      "source": {
+        "locator": "§§4.1.3–4.1.4, Algorithms 3 and 4",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=6"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.stale_choice",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Fallback.lean"
+        }
+      ]
+    },
+    {
+      "id": "e015",
+      "claims": [
+        "c022",
+        "c023"
+      ],
+      "classification": "boundary",
+      "summary": "Eq. (3) includes all other unvisited vertices, even when their weights are below the activity threshold.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "With two vertices of weight 1/4, empty history, n=2, unit distance and coefficient one, the score is 1/2. Dropping inactive vertices would give 1/4. Monotonicity in proximity requires nonnegative weights and distance coefficient."
+      },
+      "source": {
+        "locator": "§4.1.4, Eq. (3) and the following explanation",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=6"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.inactive_contribution",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Fallback.lean"
+        }
+      ]
+    },
+    {
+      "id": "e016",
+      "claims": [
+        "c002",
+        "c023",
+        "c024"
+      ],
+      "classification": "counterexample",
+      "summary": "Failure of the active extensions need not leave any fresh neighbor for Algorithm 4.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The three-cube path 000,100,110,111,011,001,101 leaves 010 unvisited. All three neighbors of the current tail were visited. At uniform weight 1/4 and relaxation 1/10 no active rotation exists either. There is no legal vertex to append. The current while loop can prevent reaching the next relaxation level."
+      },
+      "source": {
+        "locator": "§§4.1.4–4.1.5, Algorithms 4 and 5",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=7"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.trapped_valid",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/DeadEnd.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.no_neighbor",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/DeadEnd.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.no_progress",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/DeadEnd.lean"
+        }
+      ]
+    },
+    {
+      "id": "e017",
+      "claims": [
+        "c002",
+        "c024"
+      ],
+      "classification": "counterexample",
+      "summary": "The integrated loop does not recheck length after a successful extension or greedy phase, and the requested cap can exceed the cube.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "At C=0 a relaxed greedy step can take a singleton sentinelled path to length two. A further neighbor remains, so an unconditional fallback append overshoots. Conversely, C=7 on three wires requests nine distinct vertices from eight. Check the entire return cost before every step and allow early exit."
+      },
+      "source": {
+        "locator": "§4.1.5, Algorithm 5 lines 5–11",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=7"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.overshoot",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/DeadEnd.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.SliceError.unrealizable_cap",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/DeadEnd.lean"
+        }
+      ]
+    },
+    {
+      "id": "e018",
+      "claims": [
+        "c002",
+        "c026",
+        "c028"
+      ],
+      "classification": "counterexample",
+      "summary": "One initial bit flip followed solely by CNOTs and diagonal rotations cannot implement a diagonal unitary on the data register.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The zero input loses its zero-label amplitude. Every possible suffix of the prescribed form preserves that zero amplitude. Removing the X alone is insufficient for a tour that does not restore its parity. The repair starts from a data coordinate and charges a closing path."
+      },
+      "source": {
+        "locator": "§4.2, Algorithm 6 line 2 and subsequent loop",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=7"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Literal.zero_amplitude",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/InitialX.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Literal.not_diagonal",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/InitialX.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.open_orbit",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Tour.lean"
+        }
+      ]
+    },
+    {
+      "id": "e019",
+      "claims": [
+        "c027"
+      ],
+      "classification": "counterexample",
+      "summary": "The 2ⁿ reference count is not a necessary CNOT count for exact synthesis.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Closed reflected tours on decreasing subcubes use 2ⁿ−2 CNOTs on n≥1 wires, including the final restoration. This is sharp in the ancilla-free CNOT plus diagonal single-wire model with a scalar. A nominal reference for experimental percentages can still be defined separately."
+      },
+      "source": {
+        "locator": "Abstract, exact algorithm baseline and §4.1",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=1"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.below_baseline",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Exact.lean"
+        }
+      ]
+    },
+    {
+      "id": "e020",
+      "claims": [
+        "c028"
+      ],
+      "classification": "counterexample",
+      "summary": "A maximum-weight neighbor can preclude the best budget-feasible tour, even with a corrected return.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "In a four-wire subcube, the sole positive neighbor of 1000 is 1100 of weight 0.1. Including 1011 of weight 0.2 as well costs at least six CNOTs for any closed order. Under budget four a route through zero-weight 1010 reaches 1011 and yields strictly lower error."
+      },
+      "source": {
+        "locator": "§4 opening objective and §4.1.2 greedy path choice",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=5"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Detour.local_choice",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Detour.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Detour.excluded",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Detour.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Detour.route",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Detour.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Detour.better",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Detour.lean"
+        }
+      ]
+    },
+    {
+      "id": "e021",
+      "claims": [
+        "c003",
+        "c030"
+      ],
+      "classification": "counterexample",
+      "summary": "Several stated savings and utility ratios are inconsistent with the printed rows under equal weighting.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "At width 15, error 0.0878 belongs to 25 percent saving. At 30 percent the entry is 0.1146. At width 12 the 5 percent row gives 250/77, about 3.247. The 23 displayed rows up to error 0.12 give ratios from 500/217 to 50/13 with mean between 2.978 and 2.979. Other trial weights or missing widths would need to be supplied to reproduce a mean of 3.2."
+      },
+      "source": {
+        "locator": "§5.2, Table 3, Fig. 2 and the abstract",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=8"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Bench.example_fifteen",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/TableThree.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Bench.twelve_endpoint",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/TableThree.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Bench.ratios",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/TableThree.lean"
+        }
+      ]
+    },
+    {
+      "id": "e022",
+      "claims": [
+        "c003",
+        "c027",
+        "c030"
+      ],
+      "classification": "boundary",
+      "summary": "The saving percentages are nominal unless an integer budget convention is specified.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "For example, a literal 5 percent saving from 256 gates would require 12.8 gates. A floor, ceiling, average or rounded percentage is needed before inferring an integer cost. Switching the reference count also changes the saving by an explicit amount."
+      },
+      "source": {
+        "locator": "§§5.1–5.2, Table 3",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=8"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.nominal",
+          "file": "QatlibQuantumCircuits/Papers/ApproxDiag24/Utility.lean"
+        }
+      ]
+    },
+    {
+      "id": "e023",
+      "claims": [
+        "c003",
+        "c031",
+        "c032"
+      ],
+      "classification": "boundary",
+      "summary": "The reported width-14 time and causal interpretation of dead ends are not determined by Table 3.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Table 3 has columns only for 8, 10, 12 and 15 wires. Their reported low-error times agree at two decimal places, but there is no column for 14, nor are dead-end frequencies, per-run seeds or hardware fidelity measurements supplied in this table."
+      },
+      "source": {
+        "locator": "§§5.2–5.3, Table 3 and the runtime paragraph",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2412.01869v1#page=9"
+        ]
+      }
+    }
+  ],
   "relations": [],
   "coverage_claims": {
     "math": {
       "rank": "C",
-      "target": "The diagonal distance, omitted phase contribution and error estimates for a selected subset.",
-      "boundary": "§3.2, Eq. (2); §3.3.1, single omitted phase: Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real. §3.3 and §4, Algorithms 1–6: The stated source obligation remains open.",
+      "target": "Walsh representation, angle calibration, the specified errors and importance, weighted selection, path rules and finite-data consistency.",
+      "boundary": "Coefficient statements, literal complex squares, half-Euclidean distance and normalized diagonal error are distinguished. The ranking counterexample applies at arbitrarily small angles.",
       "covered_by": [
         {
-          "fqn": "QatlibQuantumCircuits.ApproxDiag24.omit_one",
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Bench.means",
+          "coverage": "full",
+          "note": "Exact equal-weight mean seconds in the stated error window are computed for all four displayed widths."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Bench.rounded",
           "coverage": "restricted",
-          "note": "Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real."
+          "note": "The four times agree after nearest two-decimal rounding. The extra 14-wire timing in the prose cannot be checked from Table 3."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Bench.width",
+          "coverage": "full",
+          "note": "The forty printed records pair by the same saving percentage. Error strictly decreases between each pair of consecutive tabulated widths at all ten percentages."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.all_four",
+          "coverage": "full",
+          "note": "All twenty printed errors differ by less than one last-place unit from the exact values obtained from the printed coefficients."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.all_single",
+          "coverage": "full",
+          "note": "The rational sine polynomial and a complex exponential remainder bound the discrepancy in each row by 0.00006."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.extremes",
+          "coverage": "full",
+          "note": "The reported absolute angles lie in the principal range and the extreme errors are bounded by the displayed endpoints."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.first_beats_second",
+          "coverage": "full",
+          "note": "For the printed coefficients, the first loss is strictly less than the second for every bijection between indices and binary masks."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.matching_ids",
+          "coverage": "full",
+          "note": "The first two reported sets remove the first three rows by magnitude, together with the fourth or fifth."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.second_beats_rest",
+          "coverage": "full",
+          "note": "Every other four-element subset has strictly larger loss, including sets not printed among the twenty."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.FiveWire.table_one",
+          "coverage": "full",
+          "note": "All ordered pairs of the 32 printed entries have identical strict comparison for absolute coefficient and reported error."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.direct_best",
+          "coverage": "full",
+          "note": "A successful greedy step takes a true maximizer among the fresh active neighbors and appends exactly one vertex."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.rotate",
+          "coverage": "full",
+          "note": "The prefix through the pivot, reversed suffix and fresh neighbor have a valid edge at each junction. The resulting path is simple with the old start, the new endpoint and one extra vertex."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.rotation_legal",
+          "coverage": "full",
+          "note": "Every rotation candidate satisfying those hypotheses has the required growth certificate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.selection",
+          "coverage": "full",
+          "note": "Starting below the cap, the full scan either fills the requested length or stops with no eligible neighbor."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.amplified",
+          "coverage": "restricted",
+          "note": "The midpoint derivative is greater than one exactly above adjustment four. The paper does not impose this sufficient slope range."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.closer",
+          "coverage": "full",
+          "note": "Nonnegative weights and a nonnegative coefficient guarantee monotonicity under shorter distances to unused vertices."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.coefficient_formula",
+          "coverage": "full",
+          "note": "The normalized transform uses all 2ⁿ sign rows including the constant."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.cost_lower",
+          "coverage": "full",
+          "note": "Any sequence of control toggles must have length at least the number of differing coordinates."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.execute",
+          "coverage": "full",
+          "note": "Under a realized nonzero table, one scalar and the calibrated physical word have precisely this action on every amplitude."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.factor",
+          "coverage": "full",
+          "note": "Exponentiating the full sum gives the product of all character contributions."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.fan_matrix",
+          "coverage": "full",
+          "note": "The actual CNOT matrix has the prescribed target row, with all other rows fixed."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.fixed_site",
+          "coverage": "restricted",
+          "note": "For any fixed rotation wire, arbitrary CNOT networks can compute, expose and undo every nonzero row there. No preservation of CNOT cost is asserted. Restricting all CNOT targets as well would exclude rows."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.inversion",
+          "coverage": "full",
+          "note": "Every real diagonal phase vector is recovered from that transform."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.logistic_strict",
+          "coverage": "restricted",
+          "note": "Strict order preservation holds for positive adjustment."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.move_site",
+          "coverage": "full",
+          "note": "Two directed CNOTs move a linear form between distinct wires before a rotation."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.normalized",
+          "coverage": "equivalent",
+          "note": "The dimension factor is explicit. The norm is on diagonal entries with complex magnitudes as indicated by the Euclidean terminology."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.omit_one",
+          "coverage": "full",
+          "note": "Each affected coordinate of a multiplicative phase contributes its squared half-chord."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.omit_walsh",
+          "coverage": "full",
+          "note": "On setting one coefficient to zero the normalized error is exactly |sin(u/2)|. The result includes the constant mode."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.one_gate",
+          "coverage": "full",
+          "note": "Two parities in one target subcube are one legal directed control apart exactly when they differ in one coordinate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.own_score",
+          "coverage": "full",
+          "note": "Increasing only the candidate’s own weight strictly increases its score."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.parseval",
+          "coverage": "full",
+          "note": "The unnormalized transform multiplies squared energy by the number of input labels."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.recover",
+          "coverage": "full",
+          "note": "The reverse identity establishes uniqueness for fixed real representatives."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.selected_product",
+          "coverage": "full",
+          "note": "Multiplication over a finite set yields exactly the selected spectrum, independent of enumeration order."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.shortest",
+          "coverage": "full",
+          "note": "The coordinate list of the differing support achieves that cost without a self-control."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.single_sum",
+          "coverage": "full",
+          "note": "The half-Euclidean squared distance for one Walsh coefficient is the dimension times sin²(u/2), with both sign branches covered."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.utility_error",
+          "coverage": "restricted",
+          "note": "At fixed positive savings and positive errors, smaller error gives larger utility. Zero savings and exact synthesis need separate conventions."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.utility_saving",
+          "coverage": "restricted",
+          "note": "Strict gain from additional savings requires a positive denominator."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.visited",
+          "coverage": "full",
+          "note": "The visited-vertex convention sets the entire score to zero."
         }
       ]
     },
     "asymptotic": {
       "rank": "D",
-      "target": "Scale of the exact-synthesis baseline and reported growth in synthesis work.",
-      "boundary": "§5, tables and comparison with exact synthesis: The stated source obligation remains open."
+      "target": "Precisions in approximate diagonal synthesis and empirical behavior as width and budget vary.",
+      "boundary": "The finite alphabet suffices for a counting bound. Its description length and precision regime are explicit. The empirical scaling remains open."
     },
     "circuit": {
       "rank": "C",
-      "target": "Phase-gadget path synthesis of approximate diagonal unitaries.",
-      "boundary": "§3.2, Eq. (2); §3.3.1, single omitted phase: Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real. §3.3 and §4, Algorithms 1–6: The stated source obligation remains open. §5, tables and comparison with exact synthesis: The stated source obligation remains open.",
+      "target": "Diagonal circuit semantics, common-target ordering, selected spectra, physical approximation and algorithmic correctness.",
+      "boundary": "A separate scalar gate preserves the constant mode. The repaired path implementation remains in a fixed-target subcube. The exact construction changes targets. No extra quantum register is assumed.",
       "covered_by": [
         {
-          "fqn": "QatlibQuantumCircuits.ApproxDiag24.omit_one",
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Literal.actual_cost",
+          "coverage": "full",
+          "note": "The physical word also includes one initial X, is unitary with zero queries, and has exactly 2C+2 gates."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Literal.count_at_cap",
+          "coverage": "full",
+          "note": "A list of C transitions after the sentinel and first phase emits C CNOTs and C+1 rotations."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.cost_lower",
+          "coverage": "full",
+          "note": "Any sequence of control toggles must have length at least the number of differing coordinates."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.execute",
+          "coverage": "full",
+          "note": "Under a realized nonzero table, one scalar and the calibrated physical word have precisely this action on every amplitude."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.factor",
+          "coverage": "full",
+          "note": "Exponentiating the full sum gives the product of all character contributions."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.fan_matrix",
+          "coverage": "full",
+          "note": "The actual CNOT matrix has the prescribed target row, with all other rows fixed."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.fixed_site",
           "coverage": "restricted",
-          "note": "Exact squared diagonal error for omission of one multiplicative phase on a finite support. This uses complex moduli in Eq. (2), so the distance is real."
+          "note": "For any fixed rotation wire, arbitrary CNOT networks can compute, expose and undo every nonzero row there. No preservation of CNOT cost is asserted. Restricting all CNOT targets as well would exclude rows."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.move_site",
+          "coverage": "full",
+          "note": "Two directed CNOTs move a linear form between distinct wires before a rotation."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.normalized",
+          "coverage": "equivalent",
+          "note": "The dimension factor is explicit. The norm is on diagonal entries with complex magnitudes as indicated by the Euclidean terminology."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.omit_one",
+          "coverage": "full",
+          "note": "Each affected coordinate of a multiplicative phase contributes its squared half-chord."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.omit_walsh",
+          "coverage": "full",
+          "note": "On setting one coefficient to zero the normalized error is exactly |sin(u/2)|. The result includes the constant mode."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.one_gate",
+          "coverage": "full",
+          "note": "Two parities in one target subcube are one legal directed control apart exactly when they differ in one coordinate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.selected_product",
+          "coverage": "full",
+          "note": "Multiplication over a finite set yields exactly the selected spectrum, independent of enumeration order."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.shortest",
+          "coverage": "full",
+          "note": "The coordinate list of the differing support achieves that cost without a self-control."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.single_sum",
+          "coverage": "full",
+          "note": "The half-Euclidean squared distance for one Walsh coefficient is the dimension times sin²(u/2), with both sign branches covered."
         }
       ]
     },
     "resource": {
-      "rank": "D",
-      "target": "CNOT budget, gate savings and runtime/error tradeoff.",
-      "boundary": "§3.3 and §4, Algorithms 1–6: The stated source obligation remains open. §5, tables and comparison with exact synthesis: The stated source obligation remains open."
+      "rank": "C",
+      "target": "CNOT and rotation costs, true budget enforcement, exact baselines, utility and measurements.",
+      "boundary": "The C+2 loop count does not by itself guarantee feasibility or restored parity. Finite decimal checks do not reproduce hardware trials.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Bench.means",
+          "coverage": "full",
+          "note": "Exact equal-weight mean seconds in the stated error window are computed for all four displayed widths."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Bench.rounded",
+          "coverage": "restricted",
+          "note": "The four times agree after nearest two-decimal rounding. The extra 14-wire timing in the prose cannot be checked from Table 3."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Bench.width",
+          "coverage": "full",
+          "note": "The forty printed records pair by the same saving percentage. Error strictly decreases between each pair of consecutive tabulated widths at all ten percentages."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Literal.actual_cost",
+          "coverage": "full",
+          "note": "The physical word also includes one initial X, is unitary with zero queries, and has exactly 2C+2 gates."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Literal.count_at_cap",
+          "coverage": "full",
+          "note": "A list of C transitions after the sentinel and first phase emits C CNOTs and C+1 rotations."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.direct_best",
+          "coverage": "full",
+          "note": "A successful greedy step takes a true maximizer among the fresh active neighbors and appends exactly one vertex."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.rotate",
+          "coverage": "full",
+          "note": "The prefix through the pivot, reversed suffix and fresh neighbor have a valid edge at each junction. The resulting path is simple with the old start, the new endpoint and one extra vertex."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.rotation_legal",
+          "coverage": "full",
+          "note": "Every rotation candidate satisfying those hypotheses has the required growth certificate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.Path.selection",
+          "coverage": "full",
+          "note": "Starting below the cap, the full scan either fills the requested length or stops with no eligible neighbor."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.cost_lower",
+          "coverage": "full",
+          "note": "Any sequence of control toggles must have length at least the number of differing coordinates."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.fan_matrix",
+          "coverage": "full",
+          "note": "The actual CNOT matrix has the prescribed target row, with all other rows fixed."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.one_gate",
+          "coverage": "full",
+          "note": "Two parities in one target subcube are one legal directed control apart exactly when they differ in one coordinate."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.shortest",
+          "coverage": "full",
+          "note": "The coordinate list of the differing support achieves that cost without a self-control."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.utility_error",
+          "coverage": "restricted",
+          "note": "At fixed positive savings and positive errors, smaller error gives larger utility. Zero savings and exact synthesis need separate conventions."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.ApproxDiag24.utility_saving",
+          "coverage": "restricted",
+          "note": "Strict gain from additional savings requires a positive denominator."
+        }
+      ]
     }
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f"
+    "library_commit": "3f54705fbdf0441054bc3539cf6ee5c973ee3ec3"
   }
 }
