@@ -11,7 +11,7 @@
   ],
   "year": "2025",
   "arxiv_id": "2511.18770",
-  "summary": "Extracts phase polynomials and uses hardware-aware SAT encodings to optimize CNOT count or depth, with a blockwise extension.",
+  "summary": "Hardware-aware realization of labelled phase tables. The reviewed library separates the printed SAT constraints and search loops from a verified repair. It includes physical execution, both lexicographic objectives, small optimal circuits, block substitution and checks of the published data.",
   "source": {
     "kind": "paper",
     "url": "https://arxiv.org/pdf/2511.18770v1",
@@ -47,6 +47,270 @@
         "circuit",
         "resource"
       ]
+    },
+    {
+      "id": "c004",
+      "locator": "§I, paragraph comparing the two memory requirements",
+      "statement": "The explicit phase polynomial representation scales as O(n²) with the number of wires, compared with the dense unitary matrix.",
+      "aspects": [
+        "math",
+        "resource",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§II.B, Eqs. (1)–(3), the sets T and Θ",
+      "statement": "The collected sets of parities and angles are in one-to-one correspondence for circuits of CNOTs and variable-angle rotations.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "§II.B, Eq. (1), phase convention",
+      "statement": "The exponentiated sum of weighted parities and final reversible map describe the action of a circuit on amplitudes, with a consistent convention for the global phase of rotations.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "§§II.B–C and VIII, efficiency for QAOA",
+      "statement": "Once the required parities and the final linear map are fixed, the same synthesis and placement of rotations can be reused when the rotation parameters change.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c008",
+      "locator": "§II.B and Fig. 1(a)–(d), worked parity representation",
+      "statement": "The input example has the displayed parity table and final permutation after extracting the parities and updating the rows.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c009",
+      "locator": "§III.A and Fig. 1(e), path coupling",
+      "statement": "The displayed hardware-aware replacement realizes the three-term example on the line using five CNOTs.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c010",
+      "locator": "§III.B, comparison of objectives",
+      "statement": "Minimum CNOT count alone need not give minimum depth, and minimum depth alone need not give minimum count.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c011",
+      "locator": "§IV.A, directed graph, primary Boolean variables and §IV.D, auxiliary variables",
+      "statement": "The gate, parity, gate-to-layer and layer-to-edge matrices have the indicated binary domains for the chosen number of steps, wires and coupling edges.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c012",
+      "locator": "§IV.B.1–2, Eqs. (5)–(7)",
+      "statement": "The displayed constraints force the full initial and final matrices and require every requested parity to be available on some wire at a boundary.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c013",
+      "locator": "§IV.B.3, Eqs. (8)–(10)",
+      "statement": "The two implications and the unchanged-wire rule enforce exactly the CNOT parity update on every wire.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c014",
+      "locator": "§IV.C, Eqs. (11)–(12) and §IV.E, Eqs. (20)–(21), pointwise cardinalities",
+      "statement": "At each step, the serial cardinalities specify exactly one edge. The depth cardinalities specify a nonempty collection of pairwise disjoint directed edges.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c015",
+      "locator": "§IV.D.1–2, Eqs. (13)–(15), pointwise constraints",
+      "statement": "The per-step D restrictions assign each gate a unique layer and the continuity condition prevents later returns to a layer that has ended.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c016",
+      "locator": "§IV.D.2, Eq. (16)",
+      "statement": "The displayed index restriction enforces nondecreasing layer numbers along the serial word and allows nondecreasing assignments.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c017",
+      "locator": "§IV.D.3, Eqs. (17)–(18)",
+      "statement": "The presence variables and the incidence bounds prevent two gates in one layer from occupying the same wire.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c018",
+      "locator": "§IV.D.4, Eq. (19), pointwise bound",
+      "statement": "Excluding all assignments to layer indices at least d restricts a valid assignment to at most d occupied layers.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c019",
+      "locator": "§IV.F, Eq. (22)",
+      "statement": "The secondary cardinality restriction counts the CNOT occurrences of the depth model and imposes the requested upper bound.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c020",
+      "locator": "§§III–IV, Table I, serial versus parallel search space",
+      "statement": "A noninterfering parallel schedule can be serialized with unchanged final parity and term availability. Conversely, packing consecutive disjoint gates into layers preserves feasibility.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c021",
+      "locator": "§II.D and §IV.G, first satisfiable primary bound",
+      "statement": "With a sound starting lower bound and complete exact-horizon tests the first successful primary instance has minimum primary cost.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c022",
+      "locator": "§IV.G, Algorithm 1, lines 3–6",
+      "statement": "Starting the primary search at the number of terms and incrementally adding the primary constraints finds the optimum when it lies below the horizon.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c023",
+      "locator": "§IV.G, Algorithm 1, lines 7–22",
+      "statement": "The descending secondary loop returns the best circuit for the first feasible primary cost, including the endpoint of the loop.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c024",
+      "locator": "§§III.B, IV.D, IV.G and IX, count-first double optimality",
+      "statement": "The count-first procedure minimizes CNOT depth among feasible minimum-count realizations of the requested table and linear map on the coupling graph.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c025",
+      "locator": "§§III.B, IV.E–G and IX, depth-first double optimality",
+      "statement": "The depth-first procedure minimizes CNOT count among feasible minimum-depth realizations of the requested table and linear map on the coupling graph.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c026",
+      "locator": "§§III.A, IV and IX, hardware-aware synthesis",
+      "statement": "With the coupling map imposed, synthesis realizes the required phase polynomial and final parity using only allowed edges when a realization exists.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c027",
+      "locator": "§§V.A and VIII, peephole optimization and optimality checking",
+      "statement": "An equivalent synthesized block may replace the original block inside a larger circuit. Exact search can certify block optimality under the chosen objective.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c028",
+      "locator": "§V.B–C, Fig. 3, iterative decomposition and parallelism",
+      "statement": "Blocks can be solved independently, reassembled in circuit order and optimized again, including sampled subblocks. The bounded iterations terminate and preserve the circuit semantics.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c029",
+      "locator": "§VII.B, Table II and abstract, reductions from OLSQ",
+      "statement": "The reported extrema, means and cross-method comparisons for the two HOPPS methods agree with the displayed count and depth measurements.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c030",
+      "locator": "§VII.C, Table III and abstract, iterative optimization",
+      "statement": "The stated percentage savings for the three compiler families agree with the displayed iterative blockwise count and depth data.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c031",
+      "locator": "§§V.C and VII–IX, solver scaling, parallel speed and compilation overhead",
+      "statement": "The claimed runtime, scalability and parallel or iterative performance advantages hold over the tested implementations and workloads.",
+      "aspects": [
+        "resource",
+        "asymptotic"
+      ]
     }
   ],
   "theorem_bindings": [
@@ -59,63 +323,2920 @@
     },
     {
       "fqn": "QatlibQuantumCircuits.Hopps25.decode_serial_step",
+      "claims": [],
+      "note": "This theorem uses the non-target frame clause in SerialStep. It includes the active control, strengthening the printed Eq. (10).",
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Apart.symm",
       "claims": [
-        "c002"
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.ArPhase.bqsKitCount_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.ArPhase.bqsKitDepth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.ArPhase.count3Count_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.ArPhase.count3Depth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.ArPhase.count5Count_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.ArPhase.count5Depth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.ArPhase.depth3Count_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.ArPhase.depth3Depth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.ArPhase.depth5Count_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.ArPhase.depth5Depth_mismatch",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.ArPhase.depth5Depth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.OLSQ.cliffordCount_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.OLSQ.cliffordDepth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.OLSQ.cnotPCount_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.OLSQ.cnotPDepth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.OLSQ.hoppsCountCount_mismatch",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.OLSQ.hoppsCountCount_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.OLSQ.hoppsCountDepth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.OLSQ.hoppsDepthCount_mismatch",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.OLSQ.hoppsDepthCount_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.OLSQ.hoppsDepthDepth_mismatch",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.OLSQ.hoppsDepthDepth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.bqsKitCount_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.bqsKitDepth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.count3Count_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.count3Depth_mismatch",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.count3Depth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.count5Count_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.count5Depth_mismatch",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.count5Depth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.depth3Count_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.depth3Depth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.depth5Count_mismatch",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.depth5Count_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.depth5Depth_mismatch",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.depth5Depth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.TwoQAN.bqsKitCount_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.TwoQAN.bqsKitDepth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.TwoQAN.count3Count_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.TwoQAN.count3Depth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.TwoQAN.count5Count_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.TwoQAN.count5Depth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.TwoQAN.depth3Count_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.TwoQAN.depth3Depth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.TwoQAN.depth5Count_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.TwoQAN.depth5Depth_summary",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.identifies",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.iterative_peaks",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.olsq_peaks",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.opposite_change",
+      "claims": [],
+      "note": "The 2QAN MaxCut96 R4 entry trades a lower count for increased depth.",
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.peak_not_average",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.qiskit_labs",
+      "claims": [],
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.rcadder",
+      "claims": [],
+      "note": "Row 13 is rcadder6. Each pair gives the OLSQ baseline and the measured result.",
+      "supplemental": "s009"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.Improves.join",
+      "claims": [
+        "c028"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.Improves.refl",
+      "claims": [
+        "c028"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.Improves.trans",
+      "claims": [
+        "c028"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.Pass.correct",
+      "claims": [
+        "c028"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.concat",
+      "claims": [
+        "c028"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.context",
+      "claims": [
+        "c027"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.cost_add",
+      "claims": [
+        "c028"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.feasible",
+      "claims": [
+        "c027"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.improve",
+      "claims": [
+        "c027"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.incumbent",
+      "claims": [
+        "c027"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.independent",
+      "claims": [
+        "c028"
       ],
-      "note": "Eqs. (8)–(12) give one graph-legal CNOT and exactly the parity update assigned at one serial time step. Multi-step completeness, phase-placement constraints and optimality remain open."
+      "note": "No output agreement between distinct jobs is needed. Every list of\nindependently chosen optima, indexed in input order, is sound."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.iterate_sound",
+      "claims": [
+        "c028"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.join_valid",
+      "claims": [
+        "c028"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.merge",
+      "claims": [],
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.optimality_check",
+      "claims": [
+        "c027"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.optimize",
+      "claims": [
+        "c027"
+      ],
+      "note": "Use the current primary cost as the horizon. Even an empty block\nprovides its own feasible upper bound."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.parallel",
+      "claims": [
+        "c028"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.same_metrics",
+      "claims": [],
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.single_best",
+      "claims": [],
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.single_valid",
+      "claims": [],
+      "supplemental": "s010"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.stitch_valid",
+      "claims": [
+        "c028"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Block.two_phases",
+      "claims": [
+        "c028"
+      ],
+      "note": "Two independent budgets. Either phase can stop early by returning none."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Clean.capacity",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Clean.distinct_wires",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Clean.nodup",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Clean.represents",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Clean.shared",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Clean.target",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Clean.visits",
+      "claims": [
+        "c020"
+      ],
+      "note": "During one matching, each row is either its initial or its final value."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.absent",
+      "claims": [],
+      "note": "On two wires the sum row is not present at the input.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.compute_uncompute",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.count_lower",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.depth_lower",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.exact_two",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.excluded",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.false_depth",
+      "claims": [],
+      "note": "The defect survives fixing the parity-update clauses and the ordering rule.",
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.first_unsat",
+      "claims": [],
+      "note": "The first horizon of the pulse instance has no serial solution.",
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.fresh_second",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.missed_input",
+      "claims": [],
+      "note": "A positive horizon with a single legal gate and a missing nonzero term.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.modified",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.no_single",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.raw",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.realizes_pulse",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.retained_table",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.reversible",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.same_flag",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.some_bit",
+      "claims": [],
+      "note": "A single matching coefficient does not certify an endpoint.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.some_term",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.specialized",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.stale_second",
+      "claims": [],
+      "note": "A model retaining a full unsatisfiable first instance has no extension.",
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.wrong_one",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Control.xor_row",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Exclusion.complete",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Exclusion.covers_four",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Exclusion.exclude",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Exclusion.pending_mem",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Exclusion.stop",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Figure.certificate",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Figure.cover",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Figure.equal_cost",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Figure.figure_run",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Figure.first_step",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Figure.min_five",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Figure.optimal",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Figure.raw_goal",
+      "claims": [
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Figure.raw_realizes",
+      "claims": [
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Figure.raw_table",
+      "claims": [
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Figure.result_goal",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Figure.result_realizes",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Figure.result_table",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Figure.saving",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Figure.trace_eq",
+      "claims": [
+        "c008",
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Frame.idle",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Job.Accepts.serialize",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Job.Realizes.action",
+      "claims": [
+        "c007",
+        "c026"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Job.Realizes.cost",
+      "claims": [
+        "c007",
+        "c026"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Legal.capacity",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Legal.depth_le_count",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Legal.encode",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Legal.flatten_edges",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Legal.length_eq",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Legal.relax",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.Presence.corrected",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.Presence.match_iff",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.bound_iff",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.certified_iff",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.corrected_iff",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.descending",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.grouping",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.interval_iff",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.labeled_iff",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.mark_of_list",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.marked_flat",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.monotone_next",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.occupied",
+      "claims": [
+        "c018"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.ordered_iff",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.present",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.printed_iff",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.repeated",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.stamp_flat",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.stamp_order",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.stamp_range",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.unique_iff",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.unpack",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Level.unpack_cons",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Mirrors.cost",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Mirrors.read",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Model.decode",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Pipeline.adjacent",
+      "claims": [
+        "c028"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Pipeline.end_match",
+      "claims": [
+        "c028"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Pipeline.matched",
+      "claims": [
+        "c028"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Pipeline.orders",
+      "claims": [
+        "c028"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Pipeline.pipeline_cost",
+      "claims": [
+        "c028"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Pipeline.realizes",
+      "claims": [
+        "c028"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Pipeline.substitute_blocks",
+      "claims": [
+        "c028"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Represents.cards",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Represents.domain",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Represents.gate",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Represents.nonempty",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Represents.on",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Represents.parallel",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Represents.population_eq",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Represents.serial",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Represents.transition",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Search.descend_least",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Search.no_failure",
+      "claims": [],
+      "note": "Return-on-failure alone has no return branch when the zero test succeeds.",
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Search.rise_complete",
+      "claims": [
+        "c021"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Search.rise_none",
+      "claims": [
+        "c021"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Search.rise_some",
+      "claims": [
+        "c021"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Search.stale",
+      "claims": [],
+      "note": "A pre-existing unsatisfiable horizon cannot be repaired by conjunction.",
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Solution.encode",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Solution.serial",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.StartingPoint.count_start",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.StartingPoint.depth_start",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.StartingPoint.distinct",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.StartingPoint.free",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.StartingPoint.realized",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.StartingPoint.zero_case",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Storage.all_rows",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Storage.aux_vars",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Storage.full_assignments",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Storage.growth",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Storage.linear_terms",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Storage.main_vars",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Storage.no_quadratic",
+      "claims": [],
+      "note": "Failure of a uniform quadratic coefficient bound on realizable inputs.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Storage.padded_assignments",
+      "claims": [
+        "c011"
+      ],
+      "note": "The finite evaluator fixes the initial boundary, and its raw masks also\nhave slots for forbidden edges. These extra positions must be false."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Storage.size",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Storage.unique",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Supported.list",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Trade.candidates_count",
+      "claims": [
+        "c010"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Trade.certificate",
+      "claims": [
+        "c010"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Trade.conflict",
+      "claims": [
+        "c010"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Trade.count_first",
+      "claims": [
+        "c010"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Trade.counts",
+      "claims": [
+        "c010"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Trade.cover",
+      "claims": [
+        "c010"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Trade.depth_first",
+      "claims": [
+        "c010"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Trade.fast_ok",
+      "claims": [
+        "c010"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Trade.incompatible",
+      "claims": [
+        "c010"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Trade.linear_map",
+      "claims": [
+        "c010"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Trade.lower",
+      "claims": [
+        "c010"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Trade.short_ok",
+      "claims": [
+        "c010"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Trade.step_legal",
+      "claims": [
+        "c010"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.Valid.decode",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.accepts_iff",
+      "claims": [
+        "c007",
+        "c026"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.boundary_step",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.bounded",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.canCount_iff",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.canDepth_iff",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.checkBits_iff",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.cis_add",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.cis_zero",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.clean_of_distinct",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.compatible",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.connected_search",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.cons_mul",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.count_bound",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.count_iff",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.created_length",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.depth_bound",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.depth_iff",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.ends_injective",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.excursion",
+      "claims": [
+        "c026"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.expose",
+      "claims": [
+        "c026"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.extra",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.finite_bound",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.firstTest_iff",
+      "claims": [
+        "c021"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.first_seen",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.fixed_row",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.from_word",
+      "claims": [],
+      "note": "Any incumbent, including a serial circuit, provides a sound upper bound.",
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.gates_of_edges",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.graph_horizon",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.horizon_iff",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.impossible",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.inclusive",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.instantiate_extract",
+      "claims": [
+        "c001",
+        "c007"
+      ],
+      "note": "The labelled table specializes to the original extractor for every choice of angles."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.legal_cons",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.matrix_card",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.optimal",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.output_onto",
+      "claims": [
+        "c006"
+      ],
+      "note": "Each output label has an input witness, by reversing the actual CNOT word."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.padding_iff",
+      "claims": [
+        "c019"
+      ],
+      "note": "A free extra Boolean row can always be set false."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.phase_perm",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.phase_play",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.physical_phase",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.place_iff",
+      "claims": [
+        "c007",
+        "c026"
+      ],
+      "note": "Completeness includes terms present before the first gate and after the last."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.place_one",
+      "claims": [
+        "c007",
+        "c026"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.raise_bound",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.reachable_iff",
+      "claims": [
+        "c026"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.record_append",
+      "claims": [
+        "c001",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.record_names",
+      "claims": [
+        "c001",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.recorded_visit",
+      "claims": [
+        "c007",
+        "c026"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.relative_amplitude",
+      "claims": [
+        "c001",
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.repeat_row",
+      "claims": [],
+      "note": "Arbitrarily many independent rotations can refer to a single row.",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.repeated_angles",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.rotate_action",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.rotate_unitary",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.routed_bound",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.rz_amplitude",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.rz_entries",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.secondTest_iff",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.seed",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.seen_cons",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.seen_start",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.serial_horizon",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.serial_iff",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.serial_word_iff",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.shorten",
+      "claims": [],
+      "supplemental": "s008"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.singles_flat",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.singles_length",
+      "claims": [
+        "c020"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.solves",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.substitute",
+      "claims": [
+        "c027"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.synthesize",
+      "claims": [],
+      "note": "Reads the optimum into an actual chronological circuit, including all\nrotations and the original query-free resource counts.",
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.toggles_iff",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.total_search",
+      "claims": [],
+      "supplemental": "s007"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.uniform_implementation",
+      "claims": [
+        "c007",
+        "c026"
+      ],
+      "note": "One compiled placement works simultaneously for all parameters."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.visit_nonzero",
+      "claims": [
+        "c026"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.visits_append",
+      "claims": [
+        "c007",
+        "c026"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.visits_cons",
+      "claims": [
+        "c007",
+        "c026"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.visits_first",
+      "claims": [
+        "c007",
+        "c026"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.visits_last",
+      "claims": [
+        "c007",
+        "c026"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.visits_nil",
+      "claims": [
+        "c007",
+        "c026"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.weighted_sum",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.wires_length",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.wires_mem",
+      "claims": [],
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.Hopps25.xor_iff",
+      "claims": [],
+      "supplemental": "s004"
     }
   ],
-  "supplemental_results": [],
-  "errata": [],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Distinct nonzero rows alone can violate every quadratic bit bound. With t ≤ Cn the n²+nt coefficient count is at most (1+C)n².",
+      "aspects": [
+        "math",
+        "resource",
+        "asymptotic"
+      ],
+      "scope": "Space for the explicit binary table, before angle data or compression. The family has final identity and a realizable labelled table."
+    },
+    {
+      "id": "s002",
+      "statement": "Repeated rows can carry different angles. Specialization can make a nonempty optimal table program equal to the empty circuit.",
+      "aspects": [
+        "math",
+        "circuit"
+      ],
+      "scope": "Occurrence-based representation, a fixed zero-angle witness, the scalar convention and the target of the first worked XOR."
+    },
+    {
+      "id": "s003",
+      "statement": "Disjunctive endpoint and row obligations admit false positives. Even conjoining the outer conditions leaves the control-row defect.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "scope": "Three-wire omitted term and reversible two-wire endpoint accepted by a printed one-step update but requiring exactly two CNOTs."
+    },
+    {
+      "id": "s004",
+      "statement": "Use pointwise boundary and term obligations, non-target frame constraints, and pointwise edge cardinalities to recognize exactly the bounded graph realizations.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "scope": "Finite Boolean evaluation with serial and parallel encoders and decoders, including both endpoints. Durations count nonempty CNOT layers."
+    },
+    {
+      "id": "s005",
+      "statement": "Replace the level offsets by 0 < j ≤ l. Count occurrences in conflicts or require uniqueness per edge and layer.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "scope": "The repaired D and L constraints are equivalent to partitioning the chronological word into consecutive noninterfering layers. Repeated occurrences at the same level expose the original flag collision."
+    },
+    {
+      "id": "s006",
+      "statement": "Deduplicating noninitial terms gives a count lower bound and matching capacity gives a depth lower bound. Zero is always a safe starting point.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "scope": "Covers both invalid initial bounds, a stale unsatisfiable first horizon, padding in Eq. (22), and the missing zero-success return."
+    },
+    {
+      "id": "s007",
+      "statement": "Fresh primary tests from zero and descending secondary bounds with a zero endpoint yield a lexicographically optimal schedule and uniform physical implementation.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "scope": "The exact decision functions search finite Boolean domains, without trusting the original pseudocode, external solvers, or any particular Python implementation."
+    },
+    {
+      "id": "s008",
+      "statement": "Any feasible job on n wires and t occurrences has a witness within (2t+1)·2^(n²) gates. Connected graphs with identity input, invertible target and nonzero rows admit (2t+1)·2n(n−1) gates.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "scope": "Connected construction uses single-row packing and graph elimination. For general graphs delete repeated prefix matrices on paths to the rows and endpoint. This gives search bounds, with no claim of efficient exhaustive solving."
+    },
+    {
+      "id": "s009",
+      "statement": "Exact arithmetic over the 38 count and depth columns yields one-decimal truncation intervals for every maximum and equal-weight mean.",
+      "aspects": [
+        "math",
+        "resource"
+      ],
+      "scope": "Printed data only. Out-of-limit cells are dropped only in their columns. Negative reductions remain in the averages. No runtime experiment is imputed."
+    },
+    {
+      "id": "s010",
+      "statement": "Two distinct two-gate outputs tie in both costs despite having an empty joint optimum. Each of their separate one-gate blocks is optimal.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "scope": "A limitation of inferring global optimality from equal metrics or a fixed partition."
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c004"
+      ],
+      "classification": "counterexample",
+      "summary": "The explicit coefficient table has no uniform quadratic bound in the number of qubits.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "With n wires and t distinct rows, the displayed representation stores n²+tn binary coefficients before angle data. All 2ⁿ−1 nonzero rows occur together in realizable instances even with final identity. A quadratic bound follows if t is O(n). The word linear next to O(n²) is also inconsistent."
+      },
+      "source": {
+        "locator": "§I, memory comparison with the dense unitary",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=1"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Storage.size",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Storage.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Storage.unique",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Storage.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Storage.all_rows",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Storage.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Storage.no_quadratic",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Storage.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c005"
+      ],
+      "classification": "counterexample",
+      "summary": "The two ordinary sets of angles and parities need not be in bijection.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Two rotations at the same wire with no intervening CNOT can have different angles on the very same row. Repeated values on different rows also lose positions in a set. Index occurrences or combine angles for equal rows, keeping track of the common phase."
+      },
+      "source": {
+        "locator": "§II.A–B, Eqs. (2) and (3), T and Θ",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=2"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.repeated_angles",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Occurrences.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.repeat_row",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Occurrences.lean"
+        }
+      ]
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c001",
+        "c005",
+        "c008"
+      ],
+      "classification": "typo",
+      "summary": "The number of terms, the wire indices of a row and the figure labels must be distinguished.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "An n-bit vector indexed from zero ends at n−1. The upper index of a term sum depends on the number of terms. The example matrix prints 101,110,011 while the figure labels them in reverse order. A permutation must move each parameter with its parity. The worked example uses the figure labels."
+      },
+      "source": {
+        "locator": "§II, Eqs. (2) and (3), example matrix T on p. 2 and Fig. 1 on p. 3",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=2"
+        ]
+      }
+    },
+    {
+      "id": "e004",
+      "claims": [
+        "c001",
+        "c006",
+        "c007"
+      ],
+      "classification": "boundary",
+      "summary": "A relative phase gate and the symmetric Rz convention differ by a scalar.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "For θ turns the symmetric rotation contributes exp(−πiθ) times the relative diagonal diag(1,exp(2πiθ)). The product of these factors is independent of the input. Reordering preserves it when each angle occurs with its row."
+      },
+      "source": {
+        "locator": "§II, Eq. (1) and rotation extraction",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=2"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.rz_entries",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Turns.lean"
+        }
+      ]
+    },
+    {
+      "id": "e005",
+      "claims": [
+        "c001",
+        "c008",
+        "c013"
+      ],
+      "classification": "typo",
+      "summary": "The Figure 1(d) caption says to replace the control row, in conflict with the diagram and the prose of §IV.B.3.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "For q₂ controlling q₃, the control row stays 010 and the target becomes 011. The test on P₀,₂,j is per coefficient. Row addition changes the target at the nonzero control coordinates."
+      },
+      "source": {
+        "locator": "Fig. 1(d) caption and §II.C worked update",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=3"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Figure.first_step",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Figure.lean"
+        }
+      ]
+    },
+    {
+      "id": "e006",
+      "claims": [
+        "c002",
+        "c012",
+        "c024",
+        "c025"
+      ],
+      "classification": "counterexample",
+      "summary": "The outer disjunctions do not require every indexed condition to hold.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Matching one coefficient does not force an endpoint. A single legal three-wire step from identity matches 100 while missing 111. The argument needs conjunction over the obligations and an existential choice only within each requested row. Cardinality statements reviewed individually below use this pointwise reading."
+      },
+      "source": {
+        "locator": "§IV.B, Eqs. (5)–(7), and repeated outer disjunctions through Eq. (21)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=4"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Control.some_bit",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Disjunction.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Control.some_term",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Disjunction.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Control.missed_input",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Disjunction.lean"
+        }
+      ]
+    },
+    {
+      "id": "e007",
+      "claims": [
+        "c002",
+        "c013",
+        "c024",
+        "c025"
+      ],
+      "classification": "counterexample",
+      "summary": "Even using pointwise conjunctions, the unchanged-row rule leaves an active control free.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Start at identity on two wires with edge 0→1, require 11 and end with rows 01,11. Both XOR implications and every nonincident-wire clause hold, and the endpoint is invertible. Both rows changed, so a single CNOT is impossible. Two suffice. Freeze every row without an incoming active edge. The existing SerialStep definition already imposes that stronger rule."
+      },
+      "source": {
+        "locator": "§IV.B.3, Eqs. (8)–(10)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=5"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Control.raw",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Control.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Control.excluded",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Control.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Control.reversible",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Control.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Control.no_single",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Control.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Control.exact_two",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Control.lean"
+        }
+      ]
+    },
+    {
+      "id": "e008",
+      "claims": [
+        "c016",
+        "c024"
+      ],
+      "classification": "counterexample",
+      "summary": "The offset range in Eq. (16) forbids repeating a positive level and permits a drop to zero.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "For 0 ≤ j < l the forbidden later levels l−j are 1 through l. The sequence 1,0 passes, while 0,1,1 fails. The interval 0 < j ≤ l forbids precisely the smaller levels."
+      },
+      "source": {
+        "locator": "§IV.D.2, Eq. (16)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=5"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Level.printed_iff",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Index.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Level.descending",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Index.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Level.repeated",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Index.lean"
+        }
+      ]
+    },
+    {
+      "id": "e009",
+      "claims": [
+        "c017",
+        "c024"
+      ],
+      "classification": "counterexample",
+      "summary": "Edge presence merges two occurrences of the same directed edge in one layer.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Ask for final identity and a visit to 11 on two wires. The same CNOT must be used twice in a minimum realization, once to compute and once to uncompute. Putting both occurrences in layer 0 has a single true edge flag. This even passes the ordered, contiguous test and depth cap 1. Every valid realization needs at least two layers. Enforce incidence by occurrence or add uniqueness per edge and layer."
+      },
+      "source": {
+        "locator": "§IV.D.3, Eqs. (17)–(18)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=5"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Control.compute_uncompute",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/DoublePulse.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Control.same_flag",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/DoublePulse.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Control.false_depth",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/DoublePulse.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Control.depth_lower",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/DoublePulse.lean"
+        }
+      ]
+    },
+    {
+      "id": "e010",
+      "claims": [
+        "c019"
+      ],
+      "classification": "boundary",
+      "summary": "The upper endpoint K in Eq. (22) is not a gate step in a K-step encoding.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Steps run from 0 to K−1. The parity at K is a boundary. A true variable on a padded step increments the sum. A fresh, otherwise unconstrained or false padding row can be set to false without changing existential feasibility."
+      },
+      "source": {
+        "locator": "§IV.F, Eq. (22) and §IV.C definition of the step range",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=6"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.inclusive",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Endpoint.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.extra",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Endpoint.lean"
+        }
+      ]
+    },
+    {
+      "id": "e011",
+      "claims": [
+        "c022",
+        "c024",
+        "c025"
+      ],
+      "classification": "counterexample",
+      "summary": "The number of terms is not a general starting lower bound for either primary objective.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "An input row needs no CNOT. On four wires, two disjoint CNOTs expose two distinct new parities in one layer. For count, subtract initial rows and deduplicate. For depth, account for the matching capacity. Starting at zero handles both."
+      },
+      "source": {
+        "locator": "§IV.G, Algorithm 1 line 3",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=6"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.StartingPoint.count_start",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/StartingPoint.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.StartingPoint.distinct",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/StartingPoint.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.StartingPoint.depth_start",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/StartingPoint.lean"
+        }
+      ]
+    },
+    {
+      "id": "e012",
+      "claims": [
+        "c022",
+        "c024",
+        "c025"
+      ],
+      "classification": "boundary",
+      "summary": "The outer search cannot permanently retain an unsatisfiable exact-horizon instance.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "For final identity and required row 11, horizon one is infeasible but two is feasible. Plain conjunction keeps the first failure. Use fresh calls or deactivate the previous horizon-specific assertions. This addresses the printed control flow only, with no claim about the unreproduced implementation."
+      },
+      "source": {
+        "locator": "§IV.G, Algorithm 1 lines 3–6 and 21–22",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=6"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Control.first_unsat",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Endpoint.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Control.fresh_second",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Endpoint.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Control.stale_second",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Endpoint.lean"
+        }
+      ]
+    },
+    {
+      "id": "e013",
+      "claims": [
+        "c023",
+        "c024",
+        "c025"
+      ],
+      "classification": "counterexample",
+      "summary": "Algorithm 1 returns only after a failed secondary test, so success through zero has no return.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The identity with no gates admits zero secondary cost. Every bound succeeds and lines 17–18 cannot execute. This branch can be entered with an empty table. Return the last satisfying witness also at the endpoint. Preserve a snapshot when tightening constraints."
+      },
+      "source": {
+        "locator": "§IV.G, Algorithm 1 lines 11–22",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=6"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Search.no_failure",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Incremental.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.StartingPoint.zero_case",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/StartingPoint.lean"
+        }
+      ]
+    },
+    {
+      "id": "e014",
+      "claims": [
+        "c007",
+        "c021",
+        "c026",
+        "c027"
+      ],
+      "classification": "boundary",
+      "summary": "Optimality refers to the prescribed table and final map. A fixed specialization can require fewer gates.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "An occurrence at row 11 with final identity needs two CNOTs on the table criterion. A zero angle specializes the whole circuit to the empty operator. The distinction also matters if zero angles are removed before applying a search."
+      },
+      "source": {
+        "locator": "§§II.C, III.B and VIII, optimality checking and parameter reuse",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=3"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Control.retained_table",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Specialize.lean"
+        }
+      ]
+    },
+    {
+      "id": "e015",
+      "claims": [
+        "c003",
+        "c029"
+      ],
+      "classification": "counterexample",
+      "summary": "Several Table II aggregates and the depth mean in the prose disagree with the row data.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Use equal weight per available row, omit Out of Limit for the affected method only, and truncate percentage points to one decimal. HOPPS-CNOT count has mean 25.3, not the table’s 23.3. HOPPS-Depth count has maximum 47.7 and mean 23.3, with depth mean 39.1. Its depth peak is 57.1. Neither rounding nor truncation gives a mean of 57.1. On rcadder6 both HOPPS variants use 132 CNOTs versus 128 for Clifford, so there is no per-metric strict dominance."
+      },
+      "source": {
+        "locator": "§VII.B, Table II on p. 8 and first paragraph of p. 9",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=8"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.olsq_peaks",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Comparison.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.peak_not_average",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Comparison.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.rcadder",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Comparison.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.OLSQ.hoppsCountCount_mismatch",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/OLSQ.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.OLSQ.hoppsDepthCount_mismatch",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/OLSQ.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.OLSQ.hoppsDepthDepth_mismatch",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/OLSQ.lean"
+        }
+      ]
+    },
+    {
+      "id": "e016",
+      "claims": [
+        "c003",
+        "c030"
+      ],
+      "classification": "counterexample",
+      "summary": "The reported maximum Qiskit depth saving is smaller than two of the displayed LABS10 savings.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "For LABS10, 672 to 311 saves 53.72 percent, and 672 to 318 saves 52.68 percent. These exceed the stated peak 42.4. With one-decimal truncation the Qiskit five-wire count-first depth maximum and mean are 53.7 and 32.6. The five-wire depth-first count values are 42.1 and 23.0, and the depth values 52.6 and 34.2. Other discrepant means are 16.1 for Qiskit count-first depth at width three and 2.8 for ArPhase depth-first depth at width five. The printed 2QAN summary agrees under this convention."
+      },
+      "source": {
+        "locator": "Abstract, §VII.C and Table III, Qiskit and ArPhase rows",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=10"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.qiskit_labs",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Comparison.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.iterative_peaks",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Comparison.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.count3Depth_mismatch",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Qiskit.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.count5Depth_mismatch",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Qiskit.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.depth5Count_mismatch",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Qiskit.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.Qiskit.depth5Depth_mismatch",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Qiskit.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.ArPhase.depth5Depth_mismatch",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/ArPhase.lean"
+        }
+      ]
+    },
+    {
+      "id": "e017",
+      "claims": [
+        "c003",
+        "c031"
+      ],
+      "classification": "boundary",
+      "summary": "Matching the counts and depths of two outputs supplies no lower bound for optimality.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Two opposite choices of edge each repeated twice have identical count and depth, and both are identities. Their two one-gate blocks can be locally optimal while the merged optimum is empty. Equal metrics alone cannot certify benchmark optimality. This does not determine any measured runtime."
+      },
+      "source": {
+        "locator": "§VII.D, selection of benchmarks for Fig. 5",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=9"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.same_metrics",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Merge.lean"
+        }
+      ]
+    },
+    {
+      "id": "e018",
+      "claims": [
+        "c003",
+        "c028",
+        "c031"
+      ],
+      "classification": "boundary",
+      "summary": "A primary-objective improvement need not reduce both plotted metrics at every iteration.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The three-wire curve has upward depth steps. The 2QAN 96-wire count-first result at width five reduces 2205 CNOTs to 1962 while depth increases from 262 to 274. The discussion of steady decrease describes a trend. The two stated iteration budgets are 5+5 for the main evaluation and 10+10 for the separate illustration."
+      },
+      "source": {
+        "locator": "§VII.C, Fig. 4(a) on p. 9 and Table III on p. 10",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2511.18770v1#page=9"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Benchmark.opposite_change",
+          "file": "QatlibQuantumCircuits/Papers/Hopps25/Comparison.lean"
+        }
+      ]
+    }
+  ],
   "relations": [],
   "coverage_claims": {
     "math": {
       "rank": "C",
-      "target": "Basis action, encoding equivalence and optimality of the bounded SAT search.",
-      "boundary": "§II.B, Eqs. (1)–(3) and Fig. 1: Every input label and phase offset agree with execution, for arbitrary initial parity. Relative phases are expressed in turns as in Eq. (1). §§III–IV, hardware graph, parity constraints and count/depth objectives: Eqs. (8)–(12) give one graph-legal CNOT and exactly the parity update assigned at one serial time step. Multi-step completeness, phase-placement constraints and optimality remain open.",
+      "target": "Phase extraction and parameter reuse, exact feasibility, layer constraints, correctness of incremental search and semantic substitution.",
+      "boundary": "Original obligations retain the printed connective, frame, incidence, indexing and search defects. Repaired decision functions have separate entries.",
       "covered_by": [
         {
-          "fqn": "QatlibQuantumCircuits.Hopps25.decode_serial_step",
-          "coverage": "restricted",
-          "note": "Eqs. (8)–(12) give one graph-legal CNOT and exactly the parity update assigned at one serial time step. Multi-step completeness, phase-placement constraints and optimality remain open."
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.context",
+          "coverage": "full",
+          "note": "A verified local rewrite preserves Run under arbitrary surrounding Qatlib programs."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.improve",
+          "coverage": "full",
+          "note": "Any valid optimum for the extracted job respects the topology, has equal action, and does not increase the primary or tied secondary metric."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.independent",
+          "coverage": "full",
+          "note": "Every such list preserves execution in order and weakly improves the lexicographic barrier costs."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.optimality_check",
+          "coverage": "full",
+          "note": "Using the incumbent primary cost as the horizon, equality of the returned pair with incumbent metrics is equivalent to local optimality."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.parallel",
+          "coverage": "full",
+          "note": "There exists a list of separately optimized blocks in the input indexing. No solution depends on another output."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.two_phases",
+          "coverage": "full",
+          "note": "A bounded full-pass phase and a bounded sampling phase permit early stopping and arbitrary successful local choices. The sum of the two budgets bounds the number of passes."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Clean.visits",
+          "coverage": "full",
+          "note": "Every intermediate row of a disjoint layer is either an input row or an output row, and both boundaries count."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Figure.figure_run",
+          "coverage": "full",
+          "note": "All angles and all input amplitudes give identical execution on the two diagrams."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Figure.optimal",
+          "coverage": "full",
+          "note": "Both lexicographic optima are attained by the five-gate output, with smaller circuits excluded by a kernel-checked enumeration."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Figure.raw_goal",
+          "coverage": "full",
+          "note": "The extracted action is the permutation interchanging the second and third rows."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Figure.raw_realizes",
+          "coverage": "full",
+          "note": "The expanded input SWAP and the other CNOTs use only adjacent pairs on the path."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Figure.raw_table",
+          "coverage": "full",
+          "note": "The three visits occur in the label order 011, 110 and 101."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Figure.saving",
+          "coverage": "full",
+          "note": "Expanding the input SWAP gives nine CNOTs before and five after, retaining three rotations."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Level.bound_iff",
+          "coverage": "full",
+          "note": "Under the unique level assignment, excluding every high flag gives the pointwise bound on indices."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Level.interval_iff",
+          "coverage": "full",
+          "note": "The next-step test in Eq. (15) is equivalent to the interval property on all occurrences of each layer."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Level.occupied",
+          "coverage": "full",
+          "note": "Injecting the occupied indices into the prescribed range bounds the number of nonempty layers."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Level.unique_iff",
+          "coverage": "full",
+          "note": "The two pointwise row bounds on the D variables are equivalent to a unique one-hot layer function."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Pipeline.pipeline_cost",
+          "coverage": "full",
+          "note": "The worked rewrite changes 27 CNOTs to 19 and 36 total gates to 28."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Pipeline.substitute_blocks",
+          "coverage": "full",
+          "note": "The six-wire worked pipeline preserves Run with parameters in the second block reindexed by matched parities."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Represents.cards",
+          "coverage": "full",
+          "note": "For every represented mask the two pointwise cardinality pairs give respectively singleton and nonempty matching layers."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Represents.domain",
+          "coverage": "full",
+          "note": "The padded mask has support in the graph exactly when every decoded gate follows an allowed edge."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Search.rise_complete",
+          "coverage": "full",
+          "note": "Any feasible horizon in the range guarantees a returned least cost."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Search.rise_some",
+          "coverage": "generalization",
+          "note": "An independent test at each horizon from zero returns a least successful cost. No monotonicity of exact horizons is required."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Solution.serial",
+          "coverage": "full",
+          "note": "Splitting legal layers into singletons retains the flattened word, the requested rows and the target parity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Storage.aux_vars",
+          "coverage": "full",
+          "note": "Gate and edge placement adds K²+2K|E| flags before propagation."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Storage.full_assignments",
+          "coverage": "full",
+          "note": "Each binary variable is free before the constraints are applied. The count is over graph edges only."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Storage.main_vars",
+          "coverage": "full",
+          "note": "At K steps the directed edges and the K+1 parity matrices use 2K|E|+(K+1)n² variables."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Storage.padded_assignments",
+          "coverage": "full",
+          "note": "The evaluator stores a full mask at each step and fixes the initial matrix separately. Its raw bit domain has cardinality 2^(2Kn²)."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Trade.conflict",
+          "coverage": "full",
+          "note": "Exhaustion of legal layers rules out a common optimum for the two objectives."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Trade.count_first",
+          "coverage": "full",
+          "note": "A pendant edge on a triangle admits a count-first optimum of four gates at depth four."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Trade.depth_first",
+          "coverage": "full",
+          "note": "The same instance has a depth-first optimum of three layers with five CNOTs."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.accepts_iff",
+          "coverage": "full",
+          "note": "A realization exists on the specified directed edge support exactly when the CNOT word visits every required row and realizes the endpoint."
         },
         {
           "fqn": "QatlibQuantumCircuits.Hopps25.extract_correct",
           "coverage": "full",
-          "note": "Every input label and phase offset agree with execution, for arbitrary initial parity. Relative phases are expressed in turns as in Eq. (1)."
+          "note": "The original extractor and ordered basis evaluator agree for every initial matrix and initial phase."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.firstTest_iff",
+          "coverage": "full",
+          "note": "The finite Boolean test at k holds exactly for schedules of primary cost k in the selected mode."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.instantiate_extract",
+          "coverage": "full",
+          "note": "Specializing a labelled word yields the current coefficient row paired with the corresponding angle at every occurrence."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.padding_iff",
+          "coverage": "restricted",
+          "note": "A K+1 row reading agrees existentially with the K-step bound when all extra flags are fresh. An explicit convention for those nonexistent gate variables is still required."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.phase_perm",
+          "coverage": "full",
+          "note": "Permuting jointly labelled occurrences preserves the phase sum, including arbitrary common offsets."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.place_iff",
+          "coverage": "full",
+          "note": "An arbitrary list of payloads can be placed exactly when its rows are visited, including repeated and endpoint visits."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.reachable_iff",
+          "coverage": "full",
+          "note": "On a connected graph with identity input, an invertible target and nonzero rows characterize existence."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.relative_amplitude",
+          "coverage": "full",
+          "note": "Relative-phase execution at the decoded output of the extracted matrix multiplies each amplitude by exp(2πi times the extracted polynomial)."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.rotate_unitary",
+          "coverage": "full",
+          "note": "Each physical diagonal plug is unitary at arbitrary real angles."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.rz_amplitude",
+          "coverage": "full",
+          "note": "The same sum also gives the symmetric Z action after multiplying by the product of the uniform per-occurrence scalars."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.singles_length",
+          "coverage": "full",
+          "note": "The number of singletons equals the original gate count."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.uniform_implementation",
+          "coverage": "full",
+          "note": "One hardware placement for all parameter values and all common offsets has the stated complex amplitude action, exact physical gate charge and no query."
         }
       ]
     },
     "asymptotic": {
       "rank": "D",
-      "target": "Representation scaling and solver/search work as circuit sizes grow.",
-      "boundary": "§§V–VII, blockwise optimization and evaluation: The stated source obligation remains open."
+      "target": "Explicit representation size and the claimed scaling of the reported implementations.",
+      "boundary": "The universal storage bound fails for explicit parity tables. Experimental scaling and runtime extrapolation remain open."
     },
     "circuit": {
       "rank": "C",
-      "target": "Parity-row extraction, physical graph constraints and decoding CNOT/rotation circuits.",
-      "boundary": "§II.B, Eqs. (1)–(3) and Fig. 1: Every input label and phase offset agree with execution, for arbitrary initial parity. Relative phases are expressed in turns as in Eq. (1). §§III–IV, hardware graph, parity constraints and count/depth objectives: Eqs. (8)–(12) give one graph-legal CNOT and exactly the parity update assigned at one serial time step. Multi-step completeness, phase-placement constraints and optimality remain open. §§V–VII, blockwise optimization and evaluation: The stated source obligation remains open.",
+      "target": "Realize the specified phase table and final binary map on the hardware graph, including physical amplitudes and blockwise composition.",
+      "boundary": "Angles are turns. The symmetric Z convention and the relative convention are both represented. Optimality for table realization differs from fixed-angle unitary minimization.",
       "covered_by": [
         {
-          "fqn": "QatlibQuantumCircuits.Hopps25.decode_serial_step",
-          "coverage": "restricted",
-          "note": "Eqs. (8)–(12) give one graph-legal CNOT and exactly the parity update assigned at one serial time step. Multi-step completeness, phase-placement constraints and optimality remain open."
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.context",
+          "coverage": "full",
+          "note": "A verified local rewrite preserves Run under arbitrary surrounding Qatlib programs."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.improve",
+          "coverage": "full",
+          "note": "Any valid optimum for the extracted job respects the topology, has equal action, and does not increase the primary or tied secondary metric."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.independent",
+          "coverage": "full",
+          "note": "Every such list preserves execution in order and weakly improves the lexicographic barrier costs."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.optimality_check",
+          "coverage": "full",
+          "note": "Using the incumbent primary cost as the horizon, equality of the returned pair with incumbent metrics is equivalent to local optimality."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.parallel",
+          "coverage": "full",
+          "note": "There exists a list of separately optimized blocks in the input indexing. No solution depends on another output."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.two_phases",
+          "coverage": "full",
+          "note": "A bounded full-pass phase and a bounded sampling phase permit early stopping and arbitrary successful local choices. The sum of the two budgets bounds the number of passes."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Clean.visits",
+          "coverage": "full",
+          "note": "Every intermediate row of a disjoint layer is either an input row or an output row, and both boundaries count."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Figure.figure_run",
+          "coverage": "full",
+          "note": "All angles and all input amplitudes give identical execution on the two diagrams."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Figure.optimal",
+          "coverage": "full",
+          "note": "Both lexicographic optima are attained by the five-gate output, with smaller circuits excluded by a kernel-checked enumeration."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Figure.raw_goal",
+          "coverage": "full",
+          "note": "The extracted action is the permutation interchanging the second and third rows."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Figure.raw_realizes",
+          "coverage": "full",
+          "note": "The expanded input SWAP and the other CNOTs use only adjacent pairs on the path."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Figure.raw_table",
+          "coverage": "full",
+          "note": "The three visits occur in the label order 011, 110 and 101."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Figure.saving",
+          "coverage": "full",
+          "note": "Expanding the input SWAP gives nine CNOTs before and five after, retaining three rotations."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Pipeline.pipeline_cost",
+          "coverage": "full",
+          "note": "The worked rewrite changes 27 CNOTs to 19 and 36 total gates to 28."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Pipeline.substitute_blocks",
+          "coverage": "full",
+          "note": "The six-wire worked pipeline preserves Run with parameters in the second block reindexed by matched parities."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Represents.cards",
+          "coverage": "full",
+          "note": "For every represented mask the two pointwise cardinality pairs give respectively singleton and nonempty matching layers."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Represents.domain",
+          "coverage": "full",
+          "note": "The padded mask has support in the graph exactly when every decoded gate follows an allowed edge."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Solution.serial",
+          "coverage": "full",
+          "note": "Splitting legal layers into singletons retains the flattened word, the requested rows and the target parity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Trade.conflict",
+          "coverage": "full",
+          "note": "Exhaustion of legal layers rules out a common optimum for the two objectives."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Trade.count_first",
+          "coverage": "full",
+          "note": "A pendant edge on a triangle admits a count-first optimum of four gates at depth four."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Trade.depth_first",
+          "coverage": "full",
+          "note": "The same instance has a depth-first optimum of three layers with five CNOTs."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.accepts_iff",
+          "coverage": "full",
+          "note": "A realization exists on the specified directed edge support exactly when the CNOT word visits every required row and realizes the endpoint."
         },
         {
           "fqn": "QatlibQuantumCircuits.Hopps25.extract_correct",
           "coverage": "full",
-          "note": "Every input label and phase offset agree with execution, for arbitrary initial parity. Relative phases are expressed in turns as in Eq. (1)."
+          "note": "The original extractor and ordered basis evaluator agree for every initial matrix and initial phase."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.instantiate_extract",
+          "coverage": "full",
+          "note": "Specializing a labelled word yields the current coefficient row paired with the corresponding angle at every occurrence."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.phase_perm",
+          "coverage": "full",
+          "note": "Permuting jointly labelled occurrences preserves the phase sum, including arbitrary common offsets."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.place_iff",
+          "coverage": "full",
+          "note": "An arbitrary list of payloads can be placed exactly when its rows are visited, including repeated and endpoint visits."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.reachable_iff",
+          "coverage": "full",
+          "note": "On a connected graph with identity input, an invertible target and nonzero rows characterize existence."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.relative_amplitude",
+          "coverage": "full",
+          "note": "Relative-phase execution at the decoded output of the extracted matrix multiplies each amplitude by exp(2πi times the extracted polynomial)."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.rotate_unitary",
+          "coverage": "full",
+          "note": "Each physical diagonal plug is unitary at arbitrary real angles."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.rz_amplitude",
+          "coverage": "full",
+          "note": "The same sum also gives the symmetric Z action after multiplying by the product of the uniform per-occurrence scalars."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.singles_length",
+          "coverage": "full",
+          "note": "The number of singletons equals the original gate count."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.uniform_implementation",
+          "coverage": "full",
+          "note": "One hardware placement for all parameter values and all common offsets has the stated complex amplitude action, exact physical gate charge and no query."
         }
       ]
     },
     "resource": {
-      "rank": "D",
-      "target": "CNOT count, CNOT depth and synthesis work under graph constraints.",
-      "boundary": "§§III–IV, hardware graph, parity constraints and count/depth objectives: the optimal gate count and depth remain open. §§V–VII, blockwise optimization and evaluation: The stated source obligation remains open."
+      "rank": "C",
+      "target": "Boolean variable domains, exact CNOT count and depth, their two lexicographic orders, and printed count, depth and runtime data.",
+      "boundary": "Depth means nonempty disjoint CNOT layers. Block accounting retains barriers. Exhaustive test sizes do not determine solver wall time.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.context",
+          "coverage": "full",
+          "note": "A verified local rewrite preserves Run under arbitrary surrounding Qatlib programs."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.improve",
+          "coverage": "full",
+          "note": "Any valid optimum for the extracted job respects the topology, has equal action, and does not increase the primary or tied secondary metric."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.independent",
+          "coverage": "full",
+          "note": "Every such list preserves execution in order and weakly improves the lexicographic barrier costs."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.optimality_check",
+          "coverage": "full",
+          "note": "Using the incumbent primary cost as the horizon, equality of the returned pair with incumbent metrics is equivalent to local optimality."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.parallel",
+          "coverage": "full",
+          "note": "There exists a list of separately optimized blocks in the input indexing. No solution depends on another output."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Block.two_phases",
+          "coverage": "full",
+          "note": "A bounded full-pass phase and a bounded sampling phase permit early stopping and arbitrary successful local choices. The sum of the two budgets bounds the number of passes."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Clean.visits",
+          "coverage": "full",
+          "note": "Every intermediate row of a disjoint layer is either an input row or an output row, and both boundaries count."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Figure.figure_run",
+          "coverage": "full",
+          "note": "All angles and all input amplitudes give identical execution on the two diagrams."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Figure.optimal",
+          "coverage": "full",
+          "note": "Both lexicographic optima are attained by the five-gate output, with smaller circuits excluded by a kernel-checked enumeration."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Figure.saving",
+          "coverage": "full",
+          "note": "Expanding the input SWAP gives nine CNOTs before and five after, retaining three rotations."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Level.bound_iff",
+          "coverage": "full",
+          "note": "Under the unique level assignment, excluding every high flag gives the pointwise bound on indices."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Level.interval_iff",
+          "coverage": "full",
+          "note": "The next-step test in Eq. (15) is equivalent to the interval property on all occurrences of each layer."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Level.occupied",
+          "coverage": "full",
+          "note": "Injecting the occupied indices into the prescribed range bounds the number of nonempty layers."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Level.unique_iff",
+          "coverage": "full",
+          "note": "The two pointwise row bounds on the D variables are equivalent to a unique one-hot layer function."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Pipeline.pipeline_cost",
+          "coverage": "full",
+          "note": "The worked rewrite changes 27 CNOTs to 19 and 36 total gates to 28."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Pipeline.substitute_blocks",
+          "coverage": "full",
+          "note": "The six-wire worked pipeline preserves Run with parameters in the second block reindexed by matched parities."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Represents.cards",
+          "coverage": "full",
+          "note": "For every represented mask the two pointwise cardinality pairs give respectively singleton and nonempty matching layers."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Represents.domain",
+          "coverage": "full",
+          "note": "The padded mask has support in the graph exactly when every decoded gate follows an allowed edge."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Search.rise_complete",
+          "coverage": "full",
+          "note": "Any feasible horizon in the range guarantees a returned least cost."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Search.rise_some",
+          "coverage": "generalization",
+          "note": "An independent test at each horizon from zero returns a least successful cost. No monotonicity of exact horizons is required."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Solution.serial",
+          "coverage": "full",
+          "note": "Splitting legal layers into singletons retains the flattened word, the requested rows and the target parity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Storage.aux_vars",
+          "coverage": "full",
+          "note": "Gate and edge placement adds K²+2K|E| flags before propagation."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Storage.full_assignments",
+          "coverage": "full",
+          "note": "Each binary variable is free before the constraints are applied. The count is over graph edges only."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Storage.main_vars",
+          "coverage": "full",
+          "note": "At K steps the directed edges and the K+1 parity matrices use 2K|E|+(K+1)n² variables."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Storage.padded_assignments",
+          "coverage": "full",
+          "note": "The evaluator stores a full mask at each step and fixes the initial matrix separately. Its raw bit domain has cardinality 2^(2Kn²)."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Trade.conflict",
+          "coverage": "full",
+          "note": "Exhaustion of legal layers rules out a common optimum for the two objectives."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Trade.count_first",
+          "coverage": "full",
+          "note": "A pendant edge on a triangle admits a count-first optimum of four gates at depth four."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.Trade.depth_first",
+          "coverage": "full",
+          "note": "The same instance has a depth-first optimum of three layers with five CNOTs."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.firstTest_iff",
+          "coverage": "full",
+          "note": "The finite Boolean test at k holds exactly for schedules of primary cost k in the selected mode."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.padding_iff",
+          "coverage": "restricted",
+          "note": "A K+1 row reading agrees existentially with the K-step bound when all extra flags are fresh. An explicit convention for those nonexistent gate variables is still required."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.Hopps25.singles_length",
+          "coverage": "full",
+          "note": "The number of singletons equals the original gate count."
+        }
+      ]
     }
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f"
+    "library_commit": "11fab534e2d00e444200a805a6838722ef28c2c3"
   }
 }

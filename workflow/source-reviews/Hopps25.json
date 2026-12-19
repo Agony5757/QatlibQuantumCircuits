@@ -1,13 +1,12 @@
 {
   "paper_id": "Hopps25",
   "source_sha256": "f74ec9559ef1661b4c63f09c911055192ea155090aa86e178505e6f9429c8f04",
-  "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f",
-  "consumer": "verification/Batch01Consumer.lean",
+  "library_commit": "11fab534e2d00e444200a805a6838722ef28c2c3",
   "source_version": "2511.18770v1",
   "dimensions": {
     "math": {
-      "target": "Basis action, encoding equivalence and optimality of the bounded SAT search.",
-      "boundary": "§II.B, Eqs. (1)–(3) and Fig. 1: Every input label and phase offset agree with execution, for arbitrary initial parity. Relative phases are expressed in turns as in Eq. (1). §§III–IV, hardware graph, parity constraints and count/depth objectives: Eqs. (8)–(12) give one graph-legal CNOT and exactly the parity update assigned at one serial time step. Multi-step completeness, phase-placement constraints and optimality remain open.",
+      "target": "Phase extraction and parameter reuse, exact feasibility, layer constraints, correctness of incremental search and semantic substitution.",
+      "boundary": "Original obligations retain the printed connective, frame, incidence, indexing and search defects. Repaired decision functions have separate entries.",
       "claims": {
         "c001": {
           "core": true,
@@ -15,67 +14,629 @@
           "evidence": {
             "QatlibQuantumCircuits.Hopps25.extract_correct": {
               "coverage": "full",
-              "note": "Every input label and phase offset agree with execution, for arbitrary initial parity. Relative phases are expressed in turns as in Eq. (1)."
+              "note": "The original extractor and ordered basis evaluator agree for every initial matrix and initial phase."
+            },
+            "QatlibQuantumCircuits.Hopps25.instantiate_extract": {
+              "coverage": "full",
+              "note": "Specializing a labelled word yields the current coefficient row paired with the corresponding angle at every occurrence."
+            },
+            "QatlibQuantumCircuits.Hopps25.relative_amplitude": {
+              "coverage": "full",
+              "note": "Relative-phase execution at the decoded output of the extracted matrix multiplies each amplitude by exp(2πi times the extracted polynomial)."
             }
           }
         },
         "c002": {
           "core": true,
-          "extent": "restricted",
-          "evidence": {
-            "QatlibQuantumCircuits.Hopps25.decode_serial_step": {
-              "coverage": "restricted",
-              "note": "Eqs. (8)–(12) give one graph-legal CNOT and exactly the parity update assigned at one serial time step. Multi-step completeness, phase-placement constraints and optimality remain open."
-            }
-          }
-        }
-      }
-    },
-    "circuit": {
-      "target": "Parity-row extraction, physical graph constraints and decoding CNOT/rotation circuits.",
-      "boundary": "§II.B, Eqs. (1)–(3) and Fig. 1: Every input label and phase offset agree with execution, for arbitrary initial parity. Relative phases are expressed in turns as in Eq. (1). §§III–IV, hardware graph, parity constraints and count/depth objectives: Eqs. (8)–(12) give one graph-legal CNOT and exactly the parity update assigned at one serial time step. Multi-step completeness, phase-placement constraints and optimality remain open. §§V–VII, blockwise optimization and evaluation: The stated source obligation remains open.",
-      "claims": {
-        "c001": {
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c006": {
           "core": true,
           "extent": "full",
           "evidence": {
-            "QatlibQuantumCircuits.Hopps25.extract_correct": {
+            "QatlibQuantumCircuits.Hopps25.relative_amplitude": {
               "coverage": "full",
-              "note": "Every input label and phase offset agree with execution, for arbitrary initial parity. Relative phases are expressed in turns as in Eq. (1)."
+              "note": "Relative-phase execution at the decoded output of the extracted matrix multiplies each amplitude by exp(2πi times the extracted polynomial)."
+            },
+            "QatlibQuantumCircuits.Hopps25.rz_amplitude": {
+              "coverage": "full",
+              "note": "The same sum also gives the symmetric Z action after multiplying by the product of the uniform per-occurrence scalars."
+            },
+            "QatlibQuantumCircuits.Hopps25.rotate_unitary": {
+              "coverage": "full",
+              "note": "Each physical diagonal plug is unitary at arbitrary real angles."
             }
           }
         },
-        "c002": {
+        "c007": {
           "core": true,
-          "extent": "restricted",
+          "extent": "full",
           "evidence": {
-            "QatlibQuantumCircuits.Hopps25.decode_serial_step": {
-              "coverage": "restricted",
-              "note": "Eqs. (8)–(12) give one graph-legal CNOT and exactly the parity update assigned at one serial time step. Multi-step completeness, phase-placement constraints and optimality remain open."
+            "QatlibQuantumCircuits.Hopps25.phase_perm": {
+              "coverage": "full",
+              "note": "Permuting jointly labelled occurrences preserves the phase sum, including arbitrary common offsets."
+            },
+            "QatlibQuantumCircuits.Hopps25.place_iff": {
+              "coverage": "full",
+              "note": "An arbitrary list of payloads can be placed exactly when its rows are visited, including repeated and endpoint visits."
+            },
+            "QatlibQuantumCircuits.Hopps25.uniform_implementation": {
+              "coverage": "full",
+              "note": "One hardware placement for all parameter values and all common offsets has the stated complex amplitude action, exact physical gate charge and no query."
             }
           }
         },
-        "c003": {
+        "c008": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Figure.raw_goal": {
+              "coverage": "full",
+              "note": "The extracted action is the permutation interchanging the second and third rows."
+            },
+            "QatlibQuantumCircuits.Hopps25.Figure.raw_table": {
+              "coverage": "full",
+              "note": "The three visits occur in the label order 011, 110 and 101."
+            },
+            "QatlibQuantumCircuits.Hopps25.Figure.raw_realizes": {
+              "coverage": "full",
+              "note": "The expanded input SWAP and the other CNOTs use only adjacent pairs on the path."
+            }
+          }
+        },
+        "c009": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Figure.figure_run": {
+              "coverage": "full",
+              "note": "All angles and all input amplitudes give identical execution on the two diagrams."
+            },
+            "QatlibQuantumCircuits.Hopps25.Figure.saving": {
+              "coverage": "full",
+              "note": "Expanding the input SWAP gives nine CNOTs before and five after, retaining three rotations."
+            },
+            "QatlibQuantumCircuits.Hopps25.Figure.optimal": {
+              "coverage": "full",
+              "note": "Both lexicographic optima are attained by the five-gate output, with smaller circuits excluded by a kernel-checked enumeration."
+            }
+          }
+        },
+        "c010": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Trade.count_first": {
+              "coverage": "full",
+              "note": "A pendant edge on a triangle admits a count-first optimum of four gates at depth four."
+            },
+            "QatlibQuantumCircuits.Hopps25.Trade.depth_first": {
+              "coverage": "full",
+              "note": "The same instance has a depth-first optimum of three layers with five CNOTs."
+            },
+            "QatlibQuantumCircuits.Hopps25.Trade.conflict": {
+              "coverage": "full",
+              "note": "Exhaustion of legal layers rules out a common optimum for the two objectives."
+            }
+          }
+        },
+        "c011": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Storage.main_vars": {
+              "coverage": "full",
+              "note": "At K steps the directed edges and the K+1 parity matrices use 2K|E|+(K+1)n² variables."
+            },
+            "QatlibQuantumCircuits.Hopps25.Storage.aux_vars": {
+              "coverage": "full",
+              "note": "Gate and edge placement adds K²+2K|E| flags before propagation."
+            },
+            "QatlibQuantumCircuits.Hopps25.Storage.full_assignments": {
+              "coverage": "full",
+              "note": "Each binary variable is free before the constraints are applied. The count is over graph edges only."
+            },
+            "QatlibQuantumCircuits.Hopps25.Storage.padded_assignments": {
+              "coverage": "full",
+              "note": "The evaluator stores a full mask at each step and fixes the initial matrix separately. Its raw bit domain has cardinality 2^(2Kn²)."
+            }
+          }
+        },
+        "c012": {
           "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c013": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c014": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Represents.cards": {
+              "coverage": "full",
+              "note": "For every represented mask the two pointwise cardinality pairs give respectively singleton and nonempty matching layers."
+            },
+            "QatlibQuantumCircuits.Hopps25.Represents.domain": {
+              "coverage": "full",
+              "note": "The padded mask has support in the graph exactly when every decoded gate follows an allowed edge."
+            }
+          }
+        },
+        "c015": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Level.unique_iff": {
+              "coverage": "full",
+              "note": "The two pointwise row bounds on the D variables are equivalent to a unique one-hot layer function."
+            },
+            "QatlibQuantumCircuits.Hopps25.Level.interval_iff": {
+              "coverage": "full",
+              "note": "The next-step test in Eq. (15) is equivalent to the interval property on all occurrences of each layer."
+            }
+          }
+        },
+        "c016": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c017": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c018": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Level.bound_iff": {
+              "coverage": "full",
+              "note": "Under the unique level assignment, excluding every high flag gives the pointwise bound on indices."
+            },
+            "QatlibQuantumCircuits.Hopps25.Level.occupied": {
+              "coverage": "full",
+              "note": "Injecting the occupied indices into the prescribed range bounds the number of nonempty layers."
+            }
+          }
+        },
+        "c019": {
+          "core": false,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.padding_iff": {
+              "coverage": "restricted",
+              "note": "A K+1 row reading agrees existentially with the K-step bound when all extra flags are fresh. An explicit convention for those nonexistent gate variables is still required."
+            }
+          }
+        },
+        "c020": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Clean.visits": {
+              "coverage": "full",
+              "note": "Every intermediate row of a disjoint layer is either an input row or an output row, and both boundaries count."
+            },
+            "QatlibQuantumCircuits.Hopps25.Solution.serial": {
+              "coverage": "full",
+              "note": "Splitting legal layers into singletons retains the flattened word, the requested rows and the target parity."
+            },
+            "QatlibQuantumCircuits.Hopps25.singles_length": {
+              "coverage": "full",
+              "note": "The number of singletons equals the original gate count."
+            }
+          }
+        },
+        "c021": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Search.rise_some": {
+              "coverage": "generalization",
+              "note": "An independent test at each horizon from zero returns a least successful cost. No monotonicity of exact horizons is required."
+            },
+            "QatlibQuantumCircuits.Hopps25.Search.rise_complete": {
+              "coverage": "full",
+              "note": "Any feasible horizon in the range guarantees a returned least cost."
+            },
+            "QatlibQuantumCircuits.Hopps25.firstTest_iff": {
+              "coverage": "full",
+              "note": "The finite Boolean test at k holds exactly for schedules of primary cost k in the selected mode."
+            }
+          }
+        },
+        "c022": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c023": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c024": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c025": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c026": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.reachable_iff": {
+              "coverage": "full",
+              "note": "On a connected graph with identity input, an invertible target and nonzero rows characterize existence."
+            },
+            "QatlibQuantumCircuits.Hopps25.accepts_iff": {
+              "coverage": "full",
+              "note": "A realization exists on the specified directed edge support exactly when the CNOT word visits every required row and realizes the endpoint."
+            },
+            "QatlibQuantumCircuits.Hopps25.uniform_implementation": {
+              "coverage": "full",
+              "note": "One hardware placement for all parameter values and all common offsets has the stated complex amplitude action, exact physical gate charge and no query."
+            }
+          }
+        },
+        "c027": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Block.context": {
+              "coverage": "full",
+              "note": "A verified local rewrite preserves Run under arbitrary surrounding Qatlib programs."
+            },
+            "QatlibQuantumCircuits.Hopps25.Block.improve": {
+              "coverage": "full",
+              "note": "Any valid optimum for the extracted job respects the topology, has equal action, and does not increase the primary or tied secondary metric."
+            },
+            "QatlibQuantumCircuits.Hopps25.Block.optimality_check": {
+              "coverage": "full",
+              "note": "Using the incumbent primary cost as the horizon, equality of the returned pair with incumbent metrics is equivalent to local optimality."
+            }
+          }
+        },
+        "c028": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Block.parallel": {
+              "coverage": "full",
+              "note": "There exists a list of separately optimized blocks in the input indexing. No solution depends on another output."
+            },
+            "QatlibQuantumCircuits.Hopps25.Block.independent": {
+              "coverage": "full",
+              "note": "Every such list preserves execution in order and weakly improves the lexicographic barrier costs."
+            },
+            "QatlibQuantumCircuits.Hopps25.Block.two_phases": {
+              "coverage": "full",
+              "note": "A bounded full-pass phase and a bounded sampling phase permit early stopping and arbitrary successful local choices. The sum of the two budgets bounds the number of passes."
+            },
+            "QatlibQuantumCircuits.Hopps25.Pipeline.substitute_blocks": {
+              "coverage": "full",
+              "note": "The six-wire worked pipeline preserves Run with parameters in the second block reindexed by matched parities."
+            },
+            "QatlibQuantumCircuits.Hopps25.Pipeline.pipeline_cost": {
+              "coverage": "full",
+              "note": "The worked rewrite changes 27 CNOTs to 19 and 36 total gates to 28."
+            }
+          }
+        },
+        "c029": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c030": {
+          "core": false,
           "extent": "open",
           "evidence": {}
         }
       }
     },
     "asymptotic": {
-      "target": "Representation scaling and solver/search work as circuit sizes grow.",
-      "boundary": "§§V–VII, blockwise optimization and evaluation: The stated source obligation remains open.",
+      "target": "Explicit representation size and the claimed scaling of the reported implementations.",
+      "boundary": "The universal storage bound fails for explicit parity tables. Experimental scaling and runtime extrapolation remain open.",
       "claims": {
         "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c031": {
           "core": true,
           "extent": "open",
           "evidence": {}
         }
       }
     },
+    "circuit": {
+      "target": "Realize the specified phase table and final binary map on the hardware graph, including physical amplitudes and blockwise composition.",
+      "boundary": "Angles are turns. The symmetric Z convention and the relative convention are both represented. Optimality for table realization differs from fixed-angle unitary minimization.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.extract_correct": {
+              "coverage": "full",
+              "note": "The original extractor and ordered basis evaluator agree for every initial matrix and initial phase."
+            },
+            "QatlibQuantumCircuits.Hopps25.instantiate_extract": {
+              "coverage": "full",
+              "note": "Specializing a labelled word yields the current coefficient row paired with the corresponding angle at every occurrence."
+            },
+            "QatlibQuantumCircuits.Hopps25.relative_amplitude": {
+              "coverage": "full",
+              "note": "Relative-phase execution at the decoded output of the extracted matrix multiplies each amplitude by exp(2πi times the extracted polynomial)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c006": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.relative_amplitude": {
+              "coverage": "full",
+              "note": "Relative-phase execution at the decoded output of the extracted matrix multiplies each amplitude by exp(2πi times the extracted polynomial)."
+            },
+            "QatlibQuantumCircuits.Hopps25.rz_amplitude": {
+              "coverage": "full",
+              "note": "The same sum also gives the symmetric Z action after multiplying by the product of the uniform per-occurrence scalars."
+            },
+            "QatlibQuantumCircuits.Hopps25.rotate_unitary": {
+              "coverage": "full",
+              "note": "Each physical diagonal plug is unitary at arbitrary real angles."
+            }
+          }
+        },
+        "c007": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.phase_perm": {
+              "coverage": "full",
+              "note": "Permuting jointly labelled occurrences preserves the phase sum, including arbitrary common offsets."
+            },
+            "QatlibQuantumCircuits.Hopps25.place_iff": {
+              "coverage": "full",
+              "note": "An arbitrary list of payloads can be placed exactly when its rows are visited, including repeated and endpoint visits."
+            },
+            "QatlibQuantumCircuits.Hopps25.uniform_implementation": {
+              "coverage": "full",
+              "note": "One hardware placement for all parameter values and all common offsets has the stated complex amplitude action, exact physical gate charge and no query."
+            }
+          }
+        },
+        "c008": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Figure.raw_goal": {
+              "coverage": "full",
+              "note": "The extracted action is the permutation interchanging the second and third rows."
+            },
+            "QatlibQuantumCircuits.Hopps25.Figure.raw_table": {
+              "coverage": "full",
+              "note": "The three visits occur in the label order 011, 110 and 101."
+            },
+            "QatlibQuantumCircuits.Hopps25.Figure.raw_realizes": {
+              "coverage": "full",
+              "note": "The expanded input SWAP and the other CNOTs use only adjacent pairs on the path."
+            }
+          }
+        },
+        "c009": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Figure.figure_run": {
+              "coverage": "full",
+              "note": "All angles and all input amplitudes give identical execution on the two diagrams."
+            },
+            "QatlibQuantumCircuits.Hopps25.Figure.saving": {
+              "coverage": "full",
+              "note": "Expanding the input SWAP gives nine CNOTs before and five after, retaining three rotations."
+            },
+            "QatlibQuantumCircuits.Hopps25.Figure.optimal": {
+              "coverage": "full",
+              "note": "Both lexicographic optima are attained by the five-gate output, with smaller circuits excluded by a kernel-checked enumeration."
+            }
+          }
+        },
+        "c010": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Trade.count_first": {
+              "coverage": "full",
+              "note": "A pendant edge on a triangle admits a count-first optimum of four gates at depth four."
+            },
+            "QatlibQuantumCircuits.Hopps25.Trade.depth_first": {
+              "coverage": "full",
+              "note": "The same instance has a depth-first optimum of three layers with five CNOTs."
+            },
+            "QatlibQuantumCircuits.Hopps25.Trade.conflict": {
+              "coverage": "full",
+              "note": "Exhaustion of legal layers rules out a common optimum for the two objectives."
+            }
+          }
+        },
+        "c012": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c013": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c014": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Represents.cards": {
+              "coverage": "full",
+              "note": "For every represented mask the two pointwise cardinality pairs give respectively singleton and nonempty matching layers."
+            },
+            "QatlibQuantumCircuits.Hopps25.Represents.domain": {
+              "coverage": "full",
+              "note": "The padded mask has support in the graph exactly when every decoded gate follows an allowed edge."
+            }
+          }
+        },
+        "c017": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c020": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Clean.visits": {
+              "coverage": "full",
+              "note": "Every intermediate row of a disjoint layer is either an input row or an output row, and both boundaries count."
+            },
+            "QatlibQuantumCircuits.Hopps25.Solution.serial": {
+              "coverage": "full",
+              "note": "Splitting legal layers into singletons retains the flattened word, the requested rows and the target parity."
+            },
+            "QatlibQuantumCircuits.Hopps25.singles_length": {
+              "coverage": "full",
+              "note": "The number of singletons equals the original gate count."
+            }
+          }
+        },
+        "c022": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c023": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c024": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c025": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c026": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.reachable_iff": {
+              "coverage": "full",
+              "note": "On a connected graph with identity input, an invertible target and nonzero rows characterize existence."
+            },
+            "QatlibQuantumCircuits.Hopps25.accepts_iff": {
+              "coverage": "full",
+              "note": "A realization exists on the specified directed edge support exactly when the CNOT word visits every required row and realizes the endpoint."
+            },
+            "QatlibQuantumCircuits.Hopps25.uniform_implementation": {
+              "coverage": "full",
+              "note": "One hardware placement for all parameter values and all common offsets has the stated complex amplitude action, exact physical gate charge and no query."
+            }
+          }
+        },
+        "c027": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Block.context": {
+              "coverage": "full",
+              "note": "A verified local rewrite preserves Run under arbitrary surrounding Qatlib programs."
+            },
+            "QatlibQuantumCircuits.Hopps25.Block.improve": {
+              "coverage": "full",
+              "note": "Any valid optimum for the extracted job respects the topology, has equal action, and does not increase the primary or tied secondary metric."
+            },
+            "QatlibQuantumCircuits.Hopps25.Block.optimality_check": {
+              "coverage": "full",
+              "note": "Using the incumbent primary cost as the horizon, equality of the returned pair with incumbent metrics is equivalent to local optimality."
+            }
+          }
+        },
+        "c028": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Block.parallel": {
+              "coverage": "full",
+              "note": "There exists a list of separately optimized blocks in the input indexing. No solution depends on another output."
+            },
+            "QatlibQuantumCircuits.Hopps25.Block.independent": {
+              "coverage": "full",
+              "note": "Every such list preserves execution in order and weakly improves the lexicographic barrier costs."
+            },
+            "QatlibQuantumCircuits.Hopps25.Block.two_phases": {
+              "coverage": "full",
+              "note": "A bounded full-pass phase and a bounded sampling phase permit early stopping and arbitrary successful local choices. The sum of the two budgets bounds the number of passes."
+            },
+            "QatlibQuantumCircuits.Hopps25.Pipeline.substitute_blocks": {
+              "coverage": "full",
+              "note": "The six-wire worked pipeline preserves Run with parameters in the second block reindexed by matched parities."
+            },
+            "QatlibQuantumCircuits.Hopps25.Pipeline.pipeline_cost": {
+              "coverage": "full",
+              "note": "The worked rewrite changes 27 CNOTs to 19 and 36 total gates to 28."
+            }
+          }
+        }
+      }
+    },
     "resource": {
-      "target": "CNOT count, CNOT depth and synthesis work under graph constraints.",
-      "boundary": "§§III–IV, hardware graph, parity constraints and count/depth objectives: the optimal gate count and depth remain open. §§V–VII, blockwise optimization and evaluation: The stated source obligation remains open.",
+      "target": "Boolean variable domains, exact CNOT count and depth, their two lexicographic orders, and printed count, depth and runtime data.",
+      "boundary": "Depth means nonempty disjoint CNOT layers. Block accounting retains barriers. Exhaustive test sizes do not determine solver wall time.",
       "claims": {
         "c002": {
           "core": true,
@@ -86,8 +647,499 @@
           "core": true,
           "extent": "open",
           "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c009": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Figure.figure_run": {
+              "coverage": "full",
+              "note": "All angles and all input amplitudes give identical execution on the two diagrams."
+            },
+            "QatlibQuantumCircuits.Hopps25.Figure.saving": {
+              "coverage": "full",
+              "note": "Expanding the input SWAP gives nine CNOTs before and five after, retaining three rotations."
+            },
+            "QatlibQuantumCircuits.Hopps25.Figure.optimal": {
+              "coverage": "full",
+              "note": "Both lexicographic optima are attained by the five-gate output, with smaller circuits excluded by a kernel-checked enumeration."
+            }
+          }
+        },
+        "c010": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Trade.count_first": {
+              "coverage": "full",
+              "note": "A pendant edge on a triangle admits a count-first optimum of four gates at depth four."
+            },
+            "QatlibQuantumCircuits.Hopps25.Trade.depth_first": {
+              "coverage": "full",
+              "note": "The same instance has a depth-first optimum of three layers with five CNOTs."
+            },
+            "QatlibQuantumCircuits.Hopps25.Trade.conflict": {
+              "coverage": "full",
+              "note": "Exhaustion of legal layers rules out a common optimum for the two objectives."
+            }
+          }
+        },
+        "c011": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Storage.main_vars": {
+              "coverage": "full",
+              "note": "At K steps the directed edges and the K+1 parity matrices use 2K|E|+(K+1)n² variables."
+            },
+            "QatlibQuantumCircuits.Hopps25.Storage.aux_vars": {
+              "coverage": "full",
+              "note": "Gate and edge placement adds K²+2K|E| flags before propagation."
+            },
+            "QatlibQuantumCircuits.Hopps25.Storage.full_assignments": {
+              "coverage": "full",
+              "note": "Each binary variable is free before the constraints are applied. The count is over graph edges only."
+            },
+            "QatlibQuantumCircuits.Hopps25.Storage.padded_assignments": {
+              "coverage": "full",
+              "note": "The evaluator stores a full mask at each step and fixes the initial matrix separately. Its raw bit domain has cardinality 2^(2Kn²)."
+            }
+          }
+        },
+        "c014": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Represents.cards": {
+              "coverage": "full",
+              "note": "For every represented mask the two pointwise cardinality pairs give respectively singleton and nonempty matching layers."
+            },
+            "QatlibQuantumCircuits.Hopps25.Represents.domain": {
+              "coverage": "full",
+              "note": "The padded mask has support in the graph exactly when every decoded gate follows an allowed edge."
+            }
+          }
+        },
+        "c015": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Level.unique_iff": {
+              "coverage": "full",
+              "note": "The two pointwise row bounds on the D variables are equivalent to a unique one-hot layer function."
+            },
+            "QatlibQuantumCircuits.Hopps25.Level.interval_iff": {
+              "coverage": "full",
+              "note": "The next-step test in Eq. (15) is equivalent to the interval property on all occurrences of each layer."
+            }
+          }
+        },
+        "c016": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c017": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c018": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Level.bound_iff": {
+              "coverage": "full",
+              "note": "Under the unique level assignment, excluding every high flag gives the pointwise bound on indices."
+            },
+            "QatlibQuantumCircuits.Hopps25.Level.occupied": {
+              "coverage": "full",
+              "note": "Injecting the occupied indices into the prescribed range bounds the number of nonempty layers."
+            }
+          }
+        },
+        "c019": {
+          "core": false,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.padding_iff": {
+              "coverage": "restricted",
+              "note": "A K+1 row reading agrees existentially with the K-step bound when all extra flags are fresh. An explicit convention for those nonexistent gate variables is still required."
+            }
+          }
+        },
+        "c020": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Clean.visits": {
+              "coverage": "full",
+              "note": "Every intermediate row of a disjoint layer is either an input row or an output row, and both boundaries count."
+            },
+            "QatlibQuantumCircuits.Hopps25.Solution.serial": {
+              "coverage": "full",
+              "note": "Splitting legal layers into singletons retains the flattened word, the requested rows and the target parity."
+            },
+            "QatlibQuantumCircuits.Hopps25.singles_length": {
+              "coverage": "full",
+              "note": "The number of singletons equals the original gate count."
+            }
+          }
+        },
+        "c021": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Search.rise_some": {
+              "coverage": "generalization",
+              "note": "An independent test at each horizon from zero returns a least successful cost. No monotonicity of exact horizons is required."
+            },
+            "QatlibQuantumCircuits.Hopps25.Search.rise_complete": {
+              "coverage": "full",
+              "note": "Any feasible horizon in the range guarantees a returned least cost."
+            },
+            "QatlibQuantumCircuits.Hopps25.firstTest_iff": {
+              "coverage": "full",
+              "note": "The finite Boolean test at k holds exactly for schedules of primary cost k in the selected mode."
+            }
+          }
+        },
+        "c022": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c023": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c024": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c025": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c027": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Block.context": {
+              "coverage": "full",
+              "note": "A verified local rewrite preserves Run under arbitrary surrounding Qatlib programs."
+            },
+            "QatlibQuantumCircuits.Hopps25.Block.improve": {
+              "coverage": "full",
+              "note": "Any valid optimum for the extracted job respects the topology, has equal action, and does not increase the primary or tied secondary metric."
+            },
+            "QatlibQuantumCircuits.Hopps25.Block.optimality_check": {
+              "coverage": "full",
+              "note": "Using the incumbent primary cost as the horizon, equality of the returned pair with incumbent metrics is equivalent to local optimality."
+            }
+          }
+        },
+        "c028": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.Hopps25.Block.parallel": {
+              "coverage": "full",
+              "note": "There exists a list of separately optimized blocks in the input indexing. No solution depends on another output."
+            },
+            "QatlibQuantumCircuits.Hopps25.Block.independent": {
+              "coverage": "full",
+              "note": "Every such list preserves execution in order and weakly improves the lexicographic barrier costs."
+            },
+            "QatlibQuantumCircuits.Hopps25.Block.two_phases": {
+              "coverage": "full",
+              "note": "A bounded full-pass phase and a bounded sampling phase permit early stopping and arbitrary successful local choices. The sum of the two budgets bounds the number of passes."
+            },
+            "QatlibQuantumCircuits.Hopps25.Pipeline.substitute_blocks": {
+              "coverage": "full",
+              "note": "The six-wire worked pipeline preserves Run with parameters in the second block reindexed by matched parities."
+            },
+            "QatlibQuantumCircuits.Hopps25.Pipeline.pipeline_cost": {
+              "coverage": "full",
+              "note": "The worked rewrite changes 27 CNOTs to 19 and 36 total gates to 28."
+            }
+          }
+        },
+        "c029": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c030": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c031": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
         }
       }
     }
+  },
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§§I–II, representation and extraction": [
+        "c001",
+        "c004",
+        "c005",
+        "c006"
+      ],
+      "§§II–III and VIII, examples, parameter reuse and optimization criteria": [
+        "c007",
+        "c008",
+        "c009",
+        "c010"
+      ],
+      "§§III–IV, physical graph and common SAT constraints": [
+        "c002",
+        "c011",
+        "c012",
+        "c013",
+        "c014",
+        "c020",
+        "c026"
+      ],
+      "§IV.D–F, level assignment and secondary constraints": [
+        "c015",
+        "c016",
+        "c017",
+        "c018",
+        "c019"
+      ],
+      "§§II.D, III.B, IV.G, IX and Algorithm 1, primary and double optimality": [
+        "c021",
+        "c022",
+        "c023",
+        "c024",
+        "c025"
+      ],
+      "§§V, VII–VIII, local substitution and parallel blockwise refinement": [
+        "c003",
+        "c027",
+        "c028"
+      ],
+      "Abstract and §§VII–IX, aggregate reductions, runtime and scaling": [
+        "c029",
+        "c030",
+        "c031"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Check both possible control bits, arbitrary initial parity, repeated sites and relative amplitudes on all inputs. The first diagram update changes exactly the target.",
+        "errata": [
+          "e003",
+          "e004",
+          "e005"
+        ]
+      },
+      "c002": {
+        "test": "Require an invertible final matrix distinct in both rows and one noninitial target term. The printed rules permit a one-step false positive even with outer conjunctions, so only the separate repair has a full correspondence.",
+        "errata": [
+          "e006",
+          "e007"
+        ]
+      },
+      "c003": {
+        "test": "Substitution and ordered reassembly are verified. Table aggregates were recomputed. The raw compiler jobs, random samples and time measurements were not regenerated.",
+        "errata": [
+          "e015",
+          "e016",
+          "e017",
+          "e018"
+        ]
+      },
+      "c004": {
+        "test": "Enumerate every distinct nonzero bit vector as a realizable target. Count the coefficient cells before angle storage and exceed an arbitrary constant times n squared at arbitrarily large widths.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c005": {
+        "test": "At a fixed site use two distinct angles with a shared row. A plain set drops one row occurrence. Parameter pairing by index works without any injectivity hypothesis.",
+        "errata": [
+          "e002",
+          "e003"
+        ]
+      },
+      "c006": {
+        "test": "Evaluate the two diagonal entries of the symmetric rotation. Their scalar relative to the phase gate is the same on both inputs. Multiply these scalars over the actual labelled list.",
+        "errata": [
+          "e004"
+        ]
+      },
+      "c007": {
+        "test": "Test arbitrary substitutions before choosing any numeric parameters. Reordering paired records preserves the polynomial. At a zero specialization fixed-unitary minima can be smaller.",
+        "errata": [
+          "e004",
+          "e014"
+        ]
+      },
+      "c008": {
+        "test": "Expand the SWAP into three gates and read each occurrence on the three-wire path. The prose example matrix and diagram order are reconciled by retaining the occurrence labels.",
+        "errata": [
+          "e003",
+          "e005"
+        ]
+      },
+      "c009": {
+        "test": "Exclude every graph layer sequence under four gates and four steps with the displayed endpoint and term visits. Three-wire matching capacity then gives both minima.",
+        "errata": []
+      },
+      "c010": {
+        "test": "Use the graph consisting of the triangle 1,2,3 and edge 0,1. Exhaust all 16 ordered nonempty layers within the two joint bounds and exhibit both optimal circuits.",
+        "errata": []
+      },
+      "c011": {
+        "test": "Count directed edges by the handshaking identity. Check K parity transitions against K+1 boundaries, with auxiliary flags counted independently before propagation.",
+        "errata": []
+      },
+      "c012": {
+        "test": "Use two different matrices with a common coefficient. On three wires a legal one-step word reaches one required row while missing the other.",
+        "errata": [
+          "e006"
+        ]
+      },
+      "c013": {
+        "test": "Use edge 0→1 and terminal rows 01,11. Check all printed XOR implications, incidence tests and serial and parallel cardinalities. A single legal CNOT cannot change both rows.",
+        "errata": [
+          "e005",
+          "e007"
+        ]
+      },
+      "c014": {
+        "test": "Read each cardinality at a fixed time. Compare singleton selection and nonempty matching against an injective list of directed edges. Empty and repeated-edge lists are excluded.",
+        "errata": []
+      },
+      "c015": {
+        "test": "Convert exactly-one flags to a unique map, including the empty domain. Induct between two occurrences to exclude any missing intermediate assignment.",
+        "errata": []
+      },
+      "c016": {
+        "test": "Test positive repetition 0,1,1 and descent 1,0. Derive exactly which later levels the printed subtraction disallows, then check the shifted offset endpoints.",
+        "errata": [
+          "e008"
+        ]
+      },
+      "c017": {
+        "test": "Require a parity sum followed by final identity. A single occurrence cannot visit the row and return. Two copies of the same edge merge into one flag even with both copies scheduled at level zero.",
+        "errata": [
+          "e009"
+        ]
+      },
+      "c018": {
+        "test": "Embed the image of the assignment into the range below d, with the empty image allowed. This bounds occupied levels independently of gaps.",
+        "errata": []
+      },
+      "c019": {
+        "test": "Pad K actual cells with a last row. A single true flag changes the measured count, whereas existentially choosing all false leaves the bound unchanged.",
+        "errata": [
+          "e010"
+        ]
+      },
+      "c020": {
+        "test": "Test both ends of a matching, repeated term visits and serialization. No affected row can be both created and overwritten inside a noninterfering layer.",
+        "errata": []
+      },
+      "c021": {
+        "test": "Check the independent rising search without assuming feasibility at all larger exact horizons. At an empty feasible job zero is returned immediately.",
+        "errata": [
+          "e014"
+        ]
+      },
+      "c022": {
+        "test": "Check a one-wire phase, two independent four-wire sums, and the infeasible horizon preceding a compute/uncompute pair. These separate the lower-bound error from retention of old clauses.",
+        "errata": [
+          "e011",
+          "e012"
+        ]
+      },
+      "c023": {
+        "test": "On an empty primary solution every nonnegative secondary bound succeeds. The printed failure branch is unreachable. A zero-aware descent returns the correct pair.",
+        "errata": [
+          "e013"
+        ]
+      },
+      "c024": {
+        "test": "Use the repeated-edge minimum-count word to force a physical depth of two, while the printed flags accept depth one. An occurrence-aware sorted segmentation recovers the intended bound.",
+        "errata": [
+          "e006",
+          "e007",
+          "e008",
+          "e009",
+          "e011",
+          "e012",
+          "e013"
+        ]
+      },
+      "c025": {
+        "test": "Initial rows, disjoint new terms and the active control defect also affect the depth-first procedure. The repaired finite search returns a lexicographic pair in both orders.",
+        "errata": [
+          "e006",
+          "e007",
+          "e011",
+          "e012",
+          "e013"
+        ]
+      },
+      "c026": {
+        "test": "For connected hardware, pack each nonzero parity on one wire and route the resulting matrix, then reverse and finish. For arbitrary graphs, remove repeated prefix matrices from paths of an incumbent.",
+        "errata": [
+          "e014"
+        ]
+      },
+      "c027": {
+        "test": "Use arbitrary surrounding circuits and full amplitude equality. The candidate itself bounds the search. A second objective is compared only when the primary costs tie.",
+        "errata": [
+          "e014"
+        ]
+      },
+      "c028": {
+        "test": "Allow early stopping, arbitrary samples and unrelated independently chosen optima. In Figure 3, label the nine rotations by input order. The middle block moves occurrence 5 before 3 and 4.",
+        "errata": [
+          "e018"
+        ]
+      },
+      "c029": {
+        "test": "Compare each OLSQ count and depth column by exact ratios. Include the two missing HOPPS-CNOT cells only in the other methods. Distinguish maxima from arithmetic means.",
+        "errata": [
+          "e015"
+        ]
+      },
+      "c030": {
+        "test": "Check all rows and five methods separately for Qiskit, 2QAN and ArPhase. Include negative savings. The LABS10 row by itself exceeds the abstract depth maximum.",
+        "errata": [
+          "e016"
+        ]
+      },
+      "c031": {
+        "test": "A tie in counts and depths does not imply optimality. Hardware-specific timings, out-of-limit cases, CPU contention and random iteration choices have no verified scaling theorem.",
+        "errata": [
+          "e017",
+          "e018"
+        ]
+      }
+    },
+    "exclusions": [
+      "Prior work on general decision complexity, layout mapping and synthesizers is background. The target is exact realization of this specified parity table on the given undirected graph.",
+      "No execution of the authors’ Z3, BQSKit or compiler implementation is claimed. The finite Boolean search and repaired encodings are supplied separately from the original algorithm. A discrepancy in the printed constraints does not establish a software bug.",
+      "The reported runtime and empirical scalability comparisons remain open. Checks of finite tables use only the displayed integers, with per-column exclusion of missing values and truncation in tenths of a percentage point."
+    ]
   }
 }
