@@ -2,9 +2,8 @@ module
 
 public import QatlibQuantumCircuits.Concepts.BinaryCircuit.Cnot
 public import Qatlib.Concepts.Circuit.Gates.GateVocabulary.LocalReflectionGates
-public import Qatlib.Concepts.Circuit.Gates.GateKit.Cor74Counts
+public import Qatlib.Concepts.Circuit.Gates.Cnot.Cost
 public import Qatlib.Concepts.Circuit.Words.CircuitLang.QueryWords
-public import Qatlib.Concepts.Search.Walks.WalkSearch.FrameSpectral.WalkAccessConstructionCircuitLemmas
 
 /-!
 # From binary elimination to executable CNOT words
@@ -21,8 +20,8 @@ open Qatlib.Foundations.PureStateMath
 open Qatlib.Foundations.QueryWordCore.Circuit
 open Qatlib.Concepts.CircuitLang.QueryWords
 open Qatlib.Concepts.GateVocabulary.LocalReflectionGates
-open Qatlib.Concepts.GateKit
-open Qatlib.Concepts.WalkSearch.FrameSpectral (cnotFold run_cnot_block)
+open Qatlib.Concepts.CostModels.Reflection
+open Qatlib.Concepts.CircuitLang.Gates.Cnot (act run_basis elementary)
 
 namespace QatlibQuantumCircuits.BinaryCircuit
 
@@ -82,22 +81,17 @@ theorem legal (gs : List (Cnot (Fin n))) : reflectionLegal (gates gs) := by
 /-- Compile without oracles or ancillas and charge one explicit two-wire gate per instruction. -/
 theorem resources (gs : List (Cnot (Fin n))) :
     IsUnitaryCircuit (compile gs) ∧ QueryCount (compile gs) = 0 ∧
-    GateCount (compile gs) = gs.length ∧ twoQOf (gates gs) = gs.length := by
+    GateCount (compile gs) = gs.length ∧ count pair (gates gs) = gs.length := by
   obtain ⟨hu, hq, hc⟩ := local_reflection_gate_support_unitarity_counts n (gates gs) (legal gs)
   refine ⟨hu, hq, hc.trans (by simp [gates, pairs]), ?_⟩
-  clear hu hq hc
-  induction gs with
-  | nil => rfl
-  | cons g gs ih =>
-    change twoQOf (gates gs) + 1 = gs.length + 1
-    rw [ih]
+  exact (elementary (pairs gs)).2.1.trans (by simp [pairs])
 
-/-- The public walk construction and the elimination matrix implement the same bit update. -/
+/-- The shared gate word and the elimination matrix implement the same bit update. -/
 theorem encode_fold (gs : List (Cnot (Fin n))) (r : Reg n) :
-    circuitParity gs *ᵥ encode r = encode (cnotFold (pairs gs) r) := by
+    circuitParity gs *ᵥ encode r = encode (act (pairs gs) r) := by
   unfold encode
   induction gs generalizing r with
-  | nil => simp [circuitParity, pairs, cnotFold]
+  | nil => simp [circuitParity, pairs, act]
   | cons g gs ih =>
     have single : circuitParity [g] = g.parity := by simp [circuitParity]
     have step : Function.update (bit ∘ r) g.target ((bit ∘ r) g.target + (bit ∘ r) g.control) =
@@ -125,8 +119,7 @@ theorem reverse_permute (gs : List (Cnot (Fin n))) (r : Reg n) :
 theorem execute (gs : List (Cnot (Fin n))) (r : Reg n) :
     Run 1 (compile gs) (Ket r) = Ket (permute gs r) := by
   rw [permute, encode_fold, decode_encode]
-  simpa only [compile, gates, reflectionCompile, List.map_map, Function.comp_def, reflectionGateMatrix]
-    using run_cnot_block (pairs gs) r (legal_pairs gs)
+  exact run_basis (pairs gs) (legal_pairs gs) r
 
 /-- Matrix entries are the computational-basis permutation entries. -/
 theorem entry (gs : List (Cnot (Fin n))) (i j : Reg n) :

@@ -16,7 +16,7 @@ no claim about termination of a particular pivot policy.
 open scoped Matrix
 open Qatlib.Foundations.PureStateMath
 open Qatlib.Foundations.QueryWordCore.Circuit
-open Qatlib.Concepts.GateKit
+open Qatlib.Concepts.CostModels.Reflection
 open QatlibQuantumCircuits.BinaryCircuit
 
 namespace QatlibQuantumCircuits.GreedyCnot22
@@ -26,7 +26,7 @@ theorem execute_reverse {n : ℕ} (gs : List (Cnot (Fin n)))
     (A : Matrix (Fin n) (Fin n) (ZMod 2)) (done : circuitParity gs * A = 1) :
     (∀ r : Reg n, Run 1 (compile gs.reverse) (Ket r) = Ket (decode (A *ᵥ encode r))) ∧
     IsUnitaryCircuit (compile gs.reverse) ∧ QueryCount (compile gs.reverse) = 0 ∧
-    GateCount (compile gs.reverse) = gs.length ∧ twoQOf (gates gs.reverse) = gs.length := by
+    GateCount (compile gs.reverse) = gs.length ∧ count pair (gates gs.reverse) = gs.length := by
   refine ⟨?_, by simpa only [List.length_reverse] using resources gs.reverse⟩
   intro r
   rw [execute, permute, reverse_synthesizes gs A done]

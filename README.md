@@ -22,7 +22,7 @@ git clone https://github.com/quantum-atlas-ai/QatlibQuantumCircuits.git
 cd QatlibQuantumCircuits
 ```
 
-The [toolchain](lean-toolchain) selects Lean 4.35.0. [Qatlib v2026.12.11](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.11) is the only direct [Lake dependency](lakefile.toml). You can build this library without cloning other domain repositories.
+The [toolchain](lean-toolchain) selects Lean 4.35.0. [Qatlib v2026.12.13](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.13) is the only direct [Lake dependency](lakefile.toml). You can build this library without cloning other domain repositories.
 
 If the zero-ancilla amplitude approximates a unit phase within ε, the squared output error of the controlled preparation is at most ε² + 2ε under the stated norm bounds.
 
@@ -76,7 +76,7 @@ Transferred modules preserve existing declaration names where possible. Import t
 
 ## Verification
 
-The [version record](workflow/baseline.json) pairs [Qatlib v2026.12.11](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.11) with [Metadata v2026.12.11](https://github.com/quantum-atlas-ai/qatlib-metadata/releases/tag/v2026.12.11). The [Lake manifest](lake-manifest.json) fixes transitive dependencies.
+The [version record](workflow/baseline.json) pairs [Qatlib v2026.12.13](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.13) with [Metadata v2026.12.13](https://github.com/quantum-atlas-ai/qatlib-metadata/releases/tag/v2026.12.13). The [Lake manifest](lake-manifest.json) fixes transitive dependencies.
 
 Two independent workflows run on relevant changes to `main` or on manual dispatch. [Metadata validation](.github/workflows/verify.yml) checks records against the pinned schemas and verifies indexes and browser data. Metadata-only changes require no compilation. [Lean verification](.github/workflows/lean.yml) builds the theorem library once and reuses its artifacts to audit transitive axioms. The allowed axioms are `propext`, `Classical.choice` and `Quot.sound`.
 

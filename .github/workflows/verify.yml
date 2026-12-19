@@ -45,7 +45,7 @@ jobs:
           GIT_HTTP_LOW_SPEED_TIME: '45'
         with:
           repository: quantum-atlas-ai/qatlib-metadata
-          ref: 77a13b883d7a5329a11a906976db8cecde80c339
+          ref: 40aa11072098acefed091639ecdb6c7f81ce2929
           path: .lake/reference-metadata
           persist-credentials: false
           sparse-checkout-cone-mode: false

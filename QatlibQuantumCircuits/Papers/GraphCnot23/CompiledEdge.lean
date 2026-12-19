@@ -16,7 +16,7 @@ No routing guarantee for a nonadjacent pair is assumed.
 open scoped Matrix
 open Qatlib.Foundations.PureStateMath
 open Qatlib.Foundations.QueryWordCore.Circuit
-open Qatlib.Concepts.GateKit
+open Qatlib.Concepts.CostModels.Reflection
 open QatlibQuantumCircuits.BinaryCircuit
 
 namespace QatlibQuantumCircuits.GraphCnot23
@@ -35,7 +35,7 @@ theorem edge_execution (e : V ≃ Fin n) (edge : G.Adj a b)
     let gs := [g]
     circuitParity gs * A = B ∧
     Run 1 (compile gs) (Ket (decode (A *ᵥ encode r))) = Ket (decode (B *ᵥ encode r)) ∧
-    QueryCount (compile gs) = 0 ∧ GateCount (compile gs) = 1 ∧ twoQOf (gates gs) = 1 := by
+    QueryCount (compile gs) = 0 ∧ GateCount (compile gs) = 1 ∧ count pair (gates gs) = 1 := by
   let gs := [edgeGate e edge]
   have ha : (G.map e.toEmbedding).Adj (e a) (e b) := SimpleGraph.map_adj_apply.mpr edge
   have row : circuitParity gs * A = A.updateRow (e b) (A (e b) + A (e a)) := by
