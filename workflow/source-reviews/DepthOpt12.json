@@ -1,12 +1,12 @@
 {
   "paper_id": "DepthOpt12",
   "source_sha256": "b9224111682cd16035c7658be05e1b47004bc1123ca74eca113f6016b6e2b3ea",
-  "library_commit": "248b3ac9662d12e220d176227f185c36202968d0",
+  "library_commit": "c8b891d4c9becd07d95f88a026ed1a30c0a629d0",
   "source_version": "1206.0758v3",
   "dimensions": {
     "math": {
-      "target": "Exact depth-split intersection and resource-dependent circuit normal forms.",
-      "boundary": "§3, Lemma 1: Proves the balanced intersection over any group, with allowed complete layers and exact depth. Proves factorization for any split d+e by a list split and inverse-prefix cancellation. Inverting and reversing the complete layers preserves membership in the depth set, under the source's closure hypothesis. §§6.3–6.4, Theorems 1–2 and Lemma 2: The stated source obligation remains open. The distinct depth-d table bound holds for all finite alphabets and includes depth zero.",
+      "target": "Balanced products, weighted and phase-quotient search, the linear phase normal form, rank packing and controlled simulation on complex amplitudes.",
+      "boundary": "Critical-path completeness and the rank theorem apply to arbitrary finite registers. The exact-count converse fails for zero terms. Phase keys have a quotient interpretation. The error theorem needs a metric, and several intermediate universal estimates are false.",
       "claims": {
         "c001": {
           "core": true,
@@ -14,140 +14,1388 @@
           "evidence": {
             "QatlibQuantumCircuits.DepthOpt12.balanced_iff": {
               "coverage": "generalization",
-              "note": "Proves the balanced intersection over any group, with allowed complete layers and exact depth."
+              "note": "Exact half-depth factorization holds over arbitrary groups and inverse-closed sets. The two rounding conventions sum to the specified depth."
             },
-            "QatlibQuantumCircuits.DepthOpt12.split_iff": {
-              "coverage": "generalization",
-              "note": "Proves factorization for any split d+e by a list split and inverse-prefix cancellation."
-            },
-            "QatlibQuantumCircuits.DepthOpt12.inv_mem_depthSet": {
-              "coverage": "generalization",
-              "note": "Inverting and reversing the complete layers preserves membership in the depth set, under the source's closure hypothesis."
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.closed": {
+              "coverage": "partial_support",
+              "note": "All legal layers in the concrete instruction set have inverses on the same supports."
             }
           }
         },
         "c003": {
           "core": true,
-          "extent": "open",
-          "evidence": {}
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Phase.t_depth_bound": {
+              "coverage": "full",
+              "note": "For every finite input word and m ≥ 0, the same number of T gates is distributed over at most (k+m)/(m+1) stages using integer division. The Qatlib circuit is unitary and query-free and intertwines both runs on every clean amplitude vector."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Phase.stages_iff": {
+              "coverage": "equivalent",
+              "note": "The integer quotient is the least stage budget d satisfying k ≤ (m+1)d."
+            }
+          }
         },
         "c004": {
-          "core": true,
+          "core": false,
           "extent": "full",
           "evidence": {
-            "QatlibQuantumCircuits.DepthOpt12.word_count": {
-              "coverage": "partial_support",
-              "note": "Before deduplication, the number of words is exactly the alphabet length to the power d."
-            },
             "QatlibQuantumCircuits.DepthOpt12.table_cardinality": {
               "coverage": "generalization",
-              "note": "For any group, the table realizes exactly the depth-d products and its size is at most the d-th power of the alphabet cardinality."
+              "note": "The image of all layer words in an arbitrary group has cardinality at most the power of the list size."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.word_count": {
+              "coverage": "full",
+              "note": "Before collecting identical products the list contains exactly b^d entries."
             }
           }
-        }
-      }
-    },
-    "circuit": {
-      "target": "Depth-optimal circuit synthesis, exact split correctness and ancillary circuit transformations.",
-      "boundary": "§3, Lemma 1: Proves the balanced intersection over any group, with allowed complete layers and exact depth. Proves factorization for any split d+e by a list split and inverse-prefix cancellation. Inverting and reversing the complete layers preserves membership in the depth set, under the source's closure hypothesis. §3 and §5. Exact single-depth tables and half-depth arithmetic are checked. The printed outer loop has a counterexample. The corrected traversal is supplemental. No sorted runtime or optimized circuit reconstruction cost is certified. §§6.3–6.4, Theorems 1–2 and Lemma 2: The stated source obligation remains open.",
-      "claims": {
-        "c001": {
+        },
+        "c005": {
           "core": true,
           "extent": "full",
           "evidence": {
-            "QatlibQuantumCircuits.DepthOpt12.balanced_iff": {
+            "QatlibQuantumCircuits.DepthOpt12.Device.schedule": {
               "coverage": "generalization",
-              "note": "Proves the balanced intersection over any group, with allowed complete layers and exact depth."
+              "note": "Peeling independent primitives preserves the product and partitions any word of bounded dependency depth into at most that many nonempty layers."
             },
-            "QatlibQuantumCircuits.DepthOpt12.split_iff": {
+            "QatlibQuantumCircuits.DepthOpt12.Device.feasible_iff": {
               "coverage": "generalization",
-              "note": "Proves factorization for any split d+e by a list split and inverse-prefix cancellation."
+              "note": "The depth predicate on primitive dependency paths and the bounded existence of layer factorizations are equivalent under the proved catalogue specification."
             },
-            "QatlibQuantumCircuits.DepthOpt12.inv_mem_depthSet": {
-              "coverage": "generalization",
-              "note": "Inverting and reversing the complete layers preserves membership in the depth set, under the source's closure hypothesis."
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.critical_minimum": {
+              "coverage": "full",
+              "note": "The concrete search recovers legal layers implementing the target on every amplitude vector. No equivalent primitive word has smaller critical depth."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.critical_failure": {
+              "coverage": "full",
+              "note": "Rejection is equivalent to absence of a circuit obeying the cap."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.half_table_bound": {
+              "coverage": "full",
+              "note": "At every inspected depth both word lengths are at most the ceiling of half the cap."
             }
           }
         },
-        "c002": {
+        "c007": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c009": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c010": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c011": {
           "core": true,
-          "extent": "restricted",
+          "extent": "full",
           "evidence": {
-            "QatlibQuantumCircuits.DepthOpt12.mem_words": {
-              "coverage": "partial_support",
-              "note": "The word table is exact for any length, including zero."
-            },
-            "QatlibQuantumCircuits.DepthOpt12.depth_iff_word": {
-              "coverage": "partial_support",
-              "note": "Relates an exact-depth product set to its retained words."
-            },
-            "QatlibQuantumCircuits.DepthOpt12.mem_matchesAt": {
-              "coverage": "partial_support",
-              "note": "The two words meet the exact inverse-prefix collision condition."
-            },
-            "QatlibQuantumCircuits.DepthOpt12.matchesAt_empty": {
-              "coverage": "partial_support",
-              "note": "The finite table misses exactly the targets impossible at that depth. This does not validate the outer loop."
+            "QatlibQuantumCircuits.DepthOpt12.Device.minimum_cost": {
+              "coverage": "generalization",
+              "note": "For a finite gate type with nonnegative costs and positive charges on every nonidentity, deleting identities bounds all competitors by the seed cost divided by a positive lower charge. The finite minimizer is globally optimal, including among words beyond the cap."
             }
           }
         },
-        "c003": {
+        "c012": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.split_layer": {
+              "coverage": "full",
+              "note": "A legal mixture splits into a Clifford word and a positive disjoint T layer. Each negative T uses a free inverse phase on its own wire."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.in_level": {
+              "coverage": "full",
+              "note": "Every legal schedule belongs to the level of its actual paid layers."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.realize_level": {
+              "coverage": "full",
+              "note": "Every element of a recurrence level has a legal realization with exactly that many paid layers."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.t_collision": {
+              "coverage": "full",
+              "note": "The two half-level collision characterizes a legal exact T-depth schedule."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.t_minimum": {
+              "coverage": "full",
+              "note": "Taking the first collision starting at zero gives a global minimum against all legal schedules. The starting group is the generated subgroup, with no assumption on the time for materializing it."
+            }
+          }
+        },
+        "c014": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.clean_collision": {
+              "coverage": "generalization",
+              "note": "For every embedding J, unitarity of the left factor makes VWJ = JU equivalent to V†JU = WJ. No row is dropped."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.clean_meet": {
+              "coverage": "generalization",
+              "note": "Applies that criterion in both directions at any prescribed pair of exact depths."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.insert_cols": {
+              "coverage": "full",
+              "note": "The clean computational basis map selects precisely the data columns of each translated operator."
+            }
+          }
+        },
+        "c015": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.symmetry_depth": {
+              "coverage": "full",
+              "note": "Every exact-depth membership predicate is unchanged by renaming or inversion. Consequently the least attainable depths coincide."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.orbit_bound": {
+              "coverage": "full",
+              "note": "The image of the two choices times the finite permutation group has cardinality at most 2 n!, even when some transforms agree."
+            }
+          }
+        },
+        "c016": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.key_invariant": {
+              "coverage": "generalization",
+              "note": "The first nonzero reference scales by the phase for every fixed scan, and multiplying by its conjugate cancels that phase."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.key_complete": {
+              "coverage": "full",
+              "note": "Equality of the scaled keys and a nonzero reference recover a scalar of squared modulus one."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.key_iff": {
+              "coverage": "full",
+              "note": "An exhaustive scan of a nonempty unitary matrix yields an exact test for projective equality."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.dyadic_key": {
+              "coverage": "full",
+              "note": "The symbolic scaling uses only conjugation and multiplication in the dyadic coefficient ring."
+            }
+          }
+        },
+        "c017": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c018": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.image_meet": {
+              "coverage": "full",
+              "note": "A transformed left image and a lookup in the transformed right class detect precisely the exact product when only wire relabelling and inversion are used."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.orbit_meet": {
+              "coverage": "full",
+              "note": "For phase orbits the reconstructed product implements the target up to one overall scalar."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.stored_meet": {
+              "coverage": "full",
+              "note": "Cumulative representative tables, including earlier minima, suffice for the bounded quotient problem. The separate S† example diagnoses why one representative product is insufficient."
+            }
+          }
+        },
+        "c019": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.hp_cube": {
+              "coverage": "full",
+              "note": "The third power of HP† is the negative eighth-turn scalar on a qubit."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.relative_phase": {
+              "coverage": "full",
+              "note": "For two physical words equal up to phase, their quotient has a constant dyadic diagonal. One-dimensional synthesis forces an eighth root of unity."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.restore": {
+              "coverage": "full",
+              "note": "A specified nonnegative representative k is corrected by exactly 6k positive letters."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.exact_restore": {
+              "coverage": "generalization",
+              "note": "For a realizable target and a phase-equivalent physical word, prefix at most 42 Clifford gates on any chosen wire to obtain exact equality. The T count is unchanged."
+            }
+          }
+        },
+        "c020": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.padded_layers": {
+              "coverage": "full",
+              "note": "Enumerating compatible subsets in a fixed order covers the concrete catalogue with identity padding."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Three.layer_count": {
+              "coverage": "full",
+              "note": "Including the idle choice there are 252 different unitaries. Exact integer probes certify their distinctness."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Three.raw_storage": {
+              "coverage": "full",
+              "note": "The depth-five sequences have cardinality 252^5 = 1016255020032. Charging 64 entries times five four-byte integers exceeds 10^15 bytes. This is a raw count before deduplication."
+            }
+          }
+        },
+        "c021": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.probe_lookup": {
+              "coverage": "generalization",
+              "note": "For every family of complex vectors, filtering full matrices by the exact bilinear probe key and then by equality returns exactly the original matches. No distributional or rounding claim is required."
+            }
+          }
+        },
+        "c022": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Phase.extract": {
+              "coverage": "full",
+              "note": "Extracts the complete matrix normal form on all inputs, the invertible binary output matrix, exactly k terms and a proof that no term is zero."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Phase.basis": {
+              "coverage": "full",
+              "note": "Each T contributes the exposed bit as its phase exponent in the actual chronological Qatlib run."
+            }
+          }
+        },
+        "c023": {
           "core": true,
           "extent": "open",
           "evidence": {}
+        },
+        "c024": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Phase.dimension_eq": {
+              "coverage": "equivalent",
+              "note": "The rank in the feasibility predicate is the dimension of the span of the indexed forms."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Phase.fits_iff": {
+              "coverage": "generalization",
+              "note": "Necessity and sufficiency hold for any injective encoding. Distinct sites expose the exact requested parities using a CNOT word."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Phase.minimum_partition": {
+              "coverage": "full",
+              "note": "A smallest feasible partition of this fixed multiset gives an achievable schedule with full clean-column equality. The comparison is over partitions of these terms, not other phase representations."
+            }
+          }
+        },
+        "c025": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Control.matrix_cost": {
+              "coverage": "full",
+              "note": "The serial gate-cost construction gives exactly Ax with the four charges in source order and implements the controlled word on every clean state."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Control.program_correct": {
+              "coverage": "full",
+              "note": "Both concrete schedules are legal, unitary and query-free. A single common Fin workspace has size zero or one according as the original T count is zero or positive. All amplitudes agree with the ideal control and the workspace is restored."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Control.replace_correct": {
+              "coverage": "full",
+              "note": "Injective placements of H, P, CNOT and T diagrams and the reversed inverse schedules implement their controlled primitives, including the negative phase gates."
+            }
+          }
+        },
+        "c027": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Control.controlled_error_iff": {
+              "coverage": "restricted",
+              "note": "For the phase-sensitive Euclidean operator norm the squared bound for all data vectors is equivalent to the bound on every clean input to either controlled implementation. The metric omitted in the theorem matters for phase-insensitive comparison."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Control.load_mass": {
+              "coverage": "partial_support",
+              "note": "Loading clean work bits gives exactly the sum of the squared norms of the two data branches."
+            }
+          }
         }
       }
     },
     "asymptotic": {
-      "target": "Search complexity in the number of enumerated parallel layers.",
-      "boundary": "§3 and §5. Exact single-depth tables and half-depth arithmetic are checked. The printed outer loop has a counterexample. The corrected traversal is supplemental. No sorted runtime or optimized circuit reconstruction cost is certified.",
+      "target": "The half-depth ordered search in a unit-cost RAM model and the claimed substitution from wire count and number of gate kinds.",
+      "boundary": "At b ≥ 2 and L ≥ 1 the proved bound is 192 N log₂ N with N = b^⌈L/2⌉, charging list generation, products, sorting, collision search and reconstruction. Input catalogue construction, finite-precision bit costs and machine timings are outside this bound. The singleton formula and the uniform substitution in the number of wires fail.",
       "claims": {
         "c002": {
           "core": true,
-          "extent": "restricted",
+          "extent": "open",
+          "evidence": {}
+        },
+        "c006": {
+          "core": true,
+          "extent": "substantial",
           "evidence": {
-            "QatlibQuantumCircuits.DepthOpt12.half_table_bound": {
+            "QatlibQuantumCircuits.DepthOpt12.Ordered.certified_scan": {
+              "coverage": "restricted",
+              "note": "For positive L and b ≥ 2 the full scan costs at most 192 N floor(log₂ N) for N = b^⌈L/2⌉. It certifies bounded failure or a minimum critical-depth circuit. The literal b = 1 expression vanishes."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Ordered.collide_cost": {
               "coverage": "partial_support",
-              "note": "For every admissible length, both tables require depth at most the ceiling of half the cap."
+              "note": "The two sorted half-tables are merged using a charged ordered comparison and a linear join. This bound does not assume constant work for a Cartesian product."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Ordered.scan_cost": {
+              "coverage": "restricted",
+              "note": "Accounts for repeated enumeration, carrying witnesses and group products in the stated unit-cost model. No guarantee is made about bit complexity at growing width or the C++ implementation."
+            }
+          }
+        },
+        "c008": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Minimum ordinary and T-depth synthesis, clean ancillae, literal controlled circuits and the action of the diagrams on all relevant columns.",
+      "boundary": "The physical alphabet has labelled targets and distinct controls. Qatlib Run uses chronological words. The two controlled schedules implement the same operator on all clean states. The zero-grade and odd-cap omissions remain in the printed algorithms. Absolute phases and clean widths are tracked explicitly. Several large nonexistence searches remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.balanced_iff": {
+              "coverage": "generalization",
+              "note": "Exact half-depth factorization holds over arbitrary groups and inverse-closed sets. The two rounding conventions sum to the specified depth."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.closed": {
+              "coverage": "partial_support",
+              "note": "All legal layers in the concrete instruction set have inverses on the same supports."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Phase.t_depth_bound": {
+              "coverage": "full",
+              "note": "For every finite input word and m ≥ 0, the same number of T gates is distributed over at most (k+m)/(m+1) stages using integer division. The Qatlib circuit is unitary and query-free and intertwines both runs on every clean amplitude vector."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Phase.stages_iff": {
+              "coverage": "equivalent",
+              "note": "The integer quotient is the least stage budget d satisfying k ≤ (m+1)d."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Device.schedule": {
+              "coverage": "generalization",
+              "note": "Peeling independent primitives preserves the product and partitions any word of bounded dependency depth into at most that many nonempty layers."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Device.feasible_iff": {
+              "coverage": "generalization",
+              "note": "The depth predicate on primitive dependency paths and the bounded existence of layer factorizations are equivalent under the proved catalogue specification."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.critical_minimum": {
+              "coverage": "full",
+              "note": "The concrete search recovers legal layers implementing the target on every amplitude vector. No equivalent primitive word has smaller critical depth."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.critical_failure": {
+              "coverage": "full",
+              "note": "Rejection is equivalent to absence of a circuit obeying the cap."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.half_table_bound": {
+              "coverage": "full",
+              "note": "At every inspected depth both word lengths are at most the ceiling of half the cap."
+            }
+          }
+        },
+        "c012": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.split_layer": {
+              "coverage": "full",
+              "note": "A legal mixture splits into a Clifford word and a positive disjoint T layer. Each negative T uses a free inverse phase on its own wire."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.in_level": {
+              "coverage": "full",
+              "note": "Every legal schedule belongs to the level of its actual paid layers."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.realize_level": {
+              "coverage": "full",
+              "note": "Every element of a recurrence level has a legal realization with exactly that many paid layers."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.t_collision": {
+              "coverage": "full",
+              "note": "The two half-level collision characterizes a legal exact T-depth schedule."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.t_minimum": {
+              "coverage": "full",
+              "note": "Taking the first collision starting at zero gives a global minimum against all legal schedules. The starting group is the generated subgroup, with no assumption on the time for materializing it."
+            }
+          }
+        },
+        "c013": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c014": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.clean_collision": {
+              "coverage": "generalization",
+              "note": "For every embedding J, unitarity of the left factor makes VWJ = JU equivalent to V†JU = WJ. No row is dropped."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.clean_meet": {
+              "coverage": "generalization",
+              "note": "Applies that criterion in both directions at any prescribed pair of exact depths."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.insert_cols": {
+              "coverage": "full",
+              "note": "The clean computational basis map selects precisely the data columns of each translated operator."
+            }
+          }
+        },
+        "c015": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.symmetry_depth": {
+              "coverage": "full",
+              "note": "Every exact-depth membership predicate is unchanged by renaming or inversion. Consequently the least attainable depths coincide."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.orbit_bound": {
+              "coverage": "full",
+              "note": "The image of the two choices times the finite permutation group has cardinality at most 2 n!, even when some transforms agree."
+            }
+          }
+        },
+        "c017": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c018": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.image_meet": {
+              "coverage": "full",
+              "note": "A transformed left image and a lookup in the transformed right class detect precisely the exact product when only wire relabelling and inversion are used."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.orbit_meet": {
+              "coverage": "full",
+              "note": "For phase orbits the reconstructed product implements the target up to one overall scalar."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.stored_meet": {
+              "coverage": "full",
+              "note": "Cumulative representative tables, including earlier minima, suffice for the bounded quotient problem. The separate S† example diagnoses why one representative product is insufficient."
+            }
+          }
+        },
+        "c019": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.hp_cube": {
+              "coverage": "full",
+              "note": "The third power of HP† is the negative eighth-turn scalar on a qubit."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.relative_phase": {
+              "coverage": "full",
+              "note": "For two physical words equal up to phase, their quotient has a constant dyadic diagonal. One-dimensional synthesis forces an eighth root of unity."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.restore": {
+              "coverage": "full",
+              "note": "A specified nonnegative representative k is corrected by exactly 6k positive letters."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.exact_restore": {
+              "coverage": "generalization",
+              "note": "For a realizable target and a phase-equivalent physical word, prefix at most 42 Clifford gates on any chosen wire to obtain exact equality. The T count is unchanged."
+            }
+          }
+        },
+        "c022": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Phase.extract": {
+              "coverage": "full",
+              "note": "Extracts the complete matrix normal form on all inputs, the invertible binary output matrix, exactly k terms and a proof that no term is zero."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Phase.basis": {
+              "coverage": "full",
+              "note": "Each T contributes the exposed bit as its phase exponent in the actual chronological Qatlib run."
+            }
+          }
+        },
+        "c023": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c024": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Phase.dimension_eq": {
+              "coverage": "equivalent",
+              "note": "The rank in the feasibility predicate is the dimension of the span of the indexed forms."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Phase.fits_iff": {
+              "coverage": "generalization",
+              "note": "Necessity and sufficiency hold for any injective encoding. Distinct sites expose the exact requested parities using a CNOT word."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Phase.minimum_partition": {
+              "coverage": "full",
+              "note": "A smallest feasible partition of this fixed multiset gives an achievable schedule with full clean-column equality. The comparison is over partitions of these terms, not other phase representations."
+            }
+          }
+        },
+        "c025": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Control.matrix_cost": {
+              "coverage": "full",
+              "note": "The serial gate-cost construction gives exactly Ax with the four charges in source order and implements the controlled word on every clean state."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Control.program_correct": {
+              "coverage": "full",
+              "note": "Both concrete schedules are legal, unitary and query-free. A single common Fin workspace has size zero or one according as the original T count is zero or positive. All amplitudes agree with the ideal control and the workspace is restored."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Control.replace_correct": {
+              "coverage": "full",
+              "note": "Injective placements of H, P, CNOT and T diagrams and the reversed inverse schedules implement their controlled primitives, including the negative phase gates."
+            }
+          }
+        },
+        "c026": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Control.stages_cost": {
+              "coverage": "full",
+              "note": "The second policy has T-depth exactly x_H + 2x_P + 3x_C + 5x_T and implements the same controlled operator."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Control.replace_budget": {
+              "coverage": "full",
+              "note": "Legal schedules preserve all charges including the different Clifford costs of Figures 12 and 13. The bound is independent of the first gate-count witness."
+            }
+          }
+        },
+        "c027": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Control.controlled_error_iff": {
+              "coverage": "restricted",
+              "note": "For the phase-sensitive Euclidean operator norm the squared bound for all data vectors is equivalent to the bound on every clean input to either controlled implementation. The metric omitted in the theorem matters for phase-insensitive comparison."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Control.load_mass": {
+              "coverage": "partial_support",
+              "note": "Loading clean work bits gives exactly the sum of the squared norms of the two data branches."
+            }
+          }
+        },
+        "c028": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Figures.first_cx": {
+              "coverage": "full",
+              "note": "Figure 4a has the Qatlib CNOT matrix with the top control."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig4b_action": {
+              "coverage": "full",
+              "note": "The phase order around CNOT matches controlled-Y with its signed imaginary entries."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig4c_action": {
+              "coverage": "full",
+              "note": "Figure 4c gives controlled-Z."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig5a_action": {
+              "coverage": "full",
+              "note": "The total-depth-seven diagram has exact controlled-H action."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig5b_action": {
+              "coverage": "full",
+              "note": "The two-wire circuit is exactly controlled-P."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig5c_action": {
+              "coverage": "full",
+              "note": "The circuit realizes the displayed branch of the square root of X."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig6_action": {
+              "coverage": "full",
+              "note": "The W matrix is the identity on the equal-bit states and H on the ordered odd-parity pair."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig12_checked": {
+              "coverage": "restricted",
+              "note": "Figure 12 has legal schedules of depth nine and T-depth one. The depth-nine action is projective. Exact equality at that same total depth is not certified by this diagram."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig12_corrected": {
+              "coverage": "partial_support",
+              "note": "The Clifford phase correction recovers the exact matrix and preserves T-depth one, with extra Clifford letters."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.Diagram.Verified.critical": {
+              "coverage": "partial_support",
+              "note": "The matched schedules give actual critical-path bounds. The companion phase depths count layers that contain a T or T†."
+            }
+          }
+        },
+        "c029": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Figures.toffoli_eight": {
+              "coverage": "full",
+              "note": "All columns of Figure 7a agree exactly with the two-control bit flip."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig7a_checked": {
+              "coverage": "full",
+              "note": "Its legal depth-eight schedule has 2 H, 6 CNOT, 7 T-type gates and T-depth four."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.toffoli_three": {
+              "coverage": "full",
+              "note": "Figure 13 implements that same Boolean permutation with no column-dependent phase."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig13_checked": {
+              "coverage": "full",
+              "note": "A different depth-nine circuit has 7 CNOTs and 7 T-type gates scheduled in three stages."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.stage_saving": {
+              "coverage": "full",
+              "note": "Replacing five stages by three removes 40 percent of the stages. This comparison alone is independent of wall-clock gate latencies."
+            }
+          }
+        },
+        "c030": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Figures.negative_action": {
+              "coverage": "full",
+              "note": "Figure 7b uses the complement of the top control."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.or_action": {
+              "coverage": "full",
+              "note": "Figure 7c flips the third bit by the disjunction of the controls."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.peres_action": {
+              "coverage": "full",
+              "note": "Figure 7d returns the XOR on line two and toggles the carry target by the input conjunction."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fredkin_action": {
+              "coverage": "full",
+              "note": "Figure 7e is the exact controlled swap of the middle and bottom lines."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig7b_checked": {
+              "coverage": "full",
+              "note": "The negative-control circuit has depth eight and four paid stages."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig7c_checked": {
+              "coverage": "full",
+              "note": "The OR circuit has depth eight and four paid stages."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig7d_checked": {
+              "coverage": "full",
+              "note": "The Peres circuit has depth eight and four paid stages."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig7e_checked": {
+              "coverage": "full",
+              "note": "The Fredkin circuit has depth ten and four paid stages."
+            }
+          }
+        },
+        "c031": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig8a_action": {
+              "coverage": "full",
+              "note": "The controlled phase is correct on all columns with a low third bit, including zero output on the high third-bit rows."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig8b_action": {
+              "coverage": "full",
+              "note": "The same clean restriction realizes controlled-√X."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig8a_checked": {
+              "coverage": "full",
+              "note": "One auxiliary bit gives total depth five and T-depth one for controlled-P."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig8b_checked": {
+              "coverage": "full",
+              "note": "One auxiliary bit gives total depth five and T-depth one for controlled-√X."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig10_action": {
+              "coverage": "full",
+              "note": "Figure 10 is exactly controlled-T on one clean work bit."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig10_checked": {
+              "coverage": "full",
+              "note": "The schedule has nine T-type gates, T-depth five and depth nineteen."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig14_action": {
+              "coverage": "restricted",
+              "note": "The three-stage alternative requires both work inputs low. This certifies one additional work bit relative to Figure 10. The existence of a different three-stage controlled-T on only one work bit remains open."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig14_checked": {
+              "coverage": "restricted",
+              "note": "The four-wire circuit has T-depth three, nine T-type gates and total depth fifteen."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.toffoli_two_stages": {
+              "coverage": "full",
+              "note": "All columns of the one-work-bit Toffoli return the work bit with no phase."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig15_checked": {
+              "coverage": "full",
+              "note": "Figure 15 gives two paid stages for Toffoli."
+            }
+          }
+        },
+        "c032": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Figures.six_instead_of_seven": {
+              "coverage": "full",
+              "note": "On all eight clean columns the circuits of Figure 9 agree in every output row."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig9a_checked": {
+              "coverage": "full",
+              "note": "The reference circuit has seven layers."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig9b_checked": {
+              "coverage": "full",
+              "note": "The fourth wire yields a schedule of six layers."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.adder_action": {
+              "coverage": "full",
+              "note": "Figure 11 realizes the reversible sum and carry permutation including an arbitrary initial fourth bit."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig11_checked": {
+              "coverage": "full",
+              "note": "Two T stages, eight T-type gates, ten CNOTs, two H gates and one P gate."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.Adder.one_stage": {
+              "coverage": "full",
+              "note": "The explicit eight-wire schedule combines the T gates into one legal stage with thirty CNOTs."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.Adder.simulate": {
+              "coverage": "generalization",
+              "note": "The Qatlib run on four clean work bits is the clean extension of the Figure 11 matrix on every vector."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.Adder.full_adder": {
+              "coverage": "full",
+              "note": "In particular every basis input gives the required sum and carry with all four work bits restored."
+            }
+          }
+        },
+        "c033": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Figures.x_depth": {
+              "coverage": "restricted",
+              "note": "The two-wire controlled-X has ordinary minimum one."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.y_depth": {
+              "coverage": "restricted",
+              "note": "The controlled-Y lower bound excludes all words through critical depth two, including phase-equivalent implementations."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.z_depth": {
+              "coverage": "restricted",
+              "note": "The two-wire controlled-Z minimum is three in the fixed alphabet."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.p_depth": {
+              "coverage": "restricted",
+              "note": "The two-wire controlled-P minimum is four by a verified separation of the padded tables."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.root_depth": {
+              "coverage": "restricted",
+              "note": "Two radius-two tables certify the ordinary minimum five for controlled-√X."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.paulix_minimum": {
+              "coverage": "restricted",
+              "note": "The controlled-X implementation has zero T-depth."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.pauliy_minimum": {
+              "coverage": "restricted",
+              "note": "The controlled-Y implementation has zero T-depth."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.pauliz_minimum": {
+              "coverage": "restricted",
+              "note": "The controlled-Z implementation has zero T-depth."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.h_minimum": {
+              "coverage": "restricted",
+              "note": "The controlled-H minimum is one T stage. The proof does not settle its ordinary depth seven lower bound."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.w_minimum": {
+              "coverage": "restricted",
+              "note": "W has minimum T-depth one. Its ordinary depth nine lower bound remains open in Lean."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.p_minimum": {
+              "coverage": "restricted",
+              "note": "A determinant constraint and the Gaussian scale obstruction give minimum T-depth two for controlled-P."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.root_minimum": {
+              "coverage": "restricted",
+              "note": "The same invariants give minimum T-depth two for controlled-√X."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.clean_separation": {
+              "coverage": "restricted",
+              "note": "Both one-stage clean variants beat every two-wire schedule. There is no ordinary-depth lower bound yet for the three-wire examples or the Figure 9 reference circuit."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.no_qft": {
+              "coverage": "generalization",
+              "note": "The three-wire Fourier transform is impossible at every depth even modulo phase."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.no_controlled_toffoli": {
+              "coverage": "generalization",
+              "note": "Every four-wire single transposition, including controlled-Toffoli, is excluded at all depths."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.no_control_t": {
+              "coverage": "partial_support",
+              "note": "The two-wire controlled-T exclusion is unconditional in depth, but the one- and two-work-bit bounded searches remain unproved."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.no_control_fourth": {
+              "coverage": "partial_support",
+              "note": "The whole-register determinant excludes the two-wire controlled-fourth-root. It does not settle the work-bit caps or the four-wire adder cap six."
             }
           }
         }
       }
     },
     "resource": {
-      "target": "Minimum depth, enumeration work, weighted gate costs, T-depth and ancilla budgets.",
-      "boundary": "§3 and §5. Exact single-depth tables and half-depth arithmetic are checked. The printed outer loop has a counterexample. The corrected traversal is supplemental. No sorted runtime or optimized circuit reconstruction cost is certified. §§6.3–6.4, Theorems 1–2 and Lemma 2: The stated source obligation remains open. The distinct depth-d table bound holds for all finite alphabets and includes depth zero.",
+      "target": "Catalogue sizes, finite weighted competitors, T-stage grouping, the four gate charges, work bits and minimum depths at fixed width.",
+      "boundary": "The matrix and fast T schedules are separate constructions. The 252-layer count pads by identity. The adder trades 20 extra CNOTs for one fewer T stage. The controlled-T diagram with three T stages uses two clean work wires. All two-wire T-depth minima are proved, with partial coverage of ordinary-depth minima.",
       "claims": {
         "c002": {
-          "core": true,
-          "extent": "restricted",
-          "evidence": {
-            "QatlibQuantumCircuits.DepthOpt12.half_table_bound": {
-              "coverage": "partial_support",
-              "note": "For every admissible length, both tables require depth at most the ceiling of half the cap."
-            },
-            "QatlibQuantumCircuits.DepthOpt12.matchesAt_empty": {
-              "coverage": "partial_support",
-              "note": "The finite table misses exactly the targets impossible at that depth. This does not validate the outer loop."
-            }
-          }
-        },
-        "c003": {
           "core": true,
           "extent": "open",
           "evidence": {}
         },
-        "c004": {
+        "c003": {
           "core": true,
           "extent": "full",
           "evidence": {
-            "QatlibQuantumCircuits.DepthOpt12.word_count": {
-              "coverage": "partial_support",
-              "note": "Before deduplication, the number of words is exactly the alphabet length to the power d."
+            "QatlibQuantumCircuits.DepthOpt12.Phase.t_depth_bound": {
+              "coverage": "full",
+              "note": "For every finite input word and m ≥ 0, the same number of T gates is distributed over at most (k+m)/(m+1) stages using integer division. The Qatlib circuit is unitary and query-free and intertwines both runs on every clean amplitude vector."
             },
+            "QatlibQuantumCircuits.DepthOpt12.Phase.stages_iff": {
+              "coverage": "equivalent",
+              "note": "The integer quotient is the least stage budget d satisfying k ≤ (m+1)d."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
             "QatlibQuantumCircuits.DepthOpt12.table_cardinality": {
               "coverage": "generalization",
-              "note": "For any group, the table realizes exactly the depth-d products and its size is at most the d-th power of the alphabet cardinality."
+              "note": "The image of all layer words in an arbitrary group has cardinality at most the power of the list size."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.word_count": {
+              "coverage": "full",
+              "note": "Before collecting identical products the list contains exactly b^d entries."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Device.schedule": {
+              "coverage": "generalization",
+              "note": "Peeling independent primitives preserves the product and partitions any word of bounded dependency depth into at most that many nonempty layers."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Device.feasible_iff": {
+              "coverage": "generalization",
+              "note": "The depth predicate on primitive dependency paths and the bounded existence of layer factorizations are equivalent under the proved catalogue specification."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.critical_minimum": {
+              "coverage": "full",
+              "note": "The concrete search recovers legal layers implementing the target on every amplitude vector. No equivalent primitive word has smaller critical depth."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.critical_failure": {
+              "coverage": "full",
+              "note": "Rejection is equivalent to absence of a circuit obeying the cap."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.half_table_bound": {
+              "coverage": "full",
+              "note": "At every inspected depth both word lengths are at most the ceiling of half the cap."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Ordered.certified_scan": {
+              "coverage": "restricted",
+              "note": "For positive L and b ≥ 2 the full scan costs at most 192 N floor(log₂ N) for N = b^⌈L/2⌉. It certifies bounded failure or a minimum critical-depth circuit. The literal b = 1 expression vanishes."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Ordered.collide_cost": {
+              "coverage": "partial_support",
+              "note": "The two sorted half-tables are merged using a charged ordered comparison and a linear join. This bound does not assume constant work for a Cartesian product."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Ordered.scan_cost": {
+              "coverage": "restricted",
+              "note": "Accounts for repeated enumeration, carrying witnesses and group products in the stated unit-cost model. No guarantee is made about bit complexity at growing width or the C++ implementation."
+            }
+          }
+        },
+        "c007": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c008": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c009": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c010": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c011": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Device.minimum_cost": {
+              "coverage": "generalization",
+              "note": "For a finite gate type with nonnegative costs and positive charges on every nonidentity, deleting identities bounds all competitors by the seed cost divided by a positive lower charge. The finite minimizer is globally optimal, including among words beyond the cap."
+            }
+          }
+        },
+        "c012": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.split_layer": {
+              "coverage": "full",
+              "note": "A legal mixture splits into a Clifford word and a positive disjoint T layer. Each negative T uses a free inverse phase on its own wire."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.in_level": {
+              "coverage": "full",
+              "note": "Every legal schedule belongs to the level of its actual paid layers."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.realize_level": {
+              "coverage": "full",
+              "note": "Every element of a recurrence level has a legal realization with exactly that many paid layers."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.t_collision": {
+              "coverage": "full",
+              "note": "The two half-level collision characterizes a legal exact T-depth schedule."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.t_minimum": {
+              "coverage": "full",
+              "note": "Taking the first collision starting at zero gives a global minimum against all legal schedules. The starting group is the generated subgroup, with no assumption on the time for materializing it."
+            }
+          }
+        },
+        "c013": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c015": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.symmetry_depth": {
+              "coverage": "full",
+              "note": "Every exact-depth membership predicate is unchanged by renaming or inversion. Consequently the least attainable depths coincide."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.orbit_bound": {
+              "coverage": "full",
+              "note": "The image of the two choices times the finite permutation group has cardinality at most 2 n!, even when some transforms agree."
+            }
+          }
+        },
+        "c017": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c020": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.padded_layers": {
+              "coverage": "full",
+              "note": "Enumerating compatible subsets in a fixed order covers the concrete catalogue with identity padding."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Three.layer_count": {
+              "coverage": "full",
+              "note": "Including the idle choice there are 252 different unitaries. Exact integer probes certify their distinctness."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Three.raw_storage": {
+              "coverage": "full",
+              "note": "The depth-five sequences have cardinality 252^5 = 1016255020032. Charging 64 entries times five four-byte integers exceeds 10^15 bytes. This is a raw count before deduplication."
+            }
+          }
+        },
+        "c022": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Phase.extract": {
+              "coverage": "full",
+              "note": "Extracts the complete matrix normal form on all inputs, the invertible binary output matrix, exactly k terms and a proof that no term is zero."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Phase.basis": {
+              "coverage": "full",
+              "note": "Each T contributes the exposed bit as its phase exponent in the actual chronological Qatlib run."
+            }
+          }
+        },
+        "c023": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c024": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Phase.dimension_eq": {
+              "coverage": "equivalent",
+              "note": "The rank in the feasibility predicate is the dimension of the span of the indexed forms."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Phase.fits_iff": {
+              "coverage": "generalization",
+              "note": "Necessity and sufficiency hold for any injective encoding. Distinct sites expose the exact requested parities using a CNOT word."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Phase.minimum_partition": {
+              "coverage": "full",
+              "note": "A smallest feasible partition of this fixed multiset gives an achievable schedule with full clean-column equality. The comparison is over partitions of these terms, not other phase representations."
+            }
+          }
+        },
+        "c025": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Control.matrix_cost": {
+              "coverage": "full",
+              "note": "The serial gate-cost construction gives exactly Ax with the four charges in source order and implements the controlled word on every clean state."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Control.program_correct": {
+              "coverage": "full",
+              "note": "Both concrete schedules are legal, unitary and query-free. A single common Fin workspace has size zero or one according as the original T count is zero or positive. All amplitudes agree with the ideal control and the workspace is restored."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Control.replace_correct": {
+              "coverage": "full",
+              "note": "Injective placements of H, P, CNOT and T diagrams and the reversed inverse schedules implement their controlled primitives, including the negative phase gates."
+            }
+          }
+        },
+        "c026": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Control.stages_cost": {
+              "coverage": "full",
+              "note": "The second policy has T-depth exactly x_H + 2x_P + 3x_C + 5x_T and implements the same controlled operator."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Control.replace_budget": {
+              "coverage": "full",
+              "note": "Legal schedules preserve all charges including the different Clifford costs of Figures 12 and 13. The bound is independent of the first gate-count witness."
+            }
+          }
+        },
+        "c028": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Figures.first_cx": {
+              "coverage": "full",
+              "note": "Figure 4a has the Qatlib CNOT matrix with the top control."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig4b_action": {
+              "coverage": "full",
+              "note": "The phase order around CNOT matches controlled-Y with its signed imaginary entries."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig4c_action": {
+              "coverage": "full",
+              "note": "Figure 4c gives controlled-Z."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig5a_action": {
+              "coverage": "full",
+              "note": "The total-depth-seven diagram has exact controlled-H action."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig5b_action": {
+              "coverage": "full",
+              "note": "The two-wire circuit is exactly controlled-P."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig5c_action": {
+              "coverage": "full",
+              "note": "The circuit realizes the displayed branch of the square root of X."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig6_action": {
+              "coverage": "full",
+              "note": "The W matrix is the identity on the equal-bit states and H on the ordered odd-parity pair."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig12_checked": {
+              "coverage": "restricted",
+              "note": "Figure 12 has legal schedules of depth nine and T-depth one. The depth-nine action is projective. Exact equality at that same total depth is not certified by this diagram."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig12_corrected": {
+              "coverage": "partial_support",
+              "note": "The Clifford phase correction recovers the exact matrix and preserves T-depth one, with extra Clifford letters."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.Diagram.Verified.critical": {
+              "coverage": "partial_support",
+              "note": "The matched schedules give actual critical-path bounds. The companion phase depths count layers that contain a T or T†."
+            }
+          }
+        },
+        "c029": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Figures.toffoli_eight": {
+              "coverage": "full",
+              "note": "All columns of Figure 7a agree exactly with the two-control bit flip."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig7a_checked": {
+              "coverage": "full",
+              "note": "Its legal depth-eight schedule has 2 H, 6 CNOT, 7 T-type gates and T-depth four."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.toffoli_three": {
+              "coverage": "full",
+              "note": "Figure 13 implements that same Boolean permutation with no column-dependent phase."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig13_checked": {
+              "coverage": "full",
+              "note": "A different depth-nine circuit has 7 CNOTs and 7 T-type gates scheduled in three stages."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.stage_saving": {
+              "coverage": "full",
+              "note": "Replacing five stages by three removes 40 percent of the stages. This comparison alone is independent of wall-clock gate latencies."
+            }
+          }
+        },
+        "c030": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Figures.negative_action": {
+              "coverage": "full",
+              "note": "Figure 7b uses the complement of the top control."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.or_action": {
+              "coverage": "full",
+              "note": "Figure 7c flips the third bit by the disjunction of the controls."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.peres_action": {
+              "coverage": "full",
+              "note": "Figure 7d returns the XOR on line two and toggles the carry target by the input conjunction."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fredkin_action": {
+              "coverage": "full",
+              "note": "Figure 7e is the exact controlled swap of the middle and bottom lines."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig7b_checked": {
+              "coverage": "full",
+              "note": "The negative-control circuit has depth eight and four paid stages."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig7c_checked": {
+              "coverage": "full",
+              "note": "The OR circuit has depth eight and four paid stages."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig7d_checked": {
+              "coverage": "full",
+              "note": "The Peres circuit has depth eight and four paid stages."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig7e_checked": {
+              "coverage": "full",
+              "note": "The Fredkin circuit has depth ten and four paid stages."
+            }
+          }
+        },
+        "c031": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig8a_action": {
+              "coverage": "full",
+              "note": "The controlled phase is correct on all columns with a low third bit, including zero output on the high third-bit rows."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig8b_action": {
+              "coverage": "full",
+              "note": "The same clean restriction realizes controlled-√X."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig8a_checked": {
+              "coverage": "full",
+              "note": "One auxiliary bit gives total depth five and T-depth one for controlled-P."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig8b_checked": {
+              "coverage": "full",
+              "note": "One auxiliary bit gives total depth five and T-depth one for controlled-√X."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig10_action": {
+              "coverage": "full",
+              "note": "Figure 10 is exactly controlled-T on one clean work bit."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig10_checked": {
+              "coverage": "full",
+              "note": "The schedule has nine T-type gates, T-depth five and depth nineteen."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig14_action": {
+              "coverage": "restricted",
+              "note": "The three-stage alternative requires both work inputs low. This certifies one additional work bit relative to Figure 10. The existence of a different three-stage controlled-T on only one work bit remains open."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig14_checked": {
+              "coverage": "restricted",
+              "note": "The four-wire circuit has T-depth three, nine T-type gates and total depth fifteen."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.toffoli_two_stages": {
+              "coverage": "full",
+              "note": "All columns of the one-work-bit Toffoli return the work bit with no phase."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig15_checked": {
+              "coverage": "full",
+              "note": "Figure 15 gives two paid stages for Toffoli."
+            }
+          }
+        },
+        "c032": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Figures.six_instead_of_seven": {
+              "coverage": "full",
+              "note": "On all eight clean columns the circuits of Figure 9 agree in every output row."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig9a_checked": {
+              "coverage": "full",
+              "note": "The reference circuit has seven layers."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig9b_checked": {
+              "coverage": "full",
+              "note": "The fourth wire yields a schedule of six layers."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.adder_action": {
+              "coverage": "full",
+              "note": "Figure 11 realizes the reversible sum and carry permutation including an arbitrary initial fourth bit."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.fig11_checked": {
+              "coverage": "full",
+              "note": "Two T stages, eight T-type gates, ten CNOTs, two H gates and one P gate."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.Adder.one_stage": {
+              "coverage": "full",
+              "note": "The explicit eight-wire schedule combines the T gates into one legal stage with thirty CNOTs."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.Adder.simulate": {
+              "coverage": "generalization",
+              "note": "The Qatlib run on four clean work bits is the clean extension of the Figure 11 matrix on every vector."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.Adder.full_adder": {
+              "coverage": "full",
+              "note": "In particular every basis input gives the required sum and carry with all four work bits restored."
+            }
+          }
+        },
+        "c033": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.DepthOpt12.Figures.x_depth": {
+              "coverage": "restricted",
+              "note": "The two-wire controlled-X has ordinary minimum one."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.y_depth": {
+              "coverage": "restricted",
+              "note": "The controlled-Y lower bound excludes all words through critical depth two, including phase-equivalent implementations."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.z_depth": {
+              "coverage": "restricted",
+              "note": "The two-wire controlled-Z minimum is three in the fixed alphabet."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.p_depth": {
+              "coverage": "restricted",
+              "note": "The two-wire controlled-P minimum is four by a verified separation of the padded tables."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.root_depth": {
+              "coverage": "restricted",
+              "note": "Two radius-two tables certify the ordinary minimum five for controlled-√X."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.paulix_minimum": {
+              "coverage": "restricted",
+              "note": "The controlled-X implementation has zero T-depth."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.pauliy_minimum": {
+              "coverage": "restricted",
+              "note": "The controlled-Y implementation has zero T-depth."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.pauliz_minimum": {
+              "coverage": "restricted",
+              "note": "The controlled-Z implementation has zero T-depth."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.h_minimum": {
+              "coverage": "restricted",
+              "note": "The controlled-H minimum is one T stage. The proof does not settle its ordinary depth seven lower bound."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.w_minimum": {
+              "coverage": "restricted",
+              "note": "W has minimum T-depth one. Its ordinary depth nine lower bound remains open in Lean."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.p_minimum": {
+              "coverage": "restricted",
+              "note": "A determinant constraint and the Gaussian scale obstruction give minimum T-depth two for controlled-P."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.root_minimum": {
+              "coverage": "restricted",
+              "note": "The same invariants give minimum T-depth two for controlled-√X."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.clean_separation": {
+              "coverage": "restricted",
+              "note": "Both one-stage clean variants beat every two-wire schedule. There is no ordinary-depth lower bound yet for the three-wire examples or the Figure 9 reference circuit."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.no_qft": {
+              "coverage": "generalization",
+              "note": "The three-wire Fourier transform is impossible at every depth even modulo phase."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Hardware.no_controlled_toffoli": {
+              "coverage": "generalization",
+              "note": "Every four-wire single transposition, including controlled-Toffoli, is excluded at all depths."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.no_control_t": {
+              "coverage": "partial_support",
+              "note": "The two-wire controlled-T exclusion is unconditional in depth, but the one- and two-work-bit bounded searches remain unproved."
+            },
+            "QatlibQuantumCircuits.DepthOpt12.Figures.no_control_fourth": {
+              "coverage": "partial_support",
+              "note": "The whole-register determinant excludes the two-wire controlled-fourth-root. It does not settle the work-bit caps or the four-wire adder cap six."
             }
           }
         }
@@ -157,41 +1405,241 @@
   "extraction": {
     "kind": "original_theory",
     "contributions": {
-      "§3, Lemma 1, exact depth split": [
-        "c001"
+      "§2 and §3, Lemma 1 and the printed and corrected ordinary depth algorithms": [
+        "c001",
+        "c002",
+        "c004",
+        "c005"
       ],
-      "§3, MITM-factor and §5 implementation": [
-        "c002"
+      "§§2–3 and §5, asymptotic costs and the two alphabet estimates": [
+        "c006",
+        "c007",
+        "c008",
+        "c009"
       ],
-      "§3, size of the layer-product table in the runtime argument": [
-        "c004"
+      "§3.1, weighted and T-depth searches": [
+        "c010",
+        "c011",
+        "c012",
+        "c013"
       ],
-      "§§6.3–6.4, weighted cost, normal form and T-depth": [
-        "c003"
+      "§3.2, clean input columns": [
+        "c014"
+      ],
+      "§4, symmetry reduction and projective lookup": [
+        "c015",
+        "c016",
+        "c017",
+        "c018",
+        "c019"
+      ],
+      "§5, storage arithmetic and collision handling": [
+        "c020",
+        "c021"
+      ],
+      "§6.4, Lemma 2, Theorem 2 and fixed-partition packing": [
+        "c003",
+        "c022",
+        "c023",
+        "c024"
+      ],
+      "§6.3, Theorem 1, gate matrix, T stages and approximation": [
+        "c025",
+        "c026",
+        "c027"
+      ],
+      "Abstract and §§6.1–6.4, exact witnesses, Figures 4–15 and the additional adder": [
+        "c028",
+        "c029",
+        "c030",
+        "c031",
+        "c032"
+      ],
+      "§§6.1–6.2, ordinary and T minima and explicit nonexistence caps": [
+        "c033"
       ]
     },
     "checks": {
       "c001": {
-        "test": "Check order using V inverse times U equals W. Inversion closure is used for the translated-set form. The displayed final sum of the two depths in the proof should equal l, as follows by adding floor and ceiling.",
+        "test": "The balanced factors have lengths (0,0), (0,1) and (1,1) at the first three depths. Substituting the collision into the product returns depth d in both parities.",
         "errata": [
           "e003"
         ]
       },
       "c002": {
-        "test": "Compare the two depths in each iteration with the budget, including the first and last iterations. Both boundary findings have compiled evidence. The correction is separate.",
+        "test": "The identity fails at cap zero. With cap one and letters I, S, S† the even branch reaches S² = Z at depth two. Both failures concern the printed traversal.",
         "errata": [
           "e001",
           "e002"
         ]
       },
       "c003": {
-        "test": "Check the ancillary denominator at zero ancillas and the phase count at zero T gates. Neither test establishes the full controlled-gate construction or the normal form. No conclusion about optimality is inferred.",
-        "errata": []
+        "test": "For k = 0 the partition can be empty. At m = 0 the one-at-a-time bound gives k. The m = 2, n = 1 case checks the width in the induction step. The proved statement uses exactly m clean bits and intertwines the complete operators.",
+        "errata": [
+          "e019"
+        ]
       },
       "c004": {
-        "test": "Enumerate all words before removing duplicate products. Check empty alphabets at depth zero, positive depths and coinciding products. The finite image bound does not require faithfulness.",
+        "test": "The empty word has one product, even over the empty alphabet. At depth two, S S† and S† S can coincide, so an upper bound is appropriate.",
+        "errata": []
+      },
+      "c005": {
+        "test": "A word on disjoint supports can occupy one layer. Shared targets or controls create a dependency. Peeling respects both possibilities. Reachability includes the empty word and keeps the short odd terminal bound.",
+        "errata": []
+      },
+      "c006": {
+        "test": "At b = 1 the proposed logarithm vanishes. At b = 2 each increase in half depth doubles the leading table. The counted ordered search charges both halves and every earlier probe without using the erroneous multiplier.",
+        "errata": [
+          "e004"
+        ]
+      },
+      "c007": {
+        "test": "For b = 3 and h = 3 the left side is 39 while the two readings of the right side are at most 30. The replacement geometric bound holds throughout b ≥ 2.",
+        "errata": [
+          "e005"
+        ]
+      },
+      "c008": {
+        "test": "Matching controls and targets yields factorially many distinguishable operators. The counterexample quantifies over every constant and cutoff and also checks actual work for cap one.",
+        "errata": [
+          "e006"
+        ]
+      },
+      "c009": {
+        "test": "The four matrices X, iX, −X, −iX are distinct and closed under adjoint. Products on three wires retain just an XOR mask and one shared phase. This gives at most 32 matrices.",
+        "errata": [
+          "e007"
+        ]
+      },
+      "c010": {
+        "test": "The direct Z has price three and using S twice costs two. A one-wire circuit has no additional disjoint positive gate in a layer. The computed minima decrease.",
+        "errata": [
+          "e008"
+        ]
+      },
+      "c011": {
+        "test": "After deleting identity letters the cost does not increase and every remaining letter costs at least δ. The bound depends on the scale of the weights and requires division by δ. A zero charge for identities causes no problem.",
+        "errata": []
+      },
+      "c012": {
+        "test": "Replacing T† by P† T preserves the paid support. Free letters in mixed layers commute past paid letters on other wires. Membership and reconstruction are proved separately, including all-Clifford schedules.",
+        "errata": []
+      },
+      "c013": {
+        "test": "For identity the free solution exists before the first iteration. Positive tests can find a solution with two paid stages because T² P† = I. A missing zero stage cannot be repaired by returning the first positive hit.",
+        "errata": [
+          "e009"
+        ]
+      },
+      "c014": {
+        "test": "An intermediate factor may leave the clean subspace. Inverting a flip on a work wire with a second flip restores it. Tests restricted to a square corner can lose that factorization. The column criterion retains all intermediate rows.",
+        "errata": []
+      },
+      "c015": {
+        "test": "Renaming acts on both matrix indices and all supports. Dagger reverses the layer sequence. Applying the inverse operations gives both implications and also covers permutations with stabilizers.",
+        "errata": []
+      },
+      "c016": {
+        "test": "The H reference has amplitude 1/√2, making the scaled matrix nonunitary. Its key still distinguishes phase classes. The proof handles repeated scan entries and the nonzero-reference hypothesis explicitly.",
+        "errata": [
+          "e011"
+        ]
+      },
+      "c017": {
+        "test": "A six-letter realization of a scalar times I and the empty identity differ at depth zero. A phase in the search relation cannot silently preserve minimum exact depth.",
+        "errata": [
+          "e010",
+          "e011"
+        ]
+      },
+      "c018": {
+        "test": "Against target S† the true inverse prefix gives I but the inverse of stored S gives Z. Satisfying a transformed lookup means there is a collision. The cumulative theorem also permits a qualifying representative found earlier.",
+        "errata": [
+          "e012"
+        ]
+      },
+      "c019": {
+        "test": "The cube gives the negative eighth turn. The quotient of any two physically implemented phase equivalents has a dyadic unit diagonal. Its exponent can be chosen from zero through seven, with at most 42 extra Clifford letters.",
+        "errata": []
+      },
+      "c020": {
+        "test": "The padded enumeration has 216 choices without CNOT and 36 with one CNOT. Exact probes distinguish all 252 matrices. Removing the idle choice changes the trillion threshold, though both raw storage estimates exceed one petabyte.",
+        "errata": [
+          "e018"
+        ]
+      },
+      "c021": {
+        "test": "Choosing all-zero vectors forces every matrix to share a probe. Exact comparison over that entire bucket still agrees with direct equality filtering, as it does for arbitrary probes.",
+        "errata": []
+      },
+      "c022": {
+        "test": "At each paid site the phase form is a row of an invertible binary transformation. It cannot vanish. Its repetition is retained, including when eight identical contributions cancel as phases.",
+        "errata": []
+      },
+      "c023": {
+        "test": "The one-wire identity admits the description with one zero form. No one-wire CNOT exists and one T has nontrivial high-state phase. Exact synthesis requires nonzero terms or a relaxed count.",
+        "errata": [
+          "e013"
+        ]
+      },
+      "c024": {
+        "test": "Two copies of one nonzero parity have rank one. The fixed-family criterion needs one extra wire for a simultaneous exposure of both copies. The theorem minimizes the number of parts over the given multiset, including multiplicities.",
+        "errata": []
+      },
+      "c025": {
+        "test": "For a T-free word the work type has no elements. For a word with repeated T or T† the same one-element type serves every factor. Gate counts agree after placement and reversal, using Figure 7a for the six-CNOT column.",
+        "errata": [
+          "e014"
+        ]
+      },
+      "c026": {
+        "test": "The faster H implementation must remove the scalar from Figure 12. The prefix has no paid letter. Figure 13 uses seven CNOTs and three T stages. This verifies the separate upper bound without identifying the two schedules.",
+        "errata": [
+          "e014"
+        ]
+      },
+      "c027": {
+        "test": "For a vector supported on the high branch the exact norm difference is the data error. The low branch contributes zero error. In the phase quotient I and −I separate after adjoining the control even with zero cost.",
+        "errata": [
+          "e015"
+        ]
+      },
+      "c028": {
+        "test": "All four input columns of each diagram were checked against the target, including signed imaginary entries and the odd-parity block of W. The zero-input scalar in Figure 12 is ω. A separate phase correction is required for exact equality.",
+        "errata": [
+          "e014",
+          "e016"
+        ]
+      },
+      "c029": {
+        "test": "All eight columns of each Toffoli diagram agree. The CNOT totals differ by one. The saving (5−3)/5 concerns the number of stages. Hardware wall time is not established.",
+        "errata": []
+      },
+      "c030": {
+        "test": "The negative control toggles at 01, the OR toggles even at 11, the Peres output uses the original control product and Fredkin swaps only for high control. Exact checks include every row of all eight columns.",
+        "errata": []
+      },
+      "c031": {
+        "test": "All clean columns of Figures 8, 10, 14 and 15 retain their required zeros. Input 0010 or 0001 fails the two-data-bit target of Figure 14 if only the other work bit is fixed. This is a check of the particular diagram.",
+        "errata": [
+          "e017"
+        ]
+      },
+      "c032": {
+        "test": "The two Figure 9 implementations agree on every clean column. The adder carry output is the old carry XOR the two exclusive product terms. A second four-wire register permits a single simultaneous eight-gate T layer. Uncomputation restores every work bit.",
+        "errata": []
+      },
+      "c033": {
+        "test": "Lean excludes shorter two-wire realizations for the three controlled Paulis, P and √X, certifies all seven two-wire T-depth minima and proves two width exclusions at all depths. An independent check multiplied exact 4×4 matrices modulo the eight phases. Padded radii 0 through 4 gave 1, 38, 423, 3870 and 28245 matrices. It found no collisions through depth six for controlled-H or eight for W. Those two ordinary lower bounds remain outside Lean. Other gaps include the three-wire ordinary minima, the Figure 9 no-work-bit lower bound, the adder exclusion through depth six and the controlled-T and controlled-fourth-root exclusions with work bits.",
         "errata": []
       }
-    }
+    },
+    "exclusions": [
+      "Section 2 supplies standard gate definitions and cited universality results. Figure 1 illustrates depth with logical controlled gates. It is not a synthesis from the six primitive letters at that depth.",
+      "Table 1 timing, memory and empirical bucket distributions, the approximation illustration, and comparisons of C++ database performance are observations, not universal complexity guarantees.",
+      "The earlier gate totals used for comparison in §6.1 are external baselines. The exact diagrams and the claimed optimum or exclusion problems are retained separately.",
+      "The T-count and zero-work-bit T-depth optimality of Toffoli are explicitly conjectural in §6.2. A one-stage four-work-bit Toffoli in §6.4 is credited to [25].",
+      "The construction of the one-stage adder and the determinant obstructions strengthen the paper’s upper and lower bounds. The quantitative scope is the displayed gate set at the stated widths."
+    ]
   }
 }
