@@ -1,111 +1,111 @@
 {
-  "id": "SkExpand12",
-  "cite_key": "SkExpand12",
-  "title": "Optimising the Solovay-Kitaev algorithm",
+  "arxiv_id": "1209.4139",
   "authors": [
     "Pham Tien Trung",
     "Rodney Van Meter",
     "Dominic Horsman"
   ],
-  "year": "2013",
-  "arxiv_id": "1209.4139",
-  "doi": "10.1103/physreva.87.052332",
-  "summary": "Expands the first Solovay–Kitaev search stage through recombination and geometric lookup.",
-  "source": {
-    "kind": "paper",
-    "url": "https://arxiv.org/pdf/1209.4139v1",
-    "version": "v1",
-    "sha256": "2bb15aa64fa1c89855720717356a4054e46f2a3b8e5dde3521b41ccf5221a427"
-  },
+  "cite_key": "SkExpand12",
   "claims": [
     {
-      "id": "c001",
-      "locator": "§3, Eqs. (12)–(15)",
-      "statement": "The Frobenius error of the products of two pairs of unitary factors is at most the sum of the two component errors.",
       "aspects": [
         "math",
         "circuit"
-      ]
+      ],
+      "id": "c001",
+      "locator": "§3, Eqs. (12)–(15)",
+      "statement": "The Frobenius error of the products of two pairs of unitary factors is at most the sum of the two component errors."
     },
     {
-      "id": "c002",
-      "locator": "§§3–5, Algorithms 1–2 and Eq. (18)",
-      "statement": "Initial search expansion and geometric lookup produce approximants and change the observed word lengths, with the stated analysis of recursive length scaling.",
       "aspects": [
         "math",
         "asymptotic",
         "circuit",
         "resource"
-      ]
+      ],
+      "id": "c002",
+      "locator": "§§3–5, Algorithms 1–2 and Eq. (18)",
+      "statement": "Initial search expansion and geometric lookup produce approximants and change the observed word lengths, with the stated analysis of recursive length scaling."
     }
   ],
-  "theorem_bindings": [
-    {
-      "fqn": "QatlibQuantumCircuits.SkExpand12.product_error_le",
-      "claims": [
-        "c001"
-      ],
-      "note": "The product inequality holds on finite square complex matrices, with just the outer factors used in norm invariance required to be unitary."
-    },
-    {
-      "fqn": "QatlibQuantumCircuits.SkExpand12.product_error_budget",
-      "claims": [
-        "c001"
-      ],
-      "note": "The component error budgets sum to a valid budget for recombination."
-    }
-  ],
-  "supplemental_results": [],
-  "errata": [],
-  "relations": [],
   "coverage_claims": {
-    "math": {
-      "rank": "C",
-      "target": "The Frobenius error of the products of two pairs of unitary factors is at most the sum of the two component errors. Initial search expansion and geometric lookup produce approximants and change the observed word lengths, with the stated analysis of recursive length scaling.",
-      "boundary": "§3, Eqs. (12)–(15). The product inequality holds on finite square complex matrices, with just the outer factors used in norm invariance required to be unitary. The component error budgets sum to a valid budget for recombination. §§3–5, Algorithms 1–2 and Eq. (18). The stated source obligation remains open.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumCircuits.SkExpand12.product_error_budget",
-          "coverage": "full",
-          "note": "The component error budgets sum to a valid budget for recombination."
-        },
-        {
-          "fqn": "QatlibQuantumCircuits.SkExpand12.product_error_le",
-          "coverage": "full",
-          "note": "The product inequality holds on finite square complex matrices, with just the outer factors used in norm invariance required to be unitary."
-        }
-      ]
-    },
     "asymptotic": {
+      "boundary": "§§3–5, Algorithms 1–2 and Eq. (18). The stated source obligation remains open.",
       "rank": "D",
-      "target": "Initial search expansion and geometric lookup produce approximants and change the observed word lengths, with the stated analysis of recursive length scaling.",
-      "boundary": "§§3–5, Algorithms 1–2 and Eq. (18). The stated source obligation remains open."
+      "target": "Initial search expansion and geometric lookup produce approximants and change the observed word lengths, with the stated analysis of recursive length scaling."
     },
     "circuit": {
-      "rank": "C",
-      "target": "The Frobenius error of the products of two pairs of unitary factors is at most the sum of the two component errors. Initial search expansion and geometric lookup produce approximants and change the observed word lengths, with the stated analysis of recursive length scaling.",
       "boundary": "§3, Eqs. (12)–(15). The product inequality holds on finite square complex matrices, with just the outer factors used in norm invariance required to be unitary. The component error budgets sum to a valid budget for recombination. §§3–5, Algorithms 1–2 and Eq. (18). The stated source obligation remains open.",
       "covered_by": [
         {
-          "fqn": "QatlibQuantumCircuits.SkExpand12.product_error_budget",
           "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.SkExpand12.product_error_budget",
           "note": "The component error budgets sum to a valid budget for recombination."
         },
         {
-          "fqn": "QatlibQuantumCircuits.SkExpand12.product_error_le",
           "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.SkExpand12.product_error_le",
           "note": "The product inequality holds on finite square complex matrices, with just the outer factors used in norm invariance required to be unitary."
         }
-      ]
+      ],
+      "rank": "C",
+      "target": "The Frobenius error of the products of two pairs of unitary factors is at most the sum of the two component errors. Initial search expansion and geometric lookup produce approximants and change the observed word lengths, with the stated analysis of recursive length scaling."
+    },
+    "math": {
+      "boundary": "§3, Eqs. (12)–(15). The product inequality holds on finite square complex matrices, with just the outer factors used in norm invariance required to be unitary. The component error budgets sum to a valid budget for recombination. §§3–5, Algorithms 1–2 and Eq. (18). The stated source obligation remains open.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.SkExpand12.product_error_budget",
+          "note": "The component error budgets sum to a valid budget for recombination."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.SkExpand12.product_error_le",
+          "note": "The product inequality holds on finite square complex matrices, with just the outer factors used in norm invariance required to be unitary."
+        }
+      ],
+      "rank": "C",
+      "target": "The Frobenius error of the products of two pairs of unitary factors is at most the sum of the two component errors. Initial search expansion and geometric lookup produce approximants and change the observed word lengths, with the stated analysis of recursive length scaling."
     },
     "resource": {
+      "boundary": "§§3–5, Algorithms 1–2 and Eq. (18). The stated source obligation remains open.",
       "rank": "D",
-      "target": "Initial search expansion and geometric lookup produce approximants and change the observed word lengths, with the stated analysis of recursive length scaling.",
-      "boundary": "§§3–5, Algorithms 1–2 and Eq. (18). The stated source obligation remains open."
+      "target": "Initial search expansion and geometric lookup produce approximants and change the observed word lengths, with the stated analysis of recursive length scaling."
     }
   },
   "coverage_review": {
-    "status": "reviewed",
-    "library_commit": "16bcc2d6319a409d075b5b00a041a631753b6f8e"
-  }
+    "library_commit": "41b6d12a45ea5dd4594a2be8b73b7623fe454ddd",
+    "status": "reviewed"
+  },
+  "doi": "10.1103/physreva.87.052332",
+  "errata": [],
+  "id": "SkExpand12",
+  "relations": [],
+  "source": {
+    "kind": "paper",
+    "sha256": "2bb15aa64fa1c89855720717356a4054e46f2a3b8e5dde3521b41ccf5221a427",
+    "url": "https://arxiv.org/pdf/1209.4139v1",
+    "version": "v1"
+  },
+  "summary": "Expands the first Solovay–Kitaev search stage through recombination and geometric lookup.",
+  "supplemental_results": [],
+  "theorem_bindings": [
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumCircuits.SkExpand12.product_error_le",
+      "note": "The product inequality holds on finite square complex matrices, with just the outer factors used in norm invariance required to be unitary."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumCircuits.SkExpand12.product_error_budget",
+      "note": "The component error budgets sum to a valid budget for recombination."
+    }
+  ],
+  "title": "Optimising the Solovay-Kitaev algorithm",
+  "year": "2013"
 }

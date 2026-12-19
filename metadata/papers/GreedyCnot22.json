@@ -1,7 +1,5 @@
 {
-  "id": "GreedyCnot22",
-  "cite_key": "GreedyCnot22",
-  "title": "Gaussian Elimination versus Greedy Methods for the Synthesis of Linear Reversible Circuits",
+  "arxiv_id": "2201.06508",
   "authors": [
     "Timothée Goubault de Brugière",
     "Marc Baboulin",
@@ -9,158 +7,160 @@
     "Simon Martiel",
     "Cyril Allouche"
   ],
-  "year": "2022",
-  "arxiv_id": "2201.06508",
-  "summary": "Develops greedy binary Gaussian elimination and improved factorizations for linear reversible circuit synthesis.",
-  "source": {
-    "kind": "paper",
-    "url": "https://arxiv.org/pdf/2201.06508v1",
-    "version": "v1",
-    "sha256": "38eaaec0ffdba786c75a349e6635fecef99523207e6924f807bcd96b0866f6d4"
-  },
+  "cite_key": "GreedyCnot22",
   "claims": [
     {
+      "aspects": [
+        "math",
+        "circuit"
+      ],
       "id": "c001",
       "locator": "§3.1, Algorithm 1, Synthesis",
-      "statement": "On a unit lower triangular binary operator, GreedyGE adds the lower-numbered of the selected rows to the higher-numbered row, zeroing the entries where both have a one. Once elimination reaches the identity, the reversed CNOT word synthesizes the input.",
+      "statement": "On a unit lower triangular binary operator, GreedyGE adds the lower-numbered of the selected rows to the higher-numbered row, zeroing the entries where both have a one. Once elimination reaches the identity, the reversed CNOT word synthesizes the input."
+    },
+    {
       "aspects": [
         "math",
         "circuit"
-      ]
-    },
-    {
+      ],
       "id": "c002",
       "locator": "§§3.1–3.2, SelectRowOperation and Algorithm 2; §4",
-      "statement": "The longest-prefix greedy selectors guide elimination on triangular factors, and the tuned linear-algebraic factorization extends synthesis to general invertible binary operators.",
-      "aspects": [
-        "math",
-        "circuit"
-      ]
+      "statement": "The longest-prefix greedy selectors guide elimination on triangular factors, and the tuned linear-algebraic factorization extends synthesis to general invertible binary operators."
     },
     {
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ],
       "id": "c003",
       "locator": "§3.3, Eqs. (2)–(5)",
-      "statement": "Partitioning columns into positive-width blocks gives a worst-case bound on total CNOT count. The block operation estimate is then used to obtain the asymptotic O(n²/log n) scaling.",
+      "statement": "Partitioning columns into positive-width blocks gives a worst-case bound on total CNOT count. The block operation estimate is then used to obtain the asymptotic O(n²/log n) scaling."
+    },
+    {
       "aspects": [
         "asymptotic",
         "resource"
-      ]
-    },
-    {
+      ],
       "id": "c004",
       "locator": "§3.2 and numerical evaluation",
-      "statement": "The fast selector and tuned factorization are evaluated by classical synthesis time and resulting CNOT count over the paper's tested input families.",
-      "aspects": [
-        "asymptotic",
-        "resource"
-      ]
+      "statement": "The fast selector and tuned factorization are evaluated by classical synthesis time and resulting CNOT count over the paper's tested input families."
     }
   ],
-  "theorem_bindings": [
-    {
-      "fqn": "QatlibQuantumCircuits.GreedyCnot22.greedy_step",
-      "claims": [
-        "c001"
-      ],
-      "note": "Earlier-to-later row addition preserves unit lower triangular form and zeros every matching coefficient, including common ones."
-    },
-    {
-      "fqn": "QatlibQuantumCircuits.GreedyCnot22.reverse_synthesizes",
-      "claims": [
-        "c001"
-      ],
-      "note": "The reversed trace implements the initial operator whenever the forward trace reduces it to identity."
-    },
-    {
-      "fqn": "QatlibQuantumCircuits.GreedyCnot22.distinct_prefix_bound",
-      "claims": [
-        "c003"
-      ],
-      "note": "Proves the exact finite weighted row-operation sum for the distinct-prefix phase (and hence its 3·2^k bound). The count of duplicate-row steps and the synthesis recurrence remain open."
-    },
-    {
-      "fqn": "QatlibQuantumCircuits.GreedyCnot22.execute_reverse",
-      "claims": [
-        "c001"
-      ],
-      "note": "Given a trace reducing the binary input to the identity, its reversal implements the input on basis states. It is unitary, makes no queries and has one two-qubit gate per supplied instruction. This gives no selector or termination bound."
-    }
-  ],
-  "supplemental_results": [],
-  "errata": [],
-  "relations": [],
   "coverage_claims": {
-    "math": {
-      "rank": "C",
-      "target": "Selector correctness, triangular elimination and synthesis of invertible binary matrices.",
-      "boundary": "§3.1, Algorithm 1, Synthesis: Earlier-to-later row addition preserves unit lower triangular form and zeros every matching coefficient, including common ones. The reversed trace implements the initial operator whenever the forward trace reduces it to identity. §§3.1–3.2, SelectRowOperation and Algorithm 2; §4: The stated source obligation remains open. Given a trace reducing the binary input to the identity, its reversal implements the input on basis states. It is unitary, makes no queries and has one two-qubit gate per supplied instruction. This gives no selector or termination bound.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumCircuits.GreedyCnot22.execute_reverse",
-          "coverage": "partial_support",
-          "note": "Given a trace reducing the binary input to the identity, its reversal implements the input on basis states. It is unitary, makes no queries and has one two-qubit gate per supplied instruction. This gives no selector or termination bound."
-        },
-        {
-          "fqn": "QatlibQuantumCircuits.GreedyCnot22.greedy_step",
-          "coverage": "full",
-          "note": "Earlier-to-later row addition preserves unit lower triangular form and zeros every matching coefficient, including common ones."
-        },
-        {
-          "fqn": "QatlibQuantumCircuits.GreedyCnot22.reverse_synthesizes",
-          "coverage": "full",
-          "note": "The reversed trace implements the initial operator whenever the forward trace reduces it to identity."
-        }
-      ]
-    },
     "asymptotic": {
-      "rank": "C",
-      "target": "Asymptotic CNOT count and classical work of the synthesis procedures.",
       "boundary": "§3.3, Eqs. (2)–(5): Proves the exact finite weighted row-operation sum for the distinct-prefix phase (and hence its 3·2^k bound). The count of duplicate-row steps and the synthesis recurrence remain open. §3.2 and numerical evaluation: The stated source obligation remains open.",
       "covered_by": [
         {
-          "fqn": "QatlibQuantumCircuits.GreedyCnot22.distinct_prefix_bound",
           "coverage": "partial_support",
+          "fqn": "QatlibQuantumCircuits.GreedyCnot22.distinct_prefix_bound",
           "note": "Proves the exact finite weighted row-operation sum for the distinct-prefix phase (and hence its 3·2^k bound). The count of duplicate-row steps and the synthesis recurrence remain open."
         }
-      ]
+      ],
+      "rank": "C",
+      "target": "Asymptotic CNOT count and classical work of the synthesis procedures."
     },
     "circuit": {
-      "rank": "C",
-      "target": "Implementation by the reverse CNOT trace and synthesis of both triangular factors.",
       "boundary": "§3.1, Algorithm 1, Synthesis: Earlier-to-later row addition preserves unit lower triangular form and zeros every matching coefficient, including common ones. The reversed trace implements the initial operator whenever the forward trace reduces it to identity. §§3.1–3.2, SelectRowOperation and Algorithm 2; §4: The stated source obligation remains open. Given a trace reducing the binary input to the identity, its reversal implements the input on basis states. It is unitary, makes no queries and has one two-qubit gate per supplied instruction. This gives no selector or termination bound.",
       "covered_by": [
         {
-          "fqn": "QatlibQuantumCircuits.GreedyCnot22.execute_reverse",
           "coverage": "partial_support",
+          "fqn": "QatlibQuantumCircuits.GreedyCnot22.execute_reverse",
           "note": "Given a trace reducing the binary input to the identity, its reversal implements the input on basis states. It is unitary, makes no queries and has one two-qubit gate per supplied instruction. This gives no selector or termination bound."
         },
         {
-          "fqn": "QatlibQuantumCircuits.GreedyCnot22.greedy_step",
           "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.GreedyCnot22.greedy_step",
           "note": "Earlier-to-later row addition preserves unit lower triangular form and zeros every matching coefficient, including common ones."
         },
         {
-          "fqn": "QatlibQuantumCircuits.GreedyCnot22.reverse_synthesizes",
           "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.GreedyCnot22.reverse_synthesizes",
           "note": "The reversed trace implements the initial operator whenever the forward trace reduces it to identity."
         }
-      ]
+      ],
+      "rank": "C",
+      "target": "Implementation by the reverse CNOT trace and synthesis of both triangular factors."
+    },
+    "math": {
+      "boundary": "§3.1, Algorithm 1, Synthesis: Earlier-to-later row addition preserves unit lower triangular form and zeros every matching coefficient, including common ones. The reversed trace implements the initial operator whenever the forward trace reduces it to identity. §§3.1–3.2, SelectRowOperation and Algorithm 2; §4: The stated source obligation remains open. Given a trace reducing the binary input to the identity, its reversal implements the input on basis states. It is unitary, makes no queries and has one two-qubit gate per supplied instruction. This gives no selector or termination bound.",
+      "covered_by": [
+        {
+          "coverage": "partial_support",
+          "fqn": "QatlibQuantumCircuits.GreedyCnot22.execute_reverse",
+          "note": "Given a trace reducing the binary input to the identity, its reversal implements the input on basis states. It is unitary, makes no queries and has one two-qubit gate per supplied instruction. This gives no selector or termination bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.GreedyCnot22.greedy_step",
+          "note": "Earlier-to-later row addition preserves unit lower triangular form and zeros every matching coefficient, including common ones."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.GreedyCnot22.reverse_synthesizes",
+          "note": "The reversed trace implements the initial operator whenever the forward trace reduces it to identity."
+        }
+      ],
+      "rank": "C",
+      "target": "Selector correctness, triangular elimination and synthesis of invertible binary matrices."
     },
     "resource": {
-      "rank": "C",
-      "target": "Blockwise CNOT count bounds and empirical counts.",
       "boundary": "§3.3, Eqs. (2)–(5): Proves the exact finite weighted row-operation sum for the distinct-prefix phase (and hence its 3·2^k bound). The count of duplicate-row steps and the synthesis recurrence remain open. §3.2 and numerical evaluation: The stated source obligation remains open.",
       "covered_by": [
         {
-          "fqn": "QatlibQuantumCircuits.GreedyCnot22.distinct_prefix_bound",
           "coverage": "partial_support",
+          "fqn": "QatlibQuantumCircuits.GreedyCnot22.distinct_prefix_bound",
           "note": "Proves the exact finite weighted row-operation sum for the distinct-prefix phase (and hence its 3·2^k bound). The count of duplicate-row steps and the synthesis recurrence remain open."
         }
-      ]
+      ],
+      "rank": "C",
+      "target": "Blockwise CNOT count bounds and empirical counts."
     }
   },
   "coverage_review": {
-    "status": "reviewed",
-    "library_commit": "0fc05b705ccad906a8ded0b83b93961ad63be2b2"
-  }
+    "library_commit": "41b6d12a45ea5dd4594a2be8b73b7623fe454ddd",
+    "status": "reviewed"
+  },
+  "errata": [],
+  "id": "GreedyCnot22",
+  "relations": [],
+  "source": {
+    "kind": "paper",
+    "sha256": "38eaaec0ffdba786c75a349e6635fecef99523207e6924f807bcd96b0866f6d4",
+    "url": "https://arxiv.org/pdf/2201.06508v1",
+    "version": "v1"
+  },
+  "summary": "Develops greedy binary Gaussian elimination and improved factorizations for linear reversible circuit synthesis.",
+  "supplemental_results": [],
+  "theorem_bindings": [
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumCircuits.GreedyCnot22.greedy_step",
+      "note": "Earlier-to-later row addition preserves unit lower triangular form and zeros every matching coefficient, including common ones."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumCircuits.GreedyCnot22.reverse_synthesizes",
+      "note": "The reversed trace implements the initial operator whenever the forward trace reduces it to identity."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumCircuits.GreedyCnot22.distinct_prefix_bound",
+      "note": "Proves the exact finite weighted row-operation sum for the distinct-prefix phase (and hence its 3·2^k bound). The count of duplicate-row steps and the synthesis recurrence remain open."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumCircuits.GreedyCnot22.execute_reverse",
+      "note": "Given a trace reducing the binary input to the identity, its reversal implements the input on basis states. It is unitary, makes no queries and has one two-qubit gate per supplied instruction. This gives no selector or termination bound."
+    }
+  ],
+  "title": "Gaussian Elimination versus Greedy Methods for the Synthesis of Linear Reversible Circuits",
+  "year": "2022"
 }

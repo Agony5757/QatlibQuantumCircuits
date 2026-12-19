@@ -1,19 +1,4 @@
 {
-  "schema_version": 4,
-  "libraries": [
-    {
-      "repository": "quantum-atlas-ai/QatlibQuantumCircuits",
-      "namespace": "QatlibQuantumCircuits",
-      "commit": "248b3ac9662d12e220d176227f185c36202968d0",
-      "lean_toolchain": "leanprover/lean4:v4.35.0"
-    },
-    {
-      "commit": "4a3384dd3613871b84221339a872183e20db77c6",
-      "lean_toolchain": "leanprover/lean4:v4.35.0",
-      "namespace": "Qatlib",
-      "repository": "quantum-atlas-ai/qatlib"
-    }
-  ],
   "coverage_review_bases": [
     "0956f1569695c9adadc474e2ac1b5bcc41b780bd",
     "0ae9afdef24c4066f776192bf2fecfd6312feefd",
@@ -23,6 +8,7 @@
     "150819fb3be4773176a961438fcb05a1fc946cd0",
     "150c7a78d7415a74bfe5c9e7c2c16583e93666ef",
     "16bcc2d6319a409d075b5b00a041a631753b6f8e",
+    "248b3ac9662d12e220d176227f185c36202968d0",
     "261ebc915fe6b2043c8023ed88c42938a94202e9",
     "2b9f138b39c1c9cf73497c0b94355c7e413052c1",
     "30d4a6afdf5e6e1fdacf89ec0089a379cf9ce633",
@@ -32,6 +18,7 @@
     "4064c5aef0235f471590324b01d55c855e139501",
     "426a3a799db2c06553be3c9b7fbc30a528fd8d10",
     "42ce41a1a63b1e80260c4be7f3cf9cfc7dc2984b",
+    "4a3384dd3613871b84221339a872183e20db77c6",
     "5e0802cb3656c557f0447e1e46d9eb2a09e249c2",
     "5ef2d760ef77ececb475e136c6d1c46bc921a6a1",
     "604a8d1aa52c992cc13aacf7b40a0564cfa01d1b",
@@ -73,5 +60,20 @@
     "f87b553c3babacb7b8971efa3469d2d5b987072e",
     "fe493e338739baebf494dfc50b14049c4f6d7ec2"
   ],
-  "transition_sha256": "06d2f780eb95bbf349cc0239b68e9fd320329364970e5e5de0f3d64432d06eb4"
+  "libraries": [
+    {
+      "commit": "41b6d12a45ea5dd4594a2be8b73b7623fe454ddd",
+      "lean_toolchain": "leanprover/lean4:v4.35.0",
+      "namespace": "QatlibQuantumCircuits",
+      "repository": "quantum-atlas-ai/QatlibQuantumCircuits"
+    },
+    {
+      "commit": "579a30df106ce2ebc19f9b0518f511a37a57cbc2",
+      "lean_toolchain": "leanprover/lean4:v4.35.0",
+      "namespace": "Qatlib",
+      "repository": "quantum-atlas-ai/qatlib"
+    }
+  ],
+  "schema_version": 4,
+  "transition_sha256": "57f1ea61c39341096fa5f3f4dc4f873fe65d1837120b6c3dc9f7c6d1bbe926d2"
 }

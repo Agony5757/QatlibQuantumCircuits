@@ -1,7 +1,5 @@
 {
-  "id": "GraphCnot23",
-  "cite_key": "GraphCnot23",
-  "title": "Nearest neighbor synthesis of CNOT circuits on general quantum architectures",
+  "arxiv_id": "2310.00592",
   "authors": [
     "Xinyu Chen",
     "Mingqiang Zhu",
@@ -10,144 +8,146 @@
     "Shiguang Feng",
     "Pengcheng Zhu"
   ],
-  "year": "2025",
-  "arxiv_id": "2310.00592",
-  "summary": "Synthesizes nearest-neighbor CNOT circuits on connected coupling graphs using key-qubit mapping and noise-weighted elimination.",
-  "source": {
-    "kind": "paper",
-    "url": "https://arxiv.org/pdf/2310.00592v2",
-    "version": "v2",
-    "sha256": "9988a28b99de4b20892e8ecc67fe367427e4289258d3cc77972c4c6d5327d5ea"
-  },
+  "cite_key": "GraphCnot23",
   "claims": [
     {
+      "aspects": [
+        "math",
+        "circuit"
+      ],
       "id": "c001",
       "locator": "§II.C; §IV.B, Definition 3",
-      "statement": "Parity matrices over F₂ describe a CNOT circuit on basis labels. A CNOT adds its control row to its target row for a left multiplication, or its target column to its control column for a right multiplication. The two wires must be adjacent on the coupling graph.",
+      "statement": "Parity matrices over F₂ describe a CNOT circuit on basis labels. A CNOT adds its control row to its target row for a left multiplication, or its target column to its control column for a right multiplication. The two wires must be adjacent on the coupling graph."
+    },
+    {
       "aspects": [
         "math",
         "circuit"
-      ]
-    },
-    {
+      ],
       "id": "c002",
       "locator": "§III.B, Lemma 1 and Definition 1; Algorithm 1",
-      "statement": "The key-qubit mapping prioritizes deleting non-cut vertices, so the induced graph on the unprocessed physical qubits stays connected until the Hamiltonian-path phase.",
+      "statement": "The key-qubit mapping prioritizes deleting non-cut vertices, so the induced graph on the unprocessed physical qubits stays connected until the Hamiltonian-path phase."
+    },
+    {
       "aspects": [
         "math",
         "circuit"
-      ]
-    },
-    {
+      ],
       "id": "c003",
       "locator": "§IV.A–C, Algorithms 3–4",
-      "statement": "The target-aided row matching and Steiner-tree procedures reduce an invertible parity matrix with edge-constrained eliminations and recover a nearest-neighbor circuit.",
-      "aspects": [
-        "math",
-        "circuit"
-      ]
+      "statement": "The target-aided row matching and Steiner-tree procedures reduce an invertible parity matrix with edge-constrained eliminations and recover a nearest-neighbor circuit."
     },
     {
-      "id": "c004",
-      "locator": "§III.B, Eq. (1); §IV.C, Eq. (5)",
-      "statement": "The paper analyzes mapping and synthesis running time in the number of physical qubits. Equation (5) gives a worst-case O(n² n!) bound for Algorithm 4 in its row-matching cost model.",
       "aspects": [
         "asymptotic"
-      ]
+      ],
+      "id": "c004",
+      "locator": "§III.B, Eq. (1); §IV.C, Eq. (5)",
+      "statement": "The paper analyzes mapping and synthesis running time in the number of physical qubits. Equation (5) gives a worst-case O(n² n!) bound for Algorithm 4 in its row-matching cost model."
     },
     {
-      "id": "c005",
-      "locator": "§V, Tables I–II and numerical comparisons",
-      "statement": "The hardware benchmarks compare CNOT counts and device-specific execution fidelity and error rates across coupling graphs.",
       "aspects": [
         "resource"
-      ]
+      ],
+      "id": "c005",
+      "locator": "§V, Tables I–II and numerical comparisons",
+      "statement": "The hardware benchmarks compare CNOT counts and device-specific execution fidelity and error rates across coupling graphs."
     }
   ],
-  "theorem_bindings": [
-    {
-      "fqn": "QatlibQuantumCircuits.GraphCnot23.edge_cnot_elimination",
-      "claims": [
-        "c001"
-      ],
-      "note": "Both sides of the matrix update are proved for every square binary matrix and every legal oriented graph edge."
-    },
-    {
-      "fqn": "QatlibQuantumCircuits.GraphCnot23.two_key_qubits",
-      "claims": [
-        "c002"
-      ],
-      "note": "A finite connected coupling graph with at least two vertices has two distinct deletion choices preserving connectivity, via leaves of a spanning tree. The full mapping procedure is outside the proof."
-    },
-    {
-      "fqn": "QatlibQuantumCircuits.GraphCnot23.edge_execution",
-      "claims": [
-        "c001"
-      ],
-      "note": "A numbered oriented graph edge gives a valid row operation and the corresponding compiled basis action. The word has one two-qubit gate and no queries. Routing a full trace is still open."
-    }
-  ],
-  "supplemental_results": [],
-  "errata": [],
-  "relations": [],
   "coverage_claims": {
-    "math": {
-      "rank": "C",
-      "target": "Local XOR semantics, graph preservation and constrained elimination of an invertible parity matrix.",
-      "boundary": "§II.C; §IV.B, Definition 3: Both sides of the matrix update are proved for every square binary matrix and every legal oriented graph edge. §III.B, Lemma 1 and Definition 1; Algorithm 1: A finite connected coupling graph with at least two vertices has two distinct deletion choices preserving connectivity, via leaves of a spanning tree. The full mapping procedure is outside the proof. §IV.A–C, Algorithms 3–4: The stated source obligation remains open. A numbered oriented graph edge gives a valid row operation and the corresponding compiled basis action. The word has one two-qubit gate and no queries. Routing a full trace is still open.",
-      "covered_by": [
-        {
-          "fqn": "QatlibQuantumCircuits.GraphCnot23.edge_cnot_elimination",
-          "coverage": "full",
-          "note": "Both sides of the matrix update are proved for every square binary matrix and every legal oriented graph edge."
-        },
-        {
-          "fqn": "QatlibQuantumCircuits.GraphCnot23.edge_execution",
-          "coverage": "partial_support",
-          "note": "A numbered oriented graph edge gives a valid row operation and the corresponding compiled basis action. The word has one two-qubit gate and no queries. Routing a full trace is still open."
-        },
-        {
-          "fqn": "QatlibQuantumCircuits.GraphCnot23.two_key_qubits",
-          "coverage": "restricted",
-          "note": "A finite connected coupling graph with at least two vertices has two distinct deletion choices preserving connectivity, via leaves of a spanning tree. The full mapping procedure is outside the proof."
-        }
-      ]
-    },
     "asymptotic": {
+      "boundary": "§III.B, Eq. (1); §IV.C, Eq. (5): The stated source obligation remains open.",
       "rank": "D",
-      "target": "Mapping and synthesis running times in the source's operation model.",
-      "boundary": "§III.B, Eq. (1); §IV.C, Eq. (5): The stated source obligation remains open."
+      "target": "Mapping and synthesis running times in the source's operation model."
     },
     "circuit": {
-      "rank": "C",
-      "target": "Correct key-qubit placement and synthesis by graph-edge CNOTs.",
       "boundary": "§II.C; §IV.B, Definition 3: Both sides of the matrix update are proved for every square binary matrix and every legal oriented graph edge. §III.B, Lemma 1 and Definition 1; Algorithm 1: A finite connected coupling graph with at least two vertices has two distinct deletion choices preserving connectivity, via leaves of a spanning tree. The full mapping procedure is outside the proof. §IV.A–C, Algorithms 3–4: The stated source obligation remains open. A numbered oriented graph edge gives a valid row operation and the corresponding compiled basis action. The word has one two-qubit gate and no queries. Routing a full trace is still open.",
       "covered_by": [
         {
-          "fqn": "QatlibQuantumCircuits.GraphCnot23.edge_cnot_elimination",
           "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.edge_cnot_elimination",
           "note": "Both sides of the matrix update are proved for every square binary matrix and every legal oriented graph edge."
         },
         {
-          "fqn": "QatlibQuantumCircuits.GraphCnot23.edge_execution",
           "coverage": "partial_support",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.edge_execution",
           "note": "A numbered oriented graph edge gives a valid row operation and the corresponding compiled basis action. The word has one two-qubit gate and no queries. Routing a full trace is still open."
         },
         {
-          "fqn": "QatlibQuantumCircuits.GraphCnot23.two_key_qubits",
           "coverage": "restricted",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.two_key_qubits",
           "note": "A finite connected coupling graph with at least two vertices has two distinct deletion choices preserving connectivity, via leaves of a spanning tree. The full mapping procedure is outside the proof."
         }
-      ]
+      ],
+      "rank": "C",
+      "target": "Correct key-qubit placement and synthesis by graph-edge CNOTs."
+    },
+    "math": {
+      "boundary": "§II.C; §IV.B, Definition 3: Both sides of the matrix update are proved for every square binary matrix and every legal oriented graph edge. §III.B, Lemma 1 and Definition 1; Algorithm 1: A finite connected coupling graph with at least two vertices has two distinct deletion choices preserving connectivity, via leaves of a spanning tree. The full mapping procedure is outside the proof. §IV.A–C, Algorithms 3–4: The stated source obligation remains open. A numbered oriented graph edge gives a valid row operation and the corresponding compiled basis action. The word has one two-qubit gate and no queries. Routing a full trace is still open.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.edge_cnot_elimination",
+          "note": "Both sides of the matrix update are proved for every square binary matrix and every legal oriented graph edge."
+        },
+        {
+          "coverage": "partial_support",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.edge_execution",
+          "note": "A numbered oriented graph edge gives a valid row operation and the corresponding compiled basis action. The word has one two-qubit gate and no queries. Routing a full trace is still open."
+        },
+        {
+          "coverage": "restricted",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.two_key_qubits",
+          "note": "A finite connected coupling graph with at least two vertices has two distinct deletion choices preserving connectivity, via leaves of a spanning tree. The full mapping procedure is outside the proof."
+        }
+      ],
+      "rank": "C",
+      "target": "Local XOR semantics, graph preservation and constrained elimination of an invertible parity matrix."
     },
     "resource": {
+      "boundary": "§V, Tables I–II and numerical comparisons: The stated source obligation remains open.",
       "rank": "D",
-      "target": "CNOT counts and device-noise measures from the source benchmarks.",
-      "boundary": "§V, Tables I–II and numerical comparisons: The stated source obligation remains open."
+      "target": "CNOT counts and device-noise measures from the source benchmarks."
     }
   },
   "coverage_review": {
-    "status": "reviewed",
-    "library_commit": "0fc05b705ccad906a8ded0b83b93961ad63be2b2"
-  }
+    "library_commit": "41b6d12a45ea5dd4594a2be8b73b7623fe454ddd",
+    "status": "reviewed"
+  },
+  "errata": [],
+  "id": "GraphCnot23",
+  "relations": [],
+  "source": {
+    "kind": "paper",
+    "sha256": "9988a28b99de4b20892e8ecc67fe367427e4289258d3cc77972c4c6d5327d5ea",
+    "url": "https://arxiv.org/pdf/2310.00592v2",
+    "version": "v2"
+  },
+  "summary": "Synthesizes nearest-neighbor CNOT circuits on connected coupling graphs using key-qubit mapping and noise-weighted elimination.",
+  "supplemental_results": [],
+  "theorem_bindings": [
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.edge_cnot_elimination",
+      "note": "Both sides of the matrix update are proved for every square binary matrix and every legal oriented graph edge."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.two_key_qubits",
+      "note": "A finite connected coupling graph with at least two vertices has two distinct deletion choices preserving connectivity, via leaves of a spanning tree. The full mapping procedure is outside the proof."
+    },
+    {
+      "claims": [
+        "c001"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.edge_execution",
+      "note": "A numbered oriented graph edge gives a valid row operation and the corresponding compiled basis action. The word has one two-qubit gate and no queries. Routing a full trace is still open."
+    }
+  ],
+  "title": "Nearest neighbor synthesis of CNOT circuits on general quantum architectures",
+  "year": "2025"
 }
