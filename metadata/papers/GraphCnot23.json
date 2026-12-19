@@ -25,8 +25,8 @@
         "circuit"
       ],
       "id": "c002",
-      "locator": "§III.B, Lemma 1 and Definition 1; Algorithm 1",
-      "statement": "The key-qubit mapping prioritizes deleting non-cut vertices, so the induced graph on the unprocessed physical qubits stays connected until the Hamiltonian-path phase."
+      "locator": "§III.A, Lemma 1 and Definition 1, pp. 5–6; §III.B, key-qubit priority model",
+      "statement": "On a finite connected undirected coupling graph, repeatedly choosing a current non-cut vertex for the next logical wire keeps the remaining induced graph connected until a Hamiltonian path can be used for the rest of the order."
     },
     {
       "aspects": [
@@ -35,15 +35,15 @@
       ],
       "id": "c003",
       "locator": "§IV.A–C, Algorithms 3–4",
-      "statement": "The target-aided row matching and Steiner-tree procedures reduce an invertible parity matrix with edge-constrained eliminations and recover a nearest-neighbor circuit."
+      "statement": "Starting from an invertible parity matrix and the given coupling graph, Algorithm 4 uses target-aided row matching and Steiner trees to fix each pivot column and row by adjacent CNOTs, reducing the matrix to the identity and yielding a nearest-neighbor synthesis."
     },
     {
       "aspects": [
         "asymptotic"
       ],
       "id": "c004",
-      "locator": "§III.B, Eq. (1); §IV.C, Eq. (5)",
-      "statement": "The paper analyzes mapping and synthesis running time in the number of physical qubits. Equation (5) gives a worst-case O(n² n!) bound for Algorithm 4 in its row-matching cost model."
+      "locator": "§IV.B, p. 11, Eq. (5)",
+      "statement": "After the mapping, the n pivot iterations of Algorithm 4 cost O(n² n!) in the stated model of quadratic tree work, linear sweeps and O(n) work per tested row permutation."
     },
     {
       "aspects": [
@@ -52,69 +52,273 @@
       "id": "c005",
       "locator": "§V, Tables I–II and numerical comparisons",
       "statement": "The hardware benchmarks compare CNOT counts and device-specific execution fidelity and error rates across coupling graphs."
+    },
+    {
+      "aspects": [
+        "math",
+        "circuit"
+      ],
+      "id": "c006",
+      "locator": "§III.B, pp. 6–7, Algorithm 1, lines 2–24 and Algorithm 2, lines 2–4",
+      "statement": "For a connected n-vertex coupling graph, an empty initial map and the list of initial key vertices, KQPIM returns a complete one-to-one placement of all n logical wires."
+    },
+    {
+      "aspects": [
+        "math",
+        "circuit"
+      ],
+      "id": "c007",
+      "locator": "§IV.A, p. 8, Algorithm 3, lines 4–12",
+      "statement": "For an invertible matrix with earlier pivots isolated and the current column cleared to the i-th unit vector, the printed permutation search finds a list of distinct later rows whose XOR is the current row XOR the i-th unit vector."
+    },
+    {
+      "aspects": [
+        "math",
+        "asymptotic"
+      ],
+      "id": "c008",
+      "locator": "§IV.A, p. 8, Eq. (3) and the paragraph immediately below it",
+      "statement": "Enumerating all ordered selections without repetition from at most n rows gives fewer than 3 n! candidates. With linear work per generated and tested candidate, the search costs O(n · n!)."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "c009",
+      "locator": "§IV.A, pp. 7–8, Definition 2 and the linear-system argument",
+      "statement": "Once earlier rows and columns are unit vectors and column i is the i-th unit vector, invertibility over the binary field gives a unique subset of later rows with XOR equal to row i XOR the i-th unit row."
+    },
+    {
+      "aspects": [
+        "math"
+      ],
+      "id": "c010",
+      "locator": "§III.B, p. 5, initial placement search space",
+      "statement": "With n logical and n physical wires, there are at most n! bijective initial placements before or after restricting the search to key-qubit orders."
     }
   ],
   "coverage_claims": {
     "asymptotic": {
-      "boundary": "§III.B, Eq. (1); §IV.C, Eq. (5): The stated source obligation remains open.",
-      "rank": "D",
-      "target": "Mapping and synthesis running times in the source's operation model."
+      "boundary": "All ordered selections are counted before testing. A uniform pointwise estimate includes quadratic tree charges and linear sweeps for n stages. The number of charges is taken from the cost model. Concrete code for the tree and permutation routines, the initial mapping and bit-level row costs are outside the analysis.",
+      "covered_by": [
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.matching_cost",
+          "note": "At most n rows and c·n work per candidate give an explicit 3c·n·n! bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.rowCandidates_lt",
+          "note": "The sum of the numbers of embeddings at all lengths from zero to m is strictly below 3m!."
+        },
+        {
+          "coverage": "partial_support",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.synthesis_cost",
+          "note": "For all n and row counts mᵢ ≤ n, summing the stated charges gives at most (a+b+3c)n²n!. This does not derive charges from an implementation of the pseudocode."
+        }
+      ],
+      "rank": "B",
+      "target": "The work bounds of Eqs. (3) and (5) in the row-operation model."
     },
     "circuit": {
-      "boundary": "§II.C; §IV.B, Definition 3: Both sides of the matrix update are proved for every square binary matrix and every legal oriented graph edge. §III.B, Lemma 1 and Definition 1; Algorithm 1: A finite connected coupling graph with at least two vertices has two distinct deletion choices preserving connectivity, via leaves of a spanning tree. The full mapping procedure is outside the proof. §IV.A–C, Algorithms 3–4: The stated source obligation remains open. A numbered oriented graph edge gives a valid row operation and the corresponding compiled basis action. The word has one two-qubit gate and no queries. Routing a full trace is still open.",
+      "boundary": "The edge semantics and key-qubit invariant are complete. Active-column sweeps support the synthesis argument. The three findings obstruct a literal correctness claim for the pseudocode. The corrected synthesis in s002 gives exact basis and arbitrary-amplitude semantics.",
       "covered_by": [
         {
           "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.KeyOrder.correct",
+          "note": "For every sequence of current non-cut choices followed by a Hamiltonian path, the order covers the active set once and preserves preconnectivity at every suffix."
+        },
+        {
+          "coverage": "partial_support",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.clear_column",
+          "note": "A nonzero active column can be cleared to the pivot through adjacent gates."
+        },
+        {
+          "coverage": "full",
           "fqn": "QatlibQuantumCircuits.GraphCnot23.edge_cnot_elimination",
-          "note": "Both sides of the matrix update are proved for every square binary matrix and every legal oriented graph edge."
+          "note": "Over the binary field both left and right updates follow with the stated wire order."
         },
         {
           "coverage": "partial_support",
           "fqn": "QatlibQuantumCircuits.GraphCnot23.edge_execution",
-          "note": "A numbered oriented graph edge gives a valid row operation and the corresponding compiled basis action. The word has one two-qubit gate and no queries. Routing a full trace is still open."
+          "note": "A numbered physical edge compiles to a CNOT implementing the row action."
         },
         {
-          "coverage": "restricted",
+          "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.path_suffix",
+          "note": "Every suffix of a chain induces a preconnected graph."
+        },
+        {
+          "coverage": "partial_support",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.peel_key",
+          "note": "One removable non-root vertex has an active neighbour."
+        },
+        {
+          "coverage": "partial_support",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.sweep_to_root",
+          "note": "A legal root sweep uses at most two adjacent gates per other active vertex. This covers the column primitive only."
+        },
+        {
+          "coverage": "partial_support",
           "fqn": "QatlibQuantumCircuits.GraphCnot23.two_key_qubits",
-          "note": "A finite connected coupling graph with at least two vertices has two distinct deletion choices preserving connectivity, via leaves of a spanning tree. The full mapping procedure is outside the proof."
+          "note": "A nontrivial current connected graph always offers two distinct safe removals."
         }
       ],
       "rank": "C",
-      "target": "Correct key-qubit placement and synthesis by graph-edge CNOTs."
+      "target": "Implementing binary maps on connected undirected hardware with edge CNOTs."
     },
     "math": {
-      "boundary": "§II.C; §IV.B, Definition 3: Both sides of the matrix update are proved for every square binary matrix and every legal oriented graph edge. §III.B, Lemma 1 and Definition 1; Algorithm 1: A finite connected coupling graph with at least two vertices has two distinct deletion choices preserving connectivity, via leaves of a spanning tree. The full mapping procedure is outside the proof. §IV.A–C, Algorithms 3–4: The stated source obligation remains open. A numbered oriented graph edge gives a valid row operation and the corresponding compiled basis action. The word has one two-qubit gate and no queries. Routing a full trace is still open.",
+      "boundary": "The key-qubit invariant and path finish, row-system uniqueness and both combinatorial bounds are proved in full. A column can be cleared along active edges. The initialization, search-length and tree-name counterexamples prevent a proof of the algorithms as printed. The full repaired construction is separate.",
       "covered_by": [
         {
           "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.KeyOrder.correct",
+          "note": "For every sequence of current non-cut choices followed by a Hamiltonian path, the order covers the active set once and preserves preconnectivity at every suffix."
+        },
+        {
+          "coverage": "partial_support",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.clear_column",
+          "note": "A nonzero active column can be cleared to the pivot through adjacent gates."
+        },
+        {
+          "coverage": "full",
           "fqn": "QatlibQuantumCircuits.GraphCnot23.edge_cnot_elimination",
-          "note": "Both sides of the matrix update are proved for every square binary matrix and every legal oriented graph edge."
+          "note": "Over the binary field both left and right updates follow with the stated wire order."
         },
         {
           "coverage": "partial_support",
           "fqn": "QatlibQuantumCircuits.GraphCnot23.edge_execution",
-          "note": "A numbered oriented graph edge gives a valid row operation and the corresponding compiled basis action. The word has one two-qubit gate and no queries. Routing a full trace is still open."
+          "note": "A numbered physical edge compiles to a CNOT implementing the row action."
         },
         {
-          "coverage": "restricted",
+          "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.matching_cost",
+          "note": "At most n rows and c·n work per candidate give an explicit 3c·n·n! bound."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.path_suffix",
+          "note": "Every suffix of a chain induces a preconnected graph."
+        },
+        {
+          "coverage": "partial_support",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.peel_key",
+          "note": "One removable non-root vertex has an active neighbour."
+        },
+        {
+          "coverage": "generalization",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.placement_bound",
+          "note": "Any finite collection of admissible bijections has cardinality at most n! for an arbitrary numbered vertex type."
+        },
+        {
+          "coverage": "full",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.rowCandidates_lt",
+          "note": "The sum of the numbers of embeddings at all lengths from zero to m is strictly below 3m!."
+        },
+        {
+          "coverage": "partial_support",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.sweep_to_root",
+          "note": "A legal root sweep uses at most two adjacent gates per other active vertex. This covers the column primitive only."
+        },
+        {
+          "coverage": "generalization",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.target_rows_unique",
+          "note": "The inverse determines a unique matching subset for any finite active set and any ordering of the unprocessed vertices."
+        },
+        {
+          "coverage": "partial_support",
           "fqn": "QatlibQuantumCircuits.GraphCnot23.two_key_qubits",
-          "note": "A finite connected coupling graph with at least two vertices has two distinct deletion choices preserving connectivity, via leaves of a spanning tree. The full mapping procedure is outside the proof."
+          "note": "A nontrivial current connected graph always offers two distinct safe removals."
         }
       ],
       "rank": "C",
-      "target": "Local XOR semantics, graph preservation and constrained elimination of an invertible parity matrix."
+      "target": "Binary parity semantics, connected elimination orders, row matching, placement and permutation counts."
     },
     "resource": {
-      "boundary": "§V, Tables I–II and numerical comparisons: The stated source obligation remains open.",
+      "boundary": "These are empirical reports, retained as an open historical item. No measurements have been reproduced. The independent worst-case gate bound in s002 makes no prediction about device noise.",
       "rank": "D",
-      "target": "CNOT counts and device-noise measures from the source benchmarks."
+      "target": "Device-specific CNOT counts, error rates and fidelity in the benchmark tables."
     }
   },
   "coverage_review": {
-    "library_commit": "41b6d12a45ea5dd4594a2be8b73b7623fe454ddd",
+    "library_commit": "55878db2da8efaf8baba8824cf1dde86026994b3",
     "status": "reviewed"
   },
-  "errata": [],
+  "errata": [
+    {
+      "assessment": {
+        "basis": "Take the star with centre 0 and leaves 1, 2, 3. It is connected and has no Hamiltonian path. Start with an empty map and choose key 1 first. In the initialization branch line 12 deletes 1 without writing any pair to the map. The remaining graph has path 2–0–3, so line 17 skips the assignment. Even granting a recursive return, lines 3–8 then assign only the three surviving vertices. If the empty list and null are distinct sentinels, the initialization branch may instead be unreachable from Algorithm 2. The witness concerns the branch taken for an empty map. Recording every removal, including the first, gives the corrected policy in s001. Connectivity itself is preserved.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c006"
+      ],
+      "classification": "counterexample",
+      "id": "e001",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumCircuits/Papers/GraphCnot23/PrintedSearch.lean",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.missing_initial_assignment"
+        }
+      ],
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2310.00592v2#page=6"
+        ],
+        "locator": "§III.B, Algorithm 1, lines 3–12 and 17–24, invoked from Algorithm 2, lines 2–4"
+      },
+      "summary": "On a four-vertex star the first deletion can leave a complete path but no assignment for the deleted leaf."
+    },
+    {
+      "assessment": {
+        "basis": "Use the 4×4 identity with the last row added to the third. The first two pivots are isolated and the third column already equals its unit column. In zero-based indexing the target at 2 is row 3 alone. Invertibility excludes every distinct-row selection of size at least two, even if the pivot is allowed. Line 7 starts at 2, or at 3 under one-based indexing. Neither search tests a singleton. Start at length zero and use only still available non-pivot rows. The all-length upper bound in Eq. (3) remains valid.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c007",
+        "c003"
+      ],
+      "classification": "counterexample",
+      "id": "e002",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumCircuits/Papers/GraphCnot23/PrintedSearch.lean",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.missing_short_match"
+        }
+      ],
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2310.00592v2#page=8"
+        ],
+        "locator": "§IV.A, Algorithm 3, lines 4–12, and Algorithm 4, line 20"
+      },
+      "summary": "Starting the permutation lengths at the pivot index can skip the unique matching set, even with a nontrivial pivot row."
+    },
+    {
+      "assessment": {
+        "basis": "Take two adjacent wires and the invertible matrix with rows (1,1) and (0,1). At the first pivot the column has only its root, so the minimum column tree is a singleton. Even with a correct matching oracle, neither row traversal on T can use any gate between distinct wires. Row 0 remains (1,1) when vertex 0 is removed. The prose on p. 11 calls for a fresh tree joining the pivot and auxiliary rows. Both traversals need this new tree and parent operations must exclude its root. This finding concerns the printed tree name and gives no evidence about the software used in §V.",
+        "status": "confirmed"
+      },
+      "claims": [
+        "c003"
+      ],
+      "classification": "counterexample",
+      "id": "e003",
+      "lean_evidence": [
+        {
+          "file": "QatlibQuantumCircuits/Papers/GraphCnot23/PrintedSearch.lean",
+          "fqn": "QatlibQuantumCircuits.GraphCnot23.stale_column_tree"
+        }
+      ],
+      "source": {
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2310.00592v2#page=10"
+        ],
+        "locator": "§IV.B, Algorithm 4, lines 6–7 and 20–35, compared with the row-tree description on p. 11"
+      },
+      "summary": "The printed row traversals use the column tree T even after a different row support has been selected."
+    }
+  ],
   "id": "GraphCnot23",
   "relations": [],
   "source": {
@@ -123,8 +327,45 @@
     "url": "https://arxiv.org/pdf/2310.00592v2",
     "version": "v2"
   },
-  "summary": "Synthesizes nearest-neighbor CNOT circuits on connected coupling graphs using key-qubit mapping and noise-weighted elimination.",
-  "supplemental_results": [],
+  "summary": "Nearest-neighbour elimination on a connected coupling graph. We verify the connected suffix invariant, uniqueness of matching rows and the factorial search estimate. An independent construction gives a unitary circuit with at most 2n(n−1) adjacent CNOTs. Three counterexamples concern the printed pseudocode.",
+  "supplemental_results": [
+    {
+      "aspects": [
+        "math",
+        "circuit"
+      ],
+      "basis": {
+        "locator": "§III.B, Algorithm 1",
+        "note": "Record one pair for every deletion before recursion."
+      },
+      "id": "s001",
+      "scope": "An existence and invariant proof for the corrected placement policy. There is no guarantee of optimizing the tabu score or device fidelity.",
+      "statement": "A corrected key-qubit policy records and deletes each chosen vertex together, recalculates the active graph and finishes with a Hamiltonian path. It yields a bijective order for every finite connected graph."
+    },
+    {
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "basis": {
+        "locator": "§IV.A–B, Algorithms 3–4",
+        "note": "Use the unique matching set, allow a different tree on the second sweep, and reverse the elimination word for synthesis."
+      },
+      "id": "s002",
+      "scope": "The construction uses the active graph for a column sweep followed by a dual sweep on the matching coefficients. It works even with a zero diagonal entry. The exact gate counts and the basis and amplitude actions apply to the same word. This does not verify the literal loops of Algorithm 4, a minimum-noise tree optimizer or the empirical comparisons.",
+      "statement": "For every invertible binary map on a finite connected undirected architecture there is a layer-by-layer elimination. The reversed trace implements the map with at most 2n(n−1) adjacent CNOTs, no auxiliary wires and no queries."
+    },
+    {
+      "aspects": [
+        "math",
+        "circuit"
+      ],
+      "id": "s003",
+      "scope": "The witnesses concern pseudocode in v2. They do not supply positive correctness evidence for a failed branch.",
+      "statement": "Small connected architectures and invertible matrices witness the three defects in the printed procedures."
+    }
+  ],
   "theorem_bindings": [
     {
       "claims": [
@@ -138,14 +379,246 @@
         "c002"
       ],
       "fqn": "QatlibQuantumCircuits.GraphCnot23.two_key_qubits",
-      "note": "A finite connected coupling graph with at least two vertices has two distinct deletion choices preserving connectivity, via leaves of a spanning tree. The full mapping procedure is outside the proof."
+      "note": "Leaves of a spanning tree supply two distinct non-cut vertices when there are at least two vertices."
     },
     {
       "claims": [
         "c001"
       ],
       "fqn": "QatlibQuantumCircuits.GraphCnot23.edge_execution",
-      "note": "A numbered oriented graph edge gives a valid row operation and the corresponding compiled basis action. The word has one two-qubit gate and no queries. Routing a full trace is still open."
+      "note": "One adjacent gate after relabelling realizes one row XOR on a compiled register, with one two-wire gate and no queries."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.peel_key",
+      "note": "A key vertex distinct from a prescribed root has an active neighbour and\ncan be removed without disconnecting the remaining vertices."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.path_suffix",
+      "note": "Every suffix of a path is still connected in the induced coupling graph."
+    },
+    {
+      "claims": [
+        "c002"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.KeyOrder.correct",
+      "note": "All choices allowed by the policy give a bijective order. Every remaining\ninduced graph, including every Hamiltonian suffix, stays preconnected."
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.key_order_exists",
+      "note": "A key can always be chosen until a Hamiltonian suffix exists. The\nwell-founded measure is the number of unassigned physical vertices.",
+      "supplemental": "s001"
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.clear_column",
+      "note": "Clear a column by an active edge word, starting even with a zero diagonal.\nInvertibility supplies a nonzero column and earlier pivots exclude inactive rows."
+    },
+    {
+      "claims": [
+        "c003"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.sweep_to_root",
+      "note": "For any connected active graph, clear a nonzero supported column down\nto the prescribed pivot using at most two gates per removed vertex. If the\npivot is already set, the trace never targets it."
+    },
+    {
+      "claims": [
+        "c010"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.placement_bound",
+      "note": "Restricting a bijective initial placement to any set of admissible orders\nleaves at most n! choices, also when there are no wires."
+    },
+    {
+      "claims": [
+        "c008"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.rowCandidates_succ",
+      "note": "A nonempty selection starts with any one row, then uses remaining rows only."
+    },
+    {
+      "claims": [
+        "c008"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.rowCandidates_lt",
+      "note": "The strict uniform bound on ordered row selections includes m = 0 and m = 1."
+    },
+    {
+      "claims": [
+        "c008"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.matching_cost",
+      "note": "With at most n available rows, c·n work per permutation costs at most\n3c·n·n! in total, including the cost of generating the permutations."
+    },
+    {
+      "claims": [
+        "c004"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.synthesis_cost",
+      "note": "Bound all n pivot costs even when different pivots have different row counts.\nThe constants a, b and c price quadratic tree work, linear sweeps, and a single\nlinear-time permutation test respectively. Initial mapping is charged separately."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.UnitColumn.mul_right",
+      "note": "A cleared column of the right factor selects a column of the left factor."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.UnitColumn.inverse",
+      "note": "A unit column is fixed by inversion."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.select_rows",
+      "note": "Left multiplication by an indicator computes the XOR of the chosen rows."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.inverse_pivot",
+      "note": "The inverse row is supported on the active block and contains the pivot."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.row_sum_injective",
+      "note": "Invertibility makes every XOR of a subset of rows unique."
+    },
+    {
+      "claims": [
+        "c009"
+      ],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.target_rows_unique",
+      "note": "Definition 2 holds for a unique subset of the remaining rows. The empty\nsubset is allowed when the pivot row is already a unit vector."
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.missing_initial_assignment",
+      "note": "In the four-wire star, deleting leaf 1 without recording it makes the\nnext Hamiltonian finish cover only three wires. There was no Hamiltonian\npath before this deletion.",
+      "supplemental": "s003"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.missing_short_match",
+      "note": "At pivot 2 of four zero-based rows, the only matching selection is\nthe singleton {3}. Searching distinct-row permutations of length at least\nthe pivot index skips it, even if the pivot itself is admitted as a candidate.",
+      "supplemental": "s003"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.stale_column_tree",
+      "note": "A cleared column can have a singleton tree even when the pivot row needs\na second vertex. Reusing this tree for both row sweeps in Algorithm 4 cannot\nchange the pivot row, even on a fully connected pair of wires.",
+      "supplemental": "s003"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.OnEdges.mono",
+      "note": "A trace in a smaller active set is valid in the larger set as well.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.OnEdges.append",
+      "note": "Concatenation preserves the coupling restriction.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.OnEdges.reverse",
+      "note": "Each CNOT is its own inverse on the same physical edge.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.OnEdges.dual",
+      "note": "The dual word uses the same active undirected edges.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.word_unit",
+      "note": "The reversal supplies a two-sided inverse for the entire elimination trace.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.OnEdges.bit_fixed",
+      "note": "A wire outside the active set retains its bit.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.column_of_no_control",
+      "note": "Gates not controlled by the pivot preserve its unit column, even when\nsome of them change the pivot row.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.OnEdges.preserve",
+      "note": "No active gate can change the already isolated rows or columns.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.dual_parity",
+      "note": "Taking the transpose of the inverse maps column elimination to row selection.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.route_row",
+      "note": "Route a prescribed XOR to the pivot row without using the pivot as\na control. The coefficient vector contains the pivot itself.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.clear_row",
+      "note": "Use exactly the matching-row coefficients. The selected row is cleared,\nand the column processed in the first sweep remains a unit column.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.isolate_pivot",
+      "note": "One complete layer of the repaired elimination uses at most four gates per\nother active wire. The remaining submatrix can be processed independently.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.eliminate_order",
+      "note": "Any order with connected suffixes supports a complete adjacent elimination\nof an invertible active block, including a prescribed Hamiltonian finish.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.Elimination.correct",
+      "note": "The trace is a legal elimination word with an explicit quadratic CNOT bound.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.graph_synthesis",
+      "note": "A connected undirected architecture and an invertible input suffice.\nBoth the order and the gate sequence are constructed. Reversing the latter\nsynthesizes the input matrix, using at most 2n(n−1) adjacent CNOTs.",
+      "supplemental": "s002"
+    },
+    {
+      "claims": [],
+      "fqn": "QatlibQuantumCircuits.GraphCnot23.execute_synthesis",
+      "note": "Every invertible n-wire binary map is implemented on a connected\nundirected device with no queries and at most 2n(n−1) adjacent CNOTs.\nThe exact amplitude action uses the inverse permutation of the labels.",
+      "supplemental": "s002"
     }
   ],
   "title": "Nearest neighbor synthesis of CNOT circuits on general quantum architectures",

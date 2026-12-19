@@ -20508,6 +20508,220 @@
     "statement": "theorem commute_disjoint_roles : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] (g h : QatlibQuantumCircuits.BinaryCircuit.Cnot I),\n  g.control ≠ h.target → h.control ≠ g.target → g.parity * h.parity = h.parity * g.parity",
     "statement_sha256": "2b95a2bf7872f941ad3096559bb94cb1f1d6e5530019c7396e36f54890312b6a"
   },
+  "QatlibQuantumCircuits.GraphCnot23.Elimination.correct": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/Elimination.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.Elimination",
+    "note": "The trace is a legal elimination word with an explicit quadratic CNOT bound.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem correct : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} {l : List V} {M : Matrix V V (ZMod 2)}\n  {gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)},\n  QatlibQuantumCircuits.GraphCnot23.Elimination G l M gs →\n    QatlibQuantumCircuits.GraphCnot23.OnEdges G l.toFinset gs ∧\n      QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * M = 1 ∧ gs.length ≤ 2 * l.length * (l.length - 1)",
+    "statement_sha256": "a2a2de17e5804b5f870b03c1371b9c7a93d84e5d80ac1f36dcdf4fe5e9fcccb0"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.KeyOrder.correct": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/KeyOrder.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.KeyOrder",
+    "note": "All choices allowed by the policy give a bijective order. Every remaining\ninduced graph, including every Hamiltonian suffix, stays preconnected.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem correct : ∀ {V : Type u_1} [inst : DecidableEq V] {G : SimpleGraph V} {s : Finset V} {l : List V},\n  QatlibQuantumCircuits.GraphCnot23.KeyOrder G s l →\n    QatlibQuantumCircuits.GraphCnot23.Linked G s →\n      l.Nodup ∧ l.toFinset = s ∧ ∀ (k : ℕ), QatlibQuantumCircuits.GraphCnot23.Linked G (List.drop k l).toFinset",
+    "statement_sha256": "92a49b7311c7a3127cbe6caa912979d6bf68578fc5516ca9c82f890d745f4530"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.OnEdges.append": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/EdgeWords.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.EdgeWords",
+    "note": "Concatenation preserves the coupling restriction.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem append : ∀ {V : Type u_1} {G : SimpleGraph V} {s : Finset V} {gs hs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)},\n  QatlibQuantumCircuits.GraphCnot23.OnEdges G s gs →\n    QatlibQuantumCircuits.GraphCnot23.OnEdges G s hs → QatlibQuantumCircuits.GraphCnot23.OnEdges G s (gs ++ hs)",
+    "statement_sha256": "5c8b977754bd11adc6ea9c81593b34cc7df98ddee838b9ad9f7c2a7819218360"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.OnEdges.bit_fixed": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/EdgeWords.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.EdgeWords",
+    "note": "A wire outside the active set retains its bit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem bit_fixed : ∀ {V : Type u_1} {G : SimpleGraph V} {s : Finset V} {gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)}\n  [inst : Fintype V] [inst_1 : DecidableEq V],\n  QatlibQuantumCircuits.GraphCnot23.OnEdges G s gs →\n    ∀ {j : V}, j ∉ s → ∀ (x : V → ZMod 2), (QatlibQuantumCircuits.BinaryCircuit.circuitParity gs).mulVec x j = x j",
+    "statement_sha256": "02c4086fb0dd66bec30855195d9986b8e955962af4484a212ec645b45f533680"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.OnEdges.dual": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/EdgeWords.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.EdgeWords",
+    "note": "The dual word uses the same active undirected edges.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem dual : ∀ {V : Type u_1} {G : SimpleGraph V} {s : Finset V} {gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)},\n  QatlibQuantumCircuits.GraphCnot23.OnEdges G s gs →\n    QatlibQuantumCircuits.GraphCnot23.OnEdges G s (List.map QatlibQuantumCircuits.GraphCnot23.dual gs)",
+    "statement_sha256": "82afeca51dafedf03f1c9f9641a42413401383fb2cc5b50c51a5e066f2cb5969"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.OnEdges.mono": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/EdgeWords.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.EdgeWords",
+    "note": "A trace in a smaller active set is valid in the larger set as well.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem mono : ∀ {V : Type u_1} {G : SimpleGraph V} {s t : Finset V} {gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)},\n  QatlibQuantumCircuits.GraphCnot23.OnEdges G s gs → s ⊆ t → QatlibQuantumCircuits.GraphCnot23.OnEdges G t gs",
+    "statement_sha256": "4f5886ed5240658093a9b62e418728e1d74485d4db073ece543bd4c789f6476f"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.OnEdges.preserve": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/EdgeWords.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.EdgeWords",
+    "note": "No active gate can change the already isolated rows or columns.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem preserve : ∀ {V : Type u_1} {G : SimpleGraph V} {s : Finset V} {gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)}\n  [inst : Fintype V] [inst_1 : DecidableEq V],\n  QatlibQuantumCircuits.GraphCnot23.OnEdges G s gs →\n    ∀ {M : Matrix V V (ZMod 2)},\n      QatlibQuantumCircuits.GraphCnot23.Isolated M s →\n        QatlibQuantumCircuits.GraphCnot23.Isolated (QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * M) s",
+    "statement_sha256": "1ef81f6cfda9eee94f302f77e3dab9d09bd4089141ff8effc877d52f4a6de3d1"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.OnEdges.reverse": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/EdgeWords.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.EdgeWords",
+    "note": "Each CNOT is its own inverse on the same physical edge.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem reverse : ∀ {V : Type u_1} {G : SimpleGraph V} {s : Finset V} {gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)},\n  QatlibQuantumCircuits.GraphCnot23.OnEdges G s gs → QatlibQuantumCircuits.GraphCnot23.OnEdges G s gs.reverse",
+    "statement_sha256": "2b250fd29319647b73c4fda604e37da9a426eb6d1c7ccdfde606076295d8855e"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.UnitColumn.inverse": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/TargetRows.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.TargetRows",
+    "note": "A unit column is fixed by inversion.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem inverse : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {M N : Matrix V V (ZMod 2)} {i : V},\n  QatlibQuantumCircuits.GraphCnot23.UnitColumn M i → N * M = 1 → QatlibQuantumCircuits.GraphCnot23.UnitColumn N i",
+    "statement_sha256": "d444ff4867458754b5d53980c72d7dac1ae2f50f0fa3436494f17c344b4f0d43"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.UnitColumn.mul_right": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/TargetRows.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.TargetRows",
+    "note": "A cleared column of the right factor selects a column of the left factor.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem mul_right : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {M : Matrix V V (ZMod 2)} {i : V},\n  QatlibQuantumCircuits.GraphCnot23.UnitColumn M i → ∀ (A : Matrix V V (ZMod 2)) (j : V), (A * M) j i = A j i",
+    "statement_sha256": "a47e98f4a3d3762f87c2cf925bd85d671844ade59758ee8912a8bfca08302326"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.clear_column": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/Pivot.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.Pivot",
+    "note": "Clear a column by an active edge word, starting even with a zero diagonal.\nInvertibility supplies a nonzero column and earlier pivots exclude inactive rows.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem clear_column : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} {s : Finset V} {i : V},\n  QatlibQuantumCircuits.GraphCnot23.Linked G s →\n    i ∈ s →\n      ∀ {M : Matrix V V (ZMod 2)},\n        IsUnit M →\n          QatlibQuantumCircuits.GraphCnot23.Isolated M s →\n            ∃ gs,\n              QatlibQuantumCircuits.GraphCnot23.OnEdges G s gs ∧\n                gs.length ≤ 2 * (s.card - 1) ∧\n                  QatlibQuantumCircuits.GraphCnot23.UnitColumn\n                    (QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * M) i",
+    "statement_sha256": "24b921e9b2a99581411f60d26598a7fb434cfbe35f7d18f6f31900fa66f2d95d"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.clear_row": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/Pivot.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.Pivot",
+    "note": "Use exactly the matching-row coefficients. The selected row is cleared,\nand the column processed in the first sweep remains a unit column.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem clear_row : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} {s : Finset V} {i : V},\n  QatlibQuantumCircuits.GraphCnot23.Linked G s →\n    i ∈ s →\n      ∀ {M : Matrix V V (ZMod 2)},\n        IsUnit M →\n          QatlibQuantumCircuits.GraphCnot23.Isolated M s →\n            QatlibQuantumCircuits.GraphCnot23.UnitColumn M i →\n              ∃ ws,\n                QatlibQuantumCircuits.GraphCnot23.OnEdges G s ws ∧\n                  ws.length ≤ 2 * (s.card - 1) ∧\n                    (QatlibQuantumCircuits.BinaryCircuit.circuitParity ws * M) i = 1 i ∧\n                      QatlibQuantumCircuits.GraphCnot23.UnitColumn\n                        (QatlibQuantumCircuits.BinaryCircuit.circuitParity ws * M) i",
+    "statement_sha256": "0c221c7c43bf784e8b9f7e65929b4992d171b6ba96bc60cba6be11fa0d803eee"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.column_of_no_control": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/EdgeWords.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.EdgeWords",
+    "note": "Gates not controlled by the pivot preserve its unit column, even when\nsome of them change the pivot row.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem column_of_no_control : ∀ {V : Type u_1} {gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)} [inst : Fintype V] [inst_1 : DecidableEq V]\n  {i : V},\n  (∀ g ∈ gs, g.control ≠ i) →\n    QatlibQuantumCircuits.GraphCnot23.UnitColumn (QatlibQuantumCircuits.BinaryCircuit.circuitParity gs) i",
+    "statement_sha256": "5f7c25b40da6bf6db9ad064c3baaa6b383c5ea8f3966a98aefb903537f64458c"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.dual_parity": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/EdgeWords.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.EdgeWords",
+    "note": "Taking the transpose of the inverse maps column elimination to row selection.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem dual_parity : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (l : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)),\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity (List.map QatlibQuantumCircuits.GraphCnot23.dual l) =\n    (QatlibQuantumCircuits.BinaryCircuit.circuitParity l.reverse).transpose",
+    "statement_sha256": "1048e36b49182fc8a027376a7ba3d31c1c73b42dbbca73de06b47a53ed2b8d12"
+  },
   "QatlibQuantumCircuits.GraphCnot23.edge_cnot_elimination": {
     "file": "QatlibQuantumCircuits/Papers/GraphCnot23/KeyQubits.lean",
     "module": "QatlibQuantumCircuits.Papers.GraphCnot23.KeyQubits",
@@ -20540,6 +20754,333 @@
     "statement": "theorem edge_execution : ∀ {V : Type u_1} {n : ℕ} {G : SimpleGraph V} {a b : V} (e : V ≃ Fin n) (edge : G.Adj a b)\n  (A : Matrix (Fin n) (Fin n) (ZMod 2)) (r : Qatlib.Foundations.PureStateMath.Reg n),\n  have g := QatlibQuantumCircuits.GraphCnot23.edgeGate e edge;\n  have B := A.updateRow (e b) (A (e b) + A (e a));\n  have gs := [g];\n  QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * A = B ∧\n    Qatlib.Foundations.QueryWordCore.Circuit.Run 1 (QatlibQuantumCircuits.BinaryCircuit.compile gs)\n          (Qatlib.Foundations.PureStateMath.Ket\n            (QatlibQuantumCircuits.BinaryCircuit.decode (A.mulVec (QatlibQuantumCircuits.BinaryCircuit.encode r)))) =\n        Qatlib.Foundations.PureStateMath.Ket\n          (QatlibQuantumCircuits.BinaryCircuit.decode (B.mulVec (QatlibQuantumCircuits.BinaryCircuit.encode r))) ∧\n      Qatlib.Foundations.QueryWordCore.Circuit.QueryCount (QatlibQuantumCircuits.BinaryCircuit.compile gs) = 0 ∧\n        Qatlib.Foundations.QueryWordCore.Circuit.GateCount (QatlibQuantumCircuits.BinaryCircuit.compile gs) = 1 ∧\n          Qatlib.Concepts.CostModels.Reflection.count Qatlib.Concepts.CostModels.Reflection.pair\n              (QatlibQuantumCircuits.BinaryCircuit.gates gs) =\n            1",
     "statement_sha256": "71732b124e626522fbb7fd2b8cdcaa8b342be16157f3412d26e218dc4d540741"
   },
+  "QatlibQuantumCircuits.GraphCnot23.eliminate_order": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/Elimination.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.Elimination",
+    "note": "Any order with connected suffixes supports a complete adjacent elimination\nof an invertible active block, including a prescribed Hamiltonian finish.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem eliminate_order : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} {l : List V},\n  l.Nodup →\n    (∀ (k : ℕ), QatlibQuantumCircuits.GraphCnot23.Linked G (List.drop k l).toFinset) →\n      ∀ {M : Matrix V V (ZMod 2)},\n        IsUnit M →\n          QatlibQuantumCircuits.GraphCnot23.Isolated M l.toFinset →\n            ∃ gs, QatlibQuantumCircuits.GraphCnot23.Elimination G l M gs",
+    "statement_sha256": "5348492f85ba31bf893893b4cc2fc15a2cd228c373887279363ef107f47e7712"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.execute_synthesis": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/CompiledSynthesis.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.CompiledSynthesis",
+    "note": "Every invertible n-wire binary map is implemented on a connected\nundirected device with no queries and at most 2n(n−1) adjacent CNOTs.\nThe exact amplitude action uses the inverse permutation of the labels.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem execute_synthesis : ∀ {n : ℕ} {G : SimpleGraph (Fin n)},\n  G.Preconnected →\n    ∀ (M : Matrix (Fin n) (Fin n) (ZMod 2)) (inv : IsUnit M),\n      ∃ ws,\n        QatlibQuantumCircuits.GraphCnot23.OnEdges G Finset.univ ws ∧\n          QatlibQuantumCircuits.BinaryCircuit.circuitParity ws = M ∧\n            (∀ (r : Qatlib.Foundations.PureStateMath.Reg n),\n                Qatlib.Foundations.QueryWordCore.Circuit.Run 1 (QatlibQuantumCircuits.BinaryCircuit.compile ws)\n                    (Qatlib.Foundations.PureStateMath.Ket r) =\n                  Qatlib.Foundations.PureStateMath.Ket\n                    (QatlibQuantumCircuits.BinaryCircuit.decode\n                      (M.mulVec (QatlibQuantumCircuits.BinaryCircuit.encode r)))) ∧\n              (∀ (ψ : Qatlib.Foundations.PureStateMath.QState (Qatlib.Foundations.PureStateMath.Reg n))\n                  (r : Qatlib.Foundations.PureStateMath.Reg n),\n                  Qatlib.Foundations.QueryWordCore.Circuit.Run 1 (QatlibQuantumCircuits.BinaryCircuit.compile ws) ψ r =\n                    ψ\n                      (QatlibQuantumCircuits.BinaryCircuit.decode\n                        ((↑inv.unit⁻¹).mulVec (QatlibQuantumCircuits.BinaryCircuit.encode r)))) ∧\n                Qatlib.Foundations.QueryWordCore.Circuit.IsUnitaryCircuit\n                    (QatlibQuantumCircuits.BinaryCircuit.compile ws) ∧\n                  Qatlib.Foundations.QueryWordCore.Circuit.QueryCount (QatlibQuantumCircuits.BinaryCircuit.compile ws) =\n                      0 ∧\n                    Qatlib.Foundations.QueryWordCore.Circuit.GateCount\n                          (QatlibQuantumCircuits.BinaryCircuit.compile ws) =\n                        ws.length ∧\n                      Qatlib.Concepts.CostModels.Reflection.count Qatlib.Concepts.CostModels.Reflection.pair\n                            (QatlibQuantumCircuits.BinaryCircuit.gates ws) =\n                          ws.length ∧\n                        ws.length ≤ 2 * n * (n - 1)",
+    "statement_sha256": "162965b5ce2da61e1ed73b1e93c0e7dd256982abb3a60f7c74c63ded251b28cb"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.graph_synthesis": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/Elimination.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.Elimination",
+    "note": "A connected undirected architecture and an invertible input suffice.\nBoth the order and the gate sequence are constructed. Reversing the latter\nsynthesizes the input matrix, using at most 2n(n−1) adjacent CNOTs.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem graph_synthesis : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V},\n  G.Preconnected →\n    ∀ (M : Matrix V V (ZMod 2)),\n      IsUnit M →\n        ∃ l gs,\n          QatlibQuantumCircuits.GraphCnot23.KeyOrder G Finset.univ l ∧\n            QatlibQuantumCircuits.GraphCnot23.Elimination G l M gs ∧\n              QatlibQuantumCircuits.GraphCnot23.OnEdges G Finset.univ gs.reverse ∧\n                QatlibQuantumCircuits.BinaryCircuit.circuitParity gs.reverse = M ∧\n                  gs.length ≤ 2 * Fintype.card V * (Fintype.card V - 1)",
+    "statement_sha256": "765f942f4bd9d090eebea7cd81ffd708c27677a74b2591e7907ce157c54f5f38"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.inverse_pivot": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/TargetRows.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.TargetRows",
+    "note": "The inverse row is supported on the active block and contains the pivot.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem inverse_pivot : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {s : Finset V} {i : V} {M N : Matrix V V (ZMod 2)},\n  N * M = 1 →\n    QatlibQuantumCircuits.GraphCnot23.Isolated M s →\n      i ∈ s → QatlibQuantumCircuits.GraphCnot23.UnitColumn M i → N i i = 1 ∧ ∀ j ∉ s, N i j = 0",
+    "statement_sha256": "3956b69c3ca7fd685b85e3c5e54ba8ee776f44841c6547d713e821562725b7c0"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.isolate_pivot": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/Pivot.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.Pivot",
+    "note": "One complete layer of the repaired elimination uses at most four gates per\nother active wire. The remaining submatrix can be processed independently.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem isolate_pivot : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} {s : Finset V} {i : V},\n  QatlibQuantumCircuits.GraphCnot23.Linked G s →\n    i ∈ s →\n      ∀ {M : Matrix V V (ZMod 2)},\n        IsUnit M →\n          QatlibQuantumCircuits.GraphCnot23.Isolated M s →\n            ∃ gs,\n              QatlibQuantumCircuits.GraphCnot23.OnEdges G s gs ∧\n                gs.length ≤ 4 * (s.card - 1) ∧\n                  QatlibQuantumCircuits.GraphCnot23.Isolated (QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * M)\n                    (s.erase i)",
+    "statement_sha256": "e02ee53484f15e15043a3d982ff8a092f8d7e8af4ab19299e78915a6d50b0866"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.key_order_exists": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/KeyOrder.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.KeyOrder",
+    "note": "A key can always be chosen until a Hamiltonian suffix exists. The\nwell-founded measure is the number of unassigned physical vertices.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem key_order_exists : ∀ {V : Type u_1} [inst : DecidableEq V] {G : SimpleGraph V} {s : Finset V},\n  QatlibQuantumCircuits.GraphCnot23.Linked G s → ∃ l, QatlibQuantumCircuits.GraphCnot23.KeyOrder G s l",
+    "statement_sha256": "8ea6bdfef0b477d8595ac50c8678eb455b6565c46360f1391ca0cb7a63dc26d2"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.matching_cost": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/SearchCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.SearchCost",
+    "note": "With at most n available rows, c·n work per permutation costs at most\n3c·n·n! in total, including the cost of generating the permutations.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem matching_cost : ∀ {m n : ℕ}, m ≤ n → ∀ (c : ℕ), QatlibQuantumCircuits.GraphCnot23.rowCandidates m * (c * n) ≤ 3 * c * n * n.factorial",
+    "statement_sha256": "ea946cdfdc225e3062652e9e39836e6034556bde1a009c5e559e39075066304f"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.missing_initial_assignment": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/PrintedSearch.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.PrintedSearch",
+    "note": "In the four-wire star, deleting leaf 1 without recording it makes the\nnext Hamiltonian finish cover only three wires. There was no Hamiltonian\npath before this deletion.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem missing_initial_assignment : have G := SimpleGraph.fromRel fun x x_1 => x = 0;\nhave all := Finset.univ;\nG.Connected ∧\n  (¬∃ l, QatlibQuantumCircuits.GraphCnot23.PathOrder G all l) ∧\n    QatlibQuantumCircuits.GraphCnot23.Linked G (all.erase 1) ∧\n      QatlibQuantumCircuits.GraphCnot23.PathOrder G (all.erase 1) [2, 0, 3] ∧\n        ∀ (l : List (Fin 4)), QatlibQuantumCircuits.GraphCnot23.PathOrder G (all.erase 1) l → 1 ∉ l ∧ l.length = 3",
+    "statement_sha256": "7fe9bbd86bc143af87be9c93a25ffd6513330ae98b2880450e3a7fd6bbedc75b"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.missing_short_match": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/PrintedSearch.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.PrintedSearch",
+    "note": "At pivot 2 of four zero-based rows, the only matching selection is\nthe singleton {3}. Searching distinct-row permutations of length at least\nthe pivot index skips it, even if the pivot itself is admitted as a candidate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem missing_short_match : ∃ M,\n  IsUnit M ∧\n    QatlibQuantumCircuits.GraphCnot23.Isolated M {2, 3} ∧\n      QatlibQuantumCircuits.GraphCnot23.UnitColumn M 2 ∧\n        M 3 = M 2 + 1 2 ∧ ∀ (S : Finset (Fin 4)), 2 ≤ S.card → ∑ j ∈ S, M j ≠ M 2 + 1 2",
+    "statement_sha256": "065baf6cf32422a96a758b05d3133fcb22b68f9a2a8e99c4f375d94be085786e"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.path_suffix": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/KeyOrder.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.KeyOrder",
+    "note": "Every suffix of a path is still connected in the induced coupling graph.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem path_suffix : ∀ {V : Type u_1} [inst : DecidableEq V] {G : SimpleGraph V} {l : List V},\n  List.IsChain G.Adj l → ∀ (k : ℕ), QatlibQuantumCircuits.GraphCnot23.Linked G (List.drop k l).toFinset",
+    "statement_sha256": "58ce67a37227e53efdfa91f072c1ceb0b5d27c1742d888616eff41dd2c4abe0c"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.peel_key": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/KeyOrder.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.KeyOrder",
+    "note": "A key vertex distinct from a prescribed root has an active neighbour and\ncan be removed without disconnecting the remaining vertices.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem peel_key : ∀ {V : Type u_1} [inst : DecidableEq V] {G : SimpleGraph V} {s : Finset V},\n  QatlibQuantumCircuits.GraphCnot23.Linked G s →\n    ∀ (root : V),\n      1 < s.card →\n        ∃ v ∈ s, v ≠ root ∧ QatlibQuantumCircuits.GraphCnot23.Linked G (s.erase v) ∧ ∃ p ∈ s.erase v, G.Adj v p",
+    "statement_sha256": "1890628df289a40d892b629d8541695516394f7540baf4a242bdf4a53bcd9422"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.placement_bound": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/SearchCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.SearchCost",
+    "note": "Restricting a bijective initial placement to any set of admissible orders\nleaves at most n! choices, also when there are no wires.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c010"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem placement_bound : ∀ {V : Type u_1} [Fintype V] [DecidableEq V] {n : ℕ} (numbering : V ≃ Fin n) (orders : Finset (Fin n ≃ V)),\n  orders.card ≤ n.factorial",
+    "statement_sha256": "e13f3cf453defc8310dd5ae3f1357200113f84f63d75ff490bb40baa3b1c3aba"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.route_row": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/Pivot.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.Pivot",
+    "note": "Route a prescribed XOR to the pivot row without using the pivot as\na control. The coefficient vector contains the pivot itself.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem route_row : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} {s : Finset V} {i : V},\n  QatlibQuantumCircuits.GraphCnot23.Linked G s →\n    ∀ {y : V → ZMod 2},\n      y i = 1 →\n        (∀ j ∉ s, y j = 0) →\n          ∃ ws,\n            QatlibQuantumCircuits.GraphCnot23.OnEdges G s ws ∧\n              ws.length ≤ 2 * (s.card - 1) ∧\n                QatlibQuantumCircuits.BinaryCircuit.circuitParity ws i = y ∧\n                  QatlibQuantumCircuits.GraphCnot23.UnitColumn (QatlibQuantumCircuits.BinaryCircuit.circuitParity ws) i",
+    "statement_sha256": "3840783bfb098ccac05d433c32ee79e6a14dfe7a26683004457f8be63325ae99"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.rowCandidates_lt": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/SearchCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.SearchCost",
+    "note": "The strict uniform bound on ordered row selections includes m = 0 and m = 1.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem rowCandidates_lt : ∀ (m : ℕ), QatlibQuantumCircuits.GraphCnot23.rowCandidates m < 3 * m.factorial",
+    "statement_sha256": "4f7d57f1e273b2fde10ad73000861e13955750c766a63d57031076ec8272bd09"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.rowCandidates_succ": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/SearchCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.SearchCost",
+    "note": "A nonempty selection starts with any one row, then uses remaining rows only.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem rowCandidates_succ : ∀ (m : ℕ),\n  QatlibQuantumCircuits.GraphCnot23.rowCandidates (m + 1) =\n    (m + 1) * QatlibQuantumCircuits.GraphCnot23.rowCandidates m + 1",
+    "statement_sha256": "29b9147d80341272ca0ed042a417c3265c2bdf9a603761e09adadfd5f8a33ccd"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.row_sum_injective": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/TargetRows.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.TargetRows",
+    "note": "Invertibility makes every XOR of a subset of rows unique.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem row_sum_injective : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {M : Matrix V V (ZMod 2)},\n  IsUnit M → Function.Injective fun S => ∑ j ∈ S, M j",
+    "statement_sha256": "ff38d04fb1b776baa342c4ec2c3f4f23c7bd4bd332bca23dc35d4dfe9403a658"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.select_rows": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/TargetRows.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.TargetRows",
+    "note": "Left multiplication by an indicator computes the XOR of the chosen rows.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem select_rows : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (rows : Finset V) (M : Matrix V V (ZMod 2)),\n  Matrix.vecMul (QatlibQuantumCircuits.GraphCnot23.selector rows) M = ∑ j ∈ rows, M j",
+    "statement_sha256": "7b433652b132ac7fd8688d27473d0a7687013c92e450dd74a7c32e387f80761b"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.stale_column_tree": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/PrintedSearch.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.PrintedSearch",
+    "note": "A cleared column can have a singleton tree even when the pivot row needs\na second vertex. Reusing this tree for both row sweeps in Algorithm 4 cannot\nchange the pivot row, even on a fully connected pair of wires.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem stale_column_tree : ∃ M,\n  IsUnit M ∧\n    QatlibQuantumCircuits.GraphCnot23.UnitColumn M 0 ∧\n      M 1 = M 0 + 1 0 ∧\n        ∀ (gs : List (QatlibQuantumCircuits.BinaryCircuit.Cnot (Fin 2))),\n          QatlibQuantumCircuits.GraphCnot23.OnEdges ⊤ {0} gs →\n            (QatlibQuantumCircuits.BinaryCircuit.circuitParity gs * M) 0 ≠ 1 0",
+    "statement_sha256": "ebd196a640f36300edc5dc569365d0253c509270b21c064d860d4e5cefff51c1"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.sweep_to_root": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/TreeSweep.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.TreeSweep",
+    "note": "For any connected active graph, clear a nonzero supported column down\nto the prescribed pivot using at most two gates per removed vertex. If the\npivot is already set, the trace never targets it.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem sweep_to_root : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} {s : Finset V} {r : V},\n  QatlibQuantumCircuits.GraphCnot23.Linked G s →\n    r ∈ s →\n      ∀ (x : V → ZMod 2),\n        x ≠ 0 →\n          (∀ j ∉ s, x j = 0) →\n            ∃ gs,\n              QatlibQuantumCircuits.GraphCnot23.OnEdges G s gs ∧\n                gs.length ≤ 2 * (s.card - 1) ∧\n                  (QatlibQuantumCircuits.BinaryCircuit.circuitParity gs).mulVec x = Pi.single r 1 ∧\n                    (x r = 1 → ∀ g ∈ gs, g.target ≠ r)",
+    "statement_sha256": "51f3d393b267083686994ccd9b481c4917240152812328639e322b81d5c3f3f0"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.synthesis_cost": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/SearchCost.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.SearchCost",
+    "note": "Bound all n pivot costs even when different pivots have different row counts.\nThe constants a, b and c price quadratic tree work, linear sweeps, and a single\nlinear-time permutation test respectively. Initial mapping is charged separately.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem synthesis_cost : ∀ {n : ℕ} (rows : Fin n → ℕ),\n  (∀ (i : Fin n), rows i ≤ n) →\n    ∀ (a b c : ℕ),\n      ∑ i, (a * n ^ 2 + b * n + QatlibQuantumCircuits.GraphCnot23.rowCandidates (rows i) * (c * n)) ≤\n        (a + b + 3 * c) * n ^ 2 * n.factorial",
+    "statement_sha256": "ef94047fc4ba34ba05abf8dc4277ff07d666f2fb1ee8b603f9405946fe9e740d"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.target_rows_unique": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/TargetRows.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.TargetRows",
+    "note": "Definition 2 holds for a unique subset of the remaining rows. The empty\nsubset is allowed when the pivot row is already a unit vector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GraphCnot23"
+      }
+    ],
+    "statement": "theorem target_rows_unique : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {s : Finset V} {i : V} {M : Matrix V V (ZMod 2)},\n  IsUnit M →\n    QatlibQuantumCircuits.GraphCnot23.Isolated M s →\n      i ∈ s → QatlibQuantumCircuits.GraphCnot23.UnitColumn M i → ∃! S, S ⊆ s.erase i ∧ ∑ j ∈ S, M j = M i + 1 i",
+    "statement_sha256": "102c8e2407fe3776daaac913e793bd060b9d5dfbd44ac13cbafef86165cb39d8"
+  },
   "QatlibQuantumCircuits.GraphCnot23.two_key_qubits": {
     "file": "QatlibQuantumCircuits/Papers/GraphCnot23/KeyQubits.lean",
     "module": "QatlibQuantumCircuits.Papers.GraphCnot23.KeyQubits",
@@ -20555,6 +21096,21 @@
     ],
     "statement": "theorem two_key_qubits : ∀ {V : Type u_1} [Finite V] [Nontrivial V] {G : SimpleGraph V},\n  G.Connected → ∃ u v, u ≠ v ∧ (SimpleGraph.induce {u}ᶜ G).Connected ∧ (SimpleGraph.induce {v}ᶜ G).Connected",
     "statement_sha256": "9b062ced71e4d8aa54827108f6c6716f12a9cb55add7295307cb00085999d14f"
+  },
+  "QatlibQuantumCircuits.GraphCnot23.word_unit": {
+    "file": "QatlibQuantumCircuits/Papers/GraphCnot23/EdgeWords.lean",
+    "module": "QatlibQuantumCircuits.Papers.GraphCnot23.EdgeWords",
+    "note": "The reversal supplies a two-sided inverse for the entire elimination trace.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GraphCnot23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem word_unit : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (l : List (QatlibQuantumCircuits.BinaryCircuit.Cnot V)),\n  IsUnit (QatlibQuantumCircuits.BinaryCircuit.circuitParity l)",
+    "statement_sha256": "d5c4c416d39c6e44a1956c86a2ec3c4ae261217b8dd6940254979ce9e797b594"
   },
   "QatlibQuantumCircuits.GraphCode24.character_sum_zero": {
     "file": "QatlibQuantumCircuits/Papers/GraphCode24/CodewordOrthogonality.lean",
