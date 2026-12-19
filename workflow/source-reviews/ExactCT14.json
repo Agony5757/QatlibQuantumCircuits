@@ -1,83 +1,510 @@
 {
   "paper_id": "ExactCT14",
   "source_sha256": "53312525eaa384e9dcdae0efb1ebecfc33d696ea2b15f3189063019c60385958",
-  "library_commit": "76b83aa321f28eda585e4745b3acb811c9b3978f",
-  "consumer": "verification/Batch01Consumer.lean",
+  "library_commit": "fffc108c3d06cbb1b31bd185d3dc7bdc31108826",
   "source_version": "1408.6202v1",
   "dimensions": {
     "math": {
-      "target": "Cyclotomic Hadamard denominator reduction and the full dimension-at-most-four decomposition.",
-      "boundary": "§3.3, Lemma 5 and Corollary 3: Proves both integral δ-divisible quotients for a pair from the cyclotomic relation. The least exponent of the whole matrix is outside the statement. §3.4, Lemmas 8–9; §3.8, Theorem 1: The stated source obligation remains open.",
+      "target": "Cyclotomic arithmetic, parity, the bottom two exponents, all support patterns and the bounded factorization over the four-dimensional range.",
+      "boundary": "The scalars are actual complex numbers in the integral phase span with dyadic denominators. Ordinary and quadratic conjugation are distinguished. The binary identities use only low precision. All support cases are covered, with two orientations of case (ii).",
       "claims": {
         "c001": {
-          "core": true,
-          "extent": "restricted",
+          "core": false,
+          "extent": "full",
           "evidence": {
-            "QatlibQuantumCircuits.ExactCT14.hadamard_reduction": {
-              "coverage": "restricted",
-              "note": "Proves both integral δ-divisible quotients for a pair from the cyclotomic relation. The least exponent of the whole matrix is outside the statement."
+            "QatlibQuantumCircuits.ExactCT14.matched_three": {
+              "coverage": "full",
+              "note": "At precision three, both normalized outputs have integral quotients by δ in the actual subring."
+            },
+            "QatlibQuantumCircuits.ExactCT14.lower_rows": {
+              "coverage": "generalization",
+              "note": "The exact two-level matrix preserves a common exponent and lowers both selected rows at every positive exponent."
             }
           }
         },
         "c002": {
           "core": true,
-          "extent": "open",
-          "evidence": {}
-        }
-      }
-    },
-    "circuit": {
-      "target": "Two-level Hadamard action and exact Clifford+T realization.",
-      "boundary": "§3.3, Lemma 5 and Corollary 3: Proves both integral δ-divisible quotients for a pair from the cyclotomic relation. The least exponent of the whole matrix is outside the statement. §3.4, Lemmas 8–9; §3.8, Theorem 1: The stated source obligation remains open. §4.1–4.2: The stated source obligation remains open.",
-      "claims": {
-        "c001": {
-          "core": true,
-          "extent": "restricted",
+          "extent": "full",
           "evidence": {
-            "QatlibQuantumCircuits.ExactCT14.hadamard_reduction": {
-              "coverage": "restricted",
-              "note": "Proves both integral δ-divisible quotients for a pair from the cyclotomic relation. The least exponent of the whole matrix is outside the statement."
+            "QatlibQuantumCircuits.ExactCT14.elementary_synthesis": {
+              "coverage": "generalization",
+              "note": "At any common exponent the positive product has length at most 20k + 8d. The adjoint argument retains the reduction constants."
+            },
+            "QatlibQuantumCircuits.ExactCT14.dyadic_synthesis": {
+              "coverage": "full",
+              "note": "A common exponent, its minimum and the bounded product are obtained from the dyadic entries alone."
             }
           }
         },
-        "c002": {
-          "core": true,
-          "extent": "open",
-          "evidence": {}
+        "c005": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.overlap_even": {
+              "coverage": "generalization",
+              "note": "The intersection sum vanishes in the binary field for all row pairs at any positive common exponent."
+            },
+            "QatlibQuantumCircuits.ExactCT14.weights_even": {
+              "coverage": "generalization",
+              "note": "Every row and column has even weight at any positive common exponent."
+            }
+          }
         },
-        "c003": {
+        "c006": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.scalar_no_one": {
+              "coverage": "equivalent",
+              "note": "At candidate least exponent one write δx = p. The second embedding sends x to p.other/(1−ω). Under the two normalized bounds x is already integral."
+            },
+            "QatlibQuantumCircuits.ExactCT14.Coeff.small_divisible": {
+              "coverage": "full",
+              "note": "The ordinary and second squared numerator bounds force even mass and divisibility by δ."
+            }
+          }
+        },
+        "c007": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.one_implies_zero": {
+              "coverage": "generalization",
+              "note": "The mass and cross sums in every cleared row bound both embeddings of each numerator, so exponent zero is admissible."
+            },
+            "QatlibQuantumCircuits.ExactCT14.LeastExp.ne_one": {
+              "coverage": "full",
+              "note": "For a unitary the least exponent cannot be one."
+            }
+          }
+        },
+        "c008": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.matched_two": {
+              "coverage": "full",
+              "note": "The sum and difference of a matched pair can both be divided by the positive square root without leaving the integral subring."
+            },
+            "QatlibQuantumCircuits.ExactCT14.keep_rows": {
+              "coverage": "generalization",
+              "note": "The two-level matrix preserves any admissible common exponent when the two cleared rows match modulo δ²."
+            }
+          }
+        },
+        "c009": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.phase_pair": {
+              "coverage": "full",
+              "note": "Powers summing to zero modulo δ³ have equal exponents modulo four and conversely."
+            },
+            "QatlibQuantumCircuits.ExactCT14.phase_four_pattern": {
+              "coverage": "full",
+              "note": "The four-term zero sum forces the stated three alternatives after choosing a possible partner for the first term."
+            }
+          }
+        },
+        "c010": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.integral_row": {
+              "coverage": "generalization",
+              "note": "In any finite dimension exactly one entry in each row survives, with exponent below eight."
+            },
+            "QatlibQuantumCircuits.ExactCT14.integral_column": {
+              "coverage": "generalization",
+              "note": "The same theorem applied to the transpose gives the columns."
+            },
+            "QatlibQuantumCircuits.ExactCT14.base_reduction": {
+              "coverage": "generalization",
+              "note": "A positive phase and exchange word of length at most 8d reduces every integral unitary to identity."
+            }
+          }
+        },
+        "c011": {
           "core": true,
-          "extent": "open",
-          "evidence": {}
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.Four.decrease": {
+              "coverage": "partial_support",
+              "note": "Each nonzero orthogonal residue admits a valid active row or column move with strictly decreasing height."
+            },
+            "QatlibQuantumCircuits.ExactCT14.Four.clear_level": {
+              "coverage": "generalization",
+              "note": "At most five phase and Hadamard stages suffice at any common exponent k ≥ 2."
+            },
+            "QatlibQuantumCircuits.ExactCT14.bounded_step": {
+              "coverage": "full",
+              "note": "Left and right products with combined length at most twenty give a strictly smaller least exponent for every d ≤ 4."
+            }
+          }
+        },
+        "c012": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.Four.unitary_shapes": {
+              "coverage": "full",
+              "note": "The padded nonzero residue has one of the five shapes up to row and column permutations and transpose."
+            },
+            "QatlibQuantumCircuits.ExactCT14.Four.unitary_small": {
+              "coverage": "generalization",
+              "note": "At dimension strictly less than four an unused row and column force the top-left block after permutation."
+            }
+          }
         }
       }
     },
     "asymptotic": {
-      "target": "Linear gate scaling in the least δ-exponent.",
-      "boundary": "§4.3: The stated source obligation remains open.",
+      "target": "Linear gate count in the least δ-exponent, or in the common square-root denominator of the abstract, at fixed width at most two.",
+      "boundary": "The physical word has at most 1300k + 520·2ⁿ gates, hence at most 3380k for k ≥ 1. The alternate input convention has bound 2600h + 520·2ⁿ. These constants are explicit upper bounds. The extension to variable n is left as future work in §5.",
       "claims": {
         "c004": {
           "core": true,
-          "extent": "open",
-          "evidence": {}
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.gate_bound": {
+              "coverage": "generalization",
+              "note": "For any common exponent the compiled Qatlib gate count is at most 1300k + 520·2ⁿ. The same word has zero queries."
+            },
+            "QatlibQuantumCircuits.ExactCT14.linear_cost": {
+              "coverage": "full",
+              "note": "For n ≤ 2 and k ≥ 1 the bound is 3380k, uniformly over inputs of least exponent k."
+            },
+            "QatlibQuantumCircuits.ExactCT14.abstract_cost": {
+              "coverage": "full",
+              "note": "Numerators a+b√2+i(c+d√2) over (√2)^h give a physical count at most 2600h + 520·2ⁿ."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "target": "Positive elementary matrix products and a Clifford+T implementation of the full operator on zero, one or two data wires.",
+      "boundary": "Complex matrix order is reversed on translation to chronological Qatlib instructions. Each physical letter is H, S, T or CNOT with distinct control and target. The equality holds on all clean inputs with no global-phase quotient.",
+      "claims": {
+        "c001": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.matched_three": {
+              "coverage": "full",
+              "note": "At precision three, both normalized outputs have integral quotients by δ in the actual subring."
+            },
+            "QatlibQuantumCircuits.ExactCT14.lower_rows": {
+              "coverage": "generalization",
+              "note": "The exact two-level matrix preserves a common exponent and lowers both selected rows at every positive exponent."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.elementary_synthesis": {
+              "coverage": "generalization",
+              "note": "At any common exponent the positive product has length at most 20k + 8d. The adjoint argument retains the reduction constants."
+            },
+            "QatlibQuantumCircuits.ExactCT14.dyadic_synthesis": {
+              "coverage": "full",
+              "note": "A common exponent, its minimum and the bounded product are obtained from the dyadic entries alone."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.exact_clifford_t": {
+              "coverage": "full",
+              "note": "Given dyadic entries and unitarity, the same physical word implements the operator on all data amplitudes and returns its one auxiliary bit to zero."
+            },
+            "QatlibQuantumCircuits.ExactCT14.CT.Prim.mark_clean": {
+              "coverage": "partial_support",
+              "note": "The phase on the mark is uncomputed with its relative phase cancelled on the two branches."
+            },
+            "QatlibQuantumCircuits.ExactCT14.CT.cnot_slice": {
+              "coverage": "partial_support",
+              "note": "The controlled primitive acts exactly as the Qatlib Boolean CNOT."
+            },
+            "QatlibQuantumCircuits.ExactCT14.CT.pair_realizes": {
+              "coverage": "partial_support",
+              "note": "Conjugation by one data CNOT on each side suffices for a two-level exchange or Hadamard with either orientation."
+            }
+          }
+        },
+        "c008": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.matched_two": {
+              "coverage": "full",
+              "note": "The sum and difference of a matched pair can both be divided by the positive square root without leaving the integral subring."
+            },
+            "QatlibQuantumCircuits.ExactCT14.keep_rows": {
+              "coverage": "generalization",
+              "note": "The two-level matrix preserves any admissible common exponent when the two cleared rows match modulo δ²."
+            }
+          }
+        },
+        "c010": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.integral_row": {
+              "coverage": "generalization",
+              "note": "In any finite dimension exactly one entry in each row survives, with exponent below eight."
+            },
+            "QatlibQuantumCircuits.ExactCT14.integral_column": {
+              "coverage": "generalization",
+              "note": "The same theorem applied to the transpose gives the columns."
+            },
+            "QatlibQuantumCircuits.ExactCT14.base_reduction": {
+              "coverage": "generalization",
+              "note": "A positive phase and exchange word of length at most 8d reduces every integral unitary to identity."
+            }
+          }
+        },
+        "c011": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.Four.decrease": {
+              "coverage": "partial_support",
+              "note": "Each nonzero orthogonal residue admits a valid active row or column move with strictly decreasing height."
+            },
+            "QatlibQuantumCircuits.ExactCT14.Four.clear_level": {
+              "coverage": "generalization",
+              "note": "At most five phase and Hadamard stages suffice at any common exponent k ≥ 2."
+            },
+            "QatlibQuantumCircuits.ExactCT14.bounded_step": {
+              "coverage": "full",
+              "note": "Left and right products with combined length at most twenty give a strictly smaller least exponent for every d ≤ 4."
+            }
+          }
         }
       }
     },
     "resource": {
-      "target": "Elementary-operator count, physical gates and clean ancilla budget.",
-      "boundary": "§4.1–4.2: The stated source obligation remains open. §4.3: The stated source obligation remains open.",
+      "target": "The fixed reduction budgets, elementary letters, number of auxiliary wires and physical gate counts.",
+      "boundary": "The same matrix alphabet achieves 20k + 8d by reducing the adjoint. At most 65 H, S, T or CNOT gates implement one elementary letter. The same one-bit workspace is restored after each product, including on entangled inputs. No optimality is asserted.",
       "claims": {
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.elementary_synthesis": {
+              "coverage": "generalization",
+              "note": "At any common exponent the positive product has length at most 20k + 8d. The adjoint argument retains the reduction constants."
+            },
+            "QatlibQuantumCircuits.ExactCT14.dyadic_synthesis": {
+              "coverage": "full",
+              "note": "A common exponent, its minimum and the bounded product are obtained from the dyadic entries alone."
+            }
+          }
+        },
         "c003": {
           "core": true,
-          "extent": "open",
-          "evidence": {}
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.exact_clifford_t": {
+              "coverage": "full",
+              "note": "Given dyadic entries and unitarity, the same physical word implements the operator on all data amplitudes and returns its one auxiliary bit to zero."
+            },
+            "QatlibQuantumCircuits.ExactCT14.CT.Prim.mark_clean": {
+              "coverage": "partial_support",
+              "note": "The phase on the mark is uncomputed with its relative phase cancelled on the two branches."
+            },
+            "QatlibQuantumCircuits.ExactCT14.CT.cnot_slice": {
+              "coverage": "partial_support",
+              "note": "The controlled primitive acts exactly as the Qatlib Boolean CNOT."
+            },
+            "QatlibQuantumCircuits.ExactCT14.CT.pair_realizes": {
+              "coverage": "partial_support",
+              "note": "Conjugation by one data CNOT on each side suffices for a two-level exchange or Hadamard with either orientation."
+            }
+          }
         },
         "c004": {
           "core": true,
-          "extent": "open",
-          "evidence": {}
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.gate_bound": {
+              "coverage": "generalization",
+              "note": "For any common exponent the compiled Qatlib gate count is at most 1300k + 520·2ⁿ. The same word has zero queries."
+            },
+            "QatlibQuantumCircuits.ExactCT14.linear_cost": {
+              "coverage": "full",
+              "note": "For n ≤ 2 and k ≥ 1 the bound is 3380k, uniformly over inputs of least exponent k."
+            },
+            "QatlibQuantumCircuits.ExactCT14.abstract_cost": {
+              "coverage": "full",
+              "note": "Numerators a+b√2+i(c+d√2) over (√2)^h give a physical count at most 2600h + 520·2ⁿ."
+            }
+          }
+        },
+        "c010": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.integral_row": {
+              "coverage": "generalization",
+              "note": "In any finite dimension exactly one entry in each row survives, with exponent below eight."
+            },
+            "QatlibQuantumCircuits.ExactCT14.integral_column": {
+              "coverage": "generalization",
+              "note": "The same theorem applied to the transpose gives the columns."
+            },
+            "QatlibQuantumCircuits.ExactCT14.base_reduction": {
+              "coverage": "generalization",
+              "note": "A positive phase and exchange word of length at most 8d reduces every integral unitary to identity."
+            }
+          }
+        },
+        "c011": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.ExactCT14.Four.decrease": {
+              "coverage": "partial_support",
+              "note": "Each nonzero orthogonal residue admits a valid active row or column move with strictly decreasing height."
+            },
+            "QatlibQuantumCircuits.ExactCT14.Four.clear_level": {
+              "coverage": "generalization",
+              "note": "At most five phase and Hadamard stages suffice at any common exponent k ≥ 2."
+            },
+            "QatlibQuantumCircuits.ExactCT14.bounded_step": {
+              "coverage": "full",
+              "note": "Left and right products with combined length at most twenty give a strictly smaller least exponent for every d ≤ 4."
+            }
+          }
         }
       }
+    }
+  },
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§3.2, Lemmas 1 to 3 and Corollary 1": [
+        "c005",
+        "c006",
+        "c007"
+      ],
+      "§3.3, Lemmas 4 to 7 and Corollaries 2 and 3": [
+        "c001",
+        "c008",
+        "c009"
+      ],
+      "§§3.4–3.7, Lemmas 8 and 9 and the classification used in Lemmas 10 to 23": [
+        "c010",
+        "c011",
+        "c012"
+      ],
+      "§3.8, Theorem 1, bounded elementary decomposition": [
+        "c002"
+      ],
+      "Abstract and §§4.1–4.3, exact synthesis, workspace and complexity": [
+        "c003",
+        "c004"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "For equal numerators the difference vanishes and the sum is √2 times the common numerator, hence divisible by δ. The proof checks both outputs and never assumes divisibility in the ambient field.",
+        "errata": []
+      },
+      "c002": {
+        "test": "A one-dimensional inverse phase exposes a length issue in a literal inversion argument. Applying the trace to the adjoint instead gives U = BA from A U† B = I. The final products contain only positive letters.",
+        "errata": [
+          "e003"
+        ]
+      },
+      "c003": {
+        "test": "For two labels differing on both wires, conjugation by a CNOT aligns the spectator bit. Both orientations of the target are checked. With zero data wires the two unconditional tests phase the unique amplitude and restore the auxiliary bit.",
+        "errata": []
+      },
+      "c004": {
+        "test": "At k = 0 the T gate is a nontrivial integral unitary. The affine bound retains its intercept. For k ≥ 1, 65 times the elementary count is at most 3380k at both widths and at zero width.",
+        "errata": []
+      },
+      "c005": {
+        "test": "The leading digit of a squared norm is the leading digit of its entry. At positive exponent the scaled diagonal vanishes there. Orthogonality also makes each overlap zero modulo two. The involution uses the corrected sign at ω².",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c006": {
+        "test": "The two inequalities give mass at most two by averaging. At mass one the cross term is zero and the second numerator bound fails because 2−√2 < 1. Even mass admits an explicit quotient.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c007": {
+        "test": "The diagonal norm at k = 1 gives row totals two and one for the rational and irrational coordinates. Both real sums consist of nonnegative terms. The entrywise argument forces all entries to admit exponent zero.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c008": {
+        "test": "The pair (δ²,0) meets the two-digit test. Division by √2 gives a unit and does not force a further drop. The weaker nonincrease and the stronger three-digit test have separate proofs.",
+        "errata": []
+      },
+      "c009": {
+        "test": "Reduction of exponents modulo four is performed only in the residue quotient. Enumeration of the four representative residues verifies the two- and four-term tests, including repeated pairs. At precision five binary addition would fail.",
+        "errata": [
+          "e002"
+        ]
+      },
+      "c010": {
+        "test": "At exponent zero the sum of the four-square masses over any row is one. A single signed basis coefficient survives. Identity rows already fixed cannot be selected as another pivot. A zero-dimensional index set requires no operations.",
+        "errata": []
+      },
+      "c011": {
+        "test": "The diagonal shape can keep weight eight after a Hadamard. The empty-line tie breaker drops strictly. For full support the three pairwise inner products force a pair of second-digit rows equal up to a constant. Each step uses at most one Hadamard and three phases.",
+        "errata": [
+          "e002"
+        ]
+      },
+      "c012": {
+        "test": "Binary row and column orthogonality yield simultaneous identical pairs and four constant blocks. The sixteen block fillings give the zero pattern, the five cases and the transpose of (ii). The added zero lines never participate in a move.",
+        "errata": []
+      }
+    },
+    "exclusions": [
+      "Giles and Selinger and Kliuchnikov are prior work in §1.2. The necessity of one ancilla in some cases is attributed to [4], not an additional lower bound here.",
+      "The Euclidean-domain and algebraic background in §2, including the cited gate synthesis primitives, supplies definitions and prior results. The all-precision digit expansion and the characteristic boundary are supplemental.",
+      "The individual phase alignments in Lemmas 10–23 support the bounded step. The proof uses the simultaneous column identities and a five-stage measure rather than following the printed subcase tree.",
+      "The variable-width scaling and comparative constants in §5 are open questions."
+    ],
+    "dependencies": {
+      "exact_clifford_t": [
+        "gate_bound",
+        "compile_product",
+        "CT.Realizes.program",
+        "CT.letter_realizes",
+        "elementary_synthesis"
+      ],
+      "elementary_synthesis": [
+        "reduce_unitary",
+        "HasExp.adjoint",
+        "Four.clear_level",
+        "base_reduction"
+      ],
+      "Four.clear_level": [
+        "Four.step",
+        "Four.decrease",
+        "rotate_entry",
+        "Four.classify",
+        "orthogonal_digits"
+      ],
+      "matched_three": [
+        "hadamard_reduction",
+        "phase_four",
+        "rTwo_as_phase"
+      ]
     }
   }
 }
