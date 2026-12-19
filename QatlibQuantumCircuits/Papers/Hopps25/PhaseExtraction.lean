@@ -72,7 +72,7 @@ theorem extract_correct (gs : List (Gate V)) (A : Matrix V V (ZMod 2))
 
 /-- The selected edge and binary parity constraints of one serial CNOT-count time step.
 The two implications for the target row are the XOR clauses in Eqs. (8)–(9), and other rows
-obey Eq. (10). The exactly-one condition is the conjunction of Eqs. (11)–(12). -/
+obey the strengthened Eq. (10) including the active control. The exactly-one condition is the conjunction of Eqs. (11)–(12). -/
 def SerialStep (G : SimpleGraph V) (enabled : V × V → Bool)
     (A B : Matrix V V (ZMod 2)) : Prop :=
   ∃ e : V × V, enabled e = true ∧ G.Adj e.1 e.2 ∧
