@@ -8,7 +8,7 @@
   ],
   "year": "2023",
   "arxiv_id": "2308.16496",
-  "summary": "Represents non-CNOT gates by holes in a parity circuit and extends topology-constrained RowCol to the resulting combs.",
+  "summary": "CNOT combs admit global substitution on temporal parity matrices, including reordered holes. Connected RowCol routing is proved for arbitrary later one-qubit assignments with at most (2n+4m)(n−1) adjacent CNOTs. Separate checks address forks, idle successors, vertex removal and the finite overhead table.",
   "source": {
     "kind": "paper",
     "url": "https://arxiv.org/pdf/2308.16496v1",
@@ -40,6 +40,124 @@
       "statement": "The benchmark compares excess CNOT counts across sizes and topologies, and reports a trend toward smaller limiting overhead in the large tested instances.",
       "aspects": [
         "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§2.3, pp. 80–81, the binary hole relation, Algorithm 2 and Definition 2.1",
+      "statement": "For any pair declared valid by Algorithm 2, a fixed plugging map determines an unambiguous reconstructed circuit, independent of the permitted choices in reordering and processing holes.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§3, p. 82, Algorithm 3 and the logical-to-temporal map",
+      "statement": "Cutting each single-wire operation creates one fresh temporal wire and one hole. The resulting holes are disjoint chains rooted at the original logical wires, with one current endpoint per logical wire. CNOT order and count are preserved on the renamed wires.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "§§2.3–3, pp. 81–82, Algorithms 2 and 3",
+      "statement": "For every circuit of CNOTs and single-qubit gates, the temporal comb obtained by cutting has a compatible plugging schedule for every assignment of single-qubit gates. Reinserting the extracted gates reconstructs the original circuit.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "§3, pp. 81–83, synthesis of a comb from its full parity matrix",
+      "statement": "For two valid temporal CNOT realizations with the same holes, input and output ports and the same full temporal parity matrix, plugging the same single-qubit operators gives the same transformation even if the intermediate CNOT fragments differ.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c008",
+      "locator": "§3, pp. 82–83, existence of an extractible temporal qubit",
+      "statement": "For the output of Algorithm 3, the temporal wire immediately following the latest cut can be isolated by row operations on available rows. With no holes left one can perform ordinary RowCol elimination.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c009",
+      "locator": "§3, p. 82, Algorithm 4 steps 3–7 and Fig. 6",
+      "statement": "A RowCol step on the available-row rectangle, with all temporal columns retained, effects the same row changes as on the full parity matrix. A successful elimination isolates the specified row and column, exposing the predecessor if there is one.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c010",
+      "locator": "§3, pp. 82–83, Algorithm 4 step 8 and progress argument",
+      "statement": "Repeatedly choosing an extractible wire as specified, using the available rows and the given topology, suffices to continue to identity until no temporal wires remain.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c011",
+      "locator": "§3, p. 83, temporal order in the synthesized comb",
+      "statement": "Reversing a complete sequence of available-row eliminations yields a realizable comb with the original temporal parity. No emitted CNOT connects temporal wires from incompatible time intervals.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c012",
+      "locator": "Abstract, §3, p. 83 and §5, p. 86, routing with black-box operations",
+      "statement": "For a connected undirected topology one can route the cut circuit before knowing the single-qubit operations. The routed circuit uses only adjacent CNOTs and works uniformly for substitutions at the holes.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c013",
+      "locator": "§§2.1–2.2, Figs. 3 and 4 and the worked reductions on pp. 77–79",
+      "statement": "In the four-wire example, the five listed row operations reduce the printed parity to identity. The circuit in their reverse order realizes the input map.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c014",
+      "locator": "§3, Eqs. (1)–(3) on p. 80 and Figs. 6–7 on pp. 83–84",
+      "statement": "The eight-wire parity matrix, its initially available rows 0, 5, 7, 3 and the operations and elimination sequence in the worked example implement the described reduction.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c015",
+      "locator": "§3, pp. 83–85, worked comparison and Fig. 8",
+      "statement": "The displayed replugged circuit implements the original four-wire operation and saves one gate.",
+      "aspects": [
+        "circuit",
+        "resource"
+      ]
+    },
+    {
+      "id": "c016",
+      "locator": "§4, pp. 85–86, Table 1, circuits of 1024 CNOTs",
+      "statement": "For every one of the twenty displayed architecture and gate-proportion pairs the stated Comb overhead at the largest tested size is less than the stated Slice overhead. The percentages use original CNOT count as denominator.",
+      "aspects": [
         "resource"
       ]
     }
@@ -93,110 +211,2441 @@
         "c001"
       ],
       "note": "Parity-equal blocks can be replaced between corresponding ordered holes. The proof assumes matching hole order and wire labels. It does not construct a cut or a reconnection."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Benchmark.arbitrary_tail",
+      "claims": [],
+      "note": "At any finite cutoff, every nonnegative multiple of the baseline is\ncompatible with the same preceding sequence of measurements.",
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Benchmark.grid_difference",
+      "claims": [],
+      "note": "The absolute percentage-point advantage need not decrease at each\nsuccessive proportion.",
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Benchmark.opposite_tails",
+      "claims": [],
+      "note": "The same finite observations can be extended with either strict\nordering. A universal asymptotic ranking needs more assumptions.",
+      "supplemental": "s006"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Benchmark.overhead_lt",
+      "claims": [
+        "c016"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Benchmark.rounding_stable",
+      "claims": [
+        "c016"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Benchmark.table_comparison",
+      "claims": [
+        "c003",
+        "c016"
+      ],
+      "note": "The smallest displayed gap, in hundredths of a percentage point."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Causal.preserve",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Causal.restrict",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Check.certifies",
+      "claims": [
+        "c013",
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Check.pivot",
+      "claims": [
+        "c013",
+        "c014"
+      ],
+      "note": "A prefix check proves the exact pivot equations at each boundary."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Check.reduced",
+      "claims": [
+        "c013",
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Check.rows_eq",
+      "claims": [
+        "c013",
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Check.test_fixed",
+      "claims": [
+        "c013",
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.CutVertex.center_clear",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.CutVertex.cross_entry",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.CutVertex.input_matrix",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.CutVertex.no_edge",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.CutVertex.path_connected",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.CutVertex.remains",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.CutVertex.stuck",
+      "claims": [],
+      "note": "No further active-row step exists under the induced active topology,\neven if one drops the connectivity test on the next state.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.all_pivots",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.both_orders",
+      "claims": [
+        "c007",
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.each_pivot",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.figure8_counts",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.first_position",
+      "claims": [],
+      "note": "At the first pivot the row is in logical position one and has temporal\nlabel five, outside the domain of the logical endpoint map.",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.full_input",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.full_output",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.full_reduction",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.hole_labels",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.initial_rectangle",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.last_successor_idle",
+      "claims": [],
+      "note": "The temporal input following H has no CNOT successor in equation (3).",
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.pair_inj",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.pivot_order",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.ports_match",
+      "claims": [
+        "c007",
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.replug",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.reversed",
+      "claims": [
+        "c014",
+        "c015"
+      ],
+      "note": "The actual reversed row word, including its order."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.row_labels",
+      "claims": [
+        "c014"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.run_figure8",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.saves_one",
+      "claims": [
+        "c015"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_circuit",
+      "claims": [
+        "c013"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_count",
+      "claims": [
+        "c013"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_input",
+      "claims": [
+        "c013"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_output",
+      "claims": [
+        "c013"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_reduction",
+      "claims": [
+        "c013"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_trace",
+      "claims": [
+        "c013"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Fixed.invert",
+      "claims": [
+        "c008",
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Fixed.left",
+      "claims": [
+        "c008",
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Fixed.mul",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Fixed.separated",
+      "claims": [
+        "c008",
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Fork.both",
+      "claims": [],
+      "note": "The derivations make no reference to the chosen one-wire matrices.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Fork.disjoint",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Fork.first",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Fork.flip_step",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Fork.flip_unitary",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Fork.order_matters",
+      "claims": [],
+      "note": "On the zero input, wire 3 is set precisely when its CNOT is the first.",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Fork.same_input",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Fork.second",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Allowed.connected",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Allowed.edges",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Allowed.healthy",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Allowed.isolated",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Allowed.present",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Compatible.finish",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Compatible.next",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Healthy.causal",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Healthy.choose",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Healthy.decrease",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Healthy.finished",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Healthy.left",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Healthy.live_hole",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Healthy.missing",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Healthy.next",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Healthy.pop",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Healthy.progress",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Healthy.ready",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Healthy.ready_hole",
+      "claims": [],
+      "note": "This holds after arbitrary previous successful extractions, including\npermanent deletions, provided the relevant graph remains connected.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Healthy.retired",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Healthy.right",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Healthy.separate",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Healthy.transform",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Trace.correct",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Trace.execution",
+      "claims": [
+        "c002",
+        "c011",
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Trace.length_eq",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Trace.uniform",
+      "claims": [
+        "c002",
+        "c011",
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.advance_eq",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.advance_twice",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.compatible_start",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.complete",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.continue_any",
+      "claims": [],
+      "note": "The prescribed first extraction may be arbitrary, subject to the\navailable-row and connectivity checks. No backtracking is required.",
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.names_back",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.rebuild_frame",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.rebuild_gates",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.rebuild_parity",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.start_healthy",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.step_budget",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.step_size",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.synthesize",
+      "claims": [
+        "c002",
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.vertex_budget",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Reduction.correct",
+      "claims": [
+        "c011"
+      ],
+      "note": "A complete backward elimination implements precisely the given temporal\nmatrix. Every emitted CNOT uses a physical edge and every hole occurs once."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Separated.update",
+      "claims": [
+        "c008",
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.arbitrarily_many",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.both_routes",
+      "claims": [],
+      "note": "Both programs are chosen uniformly over later black-box operations.",
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.cancel_pair",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.cap_difference",
+      "claims": [],
+      "note": "The explicit saving between the two certified budgets.",
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.compare_caps",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.double_pulse",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.equivalent",
+      "claims": [
+        "c001"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.global_saving",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.interleaved_count",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.number_split",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.play_block",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.play_flatten",
+      "claims": [
+        "c001"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.pulse_needed",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.recover",
+      "claims": [
+        "c001"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.separate",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.slice_lower",
+      "claims": [],
+      "supplemental": "s005"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.slice_route",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.unchanged",
+      "claims": [],
+      "supplemental": "s004"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.Splice.at_first",
+      "claims": [
+        "c001",
+        "c006"
+      ],
+      "note": "Every splice can be executed at the first successor gate, followed by\ncommuting the inserted gate back through disjoint operations."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.absent_append",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.action_append",
+      "claims": [
+        "c008",
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.active_update",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.address_parity",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.address_word",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.all_cut",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.all_filled",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.all_linked",
+      "claims": [
+        "c002",
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.all_open",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.available",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.back_append",
+      "claims": [
+        "c005",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.back_cons",
+      "claims": [
+        "c005",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.back_fresh",
+      "claims": [
+        "c005",
+        "c007"
+      ],
+      "note": "A cut cannot affect an unused port."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.back_nil",
+      "claims": [
+        "c005",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.back_temporal",
+      "claims": [
+        "c007"
+      ],
+      "note": "Reading the output ports and propagating backwards evaluates precisely\nthe reverse temporal CNOT word."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.backward",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.build_trace",
+      "claims": [
+        "c002",
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.causal_cut",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.chain_cover",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.clear_live_column",
+      "claims": [
+        "c008",
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.clear_live_row",
+      "claims": [
+        "c008",
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.cnotList_append",
+      "claims": [
+        "c005",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.cnotList_block",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.comb_synth",
+      "claims": [
+        "c002",
+        "c008"
+      ],
+      "note": "There is a legal complete trace for every cut circuit. The output has\nthe same labelled cuts, and the bound is independent of the input CNOT count."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.compose_all",
+      "claims": [
+        "c001",
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.contract_cx",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.contract_hole",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.contract_nil",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.contraction",
+      "claims": [
+        "c007"
+      ],
+      "note": "The open action and its port weights compute the chronological circuit."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.cross_cut",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_and_reconnect",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_gates",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_names",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_once",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_physical",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_recovers",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_size",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.cuts_append",
+      "claims": [
+        "c005",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.cuts_block",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.cuts_rename",
+      "claims": [
+        "c002",
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.cuts_step",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.distinct_chain",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.emit_run",
+      "claims": [
+        "c007",
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.encode_update",
+      "claims": [
+        "c007",
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.endpoint",
+      "claims": [
+        "c005"
+      ],
+      "note": "The physical row for a live logical wire is its latest temporal label."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.exchange_twice",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.extend_mul",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.extend_one",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.extract_latest",
+      "claims": [
+        "c002",
+        "c008"
+      ],
+      "note": "One backward step at the latest named cut on any logical wire."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.extractible_iff",
+      "claims": [
+        "c008",
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.fill_one",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.finish_append",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.finish_block",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.first_use",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.frame_append",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.frame_relabel",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.fresh_port",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.fresh_render",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.gates_rename",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.global_implementation",
+      "claims": [
+        "c007",
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.history_sub",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.hole_count",
+      "claims": [
+        "c002",
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.idle_map",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.inactive_fixed",
+      "claims": [
+        "c008",
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.inactive_update",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.insert_summand",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.last_cut",
+      "claims": [
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.lifted_column",
+      "claims": [
+        "c008",
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.live_advance",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.live_entry",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.live_fixed",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.live_mem",
+      "claims": [
+        "c008",
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.live_ne_saved",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.live_saved",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.map_unused",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.mem_history",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.names_append",
+      "claims": [
+        "c005",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.names_rename",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.newly_exposed",
+      "claims": [
+        "c008",
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.on_cnot",
+      "claims": [
+        "c007",
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.on_logical_wire",
+      "claims": [
+        "c007",
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.parity_append_gate",
+      "claims": [],
+      "supplemental": "s003"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.pass_idle",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.pending_cut",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.pending_cx",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.pending_fresh",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.physical_cost",
+      "claims": [
+        "c007",
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.physical_eq",
+      "claims": [
+        "c007",
+        "c012"
+      ],
+      "note": "Equality of the compiled operators for all assignments to the holes,\nincluding nonunitary substitutions."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.physical_run",
+      "claims": [
+        "c007",
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.physical_unitary",
+      "claims": [
+        "c007",
+        "c012"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.place_read",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.play_append",
+      "claims": [
+        "c005",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.play_rename",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.predecessor",
+      "claims": [
+        "c005"
+      ],
+      "note": "At each cut the row saved in its named port is exactly the previous\nendpoint. It remains there for the rest of the circuit."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.process_order",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.read_advance",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.read_injective",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.read_place",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.read_toggle",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.ready_necessary",
+      "claims": [
+        "c008",
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.ready_update",
+      "claims": [
+        "c008",
+        "c009"
+      ],
+      "note": "Both the forward and inverse tests are preserved after every allowed\nupdate, even when the pivot itself is involved."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.reconnect",
+      "claims": [
+        "c006"
+      ],
+      "note": "Reconnect by the original occurrence map. This is syntactic equality."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.rename_comp",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.render_append",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.render_relabel",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.replace_open",
+      "claims": [
+        "c007"
+      ],
+      "note": "A global replacement may change every individual interval."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.replace_temporal",
+      "claims": [
+        "c007"
+      ],
+      "note": "The comb equality used by global synthesis. The input and output\nnumbering and named sites agree. No equality of slices is required."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.reverse_action",
+      "claims": [
+        "c008",
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.reverse_eq",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.route",
+      "claims": [
+        "c002",
+        "c012"
+      ],
+      "note": "Repeated original gate labels are allowed. The synthesis has no access\nto the matrices plugged at these labels."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.routed_comb",
+      "claims": [
+        "c002",
+        "c012"
+      ],
+      "note": "A reversed extraction sequence is a valid scheduled comb, regardless\nof the later order of filling holes."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.same_frame",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.saved_advance",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.saved_entry",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.saved_fixed",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.saved_live",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.saved_out",
+      "claims": [
+        "c008",
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.saved_swapped",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.simple_chain",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.size_split",
+      "claims": [
+        "c005",
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.skip_commute",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.split_name",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.split_sum",
+      "claims": [
+        "c007"
+      ],
+      "note": "Split the sum into a choice of the bit at h and the remaining bits,\nusing a pinned slot on the inner right-hand side."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.step_parity",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.suffix_parity",
+      "claims": [
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.swap_fixed",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.temporal_append",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.temporal_block",
+      "claims": [
+        "c011"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.temporal_count",
+      "claims": [
+        "c005",
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.temporal_iff",
+      "claims": [
+        "c007"
+      ],
+      "note": "The two normal forms, using either named temporal wires or paired\ninputs and outputs, express the same equality."
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.terminal_hole",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.undo_advance",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.unused_fixed",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.view_fill",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.view_splice",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.weight_empty",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.weight_insert",
+      "claims": [
+        "c007"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCircuits.CnotHoles23.weight_missing",
+      "claims": [
+        "c007"
+      ]
     }
   ],
-  "supplemental_results": [],
-  "errata": [],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "A pair of disjoint CNOTs and two holes with a common source admit both legal orders and give different outputs for the same unitary plugs.",
+      "aspects": [
+        "math",
+        "circuit"
+      ],
+      "scope": "Counterexample for unrestricted hole relations, separate from the chain-based theorem."
+    },
+    {
+      "id": "s002",
+      "statement": "Terminal holes need an output convention. A temporal endpoint e is indexed by the logical inverse image of e. The omitted final pivot of Figure 7 requires no operation.",
+      "aspects": [
+        "math",
+        "circuit"
+      ],
+      "scope": "Boundary and indexing checks including the exact labels in the eight-wire example."
+    },
+    {
+      "id": "s003",
+      "statement": "An extractible articulation vertex can strand two non-isolated wires. With connectivity of the active graph preserved, every admissible first extraction admits a complete continuation.",
+      "aspects": [
+        "math",
+        "circuit"
+      ],
+      "scope": "The path witness and a corrected progress theorem for induced active graphs. The number of retirements is the number of original wires plus the number of holes.",
+      "basis": {
+        "locator": "§3, Algorithm 4",
+        "note": "Use a predecessor at the same logical position when present. For a permanent deletion retain the non-cutting rule of Algorithm 1."
+      }
+    },
+    {
+      "id": "s004",
+      "statement": "On n logical wires with m holes the global construction uses at most (2n+4m)(n−1) adjacent CNOTs. Independent full-block routing has cap (m+1)·2n(n−1).",
+      "aspects": [
+        "circuit",
+        "resource"
+      ],
+      "scope": "Explicit constructive upper bounds for both methods on the same connected undirected graph. The cap difference is 2m(n−2)(n−1) for n ≥ 2. It does not order the actual counts of two heuristics."
+    },
+    {
+      "id": "s005",
+      "statement": "For each k there are circuits on three wires where a global rewrite needs no CNOT, while preserving the parity of each fixed naïve interval needs at least 2k CNOTs.",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "scope": "Each CNOT pair straddles independent operations on a third wire. The comparison concerns fixed immediate slice boundaries. It makes no average-case claim."
+    },
+    {
+      "id": "s006",
+      "statement": "The displayed table has a nonmonotone absolute gap. Every finite pair of count records admits extensions with either strict eventual ordering.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ],
+      "scope": "These observations constrain the interpretation of the reported data. No assertion is made that a particular extension represents the original random generator."
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001",
+        "c002",
+        "c006"
+      ],
+      "classification": "boundary",
+      "summary": "An input to Algorithm 2 may have no first gate on the successor, even when it came directly from Algorithm 3.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Cut a circuit consisting of a single one-qubit gate. Its CNOT list is empty. The same problem occurs on wire 5 in the worked example. Insert at the end if there is no successor use. Moving through the intervening disjoint gates is sound. Transport the plug by its occurrence name when an endpoint changes."
+      },
+      "source": {
+        "locator": "§2.3, p. 81, Algorithm 2 step 2 and Eq. (3), p. 80",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2308.16496v1#page=7"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.terminal_hole",
+          "file": "QatlibQuantumCircuits/Papers/CnotHoles23/EndpointChecks.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.last_successor_idle",
+          "file": "QatlibQuantumCircuits/Papers/CnotHoles23/EndpointChecks.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c004"
+      ],
+      "classification": "counterexample",
+      "summary": "The unrestricted binary relation in the definition admits a fork with two successful but inequivalent orders of composition.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Take holes (0,1),(0,2) and CNOTs 1→3 and 2→4. The initial CNOTs are disjoint, so either can be scheduled first. Both hole orders pass the endpoint and self-loop tests independently of the plug matrices. Use X at both holes. With zero input, the first order sets output 3 and the second sets output 4. Requiring the disjoint temporal chains of an actual cutting removes the fork. This example does not refute the circuit-derived construction."
+      },
+      "source": {
+        "locator": "§2.3, p. 81, unambiguous reconstruction and Definition 2.1",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2308.16496v1#page=7"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Fork.disjoint",
+          "file": "QatlibQuantumCircuits/Papers/CnotHoles23/Fork.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Fork.same_input",
+          "file": "QatlibQuantumCircuits/Papers/CnotHoles23/Fork.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Fork.both",
+          "file": "QatlibQuantumCircuits/Papers/CnotHoles23/Fork.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Fork.flip_unitary",
+          "file": "QatlibQuantumCircuits/Papers/CnotHoles23/Fork.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Fork.order_matters",
+          "file": "QatlibQuantumCircuits/Papers/CnotHoles23/Fork.lean"
+        }
+      ]
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c002",
+        "c008",
+        "c009"
+      ],
+      "classification": "typo",
+      "summary": "Algorithm 4 step 5 applies t to a temporal endpoint, while the defined domain of t consists of logical wires.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The first eliminated label is 5 in the example on four logical wires. Only positions 0 through 3 are inputs to t. Choose the unique logical i with t(i)=e, use logical position i in the rectangle and temporal column e. The formulas for updating the active rows use precisely this indexing."
+      },
+      "source": {
+        "locator": "§3, p. 82, endpoint map and Algorithm 4 steps 3–5",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2308.16496v1#page=8"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.first_position",
+          "file": "QatlibQuantumCircuits/Papers/CnotHoles23/EndpointChecks.lean"
+        }
+      ]
+    },
+    {
+      "id": "e004",
+      "claims": [
+        "c010"
+      ],
+      "classification": "counterexample",
+      "summary": "Extractibility alone does not permit permanent deletion of an arbitrary logical vertex while retaining progress on the induced active topology.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "On the path 0–1–2, take no holes and input CNOT 0→2. The middle row and column are already isolated with the empty extraction word. Removing vertex 1 leaves no edge, although the entry at (2,0) is one. Neither endpoint can be isolated. The example concerns the unrestricted selection reading. Inheriting RowCol’s non-cutting test for permanent deletions restores progress. Retiring a temporal input with a predecessor keeps the logical vertex available."
+      },
+      "source": {
+        "locator": "§3, pp. 82–83, Algorithm 4 steps 3, 7 and 8, read with Algorithm 1 step 3",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2308.16496v1#page=8"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.CutVertex.path_connected",
+          "file": "QatlibQuantumCircuits/Papers/CnotHoles23/CutVertex.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.CutVertex.center_clear",
+          "file": "QatlibQuantumCircuits/Papers/CnotHoles23/CutVertex.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.CutVertex.no_edge",
+          "file": "QatlibQuantumCircuits/Papers/CnotHoles23/CutVertex.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.CutVertex.cross_entry",
+          "file": "QatlibQuantumCircuits/Papers/CnotHoles23/CutVertex.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.CutVertex.stuck",
+          "file": "QatlibQuantumCircuits/Papers/CnotHoles23/CutVertex.lean"
+        }
+      ]
+    },
+    {
+      "id": "e005",
+      "claims": [
+        "c014"
+      ],
+      "classification": "boundary",
+      "summary": "The elimination order lists seven labels on an eight-wire comb. The remaining original label 2 is already isolated.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "The twelve printed operations in the seven displayed stages give the full identity. Appending a final empty pivot at 2 visits all eight temporal wires and changes no gate. This reconciles the example with the stop rule requiring an empty live register."
+      },
+      "source": {
+        "locator": "§3, p. 83, paragraph before Figure 7 and the last row of Figure 7 on p. 84",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2308.16496v1#page=9"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.pivot_order",
+          "file": "QatlibQuantumCircuits/Papers/CnotHoles23/WorkedPlugging.lean"
+        }
+      ]
+    },
+    {
+      "id": "e006",
+      "claims": [
+        "c003",
+        "c016"
+      ],
+      "classification": "boundary",
+      "summary": "A declining advantage with increasing non-CNOT proportion cannot be read as a pointwise monotone difference of the printed overhead percentages.",
+      "assessment": {
+        "status": "confirmed",
+        "basis": "On the 9-qubit grid the Slice minus Comb difference increases from 123.89 to 174.58 percentage points between 5 and 15 percent. This only limits a monotone absolute-gap reading. Comb has the lower printed value in all twenty entries. An observed trend is distinct from a theorem about a large-size limit."
+      },
+      "source": {
+        "locator": "§4, pp. 85–86, last comparison and Table 1",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2308.16496v1#page=12"
+        ]
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Benchmark.grid_difference",
+          "file": "QatlibQuantumCircuits/Papers/CnotHoles23/Overhead.lean"
+        }
+      ]
+    }
+  ],
   "relations": [],
   "doi": "10.4204/EPTCS.384.5",
   "coverage_claims": {
     "math": {
       "rank": "C",
-      "target": "Parity semantics, temporal-wire composition and equivalence under comb resynthesis.",
-      "boundary": "§2.1, Fig. 3; §2.3, Algorithm 2 and Definition 2.1: Proves equality of the full amplitude action for arbitrary hole operations in a fixed legal order with common logical wire labels. Equal parity matrices imply equal complex amplitude actions of ordered CNOT blocks. A bijection of hole names transports the plugging map. This treats the fixed legal order and common logical wire register. Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports. §3, Algorithms 3–4: The stated source obligation remains open. Reading all amplitudes through the Boolean interpreter equals the inverse-image action on binary labels. The compiled evaluator realizes the amplitude semantics for a given ordered comb and the same choice of hole operations. Parity-equal blocks can be replaced between corresponding ordered holes. The proof assumes matching hole order and wire labels. It does not construct a cut or a reconnection.",
+      "target": "Global parity substitution, chain construction, rectangular row updates, extraction, progress and complete reversal.",
+      "boundary": "Open ports have a common input and output numbering. Full contraction allows different intermediate slices and hole orders. An arbitrary binary relation can branch. Permanent elimination of a cut vertex can destroy progress even though its row and column are isolated.",
       "covered_by": [
         {
-          "fqn": "QatlibQuantumCircuits.CnotHoles23.blockAction_eq",
-          "coverage": "restricted",
-          "note": "Equal parity matrices imply equal complex amplitude actions of ordered CNOT blocks."
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.each_pivot",
+          "coverage": "full",
+          "note": "At every table boundary the selected row and column are the corresponding unit vectors."
         },
         {
-          "fqn": "QatlibQuantumCircuits.CnotHoles23.compiled_block_eq",
-          "coverage": "restricted",
-          "note": "Reading all amplitudes through the Boolean interpreter equals the inverse-image action on binary labels."
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.full_input",
+          "coverage": "full",
+          "note": "All 64 entries of the printed full matrix agree with temporal labelling of the original word."
         },
         {
-          "fqn": "QatlibQuantumCircuits.CnotHoles23.plug_eq",
-          "coverage": "restricted",
-          "note": "Proves equality of the full amplitude action for arbitrary hole operations in a fixed legal order with common logical wire labels."
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.full_reduction",
+          "coverage": "full",
+          "note": "The worked row word gives the identity on all eight coordinates, with a final zero-operation visit to the remaining vertex."
         },
         {
-          "fqn": "QatlibQuantumCircuits.CnotHoles23.plug_rename",
-          "coverage": "restricted",
-          "note": "A bijection of hole names transports the plugging map. This treats the fixed legal order and common logical wire register."
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.initial_rectangle",
+          "coverage": "full",
+          "note": "Every entry in the first available rectangle is selected from the corresponding full row."
         },
         {
-          "fqn": "QatlibQuantumCircuits.CnotHoles23.reorder_cnot",
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.row_labels",
+          "coverage": "full",
+          "note": "The terminal logical row order is 0, 5, 7, 3."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_circuit",
+          "coverage": "full",
+          "note": "The four-wire physical denotations agree."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_count",
+          "coverage": "full",
+          "note": "The two CNOT lengths are six and five."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_input",
+          "coverage": "full",
+          "note": "All sixteen entries of the parity in Figure 3 match the six-gate circuit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_output",
+          "coverage": "full",
+          "note": "The reversed word has the original parity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_reduction",
+          "coverage": "full",
+          "note": "The printed five row operations send the input matrix to identity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Trace.execution",
+          "coverage": "full",
+          "note": "Every completed certified trace of a once-labelled source has the same Qatlib run on all inputs for every later assignment."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Trace.uniform",
+          "coverage": "generalization",
+          "note": "For every completed connected extraction order, including mixed deletions, the recovered temporal parity, name set and final ports agree. Each operator on a live pair of endpoints is a legal physical CNOT."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.rebuild_parity",
+          "coverage": "full",
+          "note": "Undoing one retirement and reversing its row operations restores the preceding full matrix, even when a new predecessor replaced its endpoint."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.synthesize",
           "coverage": "restricted",
-          "note": "Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports."
+          "note": "Interleaved extractions are possible in exactly n+m steps when a permanent deletion preserves connectedness. The unqualified choice of any currently extractible wire is insufficient."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Reduction.correct",
+          "coverage": "full",
+          "note": "The connected-finish construction reverses the actual legal CNOT lists to reconstruct the full input matrix, with once-only occurrences."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.equivalent",
+          "coverage": "full",
+          "note": "Interleaved physical events agree with the existing parity-preserving ordered-block theorem."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Splice.at_first",
+          "coverage": "restricted",
+          "note": "Moving the plug through disjoint gates places it at the first use or at the output if absent. The latter boundary needs a convention in the pseudocode."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.active_update",
+          "coverage": "generalization",
+          "note": "Left multiplication on the active rectangle agrees with the corresponding full matrix operation for an arbitrary logical multiplier, retaining every input column."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.address_word",
+          "coverage": "full",
+          "note": "The extension of the logical matrix is the product of precisely the endpoint-labelled CNOTs."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.build_trace",
+          "coverage": "full",
+          "note": "The residual invertible logical matrix is carried across cuts and passed to ordinary graph synthesis when none remain."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.chain_cover",
+          "coverage": "full",
+          "note": "Every allocated temporal label belongs to a logical chain."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.compose_all",
+          "coverage": "restricted",
+          "note": "All orders of filling a scheduled circuit-derived temporal comb have a successful derivation. A general unstructured relation lacks the chain assumptions."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.contraction",
+          "coverage": "generalization",
+          "note": "A product of local matrix entries summed over every saved output equals the actual chronological amplitude action for each once-labelled circuit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.cross_cut",
+          "coverage": "full",
+          "note": "A fixed row and column make the residual multiplier invariant under exchanging the retired input and its predecessor."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_and_reconnect",
+          "coverage": "full",
+          "note": "For any ordering of the cut occurrences the reattachment relation reaches the filled view. Reading the occurrence map returns exactly the old event list and gate interpretation."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_gates",
+          "coverage": "full",
+          "note": "All CNOTs remain in their original order before mapping their two endpoints into the temporal register."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_names",
+          "coverage": "full",
+          "note": "Indices are exactly the ordered finite range of the number of removed occurrences, even if names are repeated in the input."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_physical",
+          "coverage": "generalization",
+          "note": "Substituting the retained gate values reconstructs the exact chronological Qatlib program, including terminal and consecutive single-wire gates."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_size",
+          "coverage": "full",
+          "note": "The open register has one extra wire per cut and the temporal CNOT count agrees with the logical input."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.distinct_chain",
+          "coverage": "full",
+          "note": "Two different logical histories cannot share a temporal vertex."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.endpoint",
+          "coverage": "full",
+          "note": "The active endpoint is the last vertex of the corresponding chain."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.extractible_iff",
+          "coverage": "generalization",
+          "note": "On a connected active set the forward column and inverse row vanish off that set exactly when an adjacent extraction of at most 4(s−1) CNOTs exists."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.global_implementation",
+          "coverage": "generalization",
+          "note": "The same theorem holds for every actual Qatlib Run on the original register. The unitarity assumption is needed only to assert physical unitarity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.inactive_update",
+          "coverage": "full",
+          "note": "The saved rows are unchanged, even when they contain nonzero entries in current logical columns."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.last_cut",
+          "coverage": "full",
+          "note": "After an arbitrary trailing CNOT block the latest fresh input is the live endpoint. One graph-constrained extraction isolates it and leaves the graph connected."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.newly_exposed",
+          "coverage": "full",
+          "note": "The active endpoint and its saved predecessor have the two required row labels."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.physical_cost",
+          "coverage": "full",
+          "note": "When plugged gates are unitary the compiled circuit is unitary, query-free and has exactly the CNOT count plus the number of holes."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.physical_run",
+          "coverage": "full",
+          "note": "The original-width gate program realizes the chronological amplitude semantics without any physical temporal wires."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.predecessor",
+          "coverage": "full",
+          "note": "The saved output of a name records exactly the preceding endpoint at its cut."
         },
         {
           "fqn": "QatlibQuantumCircuits.CnotHoles23.replace_compiled",
-          "coverage": "restricted",
-          "note": "Parity-equal blocks can be replaced between corresponding ordered holes. The proof assumes matching hole order and wire labels. It does not construct a cut or a reconnection."
+          "coverage": "full",
+          "note": "Arbitrary equal-parity replacements between matched ordered holes preserve the full block interpreter on all amplitudes."
         },
         {
-          "fqn": "QatlibQuantumCircuits.CnotHoles23.runPlug_eq",
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.replace_temporal",
+          "coverage": "generalization",
+          "note": "An equal full matrix and matched ports suffice for all complex two-by-two substitutions. Neither equal slices nor equal global placement order is assumed."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.route",
+          "coverage": "generalization",
+          "note": "One existential output word precedes all choices of local matrices. For a connected undirected topology, all its CNOTs are adjacent. Repeated input labels are permitted and physical Qatlib runs agree for every amplitude vector."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.routed_comb",
           "coverage": "restricted",
-          "note": "The compiled evaluator realizes the amplitude semantics for a given ordered comb and the same choice of hole operations."
+          "note": "From a chronological cut witness on a connected undirected graph, the extraction trace preserves all cuts and the full parity. Every filling order succeeds, and every one-wire assignment has the same action."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.simple_chain",
+          "coverage": "full",
+          "note": "One logical history has no repeated temporal vertex."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.temporal_iff",
+          "coverage": "full",
+          "note": "For common port numbering, temporal parity equality is equivalent to equality of the full open pullback."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.view_fill",
+          "coverage": "full",
+          "note": "The old endpoint has no later use. The fresh successor has no earlier use. The residual hole map receives the same identification and has no self-loop."
         }
       ]
     },
     "asymptotic": {
       "rank": "D",
-      "target": "Large-instance behavior of proportional CNOT overhead in the simulations.",
-      "boundary": "§§4–5, empirical comparison with slice-and-build and Fig. 9: The stated source obligation remains open."
+      "target": "The trend in reported excess CNOT counts as random input sizes grow.",
+      "boundary": "The published finite table and plotted behavior are not an asymptotic theorem. There is no reconstructed probability law or certified convergence of the measured algorithms. The independent finite-tail examples and analytic worst-case bounds do not substitute for a benchmark trend."
     },
     "circuit": {
       "rank": "C",
-      "target": "General hole plugging and topology-constrained RowCol.",
-      "boundary": "§2.1, Fig. 3; §2.3, Algorithm 2 and Definition 2.1: Proves equality of the full amplitude action for arbitrary hole operations in a fixed legal order with common logical wire labels. Equal parity matrices imply equal complex amplitude actions of ordered CNOT blocks. A bijection of hole names transports the plugging map. This treats the fixed legal order and common logical wire register. Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports. §3, Algorithms 3–4: The stated source obligation remains open. Reading all amplitudes through the Boolean interpreter equals the inverse-image action on binary labels. The compiled evaluator realizes the amplitude semantics for a given ordered comb and the same choice of hole operations. Parity-equal blocks can be replaced between corresponding ordered holes. The proof assumes matching hole order and wire labels. It does not construct a cut or a reconnection.",
+      "target": "Uniform reconstruction, topology-constrained resynthesis and physical execution with arbitrary future one-wire assignments.",
+      "boundary": "Each occurrence has a distinct temporal label. The proof uses a chronological witness, permits adjacent independent reorderings and inserts an idle successor at the output. Full execution is on the original wires. The arbitrary-relation and unrestricted permanent deletion claims fail.",
       "covered_by": [
         {
-          "fqn": "QatlibQuantumCircuits.CnotHoles23.blockAction_eq",
-          "coverage": "restricted",
-          "note": "Equal parity matrices imply equal complex amplitude actions of ordered CNOT blocks."
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.both_orders",
+          "coverage": "full",
+          "note": "The occurrence sets agree and the two linear orders differ."
         },
         {
-          "fqn": "QatlibQuantumCircuits.CnotHoles23.compiled_block_eq",
-          "coverage": "restricted",
-          "note": "Reading all amplitudes through the Boolean interpreter equals the inverse-image action on binary labels."
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.each_pivot",
+          "coverage": "full",
+          "note": "At every table boundary the selected row and column are the corresponding unit vectors."
         },
         {
-          "fqn": "QatlibQuantumCircuits.CnotHoles23.plug_eq",
-          "coverage": "restricted",
-          "note": "Proves equality of the full amplitude action for arbitrary hole operations in a fixed legal order with common logical wire labels."
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.figure8_counts",
+          "coverage": "full",
+          "note": "The change from 13 to 12 CNOTs leaves four individual slots."
         },
         {
-          "fqn": "QatlibQuantumCircuits.CnotHoles23.plug_rename",
-          "coverage": "restricted",
-          "note": "A bijection of hole names transports the plugging map. This treats the fixed legal order and common logical wire register."
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.full_input",
+          "coverage": "full",
+          "note": "All 64 entries of the printed full matrix agree with temporal labelling of the original word."
         },
         {
-          "fqn": "QatlibQuantumCircuits.CnotHoles23.reorder_cnot",
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.full_reduction",
+          "coverage": "full",
+          "note": "The worked row word gives the identity on all eight coordinates, with a final zero-operation visit to the remaining vertex."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.initial_rectangle",
+          "coverage": "full",
+          "note": "Every entry in the first available rectangle is selected from the corresponding full row."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.reversed",
+          "coverage": "full",
+          "note": "The addressed CNOT word of Figure 8 is precisely the reversed elimination list."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.row_labels",
+          "coverage": "full",
+          "note": "The terminal logical row order is 0, 5, 7, 3."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.run_figure8",
+          "coverage": "generalization",
+          "note": "The resulting programs agree on every complex input and for arbitrary values of all four local matrices."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.saves_one",
+          "coverage": "full",
+          "note": "For unitary plugs the physical gate count falls by exactly one."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_circuit",
+          "coverage": "full",
+          "note": "The four-wire physical denotations agree."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_count",
+          "coverage": "full",
+          "note": "The two CNOT lengths are six and five."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_input",
+          "coverage": "full",
+          "note": "All sixteen entries of the parity in Figure 3 match the six-gate circuit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_output",
+          "coverage": "full",
+          "note": "The reversed word has the original parity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_reduction",
+          "coverage": "full",
+          "note": "The printed five row operations send the input matrix to identity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Trace.execution",
+          "coverage": "full",
+          "note": "Every completed certified trace of a once-labelled source has the same Qatlib run on all inputs for every later assignment."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.Trace.uniform",
+          "coverage": "generalization",
+          "note": "For every completed connected extraction order, including mixed deletions, the recovered temporal parity, name set and final ports agree. Each operator on a live pair of endpoints is a legal physical CNOT."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.rebuild_parity",
+          "coverage": "full",
+          "note": "Undoing one retirement and reversing its row operations restores the preceding full matrix, even when a new predecessor replaced its endpoint."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Frontier.synthesize",
           "coverage": "restricted",
-          "note": "Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports."
+          "note": "Interleaved extractions are possible in exactly n+m steps when a permanent deletion preserves connectedness. The unqualified choice of any currently extractible wire is insufficient."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Reduction.correct",
+          "coverage": "full",
+          "note": "The connected-finish construction reverses the actual legal CNOT lists to reconstruct the full input matrix, with once-only occurrences."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Slices.equivalent",
+          "coverage": "full",
+          "note": "Interleaved physical events agree with the existing parity-preserving ordered-block theorem."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Splice.at_first",
+          "coverage": "restricted",
+          "note": "Moving the plug through disjoint gates places it at the first use or at the output if absent. The latter boundary needs a convention in the pseudocode."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.active_update",
+          "coverage": "generalization",
+          "note": "Left multiplication on the active rectangle agrees with the corresponding full matrix operation for an arbitrary logical multiplier, retaining every input column."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.address_word",
+          "coverage": "full",
+          "note": "The extension of the logical matrix is the product of precisely the endpoint-labelled CNOTs."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.build_trace",
+          "coverage": "full",
+          "note": "The residual invertible logical matrix is carried across cuts and passed to ordinary graph synthesis when none remain."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.chain_cover",
+          "coverage": "full",
+          "note": "Every allocated temporal label belongs to a logical chain."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.compose_all",
+          "coverage": "restricted",
+          "note": "All orders of filling a scheduled circuit-derived temporal comb have a successful derivation. A general unstructured relation lacks the chain assumptions."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.contraction",
+          "coverage": "generalization",
+          "note": "A product of local matrix entries summed over every saved output equals the actual chronological amplitude action for each once-labelled circuit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.cross_cut",
+          "coverage": "full",
+          "note": "A fixed row and column make the residual multiplier invariant under exchanging the retired input and its predecessor."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_and_reconnect",
+          "coverage": "full",
+          "note": "For any ordering of the cut occurrences the reattachment relation reaches the filled view. Reading the occurrence map returns exactly the old event list and gate interpretation."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_gates",
+          "coverage": "full",
+          "note": "All CNOTs remain in their original order before mapping their two endpoints into the temporal register."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_names",
+          "coverage": "full",
+          "note": "Indices are exactly the ordered finite range of the number of removed occurrences, even if names are repeated in the input."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_physical",
+          "coverage": "generalization",
+          "note": "Substituting the retained gate values reconstructs the exact chronological Qatlib program, including terminal and consecutive single-wire gates."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_size",
+          "coverage": "full",
+          "note": "The open register has one extra wire per cut and the temporal CNOT count agrees with the logical input."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.distinct_chain",
+          "coverage": "full",
+          "note": "Two different logical histories cannot share a temporal vertex."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.endpoint",
+          "coverage": "full",
+          "note": "The active endpoint is the last vertex of the corresponding chain."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.extractible_iff",
+          "coverage": "generalization",
+          "note": "On a connected active set the forward column and inverse row vanish off that set exactly when an adjacent extraction of at most 4(s−1) CNOTs exists."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.global_implementation",
+          "coverage": "generalization",
+          "note": "The same theorem holds for every actual Qatlib Run on the original register. The unitarity assumption is needed only to assert physical unitarity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.inactive_update",
+          "coverage": "full",
+          "note": "The saved rows are unchanged, even when they contain nonzero entries in current logical columns."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.last_cut",
+          "coverage": "full",
+          "note": "After an arbitrary trailing CNOT block the latest fresh input is the live endpoint. One graph-constrained extraction isolates it and leaves the graph connected."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.newly_exposed",
+          "coverage": "full",
+          "note": "The active endpoint and its saved predecessor have the two required row labels."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.physical_cost",
+          "coverage": "full",
+          "note": "When plugged gates are unitary the compiled circuit is unitary, query-free and has exactly the CNOT count plus the number of holes."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.physical_run",
+          "coverage": "full",
+          "note": "The original-width gate program realizes the chronological amplitude semantics without any physical temporal wires."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.predecessor",
+          "coverage": "full",
+          "note": "The saved output of a name records exactly the preceding endpoint at its cut."
         },
         {
           "fqn": "QatlibQuantumCircuits.CnotHoles23.replace_compiled",
-          "coverage": "restricted",
-          "note": "Parity-equal blocks can be replaced between corresponding ordered holes. The proof assumes matching hole order and wire labels. It does not construct a cut or a reconnection."
+          "coverage": "full",
+          "note": "Arbitrary equal-parity replacements between matched ordered holes preserve the full block interpreter on all amplitudes."
         },
         {
-          "fqn": "QatlibQuantumCircuits.CnotHoles23.runPlug_eq",
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.replace_temporal",
+          "coverage": "generalization",
+          "note": "An equal full matrix and matched ports suffice for all complex two-by-two substitutions. Neither equal slices nor equal global placement order is assumed."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.route",
+          "coverage": "generalization",
+          "note": "One existential output word precedes all choices of local matrices. For a connected undirected topology, all its CNOTs are adjacent. Repeated input labels are permitted and physical Qatlib runs agree for every amplitude vector."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.routed_comb",
           "coverage": "restricted",
-          "note": "The compiled evaluator realizes the amplitude semantics for a given ordered comb and the same choice of hole operations."
+          "note": "From a chronological cut witness on a connected undirected graph, the extraction trace preserves all cuts and the full parity. Every filling order succeeds, and every one-wire assignment has the same action."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.simple_chain",
+          "coverage": "full",
+          "note": "One logical history has no repeated temporal vertex."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.temporal_iff",
+          "coverage": "full",
+          "note": "For common port numbering, temporal parity equality is equivalent to equality of the full open pullback."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.view_fill",
+          "coverage": "full",
+          "note": "The old endpoint has no later use. The fresh successor has no earlier use. The residual hole map receives the same identification and has no self-loop."
         }
       ]
     },
     "resource": {
-      "rank": "D",
-      "target": "CNOT-count comparison with slice-and-build.",
-      "boundary": "§§4–5, empirical comparison with slice-and-build and Fig. 9: The stated source obligation remains open."
+      "rank": "B",
+      "target": "Preservation of cuts and physical charges, the worked examples and the reported CNOT overhead comparisons.",
+      "boundary": "Counts concern actual CNOT lists and one physical instruction per plugged box. The 20 pairs at input size 1024 are exact readings of printed percentages. The original random trials cannot be recovered from that summary. The separate comparison of explicit caps is independent of those trials.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Benchmark.overhead_lt",
+          "coverage": "full",
+          "note": "With a common positive original CNOT count, strict comparison of the proportional changes is exactly strict comparison of resulting CNOT counts."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Benchmark.rounding_stable",
+          "coverage": "generalization",
+          "note": "Every comparison remains strict under independent errors of up to 50 hundredths of a percentage point. The smallest printed gap is 5750 hundredths."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Benchmark.table_comparison",
+          "coverage": "restricted",
+          "note": "The largest reported size has lower printed comb overhead in every cell. No per-trial counts at smaller sizes or estimate of a limiting difference is certified."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.both_orders",
+          "coverage": "full",
+          "note": "The occurrence sets agree and the two linear orders differ."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.figure8_counts",
+          "coverage": "full",
+          "note": "The change from 13 to 12 CNOTs leaves four individual slots."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.reversed",
+          "coverage": "full",
+          "note": "The addressed CNOT word of Figure 8 is precisely the reversed elimination list."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.run_figure8",
+          "coverage": "generalization",
+          "note": "The resulting programs agree on every complex input and for arbitrary values of all four local matrices."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.saves_one",
+          "coverage": "full",
+          "note": "For unitary plugs the physical gate count falls by exactly one."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_circuit",
+          "coverage": "full",
+          "note": "The four-wire physical denotations agree."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_count",
+          "coverage": "full",
+          "note": "The two CNOT lengths are six and five."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_input",
+          "coverage": "full",
+          "note": "All sixteen entries of the parity in Figure 3 match the six-gate circuit."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_output",
+          "coverage": "full",
+          "note": "The reversed word has the original parity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.Example.small_reduction",
+          "coverage": "full",
+          "note": "The printed five row operations send the input matrix to identity."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.chain_cover",
+          "coverage": "full",
+          "note": "Every allocated temporal label belongs to a logical chain."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_gates",
+          "coverage": "full",
+          "note": "All CNOTs remain in their original order before mapping their two endpoints into the temporal register."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_names",
+          "coverage": "full",
+          "note": "Indices are exactly the ordered finite range of the number of removed occurrences, even if names are repeated in the input."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.cut_size",
+          "coverage": "full",
+          "note": "The open register has one extra wire per cut and the temporal CNOT count agrees with the logical input."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.distinct_chain",
+          "coverage": "full",
+          "note": "Two different logical histories cannot share a temporal vertex."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.endpoint",
+          "coverage": "full",
+          "note": "The active endpoint is the last vertex of the corresponding chain."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.predecessor",
+          "coverage": "full",
+          "note": "The saved output of a name records exactly the preceding endpoint at its cut."
+        },
+        {
+          "fqn": "QatlibQuantumCircuits.CnotHoles23.simple_chain",
+          "coverage": "full",
+          "note": "One logical history has no repeated temporal vertex."
+        }
+      ]
     }
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "0fc05b705ccad906a8ded0b83b93961ad63be2b2"
+    "library_commit": "f90645ca225fc6d374038bc311fd66364acad517"
   }
 }

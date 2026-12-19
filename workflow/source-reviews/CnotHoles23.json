@@ -1,49 +1,280 @@
 {
   "paper_id": "CnotHoles23",
   "source_sha256": "34a62206d179a49620191e1259eb394f733eeb8cb9d8f7534dddeda03b3b6c0c",
-  "library_commit": "0fc05b705ccad906a8ded0b83b93961ad63be2b2",
-  "consumer": "verification/Batch01Consumer.lean",
+  "library_commit": "f90645ca225fc6d374038bc311fd66364acad517",
   "source_version": "2308.16496v1",
   "dimensions": {
     "math": {
-      "target": "Parity semantics, temporal-wire composition and equivalence under comb resynthesis.",
-      "boundary": "§2.1, Fig. 3; §2.3, Algorithm 2 and Definition 2.1: Proves equality of the full amplitude action for arbitrary hole operations in a fixed legal order with common logical wire labels. Equal parity matrices imply equal complex amplitude actions of ordered CNOT blocks. A bijection of hole names transports the plugging map. This treats the fixed legal order and common logical wire register. Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports. §3, Algorithms 3–4: The stated source obligation remains open. Reading all amplitudes through the Boolean interpreter equals the inverse-image action on binary labels. The compiled evaluator realizes the amplitude semantics for a given ordered comb and the same choice of hole operations. Parity-equal blocks can be replaced between corresponding ordered holes. The proof assumes matching hole order and wire labels. It does not construct a cut or a reconnection.",
+      "target": "Global parity substitution, chain construction, rectangular row updates, extraction, progress and complete reversal.",
+      "boundary": "Open ports have a common input and output numbering. Full contraction allows different intermediate slices and hole orders. An arbitrary binary relation can branch. Permanent elimination of a cut vertex can destroy progress even though its row and column are isolated.",
       "claims": {
         "c001": {
           "core": true,
-          "extent": "restricted",
+          "extent": "substantial",
           "evidence": {
-            "QatlibQuantumCircuits.CnotHoles23.plug_eq": {
-              "coverage": "restricted",
-              "note": "Proves equality of the full amplitude action for arbitrary hole operations in a fixed legal order with common logical wire labels."
-            },
-            "QatlibQuantumCircuits.CnotHoles23.blockAction_eq": {
-              "coverage": "restricted",
-              "note": "Equal parity matrices imply equal complex amplitude actions of ordered CNOT blocks."
-            },
-            "QatlibQuantumCircuits.CnotHoles23.plug_rename": {
-              "coverage": "restricted",
-              "note": "A bijection of hole names transports the plugging map. This treats the fixed legal order and common logical wire register."
-            },
-            "QatlibQuantumCircuits.CnotHoles23.reorder_cnot": {
-              "coverage": "restricted",
-              "note": "Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports."
-            },
-            "QatlibQuantumCircuits.CnotHoles23.compiled_block_eq": {
-              "coverage": "restricted",
-              "note": "Reading all amplitudes through the Boolean interpreter equals the inverse-image action on binary labels."
-            },
-            "QatlibQuantumCircuits.CnotHoles23.runPlug_eq": {
-              "coverage": "restricted",
-              "note": "The compiled evaluator realizes the amplitude semantics for a given ordered comb and the same choice of hole operations."
-            },
             "QatlibQuantumCircuits.CnotHoles23.replace_compiled": {
+              "coverage": "full",
+              "note": "Arbitrary equal-parity replacements between matched ordered holes preserve the full block interpreter on all amplitudes."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Slices.equivalent": {
+              "coverage": "full",
+              "note": "Interleaved physical events agree with the existing parity-preserving ordered-block theorem."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.compose_all": {
               "coverage": "restricted",
-              "note": "Parity-equal blocks can be replaced between corresponding ordered holes. The proof assumes matching hole order and wire labels. It does not construct a cut or a reconnection."
+              "note": "All orders of filling a scheduled circuit-derived temporal comb have a successful derivation. A general unstructured relation lacks the chain assumptions."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Splice.at_first": {
+              "coverage": "restricted",
+              "note": "Moving the plug through disjoint gates places it at the first use or at the output if absent. The latter boundary needs a convention in the pseudocode."
             }
           }
         },
         "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.routed_comb": {
+              "coverage": "restricted",
+              "note": "From a chronological cut witness on a connected undirected graph, the extraction trace preserves all cuts and the full parity. Every filling order succeeds, and every one-wire assignment has the same action."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Frontier.synthesize": {
+              "coverage": "restricted",
+              "note": "Interleaved extractions are possible in exactly n+m steps when a permanent deletion preserves connectedness. The unqualified choice of any currently extractible wire is insufficient."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Frontier.Trace.execution": {
+              "coverage": "full",
+              "note": "Every completed certified trace of a once-labelled source has the same Qatlib run on all inputs for every later assignment."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.cut_names": {
+              "coverage": "full",
+              "note": "Indices are exactly the ordered finite range of the number of removed occurrences, even if names are repeated in the input."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.cut_gates": {
+              "coverage": "full",
+              "note": "All CNOTs remain in their original order before mapping their two endpoints into the temporal register."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.cut_size": {
+              "coverage": "full",
+              "note": "The open register has one extra wire per cut and the temporal CNOT count agrees with the logical input."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.simple_chain": {
+              "coverage": "full",
+              "note": "One logical history has no repeated temporal vertex."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.distinct_chain": {
+              "coverage": "full",
+              "note": "Two different logical histories cannot share a temporal vertex."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.chain_cover": {
+              "coverage": "full",
+              "note": "Every allocated temporal label belongs to a logical chain."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.endpoint": {
+              "coverage": "full",
+              "note": "The active endpoint is the last vertex of the corresponding chain."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.predecessor": {
+              "coverage": "full",
+              "note": "The saved output of a name records exactly the preceding endpoint at its cut."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.cut_and_reconnect": {
+              "coverage": "full",
+              "note": "For any ordering of the cut occurrences the reattachment relation reaches the filled view. Reading the occurrence map returns exactly the old event list and gate interpretation."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.cut_physical": {
+              "coverage": "generalization",
+              "note": "Substituting the retained gate values reconstructs the exact chronological Qatlib program, including terminal and consecutive single-wire gates."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.view_fill": {
+              "coverage": "full",
+              "note": "The old endpoint has no later use. The fresh successor has no earlier use. The residual hole map receives the same identification and has no self-loop."
+            }
+          }
+        },
+        "c007": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.contraction": {
+              "coverage": "generalization",
+              "note": "A product of local matrix entries summed over every saved output equals the actual chronological amplitude action for each once-labelled circuit."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.temporal_iff": {
+              "coverage": "full",
+              "note": "For common port numbering, temporal parity equality is equivalent to equality of the full open pullback."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.replace_temporal": {
+              "coverage": "generalization",
+              "note": "An equal full matrix and matched ports suffice for all complex two-by-two substitutions. Neither equal slices nor equal global placement order is assumed."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.global_implementation": {
+              "coverage": "generalization",
+              "note": "The same theorem holds for every actual Qatlib Run on the original register. The unitarity assumption is needed only to assert physical unitarity."
+            }
+          }
+        },
+        "c008": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.last_cut": {
+              "coverage": "full",
+              "note": "After an arbitrary trailing CNOT block the latest fresh input is the live endpoint. One graph-constrained extraction isolates it and leaves the graph connected."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.extractible_iff": {
+              "coverage": "generalization",
+              "note": "On a connected active set the forward column and inverse row vanish off that set exactly when an adjacent extraction of at most 4(s−1) CNOTs exists."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.build_trace": {
+              "coverage": "full",
+              "note": "The residual invertible logical matrix is carried across cuts and passed to ordinary graph synthesis when none remain."
+            }
+          }
+        },
+        "c009": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.active_update": {
+              "coverage": "generalization",
+              "note": "Left multiplication on the active rectangle agrees with the corresponding full matrix operation for an arbitrary logical multiplier, retaining every input column."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.inactive_update": {
+              "coverage": "full",
+              "note": "The saved rows are unchanged, even when they contain nonzero entries in current logical columns."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.address_word": {
+              "coverage": "full",
+              "note": "The extension of the logical matrix is the product of precisely the endpoint-labelled CNOTs."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.cross_cut": {
+              "coverage": "full",
+              "note": "A fixed row and column make the residual multiplier invariant under exchanging the retired input and its predecessor."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.newly_exposed": {
+              "coverage": "full",
+              "note": "The active endpoint and its saved predecessor have the two required row labels."
+            }
+          }
+        },
+        "c010": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c011": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.Reduction.correct": {
+              "coverage": "full",
+              "note": "The connected-finish construction reverses the actual legal CNOT lists to reconstruct the full input matrix, with once-only occurrences."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Frontier.Trace.uniform": {
+              "coverage": "generalization",
+              "note": "For every completed connected extraction order, including mixed deletions, the recovered temporal parity, name set and final ports agree. Each operator on a live pair of endpoints is a legal physical CNOT."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Frontier.rebuild_parity": {
+              "coverage": "full",
+              "note": "Undoing one retirement and reversing its row operations restores the preceding full matrix, even when a new predecessor replaced its endpoint."
+            }
+          }
+        },
+        "c012": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.route": {
+              "coverage": "generalization",
+              "note": "One existential output word precedes all choices of local matrices. For a connected undirected topology, all its CNOTs are adjacent. Repeated input labels are permitted and physical Qatlib runs agree for every amplitude vector."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.physical_cost": {
+              "coverage": "full",
+              "note": "When plugged gates are unitary the compiled circuit is unitary, query-free and has exactly the CNOT count plus the number of holes."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.physical_run": {
+              "coverage": "full",
+              "note": "The original-width gate program realizes the chronological amplitude semantics without any physical temporal wires."
+            }
+          }
+        },
+        "c013": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.Example.small_input": {
+              "coverage": "full",
+              "note": "All sixteen entries of the parity in Figure 3 match the six-gate circuit."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.small_reduction": {
+              "coverage": "full",
+              "note": "The printed five row operations send the input matrix to identity."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.small_output": {
+              "coverage": "full",
+              "note": "The reversed word has the original parity."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.small_count": {
+              "coverage": "full",
+              "note": "The two CNOT lengths are six and five."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.small_circuit": {
+              "coverage": "full",
+              "note": "The four-wire physical denotations agree."
+            }
+          }
+        },
+        "c014": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.Example.full_input": {
+              "coverage": "full",
+              "note": "All 64 entries of the printed full matrix agree with temporal labelling of the original word."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.row_labels": {
+              "coverage": "full",
+              "note": "The terminal logical row order is 0, 5, 7, 3."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.initial_rectangle": {
+              "coverage": "full",
+              "note": "Every entry in the first available rectangle is selected from the corresponding full row."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.each_pivot": {
+              "coverage": "full",
+              "note": "At every table boundary the selected row and column are the corresponding unit vectors."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.full_reduction": {
+              "coverage": "full",
+              "note": "The worked row word gives the identity on all eight coordinates, with a final zero-operation visit to the remaining vertex."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The trend in reported excess CNOT counts as random input sizes grow.",
+      "boundary": "The published finite table and plotted behavior are not an asymptotic theorem. There is no reconstructed probability law or certified convergence of the measured algorithms. The independent finite-tail examples and analytic worst-case bounds do not substitute for a benchmark trend.",
+      "claims": {
+        "c003": {
           "core": true,
           "extent": "open",
           "evidence": {}
@@ -51,71 +282,547 @@
       }
     },
     "circuit": {
-      "target": "General hole plugging and topology-constrained RowCol.",
-      "boundary": "§2.1, Fig. 3; §2.3, Algorithm 2 and Definition 2.1: Proves equality of the full amplitude action for arbitrary hole operations in a fixed legal order with common logical wire labels. Equal parity matrices imply equal complex amplitude actions of ordered CNOT blocks. A bijection of hole names transports the plugging map. This treats the fixed legal order and common logical wire register. Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports. §3, Algorithms 3–4: The stated source obligation remains open. Reading all amplitudes through the Boolean interpreter equals the inverse-image action on binary labels. The compiled evaluator realizes the amplitude semantics for a given ordered comb and the same choice of hole operations. Parity-equal blocks can be replaced between corresponding ordered holes. The proof assumes matching hole order and wire labels. It does not construct a cut or a reconnection.",
+      "target": "Uniform reconstruction, topology-constrained resynthesis and physical execution with arbitrary future one-wire assignments.",
+      "boundary": "Each occurrence has a distinct temporal label. The proof uses a chronological witness, permits adjacent independent reorderings and inserts an idle successor at the output. Full execution is on the original wires. The arbitrary-relation and unrestricted permanent deletion claims fail.",
       "claims": {
         "c001": {
           "core": true,
-          "extent": "restricted",
+          "extent": "substantial",
           "evidence": {
-            "QatlibQuantumCircuits.CnotHoles23.plug_eq": {
-              "coverage": "restricted",
-              "note": "Proves equality of the full amplitude action for arbitrary hole operations in a fixed legal order with common logical wire labels."
-            },
-            "QatlibQuantumCircuits.CnotHoles23.blockAction_eq": {
-              "coverage": "restricted",
-              "note": "Equal parity matrices imply equal complex amplitude actions of ordered CNOT blocks."
-            },
-            "QatlibQuantumCircuits.CnotHoles23.plug_rename": {
-              "coverage": "restricted",
-              "note": "A bijection of hole names transports the plugging map. This treats the fixed legal order and common logical wire register."
-            },
-            "QatlibQuantumCircuits.CnotHoles23.reorder_cnot": {
-              "coverage": "restricted",
-              "note": "Two binary CNOT matrices commute whenever neither gate writes to the other's control, in particular for disjoint supports."
-            },
-            "QatlibQuantumCircuits.CnotHoles23.compiled_block_eq": {
-              "coverage": "restricted",
-              "note": "Reading all amplitudes through the Boolean interpreter equals the inverse-image action on binary labels."
-            },
-            "QatlibQuantumCircuits.CnotHoles23.runPlug_eq": {
-              "coverage": "restricted",
-              "note": "The compiled evaluator realizes the amplitude semantics for a given ordered comb and the same choice of hole operations."
-            },
             "QatlibQuantumCircuits.CnotHoles23.replace_compiled": {
+              "coverage": "full",
+              "note": "Arbitrary equal-parity replacements between matched ordered holes preserve the full block interpreter on all amplitudes."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Slices.equivalent": {
+              "coverage": "full",
+              "note": "Interleaved physical events agree with the existing parity-preserving ordered-block theorem."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.compose_all": {
               "coverage": "restricted",
-              "note": "Parity-equal blocks can be replaced between corresponding ordered holes. The proof assumes matching hole order and wire labels. It does not construct a cut or a reconnection."
+              "note": "All orders of filling a scheduled circuit-derived temporal comb have a successful derivation. A general unstructured relation lacks the chain assumptions."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Splice.at_first": {
+              "coverage": "restricted",
+              "note": "Moving the plug through disjoint gates places it at the first use or at the output if absent. The latter boundary needs a convention in the pseudocode."
             }
           }
         },
         "c002": {
           "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.routed_comb": {
+              "coverage": "restricted",
+              "note": "From a chronological cut witness on a connected undirected graph, the extraction trace preserves all cuts and the full parity. Every filling order succeeds, and every one-wire assignment has the same action."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Frontier.synthesize": {
+              "coverage": "restricted",
+              "note": "Interleaved extractions are possible in exactly n+m steps when a permanent deletion preserves connectedness. The unqualified choice of any currently extractible wire is insufficient."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Frontier.Trace.execution": {
+              "coverage": "full",
+              "note": "Every completed certified trace of a once-labelled source has the same Qatlib run on all inputs for every later assignment."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
           "extent": "open",
           "evidence": {}
-        }
-      }
-    },
-    "asymptotic": {
-      "target": "Large-instance behavior of proportional CNOT overhead in the simulations.",
-      "boundary": "§§4–5, empirical comparison with slice-and-build and Fig. 9: The stated source obligation remains open.",
-      "claims": {
-        "c003": {
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.cut_names": {
+              "coverage": "full",
+              "note": "Indices are exactly the ordered finite range of the number of removed occurrences, even if names are repeated in the input."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.cut_gates": {
+              "coverage": "full",
+              "note": "All CNOTs remain in their original order before mapping their two endpoints into the temporal register."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.cut_size": {
+              "coverage": "full",
+              "note": "The open register has one extra wire per cut and the temporal CNOT count agrees with the logical input."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.simple_chain": {
+              "coverage": "full",
+              "note": "One logical history has no repeated temporal vertex."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.distinct_chain": {
+              "coverage": "full",
+              "note": "Two different logical histories cannot share a temporal vertex."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.chain_cover": {
+              "coverage": "full",
+              "note": "Every allocated temporal label belongs to a logical chain."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.endpoint": {
+              "coverage": "full",
+              "note": "The active endpoint is the last vertex of the corresponding chain."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.predecessor": {
+              "coverage": "full",
+              "note": "The saved output of a name records exactly the preceding endpoint at its cut."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.cut_and_reconnect": {
+              "coverage": "full",
+              "note": "For any ordering of the cut occurrences the reattachment relation reaches the filled view. Reading the occurrence map returns exactly the old event list and gate interpretation."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.cut_physical": {
+              "coverage": "generalization",
+              "note": "Substituting the retained gate values reconstructs the exact chronological Qatlib program, including terminal and consecutive single-wire gates."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.view_fill": {
+              "coverage": "full",
+              "note": "The old endpoint has no later use. The fresh successor has no earlier use. The residual hole map receives the same identification and has no self-loop."
+            }
+          }
+        },
+        "c007": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.contraction": {
+              "coverage": "generalization",
+              "note": "A product of local matrix entries summed over every saved output equals the actual chronological amplitude action for each once-labelled circuit."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.temporal_iff": {
+              "coverage": "full",
+              "note": "For common port numbering, temporal parity equality is equivalent to equality of the full open pullback."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.replace_temporal": {
+              "coverage": "generalization",
+              "note": "An equal full matrix and matched ports suffice for all complex two-by-two substitutions. Neither equal slices nor equal global placement order is assumed."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.global_implementation": {
+              "coverage": "generalization",
+              "note": "The same theorem holds for every actual Qatlib Run on the original register. The unitarity assumption is needed only to assert physical unitarity."
+            }
+          }
+        },
+        "c008": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.last_cut": {
+              "coverage": "full",
+              "note": "After an arbitrary trailing CNOT block the latest fresh input is the live endpoint. One graph-constrained extraction isolates it and leaves the graph connected."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.extractible_iff": {
+              "coverage": "generalization",
+              "note": "On a connected active set the forward column and inverse row vanish off that set exactly when an adjacent extraction of at most 4(s−1) CNOTs exists."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.build_trace": {
+              "coverage": "full",
+              "note": "The residual invertible logical matrix is carried across cuts and passed to ordinary graph synthesis when none remain."
+            }
+          }
+        },
+        "c009": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.active_update": {
+              "coverage": "generalization",
+              "note": "Left multiplication on the active rectangle agrees with the corresponding full matrix operation for an arbitrary logical multiplier, retaining every input column."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.inactive_update": {
+              "coverage": "full",
+              "note": "The saved rows are unchanged, even when they contain nonzero entries in current logical columns."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.address_word": {
+              "coverage": "full",
+              "note": "The extension of the logical matrix is the product of precisely the endpoint-labelled CNOTs."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.cross_cut": {
+              "coverage": "full",
+              "note": "A fixed row and column make the residual multiplier invariant under exchanging the retired input and its predecessor."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.newly_exposed": {
+              "coverage": "full",
+              "note": "The active endpoint and its saved predecessor have the two required row labels."
+            }
+          }
+        },
+        "c010": {
           "core": true,
           "extent": "open",
           "evidence": {}
+        },
+        "c011": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.Reduction.correct": {
+              "coverage": "full",
+              "note": "The connected-finish construction reverses the actual legal CNOT lists to reconstruct the full input matrix, with once-only occurrences."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Frontier.Trace.uniform": {
+              "coverage": "generalization",
+              "note": "For every completed connected extraction order, including mixed deletions, the recovered temporal parity, name set and final ports agree. Each operator on a live pair of endpoints is a legal physical CNOT."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Frontier.rebuild_parity": {
+              "coverage": "full",
+              "note": "Undoing one retirement and reversing its row operations restores the preceding full matrix, even when a new predecessor replaced its endpoint."
+            }
+          }
+        },
+        "c012": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.route": {
+              "coverage": "generalization",
+              "note": "One existential output word precedes all choices of local matrices. For a connected undirected topology, all its CNOTs are adjacent. Repeated input labels are permitted and physical Qatlib runs agree for every amplitude vector."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.physical_cost": {
+              "coverage": "full",
+              "note": "When plugged gates are unitary the compiled circuit is unitary, query-free and has exactly the CNOT count plus the number of holes."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.physical_run": {
+              "coverage": "full",
+              "note": "The original-width gate program realizes the chronological amplitude semantics without any physical temporal wires."
+            }
+          }
+        },
+        "c013": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.Example.small_input": {
+              "coverage": "full",
+              "note": "All sixteen entries of the parity in Figure 3 match the six-gate circuit."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.small_reduction": {
+              "coverage": "full",
+              "note": "The printed five row operations send the input matrix to identity."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.small_output": {
+              "coverage": "full",
+              "note": "The reversed word has the original parity."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.small_count": {
+              "coverage": "full",
+              "note": "The two CNOT lengths are six and five."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.small_circuit": {
+              "coverage": "full",
+              "note": "The four-wire physical denotations agree."
+            }
+          }
+        },
+        "c014": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.Example.full_input": {
+              "coverage": "full",
+              "note": "All 64 entries of the printed full matrix agree with temporal labelling of the original word."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.row_labels": {
+              "coverage": "full",
+              "note": "The terminal logical row order is 0, 5, 7, 3."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.initial_rectangle": {
+              "coverage": "full",
+              "note": "Every entry in the first available rectangle is selected from the corresponding full row."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.each_pivot": {
+              "coverage": "full",
+              "note": "At every table boundary the selected row and column are the corresponding unit vectors."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.full_reduction": {
+              "coverage": "full",
+              "note": "The worked row word gives the identity on all eight coordinates, with a final zero-operation visit to the remaining vertex."
+            }
+          }
+        },
+        "c015": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.Example.reversed": {
+              "coverage": "full",
+              "note": "The addressed CNOT word of Figure 8 is precisely the reversed elimination list."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.both_orders": {
+              "coverage": "full",
+              "note": "The occurrence sets agree and the two linear orders differ."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.run_figure8": {
+              "coverage": "generalization",
+              "note": "The resulting programs agree on every complex input and for arbitrary values of all four local matrices."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.figure8_counts": {
+              "coverage": "full",
+              "note": "The change from 13 to 12 CNOTs leaves four individual slots."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.saves_one": {
+              "coverage": "full",
+              "note": "For unitary plugs the physical gate count falls by exactly one."
+            }
+          }
         }
       }
     },
     "resource": {
-      "target": "CNOT-count comparison with slice-and-build.",
-      "boundary": "§§4–5, empirical comparison with slice-and-build and Fig. 9: The stated source obligation remains open.",
+      "target": "Preservation of cuts and physical charges, the worked examples and the reported CNOT overhead comparisons.",
+      "boundary": "Counts concern actual CNOT lists and one physical instruction per plugged box. The 20 pairs at input size 1024 are exact readings of printed percentages. The original random trials cannot be recovered from that summary. The separate comparison of explicit caps is independent of those trials.",
       "claims": {
         "c003": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.Benchmark.table_comparison": {
+              "coverage": "restricted",
+              "note": "The largest reported size has lower printed comb overhead in every cell. No per-trial counts at smaller sizes or estimate of a limiting difference is certified."
+            }
+          }
+        },
+        "c005": {
           "core": true,
-          "extent": "open",
-          "evidence": {}
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.cut_names": {
+              "coverage": "full",
+              "note": "Indices are exactly the ordered finite range of the number of removed occurrences, even if names are repeated in the input."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.cut_gates": {
+              "coverage": "full",
+              "note": "All CNOTs remain in their original order before mapping their two endpoints into the temporal register."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.cut_size": {
+              "coverage": "full",
+              "note": "The open register has one extra wire per cut and the temporal CNOT count agrees with the logical input."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.simple_chain": {
+              "coverage": "full",
+              "note": "One logical history has no repeated temporal vertex."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.distinct_chain": {
+              "coverage": "full",
+              "note": "Two different logical histories cannot share a temporal vertex."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.chain_cover": {
+              "coverage": "full",
+              "note": "Every allocated temporal label belongs to a logical chain."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.endpoint": {
+              "coverage": "full",
+              "note": "The active endpoint is the last vertex of the corresponding chain."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.predecessor": {
+              "coverage": "full",
+              "note": "The saved output of a name records exactly the preceding endpoint at its cut."
+            }
+          }
+        },
+        "c013": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.Example.small_input": {
+              "coverage": "full",
+              "note": "All sixteen entries of the parity in Figure 3 match the six-gate circuit."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.small_reduction": {
+              "coverage": "full",
+              "note": "The printed five row operations send the input matrix to identity."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.small_output": {
+              "coverage": "full",
+              "note": "The reversed word has the original parity."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.small_count": {
+              "coverage": "full",
+              "note": "The two CNOT lengths are six and five."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.small_circuit": {
+              "coverage": "full",
+              "note": "The four-wire physical denotations agree."
+            }
+          }
+        },
+        "c015": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.Example.reversed": {
+              "coverage": "full",
+              "note": "The addressed CNOT word of Figure 8 is precisely the reversed elimination list."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.both_orders": {
+              "coverage": "full",
+              "note": "The occurrence sets agree and the two linear orders differ."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.run_figure8": {
+              "coverage": "generalization",
+              "note": "The resulting programs agree on every complex input and for arbitrary values of all four local matrices."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.figure8_counts": {
+              "coverage": "full",
+              "note": "The change from 13 to 12 CNOTs leaves four individual slots."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Example.saves_one": {
+              "coverage": "full",
+              "note": "For unitary plugs the physical gate count falls by exactly one."
+            }
+          }
+        },
+        "c016": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCircuits.CnotHoles23.Benchmark.table_comparison": {
+              "coverage": "restricted",
+              "note": "The largest reported size has lower printed comb overhead in every cell. No per-trial counts at smaller sizes or estimate of a limiting difference is certified."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Benchmark.rounding_stable": {
+              "coverage": "generalization",
+              "note": "Every comparison remains strict under independent errors of up to 50 hundredths of a percentage point. The smallest printed gap is 5750 hundredths."
+            },
+            "QatlibQuantumCircuits.CnotHoles23.Benchmark.overhead_lt": {
+              "coverage": "full",
+              "note": "With a common positive original CNOT count, strict comparison of the proportional changes is exactly strict comparison of resulting CNOT counts."
+            }
+          }
         }
       }
     }
+  },
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "§§2.1–2.3, parity and the binary relation defining the slots": [
+        "c001",
+        "c004"
+      ],
+      "§3, Algorithm 3, fresh-wire construction and reinsertion": [
+        "c005",
+        "c006"
+      ],
+      "Abstract and §3, the global parity principle and CombSynth": [
+        "c002",
+        "c007"
+      ],
+      "§3, rectangular RowCol steps, extractibility and completeness": [
+        "c008",
+        "c009",
+        "c010",
+        "c011"
+      ],
+      "Abstract, §§3 and 5, routing before choosing black-box operations": [
+        "c012"
+      ],
+      "§§2.1–3, worked identities, Figures 3, 4, 6, 7 and 8": [
+        "c013",
+        "c014",
+        "c015"
+      ],
+      "§§4–5, finite data and empirical trend": [
+        "c003",
+        "c016"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "The earlier reversed parity action agrees with the compiled CNOT bridge. Independent reordering at an insertion respects both endpoints. Binary relations without a circuit-derived chain witness are considered separately.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c002": {
+        "test": "The first labelled pivot in the example is temporal 5 on logical wire 1. The construction keeps both coordinates. A connected finish and an arbitrary valid interleaving were checked separately. The broad claim needs an endpoint convention and preservation of connectivity.",
+        "errata": [
+          "e001",
+          "e003"
+        ]
+      },
+      "c003": {
+        "test": "The size-1024 data were checked independently of the plotted trend. The original generator, seeds and individual counts are not recovered. Two eventual orderings are compatible with any finite observations when no further stochastic hypotheses are imposed.",
+        "errata": [
+          "e006"
+        ]
+      },
+      "c004": {
+        "test": "The relation with two outgoing edges from 0 passes the no-self-loop check in both orders. Swapping the two disjoint initial CNOTs permits either ordering. With identical X plugs the zero input leads to different target bits.",
+        "errata": [
+          "e002"
+        ]
+      },
+      "c005": {
+        "test": "Two consecutive occurrences of the same input label receive different names. The empty word gives no spare wires. The cut construction has a fresh lifetime per occurrence, with unique logical ownership.",
+        "errata": []
+      },
+      "c006": {
+        "test": "A one-gate circuit leaves an empty temporal word. Inserting at the output recovers it. For longer words the prefix contains no use of the new wire and the suffix none of the predecessor. Each possible hole order admits such an insertion.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c007": {
+        "test": "The worked example exchanges the order of U and V, so matching intervals do not describe its replacement. A contraction over all named port values gives equality without demanding a matching segmentation.",
+        "errata": []
+      },
+      "c008": {
+        "test": "An arbitrarily long CNOT suffix can change all active rows. It remains invertible on the logical register and the latest temporal input is unused in the prefix. One adjacent pivot thus suffices. With no holes only ordinary graph elimination remains.",
+        "errata": [
+          "e003"
+        ]
+      },
+      "c009": {
+        "test": "Multiplication by a lifted logical matrix updates every active row even in columns outside the active set. Saved rows do not change. Replacing an isolated endpoint by its predecessor preserves the residual operator.",
+        "errata": [
+          "e003"
+        ]
+      },
+      "c010": {
+        "test": "On a three-vertex path the articulation can already be isolated. Erasing it disconnects the only two nontrivial rows. The corrected selection test keeps the next graph linked, and then every permitted first extraction extends to a full trace.",
+        "errata": [
+          "e004"
+        ]
+      },
+      "c011": {
+        "test": "Each retirement reduces the number of vertices plus pending holes by exactly one. Reversal across a temporary label undoes the endpoint exchange. When the count reaches zero every row is fixed and the endpoint map is identity.",
+        "errata": []
+      },
+      "c012": {
+        "test": "The routing word is chosen before all plug values. Specializing to two different gates at a shared label is possible by first giving occurrences separate names. The logical register does not grow when the temporal circuit is compiled.",
+        "errata": []
+      },
+      "c013": {
+        "test": "The row masks of Figure 3 in increasing wire-bit order are 9, 15, 12 and 8. The five printed eliminations and their reversal reproduce Figure 4.",
+        "errata": []
+      },
+      "c014": {
+        "test": "The temporal word has thirteen gates. Rows 0, 5, 7, 3 and the full eight-column matrix match Figure 6. Every reduction in Figure 7 isolates its selected coordinate. Vertex 2 requires no final CNOT.",
+        "errata": [
+          "e005"
+        ]
+      },
+      "c015": {
+        "test": "The reversed twelve moves give the CNOTs of Figure 8 in execution order. Full equality holds despite the swap in the order of the first two cuts. There are seventeen physical gates before and sixteen after plugging.",
+        "errata": []
+      },
+      "c016": {
+        "test": "Reading the 5 by 4 printed pairs in hundredths of a percentage point gives twenty strict advantages with minimum 57.50 points at Tokyo and 50 percent. The two grid gaps 123.89 and 174.58 show the absolute differences are not uniformly decreasing.",
+        "errata": [
+          "e006"
+        ]
+      }
+    },
+    "exclusions": [
+      "Section 2 cites linear CNOT synthesis and the underlying RowCol and Steiner primitives. Their use here concerns the new rectangular and temporal argument. The printed worked examples are retained independently.",
+      "The numerical comparison at 1024 CNOTs is an arithmetic check of the printed observations. The legacy empirical claim about the broader experiment stays open. No inference of an asymptotic limit is made.",
+      "The proposed extensions in §5 to multi-qubit holes, Clifford synthesis, phase polynomials and measurement-dependent circuits are future work. The verified plugs are one-qubit linear operators."
+    ]
   }
 }
