@@ -195,7 +195,16 @@ public import QatlibQuantumCircuits.Papers.GeneticMut25.WordEdits
 public import QatlibQuantumCircuits.Papers.GhzCoding12.GhzBasis
 public import QatlibQuantumCircuits.Papers.GlobalGate25.CommutingCnot
 public import QatlibQuantumCircuits.Papers.GraphCnot23.CompiledEdge
+public import QatlibQuantumCircuits.Papers.GraphCnot23.CompiledSynthesis
+public import QatlibQuantumCircuits.Papers.GraphCnot23.EdgeWords
+public import QatlibQuantumCircuits.Papers.GraphCnot23.Elimination
+public import QatlibQuantumCircuits.Papers.GraphCnot23.KeyOrder
 public import QatlibQuantumCircuits.Papers.GraphCnot23.KeyQubits
+public import QatlibQuantumCircuits.Papers.GraphCnot23.Pivot
+public import QatlibQuantumCircuits.Papers.GraphCnot23.PrintedSearch
+public import QatlibQuantumCircuits.Papers.GraphCnot23.SearchCost
+public import QatlibQuantumCircuits.Papers.GraphCnot23.TargetRows
+public import QatlibQuantumCircuits.Papers.GraphCnot23.TreeSweep
 public import QatlibQuantumCircuits.Papers.GraphCode24.CodewordOrthogonality
 public import QatlibQuantumCircuits.Papers.GraphZx20.LocalComplement
 public import QatlibQuantumCircuits.Papers.GraphicalCss23.CssOrthogonality
